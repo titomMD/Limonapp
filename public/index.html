@@ -6021,7 +6021,7 @@ function scTok(s){
   }
   return t;
 }
-var SC_FN={sqrt:Math.sqrt,cbrt:function(x){return Math.cbrt(x);},ln:Math.log,log10:function(x){return Math.log(x)/Math.LN10;},exp:Math.exp,abs:Math.abs,min:Math.min,max:Math.max,round:Math.round,floor:Math.floor,ceil:Math.ceil,pow:Math.pow,'if':function(c,a,b){return c?a:b;}};
+var SC_FN={sqrt:Math.sqrt,cbrt:function(x){return Math.cbrt(x);},ln:Math.log,log10:function(x){return Math.log(x)/Math.LN10;},exp:Math.exp,abs:Math.abs,min:Math.min,max:Math.max,round:Math.round,floor:Math.floor,ceil:Math.ceil,pow:Math.pow,'if':function(c,a,b){return c?a:b;},has:function(x){return typeof x==='number'&&!isNaN(x)?1:0;}};
 var SC_AST={};
 function scParse(src){
   if(SC_AST[src])return SC_AST[src];
@@ -6119,7 +6119,7 @@ function scEnsure(){
   SC.st=1;
   fetch('vendor/scales/scales.json').then(function(r){if(!r.ok)throw new Error('x');return r.json();}).then(function(j){
     var ids={};CALCS.forEach(function(c){ids[c.id]=1;});
-    SC.items=(j.scales||[]).filter(function(s){return s&&s.id&&!ids[s.id]&&s.fields&&s.rules;});
+    SC.items=(j.scales||[]).filter(function(s){return s&&s.id&&!ids[s.id]&&(s.ro||(s.fields&&s.rules));});
     SC.ver=j.updated||'';SC.st=2;
     if(S.view==='calc')render();
   }).catch(function(){SC.st=-1;});
@@ -6131,7 +6131,7 @@ function scVisible(){return SC.items.filter(function(s){return scOk(s)||scTest()
 function scList(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a:[];}catch(e){return [];}}
 function scSetList(k,a){try{localStorage.setItem(k,JSON.stringify(a));}catch(e){}}
 function scRecent(id){var a=scList('rot_screc').filter(function(x){return x!==id;});a.unshift(id);scSetList('rot_screc',a.slice(0,10));}
-function scBadge(s){return scOk(s)?'<span class="chip" style="--c:var(--c-ingreso)">Escala · verificada</span>':'<span class="chip" style="--c:var(--c-interconsulta)">Escala · por verificar</span>';}
+function scBadge(s){if(s.ro)return '<span class="chip" style="--c:var(--c-evolucion)">Escala · solo referencia</span>';return scOk(s)?'<span class="chip" style="--c:var(--c-ingreso)">Escala · verificada</span>':'<span class="chip" style="--c:var(--c-interconsulta)">Escala · por verificar</span>';}
 function scFavBtn(id){var on=scList('rot_scfav').indexOf(id)>=0;return '<button class="btn sm ghost" data-a="scFav" data-id="'+esc(id)+'" aria-pressed="'+(on?'true':'false')+'">'+(on?'★ Favorita':'☆ Favorita')+'</button>';}
 function scFieldHtml(f,p){
   var id='cf_'+f.id;
@@ -6142,6 +6142,7 @@ function scFieldHtml(f,p){
 function scRefsHtml(s){
   return (s.refs||[]).map(function(r){
     var l=[];if(r.doi)l.push('<a href="https://doi.org/'+esc(r.doi)+'" target="_blank" rel="noopener">DOI</a>');if(r.pmid)l.push('<a href="https://pubmed.ncbi.nlm.nih.gov/'+esc(r.pmid)+'/" target="_blank" rel="noopener">PubMed '+esc(r.pmid)+'</a>');
+    if(r.url&&/^https:\/\//.test(r.url))l.push('<a href="'+esc(r.url)+'" target="_blank" rel="noopener">Enlace</a>');
     return '<li>'+esc(r.t)+(r.kind==='guia'?' <span class="muted">(guía o consenso)</span>':'')+(l.length?' · '+l.join(' · '):'')+'</li>';
   }).join('');
 }
@@ -6153,6 +6154,12 @@ function scOpenHtml(s,p){
    '<div class="small muted">'+esc(s.d)+'</div>';
   if(!ok)h+='<div class="note small" style="margin:8px 0">Esta escala está en prueba: sus valores todavía no se han contrastado con la fuente primaria. No la uses para decidir.</div>';
   if(s.warn&&s.warn.length)h+='<div class="note small" style="margin:8px 0"><strong>Antes de usarla</strong><ul style="margin:4px 0 0 18px;padding:0">'+s.warn.map(function(w){return '<li>'+esc(w)+'</li>';}).join('')+'</ul></div>';
+  if(s.ro){
+    h+='<div class="note small" style="margin:8px 0">'+esc(s.ro.why)+'</div>'+(s.ro.url&&/^https:\/\//.test(s.ro.url)?'<div class="row"><a class="btn primary" href="'+esc(s.ro.url)+'" target="_blank" rel="noopener">'+esc(s.ro.label||'Abrir la fuente oficial')+'</a></div>':'')+
+      '<details class="cref" open><summary class="small">Fuentes y verificación</summary><div class="small muted" style="margin-top:6px"><ul style="margin:0 0 6px 18px;padding:0">'+scRefsHtml(s)+'</ul><div>Estado: <strong>'+(ok?'verificada con fuente':'por verificar')+'</strong>'+(s.ver&&s.ver.on?' · última revisión '+esc(s.ver.on):'')+'</div>'+(s.ver&&s.ver.n?'<div>'+esc(s.ver.n)+'</div>':'')+(s.lic?'<div>Licencia: '+esc(s.lic)+'</div>':'')+'</div></details>'+
+      '<div class="note small">Herramienta de apoyo, no reemplaza el criterio clínico.</div></div>';
+    return h;
+  }
   h+='<div id="calcForm" class="cgrid">'+s.fields.map(function(f){return scFieldHtml(f,p);}).join('')+'</div>'+
    '<div id="cres" class="cres" aria-live="polite"></div>'+
    '<div class="row" style="flex-wrap:wrap"><button class="btn primary" data-a="calcCopy">Copiar a la evolución</button>'+(p?'<button class="btn" data-a="scNote">Guardar en la nota del paciente</button>':'')+'<button class="btn" data-a="calcReset">Limpiar</button></div>'+

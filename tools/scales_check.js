@@ -37,6 +37,8 @@ ok(ev('constructor(1)')==='ERR','función no permitida (constructor)');
 ok(ev('__proto__')==='ERR','__proto__ no accesible');
 ok(ev('eval(1)')==='ERR','eval no existe');
 ok(ev('1+')==='ERR','sintaxis incompleta');
+ok(ev('has(a)',{a:NaN})===0,'has() con NaN');
+ok(ev('has(a)',{a:3})===1,'has() con número');
 ok(ev('1 2')==='ERR','tokens sobrantes');
 ok(ev('1; 2')==='ERR','carácter no permitido');
 
@@ -45,6 +47,13 @@ var ids={};
 data.scales.forEach(function(s){
   var w=s.id||'(sin id)';
   ok(s.id&&!ids[s.id],w+': id único y presente');ids[s.id]=1;
+  if(s.ro){
+    ['n','d','g','refs','ver'].forEach(function(k){ok(s[k]!=null,w+': falta '+k);});
+    ok(s.ro.why&&/^https:\/\//.test(s.ro.url||''),w+': solo referencia exige "why" y un enlace https');
+    ok(s.ver&&['verificada','por_verificar'].indexOf(s.ver.s)>=0&&/^\d{4}-\d{2}-\d{2}$/.test(s.ver.on||''),w+': estado y fecha');
+    (s.refs||[]).forEach(function(r){ok(r.t,w+': referencia con texto');});
+    return;
+  }
   ['n','d','g','tipo','fields','rules','refs','ver'].forEach(function(k){ok(s[k]!=null,w+': falta '+k);});
   ok(['P','C','A','F'].indexOf(s.tipo)>=0,w+': tipo válido');
   ok(Array.isArray(s.g)&&s.g.length>0,w+': áreas');

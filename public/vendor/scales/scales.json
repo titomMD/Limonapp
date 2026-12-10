@@ -7,159 +7,1450 @@
       "id": "edacs",
       "n": "EDACS",
       "full": "Emergency Department Assessment of Chest pain Score",
-      "al": ["dolor torácico", "troponina", "alta temprana", "síndrome coronario"],
-      "g": ["urg", "card"],
+      "al": [
+        "dolor torácico",
+        "troponina",
+        "alta temprana",
+        "síndrome coronario"
+      ],
+      "g": [
+        "urg",
+        "card"
+      ],
       "tanda": 1,
       "tipo": "P",
       "d": "Puntaje de 0 a más de 30 para clasificar el dolor torácico como de bajo riesgo o no de un evento cardíaco mayor a 30 días.",
-      "cre": { "by": "Than", "y": 2014 },
+      "cre": {
+        "by": "Than",
+        "y": 2014
+      },
       "fields": [
-        { "id": "age", "k": "s", "l": "Edad", "o": [
-          { "l": "18 a 45 años", "v": "a", "pts": 2 },
-          { "l": "46 a 50 años", "v": "b", "pts": 4 },
-          { "l": "51 a 55 años", "v": "c", "pts": 6 },
-          { "l": "56 a 60 años", "v": "d", "pts": 8 },
-          { "l": "61 a 65 años", "v": "e", "pts": 10 },
-          { "l": "66 a 70 años", "v": "f", "pts": 12 },
-          { "l": "71 a 75 años", "v": "g", "pts": 14 },
-          { "l": "76 a 80 años", "v": "h", "pts": 16 },
-          { "l": "81 a 85 años", "v": "i", "pts": 18 },
-          { "l": "86 años o más", "v": "j", "pts": 20 }
-        ] },
-        { "id": "sex", "k": "s", "l": "Sexo", "pf": "sex", "o": [
-          { "l": "Mujer", "v": "F", "pts": 0 },
-          { "l": "Hombre", "v": "M", "pts": 6 }
-        ] },
-        { "id": "rf", "k": "c", "l": "Tiene entre 18 y 50 años y cardiopatía coronaria conocida o 3 o más factores de riesgo (antecedente familiar de coronariopatía, hipercolesterolemia, hipertensión, diabetes, fumador actual)", "pts": 4 },
-        { "id": "dia", "k": "c", "l": "Sudoración (diaforesis) con el dolor", "pts": 3 },
-        { "id": "rad", "k": "c", "l": "El dolor se irradia a brazo, hombro, cuello o mandíbula", "pts": 5 },
-        { "id": "ins", "k": "c", "l": "El dolor apareció o empeora con la inspiración", "pts": -4 },
-        { "id": "pal", "k": "c", "l": "El dolor se reproduce al palpar", "pts": -6 }
+        {
+          "id": "age",
+          "k": "s",
+          "l": "Edad",
+          "o": [
+            {
+              "l": "18 a 45 años",
+              "v": "a",
+              "pts": 2
+            },
+            {
+              "l": "46 a 50 años",
+              "v": "b",
+              "pts": 4
+            },
+            {
+              "l": "51 a 55 años",
+              "v": "c",
+              "pts": 6
+            },
+            {
+              "l": "56 a 60 años",
+              "v": "d",
+              "pts": 8
+            },
+            {
+              "l": "61 a 65 años",
+              "v": "e",
+              "pts": 10
+            },
+            {
+              "l": "66 a 70 años",
+              "v": "f",
+              "pts": 12
+            },
+            {
+              "l": "71 a 75 años",
+              "v": "g",
+              "pts": 14
+            },
+            {
+              "l": "76 a 80 años",
+              "v": "h",
+              "pts": 16
+            },
+            {
+              "l": "81 a 85 años",
+              "v": "i",
+              "pts": 18
+            },
+            {
+              "l": "86 años o más",
+              "v": "j",
+              "pts": 20
+            }
+          ]
+        },
+        {
+          "id": "sex",
+          "k": "s",
+          "l": "Sexo",
+          "pf": "sex",
+          "o": [
+            {
+              "l": "Mujer",
+              "v": "F",
+              "pts": 0
+            },
+            {
+              "l": "Hombre",
+              "v": "M",
+              "pts": 6
+            }
+          ]
+        },
+        {
+          "id": "rf",
+          "k": "c",
+          "l": "Tiene entre 18 y 50 años y, además, enfermedad coronaria conocida o 3 de estos 5 factores: antecedente familiar de enfermedad coronaria prematura (menor de 55 años), dislipidemia, diabetes, hipertensión o fumador actual",
+          "pts": 4
+        },
+        {
+          "id": "dia",
+          "k": "c",
+          "l": "Sudoración (diaforesis) asociada al dolor",
+          "pts": 3
+        },
+        {
+          "id": "rad",
+          "k": "c",
+          "l": "El dolor irradia a brazo u hombro",
+          "pts": 5
+        },
+        {
+          "id": "ins",
+          "k": "c",
+          "l": "El dolor aparece o empeora con la inspiración (carácter pleurítico)",
+          "pts": -4
+        },
+        {
+          "id": "pal",
+          "k": "c",
+          "l": "El dolor se reproduce al palpar",
+          "pts": -6
+        }
       ],
-      "out": { "u": "puntos", "dec": 0 },
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
       "rules": [
-        { "if": "score<16", "t": "Bajo riesgo por puntaje (menos de 16)", "c": "ok", "do": "En el protocolo EDACS-ADP, si además el ECG no muestra isquemia nueva y la troponina es negativa al ingreso y a las 2 h, el paciente se clasifica como de bajo riesgo de evento cardíaco mayor a 30 días y se puede considerar el alta temprana." },
-        { "if": "1", "t": "No es de bajo riesgo (16 o más)", "c": "warn", "do": "No cumple el criterio de alta temprana de este protocolo. Seguir el estudio según el protocolo del servicio." }
+        {
+          "if": "score<16",
+          "t": "Bajo riesgo por puntaje (menos de 16)",
+          "c": "ok",
+          "do": "EDACS-ADP: el paciente se clasifica como de bajo riesgo solo si además se cumplen todos estos criterios: ECG sin isquemia nueva, troponina por debajo del percentil 99 al ingreso y a las 2 h, y sin signos de alarma (signos vitales inestables o dolor continuo o en crescendo)."
+        },
+        {
+          "if": "1",
+          "t": "No es de bajo riesgo (16 o más)",
+          "c": "warn",
+          "do": "No cumple el criterio de bajo riesgo. Seguir el estudio del dolor torácico según el protocolo del servicio."
+        }
       ],
       "warn": [
-        "El puntaje por sí solo no alcanza para dar de alta: el protocolo exige además ECG sin isquemia y troponinas seriadas (0 y 2 h).",
-        "Revisa los criterios de inclusión del artículo original antes de aplicarlo a un paciente en particular."
+        "“Dolor” es el dolor que motivó la consulta.",
+        "Se aplica a adultos (18 años o más) con dolor torácico posiblemente de origen coronario, sin signos vitales inestables ni dolor continuo o en crescendo.",
+        "El puntaje solo no alcanza: el protocolo exige además ECG sin isquemia nueva y troponina negativa (percentil 99) a las 0 y 2 h.",
+        "Fuentes que difieren: el ensayo de EDACS y la guía AHA/ACC 2021 dicen irradiación a “brazo u hombro”; algunas calculadoras en línea añaden cuello y mandíbula. Aquí se sigue el texto del ensayo y de la guía."
       ],
       "refs": [
-        { "t": "Than M, et al. Development and validation of the Emergency Department Assessment of Chest pain Score and 2 h accelerated diagnostic protocol. Emerg Med Australas 2014;26(1):34-44.", "doi": "10.1111/1742-6723.12164", "pmid": "24428678", "kind": "original" }
+        {
+          "t": "Than M, et al. Development and validation of the Emergency Department Assessment of Chest pain Score and 2 h accelerated diagnostic protocol. Emerg Med Australas 2014;26(1):34-44.",
+          "doi": "10.1111/1742-6723.12164",
+          "pmid": "24428678",
+          "kind": "original"
+        },
+        {
+          "t": "Than M, et al. Effectiveness of EDACS versus ADAPT accelerated diagnostic pathways for chest pain: a pragmatic randomized controlled trial embedded within practice. Ann Emerg Med 2016;68(1):93-102 (Tabla 1 con los ítems y puntos).",
+          "kind": "original"
+        },
+        {
+          "t": "Gulati M, et al. 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain. J Am Coll Cardiol 2022;80(20):1925-1960 (Tabla 3: EDACS, bajo riesgo 0-15 puntos).",
+          "doi": "10.1016/j.jacc.2022.08.750",
+          "kind": "guia"
+        }
       ],
-      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia comprobada en PubMed (revista, año, volumen y páginas). Los puntos y el corte de 16 están escritos de memoria: falta contrastarlos con el texto del artículo y con una guía vigente (Fase 2)." },
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "Ítems, puntos y corte (menos de 16) contrastados con la Tabla 1 del ensayo de 2016 (mismo grupo) y con la Tabla 3 de la guía AHA/ACC 2021. El artículo original de 2014 se verificó solo por su resumen en PubMed (texto completo no leído). Las dos fuentes coinciden; solo difiere la irradiación (ver advertencias)."
+      },
       "lic": ""
     },
     {
       "id": "killip",
       "n": "Killip-Kimball",
       "full": "Clasificación de Killip y Kimball",
-      "al": ["infarto", "insuficiencia cardíaca", "choque cardiogénico"],
-      "g": ["card", "urg"],
+      "al": [
+        "infarto",
+        "insuficiencia cardíaca",
+        "choque cardiogénico"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
       "tanda": 1,
       "tipo": "C",
       "d": "Cuatro clases de gravedad de la insuficiencia cardíaca en el infarto agudo de miocardio, según el examen físico.",
-      "cre": { "by": "Killip", "y": 1967 },
+      "cre": {
+        "by": "Killip",
+        "y": 1967
+      },
       "fields": [
-        { "id": "cls", "k": "s", "l": "Hallazgos al examen físico", "o": [
-          { "l": "Sin signos de insuficiencia cardíaca", "v": "I" },
-          { "l": "Estertores en las bases pulmonares, galope S3 o ingurgitación yugular", "v": "II" },
-          { "l": "Edema agudo de pulmón franco", "v": "III" },
-          { "l": "Choque cardiogénico: hipotensión con signos de mala perfusión (oliguria, cianosis, piel fría y sudorosa)", "v": "IV" }
-        ] }
+        {
+          "id": "cls",
+          "k": "s",
+          "l": "Hallazgos al examen físico",
+          "o": [
+            {
+              "l": "Sin signos de insuficiencia cardíaca",
+              "v": "I"
+            },
+            {
+              "l": "Estertores en las bases pulmonares, galope S3 o ingurgitación yugular",
+              "v": "II"
+            },
+            {
+              "l": "Edema agudo de pulmón franco",
+              "v": "III"
+            },
+            {
+              "l": "Choque cardiogénico: hipotensión con signos de mala perfusión (oliguria, cianosis, piel fría y sudorosa)",
+              "v": "IV"
+            }
+          ]
+        }
       ],
       "rules": [
-        { "if": "cls=='I'", "t": "Clase I", "c": "ok", "do": "Sin insuficiencia cardíaca clínica." },
-        { "if": "cls=='II'", "t": "Clase II", "c": "warn", "do": "Insuficiencia cardíaca leve a moderada." },
-        { "if": "cls=='III'", "t": "Clase III", "c": "bad", "do": "Edema pulmonar franco." },
-        { "if": "cls=='IV'", "t": "Clase IV", "c": "bad", "do": "Choque cardiogénico." }
+        {
+          "if": "cls=='I'",
+          "t": "Clase I",
+          "c": "ok",
+          "do": "Sin insuficiencia cardíaca clínica."
+        },
+        {
+          "if": "cls=='II'",
+          "t": "Clase II",
+          "c": "warn",
+          "do": "Insuficiencia cardíaca leve a moderada."
+        },
+        {
+          "if": "cls=='III'",
+          "t": "Clase III",
+          "c": "bad",
+          "do": "Edema pulmonar franco."
+        },
+        {
+          "if": "cls=='IV'",
+          "t": "Clase IV",
+          "c": "bad",
+          "do": "Choque cardiogénico."
+        }
       ],
       "warn": [
         "Describe la gravedad al momento del examen; la fuente no define una conducta específica por clase.",
         "Es una clasificación de 1967: las cifras de mortalidad de entonces no representan el pronóstico actual."
       ],
       "refs": [
-        { "t": "Killip T 3rd, Kimball JT. Treatment of myocardial infarction in a coronary care unit. A two year experience with 250 patients. Am J Cardiol 1967;20(4):457-64.", "doi": "10.1016/0002-9149(67)90023-9", "pmid": "6059183", "kind": "original" }
+        {
+          "t": "Killip T 3rd, Kimball JT. Treatment of myocardial infarction in a coronary care unit. A two year experience with 250 patients. Am J Cardiol 1967;20(4):457-64.",
+          "doi": "10.1016/0002-9149(67)90023-9",
+          "pmid": "6059183",
+          "kind": "original"
+        }
       ],
-      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia comprobada en PubMed. La descripción de cada clase está escrita de memoria: falta contrastarla con el artículo o con una guía de infarto vigente (Fase 2)." },
+      "ver": {
+        "s": "por_verificar",
+        "on": "2026-12-10",
+        "n": "Referencia comprobada en PubMed. La descripción de cada clase está escrita de memoria: falta contrastarla con el artículo o con una guía de infarto vigente (Fase 2)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "timi_nste",
+      "n": "TIMI (angina inestable / IAMSEST)",
+      "full": "TIMI risk score for unstable angina / non-ST elevation myocardial infarction",
+      "al": [
+        "TIMI",
+        "angina inestable",
+        "infarto sin elevación del ST",
+        "IAMSEST",
+        "síndrome coronario agudo"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Siete variables, un punto cada una: riesgo a 14 días de muerte, infarto nuevo o recurrente o isquemia grave que requiera revascularización urgente.",
+      "cre": {
+        "by": "Antman",
+        "y": 2000
+      },
+      "fields": [
+        {
+          "id": "age",
+          "k": "c",
+          "l": "Edad de 65 años o más",
+          "pts": 1
+        },
+        {
+          "id": "rf",
+          "k": "c",
+          "l": "3 o más factores de riesgo coronario (antecedente familiar, hipertensión, hipercolesterolemia, diabetes, fumador actual)",
+          "pts": 1
+        },
+        {
+          "id": "st50",
+          "k": "c",
+          "l": "Estenosis coronaria previa de 50 % o más",
+          "pts": 1
+        },
+        {
+          "id": "stdev",
+          "k": "c",
+          "l": "Desviación del segmento ST en el ECG de ingreso",
+          "pts": 1
+        },
+        {
+          "id": "ang",
+          "k": "c",
+          "l": "2 o más episodios de angina en las últimas 24 horas",
+          "pts": 1
+        },
+        {
+          "id": "asa",
+          "k": "c",
+          "l": "Uso de aspirina en los últimos 7 días",
+          "pts": 1
+        },
+        {
+          "id": "mk",
+          "k": "c",
+          "l": "Marcadores cardíacos séricos elevados",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score<=1",
+          "t": "0 o 1 punto",
+          "c": "ok",
+          "do": "Eventos a 14 días en la cohorte de derivación: 4,7 %."
+        },
+        {
+          "if": "score==2",
+          "t": "2 puntos",
+          "c": "ok",
+          "do": "Eventos a 14 días: 8,3 %."
+        },
+        {
+          "if": "score==3",
+          "t": "3 puntos",
+          "c": "warn",
+          "do": "Eventos a 14 días: 13,2 %."
+        },
+        {
+          "if": "score==4",
+          "t": "4 puntos",
+          "c": "warn",
+          "do": "Eventos a 14 días: 19,9 %."
+        },
+        {
+          "if": "score==5",
+          "t": "5 puntos",
+          "c": "bad",
+          "do": "Eventos a 14 días: 26,2 %."
+        },
+        {
+          "if": "1",
+          "t": "6 o 7 puntos",
+          "c": "bad",
+          "do": "Eventos a 14 días: 40,9 %."
+        }
+      ],
+      "warn": [
+        "Los porcentajes son los de la cohorte de derivación (ensayo TIMI 11B, 1996-1998) y no representan el riesgo actual con troponina de alta sensibilidad y tratamiento moderno.",
+        "La puntuación no reemplaza el estudio con ECG y troponina seriada."
+      ],
+      "refs": [
+        {
+          "t": "Antman EM, et al. The TIMI risk score for unstable angina/non-ST elevation MI: a method for prognostication and therapeutic decision making. JAMA 2000;284(7):835-42.",
+          "doi": "10.1001/jama.284.7.835",
+          "pmid": "10938172",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "por_verificar",
+        "on": "2026-12-10",
+        "n": "Las 7 variables, el punto por variable y las tasas de evento (4,7; 8,3; 13,2; 19,9; 26,2; 40,9 %) se leyeron en el resumen en PubMed. Falta el texto completo para confirmar la lista exacta de factores de riesgo y contrastar con una guía vigente."
+      },
+      "lic": ""
+    },
+    {
+      "id": "addrs",
+      "n": "ADD-RS con dímero D",
+      "full": "Aortic Dissection Detection Risk Score (estrategia ADvISED)",
+      "al": [
+        "disección aórtica",
+        "síndrome aórtico agudo",
+        "dímero D",
+        "dolor torácico",
+        "dolor de espalda"
+      ],
+      "g": [
+        "urg",
+        "card"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Probabilidad previa de síndrome aórtico agudo en 3 categorías (0 a 3 puntos) y, con riesgo bajo o intermedio, uso del dímero D para descartarlo sin imagen.",
+      "cre": {
+        "by": "Rogers",
+        "y": 2011
+      },
+      "fields": [
+        {
+          "id": "c1",
+          "k": "c",
+          "l": "Síndrome de Marfan u otra enfermedad del tejido conectivo"
+        },
+        {
+          "id": "c2",
+          "k": "c",
+          "l": "Antecedente familiar de enfermedad aórtica"
+        },
+        {
+          "id": "c3",
+          "k": "c",
+          "l": "Enfermedad conocida de la válvula aórtica"
+        },
+        {
+          "id": "c4",
+          "k": "c",
+          "l": "Manipulación aórtica reciente (cirugía o procedimiento)"
+        },
+        {
+          "id": "c5",
+          "k": "c",
+          "l": "Aneurisma de aorta torácica conocido"
+        },
+        {
+          "id": "p1",
+          "k": "c",
+          "l": "Dolor torácico, dorsal o abdominal de inicio abrupto"
+        },
+        {
+          "id": "p2",
+          "k": "c",
+          "l": "Dolor de intensidad severa"
+        },
+        {
+          "id": "p3",
+          "k": "c",
+          "l": "Dolor descrito como desgarrante o en puñalada (“ripping/tearing”)"
+        },
+        {
+          "id": "e1",
+          "k": "c",
+          "l": "Déficit de pulso"
+        },
+        {
+          "id": "e2",
+          "k": "c",
+          "l": "Diferencia de presión sistólica entre brazos (20 mmHg o más)"
+        },
+        {
+          "id": "e3",
+          "k": "c",
+          "l": "Déficit neurológico focal (con dolor)"
+        },
+        {
+          "id": "e4",
+          "k": "c",
+          "l": "Soplo nuevo de insuficiencia aórtica (con dolor)"
+        },
+        {
+          "id": "e5",
+          "k": "c",
+          "l": "Hipotensión o choque"
+        },
+        {
+          "id": "dd",
+          "k": "n",
+          "l": "Dímero D (en unidades FEU; opcional)",
+          "u": "ng/mL",
+          "min": 0,
+          "max": 100000,
+          "opt": true
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "cond",
+            "min(1,c1+c2+c3+c4+c5)"
+          ],
+          [
+            "pain",
+            "min(1,p1+p2+p3)"
+          ],
+          [
+            "exam",
+            "min(1,e1+e2+e3+e4+e5)"
+          ]
+        ],
+        "score": "cond+pain+exam"
+      },
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=2",
+          "t": "Riesgo alto (2 o 3 puntos)",
+          "c": "bad",
+          "do": "Probabilidad alta de síndrome aórtico agudo: pasar directamente a imagen aórtica (angio-TC). El dímero D no se usa para descartar."
+        },
+        {
+          "if": "score<=1 && has(dd) && dd<500",
+          "t": "ADD-RS de 0 o 1 con dímero D menor de 500 ng/mL",
+          "c": "ok",
+          "do": "Según la guía de la ACEP, la disección aórtica puede descartarse sin imagen adicional. En el estudio ADvISED, la tasa de fallo fue de 0,3 % (IC 95 %: 0,1 a 1)."
+        },
+        {
+          "if": "score<=1 && has(dd)",
+          "t": "ADD-RS de 0 o 1 con dímero D de 500 ng/mL o más",
+          "c": "warn",
+          "do": "No se descarta: continuar con imagen aórtica."
+        },
+        {
+          "if": "score==0",
+          "t": "Riesgo bajo (0 puntos) sin dímero D",
+          "c": "info",
+          "do": "Pide un dímero D para poder descartar sin imagen. En el registro IRAD, el 4,3 % de las disecciones tenían 0 puntos."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo intermedio (1 punto) sin dímero D",
+          "c": "warn",
+          "do": "Pide un dímero D (se descarta con ADD-RS de 1 o menos y menos de 500 ng/mL) o pasa a imagen si la sospecha es alta."
+        }
+      ],
+      "warn": [
+        "Cada categoría suma como máximo 1 punto, aunque estén presentes varios hallazgos de esa categoría.",
+        "El umbral de 500 ng/mL está en unidades equivalentes de fibrinógeno (FEU); confirma en qué unidades reporta tu laboratorio.",
+        "Un dímero D menor de 500 ng/mL no descarta por sí solo; solo cuenta con ADD-RS de 0 o 1."
+      ],
+      "refs": [
+        {
+          "t": "Rogers AM, et al. Sensitivity of the aortic dissection detection risk score, a novel guideline-based tool for identification of acute aortic dissection at initial presentation: results from the International Registry of Acute Aortic Dissection. Circulation 2011;123(20):2213-8.",
+          "doi": "10.1161/CIRCULATIONAHA.110.988568",
+          "pmid": "21555704",
+          "kind": "original"
+        },
+        {
+          "t": "Nazerian P, et al. Diagnostic accuracy of the aortic dissection detection risk score plus D-dimer for acute aortic syndromes: the ADvISED prospective multicenter study. Circulation 2018;137(3):250-258.",
+          "doi": "10.1161/CIRCULATIONAHA.117.029457",
+          "pmid": "29030346",
+          "kind": "original"
+        },
+        {
+          "t": "ACEP. Suspected acute nontraumatic thoracic aortic dissection: evaluation and management guidance (resumen en AAFP).",
+          "url": "https://www.aafp.org/afp/2026/1100/practice-guidelines-thoracic-aortic-dissection",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "Estructura de 3 categorías y puntuación de 0 a 3 (Rogers 2011, resumen), regla ADD-RS de 1 o menos con dímero D menor de 500 ng/mL y tasa de fallo de 0,3 % (ADvISED, resumen), y la recomendación de la ACEP (resumen de la AAFP). La lista de los 12 marcadores se contrastó entre varias fuentes secundarias coincidentes (MDCalc, EB Medicine, Radiopaedia). Los textos completos de Rogers y ADvISED no se leyeron."
+      },
+      "lic": ""
+    },
+    {
+      "id": "esc01",
+      "n": "Algoritmo ESC 0 h/1 h de troponina de alta sensibilidad",
+      "full": "ESC 0 h/1 h hs-cTn rule-out / rule-in",
+      "al": [
+        "troponina",
+        "hs-cTn",
+        "infarto sin elevación del ST",
+        "descartar infarto"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Descarta o confirma el infarto sin elevación del ST con dos troponinas de alta sensibilidad (al ingreso y a la hora), con cortes distintos para cada fabricante y ensayo.",
+      "cre": {
+        "by": "ESC",
+        "y": 2023
+      },
+      "ro": {
+        "url": "https://doi.org/10.1093/eurheartj/ehad191",
+        "label": "Abrir la guía ESC 2023",
+        "why": "No se calcula aquí a propósito. Los cortes dependen del ensayo (por ejemplo, Elecsys hs-cTnT, Architect hs-cTnI y otros) y de cómo reporte tu laboratorio, y la ESC reserva los derechos sobre el uso del contenido de sus guías en herramientas de software. Consulta la Tabla de cortes específicos por ensayo en la guía y en el protocolo de tu hospital."
+      },
+      "warn": [
+        "En términos generales: se descarta con una troponina de ingreso muy baja (si el dolor empezó hace más de 3 horas) o con una troponina baja sin aumento relevante a la hora; se confirma con una troponina de ingreso alta o con un aumento claro a la hora; el resto queda en zona de observación."
+      ],
+      "refs": [
+        {
+          "t": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44(38):3720-3826.",
+          "doi": "10.1093/eurheartj/ehad191",
+          "kind": "guia",
+          "url": "https://doi.org/10.1093/eurheartj/ehad191"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "La descripción general se contrastó con el suplemento de la guía ESC 2023 y con el brochure del fabricante. No se reproducen los cortes por ensayo."
+      },
+      "lic": "Contenido de guía ESC: no se reproducen tablas ni cortes; solo referencia y enlace."
+    },
+    {
+      "id": "pesi",
+      "n": "PESI",
+      "full": "Pulmonary Embolism Severity Index",
+      "al": [
+        "embolia pulmonar",
+        "TEP",
+        "mortalidad a 30 días",
+        "tratamiento ambulatorio"
+      ],
+      "g": [
+        "neum",
+        "urg",
+        "card"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Once variables ponderadas que estiman la mortalidad a 30 días en embolia pulmonar aguda y la clasifican en 5 clases.",
+      "cre": {
+        "by": "Aujesky",
+        "y": 2005
+      },
+      "fields": [
+        {
+          "id": "age",
+          "k": "n",
+          "l": "Edad",
+          "u": "años",
+          "min": 18,
+          "max": 120
+        },
+        {
+          "id": "male",
+          "k": "c",
+          "l": "Sexo masculino"
+        },
+        {
+          "id": "ca",
+          "k": "c",
+          "l": "Cáncer"
+        },
+        {
+          "id": "hf",
+          "k": "c",
+          "l": "Insuficiencia cardíaca"
+        },
+        {
+          "id": "cld",
+          "k": "c",
+          "l": "Enfermedad pulmonar crónica"
+        },
+        {
+          "id": "hr",
+          "k": "c",
+          "l": "Frecuencia cardíaca de 110 lpm o más"
+        },
+        {
+          "id": "sbp",
+          "k": "c",
+          "l": "Presión sistólica menor de 100 mmHg"
+        },
+        {
+          "id": "rr",
+          "k": "c",
+          "l": "Frecuencia respiratoria de 30 por minuto o más"
+        },
+        {
+          "id": "tp",
+          "k": "c",
+          "l": "Temperatura menor de 36 °C"
+        },
+        {
+          "id": "ams",
+          "k": "c",
+          "l": "Alteración del estado mental"
+        },
+        {
+          "id": "sat",
+          "k": "c",
+          "l": "Saturación de oxígeno menor de 90 % (con o sin oxígeno)"
+        }
+      ],
+      "calc": {
+        "vars": [],
+        "score": "age+10*male+30*ca+10*hf+10*cld+20*hr+30*sbp+20*rr+20*tp+60*ams+20*sat"
+      },
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score<=65",
+          "t": "Clase I: riesgo muy bajo (65 puntos o menos)",
+          "c": "ok",
+          "do": "Mortalidad a 30 días de 0 a 1,6 %. Según la guía ESC 2019, las clases I y II son de bajo riesgo: se puede considerar el tratamiento ambulatorio si el paciente está estable, sin disfunción del ventrículo derecho ni troponina elevada, y sin otra razón para hospitalizar."
+        },
+        {
+          "if": "score<=85",
+          "t": "Clase II: riesgo bajo (66 a 85)",
+          "c": "ok",
+          "do": "Mortalidad a 30 días de 1,7 a 3,5 %. Clase de bajo riesgo según la guía ESC 2019 (ver la nota de la clase I)."
+        },
+        {
+          "if": "score<=105",
+          "t": "Clase III: riesgo intermedio (86 a 105)",
+          "c": "warn",
+          "do": "Mortalidad a 30 días de 3,2 a 7,1 %. No es de bajo riesgo."
+        },
+        {
+          "if": "score<=125",
+          "t": "Clase IV: riesgo alto (106 a 125)",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 4,0 a 11,4 %."
+        },
+        {
+          "if": "1",
+          "t": "Clase V: riesgo muy alto (más de 125)",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 10,0 a 24,5 %."
+        }
+      ],
+      "warn": [
+        "Los rangos de mortalidad son los de las muestras de derivación y validación del estudio original.",
+        "El PESI se aplica con embolia pulmonar ya confirmada. La clase por sí sola no decide el tratamiento ambulatorio: hacen falta imagen del ventrículo derecho y troponina.",
+        "Algunas fuentes escriben la frecuencia respiratoria como “más de 30” y otras como “30 o más”; aquí se usa 30 o más, como la guía ESC 2019."
+      ],
+      "refs": [
+        {
+          "t": "Aujesky D, et al. Derivation and validation of a prognostic model for pulmonary embolism. Am J Respir Crit Care Med 2005;172(8):1041-6.",
+          "doi": "10.1164/rccm.200506-862OC",
+          "pmid": "16020800",
+          "kind": "original"
+        },
+        {
+          "t": "Konstantinides SV, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41(4):543-603 (Tabla 7).",
+          "doi": "10.1093/eurheartj/ehz405",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "Las 11 variables, los puntos y los límites de clase (65, 85, 105, 125) coinciden en ocho fuentes en PubMed Central que reproducen la Tabla 7 de la guía ESC 2019 y el estudio original; los rangos de mortalidad por clase se leyeron en el resumen de Aujesky 2005 (PubMed). El texto completo de la guía y del artículo no se leyó."
+      },
+      "lic": ""
+    },
+    {
+      "id": "spesi",
+      "n": "sPESI",
+      "full": "Pulmonary Embolism Severity Index simplificado",
+      "al": [
+        "embolia pulmonar",
+        "TEP",
+        "PESI simplificado",
+        "bajo riesgo"
+      ],
+      "g": [
+        "neum",
+        "urg",
+        "card"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Seis variables, un punto cada una: separa la embolia pulmonar de bajo riesgo (0 puntos) de la de no bajo riesgo (1 o más).",
+      "cre": {
+        "by": "Jiménez",
+        "y": 2010
+      },
+      "fields": [
+        {
+          "id": "age",
+          "k": "c",
+          "l": "Edad mayor de 80 años",
+          "pts": 1
+        },
+        {
+          "id": "ca",
+          "k": "c",
+          "l": "Cáncer",
+          "pts": 1
+        },
+        {
+          "id": "cc",
+          "k": "c",
+          "l": "Insuficiencia cardíaca crónica o enfermedad pulmonar crónica",
+          "pts": 1
+        },
+        {
+          "id": "hr",
+          "k": "c",
+          "l": "Frecuencia cardíaca de 110 lpm o más",
+          "pts": 1
+        },
+        {
+          "id": "sbp",
+          "k": "c",
+          "l": "Presión sistólica menor de 100 mmHg",
+          "pts": 1
+        },
+        {
+          "id": "sat",
+          "k": "c",
+          "l": "Saturación de oxígeno menor de 90 %",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score==0",
+          "t": "Bajo riesgo (0 puntos)",
+          "c": "ok",
+          "do": "Mortalidad a 30 días de 1,0 % (IC 95 %: 0,0 a 2,1) en la cohorte de derivación y de 1,1 % en la de validación. La guía ESC 2019 lo usa, igual que el PESI de clase I o II, para identificar bajo riesgo."
+        },
+        {
+          "if": "1",
+          "t": "No es de bajo riesgo (1 punto o más)",
+          "c": "warn",
+          "do": "Mortalidad a 30 días de 10,9 % en la cohorte de derivación y de 8,9 % en la de validación."
+        }
+      ],
+      "warn": [
+        "Se aplica con embolia pulmonar confirmada. Cualquier cáncer ya excluye la categoría de bajo riesgo.",
+        "El bajo riesgo por sPESI no basta para tratar en casa: se evalúa también el ventrículo derecho, la troponina y las razones sociales o clínicas para hospitalizar."
+      ],
+      "refs": [
+        {
+          "t": "Jiménez D, et al. Simplification of the Pulmonary Embolism Severity Index for prognostication in patients with acute symptomatic pulmonary embolism. Arch Intern Med 2010;170(15):1383-9.",
+          "doi": "10.1001/archinternmed.2010.199",
+          "pmid": "20696966",
+          "kind": "original"
+        },
+        {
+          "t": "Konstantinides SV, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41(4):543-603 (Tabla 7).",
+          "doi": "10.1093/eurheartj/ehz405",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "Variables y puntos coinciden en cuatro fuentes que reproducen la Tabla 7 de la guía ESC 2019 y en el resumen de Jiménez 2010 (PubMed), de donde salen también las mortalidades de 1,0 % y 10,9 % (derivación) y 1,1 % y 8,9 % (validación). El texto completo no se leyó."
+      },
+      "lic": ""
+    },
+    {
+      "id": "geneva",
+      "n": "Ginebra revisada",
+      "full": "Revised Geneva score",
+      "al": [
+        "embolia pulmonar",
+        "TEP",
+        "probabilidad clínica",
+        "Geneva"
+      ],
+      "g": [
+        "neum",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Probabilidad clínica de embolia pulmonar (baja, intermedia o alta) sin depender del juicio subjetivo del médico, alternativa a Wells.",
+      "cre": {
+        "by": "Le Gal",
+        "y": 2006
+      },
+      "fields": [
+        {
+          "id": "age",
+          "k": "c",
+          "l": "Edad mayor de 65 años",
+          "pts": 1
+        },
+        {
+          "id": "prev",
+          "k": "c",
+          "l": "Trombosis venosa profunda o embolia pulmonar previas",
+          "pts": 3
+        },
+        {
+          "id": "surg",
+          "k": "c",
+          "l": "Cirugía con anestesia general o fractura de miembro inferior en el último mes",
+          "pts": 2
+        },
+        {
+          "id": "ca",
+          "k": "c",
+          "l": "Cáncer activo (sólido o hematológico, activo o considerado curado hace menos de 1 año)",
+          "pts": 2
+        },
+        {
+          "id": "limb",
+          "k": "c",
+          "l": "Dolor unilateral en un miembro inferior",
+          "pts": 3
+        },
+        {
+          "id": "hem",
+          "k": "c",
+          "l": "Hemoptisis",
+          "pts": 2
+        },
+        {
+          "id": "hr",
+          "k": "s",
+          "l": "Frecuencia cardíaca",
+          "o": [
+            {
+              "l": "Menos de 75 lpm",
+              "v": "a",
+              "pts": 0
+            },
+            {
+              "l": "75 a 94 lpm",
+              "v": "b",
+              "pts": 3
+            },
+            {
+              "l": "95 lpm o más",
+              "v": "c",
+              "pts": 5
+            }
+          ]
+        },
+        {
+          "id": "pal",
+          "k": "c",
+          "l": "Dolor a la palpación profunda de la vena del miembro inferior y edema unilateral",
+          "pts": 4
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score<=3",
+          "t": "Probabilidad clínica baja (0 a 3 puntos)",
+          "c": "ok",
+          "do": "Prevalencia esperada de embolia pulmonar de alrededor de 10 %. La guía ESC 2019 propone dímero D en probabilidad baja o intermedia (en mayores de 50 años, con umbral ajustado por edad: edad × 10 µg/L)."
+        },
+        {
+          "if": "score<=10",
+          "t": "Probabilidad clínica intermedia (4 a 10 puntos)",
+          "c": "warn",
+          "do": "Prevalencia esperada de alrededor de 30 %. Se puede pedir dímero D (ver la nota de probabilidad baja)."
+        },
+        {
+          "if": "1",
+          "t": "Probabilidad clínica alta (11 puntos o más)",
+          "c": "bad",
+          "do": "Prevalencia esperada de alrededor de 65 %. La guía ESC 2019 reserva el dímero D para probabilidad baja o intermedia: continuar con imagen."
+        }
+      ],
+      "warn": [
+        "Las prevalencias esperadas (10, 30 y 65 %) son las que cita el resumen de la guía ESC 2019 de la ACC.",
+        "Es la versión original del puntaje de 2006; existe una versión simplificada con 1 punto por ítem que no se incluye aquí."
+      ],
+      "refs": [
+        {
+          "t": "Le Gal G, et al. Prediction of pulmonary embolism in the emergency department: the revised Geneva score. Ann Intern Med 2006;144(3):165-71.",
+          "doi": "10.7326/0003-4819-144-3-200602070-00004",
+          "pmid": "16461960",
+          "kind": "original"
+        },
+        {
+          "t": "Konstantinides SV, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41(4):543-603.",
+          "doi": "10.1093/eurheartj/ehz405",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "Ítems, puntos y cortes (0-3, 4-10, 11 o más) coinciden en la tabla de la guía ESC 2019 (versión original) y en cinco artículos de PubMed Central que citan a Le Gal 2006; la cita completa se comprobó en PubMed. El texto completo de Le Gal 2006 no se leyó."
+      },
+      "lic": ""
+    },
+    {
+      "id": "years",
+      "n": "YEARS",
+      "full": "Algoritmo YEARS (dímero D con umbral variable)",
+      "al": [
+        "embolia pulmonar",
+        "TEP",
+        "dímero D",
+        "angio-TC"
+      ],
+      "g": [
+        "neum",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Tres ítems clínicos deciden el umbral de dímero D (1000 o 500 ng/mL) para descartar embolia pulmonar sin angio-TC.",
+      "cre": {
+        "by": "van der Hulle",
+        "y": 2017
+      },
+      "fields": [
+        {
+          "id": "dvt",
+          "k": "c",
+          "l": "Signos clínicos de trombosis venosa profunda",
+          "pts": 1
+        },
+        {
+          "id": "hem",
+          "k": "c",
+          "l": "Hemoptisis",
+          "pts": 1
+        },
+        {
+          "id": "pe",
+          "k": "c",
+          "l": "La embolia pulmonar es el diagnóstico más probable",
+          "pts": 1
+        },
+        {
+          "id": "dd",
+          "k": "n",
+          "l": "Dímero D",
+          "u": "ng/mL",
+          "min": 0,
+          "max": 100000
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "score==0 && dd<1000",
+          "t": "Embolia pulmonar descartada",
+          "c": "ok",
+          "do": "Sin ítems YEARS y dímero D menor de 1000 ng/mL: el algoritmo la considera excluida, sin angio-TC."
+        },
+        {
+          "if": "score>=1 && dd<500",
+          "t": "Embolia pulmonar descartada",
+          "c": "ok",
+          "do": "Con uno o más ítems YEARS y dímero D menor de 500 ng/mL: el algoritmo la considera excluida, sin angio-TC."
+        },
+        {
+          "if": "1",
+          "t": "No se descarta",
+          "c": "bad",
+          "do": "Continuar con imagen (angio-TC pulmonar)."
+        }
+      ],
+      "warn": [
+        "Revisa en qué unidades reporta tu laboratorio el dímero D (ng/mL) antes de comparar con 500 y 1000.",
+        "Es una regla para sospecha de embolia pulmonar; no reemplaza el criterio clínico ni cubre a todos los grupos (por ejemplo, el embarazo tiene una versión adaptada)."
+      ],
+      "refs": [
+        {
+          "t": "van der Hulle T, et al. Simplified diagnostic management of suspected pulmonary embolism (the YEARS study): a prospective, multicentre, cohort study. Lancet 2017;390(10091):289-297.",
+          "pmid": "28549662",
+          "kind": "original"
+        },
+        {
+          "t": "Konstantinides SV, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41(4):543-603.",
+          "doi": "10.1093/eurheartj/ehz405",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-10",
+        "n": "Los tres ítems y los umbrales de 1000 y 500 ng/mL se leyeron en el resumen de PubMed (PMID confirmado) y coinciden en seis artículos de PubMed Central y en la descripción de la guía ESC 2019. El texto completo del artículo no se leyó."
+      },
+      "lic": ""
+    },
+    {
+      "id": "hestia",
+      "n": "Criterios de Hestia",
+      "full": "Hestia criteria",
+      "al": [
+        "embolia pulmonar",
+        "TEP",
+        "tratamiento ambulatorio",
+        "alta temprana"
+      ],
+      "g": [
+        "neum",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Once preguntas: con cualquier “sí”, la embolia pulmonar no es candidata a tratamiento ambulatorio.",
+      "cre": {
+        "by": "Zondag",
+        "y": 2011
+      },
+      "fields": [
+        {
+          "id": "h1",
+          "k": "c",
+          "l": "¿Hemodinámicamente inestable?",
+          "pts": 1
+        },
+        {
+          "id": "h2",
+          "k": "c",
+          "l": "¿Se necesita trombólisis o embolectomía?",
+          "pts": 1
+        },
+        {
+          "id": "h3",
+          "k": "c",
+          "l": "¿Sangrado activo o riesgo alto de sangrado?",
+          "pts": 1
+        },
+        {
+          "id": "h4",
+          "k": "c",
+          "l": "¿Más de 24 horas de oxígeno para mantener la saturación por encima de 90 %?",
+          "pts": 1
+        },
+        {
+          "id": "h5",
+          "k": "c",
+          "l": "¿Embolia pulmonar diagnosticada durante el tratamiento anticoagulante?",
+          "pts": 1
+        },
+        {
+          "id": "h6",
+          "k": "c",
+          "l": "¿Dolor intenso que requiere analgesia intravenosa por más de 24 horas?",
+          "pts": 1
+        },
+        {
+          "id": "h7",
+          "k": "c",
+          "l": "¿Razón médica o social para hospitalizar por más de 24 horas (infección, cáncer, falta de apoyo)?",
+          "pts": 1
+        },
+        {
+          "id": "h8",
+          "k": "c",
+          "l": "¿Depuración de creatinina menor de 30 mL/min?",
+          "pts": 1
+        },
+        {
+          "id": "h9",
+          "k": "c",
+          "l": "¿Insuficiencia hepática grave?",
+          "pts": 1
+        },
+        {
+          "id": "h10",
+          "k": "c",
+          "l": "¿Embarazada?",
+          "pts": 1
+        },
+        {
+          "id": "h11",
+          "k": "c",
+          "l": "¿Antecedente de trombocitopenia inducida por heparina?",
+          "pts": 1
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "score>=1",
+          "t": "Hestia positivo: no apto para tratamiento ambulatorio",
+          "c": "bad",
+          "do": "Al menos un criterio presente: hospitalizar o seguir el protocolo del servicio."
+        },
+        {
+          "if": "1",
+          "t": "Hestia negativo: se puede considerar el tratamiento ambulatorio",
+          "c": "ok",
+          "do": "Ningún criterio presente. Aún hay que revisar la imagen del ventrículo derecho y la troponina según la guía vigente, y asegurar seguimiento."
+        }
+      ],
+      "warn": [
+        "Se aplica con embolia pulmonar confirmada.",
+        "Algunos criterios dejan margen al juicio clínico: “riesgo alto de sangrado” y “razón médica o social”.",
+        "“Hemodinámicamente inestable” se define de forma práctica en algunas fuentes como presión sistólica menor de 100 mmHg o frecuencia cardíaca mayor de 100 lpm; confirma la definición con el estudio original."
+      ],
+      "refs": [
+        {
+          "t": "Zondag W, et al. Outpatient treatment in patients with acute pulmonary embolism: the Hestia Study. J Thromb Haemost 2011;9(8):1500-7.",
+          "pmid": "21645235",
+          "kind": "original"
+        },
+        {
+          "t": "Roy PM, et al. Triaging acute pulmonary embolism for home treatment by Hestia or simplified PESI criteria: the HOME-PE randomized trial. Eur Heart J 2021;42(33):3146-3157 (Tabla 2).",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "por_verificar",
+        "on": "2026-12-10",
+        "n": "La lista de 11 preguntas se contrastó en la Tabla 2 del ensayo HOME-PE, en el apéndice de la revisión Cochrane y en tres revisiones de PubMed Central, y coincide. El PMID de Zondag 2011 está confirmado en PubMed, pero su texto no se leyó: se deja “por verificar” hasta contrastar la lista y la definición de inestabilidad hemodinámica con el artículo original."
+      },
       "lic": ""
     },
     {
       "id": "cpss",
       "n": "Cincinnati (CPSS)",
       "full": "Cincinnati Prehospital Stroke Scale",
-      "al": ["ACV", "ictus", "accidente cerebrovascular", "prehospitalaria"],
-      "g": ["neu", "urg"],
+      "al": [
+        "ACV",
+        "ictus",
+        "accidente cerebrovascular",
+        "prehospitalaria"
+      ],
+      "g": [
+        "neu",
+        "urg"
+      ],
       "tanda": 2,
       "tipo": "A",
       "d": "Regla de 3 signos (cara, brazos y habla): si cualquiera es anormal, hay sospecha de ACV.",
-      "cre": { "by": "Kothari", "y": 1999 },
+      "cre": {
+        "by": "Kothari",
+        "y": 1999
+      },
       "fields": [
-        { "id": "cara", "k": "c", "l": "Asimetría facial: al mostrar los dientes o sonreír, un lado de la cara no se mueve igual", "pts": 1 },
-        { "id": "brazo", "k": "c", "l": "Caída del brazo: con los ojos cerrados y los brazos estirados 10 segundos, un brazo cae o no se mueve", "pts": 1 },
-        { "id": "habla", "k": "c", "l": "Habla anormal: palabras mal pronunciadas, incorrectas o no habla", "pts": 1 }
+        {
+          "id": "cara",
+          "k": "c",
+          "l": "Asimetría facial: al mostrar los dientes o sonreír, un lado de la cara no se mueve igual",
+          "pts": 1
+        },
+        {
+          "id": "brazo",
+          "k": "c",
+          "l": "Caída del brazo: con los ojos cerrados y los brazos estirados 10 segundos, un brazo cae o no se mueve",
+          "pts": 1
+        },
+        {
+          "id": "habla",
+          "k": "c",
+          "l": "Habla anormal: palabras mal pronunciadas, incorrectas o no habla",
+          "pts": 1
+        }
       ],
       "rules": [
-        { "if": "score>=1", "t": "Positiva: sospecha de ACV", "c": "bad", "do": "Anota la hora en que el paciente fue visto normal por última vez y activa el protocolo de ACV del servicio." },
-        { "if": "1", "t": "Negativa: no descarta un ACV", "c": "info", "do": "Una escala normal no excluye un ACV, sobre todo de circulación posterior. Si hay otros síntomas neurológicos, sigue el estudio." }
+        {
+          "if": "score>=1",
+          "t": "Positiva: sospecha de ACV",
+          "c": "bad",
+          "do": "Anota la hora en que el paciente fue visto normal por última vez y activa el protocolo de ACV del servicio."
+        },
+        {
+          "if": "1",
+          "t": "Negativa: no descarta un ACV",
+          "c": "info",
+          "do": "Una escala normal no excluye un ACV, sobre todo de circulación posterior. Si hay otros síntomas neurológicos, sigue el estudio."
+        }
       ],
       "warn": [
         "En el estudio de validación, una sola anormalidad tuvo sensibilidad de 66 % y especificidad de 87 % para ACV; fue mejor para circulación anterior (sensibilidad de 88 %).",
         "Es un tamizaje, no un diagnóstico."
       ],
       "refs": [
-        { "t": "Kothari RU, Pancioli A, Liu T, Brott T, Broderick J. Cincinnati Prehospital Stroke Scale: reproducibility and validity. Ann Emerg Med 1999;33(4):373-8.", "doi": "10.1016/s0196-0644(99)70299-4", "pmid": "10092713", "kind": "original" }
+        {
+          "t": "Kothari RU, Pancioli A, Liu T, Brott T, Broderick J. Cincinnati Prehospital Stroke Scale: reproducibility and validity. Ann Emerg Med 1999;33(4):373-8.",
+          "doi": "10.1016/s0196-0644(99)70299-4",
+          "pmid": "10092713",
+          "kind": "original"
+        }
       ],
-      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia y cifras de sensibilidad y especificidad tomadas del resumen en PubMed. La redacción de cada signo y la conducta están escritas de memoria: falta contrastarlas con la guía AHA/ASA 2026 de ACV (Fase 2)." },
+      "ver": {
+        "s": "por_verificar",
+        "on": "2026-12-10",
+        "n": "Referencia y cifras de sensibilidad y especificidad tomadas del resumen en PubMed. La redacción de cada signo y la conducta están escritas de memoria: falta contrastarlas con la guía AHA/ASA 2026 de ACV (Fase 2)."
+      },
       "lic": ""
     },
     {
       "id": "qtc",
       "n": "QTc",
       "full": "Intervalo QT corregido por la frecuencia cardíaca",
-      "al": ["QT largo", "torsades", "electrocardiograma", "Bazett", "Fridericia", "Framingham", "Hodges"],
-      "g": ["card", "urg"],
+      "al": [
+        "QT largo",
+        "torsades",
+        "electrocardiograma",
+        "Bazett",
+        "Fridericia",
+        "Framingham",
+        "Hodges"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
       "tanda": 10,
       "tipo": "F",
       "d": "Corrige el QT medido en el ECG por la frecuencia cardíaca con la fórmula que elijas.",
-      "cre": { "by": "Bazett", "y": 1920 },
+      "cre": {
+        "by": "Bazett",
+        "y": 1920
+      },
       "tag": "m",
       "fields": [
-        { "id": "qt", "k": "n", "l": "QT medido", "u": "ms", "min": 200, "max": 800 },
-        { "id": "hr", "k": "n", "l": "Frecuencia cardíaca", "u": "lpm", "min": 30, "max": 220 },
-        { "id": "m", "k": "s", "l": "Fórmula de corrección", "def": "fri", "o": [
-          { "l": "Fridericia", "v": "fri" },
-          { "l": "Bazett", "v": "baz" },
-          { "l": "Framingham", "v": "fra" },
-          { "l": "Hodges", "v": "hod" }
-        ] },
-        { "id": "sex", "k": "s", "l": "Sexo", "pf": "sex", "o": [
-          { "l": "Hombre", "v": "M" },
-          { "l": "Mujer", "v": "F" }
-        ] }
+        {
+          "id": "qt",
+          "k": "n",
+          "l": "QT medido",
+          "u": "ms",
+          "min": 200,
+          "max": 800
+        },
+        {
+          "id": "hr",
+          "k": "n",
+          "l": "Frecuencia cardíaca",
+          "u": "lpm",
+          "min": 30,
+          "max": 220
+        },
+        {
+          "id": "m",
+          "k": "s",
+          "l": "Fórmula de corrección",
+          "def": "fri",
+          "o": [
+            {
+              "l": "Fridericia",
+              "v": "fri"
+            },
+            {
+              "l": "Bazett",
+              "v": "baz"
+            },
+            {
+              "l": "Framingham",
+              "v": "fra"
+            },
+            {
+              "l": "Hodges",
+              "v": "hod"
+            }
+          ]
+        },
+        {
+          "id": "sex",
+          "k": "s",
+          "l": "Sexo",
+          "pf": "sex",
+          "o": [
+            {
+              "l": "Hombre",
+              "v": "M"
+            },
+            {
+              "l": "Mujer",
+              "v": "F"
+            }
+          ]
+        }
       ],
-      "calc": { "vars": [
-        ["rr", "60/hr"],
-        ["qtc", "if(m=='baz', qt/sqrt(rr), if(m=='fri', qt/cbrt(rr), if(m=='fra', qt+154*(1-rr), qt+1.75*(hr-60))))"]
-      ], "score": "qtc" },
-      "out": { "u": "ms", "dec": 0 },
+      "calc": {
+        "vars": [
+          [
+            "rr",
+            "60/hr"
+          ],
+          [
+            "qtc",
+            "if(m=='baz', qt/sqrt(rr), if(m=='fri', qt/cbrt(rr), if(m=='fra', qt+154*(1-rr), qt+1.75*(hr-60))))"
+          ]
+        ],
+        "score": "qtc"
+      },
+      "out": {
+        "u": "ms",
+        "dec": 0
+      },
       "rules": [
-        { "if": "qtc>=500", "t": "Prolongación marcada (500 ms o más)", "c": "bad", "do": "Riesgo alto de arritmia ventricular (torsades de pointes). Revisa fármacos que alargan el QT y los electrolitos (potasio, magnesio, calcio)." },
-        { "if": "sex=='M' && qtc>=450", "t": "Prolongado para un hombre (450 ms o más)", "c": "warn", "do": "Revisa fármacos que alargan el QT y los electrolitos." },
-        { "if": "sex=='F' && qtc>=460", "t": "Prolongado para una mujer (460 ms o más)", "c": "warn", "do": "Revisa fármacos que alargan el QT y los electrolitos." },
-        { "if": "1", "t": "Dentro del rango esperado", "c": "ok", "do": "" }
+        {
+          "if": "qtc>=500",
+          "t": "Prolongación marcada (500 ms o más)",
+          "c": "bad",
+          "do": "Riesgo alto de arritmia ventricular (torsades de pointes). Revisa fármacos que alargan el QT y los electrolitos (potasio, magnesio, calcio)."
+        },
+        {
+          "if": "sex=='M' && qtc>=450",
+          "t": "Prolongado para un hombre (450 ms o más)",
+          "c": "warn",
+          "do": "Revisa fármacos que alargan el QT y los electrolitos."
+        },
+        {
+          "if": "sex=='F' && qtc>=460",
+          "t": "Prolongado para una mujer (460 ms o más)",
+          "c": "warn",
+          "do": "Revisa fármacos que alargan el QT y los electrolitos."
+        },
+        {
+          "if": "1",
+          "t": "Dentro del rango esperado",
+          "c": "ok",
+          "do": ""
+        }
       ],
       "warn": [
         "Bazett sobrecorrige con frecuencias altas (más de 90 lpm) y subcorrige con frecuencias bajas; Fridericia suele ser preferible en esos rangos.",
         "Con QRS ancho (bloqueo de rama) o fibrilación auricular, el QT medido no es comparable con estos valores de referencia."
       ],
       "refs": [
-        { "t": "Rautaharju PM, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119(10):e241-50.", "doi": "10.1161/CIRCULATIONAHA.108.191096", "pmid": "19228821", "kind": "guia" },
-        { "t": "Bazett HC. An analysis of the time-relations of electrocardiograms. Heart 1920;7:353-70.", "kind": "original" },
-        { "t": "Fridericia LS. Die Systolendauer im Elektrokardiogramm bei normalen Menschen und bei Herzkranken. Acta Med Scand 1920;53:469-86.", "kind": "original" }
+        {
+          "t": "Rautaharju PM, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119(10):e241-50.",
+          "doi": "10.1161/CIRCULATIONAHA.108.191096",
+          "pmid": "19228821",
+          "kind": "guia"
+        },
+        {
+          "t": "Bazett HC. An analysis of the time-relations of electrocardiograms. Heart 1920;7:353-70.",
+          "kind": "original"
+        },
+        {
+          "t": "Fridericia LS. Die Systolendauer im Elektrokardiogramm bei normalen Menschen und bei Herzkranken. Acta Med Scand 1920;53:469-86.",
+          "kind": "original"
+        }
       ],
-      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia de la AHA comprobada en PubMed. Las fórmulas y los cortes de 450, 460 y 500 ms están escritos de memoria: falta contrastarlos con el texto de la declaración de 2009 y con la guía ESC vigente, y mostrar ambos si difieren (Fase 2). Las citas de Bazett y Fridericia no se comprobaron." },
+      "ver": {
+        "s": "por_verificar",
+        "on": "2026-12-10",
+        "n": "Referencia de la AHA comprobada en PubMed. Las fórmulas y los cortes de 450, 460 y 500 ms están escritos de memoria: falta contrastarlos con el texto de la declaración de 2009 y con la guía ESC vigente, y mostrar ambos si difieren (Fase 2). Las citas de Bazett y Fridericia no se comprobaron."
+      },
       "lic": ""
     }
   ]

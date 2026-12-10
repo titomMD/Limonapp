@@ -388,5 +388,886 @@
    "sex": "M"
   },
   "expect": "null"
+ },
+ {
+  "id": "timi_nste",
+  "name": "0 variables = 0 puntos",
+  "v": {
+   "age": false,
+   "rf": false,
+   "st50": false,
+   "stdev": false,
+   "ang": false,
+   "asa": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 o 1 punto",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "1 variables = 1 puntos",
+  "v": {
+   "age": true,
+   "rf": false,
+   "st50": false,
+   "stdev": false,
+   "ang": false,
+   "asa": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "1",
+   "t": "0 o 1 punto",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "2 variables = 2 puntos",
+  "v": {
+   "age": true,
+   "rf": true,
+   "st50": false,
+   "stdev": false,
+   "ang": false,
+   "asa": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "2",
+   "t": "2 puntos",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "3 variables = 3 puntos",
+  "v": {
+   "age": true,
+   "rf": true,
+   "st50": true,
+   "stdev": false,
+   "ang": false,
+   "asa": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "3",
+   "t": "3 puntos",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "4 variables = 4 puntos",
+  "v": {
+   "age": true,
+   "rf": true,
+   "st50": true,
+   "stdev": true,
+   "ang": false,
+   "asa": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "4",
+   "t": "4 puntos",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "5 variables = 5 puntos",
+  "v": {
+   "age": true,
+   "rf": true,
+   "st50": true,
+   "stdev": true,
+   "ang": true,
+   "asa": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "5",
+   "t": "5 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "6 variables = 6 puntos",
+  "v": {
+   "age": true,
+   "rf": true,
+   "st50": true,
+   "stdev": true,
+   "ang": true,
+   "asa": true,
+   "mk": false
+  },
+  "expect": {
+   "v": "6",
+   "t": "6 o 7 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "timi_nste",
+  "name": "7 variables = 7 puntos",
+  "v": {
+   "age": true,
+   "rf": true,
+   "st50": true,
+   "stdev": true,
+   "ang": true,
+   "asa": true,
+   "mk": true
+  },
+  "expect": {
+   "v": "7",
+   "t": "6 o 7 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "sin hallazgos y sin dímero D: 0 puntos, pide dímero D",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false
+  },
+  "expect": {
+   "v": "0",
+   "c": "info"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "sin hallazgos y dímero D 300: se descarta",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false,
+   "dd": 300
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "sin hallazgos y dímero D 499: se descarta",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false,
+   "dd": 499
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "sin hallazgos y dímero D 500: no se descarta",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false,
+   "dd": 500
+  },
+  "expect": {
+   "v": "0",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "dolor abrupto+severo+desgarrante = 1 punto (misma categoría), dímero D 400: se descarta",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": true,
+   "p2": true,
+   "p3": true,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false,
+   "dd": 400
+  },
+  "expect": {
+   "v": "1",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "1 punto sin dímero D: riesgo intermedio",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": true,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false
+  },
+  "expect": {
+   "v": "1",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "1 punto y dímero D 800: no se descarta",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": false,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": true,
+   "dd": 800
+  },
+  "expect": {
+   "v": "1",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "Marfan + dolor abrupto = 2 puntos: riesgo alto aunque dímero D sea 100",
+  "v": {
+   "c1": true,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "p1": true,
+   "p2": false,
+   "p3": false,
+   "e1": false,
+   "e2": false,
+   "e3": false,
+   "e4": false,
+   "e5": false,
+   "dd": 100
+  },
+  "expect": {
+   "v": "2",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "addrs",
+  "name": "tres categorías = 3 puntos, riesgo alto",
+  "v": {
+   "c1": true,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": true,
+   "p1": false,
+   "p2": false,
+   "p3": true,
+   "e1": false,
+   "e2": true,
+   "e3": true,
+   "e4": false,
+   "e5": false
+  },
+  "expect": {
+   "v": "3",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "60 años mujer sin factores = 60, clase I",
+  "v": {
+   "age": 60,
+   "male": false,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "60",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "65 puntos exactos: clase I",
+  "v": {
+   "age": 65,
+   "male": false,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "65",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "66 puntos: clase II",
+  "v": {
+   "age": 66,
+   "male": false,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "66",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "85 puntos (hombre 75): clase II",
+  "v": {
+   "age": 75,
+   "male": true,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "85",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "86 puntos (hombre 76): clase III",
+  "v": {
+   "age": 76,
+   "male": true,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "86",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "105 puntos (hombre 75 + taquicardia): clase III",
+  "v": {
+   "age": 75,
+   "male": true,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": true,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "105",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "106 puntos (hombre 76 + taquicardia): clase IV",
+  "v": {
+   "age": 76,
+   "male": true,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": true,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "106",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "125 puntos (hombre 65, cáncer, sat baja): clase IV",
+  "v": {
+   "age": 65,
+   "male": true,
+   "ca": true,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": true
+  },
+  "expect": {
+   "v": "125",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "126 puntos (66 años): clase V",
+  "v": {
+   "age": 66,
+   "male": true,
+   "ca": true,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": true
+  },
+  "expect": {
+   "v": "126",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "todos los criterios con 80 años: 310",
+  "v": {
+   "age": 80,
+   "male": true,
+   "ca": true,
+   "hf": true,
+   "cld": true,
+   "hr": true,
+   "sbp": true,
+   "rr": true,
+   "tp": true,
+   "ams": true,
+   "sat": true
+  },
+  "expect": {
+   "v": "310",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pesi",
+  "name": "edad fuera de rango (17): null",
+  "v": {
+   "age": 17,
+   "male": false,
+   "ca": false,
+   "hf": false,
+   "cld": false,
+   "hr": false,
+   "sbp": false,
+   "rr": false,
+   "tp": false,
+   "ams": false,
+   "sat": false
+  },
+  "expect": "null"
+ },
+ {
+  "id": "spesi",
+  "name": "ningún criterio: bajo riesgo",
+  "v": {
+   "age": false,
+   "ca": false,
+   "cc": false,
+   "hr": false,
+   "sbp": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "spesi",
+  "name": "solo cáncer: no es bajo riesgo",
+  "v": {
+   "age": false,
+   "ca": true,
+   "cc": false,
+   "hr": false,
+   "sbp": false,
+   "sat": false
+  },
+  "expect": {
+   "v": "1",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "spesi",
+  "name": "seis criterios = 6",
+  "v": {
+   "age": true,
+   "ca": true,
+   "cc": true,
+   "hr": true,
+   "sbp": true,
+   "sat": true
+  },
+  "expect": {
+   "v": "6",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "geneva",
+  "name": "sin hallazgos y FC<75: 0, baja",
+  "v": {
+   "age": false,
+   "prev": false,
+   "surg": false,
+   "ca": false,
+   "limb": false,
+   "hem": false,
+   "hr": "a",
+   "pal": false
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "geneva",
+  "name": "FC 75-94 = 3, baja (límite)",
+  "v": {
+   "age": false,
+   "prev": false,
+   "surg": false,
+   "ca": false,
+   "limb": false,
+   "hem": false,
+   "hr": "b",
+   "pal": false
+  },
+  "expect": {
+   "v": "3",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "geneva",
+  "name": "FC 75-94 + edad = 4, intermedia",
+  "v": {
+   "age": true,
+   "prev": false,
+   "surg": false,
+   "ca": false,
+   "limb": false,
+   "hem": false,
+   "hr": "b",
+   "pal": false
+  },
+  "expect": {
+   "v": "4",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "geneva",
+  "name": "FC>=95 + previo + hemoptisis = 10, intermedia (límite)",
+  "v": {
+   "age": false,
+   "prev": true,
+   "surg": false,
+   "ca": false,
+   "limb": false,
+   "hem": true,
+   "hr": "c",
+   "pal": false
+  },
+  "expect": {
+   "v": "10",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "geneva",
+  "name": "sumando edad = 11, alta",
+  "v": {
+   "age": true,
+   "prev": true,
+   "surg": false,
+   "ca": false,
+   "limb": false,
+   "hem": true,
+   "hr": "c",
+   "pal": false
+  },
+  "expect": {
+   "v": "11",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "geneva",
+  "name": "máximo = 22",
+  "v": {
+   "age": true,
+   "prev": true,
+   "surg": true,
+   "ca": true,
+   "limb": true,
+   "hem": true,
+   "hr": "c",
+   "pal": true
+  },
+  "expect": {
+   "v": "22",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "years",
+  "name": "sin ítems y dímero D 999: descartada",
+  "v": {
+   "dvt": false,
+   "hem": false,
+   "pe": false,
+   "dd": 999
+  },
+  "expect": {
+   "t": "Embolia pulmonar descartada",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "years",
+  "name": "sin ítems y dímero D 1000: no se descarta",
+  "v": {
+   "dvt": false,
+   "hem": false,
+   "pe": false,
+   "dd": 1000
+  },
+  "expect": {
+   "t": "No se descarta",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "years",
+  "name": "un ítem y dímero D 499: descartada",
+  "v": {
+   "dvt": false,
+   "hem": false,
+   "pe": true,
+   "dd": 499
+  },
+  "expect": {
+   "t": "Embolia pulmonar descartada",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "years",
+  "name": "un ítem y dímero D 500: no se descarta",
+  "v": {
+   "dvt": false,
+   "hem": false,
+   "pe": true,
+   "dd": 500
+  },
+  "expect": {
+   "t": "No se descarta",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "years",
+  "name": "tres ítems y dímero D 100: descartada",
+  "v": {
+   "dvt": true,
+   "hem": true,
+   "pe": true,
+   "dd": 100
+  },
+  "expect": {
+   "t": "Embolia pulmonar descartada",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "years",
+  "name": "falta el dímero D: null",
+  "v": {
+   "dvt": false,
+   "hem": false,
+   "pe": false
+  },
+  "expect": "null"
+ },
+ {
+  "id": "hestia",
+  "name": "ningún criterio: negativo",
+  "v": {
+   "h1": false,
+   "h2": false,
+   "h3": false,
+   "h4": false,
+   "h5": false,
+   "h6": false,
+   "h7": false,
+   "h8": false,
+   "h9": false,
+   "h10": false,
+   "h11": false
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hestia",
+  "name": "un criterio (embarazo): positivo",
+  "v": {
+   "h1": false,
+   "h2": false,
+   "h3": false,
+   "h4": false,
+   "h5": false,
+   "h6": false,
+   "h7": false,
+   "h8": false,
+   "h9": false,
+   "h10": true,
+   "h11": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "hestia",
+  "name": "todos los criterios: positivo con 11",
+  "v": {
+   "h1": true,
+   "h2": true,
+   "h3": true,
+   "h4": true,
+   "h5": true,
+   "h6": true,
+   "h7": true,
+   "h8": true,
+   "h9": true,
+   "h10": true,
+   "h11": true
+  },
+  "expect": {
+   "c": "bad"
+  }
  }
 ]
