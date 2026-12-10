@@ -1,3 +1,16 @@
+LIMONAPP v65 - vademecum ampliado: 227 fichas nuevas en el Recetario (en borrador)
+
+QUE CAMBIA EN LA v65 (sobre la v64, que queda incluida)
+  - El Recetario pasa de 91 a 318 fichas (public/vendor/rx/d/). Las 227 nuevas cubren analgesia y anestesia, neuro y psiquiatria,
+    cardiovascular, antibioticos y antiinfecciosos, endocrino y digestivo, respiratorio, hematologia, fluidos y antidotos,
+    inmunosupresores, oncologia de soporte, obstetricia, oftalmologia, ORL y dermatologia.
+  - TODAS las nuevas entran como "Borrador" (nivel 0): se escribieron de memoria, SIN contrastar con etiqueta (FDA/DailyMed/INVIMA) ni guia.
+    Cada una muestra un aviso rojo "Ficha rapida sin fuente confirmada". Las 91 fichas anteriores (contrastadas) no se tocaron.
+  - Para subir una ficha de nivel: contrastar con la fuente y poner v:{d:1,f:1,s:1} y src[] en su JSON; el aviso rojo desaparece solo.
+  - La seccion INVIMA consulta datos.gov.co en vivo (necesita internet): si no hay copia guardada ni conexion, lo dice.
+  - El Recetario sigue apagado por defecto: Cuenta > Recetario (borrador).
+  - Service worker: cache limonapp-v65.
+
 LIMONAPP v64 - escalas clinicas: modulo nuevo con su propio archivo de datos (Fase 1)
 
 QUE CAMBIA EN LA v64 (sobre la v63, que queda incluida)
