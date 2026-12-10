@@ -5462,7 +5462,7 @@ var A={
 };
 
 /* ===== v62: calculadoras ===== */
-var CALC_AREAS=[['gen','Generales'],['cir','Cirugía'],['med','Medicina interna'],['card','Cardiología'],['neum','Neumología'],['nef','Nefrología y líquidos'],['gas','Gastro y hepatología'],['endo','Endocrinología'],['inf','Infectología'],['onc','Oncología y hematología'],['ped','Pediatría y neonatología'],['gin','Ginecología y obstetricia'],['ort','Ortopedia, trauma y quemados'],['neu','Neurología y neurocirugía'],['uro','Urología'],['uci','Cuidados intensivos'],['ane','Anestesiología'],['psi','Psiquiatría'],['orl','ORL y oftalmología'],['ger','Geriatría']];
+var CALC_AREAS=[['gen','Generales'],['urg','Urgencias y reanimación'],['cir','Cirugía'],['med','Medicina interna'],['card','Cardiología'],['neum','Neumología'],['nef','Nefrología y líquidos'],['gas','Gastro y hepatología'],['endo','Endocrinología'],['inf','Infectología'],['onc','Oncología y hematología'],['ped','Pediatría y neonatología'],['gin','Ginecología y obstetricia'],['ort','Ortopedia, trauma y quemados'],['neu','Neurología y neurocirugía'],['uro','Urología'],['uci','Cuidados intensivos'],['ane','Anestesiología'],['psi','Psiquiatría'],['orl','ORL y oftalmología'],['ger','Geriatría']];
 function cR(x,d){var m=Math.pow(10,d==null?1:d);return Math.round(x*m)/m;}
 function cN(id,l,u,def,min,max,st,pf){return {k:'n',id:id,l:l,u:u||'',def:def==null?'':def,min:min,max:max,st:st||'any',pf:pf||''};}
 function cS(id,l,o,pf,def){return {k:'s',id:id,l:l,o:o,pf:pf||'',def:def};}
@@ -5907,20 +5907,30 @@ function calcCtx(){var p=S.cpid&&pat(S.cpid);return {p:p||null,sv:p?svc(p.servic
 function calcRecAreas(){var c=calcCtx(),e=svEsp(c.sv);return e?e.ca:null;}
 function calcListHtml(){
   var q=norm(S.cq||''),rec=calcRecAreas(),area=S.carea||(rec?'rec':'all'),tk=q?q.split(' '):[];
-  var list=CALCS.filter(function(c){
-    if(tk.length){var t=norm(c.n+' '+c.d+' '+c.g.map(calcAreaName).join(' '));return tk.every(function(w){return t.indexOf(w)>=0;});}
+  var fav=scList('rot_scfav'),rc=scList('rot_screc');
+  var items=CALCS.map(function(c){return {id:c.id,n:c.n,d:c.d,g:c.g,b:'',x:''};}).concat(scVisible().map(function(c){return {id:c.id,n:c.n,d:c.d,g:c.g,b:scBadge(c),x:(c.full||'')+' '+(c.al||[]).join(' ')};}));
+  var list=items.filter(function(c){
+    if(tk.length){var t=norm(c.n+' '+c.d+' '+c.x+' '+c.g.map(calcAreaName).join(' '));return tk.every(function(w){return t.indexOf(w)>=0;});}
     if(area==='all')return true;
+    if(area==='fav')return fav.indexOf(c.id)>=0;
+    if(area==='recent')return rc.indexOf(c.id)>=0;
     if(area==='rec')return c.g.some(function(g){return rec&&rec.indexOf(g)>=0;});
     return c.g.indexOf(area)>=0;
   });
-  if(!list.length)return '<div class="empty">Ninguna calculadora coincide. Prueba con otra palabra o elige “Todas”.</div>';
+  function card(c){return '<button class="pcard ccard" data-a="calcOpen" data-id="'+esc(c.id)+'"><strong>'+esc(c.n)+'</strong>'+(c.b?'<div>'+c.b+'</div>':'')+'<div class="small muted">'+esc(c.d)+'</div></button>';}
+  if(!list.length)return '<div class="empty">'+(area==='fav'?'Aún no tienes favoritas. Abre una calculadora o escala y toca “Favorita”.':area==='recent'?'Aún no has abierto ninguna.':'Ninguna calculadora ni escala coincide. Prueba con otra palabra o elige “Todas”.')+'</div>';
+  if(!tk.length&&(area==='fav'||area==='recent')){
+    var ord=area==='fav'?fav:rc;
+    list.sort(function(a,b){return ord.indexOf(a.id)-ord.indexOf(b.id);});
+    return '<div class="cols">'+list.map(card).join('')+'</div>';
+  }
   var out='';
   CALC_AREAS.forEach(function(a){
-    var l=list.filter(function(c){return (tk.length||area==='all'||area==='rec')?c.g[0]===a[0]:c.g.indexOf(a[0])>=0&&a[0]===area;});
+    var l=list.filter(function(c){return (tk.length||area==='all'||area==='rec'||area==='fav'||area==='recent')?c.g[0]===a[0]:c.g.indexOf(a[0])>=0&&a[0]===area;});
     if(!l.length)return;
-    out+='<h3 class="cgh">'+esc(a[1])+' <span class="muted small">'+l.length+'</span></h3><div class="cols">'+l.map(function(c){return '<button class="pcard ccard" data-a="calcOpen" data-id="'+c.id+'"><strong>'+esc(c.n)+'</strong><div class="small muted">'+esc(c.d)+'</div></button>';}).join('')+'</div>';
+    out+='<h3 class="cgh">'+esc(a[1])+' <span class="muted small">'+l.length+'</span></h3><div class="cols">'+l.map(card).join('')+'</div>';
   });
-  return out||'<div class="empty">Ninguna calculadora coincide.</div>';
+  return out||'<div class="empty">Ninguna calculadora ni escala coincide.</div>';
 }
 function calcFieldHtml(f,p){
   var id='cf_'+f.id,pre='';
@@ -5944,12 +5954,29 @@ function calcOpenHtml(c,p){
    '<div class="note small">Herramienta de apoyo. Verifica los datos, el contexto del paciente y la fuente antes de decidir; no reemplaza el criterio clínico.</div></div>';
 }
 function viewCalc(){
-  var cx=calcCtx(),c=S.cid&&calcById(S.cid);
-  var h='<div class="row spread"><button class="btn sm ghost" data-a="calcBack">‹ Volver</button><h2>Calculadoras</h2><span></span></div>';
+  scEnsure();
+  var cx=calcCtx(),c=S.cid&&calcById(S.cid),sc=S.cid&&!c&&scById(S.cid);
+  var h='<div class="row spread"><button class="btn sm ghost" data-a="calcBack">‹ Volver</button><h2>Calculadoras y escalas</h2>'+((c||sc)?scFavBtn(S.cid):'<span></span>')+'</div>';
   if(c)return h+calcOpenHtml(c,cx.p);
+  if(sc)return h+scOpenHtml(sc,cx.p);
+  if(S.cbib)return h+scBibHtml();
   var rec=calcRecAreas(),area=S.carea||(rec?'rec':'all');
-  var opts=(rec?'<option value="rec"'+(area==='rec'?' selected':'')+'>Recomendadas para '+esc(cx.sv?cx.sv.name:'este servicio')+'</option>':'')+'<option value="all"'+(area==='all'?' selected':'')+'>Todas ('+CALCS.length+')</option>'+CALC_AREAS.map(function(a){return '<option value="'+a[0]+'"'+(area===a[0]?' selected':'')+'>'+esc(a[1])+'</option>';}).join('');
-  return h+'<div class="card"><div class="small muted">Escalas, fórmulas y conversiones de uso frecuente. Cada una muestra cómo se calcula.</div><div class="grid"><label>Buscar<input id="cq" autocomplete="off" placeholder="Ej. creatinina, Wells, Parkland" value="'+esc(S.cq||'')+'"></label><label>Especialidad<select id="carea">'+opts+'</select></label></div></div><div id="clist">'+calcListHtml()+'</div>';
+  var nf=scList('rot_scfav').length,nr=scList('rot_screc').length;
+  var opts=(rec?'<option value="rec"'+(area==='rec'?' selected':'')+'>Recomendadas para '+esc(cx.sv?cx.sv.name:'este servicio')+'</option>':'')+'<option value="all"'+(area==='all'?' selected':'')+'>Todas ('+(CALCS.length+scVisible().length)+')</option><option value="fav"'+(area==='fav'?' selected':'')+'>Favoritas ('+nf+')</option><option value="recent"'+(area==='recent'?' selected':'')+'>Recientes ('+nr+')</option>'+CALC_AREAS.map(function(a){return '<option value="'+a[0]+'"'+(area===a[0]?' selected':'')+'>'+esc(a[1])+'</option>';}).join('');
+  var nt=SC.items.filter(function(x){return !scOk(x);}).length;
+  return h+'<div class="card"><div class="small muted">Escalas, fórmulas y conversiones de uso frecuente. Cada una muestra cómo se calcula y de dónde sale.</div><div class="grid"><label>Buscar<input id="cq" autocomplete="off" placeholder="Ej. creatinina, Wells, Parkland, dolor torácico" value="'+esc(S.cq||'')+'"></label><label>Especialidad<select id="carea">'+opts+'</select></label></div>'+
+    (nt?'<label class="ccheck" style="margin-top:8px"><input type="checkbox" id="sctest"'+(scTest()?' checked':'')+'><span>Mostrar escalas en prueba (por verificar): '+nt+'</span></label>':'')+
+    (SC.items.length?'<div class="row" style="margin-top:6px"><button class="btn sm ghost" data-a="scBib">Bibliografía de las escalas</button></div>':'')+'</div><div id="clist">'+calcListHtml()+'</div>';
+}
+function scBibHtml(){
+  var l=scVisible();
+  var h='<div class="card"><h3>Bibliografía de las escalas</h3><div class="small muted">Fuente de cada escala, con su enlace a PubMed o DOI cuando existe. Las calculadoras anteriores muestran su referencia dentro de cada una.</div></div>';
+  if(!l.length)return h+'<div class="empty">Todavía no hay escalas visibles.</div>';
+  CALC_AREAS.forEach(function(a){
+    var m=l.filter(function(x){return x.g[0]===a[0];});if(!m.length)return;
+    h+='<h3 class="cgh">'+esc(a[1])+'</h3>'+m.map(function(x){return '<div class="card"><strong>'+esc(x.n)+'</strong> '+scBadge(x)+'<ul class="small" style="margin:6px 0 0 18px;padding:0">'+scRefsHtml(x)+'</ul></div>';}).join('');
+  });
+  return h;
 }
 function calcVals(c){
   var v={};c.f.forEach(function(f){var el=document.getElementById('cf_'+f.id);if(!el)return;
@@ -5959,6 +5986,7 @@ function calcVals(c){
 }
 function calcFmt(x){return String(x).replace(/(\d)\.(\d)/g,'$1,$2');}
 function calcRun(){
+  if(S.cid&&!calcById(S.cid)&&scById(S.cid)){scRun();return;}
   var c=S.cid&&calcById(S.cid),box=document.getElementById('cres');if(!c||!box)return;
   var r=null;try{r=c.run(calcVals(c));}catch(e){r=null;}
   S.cr=r;
@@ -5975,6 +6003,205 @@ document.addEventListener('change',function(e){
   if(el.id==='carea'){S.carea=el.value;var l=document.getElementById('clist');if(l)l.innerHTML=calcListHtml();}
   else if(el.closest&&el.closest('#calcForm'))calcRun();
   else if(el.id==='hfLen'||el.id==='hfOrd'){var o=hf();if(el.id==='hfLen')o.len=el.value;else o.ord=el.value;try{localStorage.setItem('rot_hf',JSON.stringify(o));}catch(x){}render();}
+});
+
+/* ===== v64: escalas clínicas (datos en vendor/scales/scales.json) ===== */
+/* SCALES-ENGINE-BEGIN */
+function scTok(s){
+  var t=[],i=0,m,c;
+  while(i<s.length){
+    c=s.charAt(i);
+    if(/\s/.test(c)){i++;continue;}
+    if(/[0-9.]/.test(c)){m=/^\d*\.?\d+(?:e[+-]?\d+)?/i.exec(s.slice(i));if(!m)throw new Error('num');t.push({t:'n',v:parseFloat(m[0])});i+=m[0].length;continue;}
+    if(/[A-Za-z_]/.test(c)){m=/^[A-Za-z_][A-Za-z0-9_]*/.exec(s.slice(i));t.push({t:'i',v:m[0]});i+=m[0].length;continue;}
+    if(c==="'"){var j=s.indexOf("'",i+1);if(j<0)throw new Error('str');t.push({t:'s',v:s.slice(i+1,j)});i=j+1;continue;}
+    m=/^(<=|>=|==|!=|&&|\|\||[-+*\/^%(),<>!])/.exec(s.slice(i));
+    if(!m)throw new Error('tok');
+    t.push({t:'o',v:m[0]});i+=m[0].length;
+  }
+  return t;
+}
+var SC_FN={sqrt:Math.sqrt,cbrt:function(x){return Math.cbrt(x);},ln:Math.log,log10:function(x){return Math.log(x)/Math.LN10;},exp:Math.exp,abs:Math.abs,min:Math.min,max:Math.max,round:Math.round,floor:Math.floor,ceil:Math.ceil,pow:Math.pow,'if':function(c,a,b){return c?a:b;},has:function(x){return typeof x==='number'&&!isNaN(x)?1:0;}};
+var SC_AST={};
+function scParse(src){
+  if(SC_AST[src])return SC_AST[src];
+  var t=scTok(src),p=0;
+  function pk(){return t[p];}
+  function op(v){var x=t[p];if(x&&x.t==='o'&&x.v===v){p++;return true;}return false;}
+  function bin(next,ops){
+    return function(){var a=next(),x;
+      while((x=pk())&&x.t==='o'&&ops.indexOf(x.v)>=0){p++;a={o:'b',op:x.v,a:a,b:next()};}
+      return a;};
+  }
+  var ex,or,and,eq,cmp,add,mul,un,pw,pr;
+  pr=function(){
+    var x=t[p++];
+    if(!x)throw new Error('fin');
+    if(x.t==='n')return {o:'n',v:x.v};
+    if(x.t==='s')return {o:'s',v:x.v};
+    if(x.t==='i'){
+      if(op('(')){var a=[];if(!op(')')){do{a.push(ex());}while(op(','));if(!op(')'))throw new Error(')');}
+        if(!SC_FN.hasOwnProperty(x.v))throw new Error('fn '+x.v);return {o:'f',n:x.v,a:a};}
+      return {o:'v',n:x.v};
+    }
+    if(x.t==='o'&&x.v==='('){var e=ex();if(!op(')'))throw new Error(')');return e;}
+    throw new Error('sint');
+  };
+  pw=function(){var a=pr();if(op('^'))return {o:'b',op:'^',a:a,b:un()};return a;};
+  un=function(){if(op('-'))return {o:'u',op:'-',a:un()};if(op('!'))return {o:'u',op:'!',a:un()};return pw();};
+  mul=bin(un,['*','/','%']);add=bin(mul,['+','-']);cmp=bin(add,['<','<=','>','>=']);eq=bin(cmp,['==','!=']);and=bin(eq,['&&']);or=bin(and,['||']);ex=or;
+  var r=ex();
+  if(p<t.length)throw new Error('sobra');
+  SC_AST[src]=r;return r;
+}
+function scEv(n,V){
+  switch(n.o){
+    case 'n':case 's':return n.v;
+    case 'v':if(!Object.prototype.hasOwnProperty.call(V,n.n))throw new Error('var '+n.n);return V[n.n];
+    case 'u':{var a=scEv(n.a,V);return n.op==='-'?-a:(a?0:1);}
+    case 'f':return SC_FN[n.n].apply(null,n.a.map(function(x){return scEv(x,V);}));
+    case 'b':{
+      var l=scEv(n.a,V),r;
+      if(n.op==='&&'){if(!l)return 0;r=scEv(n.b,V);return r?1:0;}
+      if(n.op==='||'){if(l)return 1;r=scEv(n.b,V);return r?1:0;}
+      r=scEv(n.b,V);
+      switch(n.op){
+        case '+':return l+r;case '-':return l-r;case '*':return l*r;case '/':return l/r;case '%':return l%r;case '^':return Math.pow(l,r);
+        case '<':return l<r?1:0;case '<=':return l<=r?1:0;case '>':return l>r?1:0;case '>=':return l>=r?1:0;
+        case '==':return l===r?1:0;case '!=':return l!==r?1:0;
+      }
+    }
+  }
+  throw new Error('nodo');
+}
+function scExpr(src,V){var r=scEv(scParse(String(src)),V);if(typeof r==='number'&&(isNaN(r)||!isFinite(r)))throw new Error('num');return r;}
+/* v: mapa id de campo -> valor (casilla: true/false, selección: texto, número: número o NaN). Devuelve null si falta algo que impide calcular. */
+function scCompute(sc,v){
+  var V={},pts=0,miss=0,hasPts=false,mnum=false;
+  sc.fields.forEach(function(f){
+    var x=v[f.id];
+    if(f.k==='c'){var on=!!x;V[f.id]=on?1:0;if(f.pts!=null){hasPts=true;if(on)pts+=f.pts;}}
+    else if(f.k==='s'){
+      var o=null;(f.o||[]).forEach(function(q){if(x!=null&&String(q.v)===String(x))o=q;});
+      if(!o){if(!f.opt)miss++;V[f.id]='';}
+      else{V[f.id]=o.v;if(o.pts!=null){hasPts=true;pts+=o.pts;}}
+    }else{
+      if(typeof x!=='number'||isNaN(x)||(f.min!=null&&x<f.min)||(f.max!=null&&x>f.max)){if(!f.opt||(typeof x==='number'&&!isNaN(x)))mnum=true;V[f.id]=NaN;}
+      else V[f.id]=x;
+    }
+  });
+  var partial=sc.tipo==='P'&&miss>0&&!mnum;
+  if(mnum||(miss>0&&!partial))return null;
+  V.score=pts;
+  try{
+    if(sc.calc){(sc.calc.vars||[]).forEach(function(a){V[a[0]]=scExpr(a[1],V);});if(sc.calc.score)V.score=scExpr(sc.calc.score,V);}
+    var rule=null;
+    if(!partial)for(var i=0;i<sc.rules.length&&!rule;i++){if(scExpr(sc.rules[i]['if'],V))rule=sc.rules[i];}
+    var out=sc.out||null,val=null;
+    if(out){var d=out.dec==null?0:out.dec,m=Math.pow(10,d);val=String(Math.round(V.score*m)/m);}
+    return {v:val,u:out&&out.u||'',t:rule?rule.t:'',c:rule?rule.c:'info',d:rule?(rule.do||''):'',partial:partial?miss:0,V:V};
+  }catch(e){return null;}
+}
+function scSrcTag(sc){return sc.cre?(sc.cre.by+(sc.cre.y?', '+sc.cre.y:'')):'';}
+function scLine(sc,r,v){
+  var nm=sc.n,tg='';
+  if(sc.tag){(sc.fields||[]).forEach(function(f){if(f.id===sc.tag)(f.o||[]).forEach(function(o){if(String(o.v)===String(v[f.id]))tg=o.l;});});}
+  if(tg)nm+=' ('+tg+')';
+  var parts=[];
+  if(r.v!=null)parts.push(r.v+(r.u?' '+r.u:''));
+  if(r.t)parts.push(r.t);
+  return nm+': '+parts.join(', ')+(scSrcTag(sc)?' ('+scSrcTag(sc)+')':'');
+}
+/* SCALES-ENGINE-END */
+var SC={st:0,items:[],q:[],ver:''};
+function scEnsure(){
+  if(SC.st!==0)return;
+  SC.st=1;
+  fetch('vendor/scales/scales.json').then(function(r){if(!r.ok)throw new Error('x');return r.json();}).then(function(j){
+    var ids={};CALCS.forEach(function(c){ids[c.id]=1;});
+    SC.items=(j.scales||[]).filter(function(s){return s&&s.id&&!ids[s.id]&&(s.ro||(s.fields&&s.rules));});
+    SC.ver=j.updated||'';SC.st=2;
+    if(S.view==='calc')render();
+  }).catch(function(){SC.st=-1;});
+}
+function scById(id){for(var i=0;i<SC.items.length;i++)if(SC.items[i].id===id)return SC.items[i];return null;}
+function scTest(){try{return localStorage.getItem('rot_sctest')==='1';}catch(e){return false;}}
+function scOk(s){return s.ver&&s.ver.s==='verificada';}
+function scVisible(){return SC.items.filter(function(s){return scOk(s)||scTest();});}
+function scList(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a:[];}catch(e){return [];}}
+function scSetList(k,a){try{localStorage.setItem(k,JSON.stringify(a));}catch(e){}}
+function scRecent(id){var a=scList('rot_screc').filter(function(x){return x!==id;});a.unshift(id);scSetList('rot_screc',a.slice(0,10));}
+function scBadge(s){if(s.ro)return '<span class="chip" style="--c:var(--c-evolucion)">Escala · solo referencia</span>';return scOk(s)?'<span class="chip" style="--c:var(--c-ingreso)">Escala · verificada</span>':'<span class="chip" style="--c:var(--c-interconsulta)">Escala · por verificar</span>';}
+function scFavBtn(id){var on=scList('rot_scfav').indexOf(id)>=0;return '<button class="btn sm ghost" data-a="scFav" data-id="'+esc(id)+'" aria-pressed="'+(on?'true':'false')+'">'+(on?'★ Favorita':'☆ Favorita')+'</button>';}
+function scFieldHtml(f,p){
+  var id='cf_'+f.id;
+  if(f.k==='n')return calcFieldHtml({k:'n',id:f.id,l:f.l,u:f.u||'',def:f.def==null?'':f.def,pf:f.pf||''},p);
+  if(f.k==='c')return calcFieldHtml({k:'c',id:f.id,l:f.l,p:f.pts==null?1:f.pts},p);
+  return calcFieldHtml({k:'s',id:f.id,l:f.l,o:(f.o||[]).map(function(o){return [o.l,o.v];}),pf:f.pf||'',def:f.def},p);
+}
+function scRefsHtml(s){
+  return (s.refs||[]).map(function(r){
+    var l=[];if(r.doi)l.push('<a href="https://doi.org/'+esc(r.doi)+'" target="_blank" rel="noopener">DOI</a>');if(r.pmid)l.push('<a href="https://pubmed.ncbi.nlm.nih.gov/'+esc(r.pmid)+'/" target="_blank" rel="noopener">PubMed '+esc(r.pmid)+'</a>');
+    if(r.url&&/^https:\/\//.test(r.url))l.push('<a href="'+esc(r.url)+'" target="_blank" rel="noopener">Enlace</a>');
+    return '<li>'+esc(r.t)+(r.kind==='guia'?' <span class="muted">(guía o consenso)</span>':'')+(l.length?' · '+l.join(' · '):'')+'</li>';
+  }).join('');
+}
+function scOpenHtml(s,p){
+  var ok=scOk(s);
+  var h='<div class="card"><div class="row spread"><h2 style="font-size:1.15rem">'+esc(s.n)+'</h2><button class="btn sm ghost" data-a="calcClose">Cerrar</button></div>'+
+   '<div class="row" style="gap:6px;flex-wrap:wrap">'+scBadge(s)+'<span class="small muted">'+esc(s.full||'')+(s.cre?' · '+esc(scSrcTag(s)):'')+'</span></div>'+
+   (p?'<div class="small muted">Para '+esc(p.ini)+' · '+esc(p.age)+' a · '+esc(p.sex)+'. Cargué la edad y el sexo cuando la escala los usa.</div>':'')+
+   '<div class="small muted">'+esc(s.d)+'</div>';
+  if(!ok)h+='<div class="note small" style="margin:8px 0">Esta escala está en prueba: sus valores todavía no se han contrastado con la fuente primaria. No la uses para decidir.</div>';
+  if(s.warn&&s.warn.length)h+='<div class="note small" style="margin:8px 0"><strong>Antes de usarla</strong><ul style="margin:4px 0 0 18px;padding:0">'+s.warn.map(function(w){return '<li>'+esc(w)+'</li>';}).join('')+'</ul></div>';
+  if(s.ro){
+    h+='<div class="note small" style="margin:8px 0">'+esc(s.ro.why)+'</div>'+(s.ro.url&&/^https:\/\//.test(s.ro.url)?'<div class="row"><a class="btn primary" href="'+esc(s.ro.url)+'" target="_blank" rel="noopener">'+esc(s.ro.label||'Abrir la fuente oficial')+'</a></div>':'')+
+      '<details class="cref" open><summary class="small">Fuentes y verificación</summary><div class="small muted" style="margin-top:6px"><ul style="margin:0 0 6px 18px;padding:0">'+scRefsHtml(s)+'</ul><div>Estado: <strong>'+(ok?'verificada con fuente':'por verificar')+'</strong>'+(s.ver&&s.ver.on?' · última revisión '+esc(s.ver.on):'')+'</div>'+(s.ver&&s.ver.n?'<div>'+esc(s.ver.n)+'</div>':'')+(s.lic?'<div>Licencia: '+esc(s.lic)+'</div>':'')+'</div></details>'+
+      '<div class="note small">Herramienta de apoyo, no reemplaza el criterio clínico.</div></div>';
+    return h;
+  }
+  h+='<div id="calcForm" class="cgrid">'+s.fields.map(function(f){return scFieldHtml(f,p);}).join('')+'</div>'+
+   '<div id="cres" class="cres" aria-live="polite"></div>'+
+   '<div class="row" style="flex-wrap:wrap"><button class="btn primary" data-a="calcCopy">Copiar a la evolución</button>'+(p?'<button class="btn" data-a="scNote">Guardar en la nota del paciente</button>':'')+'<button class="btn" data-a="calcReset">Limpiar</button></div>'+
+   '<details class="cref"><summary class="small">Fuentes y verificación</summary><div class="small muted" style="margin-top:6px"><ul style="margin:0 0 6px 18px;padding:0">'+scRefsHtml(s)+'</ul>'+
+   '<div>Estado: <strong>'+(ok?'verificada con fuente primaria':'por verificar')+'</strong>'+(s.ver&&s.ver.on?' · última revisión '+esc(s.ver.on):'')+'</div>'+(s.ver&&s.ver.n?'<div>'+esc(s.ver.n)+'</div>':'')+(s.lic?'<div>Licencia: '+esc(s.lic)+'</div>':'')+'</div></details>'+
+   '<div class="note small">Herramienta de apoyo, no reemplaza el criterio clínico. Verifica los datos, el contexto del paciente y la fuente antes de decidir.</div></div>';
+  return h;
+}
+function scVals(s){
+  var v={};s.fields.forEach(function(f){var el=document.getElementById('cf_'+f.id);if(!el)return;
+    if(f.k==='n'){var t=String(el.value).replace(',','.').trim();v[f.id]=/^-?\d+(\.\d+)?$/.test(t)?parseFloat(t):NaN;}
+    else if(f.k==='c')v[f.id]=el.checked;else v[f.id]=el.value;});
+  return v;
+}
+function scBadField(s,v){
+  var bad=null;
+  s.fields.forEach(function(f){if(bad||f.k!=='n')return;var x=v[f.id],el=document.getElementById('cf_'+f.id);
+    var raw=el?String(el.value).trim():'';
+    if(raw!==''&&(typeof x!=='number'||isNaN(x)||(f.min!=null&&x<f.min)||(f.max!=null&&x>f.max)))bad=f;});
+  return bad;
+}
+var SCC={ok:'--c-ingreso',warn:'--c-interconsulta',bad:'--c-salida',info:'--c-evolucion'};
+function scRun(){
+  var s=S.cid&&scById(S.cid),box=document.getElementById('cres');if(!s||!box)return;
+  var v=scVals(s),bf=scBadField(s,v),r=bf?null:scCompute(s,v);
+  S.cr=r;S.crv=v;
+  if(bf){box.style.borderLeft='';box.innerHTML='<div class="small">Revisa «'+esc(bf.l)+'»: escribe un número entre '+esc(calcFmt(bf.min))+' y '+esc(calcFmt(bf.max))+(bf.u?' '+esc(bf.u):'')+'.</div>';return;}
+  if(!r){box.style.borderLeft='';box.innerHTML='<div class="small muted">Completa los datos para ver el resultado.</div>';return;}
+  box.style.borderLeft='6px solid var('+(r.partial?'--muted':(SCC[r.c]||SCC.info))+')';
+  box.innerHTML=(r.v!=null?'<div class="cval">'+esc(calcFmt(r.v))+(r.u?' <span>'+esc(r.u)+'</span>':'')+'</div>':'')+
+    (r.partial?'<div class="cint">Faltan '+r.partial+(r.partial===1?' dato':' datos')+' por elegir: el total es parcial y todavía no se interpreta.</div>':
+    '<div class="cint"><strong>'+esc(calcFmt(r.t))+'</strong>'+(r.d?'<br>'+esc(calcFmt(r.d)):'')+'</div>');
+}
+function scCopyLine(){
+  var s=S.cid&&scById(S.cid),r=S.cr;
+  if(!s||!r||r.partial)return '';
+  return scLine(s,r,S.crv||{});
+}
+document.addEventListener('change',function(e){
+  var el=e.target;if(!el||el.id!=='sctest')return;
+  try{localStorage.setItem('rot_sctest',el.checked?'1':'0');}catch(x){}
+  var l=document.getElementById('clist');if(l)l.innerHTML=calcListHtml();
 });
 
 /* ===== v62: entrega de turno con formatos ===== */
@@ -6314,18 +6541,28 @@ AT.espAdd=function(){
 };
 AT.epiOpen=function(){S.epi=!S.epi;S.espT=false;render();};
 AT.epiCopy=function(){var p=pat(S.patientId);if(p)copyText(epiDraft(p),'epiOut');};
-AT.calcFor=function(el){go('calc',{cpid:el.dataset.id,csid:null,cid:null,cq:'',carea:''});};
-AT.calcOpen=function(el){S.cid=el.dataset.id;render();calcRun();window.scrollTo(0,0);};
+AT.calcFor=function(el){go('calc',{cpid:el.dataset.id,csid:null,cid:null,cq:'',carea:'',cbib:false});};
+AT.calcOpen=function(el){S.cid=el.dataset.id;scRecent(S.cid);render();calcRun();window.scrollTo(0,0);};
 AT.calcClose=function(){S.cid=null;render();};
-AT.calcBack=function(){if(S.cid){S.cid=null;render();return;}if(S.cpid&&pat(S.cpid)){var id=S.cpid;S.cpid=null;A.openPatient({dataset:{id:id}});return;}go('services');};
+AT.calcBack=function(){if(S.cbib){S.cbib=false;render();return;}if(S.cid){S.cid=null;render();return;}if(S.cpid&&pat(S.cpid)){var id=S.cpid;S.cpid=null;A.openPatient({dataset:{id:id}});return;}go('services');};
 AT.calcReset=function(){var id=S.cid;S.cid=null;render();S.cid=id;render();calcRun();};
+AT.scFav=function(el){var id=el.dataset.id,a=scList('rot_scfav'),i=a.indexOf(id);if(i>=0)a.splice(i,1);else a.unshift(id);scSetList('rot_scfav',a);el.textContent=i>=0?'☆ Favorita':'★ Favorita';el.setAttribute('aria-pressed',i>=0?'false':'true');toast(i>=0?'Quitada de favoritas.':'Agregada a favoritas.');};
+AT.scBib=function(){S.cbib=true;render();window.scrollTo(0,0);};
+AT.scNote=function(){
+  var p=S.cpid&&pat(S.cpid),s=S.cid&&scById(S.cid),t=scCopyLine();
+  if(!p||!s)return;
+  if(!t){toast('Completa los datos primero.');return;}
+  db.entries.push({id:uid(),patientId:p.id,type:'nota',at:new Date().toISOString(),data:{tipo:'Escala clínica',campo:s.n,txt:t}});
+  save();toast('Guardado en las notas de '+p.ini+'.');
+};
 AT.calcCopy=function(){
+  if(S.cid&&!calcById(S.cid)&&scById(S.cid)){var tl=scCopyLine();if(!tl){toast('Completa los datos primero.');return;}copyText(tl,'cres');return;}
   var c=S.cid&&calcById(S.cid),r=S.cr;if(!c||!r){toast('Completa los datos primero.');return;}
   var t=c.n+': '+calcFmt(r.v)+(r.u?' '+r.u:'')+(r.t?' — '+calcFmt(r.t):'');
   var ta=document.getElementById('cres');copyText(t,'cres');
 };
 AT.rxTog=function(el){try{localStorage.setItem('rot_rx',el.checked?'1':'0');}catch(e){}toast(el.checked?'Recetario activado (borrador).':'Recetario apagado.');render();};
-AT.toCalc=function(){go('calc',{cpid:null,csid:null,cid:null,cq:'',carea:''});};
+AT.toCalc=function(){go('calc',{cpid:null,csid:null,cid:null,cq:'',carea:'',cbib:false});};
 AT.toRx=function(){go('rx');};
 AT.rxOpen=function(el){S.rxsc=window.scrollY||0;S.rxd=el.dataset.id;render();window.scrollTo(0,0);};
 AT.rxBack=function(){S.rxd=null;render();window.scrollTo(0,S.rxsc||0);};

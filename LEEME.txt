@@ -1,3 +1,25 @@
+LIMONAPP v64 - escalas clinicas: modulo nuevo con su propio archivo de datos (Fase 1)
+
+QUE CAMBIA EN LA v64 (sobre la v63, que queda incluida)
+  - Las escalas clinicas viven en public/vendor/scales/scales.json, separado del HTML. Un solo formato sirve para los cuatro tipos:
+    P puntaje por items, C clasificacion, A algoritmo o regla de decision, F formula. Cada escala trae: nombre y sigla, area, que mide,
+    creador y año, campos con sus puntos, reglas de interpretacion con la conducta que sugiere la fuente, advertencias de uso,
+    referencias (DOI y PMID), fecha de verificacion y estado ("verificada" o "por_verificar").
+  - Las formulas se escriben como texto en el JSON y las evalua un analizador propio (sin eval ni new Function): numeros, + - * / % ^,
+    comparaciones, && || !, if(), sqrt, cbrt, ln, log10, exp, abs, min, max, round, floor, ceil, pow.
+  - Interfaz: las escalas salen en el mismo buscador de Calculadoras, con etiqueta de estado. Tambien hay filtros Favoritas y Recientes
+    (valen para calculadoras y escalas), tarjeta de resultado con color, "Copiar a la evolucion", "Guardar en la nota del paciente"
+    (crea una nota aclaratoria tipo "Escala clinica" sin datos de identificacion), seccion "Fuentes y verificacion" y una pantalla
+    "Bibliografia de las escalas". Sin conexion funciona: scales.json esta en la lista del service worker (cache limonapp-v64).
+  - Las escalas "por verificar" estan OCULTAS por defecto. Se muestran con el interruptor "Mostrar escalas en prueba" en Calculadoras
+    (se guarda por dispositivo en rot_sctest). Una escala solo se muestra a todos cuando su estado es "verificada", y el validador
+    exige para eso una fuente primaria con DOI o PMID.
+  - Esta version trae 4 escalas de PRUEBA (EDACS, Killip-Kimball, Cincinnati CPSS y QTc) para ejercitar los cuatro tipos. Sus
+    referencias se comprobaron en PubMed; sus puntos y cortes estan por contrastar con la fuente (Fase 2). No usar para decidir.
+  - Las 93 calculadoras anteriores no cambian. Los datos de los usuarios tampoco: no se tocan las llaves de almacenamiento existentes.
+  - Pruebas: node tools/scales_check.js valida el formato del JSON y corre casos con respuesta conocida (255 comprobaciones). Comprueban
+    que el motor y los datos dan lo escrito; la verificacion contra la fuente primaria es aparte.
+
 LIMONAPP v63 - recetario reorganizado: clasificaciones, ficha completa por farmaco y primer lote de urologia
 
 QUE CAMBIA EN LA v63 (sobre la v62, que queda incluida)
