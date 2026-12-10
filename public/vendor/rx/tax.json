@@ -197,7 +197,8 @@
   "V06": "Nutrientes",
   "V07": "Otros productos no terapéuticos",
   "L03": "Inmunoestimulantes",
-  "V04": "Agentes de diagnóstico"
+  "V04": "Agentes de diagnóstico",
+  "G01": "Antiinfecciosos y antisépticos ginecológicos"
  },
  "MC": {
   "cox": "Inhibición de la ciclooxigenasa (AINE)",
@@ -359,7 +360,28 @@
   "coloide": "Coloide (proteína plasmática)",
   "antidoto_adsorb": "Adsorbente del tubo digestivo",
   "glucagon_m": "Agonista del receptor de glucagón",
-  "alcalinizante_iv": "Alcalinizante intravenoso"
+  "alcalinizante_iv": "Alcalinizante intravenoso",
+  "antifolato": "Antagonista del folato (inhibe la dihidrofolato reductasa)",
+  "purina_antag": "Antimetabolito de purinas",
+  "inh_impdh": "Inhibidor de la síntesis de nucleótidos (IMPDH)",
+  "calcineurina": "Inhibidor de calcineurina",
+  "alquilante": "Agente alquilante",
+  "serm": "Modulador selectivo del receptor de estrógenos",
+  "inh_aromatasa": "Inhibidor de la aromatasa",
+  "bifosf_iv": "Bisfosfonato intravenoso",
+  "rescate_folato": "Rescate con folato (leucovorina)",
+  "colchicina_m": "Inhibidor de la polimerización de microtúbulos",
+  "aminosalicilato": "Aminosalicilato (antiinflamatorio intestinal)",
+  "antibiotico_no_abs": "Antibiótico no absorbible",
+  "analogo_vasopresina": "Análogo de la vasopresina (agonista V1)",
+  "prostaglandina": "Análogo de prostaglandina E1",
+  "progestageno": "Progestágeno",
+  "hormonal_comb": "Anticonceptivo hormonal combinado",
+  "uterotonico": "Uterotónico (ergotamínico)",
+  "dopamina_agon": "Agonista dopaminérgico (inhibe la prolactina)",
+  "suplemento_ca": "Suplemento de calcio",
+  "vitamina_d": "Vitamina D",
+  "oligoelemento": "Oligoelemento (zinc)"
  },
  "US": {
   "dolor": "Dolor",
@@ -437,7 +459,12 @@
   "fluidos": "Reposición de volumen y fluidos",
   "antidoto": "Intoxicación / antídoto",
   "acidosis": "Acidosis metabólica",
-  "nutricion": "Nutrición y vitaminas"
+  "nutricion": "Nutrición y vitaminas",
+  "inmunosupresion": "Inmunosupresión y trasplante",
+  "cancer": "Cáncer (tratamiento hormonal y de soporte)",
+  "anticoncepcion": "Anticoncepción",
+  "hemorragia_obst": "Hemorragia posparto y uterotónicos",
+  "hepato": "Hepatopatía y cirrosis"
  },
  "VIA": {
   "vo": "Oral",
@@ -542,6 +569,14 @@
   "hipomagnesemia": [
    "Puede bajar el magnesio",
    "Con el uso prolongado puede causar hipomagnesemia; si hay arritmia, tetania o hipopotasemia que no corrige, mide el magnesio."
+  ],
+  "diarrea": [
+   "Causa diarrea",
+   "Puede causar diarrea (a veces el primer signo de toxicidad); vigila la hidratación y los electrolitos."
+  ],
+  "isquemia": [
+   "Riesgo de isquemia",
+   "Puede causar vasoconstricción e isquemia (corazón, intestino, extremidades); vigila dolor torácico, dolor abdominal y perfusión periférica."
   ]
  },
  "VERL": {
