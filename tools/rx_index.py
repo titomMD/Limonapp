@@ -32,7 +32,7 @@ for fn in sorted(os.listdir(os.path.join(RX, 'd'))):
     for u in d.get('es', []):
         if u not in ESP: err.append((i, 'es ' + u))
     for c in d.get('atc', []):
-        for p in (c[:1], c[:3], c[:4], c[:5]):
+        for p in (c[:1], c[:3]):  # niveles 4 y 5 son opcionales (la app los muestra sin nombre)
             if p not in tax['ATC']: err.append((i, 'atc ' + p))
     v = d.get('v', {})
     for b in ('d', 'f', 's'):

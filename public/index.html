@@ -6415,12 +6415,13 @@ function rxCoHtml(f){
   var hm=function(t){var d=new Date(t);return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);};
   h+='<h4>En Colombia (INVIMA)</h4>';
   if(live)h+='<p class="small"><b>Datos en vivo</b> · consultados a las '+hm(L.t)+(L.mod?' (el INVIMA los actualizó el '+rxFd(L.mod)+')':'')+(s&&s.n!==c.n?' · la copia guardada decía '+s.n+' registro'+(s.n===1?'':'s'):'')+'</p>';
+  else if(!s.fecha)h+='<p class="small muted">'+(L.st==='l'?'Consultando los datos del INVIMA…':'Esta ficha no trae copia guardada y no pude consultar el INVIMA ahora; reintenta con conexión.')+'</p>';
   else h+='<p class="small muted">Copia guardada del '+esc(rxFd(s.fecha||''))+(L.st==='l'?' · consultando datos al día…':(L.st==='err'||L.st==='off'?' · no pude consultar los datos al día; muestro la copia.':''))+'</p>';
   if(c.n){
     h+='<p class="small"><b>'+c.n+' registro'+(c.n===1?'':'s')+' vigente'+(c.n===1?'':'s')+'</b> · '+c.np+' presentaci'+(c.np===1?'ón':'ones')+' activa'+(c.np===1?'':'s')+'</p>';
     if(c.pres&&c.pres.length)h+='<h4>Presentaciones registradas</h4>'+rxUl(c.pres);
     h+='<h4>Productos'+(c.mas?' (los '+c.m.length+' con más presentaciones)':'')+'</h4>'+rxUl(c.m)+(c.mas?'<p class="small muted">y '+c.mas+' más.</p>':'');
-  }else h+='<p class="small"><b>Sin presentaciones activas con ese código.</b></p>';
+  }else if(live||s.fecha)h+='<p class="small"><b>Sin presentaciones activas con ese código.</b></p>';
   h+='<p class="small muted">'+esc(s.nota||'')+' Fuente: Código Único de Medicamentos vigentes del INVIMA (datos.gov.co).</p>';
   return h;
 }
@@ -6450,7 +6451,7 @@ function rxDetail(f){
    '<div class="rxchips"><span class="chip" style="--c:var(--c-plan)">'+esc(f.cl)+'</span><span class="chip" style="--c:var(--c-img)">'+esc(T.MC[f.mc]||f.mc)+'</span></div>'+
    '<div class="rxatc">'+(f.atc||[]).map(rxAtcPath).join('<br>')+'</div>'+
    '<div class="rxvr">Dosis '+rxBadge(v.d||0)+' Farmacología '+rxBadge(v.f||0)+' Seguridad '+rxBadge(v.s||0)+'</div>'+
-   (rxLv(v)<2?'<div class="note warn" style="margin-top:8px"><strong>No sustituye al vademécum.</strong> Confirma dosis y ajustes con la fuente oficial o con farmacia antes de indicar. Los bloques en «Borrador» aún no se han contrastado.</div>':'')+'</div>';
+   (rxLv(v)===0&&!(f.src&&f.src.length)?'<div class="note bad" style="margin-top:8px"><strong>Ficha rápida sin fuente confirmada.</strong> Se escribió de memoria para tener el vademécum a la mano y no se ha contrastado con una etiqueta o guía. Verifica la dosis, el ajuste renal y las interacciones en la fuente oficial o con farmacia antes de indicar.</div>':'')+(rxLv(v)<2?'<div class="note warn" style="margin-top:8px"><strong>No sustituye al vademécum.</strong> Confirma dosis y ajustes con la fuente oficial o con farmacia antes de indicar. Los bloques en «Borrador» aún no se han contrastado.</div>':'')+'</div>';
   if(f.al&&f.al.length)h+='<div class="card"><h3>Alertas</h3>'+f.al.map(function(x){var a=T.AL[x]||[x,''];return '<details class="rxalr"><summary><span class="rxal rxalb">'+esc(a[0])+'</span></summary><div class="small">'+esc(a[1])+'</div></details>';}).join('')+'</div>';
   h+=rxSec('Cómo actúa',(f.mech?rxTxt(f.mech):'')+(f.et?'<div class="rxet"><b>Etimología.</b> '+esc(f.et)+'</div>':''));
   var pk=f.pk||{};
