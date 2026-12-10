@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "nota": "Escalas clínicas de Limonapp. Un solo archivo para todos los tipos: P puntaje por ítems, C clasificación, A algoritmo o regla de decisión, F fórmula. Ver tools/scales_check.js para el formato y las pruebas.",
+  "scales": [
+    {
+      "id": "edacs",
+      "n": "EDACS",
+      "full": "Emergency Department Assessment of Chest pain Score",
+      "al": ["dolor torácico", "troponina", "alta temprana", "síndrome coronario"],
+      "g": ["urg", "card"],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Puntaje de 0 a más de 30 para clasificar el dolor torácico como de bajo riesgo o no de un evento cardíaco mayor a 30 días.",
+      "cre": { "by": "Than", "y": 2014 },
+      "fields": [
+        { "id": "age", "k": "s", "l": "Edad", "o": [
+          { "l": "18 a 45 años", "v": "a", "pts": 2 },
+          { "l": "46 a 50 años", "v": "b", "pts": 4 },
+          { "l": "51 a 55 años", "v": "c", "pts": 6 },
+          { "l": "56 a 60 años", "v": "d", "pts": 8 },
+          { "l": "61 a 65 años", "v": "e", "pts": 10 },
+          { "l": "66 a 70 años", "v": "f", "pts": 12 },
+          { "l": "71 a 75 años", "v": "g", "pts": 14 },
+          { "l": "76 a 80 años", "v": "h", "pts": 16 },
+          { "l": "81 a 85 años", "v": "i", "pts": 18 },
+          { "l": "86 años o más", "v": "j", "pts": 20 }
+        ] },
+        { "id": "sex", "k": "s", "l": "Sexo", "pf": "sex", "o": [
+          { "l": "Mujer", "v": "F", "pts": 0 },
+          { "l": "Hombre", "v": "M", "pts": 6 }
+        ] },
+        { "id": "rf", "k": "c", "l": "Tiene entre 18 y 50 años y cardiopatía coronaria conocida o 3 o más factores de riesgo (antecedente familiar de coronariopatía, hipercolesterolemia, hipertensión, diabetes, fumador actual)", "pts": 4 },
+        { "id": "dia", "k": "c", "l": "Sudoración (diaforesis) con el dolor", "pts": 3 },
+        { "id": "rad", "k": "c", "l": "El dolor se irradia a brazo, hombro, cuello o mandíbula", "pts": 5 },
+        { "id": "ins", "k": "c", "l": "El dolor apareció o empeora con la inspiración", "pts": -4 },
+        { "id": "pal", "k": "c", "l": "El dolor se reproduce al palpar", "pts": -6 }
+      ],
+      "out": { "u": "puntos", "dec": 0 },
+      "rules": [
+        { "if": "score<16", "t": "Bajo riesgo por puntaje (menos de 16)", "c": "ok", "do": "En el protocolo EDACS-ADP, si además el ECG no muestra isquemia nueva y la troponina es negativa al ingreso y a las 2 h, el paciente se clasifica como de bajo riesgo de evento cardíaco mayor a 30 días y se puede considerar el alta temprana." },
+        { "if": "1", "t": "No es de bajo riesgo (16 o más)", "c": "warn", "do": "No cumple el criterio de alta temprana de este protocolo. Seguir el estudio según el protocolo del servicio." }
+      ],
+      "warn": [
+        "El puntaje por sí solo no alcanza para dar de alta: el protocolo exige además ECG sin isquemia y troponinas seriadas (0 y 2 h).",
+        "Revisa los criterios de inclusión del artículo original antes de aplicarlo a un paciente en particular."
+      ],
+      "refs": [
+        { "t": "Than M, et al. Development and validation of the Emergency Department Assessment of Chest pain Score and 2 h accelerated diagnostic protocol. Emerg Med Australas 2014;26(1):34-44.", "doi": "10.1111/1742-6723.12164", "pmid": "24428678", "kind": "original" }
+      ],
+      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia comprobada en PubMed (revista, año, volumen y páginas). Los puntos y el corte de 16 están escritos de memoria: falta contrastarlos con el texto del artículo y con una guía vigente (Fase 2)." },
+      "lic": ""
+    },
+    {
+      "id": "killip",
+      "n": "Killip-Kimball",
+      "full": "Clasificación de Killip y Kimball",
+      "al": ["infarto", "insuficiencia cardíaca", "choque cardiogénico"],
+      "g": ["card", "urg"],
+      "tanda": 1,
+      "tipo": "C",
+      "d": "Cuatro clases de gravedad de la insuficiencia cardíaca en el infarto agudo de miocardio, según el examen físico.",
+      "cre": { "by": "Killip", "y": 1967 },
+      "fields": [
+        { "id": "cls", "k": "s", "l": "Hallazgos al examen físico", "o": [
+          { "l": "Sin signos de insuficiencia cardíaca", "v": "I" },
+          { "l": "Estertores en las bases pulmonares, galope S3 o ingurgitación yugular", "v": "II" },
+          { "l": "Edema agudo de pulmón franco", "v": "III" },
+          { "l": "Choque cardiogénico: hipotensión con signos de mala perfusión (oliguria, cianosis, piel fría y sudorosa)", "v": "IV" }
+        ] }
+      ],
+      "rules": [
+        { "if": "cls=='I'", "t": "Clase I", "c": "ok", "do": "Sin insuficiencia cardíaca clínica." },
+        { "if": "cls=='II'", "t": "Clase II", "c": "warn", "do": "Insuficiencia cardíaca leve a moderada." },
+        { "if": "cls=='III'", "t": "Clase III", "c": "bad", "do": "Edema pulmonar franco." },
+        { "if": "cls=='IV'", "t": "Clase IV", "c": "bad", "do": "Choque cardiogénico." }
+      ],
+      "warn": [
+        "Describe la gravedad al momento del examen; la fuente no define una conducta específica por clase.",
+        "Es una clasificación de 1967: las cifras de mortalidad de entonces no representan el pronóstico actual."
+      ],
+      "refs": [
+        { "t": "Killip T 3rd, Kimball JT. Treatment of myocardial infarction in a coronary care unit. A two year experience with 250 patients. Am J Cardiol 1967;20(4):457-64.", "doi": "10.1016/0002-9149(67)90023-9", "pmid": "6059183", "kind": "original" }
+      ],
+      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia comprobada en PubMed. La descripción de cada clase está escrita de memoria: falta contrastarla con el artículo o con una guía de infarto vigente (Fase 2)." },
+      "lic": ""
+    },
+    {
+      "id": "cpss",
+      "n": "Cincinnati (CPSS)",
+      "full": "Cincinnati Prehospital Stroke Scale",
+      "al": ["ACV", "ictus", "accidente cerebrovascular", "prehospitalaria"],
+      "g": ["neu", "urg"],
+      "tanda": 2,
+      "tipo": "A",
+      "d": "Regla de 3 signos (cara, brazos y habla): si cualquiera es anormal, hay sospecha de ACV.",
+      "cre": { "by": "Kothari", "y": 1999 },
+      "fields": [
+        { "id": "cara", "k": "c", "l": "Asimetría facial: al mostrar los dientes o sonreír, un lado de la cara no se mueve igual", "pts": 1 },
+        { "id": "brazo", "k": "c", "l": "Caída del brazo: con los ojos cerrados y los brazos estirados 10 segundos, un brazo cae o no se mueve", "pts": 1 },
+        { "id": "habla", "k": "c", "l": "Habla anormal: palabras mal pronunciadas, incorrectas o no habla", "pts": 1 }
+      ],
+      "rules": [
+        { "if": "score>=1", "t": "Positiva: sospecha de ACV", "c": "bad", "do": "Anota la hora en que el paciente fue visto normal por última vez y activa el protocolo de ACV del servicio." },
+        { "if": "1", "t": "Negativa: no descarta un ACV", "c": "info", "do": "Una escala normal no excluye un ACV, sobre todo de circulación posterior. Si hay otros síntomas neurológicos, sigue el estudio." }
+      ],
+      "warn": [
+        "En el estudio de validación, una sola anormalidad tuvo sensibilidad de 66 % y especificidad de 87 % para ACV; fue mejor para circulación anterior (sensibilidad de 88 %).",
+        "Es un tamizaje, no un diagnóstico."
+      ],
+      "refs": [
+        { "t": "Kothari RU, Pancioli A, Liu T, Brott T, Broderick J. Cincinnati Prehospital Stroke Scale: reproducibility and validity. Ann Emerg Med 1999;33(4):373-8.", "doi": "10.1016/s0196-0644(99)70299-4", "pmid": "10092713", "kind": "original" }
+      ],
+      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia y cifras de sensibilidad y especificidad tomadas del resumen en PubMed. La redacción de cada signo y la conducta están escritas de memoria: falta contrastarlas con la guía AHA/ASA 2026 de ACV (Fase 2)." },
+      "lic": ""
+    },
+    {
+      "id": "qtc",
+      "n": "QTc",
+      "full": "Intervalo QT corregido por la frecuencia cardíaca",
+      "al": ["QT largo", "torsades", "electrocardiograma", "Bazett", "Fridericia", "Framingham", "Hodges"],
+      "g": ["card", "urg"],
+      "tanda": 10,
+      "tipo": "F",
+      "d": "Corrige el QT medido en el ECG por la frecuencia cardíaca con la fórmula que elijas.",
+      "cre": { "by": "Bazett", "y": 1920 },
+      "tag": "m",
+      "fields": [
+        { "id": "qt", "k": "n", "l": "QT medido", "u": "ms", "min": 200, "max": 800 },
+        { "id": "hr", "k": "n", "l": "Frecuencia cardíaca", "u": "lpm", "min": 30, "max": 220 },
+        { "id": "m", "k": "s", "l": "Fórmula de corrección", "def": "fri", "o": [
+          { "l": "Fridericia", "v": "fri" },
+          { "l": "Bazett", "v": "baz" },
+          { "l": "Framingham", "v": "fra" },
+          { "l": "Hodges", "v": "hod" }
+        ] },
+        { "id": "sex", "k": "s", "l": "Sexo", "pf": "sex", "o": [
+          { "l": "Hombre", "v": "M" },
+          { "l": "Mujer", "v": "F" }
+        ] }
+      ],
+      "calc": { "vars": [
+        ["rr", "60/hr"],
+        ["qtc", "if(m=='baz', qt/sqrt(rr), if(m=='fri', qt/cbrt(rr), if(m=='fra', qt+154*(1-rr), qt+1.75*(hr-60))))"]
+      ], "score": "qtc" },
+      "out": { "u": "ms", "dec": 0 },
+      "rules": [
+        { "if": "qtc>=500", "t": "Prolongación marcada (500 ms o más)", "c": "bad", "do": "Riesgo alto de arritmia ventricular (torsades de pointes). Revisa fármacos que alargan el QT y los electrolitos (potasio, magnesio, calcio)." },
+        { "if": "sex=='M' && qtc>=450", "t": "Prolongado para un hombre (450 ms o más)", "c": "warn", "do": "Revisa fármacos que alargan el QT y los electrolitos." },
+        { "if": "sex=='F' && qtc>=460", "t": "Prolongado para una mujer (460 ms o más)", "c": "warn", "do": "Revisa fármacos que alargan el QT y los electrolitos." },
+        { "if": "1", "t": "Dentro del rango esperado", "c": "ok", "do": "" }
+      ],
+      "warn": [
+        "Bazett sobrecorrige con frecuencias altas (más de 90 lpm) y subcorrige con frecuencias bajas; Fridericia suele ser preferible en esos rangos.",
+        "Con QRS ancho (bloqueo de rama) o fibrilación auricular, el QT medido no es comparable con estos valores de referencia."
+      ],
+      "refs": [
+        { "t": "Rautaharju PM, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119(10):e241-50.", "doi": "10.1161/CIRCULATIONAHA.108.191096", "pmid": "19228821", "kind": "guia" },
+        { "t": "Bazett HC. An analysis of the time-relations of electrocardiograms. Heart 1920;7:353-70.", "kind": "original" },
+        { "t": "Fridericia LS. Die Systolendauer im Elektrokardiogramm bei normalen Menschen und bei Herzkranken. Acta Med Scand 1920;53:469-86.", "kind": "original" }
+      ],
+      "ver": { "s": "por_verificar", "on": "2026-12-10", "n": "Referencia de la AHA comprobada en PubMed. Las fórmulas y los cortes de 450, 460 y 500 ms están escritos de memoria: falta contrastarlos con el texto de la declaración de 2009 y con la guía ESC vigente, y mostrar ambos si difieren (Fase 2). Las citas de Bazett y Fridericia no se comprobaron." },
+      "lic": ""
+    }
+  ]
+}
