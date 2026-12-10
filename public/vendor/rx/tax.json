@@ -198,7 +198,12 @@
   "V07": "Otros productos no terapéuticos",
   "L03": "Inmunoestimulantes",
   "V04": "Agentes de diagnóstico",
-  "G01": "Antiinfecciosos y antisépticos ginecológicos"
+  "G01": "Antiinfecciosos y antisépticos ginecológicos",
+  "D07": "Corticoides dermatológicos",
+  "D10": "Antiacneicos",
+  "S": "Órganos de los sentidos",
+  "P03": "Ectoparasiticidas",
+  "D08": "Antisépticos y desinfectantes"
  },
  "MC": {
   "cox": "Inhibición de la ciclooxigenasa (AINE)",
@@ -381,7 +386,26 @@
   "dopamina_agon": "Agonista dopaminérgico (inhibe la prolactina)",
   "suplemento_ca": "Suplemento de calcio",
   "vitamina_d": "Vitamina D",
-  "oligoelemento": "Oligoelemento (zinc)"
+  "oligoelemento": "Oligoelemento (zinc)",
+  "tocolitico": "Tocolítico (bloqueador de canales de calcio)",
+  "antiprogestageno": "Antagonista o modulador de progesterona",
+  "antifibrinolitico": "Antifibrinolítico (análogo de lisina)",
+  "antiglaucoma_bb": "Betabloqueador tópico ocular",
+  "analogo_pg_oc": "Análogo de prostaglandina ocular",
+  "midriatico": "Midriático y ciclopléjico (antimuscarínico)",
+  "anestesico_oc": "Anestésico tópico ocular",
+  "descongestionante": "Descongestionante nasal (simpaticomimético)",
+  "corticoide_nasal": "Corticoide nasal",
+  "corticoide_top": "Corticoide tópico",
+  "antifungico_top": "Antifúngico tópico",
+  "retinoide": "Retinoide",
+  "antiseptico": "Antiséptico",
+  "antiparasitario_top": "Antiparasitario tópico",
+  "vitamina_k_m": "Vitamina K (cofactor de factores de coagulación)",
+  "antiemetico_5ht3": "Antagonista del receptor 5-HT3",
+  "antiemetico_nk1": "Antagonista del receptor NK1",
+  "sulfato_mg": "Magnesio (sal de magnesio)",
+  "potasio_rep": "Reposición de potasio"
  },
  "US": {
   "dolor": "Dolor",
@@ -464,7 +488,9 @@
   "cancer": "Cáncer (tratamiento hormonal y de soporte)",
   "anticoncepcion": "Anticoncepción",
   "hemorragia_obst": "Hemorragia posparto y uterotónicos",
-  "hepato": "Hepatopatía y cirrosis"
+  "hepato": "Hepatopatía y cirrosis",
+  "oftalmologia_uso": "Oftalmología (glaucoma e infecciones oculares)",
+  "emesis": "Náuseas y vómito"
  },
  "VIA": {
   "vo": "Oral",
@@ -475,7 +501,11 @@
   "sl": "Sublingual",
   "topica": "Tópica",
   "rectal": "Rectal",
-  "intravesical": "Intravesical"
+  "intravesical": "Intravesical",
+  "vaginal": "Vaginal",
+  "nasal": "Nasal",
+  "oftalmica": "Oftálmica",
+  "dispositivo": "Dispositivo intrauterino"
  },
  "AL": {
   "nefrotox": [
@@ -577,6 +607,22 @@
   "isquemia": [
    "Riesgo de isquemia",
    "Puede causar vasoconstricción e isquemia (corazón, intestino, extremidades); vigila dolor torácico, dolor abdominal y perfusión periférica."
+  ],
+  "trombosis": [
+   "Riesgo trombótico",
+   "Puede aumentar el riesgo de trombosis venosa o arterial; evalúa factores de riesgo antes de indicar."
+  ],
+  "depresion": [
+   "Efectos sobre el ánimo",
+   "Puede causar depresión o cambios del ánimo; pregunta por síntomas y antecedentes psiquiátricos."
+  ],
+  "broncoespasmo": [
+   "Riesgo de broncoespasmo",
+   "Puede desencadenar broncoespasmo en asma o EPOC; evitar o vigilar en enfermedad reactiva de la vía aérea."
+  ],
+  "bradicardia": [
+   "Riesgo de bradicardia",
+   "Puede causar bradicardia o bloqueo; revisa frecuencia cardíaca y ECG."
   ]
  },
  "VERL": {
