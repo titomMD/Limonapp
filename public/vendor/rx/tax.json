@@ -195,7 +195,9 @@
   "H05": "Homeostasis del calcio",
   "M05": "Fármacos para enfermedades óseas",
   "V06": "Nutrientes",
-  "V07": "Otros productos no terapéuticos"
+  "V07": "Otros productos no terapéuticos",
+  "L03": "Inmunoestimulantes",
+  "V04": "Agentes de diagnóstico"
  },
  "MC": {
   "cox": "Inhibición de la ciclooxigenasa (AINE)",
@@ -325,7 +327,39 @@
   "antiprotozoario": "Antiprotozoario nitroimidazólico o relacionado",
   "inh_integrasa": "Inhibidor de la integrasa del VIH",
   "inti": "Inhibidor nucleosídico de la transcriptasa inversa",
-  "antiseptico_top": "Antibiótico o antiséptico tópico"
+  "antiseptico_top": "Antibiótico o antiséptico tópico",
+  "insulina": "Insulina (agonista del receptor de insulina)",
+  "sulfonilurea": "Sulfonilurea (secretagogo de insulina)",
+  "dpp4": "Inhibidor de DPP-4",
+  "glp1": "Agonista del receptor de GLP-1",
+  "hormona_tiroidea": "Hormona tiroidea",
+  "antitiroideo": "Antitiroideo (bloquea la síntesis hormonal)",
+  "bifosfonato": "Bisfosfonato (inhibe la resorción ósea)",
+  "mineralocorticoide": "Mineralocorticoide",
+  "antih2": "Antagonista del receptor H2",
+  "citoprotector": "Citoprotector de la mucosa",
+  "laxante_est": "Laxante estimulante",
+  "laxante_osm": "Laxante osmótico",
+  "opioide_periferico": "Agonista opioide periférico (antidiarreico)",
+  "somatostatina": "Análogo de somatostatina",
+  "procinetico": "Procinético (antagonista D2 periférico)",
+  "corticoide_inh": "Corticoide inhalado",
+  "laba": "Agonista β2 de acción prolongada (LABA)",
+  "antileucotrieno": "Antagonista del receptor de leucotrienos",
+  "metilxantina": "Metilxantina (inhibidor de fosfodiesterasa y antagonista de adenosina)",
+  "lama": "Antimuscarínico de acción prolongada (LAMA)",
+  "mucolitico": "Mucolítico y precursor de glutatión",
+  "antih1_sed": "Antihistamínico H1 de primera generación (sedante)",
+  "hierro": "Hierro (reposición)",
+  "vitamina": "Vitamina / cofactor",
+  "factor_crec": "Factor estimulante de colonias o de eritropoyesis",
+  "antimetabolito": "Inhibidor de la ribonucleótido reductasa",
+  "cristaloide": "Cristaloide (solución de reposición)",
+  "hipertonica": "Solución hipertónica / osmótica",
+  "coloide": "Coloide (proteína plasmática)",
+  "antidoto_adsorb": "Adsorbente del tubo digestivo",
+  "glucagon_m": "Agonista del receptor de glucagón",
+  "alcalinizante_iv": "Alcalinizante intravenoso"
  },
  "US": {
   "dolor": "Dolor",
@@ -392,7 +426,18 @@
   "ets": "Infección de transmisión sexual",
   "tb": "Tuberculosis",
   "parasitos": "Parásitos y malaria",
-  "vih": "VIH"
+  "vih": "VIH",
+  "tiroides": "Enfermedades tiroideas",
+  "osteoporosis": "Osteoporosis",
+  "adrenal": "Insuficiencia suprarrenal",
+  "diarrea": "Diarrea",
+  "hemorragia_digestiva": "Hemorragia digestiva",
+  "hipoglu": "Hipoglucemia",
+  "anemia": "Anemia y déficit vitamínico",
+  "fluidos": "Reposición de volumen y fluidos",
+  "antidoto": "Intoxicación / antídoto",
+  "acidosis": "Acidosis metabólica",
+  "nutricion": "Nutrición y vitaminas"
  },
  "VIA": {
   "vo": "Oral",
@@ -493,6 +538,10 @@
   "hipopotasemia": [
    "Causa hipopotasemia",
    "Puede bajar el potasio o el magnesio; mide electrolitos y repón según la clínica."
+  ],
+  "hipomagnesemia": [
+   "Puede bajar el magnesio",
+   "Con el uso prolongado puede causar hipomagnesemia; si hay arritmia, tetania o hipopotasemia que no corrige, mide el magnesio."
   ]
  },
  "VERL": {
