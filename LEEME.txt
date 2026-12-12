@@ -1,3 +1,18 @@
+LIMONAPP v66 - calculadoras sin BUN: osmolalidad efectiva y Glasgow-Blatchford parcial
+
+QUE CAMBIA EN LA v66 (sobre la v65, que queda incluida)
+  - Osmolalidad serica (calculadora 'osm', mismo id para no perder favoritas ni recientes): el BUN pasa a ser opcional.
+    Con sodio y glucosa ya calcula la osmolalidad EFECTIVA = 2 x Na + glucosa/18 y la marca como "efectiva"; avisa que la total
+    y la brecha osmolar necesitan el BUN. Con BUN muestra la total como resultado principal y la efectiva en el texto.
+    Si la efectiva pasa de 300 (o la total de 320) lo señala como criterio de osmolalidad del estado hiperosmolar.
+    Se renombra a "Osmolalidad serica (efectiva y total) y brecha osmolar" (antes decia osmolaridad con unidad mOsm/kg).
+  - Bibliografia de esa calculadora: se agrega el consenso de crisis hiperglucemicas en adultos ADA/EASD/JBDS/AACE/DTS
+    (Diabetes Care 2024;47:1257, figura 2) como fuente de las formulas y los cortes de 300 y 320 mOsm/kg.
+  - Glasgow-Blatchford: el BUN tambien es opcional. Sin el da un puntaje PARCIAL, dice el rango real (parcial a parcial + 6)
+    y no ofrece "riesgo bajo / ambulatorio" mientras falte. Su referencia ahora incluye los puntos del BUN.
+  - CURB-65 y BISAP no cambian: el BUN ahi es una casilla que se marca o no, nunca bloqueo el calculo.
+  - Service worker: cache limonapp-v66.
+
 LIMONAPP v65 - vademecum ampliado: 227 fichas nuevas en el Recetario (en borrador)
 
 QUE CAMBIA EN LA v65 (sobre la v64, que queda incluida)
