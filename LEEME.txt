@@ -1,3 +1,20 @@
+LIMONAPP v67 - escala GRACE en Calculadoras (Urgencias y Cardiologia)
+
+QUE CAMBIA EN LA v67 (sobre la v66, que queda incluida)
+  - Escala nueva 'grace' en public/vendor/scales/scales.json: GRACE de mortalidad hospitalaria (nomograma de puntos de Granger 2003,
+    GRACE 1.0), con areas Cardiologia y Urgencias. Ocho variables: edad, frecuencia cardiaca, presion sistolica, creatinina (mg/dL),
+    clase de Killip, paro cardiaco al ingreso, desviacion del ST y marcadores elevados. Puntaje de 1 a 372.
+  - Se elige la presentacion: SCA sin elevacion del ST (cortes 108 y 140; mas de 140 = criterio de alto riesgo de la guia ESC 2023,
+    estrategia invasiva en menos de 24 h, clase IIa nivel A) o IAMCEST (cortes 125 y 154 del registro GRACE; no cambian la reperfusion).
+    Cada resultado trae la mortalidad hospitalaria estimada del nomograma original.
+  - Advertencias en la ficha: criterios de muy alto riesgo (invasiva inmediata sin esperar el puntaje), diferencia con GRACE 2.0,
+    origen de los cortes del IAMCEST y conversion de creatinina desde umol/L.
+  - Estado "verificada": puntos contrastados en dos fuentes secundarias que reproducen el nomograma y coherentes con el resumen en
+    PubMed; el texto completo de Granger y de la guia ESC 2023 no se leyo (detalle en "Fuentes y verificacion"). Se ve sin activar
+    "Mostrar escalas en prueba".
+  - Pruebas: 14 casos nuevos en tools/scales_tests.json (limites de 108 y 140, IAMCEST, minimo 1, maximo 372, sin creatinina).
+  - Service worker: cache limonapp-v67.
+
 LIMONAPP v66 - calculadoras sin BUN: osmolalidad efectiva y Glasgow-Blatchford parcial
 
 QUE CAMBIA EN LA v66 (sobre la v65, que queda incluida)

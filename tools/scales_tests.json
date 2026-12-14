@@ -1269,5 +1269,273 @@
   "expect": {
    "c": "bad"
   }
+ },
+ {
+  "id": "grace",
+  "name": "SCASEST, 45 años sin otros hallazgos: 25+3+24+4 = 56, riesgo bajo",
+  "v": {
+   "pres": "sest",
+   "age": 45,
+   "hr": 60,
+   "sbp": 150,
+   "cr": 0.7,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "56",
+   "t": "Riesgo bajo (108 o menos)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "SCASEST con 108 exactos sigue en riesgo bajo: 58+15+34+1",
+  "v": {
+   "pres": "sest",
+   "age": 65,
+   "hr": 95,
+   "sbp": 125,
+   "cr": 0.3,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "108",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "SCASEST, 60 años con troponina: 58+15+34+7+14 = 128, intermedio",
+  "v": {
+   "pres": "sest",
+   "age": 60,
+   "hr": 90,
+   "sbp": 130,
+   "cr": 0.9,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": true
+  },
+  "expect": {
+   "v": "128",
+   "t": "Riesgo intermedio (109 a 140)",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "SCASEST con 140 exactos sigue en intermedio: 75+3+24+10+28",
+  "v": {
+   "pres": "sest",
+   "age": 72,
+   "hr": 60,
+   "sbp": 150,
+   "cr": 1.3,
+   "kil": "I",
+   "arr": false,
+   "st": true,
+   "mk": false
+  },
+  "expect": {
+   "v": "140",
+   "t": "Riesgo intermedio (109 a 140)",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "SCASEST, Killip II y troponina: 58+9+34+7+20+14 = 142, alto",
+  "v": {
+   "pres": "sest",
+   "age": 66,
+   "hr": 72,
+   "sbp": 128,
+   "cr": 1.0,
+   "kil": "II",
+   "arr": false,
+   "st": false,
+   "mk": true
+  },
+  "expect": {
+   "v": "142",
+   "t": "Riesgo alto (más de 140)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "SCASEST con ST y troponina: 58+9+34+7+28+14 = 150, alto",
+  "v": {
+   "pres": "sest",
+   "age": 65,
+   "hr": 80,
+   "sbp": 130,
+   "cr": 1.0,
+   "kil": "I",
+   "arr": false,
+   "st": true,
+   "mk": true
+  },
+  "expect": {
+   "v": "150",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "IAMCEST grave: 91+24+53+21+39+39+28+14 = 309",
+  "v": {
+   "pres": "cest",
+   "age": 80,
+   "hr": 110,
+   "sbp": 90,
+   "cr": 2.5,
+   "kil": "III",
+   "arr": true,
+   "st": true,
+   "mk": true
+  },
+  "expect": {
+   "v": "309",
+   "t": "IAMCEST: riesgo alto (más de 154)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "IAMCEST, 50 años estable: 41+9+34+7+28+14 = 133, intermedio",
+  "v": {
+   "pres": "cest",
+   "age": 50,
+   "hr": 75,
+   "sbp": 130,
+   "cr": 1.0,
+   "kil": "I",
+   "arr": false,
+   "st": true,
+   "mk": true
+  },
+  "expect": {
+   "v": "133",
+   "t": "IAMCEST: riesgo intermedio (126 a 154)",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "IAMCEST, 40 años: 25+3+24+4+28 = 84, bajo",
+  "v": {
+   "pres": "cest",
+   "age": 40,
+   "hr": 60,
+   "sbp": 145,
+   "cr": 0.5,
+   "kil": "I",
+   "arr": false,
+   "st": true,
+   "mk": false
+  },
+  "expect": {
+   "v": "84",
+   "t": "IAMCEST: riesgo bajo (125 o menos)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "máximo teórico: 372",
+  "v": {
+   "pres": "sest",
+   "age": 95,
+   "hr": 210,
+   "sbp": 70,
+   "cr": 5,
+   "kil": "IV",
+   "arr": true,
+   "st": true,
+   "mk": true
+  },
+  "expect": {
+   "v": "372",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "mínimo: 25 años, FC 40, PAS 210, Cr 0,3, Killip I = 1",
+  "v": {
+   "pres": "sest",
+   "age": 25,
+   "hr": 40,
+   "sbp": 210,
+   "cr": 0.3,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "1",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "cada rango incluye su límite inferior: 30 años, FC 50, PAS 80, Cr 0,4 = 8+3+53+4 = 68",
+  "v": {
+   "pres": "sest",
+   "age": 30,
+   "hr": 50,
+   "sbp": 80,
+   "cr": 0.4,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "68"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "límites altos: 90 años, FC 200, PAS 200, Cr 4 = 100+46+0+28 = 174",
+  "v": {
+   "pres": "sest",
+   "age": 90,
+   "hr": 200,
+   "sbp": 200,
+   "cr": 4,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": false
+  },
+  "expect": {
+   "v": "174",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "grace",
+  "name": "sin creatinina no calcula",
+  "v": {
+   "pres": "sest",
+   "age": 45,
+   "hr": 60,
+   "sbp": 150,
+   "kil": "I",
+   "arr": false,
+   "st": false,
+   "mk": false
+  },
+  "expect": "null"
  }
 ]

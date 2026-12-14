@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "nota": "Escalas clínicas de Limonapp. Un solo archivo para todos los tipos: P puntaje por ítems, C clasificación, A algoritmo o regla de decisión, F fórmula. Ver tools/scales_check.js para el formato y las pruebas.",
   "scales": [
     {
@@ -393,6 +393,223 @@
         "s": "por_verificar",
         "on": "2026-12-10",
         "n": "Las 7 variables, el punto por variable y las tasas de evento (4,7; 8,3; 13,2; 19,9; 26,2; 40,9 %) se leyeron en el resumen en PubMed. Falta el texto completo para confirmar la lista exacta de factores de riesgo y contrastar con una guía vigente."
+      },
+      "lic": ""
+    },
+    {
+      "id": "grace",
+      "n": "GRACE (mortalidad hospitalaria en SCA)",
+      "full": "Global Registry of Acute Coronary Events: puntaje de riesgo de muerte hospitalaria (Granger 2003)",
+      "al": [
+        "GRACE",
+        "síndrome coronario agudo",
+        "SCA",
+        "IAMSEST",
+        "SCASEST",
+        "angina inestable",
+        "IAMCEST",
+        "estratificación de riesgo",
+        "estrategia invasiva"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Ocho variables del ingreso que estiman el riesgo de muerte hospitalaria en todo el espectro del síndrome coronario agudo. En el SCA sin elevación del ST, un puntaje mayor de 140 es criterio de alto riesgo para la estrategia invasiva temprana (guía ESC 2023).",
+      "cre": {
+        "by": "Granger",
+        "y": 2003
+      },
+      "fields": [
+        {
+          "id": "pres",
+          "k": "s",
+          "l": "Presentación",
+          "o": [
+            {
+              "l": "SCA sin elevación del ST (IAMSEST o angina inestable)",
+              "v": "sest"
+            },
+            {
+              "l": "Infarto con elevación del ST (IAMCEST)",
+              "v": "cest"
+            }
+          ]
+        },
+        {
+          "id": "age",
+          "k": "n",
+          "l": "Edad",
+          "u": "años",
+          "min": 18,
+          "max": 120,
+          "pf": "age"
+        },
+        {
+          "id": "hr",
+          "k": "n",
+          "l": "Frecuencia cardíaca al ingreso",
+          "u": "lpm",
+          "min": 20,
+          "max": 300
+        },
+        {
+          "id": "sbp",
+          "k": "n",
+          "l": "Presión arterial sistólica al ingreso",
+          "u": "mmHg",
+          "min": 30,
+          "max": 300
+        },
+        {
+          "id": "cr",
+          "k": "n",
+          "l": "Creatinina sérica inicial",
+          "u": "mg/dL",
+          "min": 0.1,
+          "max": 25
+        },
+        {
+          "id": "kil",
+          "k": "s",
+          "l": "Clase de Killip al ingreso",
+          "o": [
+            {
+              "l": "I: sin signos de insuficiencia cardíaca",
+              "v": "I",
+              "pts": 0
+            },
+            {
+              "l": "II: estertores, galope S3 o ingurgitación yugular",
+              "v": "II",
+              "pts": 20
+            },
+            {
+              "l": "III: edema agudo de pulmón",
+              "v": "III",
+              "pts": 39
+            },
+            {
+              "l": "IV: choque cardiogénico",
+              "v": "IV",
+              "pts": 59
+            }
+          ]
+        },
+        {
+          "id": "arr",
+          "k": "c",
+          "l": "Paro cardíaco al ingreso",
+          "pts": 39
+        },
+        {
+          "id": "st",
+          "k": "c",
+          "l": "Desviación del segmento ST (elevación o depresión)",
+          "pts": 28
+        },
+        {
+          "id": "mk",
+          "k": "c",
+          "l": "Marcadores cardíacos iniciales elevados (troponina o CK-MB)",
+          "pts": 14
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "pa",
+            "if(age<30,0,if(age<40,8,if(age<50,25,if(age<60,41,if(age<70,58,if(age<80,75,if(age<90,91,100)))))))"
+          ],
+          [
+            "ph",
+            "if(hr<50,0,if(hr<70,3,if(hr<90,9,if(hr<110,15,if(hr<150,24,if(hr<200,38,46))))))"
+          ],
+          [
+            "ps",
+            "if(sbp<80,58,if(sbp<100,53,if(sbp<120,43,if(sbp<140,34,if(sbp<160,24,if(sbp<200,10,0))))))"
+          ],
+          [
+            "pc",
+            "if(cr<0.4,1,if(cr<0.8,4,if(cr<1.2,7,if(cr<1.6,10,if(cr<2,13,if(cr<4,21,28))))))"
+          ]
+        ],
+        "score": "score+pa+ph+ps+pc"
+      },
+      "out": {
+        "u": "puntos (1 a 372)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "pres=='sest' && score<=108",
+          "t": "Riesgo bajo (108 o menos)",
+          "c": "ok",
+          "do": "Mortalidad hospitalaria estimada menor de 1 % (en el nomograma: 60 o menos ≈ 0,2 %; 80 ≈ 0,4 %; 100 ≈ 0,8 %). El riesgo bajo por GRACE no basta para dar de alta: decide el algoritmo de troponina, el ECG seriado y la clínica."
+        },
+        {
+          "if": "pres=='sest' && score<=140",
+          "t": "Riesgo intermedio (109 a 140)",
+          "c": "warn",
+          "do": "Mortalidad hospitalaria estimada de 1 a 3 % (110 ≈ 1,1 %; 120 ≈ 1,6 %; 130 ≈ 2,1 %; 140 ≈ 2,9 %). No cumple el criterio GRACE de alto riesgo; la guía ESC 2023 igual considera la estrategia invasiva en menos de 24 h si hay otro criterio de alto riesgo: IAMSEST confirmado por troponina, cambios dinámicos del ST o de la onda T, o elevación transitoria del ST."
+        },
+        {
+          "if": "pres=='sest'",
+          "t": "Riesgo alto (más de 140)",
+          "c": "bad",
+          "do": "Mortalidad hospitalaria estimada mayor de 3 % (150 ≈ 3,9 %; 170 ≈ 7,3 %; 200 ≈ 18 %; 250 o más ≥ 52 %). Es criterio de alto riesgo en la guía ESC 2023: se debe considerar la estrategia invasiva temprana, en menos de 24 h (clase IIa, nivel A)."
+        },
+        {
+          "if": "score<=125",
+          "t": "IAMCEST: riesgo bajo (125 o menos)",
+          "c": "ok",
+          "do": "Mortalidad hospitalaria estimada menor de 2 %. En el IAM con elevación del ST el puntaje informa el pronóstico, pero no cambia la indicación de reperfusión urgente."
+        },
+        {
+          "if": "score<=154",
+          "t": "IAMCEST: riesgo intermedio (126 a 154)",
+          "c": "warn",
+          "do": "Mortalidad hospitalaria estimada de 2 a 5 %. No cambia la indicación de reperfusión urgente."
+        },
+        {
+          "if": "1",
+          "t": "IAMCEST: riesgo alto (más de 154)",
+          "c": "bad",
+          "do": "Mortalidad hospitalaria estimada mayor de 5 %. No cambia la indicación de reperfusión urgente."
+        }
+      ],
+      "warn": [
+        "Si hay criterios de muy alto riesgo (inestabilidad hemodinámica o choque cardiogénico, dolor recurrente o refractario, arritmias que amenazan la vida, complicaciones mecánicas, insuficiencia cardíaca aguda por isquemia o elevación intermitente del ST), la guía ESC 2023 indica estrategia invasiva inmediata (menos de 2 h) sin esperar el puntaje.",
+        "Es el nomograma de puntos de GRACE 1.0 (Granger 2003), el que define el corte de 140. La calculadora en línea GRACE 2.0 usa las variables como continuas y puede dar un número algo distinto; la guía ESC 2023 menciona ambas.",
+        "Los cortes de 108 y 140 son para el SCA sin elevación del ST; los de 125 y 154 para el IAMCEST son los del registro GRACE reproducidos en fuentes secundarias y no aparecen en la guía ESC 2023.",
+        "Las probabilidades por puntaje son las del nomograma original, derivado en 1999 a 2001 con troponina convencional: pueden sobrestimar el riesgo con el tratamiento actual.",
+        "Para la creatinina en µmol/L, divide entre 88,4 para pasarla a mg/dL."
+      ],
+      "refs": [
+        {
+          "t": "Granger CB, et al. Predictors of hospital mortality in the global registry of acute coronary events. Arch Intern Med 2003;163(19):2345-53.",
+          "doi": "10.1001/archinte.163.19.2345",
+          "pmid": "14581255",
+          "kind": "original"
+        },
+        {
+          "t": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44(38):3720-3826.",
+          "doi": "10.1093/eurheartj/ehad191",
+          "pmid": "37622654",
+          "kind": "guia"
+        },
+        {
+          "t": "Mehta SR, et al. Early versus delayed invasive intervention in acute coronary syndromes (TIMACS). N Engl J Med 2009;360(21):2165-75.",
+          "pmid": "19458363",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Puntos y rangos de las 8 variables, máximo de 372 y probabilidad de muerte por puntaje contrastados en dos fuentes secundarias independientes que reproducen el nomograma de Granger 2003 (coinciden entre sí), y coherentes con las razones de momios del resumen en PubMed. Cortes 108 y 140 en SCASEST y criterio GRACE > 140 (clase IIa, nivel A) de la guía ESC 2023 tomados de una revisión en PubMed Central (J Clin Med 2024;13:1885, doi 10.3390/jcm13071885) y fuentes secundarias. No se leyó el texto completo de Granger ni de la guía. Los límites exactos de cada rango (por ejemplo, si 30 años suma 0 u 8) varían entre reproducciones: aquí cada rango incluye su límite inferior."
       },
       "lic": ""
     },
