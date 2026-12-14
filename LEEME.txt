@@ -1,4 +1,4 @@
-LIMONAPP v67 - escala GRACE en Calculadoras (Urgencias y Cardiologia)
+LIMONAPP v67 - escalas GRACE y CRUSADE; TIMI (SCASEST) y Killip verificadas (Urgencias y Cardiologia)
 
 QUE CAMBIA EN LA v67 (sobre la v66, que queda incluida)
   - Escala nueva 'grace' en public/vendor/scales/scales.json: GRACE de mortalidad hospitalaria (nomograma de puntos de Granger 2003,
@@ -13,6 +13,15 @@ QUE CAMBIA EN LA v67 (sobre la v66, que queda incluida)
     PubMed; el texto completo de Granger y de la guia ESC 2023 no se leyo (detalle en "Fuentes y verificacion"). Se ve sin activar
     "Mostrar escalas en prueba".
   - Pruebas: 14 casos nuevos en tools/scales_tests.json (limites de 108 y 140, IAMCEST, minimo 1, maximo 372, sin creatinina).
+  - Escala nueva 'crusade': riesgo basal de sangrado mayor intrahospitalario en SCA sin elevacion del ST (Subherwal 2009).
+    Ocho variables: hematocrito, depuracion de creatinina (Cockcroft-Gault calculada con edad, peso, creatinina y sexo), FC,
+    sexo, signos de IC, enfermedad vascular previa, diabetes y PAS. Puntaje 1 a 100; categorias muy bajo (20 o menos), bajo
+    (21 a 30), moderado (31 a 40), alto (41 a 50) y muy alto (mas de 50) con el sangrado de la cohorte de derivacion.
+    Verificada con el texto completo del articulo original en PubMed Central. 7 pruebas nuevas.
+  - TIMI para SCASEST ('timi_nste') y Killip-Kimball ('killip') pasan de "por verificar" a "verificada", asi que ya se ven sin
+    activar "Mostrar escalas en prueba". TIMI suma la categoria de riesgo (bajo 0 a 2, intermedio 3 a 4, alto 5 a 7) y precisa
+    el corte del ST (0,5 mm o mas). Killip describe cada clase (estertores, S3, ingurgitacion yugular, edema pulmonar, choque con
+    PAS menor de 90) y suma la referencia de la Sociedad Cardiologica de la India 2017.
   - Service worker: cache limonapp-v67.
 
 LIMONAPP v66 - calculadoras sin BUN: osmolalidad efectiva y Glasgow-Blatchford parcial

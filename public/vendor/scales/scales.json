@@ -210,15 +210,15 @@
               "v": "I"
             },
             {
-              "l": "Estertores en las bases pulmonares, galope S3 o ingurgitación yugular",
+              "l": "Insuficiencia cardíaca leve a moderada: estertores en las bases pulmonares, galope S3 o presión venosa yugular elevada",
               "v": "II"
             },
             {
-              "l": "Edema agudo de pulmón franco",
+              "l": "Edema agudo de pulmón: estertores en más de la mitad de los campos pulmonares",
               "v": "III"
             },
             {
-              "l": "Choque cardiogénico: hipotensión con signos de mala perfusión (oliguria, cianosis, piel fría y sudorosa)",
+              "l": "Choque cardiogénico: presión sistólica menor de 90 mmHg con signos de mala perfusión (oliguria, cianosis, piel fría y sudorosa)",
               "v": "IV"
             }
           ]
@@ -260,12 +260,17 @@
           "doi": "10.1016/0002-9149(67)90023-9",
           "pmid": "6059183",
           "kind": "original"
+        },
+        {
+          "t": "Guha S, et al. Cardiological Society of India: position statement for the management of ST elevation myocardial infarction in India. Indian Heart J 2017;69(Suppl 1):S63-S97 (Tabla 7).",
+          "doi": "10.1016/j.ihj.2017.03.006",
+          "kind": "guia"
         }
       ],
       "ver": {
-        "s": "por_verificar",
-        "on": "2026-12-10",
-        "n": "Referencia comprobada en PubMed. La descripción de cada clase está escrita de memoria: falta contrastarla con el artículo o con una guía de infarto vigente (Fase 2)."
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Las cuatro clases coinciden en dos fuentes que citan el artículo original: la Tabla 7 de la declaración de la Sociedad Cardiológica de la India 2017 (PubMed Central) y el Manual MSD, que reproduce la tabla de Killip y Kimball 1967. La referencia original se comprobó en PubMed; su texto completo no se leyó."
       },
       "lic": ""
     },
@@ -286,7 +291,7 @@
       ],
       "tanda": 1,
       "tipo": "P",
-      "d": "Siete variables, un punto cada una: riesgo a 14 días de muerte, infarto nuevo o recurrente o isquemia grave que requiera revascularización urgente.",
+      "d": "Siete variables, un punto cada una: riesgo a 14 días de muerte, infarto nuevo o recurrente o isquemia grave que requiera revascularización urgente. Riesgo bajo de 0 a 2, intermedio de 3 a 4 y alto de 5 a 7.",
       "cre": {
         "by": "Antman",
         "y": 2000
@@ -307,13 +312,13 @@
         {
           "id": "st50",
           "k": "c",
-          "l": "Estenosis coronaria previa de 50 % o más",
+          "l": "Enfermedad coronaria conocida (estenosis previa de 50 % o más)",
           "pts": 1
         },
         {
           "id": "stdev",
           "k": "c",
-          "l": "Desviación del segmento ST en el ECG de ingreso",
+          "l": "Desviación del segmento ST de 0,5 mm o más en el ECG de ingreso",
           "pts": 1
         },
         {
@@ -344,37 +349,37 @@
           "if": "score<=1",
           "t": "0 o 1 punto",
           "c": "ok",
-          "do": "Eventos a 14 días en la cohorte de derivación: 4,7 %."
+          "do": "Eventos a 14 días en la cohorte de derivación: 4,7 %. Riesgo bajo (0 a 2 puntos)."
         },
         {
           "if": "score==2",
           "t": "2 puntos",
           "c": "ok",
-          "do": "Eventos a 14 días: 8,3 %."
+          "do": "Eventos a 14 días: 8,3 %. Riesgo bajo (0 a 2 puntos)."
         },
         {
           "if": "score==3",
           "t": "3 puntos",
           "c": "warn",
-          "do": "Eventos a 14 días: 13,2 %."
+          "do": "Eventos a 14 días: 13,2 %. Riesgo intermedio (3 a 4 puntos)."
         },
         {
           "if": "score==4",
           "t": "4 puntos",
           "c": "warn",
-          "do": "Eventos a 14 días: 19,9 %."
+          "do": "Eventos a 14 días: 19,9 %. Riesgo intermedio (3 a 4 puntos)."
         },
         {
           "if": "score==5",
           "t": "5 puntos",
           "c": "bad",
-          "do": "Eventos a 14 días: 26,2 %."
+          "do": "Eventos a 14 días: 26,2 %. Riesgo alto (5 a 7 puntos)."
         },
         {
           "if": "1",
           "t": "6 o 7 puntos",
           "c": "bad",
-          "do": "Eventos a 14 días: 40,9 %."
+          "do": "Eventos a 14 días: 40,9 %. Riesgo alto (5 a 7 puntos)."
         }
       ],
       "warn": [
@@ -390,9 +395,9 @@
         }
       ],
       "ver": {
-        "s": "por_verificar",
-        "on": "2026-12-10",
-        "n": "Las 7 variables, el punto por variable y las tasas de evento (4,7; 8,3; 13,2; 19,9; 26,2; 40,9 %) se leyeron en el resumen en PubMed. Falta el texto completo para confirmar la lista exacta de factores de riesgo y contrastar con una guía vigente."
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Las 7 variables y las tasas de evento a 14 días (4,7; 8,3; 13,2; 19,9; 26,2; 40,9 %) se leyeron en el resumen en PubMed. La lista de los 5 factores de riesgo coronario, el corte de 0,5 mm del ST y las categorías bajo (0 a 2), intermedio (3 a 4) y alto (5 a 7) coinciden en el Manual MSD (que cita a Antman 2000) y en una revisión en PubMed Central (Chin Med J / ECC 2009, tabla 2). El texto completo del artículo no se leyó."
       },
       "lic": ""
     },
@@ -610,6 +615,205 @@
         "s": "verificada",
         "on": "2026-12-14",
         "n": "Puntos y rangos de las 8 variables, máximo de 372 y probabilidad de muerte por puntaje contrastados en dos fuentes secundarias independientes que reproducen el nomograma de Granger 2003 (coinciden entre sí), y coherentes con las razones de momios del resumen en PubMed. Cortes 108 y 140 en SCASEST y criterio GRACE > 140 (clase IIa, nivel A) de la guía ESC 2023 tomados de una revisión en PubMed Central (J Clin Med 2024;13:1885, doi 10.3390/jcm13071885) y fuentes secundarias. No se leyó el texto completo de Granger ni de la guía. Los límites exactos de cada rango (por ejemplo, si 30 años suma 0 u 8) varían entre reproducciones: aquí cada rango incluye su límite inferior."
+      },
+      "lic": ""
+    },
+    {
+      "id": "crusade",
+      "n": "CRUSADE (riesgo de sangrado mayor en SCASEST)",
+      "full": "CRUSADE bleeding score: sangrado mayor intrahospitalario en el síndrome coronario agudo sin elevación del ST",
+      "al": [
+        "CRUSADE",
+        "sangrado",
+        "hemorragia",
+        "SCASEST",
+        "IAMSEST",
+        "antitrombóticos",
+        "anticoagulación"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Ocho variables del ingreso que estiman el riesgo basal de sangrado mayor durante la hospitalización en el SCA sin elevación del ST. No incluye el tratamiento (antitrombóticos ni cateterismo).",
+      "cre": {
+        "by": "Subherwal",
+        "y": 2009
+      },
+      "fields": [
+        {
+          "id": "hct",
+          "k": "n",
+          "l": "Hematocrito al ingreso",
+          "u": "%",
+          "min": 10,
+          "max": 70
+        },
+        {
+          "id": "age",
+          "k": "n",
+          "l": "Edad (para la depuración de creatinina)",
+          "u": "años",
+          "min": 18,
+          "max": 120,
+          "pf": "age"
+        },
+        {
+          "id": "wt",
+          "k": "n",
+          "l": "Peso (para la depuración de creatinina)",
+          "u": "kg",
+          "min": 25,
+          "max": 300
+        },
+        {
+          "id": "cre",
+          "k": "n",
+          "l": "Creatinina sérica",
+          "u": "mg/dL",
+          "min": 0.1,
+          "max": 25
+        },
+        {
+          "id": "sex",
+          "k": "s",
+          "l": "Sexo",
+          "pf": "sex",
+          "o": [
+            {
+              "l": "Hombre",
+              "v": "M",
+              "pts": 0
+            },
+            {
+              "l": "Mujer",
+              "v": "F",
+              "pts": 8
+            }
+          ]
+        },
+        {
+          "id": "hr",
+          "k": "n",
+          "l": "Frecuencia cardíaca al ingreso",
+          "u": "lpm",
+          "min": 20,
+          "max": 300
+        },
+        {
+          "id": "sbp",
+          "k": "n",
+          "l": "Presión arterial sistólica al ingreso",
+          "u": "mmHg",
+          "min": 30,
+          "max": 300
+        },
+        {
+          "id": "chf",
+          "k": "c",
+          "l": "Signos de insuficiencia cardíaca al ingreso",
+          "pts": 7
+        },
+        {
+          "id": "pvd",
+          "k": "c",
+          "l": "Enfermedad vascular previa (ACV previo o enfermedad arterial periférica)",
+          "pts": 6
+        },
+        {
+          "id": "dm",
+          "k": "c",
+          "l": "Diabetes mellitus",
+          "pts": 6
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "crcl",
+            "((140-age)*wt/(72*cre))*if(sex=='F',0.85,1)"
+          ],
+          [
+            "ph",
+            "if(hct<31,9,if(hct<34,7,if(hct<37,3,if(hct<40,2,0))))"
+          ],
+          [
+            "pc",
+            "if(crcl<=15,39,if(crcl<=30,35,if(crcl<=60,28,if(crcl<=90,17,if(crcl<=120,7,0)))))"
+          ],
+          [
+            "pf",
+            "if(hr<=70,0,if(hr<=80,1,if(hr<=90,3,if(hr<=100,6,if(hr<=110,8,if(hr<=120,10,11))))))"
+          ],
+          [
+            "pp",
+            "if(sbp<=90,10,if(sbp<=100,8,if(sbp<=120,5,if(sbp<=180,1,if(sbp<=200,3,5)))))"
+          ]
+        ],
+        "score": "score+ph+pc+pf+pp"
+      },
+      "out": {
+        "u": "puntos (1 a 100)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score<=20",
+          "t": "Riesgo muy bajo (20 o menos)",
+          "c": "ok",
+          "do": "Sangrado mayor intrahospitalario de 3,1 % en la cohorte de derivación."
+        },
+        {
+          "if": "score<=30",
+          "t": "Riesgo bajo (21 a 30)",
+          "c": "ok",
+          "do": "Sangrado mayor intrahospitalario de 5,5 % en la cohorte de derivación."
+        },
+        {
+          "if": "score<=40",
+          "t": "Riesgo moderado (31 a 40)",
+          "c": "warn",
+          "do": "Sangrado mayor intrahospitalario de 8,6 % en la cohorte de derivación."
+        },
+        {
+          "if": "score<=50",
+          "t": "Riesgo alto (41 a 50)",
+          "c": "bad",
+          "do": "Sangrado mayor intrahospitalario de 11,9 % en la cohorte de derivación. Pesa el riesgo al elegir antitrombóticos, acceso radial y duración de la terapia."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo muy alto (más de 50)",
+          "c": "bad",
+          "do": "Sangrado mayor intrahospitalario de 19,5 % en la cohorte de derivación. Pesa el riesgo al elegir antitrombóticos, acceso radial y duración de la terapia."
+        }
+      ],
+      "warn": [
+        "La depuración de creatinina se calcula aquí con Cockcroft-Gault y el peso que escribas; el artículo no dice qué peso usó.",
+        "Derivado en el registro CRUSADE (EE. UU., 2003 a 2006) con SCA sin elevación del ST; excluyó a quienes tomaban warfarina. No está validado en el IAMCEST.",
+        "Sangrado mayor del estudio: hemorragia intracraneal, retroperitoneal documentada, caída del hematocrito de 12 % o más, o transfusión en condiciones definidas.",
+        "La guía ESC 2023 no pide un puntaje específico de sangrado; para el riesgo a largo plazo con antiagregación usa los criterios ARC-HBR."
+      ],
+      "refs": [
+        {
+          "t": "Subherwal S, et al. Baseline risk of major bleeding in non-ST-segment-elevation myocardial infarction: the CRUSADE (Can Rapid risk stratification of Unstable angina patients Suppress ADverse outcomes with Early implementation of the ACC/AHA Guidelines) Bleeding Score. Circulation 2009;119(14):1873-82.",
+          "doi": "10.1161/CIRCULATIONAHA.108.828541",
+          "pmid": "19332461",
+          "kind": "original"
+        },
+        {
+          "t": "Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44(38):3720-3826.",
+          "doi": "10.1093/eurheartj/ehad191",
+          "pmid": "37622654",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Variables, rangos, puntos (Tabla 4), categorías y tasas de sangrado de la cohorte de derivación leídos en el artículo original en PubMed Central (PMC3767035), con la definición de enfermedad vascular previa y el uso de Cockcroft-Gault. La mención de ARC-HBR de la guía ESC 2023 no se contrastó con el texto de la guía."
       },
       "lic": ""
     },

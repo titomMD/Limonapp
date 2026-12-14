@@ -1537,5 +1537,146 @@
    "mk": false
   },
   "expect": "null"
+ },
+ {
+  "id": "crusade",
+  "name": "hombre de 50 años sin hallazgos: 0+7+0+1 = 8, riesgo muy bajo",
+  "v": {
+   "hct": 42,
+   "age": 50,
+   "wt": 80,
+   "cre": 1.0,
+   "sex": "M",
+   "hr": 70,
+   "sbp": 130,
+   "chf": false,
+   "pvd": false,
+   "dm": false
+  },
+  "expect": {
+   "v": "8",
+   "t": "Riesgo muy bajo (20 o menos)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "crusade",
+  "name": "riesgo bajo: Hto 38 (2), DCr 100 (7), FC 95 (6), PAS 100 (8) = 23",
+  "v": {
+   "hct": 38,
+   "age": 50,
+   "wt": 80,
+   "cre": 1.0,
+   "sex": "M",
+   "hr": 95,
+   "sbp": 100,
+   "chf": false,
+   "pvd": false,
+   "dm": false
+  },
+  "expect": {
+   "v": "23",
+   "t": "Riesgo bajo (21 a 30)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "crusade",
+  "name": "DCr exacta de 60 da 28 puntos; total 35, moderado",
+  "v": {
+   "hct": 35,
+   "age": 68,
+   "wt": 60,
+   "cre": 1.0,
+   "sex": "M",
+   "hr": 85,
+   "sbp": 150,
+   "chf": false,
+   "pvd": false,
+   "dm": false
+  },
+  "expect": {
+   "v": "35",
+   "t": "Riesgo moderado (31 a 40)",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "crusade",
+  "name": "Hto 31 da 7; con diabetes e IC suma 45, alto",
+  "v": {
+   "hct": 31,
+   "age": 60,
+   "wt": 72,
+   "cre": 1.0,
+   "sex": "M",
+   "hr": 90,
+   "sbp": 110,
+   "chf": true,
+   "pvd": false,
+   "dm": true
+  },
+  "expect": {
+   "v": "45",
+   "t": "Riesgo alto (41 a 50)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "crusade",
+  "name": "mujer de 80 años con todo: 35+9+10+8+8+7+6+6 = 89, muy alto",
+  "v": {
+   "hct": 30,
+   "age": 80,
+   "wt": 60,
+   "cre": 1.5,
+   "sex": "F",
+   "hr": 115,
+   "sbp": 95,
+   "chf": true,
+   "pvd": true,
+   "dm": true
+  },
+  "expect": {
+   "v": "89",
+   "t": "Riesgo muy alto (más de 50)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "crusade",
+  "name": "PAS de 201 o más suma 5 y FC de 121 suma 11",
+  "v": {
+   "hct": 45,
+   "age": 40,
+   "wt": 90,
+   "cre": 0.9,
+   "sex": "M",
+   "hr": 130,
+   "sbp": 210,
+   "chf": false,
+   "pvd": false,
+   "dm": false
+  },
+  "expect": {
+   "v": "16",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "crusade",
+  "name": "sin peso no calcula",
+  "v": {
+   "hct": 40,
+   "age": 50,
+   "cre": 1.0,
+   "sex": "M",
+   "hr": 70,
+   "sbp": 130,
+   "chf": false,
+   "pvd": false,
+   "dm": false
+  },
+  "expect": "null"
  }
 ]
