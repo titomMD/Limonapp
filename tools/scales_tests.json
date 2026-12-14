@@ -1678,5 +1678,861 @@
    "dm": false
   },
   "expect": "null"
+ },
+ {
+  "id": "timi_stemi",
+  "name": "0 puntos",
+  "v": {
+   "dhta": false,
+   "pas": false,
+   "fc": false,
+   "kil": false,
+   "peso": false,
+   "ant": false,
+   "tiempo": false,
+   "age": "0"
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 puntos",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "timi_stemi",
+  "name": "máximo 14",
+  "v": {
+   "dhta": true,
+   "pas": true,
+   "fc": true,
+   "kil": true,
+   "peso": true,
+   "ant": true,
+   "tiempo": true,
+   "age": "2"
+  },
+  "expect": {
+   "v": "14",
+   "t": "Más de 8 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "timi_stemi",
+  "name": "4 puntos",
+  "v": {
+   "dhta": false,
+   "pas": false,
+   "fc": false,
+   "kil": true,
+   "peso": false,
+   "ant": false,
+   "tiempo": false,
+   "age": "1"
+  },
+  "expect": {
+   "v": "4",
+   "t": "4 puntos",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "timi_stemi",
+  "name": "6 puntos",
+  "v": {
+   "dhta": false,
+   "pas": true,
+   "fc": false,
+   "kil": false,
+   "peso": false,
+   "ant": false,
+   "tiempo": false,
+   "age": "2"
+  },
+  "expect": {
+   "v": "6",
+   "t": "6 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ccthr",
+  "name": "sin factores",
+  "v": {
+   "g15": false,
+   "frab": false,
+   "base": false,
+   "vom": false,
+   "edad": false,
+   "amn": false,
+   "mec": false
+  },
+  "expect": {
+   "t": "Sin factores: la regla no indica TC",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ccthr",
+  "name": "vómito alto",
+  "v": {
+   "g15": false,
+   "frab": false,
+   "base": false,
+   "vom": true,
+   "edad": false,
+   "amn": false,
+   "mec": false
+  },
+  "expect": {
+   "t": "TC indicada: riesgo alto",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ccthr",
+  "name": "mecanismo medio",
+  "v": {
+   "g15": false,
+   "frab": false,
+   "base": false,
+   "vom": false,
+   "edad": false,
+   "amn": false,
+   "mec": true
+  },
+  "expect": {
+   "t": "TC indicada: riesgo medio",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "ccsr",
+  "name": "riesgo alto",
+  "v": {
+   "ar": true,
+   "bajo": true,
+   "rota": true
+  },
+  "expect": {
+   "t": "Imagen indicada",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ccsr",
+  "name": "sin bajo riesgo",
+  "v": {
+   "ar": false,
+   "bajo": false,
+   "rota": true
+  },
+  "expect": {
+   "t": "Imagen indicada",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ccsr",
+  "name": "no rota",
+  "v": {
+   "ar": false,
+   "bajo": true,
+   "rota": false
+  },
+  "expect": {
+   "t": "Imagen indicada",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ccsr",
+  "name": "sin imagen",
+  "v": {
+   "ar": false,
+   "bajo": true,
+   "rota": true
+  },
+  "expect": {
+   "t": "Sin imagen según la regla",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "sfsr",
+  "name": "negativa",
+  "v": {
+   "ic": false,
+   "hto": false,
+   "ecg": false,
+   "dis": false,
+   "pas": false
+  },
+  "expect": {
+   "t": "Riesgo bajo según la regla",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "sfsr",
+  "name": "ECG",
+  "v": {
+   "ic": false,
+   "hto": false,
+   "ecg": true,
+   "dis": false,
+   "pas": false
+  },
+  "expect": {
+   "t": "Riesgo alto",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "aims65",
+  "name": "0",
+  "v": {
+   "alb": false,
+   "inr": false,
+   "men": false,
+   "pas": false,
+   "edad": false
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 puntos",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "aims65",
+  "name": "2",
+  "v": {
+   "alb": true,
+   "inr": true,
+   "men": false,
+   "pas": false,
+   "edad": false
+  },
+  "expect": {
+   "v": "2",
+   "t": "2 a 4 puntos",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "aims65",
+  "name": "5",
+  "v": {
+   "alb": true,
+   "inr": true,
+   "men": true,
+   "pas": true,
+   "edad": true
+  },
+  "expect": {
+   "v": "5",
+   "t": "5 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ranson",
+  "name": "0",
+  "v": {
+   "edad": false,
+   "leu": false,
+   "glu": false,
+   "ast": false,
+   "ldh": false,
+   "hto": false,
+   "bun": false,
+   "ca": false,
+   "pao2": false,
+   "be": false,
+   "liq": false,
+   "et": "nb"
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 a 2 criterios",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ranson",
+  "name": "11 no biliar",
+  "v": {
+   "edad": true,
+   "leu": true,
+   "glu": true,
+   "ast": true,
+   "ldh": true,
+   "hto": true,
+   "bun": true,
+   "ca": true,
+   "pao2": true,
+   "be": true,
+   "liq": true,
+   "et": "nb"
+  },
+  "expect": {
+   "v": "11",
+   "t": "7 o más criterios",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ranson",
+  "name": "biliar sin PaO2",
+  "v": {
+   "edad": true,
+   "leu": true,
+   "glu": true,
+   "ast": true,
+   "ldh": true,
+   "hto": true,
+   "bun": true,
+   "ca": true,
+   "pao2": true,
+   "be": true,
+   "liq": true,
+   "et": "b"
+  },
+  "expect": {
+   "v": "10",
+   "t": "7 o más criterios",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ranson",
+  "name": "biliar 2 + PaO2 ignorada",
+  "v": {
+   "edad": true,
+   "leu": true,
+   "glu": false,
+   "ast": false,
+   "ldh": false,
+   "hto": false,
+   "bun": false,
+   "ca": false,
+   "pao2": true,
+   "be": false,
+   "liq": false,
+   "et": "b"
+  },
+  "expect": {
+   "v": "2",
+   "t": "0 a 2 criterios",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ranson",
+  "name": "no biliar 3",
+  "v": {
+   "edad": true,
+   "leu": true,
+   "glu": false,
+   "ast": false,
+   "ldh": false,
+   "hto": false,
+   "bun": false,
+   "ca": false,
+   "pao2": true,
+   "be": false,
+   "liq": false,
+   "et": "nb"
+  },
+  "expect": {
+   "v": "3",
+   "t": "3 a 4 criterios",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "light",
+  "name": "trasudado",
+  "v": {
+   "pp": 2,
+   "ps": 7,
+   "lp": 80,
+   "ls": 200,
+   "lsn": 250
+  },
+  "expect": {
+   "t": "Trasudado",
+   "c": "info"
+  }
+ },
+ {
+  "id": "light",
+  "name": "exudado por proteínas",
+  "v": {
+   "pp": 4,
+   "ps": 7,
+   "lp": 80,
+   "ls": 200,
+   "lsn": 250
+  },
+  "expect": {
+   "t": "Exudado",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "light",
+  "name": "exudado por LDH 2/3",
+  "v": {
+   "pp": 2,
+   "ps": 7,
+   "lp": 170,
+   "ls": 400,
+   "lsn": 250
+  },
+  "expect": {
+   "t": "Exudado",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "light",
+  "name": "falta dato",
+  "v": {
+   "pp": 2,
+   "ps": 7,
+   "lp": 80,
+   "ls": 200
+  },
+  "expect": "null"
+ },
+ {
+  "id": "rass",
+  "name": "p4",
+  "v": {
+   "niv": "p4"
+  },
+  "expect": {
+   "t": "RASS +4 o +3: agitación grave",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rass",
+  "name": "p1",
+  "v": {
+   "niv": "p1"
+  },
+  "expect": {
+   "t": "RASS +2 o +1: agitación",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "rass",
+  "name": "z",
+  "v": {
+   "niv": "z"
+  },
+  "expect": {
+   "t": "RASS 0 a -2",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "rass",
+  "name": "m2",
+  "v": {
+   "niv": "m2"
+  },
+  "expect": {
+   "t": "RASS 0 a -2",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "rass",
+  "name": "m3",
+  "v": {
+   "niv": "m3"
+  },
+  "expect": {
+   "t": "RASS -3: sedación moderada",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "rass",
+  "name": "m5",
+  "v": {
+   "niv": "m5"
+  },
+  "expect": {
+   "t": "RASS -4 o -5: sedación profunda o coma",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "stopbang",
+  "name": "2",
+  "v": {
+   "s": true,
+   "t": true,
+   "o": false,
+   "p": false,
+   "b": false,
+   "a": false,
+   "n": false,
+   "g": false
+  },
+  "expect": {
+   "v": "2",
+   "t": "Riesgo bajo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "stopbang",
+  "name": "3",
+  "v": {
+   "s": true,
+   "t": true,
+   "o": false,
+   "p": false,
+   "b": false,
+   "a": false,
+   "n": false,
+   "g": true
+  },
+  "expect": {
+   "v": "3",
+   "t": "Riesgo alto de apnea obstructiva",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "apfel",
+  "name": "0",
+  "v": {
+   "muj": false,
+   "ant": false,
+   "nofum": false,
+   "opi": false
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 factores",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "apfel",
+  "name": "2",
+  "v": {
+   "muj": true,
+   "ant": true,
+   "nofum": false,
+   "opi": false
+  },
+  "expect": {
+   "v": "2",
+   "t": "2 factores",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "apfel",
+  "name": "4",
+  "v": {
+   "muj": true,
+   "ant": true,
+   "nofum": true,
+   "opi": true
+  },
+  "expect": {
+   "v": "4",
+   "t": "4 factores",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "fourts",
+  "name": "bajo",
+  "v": {
+   "t1": "0",
+   "t2": "1",
+   "t3": "0",
+   "t4": "1"
+  },
+  "expect": {
+   "v": "2",
+   "t": "Probabilidad baja (0 a 3)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "fourts",
+  "name": "intermedio",
+  "v": {
+   "t1": "2",
+   "t2": "1",
+   "t3": "0",
+   "t4": "1"
+  },
+  "expect": {
+   "v": "4",
+   "t": "Probabilidad intermedia (4 a 5)",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "fourts",
+  "name": "alto",
+  "v": {
+   "t1": "2",
+   "t2": "2",
+   "t3": "2",
+   "t4": "2"
+  },
+  "expect": {
+   "v": "8",
+   "t": "Probabilidad alta (6 a 8)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "padua",
+  "name": "3",
+  "v": {
+   "can": false,
+   "tev": false,
+   "mov": false,
+   "trf": false,
+   "cx": false,
+   "edad": true,
+   "icr": true,
+   "iam": false,
+   "inf": false,
+   "ob": true,
+   "hor": false
+  },
+  "expect": {
+   "v": "3",
+   "t": "Riesgo bajo (menos de 4)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "padua",
+  "name": "4",
+  "v": {
+   "can": true,
+   "tev": false,
+   "mov": false,
+   "trf": false,
+   "cx": false,
+   "edad": true,
+   "icr": false,
+   "iam": false,
+   "inf": false,
+   "ob": false,
+   "hor": false
+  },
+  "expect": {
+   "v": "4",
+   "t": "Riesgo alto (4 o más)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "padua",
+  "name": "máximo 20",
+  "v": {
+   "can": true,
+   "tev": true,
+   "mov": true,
+   "trf": true,
+   "cx": true,
+   "edad": true,
+   "icr": true,
+   "iam": true,
+   "inf": true,
+   "ob": true,
+   "hor": true
+  },
+  "expect": {
+   "v": "20",
+   "t": "Riesgo alto (4 o más)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "lrinec",
+  "name": "0",
+  "v": {
+   "pcr": 50,
+   "leu": 10,
+   "hb": 14,
+   "na": 140,
+   "cr": 1,
+   "glu": 100
+  },
+  "expect": {
+   "v": "0",
+   "t": "Menos de 6",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "lrinec",
+  "name": "13",
+  "v": {
+   "pcr": 200,
+   "leu": 30,
+   "hb": 10,
+   "na": 130,
+   "cr": 2,
+   "glu": 250
+  },
+  "expect": {
+   "v": "13",
+   "t": "Sospecha de fascitis necrotizante (6 o más)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "lrinec",
+  "name": "6",
+  "v": {
+   "pcr": 150,
+   "leu": 15,
+   "hb": 13.5,
+   "na": 140,
+   "cr": 1,
+   "glu": 100
+  },
+  "expect": {
+   "v": "6",
+   "t": "Sospecha de fascitis necrotizante (6 o más)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "lrinec",
+  "name": "falta PCR",
+  "v": {
+   "leu": 15,
+   "hb": 13.5,
+   "na": 140,
+   "cr": 1,
+   "glu": 100
+  },
+  "expect": "null"
+ },
+ {
+  "id": "cid_isth",
+  "name": "4",
+  "v": {
+   "pla": "1",
+   "fib": "2",
+   "tp": "1",
+   "fbg": "0"
+  },
+  "expect": {
+   "v": "4",
+   "t": "No sugiere CID manifiesta (menos de 5)",
+   "c": "info"
+  }
+ },
+ {
+  "id": "cid_isth",
+  "name": "5",
+  "v": {
+   "pla": "2",
+   "fib": "2",
+   "tp": "1",
+   "fbg": "0"
+  },
+  "expect": {
+   "v": "5",
+   "t": "Compatible con CID manifiesta (5 o más)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "cid_isth",
+  "name": "8",
+  "v": {
+   "pla": "2",
+   "fib": "3",
+   "tp": "2",
+   "fbg": "1"
+  },
+  "expect": {
+   "v": "8",
+   "t": "Compatible con CID manifiesta (5 o más)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "cage",
+  "name": "1",
+  "v": {
+   "c": true,
+   "a": false,
+   "g": false,
+   "e": false
+  },
+  "expect": {
+   "v": "1",
+   "t": "Tamizaje negativo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "cage",
+  "name": "2",
+  "v": {
+   "c": true,
+   "a": false,
+   "g": true,
+   "e": false
+  },
+  "expect": {
+   "v": "2",
+   "t": "Tamizaje positivo (2 o más)",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "ottawa_rod",
+  "name": "negativa",
+  "v": {
+   "edad": false,
+   "perone": false,
+   "rot": false,
+   "flex": false,
+   "apoyo": false
+  },
+  "expect": {
+   "t": "Sin radiografía según la regla",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ottawa_rod",
+  "name": "no flexiona",
+  "v": {
+   "edad": false,
+   "perone": false,
+   "rot": false,
+   "flex": true,
+   "apoyo": false
+  },
+  "expect": {
+   "t": "Radiografía indicada",
+   "c": "bad"
+  }
  }
 ]

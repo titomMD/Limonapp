@@ -1873,6 +1873,1922 @@
         "n": "Referencia de la AHA comprobada en PubMed. Las fórmulas y los cortes de 450, 460 y 500 ms están escritos de memoria: falta contrastarlos con el texto de la declaración de 2009 y con la guía ESC vigente, y mostrar ambos si difieren (Fase 2). Las citas de Bazett y Fridericia no se comprobaron."
       },
       "lic": ""
+    },
+    {
+      "id": "timi_stemi",
+      "n": "TIMI (IAMCEST)",
+      "full": "TIMI risk score para infarto con elevación del ST",
+      "al": [
+        "TIMI",
+        "IAMCEST",
+        "STEMI",
+        "infarto",
+        "mortalidad a 30 días",
+        "fibrinólisis"
+      ],
+      "g": [
+        "card",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Nueve variables del ingreso que estiman la mortalidad a 30 días en el infarto con elevación del ST candidato a fibrinólisis.",
+      "cre": {
+        "by": "Morrow",
+        "y": 2000
+      },
+      "fields": [
+        {
+          "id": "age",
+          "k": "s",
+          "l": "Edad",
+          "o": [
+            {
+              "l": "Menor de 65 años",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "65 a 74 años",
+              "v": "1",
+              "pts": 2
+            },
+            {
+              "l": "75 años o más",
+              "v": "2",
+              "pts": 3
+            }
+          ],
+          "pf": "age"
+        },
+        {
+          "id": "dhta",
+          "k": "c",
+          "l": "Diabetes, hipertensión o angina previa",
+          "pts": 1
+        },
+        {
+          "id": "pas",
+          "k": "c",
+          "l": "Presión sistólica menor de 100 mmHg",
+          "pts": 3
+        },
+        {
+          "id": "fc",
+          "k": "c",
+          "l": "Frecuencia cardíaca mayor de 100 lpm",
+          "pts": 2
+        },
+        {
+          "id": "kil",
+          "k": "c",
+          "l": "Killip II a IV",
+          "pts": 2
+        },
+        {
+          "id": "peso",
+          "k": "c",
+          "l": "Peso menor de 67 kg",
+          "pts": 1
+        },
+        {
+          "id": "ant",
+          "k": "c",
+          "l": "Elevación del ST en cara anterior o bloqueo de rama izquierda",
+          "pts": 1
+        },
+        {
+          "id": "tiempo",
+          "k": "c",
+          "l": "Más de 4 horas desde el inicio de los síntomas hasta el tratamiento",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos (0 a 14)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score==0",
+          "t": "0 puntos",
+          "c": "ok",
+          "do": "Mortalidad a 30 días de 0,8 % en la cohorte InTIME II."
+        },
+        {
+          "if": "score==1",
+          "t": "1 punto",
+          "c": "ok",
+          "do": "Mortalidad a 30 días de 1,6 %."
+        },
+        {
+          "if": "score==2",
+          "t": "2 puntos",
+          "c": "ok",
+          "do": "Mortalidad a 30 días de 2,2 %."
+        },
+        {
+          "if": "score==3",
+          "t": "3 puntos",
+          "c": "warn",
+          "do": "Mortalidad a 30 días de 4,4 %."
+        },
+        {
+          "if": "score==4",
+          "t": "4 puntos",
+          "c": "warn",
+          "do": "Mortalidad a 30 días de 7,3 %."
+        },
+        {
+          "if": "score==5",
+          "t": "5 puntos",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 12,4 %."
+        },
+        {
+          "if": "score==6",
+          "t": "6 puntos",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 16,1 %."
+        },
+        {
+          "if": "score==7",
+          "t": "7 puntos",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 23,4 %."
+        },
+        {
+          "if": "score==8",
+          "t": "8 puntos",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 26,8 %."
+        },
+        {
+          "if": "1",
+          "t": "Más de 8 puntos",
+          "c": "bad",
+          "do": "Mortalidad a 30 días de 35,9 %."
+        }
+      ],
+      "warn": [
+        "Derivado en pacientes del ensayo InTIME II, candidatos a fibrinólisis; estima pronóstico y no decide la reperfusión, que depende del tiempo y del acceso a intervención coronaria.",
+        "Las tasas son de la cohorte original (fibrinólisis, finales de los noventa); hoy la mortalidad absoluta suele ser menor."
+      ],
+      "refs": [
+        {
+          "t": "Morrow DA, et al. TIMI risk score for ST-elevation myocardial infarction: a convenient, bedside, clinical score for risk assessment at presentation. Circulation 2000;102(17):2031-7.",
+          "doi": "10.1161/01.cir.102.17.2031",
+          "pmid": "11044416",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Puntos y mortalidad a 30 días por puntaje leídos en la tabla del Manual MSD, que cita a Morrow 2000; el resumen en PubMed confirma diez variables, rango de 0 a más de 8 y la cohorte InTIME II. Texto completo no leído."
+      },
+      "lic": ""
+    },
+    {
+      "id": "ccthr",
+      "n": "Regla canadiense de TC de cráneo",
+      "full": "Canadian CT Head Rule (trauma craneoencefálico leve)",
+      "al": [
+        "TCE leve",
+        "trauma craneoencefálico",
+        "TAC de cráneo",
+        "tomografía",
+        "Canadian CT Head"
+      ],
+      "g": [
+        "urg",
+        "neu",
+        "ort"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Decide la tomografía en adultos con trauma craneoencefálico leve (Glasgow 13 a 15 con pérdida de conciencia, amnesia o desorientación presenciada).",
+      "cre": {
+        "by": "Stiell",
+        "y": 2001
+      },
+      "fields": [
+        {
+          "id": "g15",
+          "k": "c",
+          "l": "Glasgow menor de 15 a las 2 horas del trauma",
+          "pts": 1
+        },
+        {
+          "id": "frab",
+          "k": "c",
+          "l": "Sospecha de fractura abierta o deprimida de cráneo",
+          "pts": 1
+        },
+        {
+          "id": "base",
+          "k": "c",
+          "l": "Algún signo de fractura de base de cráneo (hemotímpano, ojos de mapache, otorraquia o rinorraquia de LCR, signo de Battle)",
+          "pts": 1
+        },
+        {
+          "id": "vom",
+          "k": "c",
+          "l": "Vómito: 2 episodios o más",
+          "pts": 1
+        },
+        {
+          "id": "edad",
+          "k": "c",
+          "l": "Edad de 65 años o más",
+          "pts": 1
+        },
+        {
+          "id": "amn",
+          "k": "c",
+          "l": "Amnesia de lo ocurrido antes del impacto de 30 minutos o más",
+          "pts": 0
+        },
+        {
+          "id": "mec",
+          "k": "c",
+          "l": "Mecanismo peligroso: peatón atropellado, expulsión del vehículo o caída de más de 3 pies (90 cm) o 5 escalones",
+          "pts": 0
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "score>=1",
+          "t": "TC indicada: riesgo alto",
+          "c": "bad",
+          "do": "Al menos un factor de riesgo alto: riesgo de necesitar intervención neuroquirúrgica."
+        },
+        {
+          "if": "amn || mec",
+          "t": "TC indicada: riesgo medio",
+          "c": "warn",
+          "do": "Factor de riesgo medio: riesgo de lesión cerebral clínicamente importante en la TC."
+        },
+        {
+          "if": "1",
+          "t": "Sin factores: la regla no indica TC",
+          "c": "ok",
+          "do": "Aplica solo si el paciente cumple los criterios de inclusión y ninguna exclusión."
+        }
+      ],
+      "warn": [
+        "No aplica a menores de 16 años, anticoagulados o con trastorno de coagulación, convulsión tras el trauma, trauma penetrante o déficit neurológico focal.",
+        "El resumen original dice vómito de más de 2 episodios y edad mayor de 65; la versión publicada como regla final usa 2 episodios o más y 65 años o más, que es la que se usa aquí."
+      ],
+      "refs": [
+        {
+          "t": "Stiell IG, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet 2001;357(9266):1391-6.",
+          "doi": "10.1016/s0140-6736(00)04561-x",
+          "pmid": "11356436",
+          "kind": "original"
+        },
+        {
+          "t": "Ebell MH. Computed tomography after minor head injury. Am Fam Physician 2006;73(12):2205-8.",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Los cinco factores de riesgo alto y los dos de riesgo medio se leyeron en el resumen de PubMed; inclusión, definición de mecanismo peligroso y signos de fractura de base en Am Fam Physician 2006. Las exclusiones están escritas según la publicación conocida de la regla y no se leyeron en estas dos fuentes."
+      },
+      "lic": ""
+    },
+    {
+      "id": "ccsr",
+      "n": "Regla canadiense de columna cervical",
+      "full": "Canadian C-Spine Rule",
+      "al": [
+        "columna cervical",
+        "collar",
+        "radiografía cervical",
+        "trauma de cuello",
+        "C-spine"
+      ],
+      "g": [
+        "urg",
+        "ort",
+        "neu"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Decide la imagen de columna cervical en adultos alertas (Glasgow 15) y estables tras trauma cerrado de cabeza o cuello.",
+      "cre": {
+        "by": "Stiell",
+        "y": 2001
+      },
+      "fields": [
+        {
+          "id": "ar",
+          "k": "c",
+          "l": "Riesgo alto: edad de 65 años o más, mecanismo peligroso o parestesias en extremidades",
+          "pts": 1
+        },
+        {
+          "id": "bajo",
+          "k": "c",
+          "l": "Riesgo bajo: colisión trasera simple, sentado en urgencias, caminó en algún momento, dolor de cuello tardío o sin dolor en la línea media cervical (al menos uno)",
+          "pts": 0
+        },
+        {
+          "id": "rota",
+          "k": "c",
+          "l": "Puede rotar activamente el cuello 45 grados a la izquierda y a la derecha",
+          "pts": 0
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "score>=1",
+          "t": "Imagen indicada",
+          "c": "bad",
+          "do": "Hay un factor de riesgo alto."
+        },
+        {
+          "if": "!bajo",
+          "t": "Imagen indicada",
+          "c": "bad",
+          "do": "Sin factor de riesgo bajo no se puede evaluar con seguridad el movimiento del cuello."
+        },
+        {
+          "if": "!rota",
+          "t": "Imagen indicada",
+          "c": "bad",
+          "do": "No logra rotar 45 grados a cada lado."
+        },
+        {
+          "if": "1",
+          "t": "Sin imagen según la regla",
+          "c": "ok",
+          "do": "Sin riesgo alto, con un factor de riesgo bajo y rotación activa completa."
+        }
+      ],
+      "warn": [
+        "Mecanismo peligroso: caída de más de 3 pies (90 cm) o 5 escalones, carga axial en la cabeza (clavado), colisión a más de 100 km/h, vuelco o expulsión, vehículo recreativo motorizado o choque en bicicleta.",
+        "Colisión trasera simple excluye ser empujado al tráfico, golpe por bus, camión grande o vehículo a alta velocidad, y vuelco.",
+        "Solo para alertas y estables; no se derivó en menores de 16 años."
+      ],
+      "refs": [
+        {
+          "t": "Stiell IG, et al. The Canadian C-spine rule for radiography in alert and stable trauma patients. JAMA 2001;286(15):1841-8.",
+          "doi": "10.1001/jama.286.15.1841",
+          "pmid": "11597285",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Las tres preguntas y los factores de riesgo alto y bajo se leyeron en el resumen de PubMed; definiciones de mecanismo peligroso y colisión trasera simple en las notas de la figura de un artículo de CMAJ que reproduce la regla. Texto completo no leído."
+      },
+      "lic": ""
+    },
+    {
+      "id": "sfsr",
+      "n": "Regla de síncope de San Francisco",
+      "full": "San Francisco Syncope Rule (CHESS)",
+      "al": [
+        "síncope",
+        "CHESS",
+        "presíncope"
+      ],
+      "g": [
+        "urg",
+        "card",
+        "med"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Cinco criterios que señalan riesgo de evento grave a 7 días tras un síncope o presíncope atendido en urgencias.",
+      "cre": {
+        "by": "Quinn",
+        "y": 2004
+      },
+      "fields": [
+        {
+          "id": "ic",
+          "k": "c",
+          "l": "Antecedente de insuficiencia cardíaca",
+          "pts": 1
+        },
+        {
+          "id": "hto",
+          "k": "c",
+          "l": "Hematocrito menor de 30 %",
+          "pts": 1
+        },
+        {
+          "id": "ecg",
+          "k": "c",
+          "l": "ECG anormal",
+          "pts": 1
+        },
+        {
+          "id": "dis",
+          "k": "c",
+          "l": "Disnea",
+          "pts": 1
+        },
+        {
+          "id": "pas",
+          "k": "c",
+          "l": "Presión sistólica menor de 90 mmHg en el triage",
+          "pts": 1
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "score>=1",
+          "t": "Riesgo alto",
+          "c": "bad",
+          "do": "Al menos un criterio: en la derivación la regla tuvo sensibilidad de 96 % para evento grave a 7 días."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo bajo según la regla",
+          "c": "ok",
+          "do": "Ningún criterio. La especificidad fue de 62 %, así que no reemplaza la evaluación clínica."
+        }
+      ],
+      "warn": [
+        "Evento grave: muerte, infarto, arritmia, embolia pulmonar, ACV, hemorragia subaracnoidea, hemorragia importante o regreso con hospitalización.",
+        "Las validaciones externas mostraron menor sensibilidad que la derivación."
+      ],
+      "refs": [
+        {
+          "t": "Quinn JV, et al. Derivation of the San Francisco Syncope Rule to predict patients with short-term serious outcomes. Ann Emerg Med 2004;43(2):224-32.",
+          "doi": "10.1016/s0196-0644(03)00823-0",
+          "pmid": "14747812",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Criterios, desenlaces y cifras leídos en el resumen de PubMed. La nota sobre validaciones externas no se contrastó con un artículo concreto."
+      },
+      "lic": ""
+    },
+    {
+      "id": "aims65",
+      "n": "AIMS65",
+      "full": "AIMS65 (hemorragia digestiva alta)",
+      "al": [
+        "HVDA",
+        "hemorragia digestiva alta",
+        "sangrado digestivo",
+        "mortalidad"
+      ],
+      "g": [
+        "gas",
+        "urg",
+        "cir",
+        "med"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Cinco datos del ingreso que estiman la mortalidad hospitalaria en la hemorragia digestiva alta aguda.",
+      "cre": {
+        "by": "Saltzman",
+        "y": 2011
+      },
+      "fields": [
+        {
+          "id": "alb",
+          "k": "c",
+          "l": "Albúmina menor de 3,0 g/dL",
+          "pts": 1
+        },
+        {
+          "id": "inr",
+          "k": "c",
+          "l": "INR mayor de 1,5",
+          "pts": 1
+        },
+        {
+          "id": "men",
+          "k": "c",
+          "l": "Alteración del estado mental",
+          "pts": 1
+        },
+        {
+          "id": "pas",
+          "k": "c",
+          "l": "Presión sistólica de 90 mmHg o menos",
+          "pts": 1
+        },
+        {
+          "id": "edad",
+          "k": "c",
+          "l": "Edad mayor de 65 años",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos (0 a 5)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score==0",
+          "t": "0 puntos",
+          "c": "ok",
+          "do": "Mortalidad hospitalaria de 0,3 % en la cohorte de derivación."
+        },
+        {
+          "if": "score<=1",
+          "t": "1 punto",
+          "c": "ok",
+          "do": "Riesgo bajo."
+        },
+        {
+          "if": "score<=4",
+          "t": "2 a 4 puntos",
+          "c": "warn",
+          "do": "La mortalidad sube con cada punto."
+        },
+        {
+          "if": "1",
+          "t": "5 puntos",
+          "c": "bad",
+          "do": "Mortalidad hospitalaria de 31,8 % en la cohorte de derivación."
+        }
+      ],
+      "warn": [
+        "Predice mortalidad, estancia y costo; no predice resangrado ni necesidad de intervención. Para decidir manejo ambulatorio se usa Glasgow-Blatchford, que ya está en Calculadoras."
+      ],
+      "refs": [
+        {
+          "t": "Saltzman JR, et al. A simple risk score accurately predicts in-hospital mortality, length of stay, and cost in acute upper GI bleeding. Gastrointest Endosc 2011;74(6):1215-24.",
+          "doi": "10.1016/j.gie.2011.06.024",
+          "pmid": "21907980",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Las cinco variables y la mortalidad con 0 y con 5 factores se leyeron en el resumen de PubMed. Las cifras intermedias no están en el resumen y no se muestran."
+      },
+      "lic": ""
+    },
+    {
+      "id": "ranson",
+      "n": "Ranson (pancreatitis aguda)",
+      "full": "Criterios de Ranson",
+      "al": [
+        "pancreatitis",
+        "Ranson",
+        "gravedad",
+        "48 horas"
+      ],
+      "g": [
+        "gas",
+        "cir",
+        "uci"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Once criterios (diez en la biliar) al ingreso y a las 48 horas; cada uno suma un punto.",
+      "cre": {
+        "by": "Ranson",
+        "y": 1974
+      },
+      "fields": [
+        {
+          "id": "et",
+          "k": "s",
+          "l": "Etiología",
+          "o": [
+            {
+              "l": "No biliar (alcohólica u otra)",
+              "v": "nb"
+            },
+            {
+              "l": "Biliar",
+              "v": "b"
+            }
+          ]
+        },
+        {
+          "id": "edad",
+          "k": "c",
+          "l": "Ingreso: edad mayor de 55 años (biliar: mayor de 70)",
+          "pts": 1
+        },
+        {
+          "id": "leu",
+          "k": "c",
+          "l": "Ingreso: leucocitos mayores de 16.000/mm³ (biliar: mayores de 18.000)",
+          "pts": 1
+        },
+        {
+          "id": "glu",
+          "k": "c",
+          "l": "Ingreso: glucosa mayor de 200 mg/dL (biliar: mayor de 220)",
+          "pts": 1
+        },
+        {
+          "id": "ast",
+          "k": "c",
+          "l": "Ingreso: AST mayor de 250 UI/L",
+          "pts": 1
+        },
+        {
+          "id": "ldh",
+          "k": "c",
+          "l": "Ingreso: LDH mayor de 350 UI/L (biliar: mayor de 400)",
+          "pts": 1
+        },
+        {
+          "id": "hto",
+          "k": "c",
+          "l": "48 h: caída del hematocrito de más de 10 puntos",
+          "pts": 1
+        },
+        {
+          "id": "bun",
+          "k": "c",
+          "l": "48 h: aumento del BUN de 5 mg/dL o más pese a líquidos (biliar: 2 mg/dL o más)",
+          "pts": 1
+        },
+        {
+          "id": "ca",
+          "k": "c",
+          "l": "48 h: calcio menor de 8 mg/dL",
+          "pts": 1
+        },
+        {
+          "id": "pao2",
+          "k": "c",
+          "l": "48 h: PaO₂ menor de 60 mmHg (solo no biliar)",
+          "pts": 1
+        },
+        {
+          "id": "be",
+          "k": "c",
+          "l": "48 h: déficit de base mayor de 4 mEq/L (biliar: mayor de 5)",
+          "pts": 1
+        },
+        {
+          "id": "liq",
+          "k": "c",
+          "l": "48 h: secuestro de líquidos mayor de 6 L (biliar: mayor de 4)",
+          "pts": 1
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "sc",
+            "score-if(et=='b' && pao2,1,0)"
+          ]
+        ],
+        "score": "sc"
+      },
+      "out": {
+        "u": "criterios",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "sc<=2",
+          "t": "0 a 2 criterios",
+          "c": "ok",
+          "do": "Mortalidad de 0 a 3 %."
+        },
+        {
+          "if": "sc<=4",
+          "t": "3 a 4 criterios",
+          "c": "warn",
+          "do": "Mortalidad cercana a 15 %."
+        },
+        {
+          "if": "sc<=6",
+          "t": "5 a 6 criterios",
+          "c": "bad",
+          "do": "Mortalidad cercana a 40 %."
+        },
+        {
+          "if": "1",
+          "t": "7 o más criterios",
+          "c": "bad",
+          "do": "Mortalidad cercana a 100 % en las series originales."
+        }
+      ],
+      "warn": [
+        "Necesita 48 horas para completarse; para estratificar al ingreso sirve BISAP, que ya está en Calculadoras.",
+        "Las mortalidades son de las series de los años setenta y ochenta.",
+        "En la biliar no cuenta la PaO₂: si eliges biliar, la app no la suma."
+      ],
+      "refs": [
+        {
+          "t": "Ranson JH, et al. Prognostic signs and the role of operative management in acute pancreatitis. Surg Gynecol Obstet 1974;139(1):69-81.",
+          "pmid": "4834279",
+          "kind": "original"
+        },
+        {
+          "t": "Ranson's criteria. StatPearls, en línea.",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Criterios, umbrales de las versiones no biliar y biliar y mortalidad por puntaje leídos en StatPearls, que cita a Ranson 1974; la referencia original se confirmó en PubMed (sin resumen disponible)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "light",
+      "n": "Criterios de Light",
+      "full": "Criterios de Light (derrame pleural)",
+      "al": [
+        "derrame pleural",
+        "exudado",
+        "trasudado",
+        "toracentesis",
+        "LDH"
+      ],
+      "g": [
+        "neum",
+        "med",
+        "uci"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Clasifica el derrame pleural como exudado si cumple al menos uno de tres criterios.",
+      "cre": {
+        "by": "Light",
+        "y": 1972
+      },
+      "fields": [
+        {
+          "id": "pp",
+          "k": "n",
+          "l": "Proteínas en líquido pleural",
+          "u": "g/dL",
+          "min": 0,
+          "max": 15
+        },
+        {
+          "id": "ps",
+          "k": "n",
+          "l": "Proteínas séricas",
+          "u": "g/dL",
+          "min": 0.5,
+          "max": 15
+        },
+        {
+          "id": "lp",
+          "k": "n",
+          "l": "LDH en líquido pleural",
+          "u": "U/L",
+          "min": 1,
+          "max": 100000
+        },
+        {
+          "id": "ls",
+          "k": "n",
+          "l": "LDH sérica",
+          "u": "U/L",
+          "min": 1,
+          "max": 100000
+        },
+        {
+          "id": "lsn",
+          "k": "n",
+          "l": "Límite superior normal de la LDH sérica de tu laboratorio",
+          "u": "U/L",
+          "min": 50,
+          "max": 2000
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "pp/ps>0.5 || lp/ls>0.6 || lp>lsn*2/3",
+          "t": "Exudado",
+          "c": "warn",
+          "do": "Cumple al menos un criterio. Busca la causa (infección, neoplasia, embolia, enfermedad autoinmune, entre otras)."
+        },
+        {
+          "if": "1",
+          "t": "Trasudado",
+          "c": "info",
+          "do": "No cumple ningún criterio. Piensa en insuficiencia cardíaca, cirrosis o síndrome nefrótico."
+        }
+      ],
+      "warn": [
+        "Clasifica como exudado cerca de una cuarta parte de los trasudados por insuficiencia cardíaca tratada con diuréticos; si la clínica sugiere trasudado, el gradiente de albúmina suero-líquido mayor de 1,2 g/dL apoya trasudado.",
+        "Toma las muestras de suero y de líquido el mismo día."
+      ],
+      "refs": [
+        {
+          "t": "Light RW, et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77(4):507-13.",
+          "doi": "10.7326/0003-4819-77-4-507",
+          "pmid": "4642731",
+          "kind": "original"
+        },
+        {
+          "t": "Light RW. Clinical practice. Pleural effusion. N Engl J Med 2002;346(25):1971-7.",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Los tres criterios y la regla de al menos uno se leyeron en la tabla del libro de medicina interna McMaster (empendium), adaptada de Light, N Engl J Med 2002. La referencia original se confirmó en PubMed (sin resumen). La nota sobre diuréticos y el gradiente de albúmina no se contrastó en estas fuentes."
+      },
+      "lic": ""
+    },
+    {
+      "id": "rass",
+      "n": "RASS",
+      "full": "Richmond Agitation-Sedation Scale",
+      "al": [
+        "sedación",
+        "agitación",
+        "UCI",
+        "delirium",
+        "ventilación mecánica"
+      ],
+      "g": [
+        "uci",
+        "ane",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "C",
+      "d": "Escala de 10 niveles, de +4 (combativo) a -5 (no despertable), para titular la sedación.",
+      "cre": {
+        "by": "Sessler",
+        "y": 2002
+      },
+      "fields": [
+        {
+          "id": "niv",
+          "k": "s",
+          "l": "Nivel observado",
+          "o": [
+            {
+              "l": "+4 Combativo: violento, peligro inmediato para el personal",
+              "v": "p4"
+            },
+            {
+              "l": "+3 Muy agitado: se jala tubos o catéteres, agresivo",
+              "v": "p3"
+            },
+            {
+              "l": "+2 Agitado: movimientos sin propósito frecuentes o asincronía con el ventilador",
+              "v": "p2"
+            },
+            {
+              "l": "+1 Inquieto: ansioso, sin movimientos agresivos ni vigorosos",
+              "v": "p1"
+            },
+            {
+              "l": "0 Alerta y tranquilo",
+              "v": "z"
+            },
+            {
+              "l": "-1 Somnoliento: despierta a la voz y sostiene contacto visual más de 10 s",
+              "v": "m1"
+            },
+            {
+              "l": "-2 Sedación leve: despierta brevemente a la voz, contacto visual menos de 10 s",
+              "v": "m2"
+            },
+            {
+              "l": "-3 Sedación moderada: se mueve a la voz pero sin contacto visual",
+              "v": "m3"
+            },
+            {
+              "l": "-4 Sedación profunda: no responde a la voz, se mueve al estímulo físico",
+              "v": "m4"
+            },
+            {
+              "l": "-5 No despertable: no responde a la voz ni al estímulo físico",
+              "v": "m5"
+            }
+          ]
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "niv=='p4' || niv=='p3'",
+          "t": "RASS +4 o +3: agitación grave",
+          "c": "bad",
+          "do": "Riesgo para el paciente y el personal."
+        },
+        {
+          "if": "niv=='p2' || niv=='p1'",
+          "t": "RASS +2 o +1: agitación",
+          "c": "warn",
+          "do": "Busca dolor, delirium, hipoxemia o asincronía antes de sedar más."
+        },
+        {
+          "if": "niv=='z' || niv=='m1' || niv=='m2'",
+          "t": "RASS 0 a -2",
+          "c": "ok",
+          "do": "Rango de sedación ligera que suelen buscar las guías en el paciente ventilado, salvo indicación de sedación profunda."
+        },
+        {
+          "if": "niv=='m3'",
+          "t": "RASS -3: sedación moderada",
+          "c": "warn",
+          "do": "Más profunda que la meta habitual."
+        },
+        {
+          "if": "1",
+          "t": "RASS -4 o -5: sedación profunda o coma",
+          "c": "bad",
+          "do": "Con RASS -4 o -5 no se puede evaluar delirium con CAM-ICU."
+        }
+      ],
+      "warn": [
+        "La meta de sedación la define el equipo tratante para cada paciente."
+      ],
+      "refs": [
+        {
+          "t": "Sessler CN, et al. The Richmond Agitation-Sedation Scale: validity and reliability in adult intensive care unit patients. Am J Respir Crit Care Med 2002;166(10):1338-44.",
+          "doi": "10.1164/rccm.2107138",
+          "pmid": "12421743",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Los diez niveles y su descripción se leyeron en la tabla del Manual MSD, que reproduce a Sessler 2002; rango de +4 a -5 confirmado en el resumen de PubMed. La meta de 0 a -2 y la nota de CAM-ICU no se contrastaron con una guía en esta revisión."
+      },
+      "lic": ""
+    },
+    {
+      "id": "stopbang",
+      "n": "STOP-Bang",
+      "full": "STOP-Bang (apnea obstructiva del sueño)",
+      "al": [
+        "apnea del sueño",
+        "SAHOS",
+        "vía aérea",
+        "preanestesia",
+        "ronquido"
+      ],
+      "g": [
+        "ane",
+        "neum",
+        "med"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Ocho preguntas de sí o no para tamizar apnea obstructiva del sueño, sobre todo antes de cirugía.",
+      "cre": {
+        "by": "Chung",
+        "y": 2008
+      },
+      "fields": [
+        {
+          "id": "s",
+          "k": "c",
+          "l": "Ronca fuerte (más que hablando o se oye con la puerta cerrada)",
+          "pts": 1
+        },
+        {
+          "id": "t",
+          "k": "c",
+          "l": "Cansancio o somnolencia diurna frecuente",
+          "pts": 1
+        },
+        {
+          "id": "o",
+          "k": "c",
+          "l": "Le han visto dejar de respirar durmiendo",
+          "pts": 1
+        },
+        {
+          "id": "p",
+          "k": "c",
+          "l": "Hipertensión arterial o en tratamiento",
+          "pts": 1
+        },
+        {
+          "id": "b",
+          "k": "c",
+          "l": "IMC mayor de 35 kg/m²",
+          "pts": 1
+        },
+        {
+          "id": "a",
+          "k": "c",
+          "l": "Edad mayor de 50 años",
+          "pts": 1
+        },
+        {
+          "id": "n",
+          "k": "c",
+          "l": "Circunferencia del cuello mayor de 40 cm",
+          "pts": 1
+        },
+        {
+          "id": "g",
+          "k": "c",
+          "l": "Sexo masculino",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos (0 a 8)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=3",
+          "t": "Riesgo alto de apnea obstructiva",
+          "c": "bad",
+          "do": "3 o más respuestas positivas. Considera polisomnografía y precauciones de vía aérea y opioides en el perioperatorio."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo bajo",
+          "c": "ok",
+          "do": "Menos de 3 respuestas positivas."
+        }
+      ],
+      "warn": [
+        "En la validación, sumar IMC, edad, cuello y sexo al cuestionario STOP subió la sensibilidad a 83,6 %, 92,9 % y 100 % para apnea leve, moderada y grave.",
+        "Algunos autores separan 3 a 4 como riesgo intermedio y 5 a 8 como alto; aquí se usa el corte de 3 del Manual MSD."
+      ],
+      "refs": [
+        {
+          "t": "Chung F, et al. STOP questionnaire: a tool to screen patients for obstructive sleep apnea. Anesthesiology 2008;108(5):812-21.",
+          "doi": "10.1097/ALN.0b013e31816d83e4",
+          "pmid": "18431116",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Los ocho ítems con sus umbrales y el corte de 3 se leyeron en la tabla del Manual MSD; las sensibilidades, en el resumen de PubMed del artículo original."
+      },
+      "lic": ""
+    },
+    {
+      "id": "apfel",
+      "n": "Apfel (náusea y vómito posoperatorios)",
+      "full": "Puntaje simplificado de Apfel",
+      "al": [
+        "NVPO",
+        "náusea posoperatoria",
+        "vómito",
+        "antiemético",
+        "PONV"
+      ],
+      "g": [
+        "ane",
+        "cir"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Cuatro factores de riesgo de náusea y vómito en las primeras 24 horas tras anestesia general inhalada.",
+      "cre": {
+        "by": "Apfel",
+        "y": 1999
+      },
+      "fields": [
+        {
+          "id": "muj",
+          "k": "c",
+          "l": "Sexo femenino",
+          "pts": 1
+        },
+        {
+          "id": "ant",
+          "k": "c",
+          "l": "Antecedente de cinetosis (mareo por movimiento) o de náusea y vómito posoperatorios",
+          "pts": 1
+        },
+        {
+          "id": "nofum",
+          "k": "c",
+          "l": "No fumador",
+          "pts": 1
+        },
+        {
+          "id": "opi",
+          "k": "c",
+          "l": "Opioides en el posoperatorio",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "factores",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score==0",
+          "t": "0 factores",
+          "c": "ok",
+          "do": "Incidencia de 10 %."
+        },
+        {
+          "if": "score==1",
+          "t": "1 factor",
+          "c": "ok",
+          "do": "Incidencia de 21 %."
+        },
+        {
+          "if": "score==2",
+          "t": "2 factores",
+          "c": "warn",
+          "do": "Incidencia de 39 %. Los autores sugieren profilaxis antiemética desde 2 factores."
+        },
+        {
+          "if": "score==3",
+          "t": "3 factores",
+          "c": "bad",
+          "do": "Incidencia de 61 %."
+        },
+        {
+          "if": "1",
+          "t": "4 factores",
+          "c": "bad",
+          "do": "Incidencia de 79 %."
+        }
+      ],
+      "warn": [
+        "Derivado en adultos con anestesia inhalada; en niños se usa otra escala (POVOC)."
+      ],
+      "refs": [
+        {
+          "t": "Apfel CC, et al. A simplified risk score for predicting postoperative nausea and vomiting: conclusions from cross-validations between two centers. Anesthesiology 1999;91(3):693-700.",
+          "doi": "10.1097/00000542-199909000-00022",
+          "pmid": "10485781",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Factores, incidencias y la recomendación desde 2 factores leídos en el resumen de PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "fourts",
+      "n": "4T (trombocitopenia por heparina)",
+      "full": "Puntaje 4T de probabilidad pretest de trombocitopenia inducida por heparina",
+      "al": [
+        "TIH",
+        "HIT",
+        "heparina",
+        "trombocitopenia",
+        "plaquetas"
+      ],
+      "g": [
+        "onc",
+        "med",
+        "uci",
+        "card"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Cuatro dominios de 0 a 2 puntos que estiman la probabilidad de trombocitopenia inducida por heparina antes de pedir anticuerpos.",
+      "cre": {
+        "by": "Lo",
+        "y": 2006
+      },
+      "fields": [
+        {
+          "id": "t1",
+          "k": "s",
+          "l": "Trombocitopenia",
+          "o": [
+            {
+              "l": "Caída mayor de 50 % y nadir de 20.000/µL o más",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "Caída de 30 a 50 % o nadir de 10.000 a 19.000/µL",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Caída menor de 30 % o nadir menor de 10.000/µL",
+              "v": "0",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "t2",
+          "k": "s",
+          "l": "Momento de la caída",
+          "o": [
+            {
+              "l": "Inicio claro entre el día 5 y 10, o en menos de 1 día con heparina en los últimos 30 días",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "Compatible con día 5 a 10 sin certeza, después del día 10, o en menos de 1 día con heparina hace 30 a 100 días",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Caída antes del día 4 sin exposición reciente a heparina",
+              "v": "0",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "k": "s",
+          "l": "Trombosis u otras secuelas",
+          "o": [
+            {
+              "l": "Trombosis nueva, necrosis cutánea o reacción sistémica tras bolo de heparina no fraccionada",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "Trombosis progresiva o recurrente, lesiones cutáneas eritematosas o trombosis sospechada sin confirmar",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Ninguna",
+              "v": "0",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "k": "s",
+          "l": "Otra causa de trombocitopenia",
+          "o": [
+            {
+              "l": "Ninguna aparente",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "Posible otra causa",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Otra causa definida",
+              "v": "0",
+              "pts": 0
+            }
+          ]
+        }
+      ],
+      "out": {
+        "u": "puntos (0 a 8)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score<=3",
+          "t": "Probabilidad baja (0 a 3)",
+          "c": "ok",
+          "do": "En el estudio original, muy pocos con puntaje bajo tuvieron anticuerpos positivos (1,6 % y 0 %): un puntaje bajo suele bastar para descartar."
+        },
+        {
+          "if": "score<=5",
+          "t": "Probabilidad intermedia (4 a 5)",
+          "c": "warn",
+          "do": "Pide anticuerpos y considera suspender toda heparina y pasar a un anticoagulante no heparínico mientras llega el resultado."
+        },
+        {
+          "if": "1",
+          "t": "Probabilidad alta (6 a 8)",
+          "c": "bad",
+          "do": "Suspende toda heparina, inicia anticoagulante no heparínico y confirma con anticuerpos."
+        }
+      ],
+      "warn": [
+        "El valor de un puntaje intermedio o alto cambió entre centros en el estudio original.",
+        "La conducta para intermedio y alto resume la práctica habitual; confírmala con hematología y la guía local."
+      ],
+      "refs": [
+        {
+          "t": "Lo GK, et al. Evaluation of pretest clinical score (4 T's) for the diagnosis of heparin-induced thrombocytopenia in two clinical settings. J Thromb Haemost 2006;4(4):759-65.",
+          "doi": "10.1111/j.1538-7836.2006.01787.x",
+          "pmid": "16634744",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Criterios de 0, 1 y 2 puntos y categorías 0 a 3, 4 a 5 y 6 a 8 leídos en la tabla de World J Crit Care Med 2015 (que reproduce a Lo); resultados por categoría, en el resumen de PubMed. La conducta no se contrastó con una guía en esta revisión."
+      },
+      "lic": ""
+    },
+    {
+      "id": "padua",
+      "n": "Padua (riesgo de tromboembolia)",
+      "full": "Padua Prediction Score",
+      "al": [
+        "tromboprofilaxis",
+        "TEV",
+        "trombosis",
+        "profilaxis",
+        "hospitalizado"
+      ],
+      "g": [
+        "med",
+        "uci",
+        "onc"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Identifica a los pacientes médicos hospitalizados con riesgo alto de tromboembolia venosa, candidatos a tromboprofilaxis.",
+      "cre": {
+        "by": "Barbar",
+        "y": 2010
+      },
+      "fields": [
+        {
+          "id": "can",
+          "k": "c",
+          "l": "Cáncer activo (metástasis o quimio o radioterapia en los últimos 6 meses)",
+          "pts": 3
+        },
+        {
+          "id": "tev",
+          "k": "c",
+          "l": "Tromboembolia venosa previa (no superficial)",
+          "pts": 3
+        },
+        {
+          "id": "mov",
+          "k": "c",
+          "l": "Movilidad reducida: en cama 3 días o más",
+          "pts": 3
+        },
+        {
+          "id": "trf",
+          "k": "c",
+          "l": "Trombofilia conocida",
+          "pts": 3
+        },
+        {
+          "id": "cx",
+          "k": "c",
+          "l": "Trauma o cirugía en el último mes",
+          "pts": 2
+        },
+        {
+          "id": "edad",
+          "k": "c",
+          "l": "Edad de 70 años o más",
+          "pts": 1
+        },
+        {
+          "id": "icr",
+          "k": "c",
+          "l": "Insuficiencia cardíaca o respiratoria",
+          "pts": 1
+        },
+        {
+          "id": "iam",
+          "k": "c",
+          "l": "Infarto agudo o ACV isquémico",
+          "pts": 1
+        },
+        {
+          "id": "inf",
+          "k": "c",
+          "l": "Infección aguda o enfermedad reumatológica",
+          "pts": 1
+        },
+        {
+          "id": "ob",
+          "k": "c",
+          "l": "Obesidad (IMC de 30 o más)",
+          "pts": 1
+        },
+        {
+          "id": "hor",
+          "k": "c",
+          "l": "Tratamiento hormonal en curso",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos (0 a 20)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=4",
+          "t": "Riesgo alto (4 o más)",
+          "c": "bad",
+          "do": "En la cohorte original, 11 % de los de alto riesgo sin profilaxis tuvo tromboembolia a 90 días frente a 2,2 % con profilaxis. Valora el riesgo de sangrado antes de indicarla."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo bajo (menos de 4)",
+          "c": "ok",
+          "do": "0,3 % de tromboembolia a 90 días en la cohorte original."
+        }
+      ],
+      "warn": [
+        "Solo para pacientes médicos; en quirúrgicos se usa Caprini, que aún no está en la app."
+      ],
+      "refs": [
+        {
+          "t": "Barbar S, et al. A risk assessment model for the identification of hospitalized medical patients at risk for venous thromboembolism: the Padua Prediction Score. J Thromb Haemost 2010;8(11):2450-7.",
+          "doi": "10.1111/j.1538-7836.2010.04044.x",
+          "pmid": "20738765",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Factores, puntos y corte de 4 leídos en una tabla en PubMed Central (PMC6048924) que reproduce el puntaje; tasas de tromboembolia, en el resumen de PubMed del original."
+      },
+      "lic": ""
+    },
+    {
+      "id": "lrinec",
+      "n": "LRINEC (fascitis necrotizante)",
+      "full": "Laboratory Risk Indicator for Necrotizing Fasciitis",
+      "al": [
+        "fascitis necrotizante",
+        "infección de tejidos blandos",
+        "celulitis",
+        "desbridamiento"
+      ],
+      "g": [
+        "inf",
+        "cir",
+        "urg",
+        "ort"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Seis datos de laboratorio que ayudan a distinguir la fascitis necrotizante de otras infecciones graves de tejidos blandos.",
+      "cre": {
+        "by": "Wong",
+        "y": 2004
+      },
+      "fields": [
+        {
+          "id": "pcr",
+          "k": "n",
+          "l": "Proteína C reactiva",
+          "u": "mg/L",
+          "min": 0,
+          "max": 1000
+        },
+        {
+          "id": "leu",
+          "k": "n",
+          "l": "Leucocitos",
+          "u": "x10³/µL",
+          "min": 0,
+          "max": 200
+        },
+        {
+          "id": "hb",
+          "k": "n",
+          "l": "Hemoglobina",
+          "u": "g/dL",
+          "min": 2,
+          "max": 25
+        },
+        {
+          "id": "na",
+          "k": "n",
+          "l": "Sodio",
+          "u": "mEq/L",
+          "min": 90,
+          "max": 200
+        },
+        {
+          "id": "cr",
+          "k": "n",
+          "l": "Creatinina",
+          "u": "mg/dL",
+          "min": 0.1,
+          "max": 25
+        },
+        {
+          "id": "glu",
+          "k": "n",
+          "l": "Glucosa",
+          "u": "mg/dL",
+          "min": 10,
+          "max": 2000
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "a",
+            "if(pcr>=150,4,0)"
+          ],
+          [
+            "b",
+            "if(leu>25,2,if(leu>=15,1,0))"
+          ],
+          [
+            "c",
+            "if(hb<11,2,if(hb<=13.5,1,0))"
+          ],
+          [
+            "e",
+            "if(na<135,2,0)"
+          ],
+          [
+            "f",
+            "if(cr>1.6,2,0)"
+          ],
+          [
+            "h",
+            "if(glu>180,1,0)"
+          ]
+        ],
+        "score": "a+b+c+e+f+h"
+      },
+      "out": {
+        "u": "puntos (0 a 13)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=6",
+          "t": "Sospecha de fascitis necrotizante (6 o más)",
+          "c": "bad",
+          "do": "Con 6 o más el estudio original pide evaluar con cuidado la fascitis necrotizante. Si la clínica la sugiere, la valoración quirúrgica no espera el puntaje."
+        },
+        {
+          "if": "1",
+          "t": "Menos de 6",
+          "c": "warn",
+          "do": "Un puntaje bajo no descarta la fascitis necrotizante: decide con la clínica (dolor desproporcionado, crepitación, progresión rápida)."
+        }
+      ],
+      "warn": [
+        "La sensibilidad en validaciones posteriores fue bastante menor que en la derivación.",
+        "Creatinina de 1,6 mg/dL equivale a 141 µmol/L y glucosa de 180 mg/dL a 10 mmol/L, los cortes originales."
+      ],
+      "refs": [
+        {
+          "t": "Wong CH, et al. The LRINEC (Laboratory Risk Indicator for Necrotizing Fasciitis) score: a tool for distinguishing necrotizing fasciitis from other soft tissue infections. Crit Care Med 2004;32(7):1535-41.",
+          "doi": "10.1097/01.ccm.0000129486.35458.7d",
+          "pmid": "15241098",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Puntos y rangos leídos en una tabla en PubMed Central (PMC3518952) que reproduce a Wong; el corte de 6, sus valores predictivos y las variables, en el resumen de PubMed. La conversión de unidades es mía. La nota sobre validaciones posteriores no se contrastó con un artículo concreto."
+      },
+      "lic": ""
+    },
+    {
+      "id": "cid_isth",
+      "n": "CID manifiesta (ISTH)",
+      "full": "Puntaje ISTH de coagulación intravascular diseminada manifiesta",
+      "al": [
+        "CID",
+        "coagulación intravascular diseminada",
+        "DIC",
+        "fibrinógeno",
+        "dímero D"
+      ],
+      "g": [
+        "uci",
+        "onc",
+        "med",
+        "gin"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Cuatro pruebas de laboratorio que puntúan la coagulación intravascular diseminada manifiesta en un paciente con una causa que la explique.",
+      "cre": {
+        "by": "Taylor",
+        "y": 2001
+      },
+      "fields": [
+        {
+          "id": "pla",
+          "k": "s",
+          "l": "Plaquetas",
+          "o": [
+            {
+              "l": "100.000/µL o más",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "Menos de 100.000/µL",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Menos de 50.000/µL",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "fib",
+          "k": "s",
+          "l": "Marcador de fibrina (dímero D o PDF)",
+          "o": [
+            {
+              "l": "Sin aumento",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "Aumento moderado",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "Aumento marcado",
+              "v": "3",
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "id": "tp",
+          "k": "s",
+          "l": "Prolongación del tiempo de protrombina",
+          "o": [
+            {
+              "l": "Menos de 3 s",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "3 a menos de 6 s",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "6 s o más",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "fbg",
+          "k": "s",
+          "l": "Fibrinógeno",
+          "o": [
+            {
+              "l": "1 g/L (100 mg/dL) o más",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "Menos de 1 g/L",
+              "v": "1",
+              "pts": 1
+            }
+          ]
+        }
+      ],
+      "out": {
+        "u": "puntos (0 a 8)",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=5",
+          "t": "Compatible con CID manifiesta (5 o más)",
+          "c": "bad",
+          "do": "Repite el puntaje cada día y trata la causa."
+        },
+        {
+          "if": "1",
+          "t": "No sugiere CID manifiesta (menos de 5)",
+          "c": "info",
+          "do": "Repite en 1 a 2 días si persiste la sospecha."
+        }
+      ],
+      "warn": [
+        "Solo se aplica si hay una enfermedad que pueda causar CID.",
+        "Los cortes de aumento moderado y marcado del marcador de fibrina dependen de cada laboratorio."
+      ],
+      "refs": [
+        {
+          "t": "Taylor FB Jr, et al. Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation. Thromb Haemost 2001;86(5):1327-30.",
+          "pmid": "11816725",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Ítems, puntos y corte de 5 leídos en la tabla de Ann Lab Med 2016 (PubMed Central), que reproduce el puntaje ISTH; la referencia original se confirmó en PubMed (sin resumen)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "cage",
+      "n": "CAGE (alcohol)",
+      "full": "Cuestionario CAGE",
+      "al": [
+        "alcohol",
+        "alcoholismo",
+        "consumo de alcohol",
+        "tamizaje"
+      ],
+      "g": [
+        "psi",
+        "med",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "P",
+      "d": "Cuatro preguntas de sí o no para tamizar el consumo problemático de alcohol.",
+      "cre": {
+        "by": "Ewing",
+        "y": 1984
+      },
+      "fields": [
+        {
+          "id": "c",
+          "k": "c",
+          "l": "¿Ha sentido que debería beber menos (Cut down)?",
+          "pts": 1
+        },
+        {
+          "id": "a",
+          "k": "c",
+          "l": "¿Le ha molestado que la gente critique su forma de beber (Annoyed)?",
+          "pts": 1
+        },
+        {
+          "id": "g",
+          "k": "c",
+          "l": "¿Se ha sentido culpable por su forma de beber (Guilty)?",
+          "pts": 1
+        },
+        {
+          "id": "e",
+          "k": "c",
+          "l": "¿Ha bebido en la mañana para calmar los nervios o quitarse la resaca (Eye-opener)?",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "respuestas positivas",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=2",
+          "t": "Tamizaje positivo (2 o más)",
+          "c": "warn",
+          "do": "Con 2 o más respuestas positivas, la sensibilidad es de 60 a 90 %. Profundiza la historia de consumo."
+        },
+        {
+          "if": "1",
+          "t": "Tamizaje negativo",
+          "c": "ok",
+          "do": "No descarta consumo de riesgo; para eso sirve el AUDIT."
+        }
+      ],
+      "warn": [
+        "La especificidad es baja (40 a 60 %) y detecta mal el consumo de riesgo sin dependencia."
+      ],
+      "refs": [
+        {
+          "t": "Ewing JA. Detecting alcoholism. The CAGE questionnaire. JAMA 1984;252(14):1905-7.",
+          "doi": "10.1001/jama.252.14.1905",
+          "pmid": "6471323",
+          "kind": "original"
+        },
+        {
+          "t": "Mersy DJ. Recognition of alcohol and substance abuse. Am Fam Physician 2003;67(7):1529-32.",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Los cuatro temas de las preguntas se leyeron en el resumen de PubMed; corte de 2, sensibilidad y especificidad en Am Fam Physician 2003. La redacción exacta en español es una traducción propia."
+      },
+      "lic": ""
+    },
+    {
+      "id": "ottawa_rod",
+      "n": "Reglas de Ottawa para rodilla",
+      "full": "Ottawa Knee Rule",
+      "al": [
+        "rodilla",
+        "radiografía de rodilla",
+        "trauma de rodilla",
+        "fractura"
+      ],
+      "g": [
+        "ort",
+        "urg"
+      ],
+      "tanda": 1,
+      "tipo": "A",
+      "d": "Decide la radiografía en el trauma agudo de rodilla.",
+      "cre": {
+        "by": "Stiell",
+        "y": 1996
+      },
+      "fields": [
+        {
+          "id": "edad",
+          "k": "c",
+          "l": "Edad de 55 años o más",
+          "pts": 1
+        },
+        {
+          "id": "perone",
+          "k": "c",
+          "l": "Dolor a la palpación de la cabeza del peroné",
+          "pts": 1
+        },
+        {
+          "id": "rot",
+          "k": "c",
+          "l": "Dolor aislado a la palpación de la rótula",
+          "pts": 1
+        },
+        {
+          "id": "flex",
+          "k": "c",
+          "l": "No logra flexionar la rodilla a 90 grados",
+          "pts": 1
+        },
+        {
+          "id": "apoyo",
+          "k": "c",
+          "l": "No logra dar 4 pasos (2 con cada pierna) apoyando, de inmediato y en urgencias",
+          "pts": 1
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "score>=1",
+          "t": "Radiografía indicada",
+          "c": "bad",
+          "do": "Al menos un criterio."
+        },
+        {
+          "if": "1",
+          "t": "Sin radiografía según la regla",
+          "c": "ok",
+          "do": "En la validación, la regla tuvo sensibilidad de 100 % para fracturas clínicamente importantes."
+        }
+      ],
+      "warn": [
+        "Para adultos; cojear no cuenta como incapacidad para apoyar."
+      ],
+      "refs": [
+        {
+          "t": "Stiell IG, et al. Prospective validation of a decision rule for the use of radiography in acute knee injuries. JAMA 1996;275(8):611-5.",
+          "pmid": "8594242",
+          "kind": "original"
+        },
+        {
+          "t": "The Ottawa knee rules. Australian Family Physician (RACGP), 2012, tabla 1.",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-14",
+        "n": "Los cinco criterios se leyeron en la tabla 1 del artículo de la RACGP 2012; la validación y la sensibilidad de 100 %, en el resumen de PubMed de Stiell 1996."
+      },
+      "lic": ""
     }
   ]
 }
