@@ -6002,5 +6002,286 @@
    "v": "6",
    "c": "warn"
   }
+ },
+ {
+  "id": "nihss",
+  "name": "0",
+  "v": {
+   "i1a": "0",
+   "i1b": "0",
+   "i1c": "0",
+   "i2": "0",
+   "i3": "0",
+   "i4": "0",
+   "i5a": "0",
+   "i5b": "0",
+   "i6a": "0",
+   "i6b": "0",
+   "i7": "0",
+   "i8": "0",
+   "i9": "0",
+   "i10": "0",
+   "i11": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "nihss",
+  "name": "3",
+  "v": {
+   "i1a": "0",
+   "i1b": "0",
+   "i1c": "0",
+   "i2": "0",
+   "i3": "0",
+   "i4": "1",
+   "i5a": "1",
+   "i5b": "0",
+   "i6a": "0",
+   "i6b": "0",
+   "i7": "0",
+   "i8": "0",
+   "i9": "1",
+   "i10": "0",
+   "i11": "0"
+  },
+  "expect": {
+   "v": "3",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "nihss",
+  "name": "12",
+  "v": {
+   "i1a": "0",
+   "i1b": "0",
+   "i1c": "0",
+   "i2": "1",
+   "i3": "1",
+   "i4": "2",
+   "i5a": "3",
+   "i5b": "0",
+   "i6a": "2",
+   "i6b": "0",
+   "i7": "0",
+   "i8": "0",
+   "i9": "2",
+   "i10": "1",
+   "i11": "0"
+  },
+  "expect": {
+   "v": "12",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "nihss",
+  "name": "42",
+  "v": {
+   "i1a": "3",
+   "i1b": "2",
+   "i1c": "2",
+   "i2": "2",
+   "i3": "3",
+   "i4": "3",
+   "i5a": "4",
+   "i5b": "4",
+   "i6a": "4",
+   "i6b": "4",
+   "i7": "2",
+   "i8": "2",
+   "i9": "3",
+   "i10": "2",
+   "i11": "2"
+  },
+  "expect": {
+   "v": "42",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "nihss",
+  "name": "UN no suma",
+  "v": {
+   "i1a": "0",
+   "i1b": "0",
+   "i1c": "0",
+   "i2": "0",
+   "i3": "0",
+   "i4": "0",
+   "i5a": "5",
+   "i5b": "0",
+   "i6a": "0",
+   "i6b": "0",
+   "i7": "0",
+   "i8": "0",
+   "i9": "0",
+   "i10": "3",
+   "i11": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "lams",
+  "name": "5",
+  "v": {
+   "f": "1",
+   "a": "2",
+   "g": "2"
+  },
+  "expect": {
+   "v": "5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "lams",
+  "name": "2",
+  "v": {
+   "f": "1",
+   "a": "1",
+   "g": "0"
+  },
+  "expect": {
+   "v": "2",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "aspects",
+  "name": "10",
+  "v": {
+   "c": false,
+   "l": false,
+   "ic": false,
+   "i": false,
+   "m1": false,
+   "m2": false,
+   "m3": false,
+   "m4": false,
+   "m5": false,
+   "m6": false
+  },
+  "expect": {
+   "v": "10",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "aspects",
+  "name": "6",
+  "v": {
+   "c": false,
+   "l": true,
+   "ic": false,
+   "i": true,
+   "m1": false,
+   "m2": true,
+   "m3": false,
+   "m4": false,
+   "m5": true,
+   "m6": false
+  },
+  "expect": {
+   "v": "6",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rosier",
+  "name": "3",
+  "v": {
+   "loc": false,
+   "sz": false,
+   "fa": true,
+   "ar": true,
+   "le": false,
+   "sp": true,
+   "vf": false
+  },
+  "expect": {
+   "v": "3",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rosier",
+  "name": "-1",
+  "v": {
+   "loc": true,
+   "sz": true,
+   "fa": false,
+   "ar": true,
+   "le": false,
+   "sp": false,
+   "vf": false
+  },
+  "expect": {
+   "v": "-1",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "befast",
+  "name": "pos",
+  "v": {
+   "b": false,
+   "e": true,
+   "f": false,
+   "a": false,
+   "s": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "befast",
+  "name": "neg",
+  "v": {
+   "b": false,
+   "e": false,
+   "f": false,
+   "a": false,
+   "s": false
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "stess",
+  "name": "5",
+  "v": {
+   "c": "1",
+   "t": "1",
+   "e": "1",
+   "h": "1"
+  },
+  "expect": {
+   "v": "5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "stess",
+  "name": "1",
+  "v": {
+   "c": "0",
+   "t": "1",
+   "e": "0",
+   "h": "0"
+  },
+  "expect": {
+   "v": "1",
+   "c": "ok"
+  }
  }
 ]
