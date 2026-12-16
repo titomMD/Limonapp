@@ -20324,6 +20324,1105 @@
         "n": "Preguntas, puntos y categorías según Naranjo 1981; referencia comprobada en PubMed."
       },
       "lic": ""
+    },
+    {
+      "id": "nihss",
+      "n": "NIHSS",
+      "full": "Escala de ictus de los Institutos Nacionales de Salud (NIH Stroke Scale)",
+      "al": [
+        "NIH",
+        "escala NIH",
+        "NIHSS",
+        "ictus",
+        "ACV",
+        "ECV",
+        "evento cerebrovascular",
+        "stroke",
+        "accidente cerebrovascular",
+        "trombólisis",
+        "trombectomía",
+        "déficit neurológico"
+      ],
+      "g": [
+        "neu",
+        "urg",
+        "uci",
+        "med"
+      ],
+      "tanda": 13,
+      "tipo": "P",
+      "d": "Gravedad del déficit neurológico en el ictus, en 15 ítems. Va de 0 a 42.",
+      "cre": {
+        "by": "Brott",
+        "y": 1989
+      },
+      "fields": [
+        {
+          "id": "i1a",
+          "k": "s",
+          "l": "1a. Nivel de conciencia",
+          "o": [
+            {
+              "l": "0 · Alerta, responde con viveza",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · No alerta, pero se despierta con un estímulo menor y obedece, contesta o responde",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · No alerta: necesita estímulos repetidos, o está obnubilado y necesita estímulos fuertes o dolorosos para moverse (movimientos no estereotipados)",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Solo respuestas motoras reflejas o autonómicas, o sin respuesta, flácido y arrefléxico",
+              "v": "3",
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "id": "i1b",
+          "k": "s",
+          "l": "1b. Preguntas: en qué mes estamos y qué edad tiene",
+          "o": [
+            {
+              "l": "0 · Responde bien las dos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Responde bien una (o no puede hablar por intubación, trauma orotraqueal, disartria grave o barrera de idioma)",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Ninguna bien (o afásico o estuporoso que no entiende las preguntas)",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "i1c",
+          "k": "s",
+          "l": "1c. Órdenes: abrir y cerrar los ojos; apretar y soltar la mano no parética",
+          "o": [
+            {
+              "l": "0 · Hace bien las dos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Hace bien una",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Ninguna",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "i2",
+          "k": "s",
+          "l": "2. Mirada (solo movimientos horizontales)",
+          "o": [
+            {
+              "l": "0 · Normal",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Parálisis parcial de la mirada: anormal en uno o ambos ojos, sin desviación forzada ni paresia total",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Desviación forzada o paresia total que no vence con la maniobra oculocefálica",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "i3",
+          "k": "s",
+          "l": "3. Campos visuales (por confrontación)",
+          "o": [
+            {
+              "l": "0 · Sin pérdida",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Hemianopsia parcial",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Hemianopsia completa",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Hemianopsia bilateral (ceguera, incluida la cortical)",
+              "v": "3",
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "id": "i4",
+          "k": "s",
+          "l": "4. Parálisis facial",
+          "o": [
+            {
+              "l": "0 · Movimientos normales y simétricos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Parálisis menor: surco nasolabial borrado, asimetría al sonreír",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Parálisis parcial: parálisis total o casi total de la parte inferior de la cara",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Parálisis completa de uno o ambos lados (sin movimiento en la parte superior ni inferior de la cara)",
+              "v": "3",
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "id": "i5a",
+          "k": "s",
+          "l": "5a. Motor del brazo izquierdo (extendido a 90° sentado o 45° acostado, palmas abajo, 10 segundos)",
+          "o": [
+            {
+              "l": "0 · Sin caída: mantiene la posición los 10 segundos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Caída: mantiene 90° o 45° pero cae antes de 10 segundos, sin tocar la cama ni otro apoyo",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Algún esfuerzo contra la gravedad: no alcanza o no mantiene la posición y cae a la cama, pero hace algún esfuerzo",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Sin esfuerzo contra la gravedad: el brazo cae",
+              "v": "3",
+              "pts": 3
+            },
+            {
+              "l": "4 · Ningún movimiento",
+              "v": "4",
+              "pts": 4
+            },
+            {
+              "l": "UN · Amputación o fusión articular: no se puede evaluar (no suma; anota el motivo)",
+              "v": "5",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "i5b",
+          "k": "s",
+          "l": "5b. Motor del brazo derecho (extendido a 90° sentado o 45° acostado, palmas abajo, 10 segundos)",
+          "o": [
+            {
+              "l": "0 · Sin caída: mantiene la posición los 10 segundos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Caída: mantiene 90° o 45° pero cae antes de 10 segundos, sin tocar la cama ni otro apoyo",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Algún esfuerzo contra la gravedad: no alcanza o no mantiene la posición y cae a la cama, pero hace algún esfuerzo",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Sin esfuerzo contra la gravedad: el brazo cae",
+              "v": "3",
+              "pts": 3
+            },
+            {
+              "l": "4 · Ningún movimiento",
+              "v": "4",
+              "pts": 4
+            },
+            {
+              "l": "UN · Amputación o fusión articular: no se puede evaluar (no suma; anota el motivo)",
+              "v": "5",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "i6a",
+          "k": "s",
+          "l": "6a. Motor de la pierna izquierda (acostado, elevada a 30°, 5 segundos)",
+          "o": [
+            {
+              "l": "0 · Sin caída: mantiene 30° los 5 segundos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Caída: cae antes de 5 segundos, sin tocar la cama",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Algún esfuerzo contra la gravedad: cae a la cama antes de 5 segundos, pero hace algún esfuerzo",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Sin esfuerzo contra la gravedad: la pierna cae a la cama de inmediato",
+              "v": "3",
+              "pts": 3
+            },
+            {
+              "l": "4 · Ningún movimiento",
+              "v": "4",
+              "pts": 4
+            },
+            {
+              "l": "UN · Amputación o fusión articular: no se puede evaluar (no suma; anota el motivo)",
+              "v": "5",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "i6b",
+          "k": "s",
+          "l": "6b. Motor de la pierna derecha (acostado, elevada a 30°, 5 segundos)",
+          "o": [
+            {
+              "l": "0 · Sin caída: mantiene 30° los 5 segundos",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Caída: cae antes de 5 segundos, sin tocar la cama",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Algún esfuerzo contra la gravedad: cae a la cama antes de 5 segundos, pero hace algún esfuerzo",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Sin esfuerzo contra la gravedad: la pierna cae a la cama de inmediato",
+              "v": "3",
+              "pts": 3
+            },
+            {
+              "l": "4 · Ningún movimiento",
+              "v": "4",
+              "pts": 4
+            },
+            {
+              "l": "UN · Amputación o fusión articular: no se puede evaluar (no suma; anota el motivo)",
+              "v": "5",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "i7",
+          "k": "s",
+          "l": "7. Ataxia de las extremidades (dedo-nariz y talón-rodilla)",
+          "o": [
+            {
+              "l": "0 · Ausente (también si no entiende la orden o la extremidad está paralizada)",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Presente en una extremidad",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Presente en dos extremidades",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "UN · Amputación o fusión articular: no se puede evaluar (no suma; anota el motivo)",
+              "v": "3",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "i8",
+          "k": "s",
+          "l": "8. Sensibilidad (pinchazo en cara, brazo, tronco y pierna)",
+          "o": [
+            {
+              "l": "0 · Normal, sin pérdida",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Pérdida leve a moderada: siente el pinchazo menos agudo o romo, o no siente dolor pero sí el contacto",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Pérdida grave o total: no se da cuenta de que lo tocan (también en coma, o con pérdida bilateral por lesión del tronco)",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "i9",
+          "k": "s",
+          "l": "9. Lenguaje (describir la lámina, nombrar objetos, leer frases)",
+          "o": [
+            {
+              "l": "0 · Sin afasia, normal",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Afasia leve a moderada: pierde fluidez o comprensión, pero se le entiende el mensaje",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Afasia grave: expresión fragmentada; el examinador no logra entender casi nada",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "3 · Mudo o afasia global; también en coma",
+              "v": "3",
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "id": "i10",
+          "k": "s",
+          "l": "10. Disartria (leer o repetir palabras)",
+          "o": [
+            {
+              "l": "0 · Normal",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Leve a moderada: arrastra algunas palabras, pero se le entiende con algo de dificultad",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Grave: no se le entiende (sin que la afasia lo explique) o está mudo o anártrico",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "UN · Intubado u otra barrera física: no se puede evaluar (no suma; anota el motivo)",
+              "v": "3",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "id": "i11",
+          "k": "s",
+          "l": "11. Extinción e inatención (negligencia)",
+          "o": [
+            {
+              "l": "0 · Sin alteración",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Inatención o extinción a la estimulación bilateral simultánea en una modalidad (visual, táctil, auditiva, espacial o personal)",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Hemiinatención profunda o extinción en más de una modalidad: no reconoce su propia mano o solo se orienta hacia un lado del espacio",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=21",
+          "t": "21 a 42: ictus grave",
+          "c": "bad",
+          "do": "Activa el código ictus; con 6 o más puntos piensa en oclusión de gran vaso y en angiotomografía."
+        },
+        {
+          "if": "score>=16",
+          "t": "16 a 20: ictus moderado a grave",
+          "c": "bad",
+          "do": "Activa el código ictus; con 6 o más puntos piensa en oclusión de gran vaso."
+        },
+        {
+          "if": "score>=5",
+          "t": "5 a 15: ictus moderado",
+          "c": "warn",
+          "do": "Si está en ventana, valora trombólisis; con 6 o más piensa en oclusión de gran vaso."
+        },
+        {
+          "if": "score>=1",
+          "t": "1 a 4: ictus menor",
+          "c": "warn",
+          "do": "Un puntaje bajo no descarta un déficit discapacitante (por ejemplo afasia o hemianopsia aislada): valora la trombólisis por el déficit, no solo por el número."
+        },
+        {
+          "if": "1",
+          "t": "0: sin déficit medible",
+          "c": "ok",
+          "do": "Si los síntomas se resolvieron, considera un ataque isquémico transitorio (ABCD² está en la app)."
+        }
+      ],
+      "warn": [
+        "Aplica los ítems en orden y anota lo primero que hace el paciente, sin entrenarlo ni ayudarle. No corrijas el puntaje después pensando en lo que \"puede hacer\".",
+        "\"UN\" (no evaluable) se usa en el motor por amputación o fusión articular, en la ataxia y en la disartria por intubación: no suma al total y se anota el motivo.",
+        "Las bandas de gravedad (0, 1 a 4, 5 a 15, 16 a 20, 21 a 42) son de uso habitual en la práctica, no del artículo original. El corte de 6 para sospechar oclusión de gran vaso es orientativo.",
+        "La escala oficial y su lámina de lenguaje son de uso libre y las publica el NINDS; el entrenamiento certificado mejora mucho la concordancia entre examinadores (Lyden 1994).",
+        "Segundos (s): unidad de tiempo; el brazo se sostiene 10 s y la pierna 5 s."
+      ],
+      "refs": [
+        {
+          "t": "Brott T, Adams HP Jr, Olinger CP, et al. Measurements of acute cerebral infarction: a clinical examination scale. Stroke 1989;20(7):864-70.",
+          "kind": "original",
+          "doi": "10.1161/01.str.20.7.864",
+          "pmid": "2749846"
+        },
+        {
+          "t": "Lyden P, Brott T, Tilley B, et al. Improved reliability of the NIH Stroke Scale using video training. NINDS TPA Stroke Study Group. Stroke 1994;25(11):2220-6.",
+          "kind": "validacion",
+          "doi": "10.1161/01.str.25.11.2220",
+          "pmid": "7974549"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Los 15 ítems y sus criterios siguen la versión oficial del NINDS (derivada de Brott 1989 y usada en el ensayo NINDS de rtPA, Lyden 1994). Referencias comprobadas en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "lams",
+      "n": "LAMS",
+      "full": "Escala motora de Los Ángeles (Los Angeles Motor Scale)",
+      "al": [
+        "LAMS",
+        "Los Angeles",
+        "oclusión de gran vaso",
+        "OGV",
+        "LVO",
+        "ictus",
+        "ACV",
+        "prehospitalaria",
+        "trombectomía"
+      ],
+      "g": [
+        "neu",
+        "urg"
+      ],
+      "tanda": 13,
+      "tipo": "P",
+      "d": "Gravedad motora rápida del ictus y sospecha de oclusión de gran vaso. De 0 a 5.",
+      "cre": {
+        "by": "Llanes",
+        "y": 2004
+      },
+      "fields": [
+        {
+          "id": "f",
+          "k": "s",
+          "l": "Asimetría facial (pedir que sonría o muestre los dientes)",
+          "o": [
+            {
+              "l": "0 · Ausente",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Presente",
+              "v": "1",
+              "pts": 1
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "k": "s",
+          "l": "Caída del brazo (extendido 10 segundos)",
+          "o": [
+            {
+              "l": "0 · Ausente",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Cae lentamente",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Cae rápido",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "g",
+          "k": "s",
+          "l": "Fuerza de prensión",
+          "o": [
+            {
+              "l": "0 · Normal",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "1 · Débil",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "2 · Sin prensión",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=4",
+          "t": "4 o 5: alta sospecha de oclusión de gran vaso",
+          "c": "bad",
+          "do": "Activa el código ictus y pide angiotomografía; valora traslado a un centro con trombectomía."
+        },
+        {
+          "if": "1",
+          "t": "0 a 3: menor probabilidad de oclusión de gran vaso",
+          "c": "warn",
+          "do": "No descarta un ictus: completa la evaluación con la NIHSS."
+        }
+      ],
+      "warn": [
+        "Con 4 o más, Nazliel 2008 encontró sensibilidad de 81 % y especificidad de 89 % para oclusión de gran vaso de circulación anterior."
+      ],
+      "refs": [
+        {
+          "t": "Llanes JN, Kidwell CS, Starkman S, et al. The Los Angeles Motor Scale (LAMS): a new measure to characterize stroke severity in the field. Prehosp Emerg Care 2004;8(1):46-50.",
+          "kind": "original",
+          "doi": "10.1080/312703002806",
+          "pmid": "14691787"
+        },
+        {
+          "t": "Nazliel B, Starkman S, Liebeskind DS, et al. A brief prehospital stroke severity scale identifies ischemic stroke patients harboring persisting large arterial occlusions. Stroke 2008;39(8):2264-7.",
+          "kind": "validacion",
+          "doi": "10.1161/STROKEAHA.107.508127",
+          "pmid": "18556587"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Ítems según Llanes 2004 y corte de 4 según Nazliel 2008; referencias comprobadas en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "aspects",
+      "n": "ASPECTS",
+      "full": "Alberta Stroke Program Early CT Score",
+      "al": [
+        "ASPECTS",
+        "Alberta",
+        "tomografía",
+        "TAC",
+        "cambios isquémicos tempranos",
+        "ACM",
+        "arteria cerebral media",
+        "trombectomía",
+        "ictus"
+      ],
+      "g": [
+        "neu",
+        "urg"
+      ],
+      "tanda": 13,
+      "tipo": "C",
+      "d": "Extensión de los cambios isquémicos tempranos en la tomografía sin contraste, en el territorio de la arteria cerebral media. Parte de 10 y resta 1 por cada región afectada.",
+      "cre": {
+        "by": "Barber",
+        "y": 2000
+      },
+      "fields": [
+        {
+          "id": "c",
+          "k": "c",
+          "l": "C: núcleo caudado",
+          "pts": 1
+        },
+        {
+          "id": "l",
+          "k": "c",
+          "l": "L: núcleo lenticular",
+          "pts": 1
+        },
+        {
+          "id": "ic",
+          "k": "c",
+          "l": "IC: cápsula interna",
+          "pts": 1
+        },
+        {
+          "id": "i",
+          "k": "c",
+          "l": "I: corteza insular",
+          "pts": 1
+        },
+        {
+          "id": "m1",
+          "k": "c",
+          "l": "M1: corteza anterior de la ACM",
+          "pts": 1
+        },
+        {
+          "id": "m2",
+          "k": "c",
+          "l": "M2: corteza de la ACM lateral a la ínsula",
+          "pts": 1
+        },
+        {
+          "id": "m3",
+          "k": "c",
+          "l": "M3: corteza posterior de la ACM",
+          "pts": 1
+        },
+        {
+          "id": "m4",
+          "k": "c",
+          "l": "M4: territorio anterior de la ACM, por encima de M1",
+          "pts": 1
+        },
+        {
+          "id": "m5",
+          "k": "c",
+          "l": "M5: territorio lateral de la ACM, por encima de M2",
+          "pts": 1
+        },
+        {
+          "id": "m6",
+          "k": "c",
+          "l": "M6: territorio posterior de la ACM, por encima de M3",
+          "pts": 1
+        }
+      ],
+      "calc": {
+        "vars": [],
+        "score": "10-(c+l+ic+i+m1+m2+m3+m4+m5+m6)"
+      },
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score<=7",
+          "t": "7 o menos: cambios isquémicos extensos",
+          "c": "bad",
+          "do": "En Barber 2000 predijo dependencia o muerte y más hemorragia sintomática tras la trombólisis."
+        },
+        {
+          "if": "1",
+          "t": "8 a 10: cambios limitados o ausentes",
+          "c": "ok",
+          "do": ""
+        }
+      ],
+      "warn": [
+        "Marca cada región con cambio isquémico temprano (hipodensidad o pérdida de la diferenciación entre sustancia gris y blanca, o borramiento de surcos). El puntaje es 10 menos las regiones marcadas.",
+        "Se evalúa en dos cortes: el ganglionar (C, L, IC, I, M1 a M3) y el supraganglionar (M4 a M6). ACM: arteria cerebral media.",
+        "Las guías usan el ASPECTS para seleccionar la trombectomía; confirma el umbral vigente en tu protocolo."
+      ],
+      "refs": [
+        {
+          "t": "Barber PA, Demchuk AM, Zhang J, Buchan AM. Validity and reliability of a quantitative computed tomography score in predicting outcome of hyperacute stroke before thrombolytic therapy. ASPECTS Study Group. Lancet 2000;355(9216):1670-4.",
+          "kind": "original",
+          "doi": "10.1016/s0140-6736(00)02237-6",
+          "pmid": "10905241"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Regiones y corte de 7 según Barber 2000; referencia comprobada en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "rosier",
+      "n": "ROSIER",
+      "full": "Recognition of Stroke in the Emergency Room",
+      "al": [
+        "ROSIER",
+        "reconocimiento del ictus",
+        "simuladores de ictus",
+        "stroke mimics",
+        "ACV",
+        "urgencias"
+      ],
+      "g": [
+        "urg",
+        "neu"
+      ],
+      "tanda": 13,
+      "tipo": "P",
+      "d": "Distingue el ictus de sus simuladores en urgencias. De −2 a 5.",
+      "cre": {
+        "by": "Nor",
+        "y": 2005
+      },
+      "fields": [
+        {
+          "id": "loc",
+          "k": "c",
+          "l": "Pérdida de conciencia o síncope",
+          "pts": -1
+        },
+        {
+          "id": "sz",
+          "k": "c",
+          "l": "Convulsión",
+          "pts": -1
+        },
+        {
+          "id": "fa",
+          "k": "c",
+          "l": "Debilidad facial asimétrica de inicio agudo",
+          "pts": 1
+        },
+        {
+          "id": "ar",
+          "k": "c",
+          "l": "Debilidad asimétrica del brazo",
+          "pts": 1
+        },
+        {
+          "id": "le",
+          "k": "c",
+          "l": "Debilidad asimétrica de la pierna",
+          "pts": 1
+        },
+        {
+          "id": "sp",
+          "k": "c",
+          "l": "Alteración del habla",
+          "pts": 1
+        },
+        {
+          "id": "vf",
+          "k": "c",
+          "l": "Defecto del campo visual",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>0",
+          "t": "Más de 0: ictus probable",
+          "c": "bad",
+          "do": "Activa la evaluación de ictus."
+        },
+        {
+          "if": "1",
+          "t": "0 o menos: ictus poco probable, pero no descartado",
+          "c": "warn",
+          "do": "Busca otra causa y reevalúa."
+        }
+      ],
+      "warn": [
+        "Primero descarta la hipoglucemia: glucosa capilar menor de 3,5 mmol/L (unos 63 mg/dL). Los mmol/L miden moles de glucosa por litro; para pasar a mg/dL se multiplica por 18.",
+        "Los déficits cuentan si son de inicio agudo, incluso al despertar."
+      ],
+      "refs": [
+        {
+          "t": "Nor AM, Davis J, Sen B, et al. The Recognition of Stroke in the Emergency Room (ROSIER) scale: development and validation of a stroke recognition instrument. Lancet Neurol 2005;4(11):727-34.",
+          "kind": "original",
+          "doi": "10.1016/S1474-4422(05)70201-5",
+          "pmid": "16239179"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Ítems, puntos y corte mayor de 0 según Nor 2005; referencia comprobada en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "befast",
+      "n": "BE-FAST",
+      "full": "BE-FAST: equilibrio, ojos, cara, brazo, habla y tiempo",
+      "al": [
+        "BE-FAST",
+        "FAST",
+        "reconocimiento del ictus",
+        "ACV",
+        "prehospitalaria",
+        "código ictus"
+      ],
+      "g": [
+        "urg",
+        "neu"
+      ],
+      "tanda": 13,
+      "tipo": "C",
+      "d": "Lista rápida para reconocer un posible ictus, que añade equilibrio y visión al FAST.",
+      "cre": {
+        "by": "Aroor",
+        "y": 2017
+      },
+      "fields": [
+        {
+          "id": "b",
+          "k": "c",
+          "l": "B · Equilibrio: pérdida súbita del equilibrio o de la coordinación al caminar"
+        },
+        {
+          "id": "e",
+          "k": "c",
+          "l": "E · Ojos: pérdida súbita de visión o visión doble"
+        },
+        {
+          "id": "f",
+          "k": "c",
+          "l": "F · Cara: asimetría al sonreír"
+        },
+        {
+          "id": "a",
+          "k": "c",
+          "l": "A · Brazo: debilidad o caída de un brazo"
+        },
+        {
+          "id": "s",
+          "k": "c",
+          "l": "S · Habla: lenguaje arrastrado o confuso, o no encuentra palabras"
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "b || e || f || a || s",
+          "t": "Algún signo presente: posible ictus",
+          "c": "bad",
+          "do": "T · Tiempo: anota la hora en que se le vio bien por última vez y activa el código ictus."
+        },
+        {
+          "if": "1",
+          "t": "Sin signos",
+          "c": "ok",
+          "do": "No descarta un ictus si la sospecha es alta."
+        }
+      ],
+      "warn": [
+        "En Aroor 2017, el FAST no detectó el 14 % de los ictus isquémicos; al añadir equilibrio y ojos, la cifra bajó al 4,4 %. Es un estudio retrospectivo."
+      ],
+      "refs": [
+        {
+          "t": "Aroor S, Singh R, Goldstein LB. BE-FAST (Balance, Eyes, Face, Arm, Speech, Time): reducing the proportion of strokes missed using the FAST mnemonic. Stroke 2017;48(2):479-81.",
+          "kind": "original",
+          "doi": "10.1161/STROKEAHA.116.015169",
+          "pmid": "28082668"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Elementos según Aroor 2017; referencia comprobada en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "stess",
+      "n": "STESS",
+      "full": "Status Epilepticus Severity Score",
+      "al": [
+        "STESS",
+        "estatus epiléptico",
+        "status epilepticus",
+        "convulsiones",
+        "pronóstico"
+      ],
+      "g": [
+        "neu",
+        "urg",
+        "uci"
+      ],
+      "tanda": 13,
+      "tipo": "P",
+      "d": "Pronóstico de mortalidad en el estado epiléptico, antes del tratamiento. De 0 a 6.",
+      "cre": {
+        "by": "Rossetti",
+        "y": 2008
+      },
+      "fields": [
+        {
+          "id": "c",
+          "k": "s",
+          "l": "Conciencia",
+          "o": [
+            {
+              "l": "Alerta, somnoliento o confuso",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "Estuporoso o en coma",
+              "v": "1",
+              "pts": 1
+            }
+          ]
+        },
+        {
+          "id": "t",
+          "k": "s",
+          "l": "Peor tipo de crisis",
+          "o": [
+            {
+              "l": "Parcial simple, parcial compleja, ausencias o mioclónica (en epilepsia generalizada idiopática)",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "Convulsiva generalizada",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Estado epiléptico no convulsivo en coma",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "e",
+          "k": "s",
+          "l": "Edad",
+          "o": [
+            {
+              "l": "Menos de 65 años",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "65 años o más",
+              "v": "1",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "h",
+          "k": "s",
+          "l": "Crisis previas",
+          "o": [
+            {
+              "l": "Sí",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "No o se desconoce",
+              "v": "1",
+              "pts": 1
+            }
+          ]
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=3",
+          "t": "3 a 6: desfavorable",
+          "c": "bad",
+          "do": "Mayor riesgo de muerte; en la cohorte de validación el valor predictivo positivo fue bajo, así que no justifica por sí solo un tratamiento agresivo."
+        },
+        {
+          "if": "1",
+          "t": "0 a 2: favorable",
+          "c": "ok",
+          "do": "Valor predictivo negativo para mortalidad de 0,97 en Rossetti 2008: casi todos sobreviven."
+        }
+      ],
+      "warn": [
+        "Se calcula con lo que hay antes de iniciar el tratamiento. No reemplaza la urgencia de detener las crisis."
+      ],
+      "refs": [
+        {
+          "t": "Rossetti AO, Logroscino G, Milligan TA, et al. Status Epilepticus Severity Score (STESS): a tool to orient early treatment strategy. J Neurol 2008;255(10):1561-6.",
+          "kind": "original",
+          "doi": "10.1007/s00415-008-0989-1",
+          "pmid": "18769858"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Variables, puntos y corte de 3 según Rossetti 2008; referencia comprobada en PubMed."
+      },
+      "lic": ""
     }
   ]
 }
