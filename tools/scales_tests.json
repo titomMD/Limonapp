@@ -3229,5 +3229,2778 @@
    "v": "16.7",
    "c": "info"
   }
+ },
+ {
+  "id": "mmrc",
+  "name": "grado 2",
+  "v": {
+   "g": "2"
+  },
+  "expect": {
+   "t": "mMRC 2",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "goldabe",
+  "name": "E",
+  "v": {
+   "mod": 0,
+   "hosp": 1,
+   "mmrc": "0"
+  },
+  "expect": {
+   "t": "Grupo E (exacerbador)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "goldabe",
+  "name": "B por CAT",
+  "v": {
+   "mod": 1,
+   "hosp": 0,
+   "mmrc": "1",
+   "cat": 12
+  },
+  "expect": {
+   "t": "Grupo B",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "goldabe",
+  "name": "A",
+  "v": {
+   "mod": 1,
+   "hosp": 0,
+   "mmrc": "1"
+  },
+  "expect": {
+   "t": "Grupo A",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "gesepoc",
+  "name": "bajo",
+  "v": {
+   "trat": false,
+   "fev": 60,
+   "mmrc": "2",
+   "mod": 1,
+   "hosp": 0
+  },
+  "expect": {
+   "t": "Riesgo bajo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "gesepoc",
+  "name": "alto no agudizador",
+  "v": {
+   "trat": false,
+   "fev": 45,
+   "mmrc": "1",
+   "mod": 0,
+   "hosp": 0
+  },
+  "expect": {
+   "t": "Riesgo alto, fenotipo no agudizador",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "gesepoc",
+  "name": "eosinofílico",
+  "v": {
+   "trat": false,
+   "fev": 60,
+   "mmrc": "1",
+   "mod": 2,
+   "hosp": 0,
+   "eos": 350
+  },
+  "expect": {
+   "t": "Riesgo alto, agudizador eosinofílico",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "gesepoc",
+  "name": "no eos",
+  "v": {
+   "trat": false,
+   "fev": 60,
+   "mmrc": "1",
+   "mod": 0,
+   "hosp": 1,
+   "eos": 150
+  },
+  "expect": {
+   "t": "Riesgo alto, agudizador no eosinofílico",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "bode",
+  "name": "7",
+  "v": {
+   "fev": 40,
+   "dist": 200,
+   "mmrc": "3",
+   "imc": 20
+  },
+  "expect": {
+   "v": "7",
+   "t": "7 a 10 puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "bode",
+  "name": "0",
+  "v": {
+   "fev": 70,
+   "dist": 400,
+   "mmrc": "1",
+   "imc": 25
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 a 2 puntos",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "decaf",
+  "name": "alto",
+  "v": {
+   "e": false,
+   "c": false,
+   "a": true,
+   "f": false,
+   "d": "2"
+  },
+  "expect": {
+   "v": "3",
+   "t": "3 a 6 puntos: riesgo alto",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "decaf",
+  "name": "bajo",
+  "v": {
+   "e": true,
+   "c": false,
+   "a": false,
+   "f": false,
+   "d": "0"
+  },
+  "expect": {
+   "v": "1",
+   "t": "0 a 1 punto: riesgo bajo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "bap65",
+  "name": "V",
+  "v": {
+   "b": true,
+   "a": true,
+   "p": true,
+   "edad": 70
+  },
+  "expect": {
+   "t": "Clase V",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "bap65",
+  "name": "II",
+  "v": {
+   "b": false,
+   "a": false,
+   "p": false,
+   "edad": 70
+  },
+  "expect": {
+   "t": "Clase II",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "bap65",
+  "name": "I",
+  "v": {
+   "b": false,
+   "a": false,
+   "p": false,
+   "edad": 50
+  },
+  "expect": {
+   "t": "Clase I",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "silverman",
+  "name": "5",
+  "v": {
+   "t": "1",
+   "i": "1",
+   "x": "1",
+   "a": "1",
+   "q": "1"
+  },
+  "expect": {
+   "v": "5",
+   "t": "4 a 6: dificultad respiratoria moderada",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "aldrete",
+  "name": "10",
+  "v": {
+   "ac": "0",
+   "re": "0",
+   "ci": "0",
+   "co": "0",
+   "sa": "0"
+  },
+  "expect": {
+   "v": "10",
+   "t": "9 a 10: cumple criterio de alta de la unidad de recuperación",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "aldrete",
+  "name": "7",
+  "v": {
+   "ac": "1",
+   "re": "1",
+   "ci": "0",
+   "co": "0",
+   "sa": "1"
+  },
+  "expect": {
+   "v": "7",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "capurro",
+  "name": "40 sem",
+  "v": {
+   "p": "3",
+   "o": "3",
+   "m": "2",
+   "z": "2",
+   "l": "3"
+  },
+  "expect": {
+   "v": "39.7",
+   "t": "A término (37 a 41 semanas)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "barthel",
+  "name": "100",
+  "v": {
+   "alim": "0",
+   "bano": "0",
+   "arreg": "0",
+   "vest": "0",
+   "depo": "0",
+   "mic": "0",
+   "ret": "0",
+   "tras": "0",
+   "deamb": "0",
+   "esc": "0"
+  },
+  "expect": {
+   "v": "100",
+   "t": "100: independiente",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "barthel",
+  "name": "0",
+  "v": {
+   "alim": "2",
+   "bano": "1",
+   "arreg": "1",
+   "vest": "2",
+   "depo": "2",
+   "mic": "2",
+   "ret": "2",
+   "tras": "3",
+   "deamb": "3",
+   "esc": "2"
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 a 20: dependencia total",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "apache2",
+  "name": "normal joven",
+  "v": {
+   "ira": false,
+   "t": 37,
+   "pam": 90,
+   "fc": 80,
+   "fr": 16,
+   "fio2": 21,
+   "pao2": 90,
+   "paco2": 40,
+   "ph": 7.4,
+   "na": 140,
+   "k": 4,
+   "cr": 1,
+   "hto": 40,
+   "leu": 8,
+   "gcs": 15,
+   "edad": 30,
+   "cr_": "0"
+  },
+  "expect": {
+   "v": "0",
+   "t": "Menos de 15 puntos",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "apache2",
+  "name": "grave",
+  "v": {
+   "ira": true,
+   "t": 39.5,
+   "pam": 60,
+   "fc": 145,
+   "fr": 36,
+   "fio2": 60,
+   "pao2": 70,
+   "paco2": 35,
+   "ph": 7.2,
+   "na": 128,
+   "k": 3.2,
+   "cr": 2.5,
+   "hto": 28,
+   "leu": 22,
+   "gcs": 10,
+   "edad": 70,
+   "cr_": "2"
+  },
+  "expect": {
+   "v": "44",
+   "t": "25 o más puntos",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "caprini",
+  "name": "0",
+  "v": {
+   "c_men": false,
+   "c_ccv": false,
+   "c_sep": false,
+   "c_neu": false,
+   "c_may": false,
+   "c_var": false,
+   "c_ede": false,
+   "c_cam": false,
+   "c_eii": false,
+   "c_imc": false,
+   "c_iam": false,
+   "c_epoc": false,
+   "c_otr": false,
+   "c_lap": false,
+   "c_yes": false,
+   "c_cvc": false,
+   "c_enc": false,
+   "c_cac": false,
+   "c_tev": false,
+   "c_fam": false,
+   "c_fvl": false,
+   "c_pro": false,
+   "c_hom": false,
+   "c_lup": false,
+   "c_acl": false,
+   "c_hit": false,
+   "c_trm": false,
+   "c_art": false,
+   "c_fx": false,
+   "c_acv": false,
+   "c_pol": false,
+   "c_med": false,
+   "ed": "0"
+  },
+  "expect": {
+   "v": "0",
+   "t": "0: riesgo muy bajo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "caprini",
+  "name": "6",
+  "v": {
+   "c_men": false,
+   "c_ccv": false,
+   "c_sep": false,
+   "c_neu": false,
+   "c_may": false,
+   "c_var": true,
+   "c_ede": false,
+   "c_cam": false,
+   "c_eii": false,
+   "c_imc": true,
+   "c_iam": false,
+   "c_epoc": false,
+   "c_otr": false,
+   "c_lap": true,
+   "c_yes": false,
+   "c_cvc": false,
+   "c_enc": false,
+   "c_cac": false,
+   "c_tev": false,
+   "c_fam": false,
+   "c_fvl": false,
+   "c_pro": false,
+   "c_hom": false,
+   "c_lup": false,
+   "c_acl": false,
+   "c_hit": false,
+   "c_trm": false,
+   "c_art": false,
+   "c_fx": false,
+   "c_acv": false,
+   "c_pol": false,
+   "c_med": false,
+   "ed": "2"
+  },
+  "expect": {
+   "v": "6",
+   "t": "5 o más: riesgo alto",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ciwa",
+  "name": "0",
+  "v": {
+   "na": "0",
+   "tr": "0",
+   "su": "0",
+   "an": "0",
+   "ag": "0",
+   "tc": "0",
+   "au": "0",
+   "vi": "0",
+   "ce": "0",
+   "or": "0"
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 a 9: abstinencia muy leve o ausente",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ciwa",
+  "name": "18",
+  "v": {
+   "na": "2",
+   "tr": "2",
+   "su": "2",
+   "an": "2",
+   "ag": "2",
+   "tc": "2",
+   "au": "2",
+   "vi": "2",
+   "ce": "2",
+   "or": "0"
+  },
+  "expect": {
+   "v": "18",
+   "t": "16 a 20: abstinencia moderada",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "iss",
+  "name": "0",
+  "v": {
+   "rh": "0",
+   "rf": "0",
+   "rt": "0",
+   "ra": "0",
+   "re": "0",
+   "rx": "0"
+  },
+  "expect": {
+   "v": "0",
+   "t": "Menos de 9: trauma menor",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "iss",
+  "name": "4-3-2",
+  "v": {
+   "rh": "4",
+   "rf": "1",
+   "rt": "3",
+   "ra": "2",
+   "re": "2",
+   "rx": "1"
+  },
+  "expect": {
+   "v": "29",
+   "t": "Más de 15: trauma mayor",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "iss",
+  "name": "dos regiones 3",
+  "v": {
+   "rh": "0",
+   "rf": "0",
+   "rt": "3",
+   "ra": "3",
+   "re": "0",
+   "rx": "1"
+  },
+  "expect": {
+   "v": "19",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "iss",
+  "name": "AIS 6",
+  "v": {
+   "rh": "6",
+   "rf": "0",
+   "rt": "0",
+   "ra": "0",
+   "re": "0",
+   "rx": "0"
+  },
+  "expect": {
+   "v": "75",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rockallpre",
+  "name": "0",
+  "v": {
+   "ed": "0",
+   "sh": "0",
+   "co": "0"
+  },
+  "expect": {
+   "v": "0",
+   "t": "0 puntos: riesgo bajo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "rockallpre",
+  "name": "5",
+  "v": {
+   "ed": "1",
+   "sh": "2",
+   "co": "2"
+  },
+  "expect": {
+   "v": "6",
+   "t": "3 o más: riesgo alto",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rockall",
+  "name": "1",
+  "v": {
+   "ed": "0",
+   "sh": "0",
+   "co": "0",
+   "dx": "1",
+   "es": "0"
+  },
+  "expect": {
+   "v": "1",
+   "t": "2 o menos: riesgo bajo",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "rockall",
+  "name": "7",
+  "v": {
+   "ed": "1",
+   "sh": "2",
+   "co": "2",
+   "dx": "0",
+   "es": "1"
+  },
+  "expect": {
+   "v": "8",
+   "t": "5 o más: riesgo alto",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "duke",
+  "name": "def",
+  "v": {
+   "pa": false,
+   "m1": true,
+   "m2": true,
+   "m3": false,
+   "n1": false,
+   "n2": false,
+   "n3": false,
+   "n4": false,
+   "n5": false,
+   "n6": false,
+   "n7": false
+  },
+  "expect": {
+   "t": "Endocarditis definitiva",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "duke",
+  "name": "pos",
+  "v": {
+   "pa": false,
+   "m1": true,
+   "m2": false,
+   "m3": false,
+   "n1": false,
+   "n2": true,
+   "n3": false,
+   "n4": false,
+   "n5": false,
+   "n6": false,
+   "n7": false
+  },
+  "expect": {
+   "t": "Endocarditis posible",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "duke",
+  "name": "no",
+  "v": {
+   "pa": false,
+   "m1": false,
+   "m2": false,
+   "m3": false,
+   "n1": false,
+   "n2": true,
+   "n3": false,
+   "n4": false,
+   "n5": false,
+   "n6": false,
+   "n7": false
+  },
+  "expect": {
+   "t": "No cumple criterios de definitiva ni posible",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "duke",
+  "name": "5 menores",
+  "v": {
+   "pa": false,
+   "m1": false,
+   "m2": false,
+   "m3": false,
+   "n1": true,
+   "n2": true,
+   "n3": true,
+   "n4": true,
+   "n5": true,
+   "n6": false,
+   "n7": false
+  },
+  "expect": {
+   "t": "Endocarditis definitiva",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "gcsped",
+  "name": "15",
+  "v": {
+   "o": "0",
+   "v": "0",
+   "m": "0"
+  },
+  "expect": {
+   "v": "15",
+   "t": "13 a 15: compromiso leve",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "gcsped",
+  "name": "3",
+  "v": {
+   "o": "3",
+   "v": "4",
+   "m": "5"
+  },
+  "expect": {
+   "v": "3",
+   "t": "8 o menos: trauma o compromiso grave",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "mrs",
+  "name": "2",
+  "v": {
+   "g": "2"
+  },
+  "expect": {
+   "t": "mRS 2: discapacidad leve, independiente",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "mrs",
+  "name": "4",
+  "v": {
+   "g": "4"
+  },
+  "expect": {
+   "t": "mRS 4 a 5: dependencia",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ganzoni",
+  "name": "70 kg",
+  "v": {
+   "p": 70,
+   "hb": 9,
+   "obj": 15,
+   "dep": "500"
+  },
+  "expect": {
+   "v": "1508",
+   "c": "info"
+  }
+ },
+ {
+  "id": "4at",
+  "name": "0",
+  "v": {
+   "al": "0",
+   "am": "0",
+   "me": "0",
+   "ca": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "4at",
+  "name": "2",
+  "v": {
+   "al": "0",
+   "am": "1",
+   "me": "1",
+   "ca": "0"
+  },
+  "expect": {
+   "v": "2",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "4at",
+  "name": "8",
+  "v": {
+   "al": "1",
+   "am": "0",
+   "me": "0",
+   "ca": "1"
+  },
+  "expect": {
+   "v": "8",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "burch",
+  "name": "0",
+  "v": {
+   "fa": false,
+   "pr": false,
+   "te": "0",
+   "sn": "0",
+   "gi": "0",
+   "fc": "0",
+   "ic": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "burch",
+  "name": "60",
+  "v": {
+   "fa": true,
+   "pr": false,
+   "te": "4",
+   "sn": "1",
+   "gi": "1",
+   "fc": "3",
+   "ic": "0"
+  },
+  "expect": {
+   "v": "65",
+   "t": "45 o más: sugestivo de tormenta tiroidea",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "psi",
+  "name": "I",
+  "v": {
+   "hog": false,
+   "neo": false,
+   "hep": false,
+   "icc": false,
+   "cv": false,
+   "ren": false,
+   "men": false,
+   "fr": false,
+   "pas": false,
+   "tem": false,
+   "fc": false,
+   "ph": false,
+   "bun": false,
+   "na": false,
+   "glu": false,
+   "hto": false,
+   "pao": false,
+   "der": false,
+   "edad": 40,
+   "sx": "m"
+  },
+  "expect": {
+   "v": "40",
+   "t": "Clase I (mortalidad 0,1 %)",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "psi",
+  "name": "IV",
+  "v": {
+   "hog": false,
+   "neo": false,
+   "hep": false,
+   "icc": true,
+   "cv": false,
+   "ren": false,
+   "men": false,
+   "fr": true,
+   "pas": false,
+   "tem": false,
+   "fc": false,
+   "ph": false,
+   "bun": true,
+   "na": false,
+   "glu": false,
+   "hto": false,
+   "pao": false,
+   "der": false,
+   "edad": 75,
+   "sx": "f"
+  },
+  "expect": {
+   "v": "115",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "atsidsa",
+  "name": "grave",
+  "v": {
+   "M1": false,
+   "M2": false,
+   "n1": true,
+   "n2": false,
+   "n3": true,
+   "n4": false,
+   "n5": true,
+   "n6": false,
+   "n7": false,
+   "n8": false,
+   "n9": false
+  },
+  "expect": {
+   "t": "Neumonía grave",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "atsidsa",
+  "name": "no",
+  "v": {
+   "M1": false,
+   "M2": false,
+   "n1": true,
+   "n2": false,
+   "n3": false,
+   "n4": false,
+   "n5": false,
+   "n6": false,
+   "n7": false,
+   "n8": false,
+   "n9": false
+  },
+  "expect": {
+   "t": "No cumple criterios de neumonía grave",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ginactrl",
+  "name": "0",
+  "v": {
+   "d": false,
+   "n": false,
+   "r": false,
+   "a": false
+  },
+  "expect": {
+   "v": "0",
+   "t": "Bien controlada",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ginactrl",
+  "name": "3",
+  "v": {
+   "d": true,
+   "n": true,
+   "r": true,
+   "a": false
+  },
+  "expect": {
+   "v": "3",
+   "t": "No controlada",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "cpot",
+  "name": "0",
+  "v": {
+   "f": "0",
+   "m": "0",
+   "t": "0",
+   "v": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "cpot",
+  "name": "4",
+  "v": {
+   "f": "1",
+   "m": "1",
+   "t": "1",
+   "v": "1"
+  },
+  "expect": {
+   "v": "4",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rsbi",
+  "name": "80",
+  "v": {
+   "fr": 24,
+   "vt": 300
+  },
+  "expect": {
+   "v": "80",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "rsbi",
+  "name": "140",
+  "v": {
+   "fr": 35,
+   "vt": 250
+  },
+  "expect": {
+   "v": "140",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "drivp",
+  "name": "13",
+  "v": {
+   "pp": 23,
+   "peep": 10
+  },
+  "expect": {
+   "v": "13",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "drivp",
+  "name": "18",
+  "v": {
+   "pp": 28,
+   "peep": 10
+  },
+  "expect": {
+   "v": "18",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "cst",
+  "name": "32",
+  "v": {
+   "vt": 420,
+   "pp": 23,
+   "peep": 10
+  },
+  "expect": {
+   "v": "32",
+   "c": "info"
+  }
+ },
+ {
+  "id": "berlin",
+  "name": "moderado",
+  "v": {
+   "tm": true,
+   "ra": true,
+   "ed": true,
+   "pao2": 80,
+   "fio2": 50,
+   "peep": 10
+  },
+  "expect": {
+   "v": "160",
+   "t": "SDRA moderado (PaO₂/FiO₂ de 101 a 200)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "berlin",
+  "name": "no",
+  "v": {
+   "tm": true,
+   "ra": false,
+   "ed": true,
+   "pao2": 80,
+   "fio2": 50,
+   "peep": 10
+  },
+  "expect": {
+   "v": "160",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "harrisb",
+  "name": "m",
+  "v": {
+   "sx": "m",
+   "p": 70,
+   "t": 175,
+   "edad": 30
+  },
+  "expect": {
+   "v": "1702",
+   "c": "info"
+  }
+ },
+ {
+  "id": "mifflin",
+  "name": "f",
+  "v": {
+   "sx": "f",
+   "p": 60,
+   "t": 160,
+   "edad": 30
+  },
+  "expect": {
+   "v": "1289",
+   "c": "info"
+  }
+ },
+ {
+  "id": "cha2ds2va",
+  "name": "0",
+  "v": {
+   "c": false,
+   "h": false,
+   "d": false,
+   "s": false,
+   "v": false,
+   "a": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "cha2ds2va",
+  "name": "3",
+  "v": {
+   "c": false,
+   "h": true,
+   "d": false,
+   "s": false,
+   "v": false,
+   "a": "2"
+  },
+  "expect": {
+   "v": "3",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "nyha",
+  "name": "III",
+  "v": {
+   "c": "III"
+  },
+  "expect": {
+   "t": "Clase III",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "jones",
+  "name": "2M",
+  "v": {
+   "st": true,
+   "rec": false,
+   "M1": true,
+   "M2": true,
+   "M3": false,
+   "M4": false,
+   "M5": false,
+   "m1": false,
+   "m2": false,
+   "m3": false,
+   "m4": false,
+   "pob": "alto"
+  },
+  "expect": {
+   "t": "Fiebre reumática aguda",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "jones",
+  "name": "sin st",
+  "v": {
+   "st": false,
+   "rec": false,
+   "M1": true,
+   "M2": true,
+   "M3": false,
+   "M4": false,
+   "M5": false,
+   "m1": false,
+   "m2": false,
+   "m3": false,
+   "m4": false,
+   "pob": "alto"
+  },
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "smithsgar",
+  "name": "pos",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": true
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "smithsgar",
+  "name": "neg",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "csrs",
+  "name": "-3",
+  "v": {
+   "vv": true,
+   "hc": false,
+   "pa": false,
+   "tr": false,
+   "ax": false,
+   "qrs": false,
+   "qt": false,
+   "dx": "1"
+  },
+  "expect": {
+   "v": "-3",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "csrs",
+  "name": "5",
+  "v": {
+   "vv": false,
+   "hc": true,
+   "pa": false,
+   "tr": true,
+   "ax": false,
+   "qrs": false,
+   "qt": false,
+   "dx": "2"
+  },
+  "expect": {
+   "v": "5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "sokolow",
+  "name": "38",
+  "v": {
+   "sv1": 15,
+   "rv5": 23
+  },
+  "expect": {
+   "v": "38",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "itb",
+  "name": "0.75",
+  "v": {
+   "tob": 90,
+   "bra": 120
+  },
+  "expect": {
+   "v": "0.75",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "itb",
+  "name": "1.1",
+  "v": {
+   "tob": 132,
+   "bra": 120
+  },
+  "expect": {
+   "v": "1.1",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "kawasaki",
+  "name": "completo",
+  "v": {
+   "f": true,
+   "k1": true,
+   "k2": true,
+   "k3": true,
+   "k4": true,
+   "k5": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kawasaki",
+  "name": "incompleto",
+  "v": {
+   "f": true,
+   "k1": true,
+   "k2": true,
+   "k3": false,
+   "k4": false,
+   "k5": false
+  },
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "oakland",
+  "name": "bajo",
+  "v": {
+   "pr": false,
+   "tr": false,
+   "ed": "0",
+   "sx": "0",
+   "fc": "0",
+   "pas": "4",
+   "hb": "4"
+  },
+  "expect": {
+   "v": "4",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "oakland",
+  "name": "alto",
+  "v": {
+   "pr": false,
+   "tr": false,
+   "ed": "2",
+   "sx": "1",
+   "fc": "2",
+   "pas": "1",
+   "hb": "2"
+  },
+  "expect": {
+   "v": "22",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "gahs",
+  "name": "5",
+  "v": {
+   "ed": "0",
+   "leu": "0",
+   "ur": "0",
+   "inr": "0",
+   "bil": "0"
+  },
+  "expect": {
+   "v": "5",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "gahs",
+  "name": "10",
+  "v": {
+   "ed": "1",
+   "leu": "1",
+   "ur": "1",
+   "inr": "1",
+   "bil": "1"
+  },
+  "expect": {
+   "v": "10",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "lille",
+  "name": "resp",
+  "v": {
+   "ren": false,
+   "edad": 45,
+   "alb": 3,
+   "b0": 15,
+   "b7": 8,
+   "tp": 18
+  },
+  "expect": {
+   "v": "0.04",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "lille",
+  "name": "no",
+  "v": {
+   "ren": true,
+   "edad": 55,
+   "alb": 2.5,
+   "b0": 20,
+   "b7": 22,
+   "tp": 25
+  },
+  "expect": {
+   "v": "0.87",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "meld3",
+  "name": "min",
+  "v": {
+   "hd": false,
+   "sx": "m",
+   "bil": 0.8,
+   "na": 140,
+   "inr": 1,
+   "cr": 0.8,
+   "alb": 4
+  },
+  "expect": {
+   "v": "6",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "meld3",
+  "name": "mid",
+  "v": {
+   "hd": false,
+   "sx": "f",
+   "bil": 3,
+   "na": 130,
+   "inr": 1.8,
+   "cr": 1.5,
+   "alb": 2.8
+  },
+  "expect": {
+   "v": "27",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "westhaven",
+  "name": "2",
+  "v": {
+   "g": "2"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "truelove",
+  "name": "grave",
+  "v": {
+   "t": false,
+   "f": true,
+   "h": false,
+   "v": false,
+   "dep": 8
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "truelove",
+  "name": "leve",
+  "v": {
+   "t": false,
+   "f": false,
+   "h": false,
+   "v": false,
+   "dep": 2
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hbi",
+  "name": "3",
+  "v": {
+   "c1": false,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "c6": false,
+   "c7": false,
+   "c8": false,
+   "bs": "1",
+   "do": "1",
+   "liq": 1,
+   "ma": "0"
+  },
+  "expect": {
+   "v": "3",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hbi",
+  "name": "10",
+  "v": {
+   "c1": true,
+   "c2": false,
+   "c3": false,
+   "c4": false,
+   "c5": false,
+   "c6": false,
+   "c7": false,
+   "c8": false,
+   "bs": "2",
+   "do": "2",
+   "liq": 4,
+   "ma": "1"
+  },
+  "expect": {
+   "v": "10",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "atlanta",
+  "name": "grave",
+  "v": {
+   "d1": true,
+   "d2": true,
+   "d3": false,
+   "co": false,
+   "fo": "pe"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "atlanta",
+  "name": "leve",
+  "v": {
+   "d1": true,
+   "d2": true,
+   "d3": false,
+   "co": false,
+   "fo": "no"
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ctsi",
+  "name": "8",
+  "v": {
+   "g": "4",
+   "n": "2"
+  },
+  "expect": {
+   "v": "8",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "marshall",
+  "name": "no",
+  "v": {
+   "re": "1",
+   "rn": "1",
+   "cv": "0"
+  },
+  "expect": {
+   "v": "2",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "marshall",
+  "name": "fo",
+  "v": {
+   "re": "2",
+   "rn": "0",
+   "cv": "0"
+  },
+  "expect": {
+   "v": "2",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "apri",
+  "name": "0.3",
+  "v": {
+   "ast": 30,
+   "lsn": 40,
+   "pl": 250
+  },
+  "expect": {
+   "v": "0.3",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "apri",
+  "name": "2.5",
+  "v": {
+   "ast": 100,
+   "lsn": 40,
+   "pl": 100
+  },
+  "expect": {
+   "v": "2.5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "bristol",
+  "name": "4",
+  "v": {
+   "t": "4"
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hinchey",
+  "name": "III",
+  "v": {
+   "e": "III"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "asge",
+  "name": "alto",
+  "v": {
+   "h1": false,
+   "h2": false,
+   "h3": true,
+   "i1": false,
+   "i2": false,
+   "i3": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "asge",
+  "name": "bajo",
+  "v": {
+   "h1": false,
+   "h2": false,
+   "h3": false,
+   "i1": false,
+   "i2": false,
+   "i3": false
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "kings",
+  "name": "p",
+  "v": {
+   "ph": true,
+   "inr65": false,
+   "cr": false,
+   "enc": false,
+   "o1": false,
+   "o2": false,
+   "o3": false,
+   "o4": false,
+   "o5": false,
+   "c": "p"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kings",
+  "name": "o",
+  "v": {
+   "ph": false,
+   "inr65": false,
+   "cr": false,
+   "enc": false,
+   "o1": true,
+   "o2": false,
+   "o3": false,
+   "o4": true,
+   "o5": true,
+   "c": "o"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kings",
+  "name": "no",
+  "v": {
+   "ph": false,
+   "inr65": false,
+   "cr": false,
+   "enc": false,
+   "o1": true,
+   "o2": false,
+   "o3": false,
+   "o4": false,
+   "o5": false,
+   "c": "o"
+  },
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "rfactor",
+  "name": "hep",
+  "v": {
+   "alt": 800,
+   "altn": 40,
+   "fa": 150,
+   "fan": 120
+  },
+  "expect": {
+   "v": "16",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rfactor",
+  "name": "col",
+  "v": {
+   "alt": 80,
+   "altn": 40,
+   "fa": 600,
+   "fan": 120
+  },
+  "expect": {
+   "v": "0.4",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "forrest",
+  "name": "IIa",
+  "v": {
+   "f": "IIa"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kdigoerc",
+  "name": "verde",
+  "v": {
+   "tfg": 95,
+   "acr": 10
+  },
+  "expect": {
+   "v": "95",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "kdigoerc",
+  "name": "naranja",
+  "v": {
+   "tfg": 50,
+   "acr": 100
+  },
+  "expect": {
+   "v": "50",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kdigoerc",
+  "name": "rojo",
+  "v": {
+   "tfg": 25,
+   "acr": 10
+  },
+  "expect": {
+   "v": "25",
+   "t": "Riesgo muy alto (rojo)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kdigoerc",
+  "name": "amarillo",
+  "v": {
+   "tfg": 70,
+   "acr": 100
+  },
+  "expect": {
+   "v": "70",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "schwartz",
+  "name": "110",
+  "v": {
+   "t": 120,
+   "cr": 0.45
+  },
+  "expect": {
+   "v": "110",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "findrisc",
+  "name": "4",
+  "v": {
+   "af": false,
+   "fv": false,
+   "hta": false,
+   "glu": false,
+   "ed": "0",
+   "imc": "1",
+   "ci": "1",
+   "fam": "0"
+  },
+  "expect": {
+   "v": "4",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "findrisc",
+  "name": "16",
+  "v": {
+   "af": true,
+   "fv": true,
+   "hta": false,
+   "glu": false,
+   "ed": "2",
+   "imc": "2",
+   "ci": "2",
+   "fam": "1"
+  },
+  "expect": {
+   "v": "16",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "sindmet",
+  "name": "si",
+  "v": {
+   "ci": true,
+   "tg": true,
+   "hdl": false,
+   "pa": true,
+   "gl": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "iadpsg",
+  "name": "dg",
+  "v": {
+   "g0": 95,
+   "g1": 150,
+   "g2": 120
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "iadpsg",
+  "name": "ok",
+  "v": {
+   "g0": 80,
+   "g1": 150,
+   "g2": 120
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "mascc",
+  "name": "26",
+  "v": {
+   "hip": true,
+   "epoc": true,
+   "tum": true,
+   "des": true,
+   "amb": true,
+   "ed": true,
+   "ca": "0"
+  },
+  "expect": {
+   "v": "26",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "mascc",
+  "name": "15",
+  "v": {
+   "hip": true,
+   "epoc": true,
+   "tum": false,
+   "des": true,
+   "amb": false,
+   "ed": false,
+   "ca": "1"
+  },
+  "expect": {
+   "v": "15",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pecarnfi",
+  "name": "bajo",
+  "v": {
+   "uo": false,
+   "ran": 3000,
+   "pct": 0.2
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "pecarnfi",
+  "name": "alto",
+  "v": {
+   "uo": false,
+   "ran": 3000,
+   "pct": 0.8
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "kocher",
+  "name": "3",
+  "v": {
+   "a": true,
+   "f": true,
+   "v": true,
+   "l": false
+  },
+  "expect": {
+   "v": "3",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "wfns",
+  "name": "III",
+  "v": {
+   "dm": true,
+   "gcs": 14
+  },
+  "expect": {
+   "t": "Grado III",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "wfns",
+  "name": "IV",
+  "v": {
+   "dm": false,
+   "gcs": 10
+  },
+  "expect": {
+   "t": "Grado IV",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "four",
+  "name": "16",
+  "v": {
+   "e": "0",
+   "m": "0",
+   "b": "0",
+   "r": "0"
+  },
+  "expect": {
+   "v": "16",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "four",
+  "name": "0",
+  "v": {
+   "e": "4",
+   "m": "4",
+   "b": "4",
+   "r": "4"
+  },
+  "expect": {
+   "v": "0",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "race",
+  "name": "7",
+  "v": {
+   "fa": "2",
+   "br": "2",
+   "pi": "1",
+   "mi": "1",
+   "co": "1"
+  },
+  "expect": {
+   "v": "7",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ottawahsa",
+  "name": "si",
+  "v": {
+   "r1": true,
+   "r2": false,
+   "r3": false,
+   "r4": false,
+   "r5": false,
+   "r6": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ottawahsa",
+  "name": "no",
+  "v": {
+   "r1": false,
+   "r2": false,
+   "r3": false,
+   "r4": false,
+   "r5": false,
+   "r6": false
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "mess",
+  "name": "4",
+  "v": {
+   "t6": false,
+   "ol": "1",
+   "is": "0",
+   "ch": "0",
+   "ed": "0"
+  },
+  "expect": {
+   "v": "3",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "mess",
+  "name": "10",
+  "v": {
+   "t6": true,
+   "ol": "2",
+   "is": "1",
+   "ch": "1",
+   "ed": "1"
+  },
+  "expect": {
+   "v": "9",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "abcmtp",
+  "name": "2",
+  "v": {
+   "pe": false,
+   "pa": true,
+   "fc": true,
+   "fa": false
+  },
+  "expect": {
+   "v": "2",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "atlshem",
+  "name": "III",
+  "v": {
+   "c": "III"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "gustilo",
+  "name": "IIIB",
+  "v": {
+   "t": "IIIB"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "cormack",
+  "name": "3",
+  "v": {
+   "g": "3"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "ariscat",
+  "name": "0",
+  "v": {
+   "inf": false,
+   "ane": false,
+   "urg": false,
+   "ed": "0",
+   "sat": "0",
+   "inc": "0",
+   "dur": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "ariscat",
+  "name": "49",
+  "v": {
+   "inf": false,
+   "ane": false,
+   "urg": false,
+   "ed": "1",
+   "sat": "1",
+   "inc": "1",
+   "dur": "1"
+  },
+  "expect": {
+   "v": "42",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "clavien",
+  "name": "IIIb",
+  "v": {
+   "g": "IIIb"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "heridacdc",
+  "name": "III",
+  "v": {
+   "c": "III"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rutherford",
+  "name": "5",
+  "v": {
+   "c": "5"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "wagner",
+  "name": "4",
+  "v": {
+   "g": "4"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "stone",
+  "name": "11",
+  "v": {
+   "e": false,
+   "s": "1",
+   "t": "2",
+   "o": "1",
+   "n": "0"
+  },
+  "expect": {
+   "v": "8",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "stone",
+  "name": "13",
+  "v": {
+   "e": true,
+   "s": "1",
+   "t": "2",
+   "o": "1",
+   "n": "2"
+  },
+  "expect": {
+   "v": "13",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "twist",
+  "name": "5",
+  "v": {
+   "ed": true,
+   "du": true,
+   "cr": true,
+   "nv": false,
+   "al": false
+  },
+  "expect": {
+   "v": "5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "preecl",
+  "name": "si",
+  "v": {
+   "pa": false,
+   "pl": false,
+   "hg": false,
+   "cr": false,
+   "ep": false,
+   "ce": true,
+   "vi": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "hellp",
+  "name": "comp",
+  "v": {
+   "h": true,
+   "a": true,
+   "p": true
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rotterdam",
+  "name": "si",
+  "v": {
+   "o": true,
+   "h": true,
+   "p": false,
+   "x": true
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "manning",
+  "name": "10",
+  "v": {
+   "m": true,
+   "r": true,
+   "c": true,
+   "t": true,
+   "l": true
+  },
+  "expect": {
+   "v": "10",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "manning",
+  "name": "6",
+  "v": {
+   "m": true,
+   "r": false,
+   "c": true,
+   "t": false,
+   "l": true
+  },
+  "expect": {
+   "v": "6",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "gorelick",
+  "name": "4",
+  "v": {
+   "el": false,
+   "lc": true,
+   "ae": false,
+   "la": true,
+   "re": false,
+   "mu": true,
+   "oj": true,
+   "pu": false,
+   "ta": false,
+   "di": false
+  },
+  "expect": {
+   "v": "4",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "cds",
+  "name": "3",
+  "v": {
+   "a": "1",
+   "o": "1",
+   "m": "1",
+   "l": "0"
+  },
+  "expect": {
+   "v": "3",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "flacc",
+  "name": "5",
+  "v": {
+   "f": "1",
+   "l": "1",
+   "a": "1",
+   "c": "1",
+   "s": "1"
+  },
+  "expect": {
+   "v": "5",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "phq2",
+  "name": "4",
+  "v": {
+   "a": "2",
+   "b": "2"
+  },
+  "expect": {
+   "v": "4",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "auditc",
+  "name": "5",
+  "v": {
+   "p1": "2",
+   "p2": "1",
+   "p3": "2"
+  },
+  "expect": {
+   "v": "5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "audit",
+  "name": "0",
+  "v": {
+   "p1": "0",
+   "p2": "0",
+   "p3": "0",
+   "p4": "0",
+   "p5": "0",
+   "p6": "0",
+   "p7": "0",
+   "p8": "0",
+   "p9": "0",
+   "p10": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "audit",
+  "name": "12",
+  "v": {
+   "p1": "2",
+   "p2": "2",
+   "p3": "2",
+   "p4": "1",
+   "p5": "1",
+   "p6": "0",
+   "p7": "2",
+   "p8": "0",
+   "p9": "0",
+   "p10": "1"
+  },
+  "expect": {
+   "v": "12",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "cows",
+  "name": "0",
+  "v": {
+   "fc": "0",
+   "su": "0",
+   "in": "0",
+   "pu": "0",
+   "do": "0",
+   "ri": "0",
+   "gi": "0",
+   "tr": "0",
+   "bo": "0",
+   "an": "0",
+   "pi": "0"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "cows",
+  "name": "15",
+  "v": {
+   "fc": "2",
+   "su": "2",
+   "in": "1",
+   "pu": "2",
+   "do": "1",
+   "ri": "2",
+   "gi": "2",
+   "tr": "1",
+   "bo": "1",
+   "an": "1",
+   "pi": "0"
+  },
+  "expect": {
+   "v": "15",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "scoff",
+  "name": "2",
+  "v": {
+   "s": false,
+   "c": true,
+   "o": false,
+   "f": false,
+   "fo": true
+  },
+  "expect": {
+   "v": "2",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "fagerstrom",
+  "name": "7",
+  "v": {
+   "p": false,
+   "m": true,
+   "ma": true,
+   "e": false,
+   "t": "3",
+   "n": "2"
+  },
+  "expect": {
+   "v": "7",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "katz",
+  "name": "6",
+  "v": {
+   "ba": true,
+   "ve": true,
+   "wc": true,
+   "mo": true,
+   "co": true,
+   "al": true
+  },
+  "expect": {
+   "v": "6",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "lawton",
+  "name": "5",
+  "v": {
+   "te": true,
+   "co": true,
+   "ci": false,
+   "ca": false,
+   "la": false,
+   "tr": true,
+   "me": true,
+   "di": true
+  },
+  "expect": {
+   "v": "5",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "gds15",
+  "name": "0",
+  "v": {
+   "g1": "0",
+   "g2": "1",
+   "g3": "1",
+   "g4": "1",
+   "g5": "0",
+   "g6": "1",
+   "g7": "0",
+   "g8": "1",
+   "g9": "1",
+   "g10": "1",
+   "g11": "0",
+   "g12": "1",
+   "g13": "0",
+   "g14": "1",
+   "g15": "1"
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "gds15",
+  "name": "15",
+  "v": {
+   "g1": "1",
+   "g2": "0",
+   "g3": "0",
+   "g4": "0",
+   "g5": "1",
+   "g6": "0",
+   "g7": "1",
+   "g8": "0",
+   "g9": "0",
+   "g10": "0",
+   "g11": "1",
+   "g12": "0",
+   "g13": "1",
+   "g14": "0",
+   "g15": "0"
+  },
+  "expect": {
+   "v": "15",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "frail",
+  "name": "3",
+  "v": {
+   "f": true,
+   "r": true,
+   "a": false,
+   "i": false,
+   "l": true
+  },
+  "expect": {
+   "v": "3",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pps",
+  "name": "30",
+  "v": {
+   "n": "30"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "cairobishop",
+  "name": "clin",
+  "v": {
+   "u": true,
+   "k": true,
+   "p": false,
+   "ca": false,
+   "cr": true,
+   "ar": false,
+   "co": false
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "acreular",
+  "name": "7",
+  "v": {
+   "a": "3",
+   "s": "1",
+   "r": "1",
+   "d": "1"
+  },
+  "expect": {
+   "v": "7",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "das28",
+  "name": "v",
+  "v": {
+   "td": 4,
+   "ti": 2,
+   "r": "v",
+   "val": 30,
+   "gh": 50
+  },
+  "expect": {
+   "v": "4.6",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "scorten",
+  "name": "3",
+  "v": {
+   "ed": true,
+   "ca": false,
+   "fc": true,
+   "sc": true,
+   "bun": false,
+   "bi": false,
+   "gl": false
+  },
+  "expect": {
+   "v": "3",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rumack",
+  "name": "sobre",
+  "v": {
+   "h": 8,
+   "c": 100
+  },
+  "expect": {
+   "v": "1.33",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rumack",
+  "name": "bajo",
+  "v": {
+   "h": 12,
+   "c": 30
+  },
+  "expect": {
+   "v": "0.8",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "naranjo",
+  "name": "6",
+  "v": {
+   "n1": "0",
+   "n2": "0",
+   "n3": "0",
+   "n4": "2",
+   "n5": "1",
+   "n6": "2",
+   "n7": "2",
+   "n8": "2",
+   "n9": "2",
+   "n10": "2"
+  },
+  "expect": {
+   "v": "6",
+   "c": "warn"
+  }
  }
 ]
