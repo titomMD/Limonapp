@@ -2534,5 +2534,700 @@
    "t": "Radiografía indicada",
    "c": "bad"
   }
+ },
+ {
+  "id": "lcrglu",
+  "name": "30/100 en adulto = 0,30, sugiere bacteriana",
+  "v": {
+   "glcr": 30,
+   "gsr": 100,
+   "grp": "gen"
+  },
+  "expect": {
+   "v": "0.3",
+   "c": "bad",
+   "t": "Menor de 0,4: sugiere meningitis bacteriana"
+  }
+ },
+ {
+  "id": "lcrglu",
+  "name": "50/100 en adulto = 0,50, bajo",
+  "v": {
+   "glcr": 50,
+   "gsr": 100,
+   "grp": "gen"
+  },
+  "expect": {
+   "v": "0.5",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "lcrglu",
+  "name": "70/100 en adulto = 0,70, normal",
+  "v": {
+   "glcr": 70,
+   "gsr": 100,
+   "grp": "gen"
+  },
+  "expect": {
+   "v": "0.7",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "lcrglu",
+  "name": "50/100 en recién nacido = 0,50, bajo para neonato",
+  "v": {
+   "glcr": 50,
+   "gsr": 100,
+   "grp": "neo"
+  },
+  "expect": {
+   "c": "bad",
+   "t": "Bajo para un recién nacido a término (menos de 0,6)"
+  }
+ },
+ {
+  "id": "lcrglu",
+  "name": "65/100 en recién nacido = 0,65, normal para neonato",
+  "v": {
+   "glcr": 65,
+   "gsr": 100,
+   "grp": "neo"
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "bms",
+  "name": "sin criterios = 0, muy bajo riesgo",
+  "v": {
+   "gram": false,
+   "nlcr": false,
+   "prot": false,
+   "nsan": false,
+   "conv": false
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "bms",
+  "name": "solo Gram positivo = 2 puntos, alto",
+  "v": {
+   "gram": true,
+   "nlcr": false,
+   "prot": false,
+   "nsan": false,
+   "conv": false
+  },
+  "expect": {
+   "v": "2",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "bms",
+  "name": "solo convulsión = 1, no muy bajo",
+  "v": {
+   "gram": false,
+   "nlcr": false,
+   "prot": false,
+   "nsan": false,
+   "conv": true
+  },
+  "expect": {
+   "v": "1",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "bms",
+  "name": "todos = 6",
+  "v": {
+   "gram": true,
+   "nlcr": true,
+   "prot": true,
+   "nsan": true,
+   "conv": true
+  },
+  "expect": {
+   "v": "6",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "spanos",
+  "name": "ejemplo del artículo: 18 años, mayo, 63/102,6 mg/dL, 78 neutrófilos = 0,6 %",
+  "v": {
+   "gram": false,
+   "edad": 18,
+   "mes": "may",
+   "glcr": 63,
+   "gsr": 102.6,
+   "pmn": 78
+  },
+  "expect": {
+   "v": "0.6",
+   "c": "info"
+  }
+ },
+ {
+  "id": "spanos",
+  "name": "Gram positivo = 99 %",
+  "v": {
+   "gram": true,
+   "edad": 30,
+   "mes": "ene",
+   "glcr": 20,
+   "gsr": 100,
+   "pmn": 2000
+  },
+  "expect": {
+   "v": "99",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "lcrtrauma",
+  "name": "1 leucocito con 100 000 hematíes: O:P 0,006 y GB:GR 1:100 000",
+  "v": {
+   "gr": 100000,
+   "gb": 1,
+   "sgb": 8000,
+   "sgr": 4.5
+  },
+  "expect": {
+   "v": "0.006",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "lcrtrauma",
+  "name": "10 leucocitos con 10 000 hematíes: O:P 0,56",
+  "v": {
+   "gr": 10000,
+   "gb": 10,
+   "sgb": 8000,
+   "sgr": 4.5
+  },
+  "expect": {
+   "v": "0.563",
+   "c": "info"
+  }
+ },
+ {
+  "id": "lcrtrauma",
+  "name": "100 leucocitos con 1000 hematíes: exceso",
+  "v": {
+   "gr": 1000,
+   "gb": 100,
+   "sgb": 8000,
+   "sgr": 4.5
+  },
+  "expect": {
+   "v": "56.25",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "rox",
+  "name": "SpO2 92 %, FiO2 50 %, FR 20 = 9,20",
+  "v": {
+   "spo2": 92,
+   "fio2": 50,
+   "fr": 20,
+   "h": "2"
+  },
+  "expect": {
+   "v": "9.2",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "rox",
+  "name": "2 h: 88 %, FiO2 100 %, FR 35 = 2,51, fracaso",
+  "v": {
+   "spo2": 88,
+   "fio2": 100,
+   "fr": 35,
+   "h": "2"
+  },
+  "expect": {
+   "v": "2.51",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "rox",
+  "name": "12 h: 90 %, FiO2 60 %, FR 35 = 4,29, intermedio",
+  "v": {
+   "spo2": 90,
+   "fio2": 60,
+   "fr": 35,
+   "h": "12"
+  },
+  "expect": {
+   "v": "4.29",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "rox",
+  "name": "6 h: 4,29 no es fracaso a las 6 h (corte 3,47)",
+  "v": {
+   "spo2": 90,
+   "fio2": 60,
+   "fr": 35,
+   "h": "6"
+  },
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "pecarn",
+  "name": "menor de 2 años con Glasgow 14 = TAC",
+  "v": {
+   "gcs14": true,
+   "ams": false,
+   "fxp": false,
+   "fxb": false,
+   "hem": false,
+   "loc5": false,
+   "beh": false,
+   "loc": false,
+   "vom": false,
+   "hea": false,
+   "mech": false,
+   "edad": "m"
+  },
+  "expect": {
+   "c": "bad",
+   "t": "TAC recomendada"
+  }
+ },
+ {
+  "id": "pecarn",
+  "name": "menor de 2 años con vómito (no cuenta en ese grupo) = muy bajo riesgo",
+  "v": {
+   "gcs14": false,
+   "ams": false,
+   "fxp": false,
+   "fxb": false,
+   "hem": false,
+   "loc5": false,
+   "beh": false,
+   "loc": false,
+   "vom": true,
+   "hea": false,
+   "mech": false,
+   "edad": "m"
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "pecarn",
+  "name": "2 años o más con vómito = observación o TAC",
+  "v": {
+   "gcs14": false,
+   "ams": false,
+   "fxp": false,
+   "fxb": false,
+   "hem": false,
+   "loc5": false,
+   "beh": false,
+   "loc": false,
+   "vom": true,
+   "hea": false,
+   "mech": false,
+   "edad": "M"
+  },
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "pecarn",
+  "name": "menor de 2 años con hematoma parietal = observación o TAC",
+  "v": {
+   "gcs14": false,
+   "ams": false,
+   "fxp": false,
+   "fxb": false,
+   "hem": true,
+   "loc5": false,
+   "beh": false,
+   "loc": false,
+   "vom": false,
+   "hea": false,
+   "mech": false,
+   "edad": "m"
+  },
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "pecarn",
+  "name": "2 años o más con fractura de base = TAC",
+  "v": {
+   "gcs14": false,
+   "ams": false,
+   "fxp": false,
+   "fxb": true,
+   "hem": false,
+   "loc5": false,
+   "beh": false,
+   "loc": false,
+   "vom": false,
+   "hea": false,
+   "mech": false,
+   "edad": "M"
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "pecarn",
+  "name": "sin hallazgos = muy bajo riesgo",
+  "v": {
+   "gcs14": false,
+   "ams": false,
+   "fxp": false,
+   "fxb": false,
+   "hem": false,
+   "loc5": false,
+   "beh": false,
+   "loc": false,
+   "vom": false,
+   "hea": false,
+   "mech": false,
+   "edad": "M"
+  },
+  "expect": {
+   "c": "ok"
+  }
+ },
+ {
+  "id": "tokyocol",
+  "name": "solo Murphy = no cumple",
+  "v": {
+   "a1": true,
+   "a2": false,
+   "b1": false,
+   "b2": false,
+   "b3": false,
+   "ci": false,
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": false,
+   "od5": false,
+   "od6": false,
+   "g1": false,
+   "g2": false,
+   "g3": false,
+   "g4": false
+  },
+  "expect": {
+   "c": "info",
+   "t": "No cumple criterios de sospecha"
+  }
+ },
+ {
+  "id": "tokyocol",
+  "name": "A y B sin imagen ni gravedad = sospecha grado I",
+  "v": {
+   "a1": true,
+   "a2": false,
+   "b1": true,
+   "b2": false,
+   "b3": false,
+   "ci": false,
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": false,
+   "od5": false,
+   "od6": false,
+   "g1": false,
+   "g2": false,
+   "g3": false,
+   "g4": false
+  },
+  "expect": {
+   "c": "ok",
+   "t": "Sospecha de colecistitis, grado I (leve)"
+  }
+ },
+ {
+  "id": "tokyocol",
+  "name": "A, B, C y creatinina > 2 = definitiva grado III",
+  "v": {
+   "a1": true,
+   "a2": false,
+   "b1": true,
+   "b2": false,
+   "b3": false,
+   "ci": true,
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": true,
+   "od5": false,
+   "od6": false,
+   "g1": false,
+   "g2": false,
+   "g3": false,
+   "g4": false
+  },
+  "expect": {
+   "c": "bad",
+   "t": "Colecistitis definitiva, grado III (grave)"
+  }
+ },
+ {
+  "id": "tokyocol",
+  "name": "A, B, C y > 72 h = definitiva grado II",
+  "v": {
+   "a1": false,
+   "a2": true,
+   "b1": false,
+   "b2": false,
+   "b3": true,
+   "ci": true,
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": false,
+   "od5": false,
+   "od6": false,
+   "g1": false,
+   "g2": false,
+   "g3": true,
+   "g4": false
+  },
+  "expect": {
+   "c": "warn",
+   "t": "Colecistitis definitiva, grado II (moderada)"
+  }
+ },
+ {
+  "id": "tokyocang",
+  "name": "INR > 1,5 = grado III",
+  "v": {
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": false,
+   "od5": true,
+   "od6": false,
+   "h1": false,
+   "h2": false,
+   "h3": false,
+   "h4": false,
+   "h5": false
+  },
+  "expect": {
+   "c": "bad",
+   "t": "Grado III (grave)"
+  }
+ },
+ {
+  "id": "tokyocang",
+  "name": "leucocitosis y 75 años = grado II",
+  "v": {
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": false,
+   "od5": false,
+   "od6": false,
+   "h1": true,
+   "h2": false,
+   "h3": true,
+   "h4": false,
+   "h5": false
+  },
+  "expect": {
+   "c": "warn",
+   "t": "Grado II (moderada)"
+  }
+ },
+ {
+  "id": "tokyocang",
+  "name": "un solo criterio = grado I",
+  "v": {
+   "od1": false,
+   "od2": false,
+   "od3": false,
+   "od4": false,
+   "od5": false,
+   "od6": false,
+   "h1": true,
+   "h2": false,
+   "h3": false,
+   "h4": false,
+   "h5": false
+  },
+  "expect": {
+   "c": "ok",
+   "t": "Grado I (leve)"
+  }
+ },
+ {
+  "id": "plasmic",
+  "name": "7 criterios = alto",
+  "v": {
+   "p1": true,
+   "p2": true,
+   "p3": true,
+   "p4": true,
+   "p5": true,
+   "p6": true,
+   "p7": true
+  },
+  "expect": {
+   "v": "7",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "plasmic",
+  "name": "5 criterios = intermedio",
+  "v": {
+   "p1": true,
+   "p2": true,
+   "p3": true,
+   "p4": true,
+   "p5": true,
+   "p6": false,
+   "p7": false
+  },
+  "expect": {
+   "v": "5",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "plasmic",
+  "name": "3 criterios = bajo",
+  "v": {
+   "p1": false,
+   "p2": false,
+   "p3": true,
+   "p4": true,
+   "p5": false,
+   "p6": false,
+   "p7": true
+  },
+  "expect": {
+   "v": "3",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "winter",
+  "name": "HCO3 12 sin PaCO2 = 26 esperada",
+  "v": {
+   "hco3": 12
+  },
+  "expect": {
+   "v": "26",
+   "c": "info"
+  }
+ },
+ {
+  "id": "winter",
+  "name": "HCO3 12, PaCO2 27 = adecuada",
+  "v": {
+   "hco3": 12,
+   "pco2": 27
+  },
+  "expect": {
+   "v": "26",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "winter",
+  "name": "HCO3 12, PaCO2 34 = acidosis respiratoria agregada",
+  "v": {
+   "hco3": 12,
+   "pco2": 34
+  },
+  "expect": {
+   "c": "warn",
+   "t": "PaCO₂ por encima de lo esperado"
+  }
+ },
+ {
+  "id": "winter",
+  "name": "HCO3 12, PaCO2 20 = alcalosis respiratoria agregada",
+  "v": {
+   "hco3": 12,
+   "pco2": 20
+  },
+  "expect": {
+   "c": "warn",
+   "t": "PaCO₂ por debajo de lo esperado"
+  }
+ },
+ {
+  "id": "friedewald",
+  "name": "200 - 50 - 150/5 = 120",
+  "v": {
+   "ct": 200,
+   "hdl": 50,
+   "tg": 150
+  },
+  "expect": {
+   "v": "120",
+   "c": "info"
+  }
+ },
+ {
+  "id": "friedewald",
+  "name": "triglicéridos 450 = no válida",
+  "v": {
+   "ct": 250,
+   "hdl": 40,
+   "tg": 450
+  },
+  "expect": {
+   "c": "bad"
+  }
+ },
+ {
+  "id": "mentzer",
+  "name": "70/5,5 = 12,7, rasgo talasémico",
+  "v": {
+   "vcm": 70,
+   "gr": 5.5
+  },
+  "expect": {
+   "v": "12.7",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "mentzer",
+  "name": "75/4,5 = 16,7, ferropenia",
+  "v": {
+   "vcm": 75,
+   "gr": 4.5
+  },
+  "expect": {
+   "v": "16.7",
+   "c": "info"
+  }
  }
 ]
