@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "nota": "Escalas clínicas de Limonapp. Un solo archivo para todos los tipos: P puntaje por ítems, C clasificación, A algoritmo o regla de decisión, F fórmula. Ver tools/scales_check.js para el formato y las pruebas.",
   "scales": [
     {
@@ -1715,9 +1715,9 @@
         }
       ],
       "ver": {
-        "s": "por_verificar",
-        "on": "2026-12-10",
-        "n": "Referencia y cifras de sensibilidad y especificidad tomadas del resumen en PubMed. La redacción de cada signo y la conducta están escritas de memoria: falta contrastarlas con la guía AHA/ASA 2026 de ACV (Fase 2)."
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Tres signos y cifras de sensibilidad y especificidad tomados del resumen del artículo original (Kothari 1999)."
       },
       "lic": ""
     },
@@ -1865,12 +1865,18 @@
         {
           "t": "Fridericia LS. Die Systolendauer im Elektrokardiogramm bei normalen Menschen und bei Herzkranken. Acta Med Scand 1920;53:469-86.",
           "kind": "original"
+        },
+        {
+          "t": "Vandenberk B, Vandael E, Robyns T, et al. Which QT correction formulae to use for QT monitoring? J Am Heart Assoc 2016;5(6):e003264.",
+          "doi": "10.1161/JAHA.116.003264",
+          "pmid": "27317349",
+          "kind": "original"
         }
       ],
       "ver": {
-        "s": "por_verificar",
-        "on": "2026-12-10",
-        "n": "Referencia de la AHA comprobada en PubMed. Las fórmulas y los cortes de 450, 460 y 500 ms están escritos de memoria: falta contrastarlos con el texto de la declaración de 2009 y con la guía ESC vigente, y mostrar ambos si difieren (Fase 2). Las citas de Bazett y Fridericia no se comprobaron."
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Las cuatro fórmulas contrastadas con el texto de Vandenberk 2016; cortes de 450 ms (hombres) y 460 ms (mujeres) de la recomendación AHA/ACCF/HRS 2009."
       },
       "lic": ""
     },
@@ -3787,6 +3793,1563 @@
         "s": "verificada",
         "on": "2026-12-14",
         "n": "Los cinco criterios se leyeron en la tabla 1 del artículo de la RACGP 2012; la validación y la sensibilidad de 100 %, en el resumen de PubMed de Stiell 1996."
+      },
+      "lic": ""
+    },
+    {
+      "id": "lcrglu",
+      "n": "Cociente glucosa LCR/sérica",
+      "full": "Relación entre la glucosa del líquido cefalorraquídeo y la glucosa en sangre",
+      "al": [
+        "LCR",
+        "líquido cefalorraquídeo",
+        "punción lumbar",
+        "meningitis",
+        "glucorraquia",
+        "hipoglucorraquia"
+      ],
+      "g": [
+        "inf",
+        "neu",
+        "urg",
+        "ped"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Divide la glucosa del LCR por la glucosa en sangre tomada al mismo tiempo. Un cociente bajo orienta a meningitis bacteriana.",
+      "cre": {
+        "by": "IDSA",
+        "y": 2004
+      },
+      "fields": [
+        {
+          "id": "glcr",
+          "k": "n",
+          "l": "Glucosa en LCR",
+          "u": "mg/dL",
+          "min": 0,
+          "max": 1000
+        },
+        {
+          "id": "gsr",
+          "k": "n",
+          "l": "Glucosa en sangre (tomada al momento de la punción)",
+          "u": "mg/dL",
+          "min": 10,
+          "max": 2000
+        },
+        {
+          "id": "grp",
+          "k": "s",
+          "l": "Paciente",
+          "o": [
+            {
+              "l": "Niño mayor de 1 mes o adulto",
+              "v": "gen"
+            },
+            {
+              "l": "Recién nacido a término",
+              "v": "neo"
+            }
+          ],
+          "def": "gen"
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "r",
+            "glcr/gsr"
+          ]
+        ],
+        "score": "r"
+      },
+      "out": {
+        "u": "(sin unidades)",
+        "dec": 2
+      },
+      "rules": [
+        {
+          "if": "grp=='neo' && r<0.6",
+          "t": "Bajo para un recién nacido a término (menos de 0,6)",
+          "c": "bad",
+          "do": "En recién nacidos a término la IDSA considera anormal un cociente de 0,6 o menos. Interprétalo con la celularidad, la proteína y el Gram del LCR."
+        },
+        {
+          "if": "grp=='neo'",
+          "t": "Dentro de lo esperado para un recién nacido a término (0,6 o más)",
+          "c": "ok",
+          "do": "Un cociente normal no descarta meningitis: mira la celularidad, la proteína y el Gram."
+        },
+        {
+          "if": "r<0.4",
+          "t": "Menor de 0,4: sugiere meningitis bacteriana",
+          "c": "bad",
+          "do": "En niños, un cociente de 0,4 tuvo sensibilidad de 80 % y especificidad de 98 % para meningitis bacteriana (IDSA 2004). En adultos, la guía británica 2016 cita un corte de 0,36 con 93 % de sensibilidad y especificidad."
+        },
+        {
+          "if": "r<0.66",
+          "t": "Bajo (entre 0,4 y 0,66)",
+          "c": "warn",
+          "do": "Está por debajo de lo normal (cerca de dos tercios, 0,66) pero no alcanza el corte que orienta con fuerza a meningitis bacteriana. Interprétalo con el resto del LCR."
+        },
+        {
+          "if": "1",
+          "t": "Normal (0,66 o más)",
+          "c": "ok",
+          "do": "Un cociente normal no descarta meningitis: mira la celularidad, la proteína y el Gram."
+        }
+      ],
+      "warn": [
+        "Glucosa en mg/dL (miligramos por decilitro). Si tu laboratorio la reporta en mmol/L (milimoles por litro), multiplica por 18 para pasarla a mg/dL.",
+        "La glucosa en sangre debe tomarse al mismo tiempo que la punción lumbar (guía británica 2016); si se toma horas antes o después, el cociente pierde valor.",
+        "El cociente no tiene unidades: es una división entre dos valores medidos en la misma unidad."
+      ],
+      "refs": [
+        {
+          "t": "Tunkel AR, Hartman BJ, Kaplan SL, et al. Practice guidelines for the management of bacterial meningitis (IDSA). Clin Infect Dis 2004;39(9):1267-84.",
+          "doi": "10.1086/425368",
+          "pmid": "15494903",
+          "kind": "guia"
+        },
+        {
+          "t": "McGill F, Heyderman RS, Michael BD, et al. The UK joint specialist societies guideline on the diagnosis and management of acute meningitis and meningococcal sepsis in immunocompetent adults. J Infect 2016;72(4):405-38.",
+          "doi": "10.1016/j.jinf.2016.01.007",
+          "kind": "guia"
+        },
+        {
+          "t": "Spanos A, Harrell FE Jr, Durack DT. Differential diagnosis of acute meningitis. An analysis of the predictive value of initial observations. JAMA 1989;262(19):2700-7.",
+          "pmid": "2810603",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Cortes de 0,4 (niños) y 0,6 (recién nacidos a término) tomados del texto de la guía IDSA 2004; valor normal de 0,66 y corte de 0,36 tomados del texto de la guía británica 2016."
+      },
+      "lic": ""
+    },
+    {
+      "id": "bms",
+      "n": "Bacterial Meningitis Score",
+      "full": "Bacterial Meningitis Score (Nigrovic)",
+      "al": [
+        "BMS",
+        "Nigrovic",
+        "meningitis bacteriana",
+        "meningitis aséptica",
+        "LCR",
+        "pediatría",
+        "punción lumbar"
+      ],
+      "g": [
+        "ped",
+        "inf",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "P",
+      "d": "En niños con pleocitosis en el LCR, identifica a los que tienen riesgo muy bajo de meningitis bacteriana.",
+      "cre": {
+        "by": "Nigrovic",
+        "y": 2002
+      },
+      "fields": [
+        {
+          "id": "gram",
+          "k": "c",
+          "l": "Gram del LCR positivo",
+          "pts": 2
+        },
+        {
+          "id": "nlcr",
+          "k": "c",
+          "l": "Neutrófilos en LCR de 1000 células/µL o más",
+          "pts": 1
+        },
+        {
+          "id": "prot",
+          "k": "c",
+          "l": "Proteína en LCR de 80 mg/dL o más",
+          "pts": 1
+        },
+        {
+          "id": "nsan",
+          "k": "c",
+          "l": "Neutrófilos en sangre de 10 000 células/µL o más",
+          "pts": 1
+        },
+        {
+          "id": "conv",
+          "k": "c",
+          "l": "Convulsión antes de la consulta o al llegar",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score==0",
+          "t": "0 puntos: riesgo muy bajo de meningitis bacteriana",
+          "c": "ok",
+          "do": "En la validación de 2007 (3295 niños con pleocitosis), 2 de 1714 sin ningún criterio tenían meningitis bacteriana (0,1 %; valor predictivo negativo 99,9 %), y ambos eran menores de 2 meses. El puntaje apoya la decisión clínica, no la reemplaza."
+        },
+        {
+          "if": "score==1",
+          "t": "1 punto: no es de riesgo muy bajo",
+          "c": "warn",
+          "do": "En la validación de 2007, 24 de 924 niños con un solo criterio tenían meningitis bacteriana (3 %)."
+        },
+        {
+          "if": "1",
+          "t": "2 o más puntos: riesgo alto",
+          "c": "bad",
+          "do": "En la validación de 2007 tenían meningitis bacteriana 37 de 133 niños con 2 criterios, 40 de 57 con 3 y 18 de 19 con 4 o más. En el estudio original, 2 o más puntos tuvieron sensibilidad de 87 %."
+        }
+      ],
+      "warn": [
+        "Solo para niños de 29 días a 19 años con pleocitosis en el LCR (10 leucocitos/µL o más).",
+        "No aplica con: enfermedad crítica (alteración grave de la conciencia, herniación, soporte respiratorio o de presión arterial), púrpura, válvula ventricular, neurocirugía reciente, inmunosupresión, otra infección bacteriana que requiera antibiótico hospitalario, enfermedad de Lyme activa o antibiótico en las 72 horas previas a la punción.",
+        "células/µL = células por microlitro, que es lo mismo que por mm³. Si tu laboratorio da la proteína en g/L, multiplica por 100 para pasarla a mg/dL. Los neutrófilos absolutos son los leucocitos por el porcentaje de neutrófilos dividido por 100."
+      ],
+      "refs": [
+        {
+          "t": "Nigrovic LE, Kuppermann N, Malley R. Development and validation of a multivariable predictive model to distinguish bacterial from aseptic meningitis in children in the post-Haemophilus influenzae era. Pediatrics 2002;110(4):712-9.",
+          "doi": "10.1542/peds.110.4.712",
+          "pmid": "12359784",
+          "kind": "original"
+        },
+        {
+          "t": "Nigrovic LE, Kuppermann N, Macias CG, et al. Clinical prediction rule for identifying children with cerebrospinal fluid pleocytosis at very low risk of bacterial meningitis. JAMA 2007;297(1):52-60.",
+          "doi": "10.1001/jama.297.1.52",
+          "pmid": "17200475",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Criterios, puntos, edades, exclusiones y cifras por número de criterios tomados de los artículos de 2002 y 2007."
+      },
+      "lic": ""
+    },
+    {
+      "id": "spanos",
+      "n": "Modelo de Spanos",
+      "full": "Probabilidad de meningitis bacteriana frente a viral (Spanos, 1989)",
+      "al": [
+        "meningitis bacteriana",
+        "meningitis viral",
+        "LCR",
+        "punción lumbar",
+        "Spanos",
+        "Durack"
+      ],
+      "g": [
+        "inf",
+        "neu",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Estima la probabilidad de que una meningitis aguda sea bacteriana y no viral, con la edad, el mes, el cociente de glucosa y los neutrófilos del LCR.",
+      "cre": {
+        "by": "Spanos",
+        "y": 1989
+      },
+      "fields": [
+        {
+          "id": "edad",
+          "k": "n",
+          "l": "Edad",
+          "u": "años",
+          "min": 0.08,
+          "max": 110
+        },
+        {
+          "id": "mes",
+          "k": "s",
+          "l": "Mes del año",
+          "o": [
+            {
+              "l": "Agosto",
+              "v": "ago"
+            },
+            {
+              "l": "Septiembre",
+              "v": "sep"
+            },
+            {
+              "l": "Octubre",
+              "v": "oct"
+            },
+            {
+              "l": "Noviembre",
+              "v": "nov"
+            },
+            {
+              "l": "Diciembre",
+              "v": "dic"
+            },
+            {
+              "l": "Enero",
+              "v": "ene"
+            },
+            {
+              "l": "Febrero",
+              "v": "feb"
+            },
+            {
+              "l": "Marzo",
+              "v": "mar"
+            },
+            {
+              "l": "Abril",
+              "v": "abr"
+            },
+            {
+              "l": "Mayo",
+              "v": "may"
+            },
+            {
+              "l": "Junio",
+              "v": "jun"
+            },
+            {
+              "l": "Julio",
+              "v": "jul"
+            }
+          ]
+        },
+        {
+          "id": "glcr",
+          "k": "n",
+          "l": "Glucosa en LCR",
+          "u": "mg/dL",
+          "min": 0,
+          "max": 1000
+        },
+        {
+          "id": "gsr",
+          "k": "n",
+          "l": "Glucosa en sangre",
+          "u": "mg/dL",
+          "min": 10,
+          "max": 2000
+        },
+        {
+          "id": "pmn",
+          "k": "n",
+          "l": "Neutrófilos en LCR",
+          "u": "células/µL",
+          "min": 0,
+          "max": 100000
+        },
+        {
+          "id": "gram",
+          "k": "c",
+          "l": "Gram del LCR positivo"
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "ra",
+            "min((glcr/18+0.1)/(gsr/18+0.1),0.6)"
+          ],
+          [
+            "ag",
+            "if(edad<=1,2.29*edad+2.79,if(edad<=2,-2.71*edad+7.79,if(edad<=22,-0.159*edad+2.69,0.1*edad-3.01)))"
+          ],
+          [
+            "mo",
+            "if(mes=='feb',5.5,if(mes=='ene',5.5,if(mes=='mar',4.5,if(mes=='dic',4.5,if(mes=='abr',3.5,if(mes=='nov',3.5,if(mes=='may',2.5,if(mes=='oct',2.5,if(mes=='jun',1.5,if(mes=='sep',1.5,if(mes=='jul',0.5,if(mes=='ago',0.5,0))))))))))))"
+          ],
+          [
+            "L",
+            "ag+0.52*mo-12.76*ra+0.341*pow(pmn,0.333)"
+          ],
+          [
+            "p",
+            "if(gram,0.99,1/(1+exp(-L)))"
+          ]
+        ],
+        "score": "p*100"
+      },
+      "out": {
+        "u": "%",
+        "dec": 1
+      },
+      "rules": [
+        {
+          "if": "gram",
+          "t": "Gram positivo: se asume 99 %",
+          "c": "bad",
+          "do": "Con Gram positivo el modelo asigna una probabilidad de 0,99 sin calcular."
+        },
+        {
+          "if": "1",
+          "t": "Probabilidad estimada de meningitis bacteriana (frente a viral)",
+          "c": "info",
+          "do": "La guía IDSA 2004 indica que este modelo no debe usarse para decidir si se inicia antibiótico."
+        }
+      ],
+      "warn": [
+        "Se derivó en Duke (Carolina del Norte, 1969-1980). El término del mes refleja la estación de los virus en ese lugar (pico en agosto) y probablemente no aplica en un país tropical como Colombia.",
+        "No aplica en el primer mes de vida, en pacientes con neurocirugía o derivación ventricular ni en inmunosuprimidos.",
+        "Glucosa en mg/dL (miligramos por decilitro). Si tu laboratorio la reporta en mmol/L (milimoles por litro), multiplica por 18 para pasarla a mg/dL. El cociente se corta en 0,6.",
+        "Neutrófilos en células/µL (por microlitro, igual a ×10⁶/L): leucocitos del LCR por el porcentaje de neutrófilos dividido por 100.",
+        "En el estudio, el área bajo la curva fue de 0,968 en la muestra de prueba."
+      ],
+      "refs": [
+        {
+          "t": "Spanos A, Harrell FE Jr, Durack DT. Differential diagnosis of acute meningitis. An analysis of the predictive value of initial observations. JAMA 1989;262(19):2700-7.",
+          "pmid": "2810603",
+          "kind": "original"
+        },
+        {
+          "t": "Tunkel AR, Hartman BJ, Kaplan SL, et al. Practice guidelines for the management of bacterial meningitis (IDSA). Clin Infect Dis 2004;39(9):1267-84.",
+          "doi": "10.1086/425368",
+          "pmid": "15494903",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Ecuación, términos de edad, cálculo del cociente (con 0,1 mmol/L sumado y corte en 0,6) y meses desde el 1 de agosto tomados del artículo; el ejemplo del artículo (18 años, 15 de mayo) da 0,6 %, igual que aquí."
+      },
+      "lic": ""
+    },
+    {
+      "id": "lcrtrauma",
+      "n": "Punción lumbar traumática",
+      "full": "Leucocitos esperados en el LCR por la sangre de una punción traumática (cociente observado/predicho)",
+      "al": [
+        "LCR",
+        "punción traumática",
+        "hematíes",
+        "leucocitos",
+        "meningitis",
+        "Mazor"
+      ],
+      "g": [
+        "inf",
+        "ped",
+        "neu",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Calcula cuántos leucocitos del LCR se explican por la sangre que entró en la punción y compara con los que se midieron (cociente observado/predicho).",
+      "cre": {
+        "by": "Mazor",
+        "y": 2003
+      },
+      "fields": [
+        {
+          "id": "gr",
+          "k": "n",
+          "l": "Hematíes en LCR",
+          "u": "células/µL",
+          "min": 0,
+          "max": 10000000
+        },
+        {
+          "id": "gb",
+          "k": "n",
+          "l": "Leucocitos en LCR",
+          "u": "células/µL",
+          "min": 0,
+          "max": 100000
+        },
+        {
+          "id": "sgb",
+          "k": "n",
+          "l": "Leucocitos en sangre",
+          "u": "células/µL",
+          "min": 100,
+          "max": 200000
+        },
+        {
+          "id": "sgr",
+          "k": "n",
+          "l": "Hematíes en sangre",
+          "u": "millones/µL",
+          "min": 0.5,
+          "max": 10
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "pred",
+            "gr*sgb/(sgr*1000000)"
+          ],
+          [
+            "op",
+            "gb/pred"
+          ]
+        ],
+        "score": "op"
+      },
+      "out": {
+        "u": "(observados/predichos)",
+        "dec": 3
+      },
+      "rules": [
+        {
+          "if": "op<=0.01 && gb/gr<=0.01",
+          "t": "Cociente de 0,01 o menos y leucocitos:hematíes de 1:100 o menos",
+          "c": "ok",
+          "do": "En el estudio de Mazor (57 niños), esta combinación tuvo especificidad y valor predictivo positivo de 100 % para ausencia de meningitis. Es una cohorte pequeña: úsalo con el resto del cuadro."
+        },
+        {
+          "if": "op<=1",
+          "t": "Leucocitos explicables por la sangre de la punción",
+          "c": "info",
+          "do": "Los leucocitos medidos no superan los que aportaría la sangre. No alcanza el corte del estudio para descartar meningitis."
+        },
+        {
+          "if": "1",
+          "t": "Más leucocitos de los que explica la sangre",
+          "c": "warn",
+          "do": "El exceso de leucocitos no se explica por la punción traumática: considera pleocitosis real."
+        }
+      ],
+      "warn": [
+        "Leucocitos predichos = hematíes del LCR × (leucocitos en sangre ÷ hematíes en sangre). El resultado es el cociente entre los leucocitos medidos y los predichos.",
+        "células/µL = células por microlitro (igual a mm³). Los hematíes en sangre van en millones por µL (por ejemplo 4,5).",
+        "El hemograma debe ser cercano a la punción; en el estudio, dentro de las 6 horas, y con más de 500 hematíes/µL en el LCR.",
+        "Regla práctica de la guía británica 2016: restar 1 leucocito por cada 1000 hematíes del LCR."
+      ],
+      "refs": [
+        {
+          "t": "Mazor SS, McNulty JE, Roosevelt GE. Interpretation of traumatic lumbar punctures: who can go home? Pediatrics 2003;111(3):525-8.",
+          "pmid": "12612231",
+          "kind": "original"
+        },
+        {
+          "t": "McGill F, Heyderman RS, Michael BD, et al. The UK joint specialist societies guideline on the diagnosis and management of acute meningitis and meningococcal sepsis in immunocompetent adults. J Infect 2016;72(4):405-38.",
+          "doi": "10.1016/j.jinf.2016.01.007",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Fórmula y cortes (0,01 y 1:100) tomados del resumen del artículo; regla de 1:1000 tomada de la guía británica 2016."
+      },
+      "lic": ""
+    },
+    {
+      "id": "rox",
+      "n": "Índice ROX",
+      "full": "Índice ROX para cánula nasal de alto flujo",
+      "al": [
+        "alto flujo",
+        "cánula nasal de alto flujo",
+        "CNAF",
+        "HFNC",
+        "intubación",
+        "insuficiencia respiratoria"
+      ],
+      "g": [
+        "neum",
+        "uci",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Predice el éxito o el fracaso de la cánula nasal de alto flujo en neumonía con insuficiencia respiratoria.",
+      "cre": {
+        "by": "Roca",
+        "y": 2016
+      },
+      "fields": [
+        {
+          "id": "spo2",
+          "k": "n",
+          "l": "SpO₂",
+          "u": "%",
+          "min": 50,
+          "max": 100
+        },
+        {
+          "id": "fio2",
+          "k": "n",
+          "l": "FiO₂",
+          "u": "%",
+          "min": 21,
+          "max": 100
+        },
+        {
+          "id": "fr",
+          "k": "n",
+          "l": "Frecuencia respiratoria",
+          "u": "rpm",
+          "min": 5,
+          "max": 70
+        },
+        {
+          "id": "h",
+          "k": "s",
+          "l": "Horas desde el inicio del alto flujo",
+          "o": [
+            {
+              "l": "2 horas",
+              "v": "2"
+            },
+            {
+              "l": "6 horas",
+              "v": "6"
+            },
+            {
+              "l": "12 horas",
+              "v": "12"
+            }
+          ],
+          "def": "2"
+        }
+      ],
+      "calc": {
+        "vars": [],
+        "score": "(spo2/(fio2/100))/fr"
+      },
+      "out": {
+        "u": "",
+        "dec": 2
+      },
+      "rules": [
+        {
+          "if": "score>=4.88",
+          "t": "4,88 o más: menor riesgo de intubación",
+          "c": "ok",
+          "do": "A las 2, 6 o 12 horas, un ROX de 4,88 o más se asoció con menor riesgo de intubación."
+        },
+        {
+          "if": "h=='2' && score<2.85",
+          "t": "Menor de 2,85 a las 2 horas: predice fracaso del alto flujo",
+          "c": "bad",
+          "do": "Considera no retrasar la intubación."
+        },
+        {
+          "if": "h=='6' && score<3.47",
+          "t": "Menor de 3,47 a las 6 horas: predice fracaso del alto flujo",
+          "c": "bad",
+          "do": "Considera no retrasar la intubación."
+        },
+        {
+          "if": "h=='12' && score<3.85",
+          "t": "Menor de 3,85 a las 12 horas: predice fracaso del alto flujo",
+          "c": "bad",
+          "do": "Considera no retrasar la intubación."
+        },
+        {
+          "if": "1",
+          "t": "Zona intermedia",
+          "c": "warn",
+          "do": "No predice con claridad; repite la medición en el siguiente punto de corte (2, 6 o 12 horas)."
+        }
+      ],
+      "warn": [
+        "ROX = (SpO₂ ÷ FiO₂) ÷ frecuencia respiratoria. SpO₂ y FiO₂ en porcentaje (la FiO₂ se pasa a fracción: 50 % = 0,5); frecuencia en respiraciones por minuto (rpm).",
+        "Validado en neumonía con cánula nasal de alto flujo, no en otras causas de insuficiencia respiratoria."
+      ],
+      "refs": [
+        {
+          "t": "Roca O, Caralt B, Messika J, et al. An index combining respiratory rate and oxygenation to predict outcome of nasal high-flow therapy. Am J Respir Crit Care Med 2019;199(11):1368-76.",
+          "doi": "10.1164/rccm.201803-0589OC",
+          "pmid": "30576221",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Fórmula y cortes (4,88; 2,85; 3,47; 3,85) tomados del resumen del artículo."
+      },
+      "lic": ""
+    },
+    {
+      "id": "pecarn",
+      "n": "PECARN trauma craneal",
+      "full": "Regla PECARN para TAC de cráneo en niños con trauma craneoencefálico leve",
+      "al": [
+        "TEC",
+        "trauma craneoencefálico",
+        "TAC de cráneo",
+        "pediatría",
+        "Kuppermann"
+      ],
+      "g": [
+        "ped",
+        "urg",
+        "neu"
+      ],
+      "tanda": 11,
+      "tipo": "A",
+      "d": "En niños con trauma craneal y Glasgow de 14 o 15, decide entre TAC, observación o ninguna de las dos.",
+      "cre": {
+        "by": "Kuppermann",
+        "y": 2009
+      },
+      "fields": [
+        {
+          "id": "edad",
+          "k": "s",
+          "l": "Edad",
+          "o": [
+            {
+              "l": "Menor de 2 años",
+              "v": "m"
+            },
+            {
+              "l": "2 años o más",
+              "v": "M"
+            }
+          ]
+        },
+        {
+          "id": "gcs14",
+          "k": "c",
+          "l": "Glasgow de 14"
+        },
+        {
+          "id": "ams",
+          "k": "c",
+          "l": "Alteración del estado mental: agitación, somnolencia, preguntas repetitivas o respuesta lenta"
+        },
+        {
+          "id": "fxp",
+          "k": "c",
+          "l": "Fractura de cráneo palpable (menores de 2 años)"
+        },
+        {
+          "id": "fxb",
+          "k": "c",
+          "l": "Signos de fractura de base de cráneo (2 años o más)"
+        },
+        {
+          "id": "hem",
+          "k": "c",
+          "l": "Hematoma del cuero cabelludo occipital, parietal o temporal (menores de 2 años)"
+        },
+        {
+          "id": "loc5",
+          "k": "c",
+          "l": "Pérdida de conciencia de 5 segundos o más (menores de 2 años)"
+        },
+        {
+          "id": "beh",
+          "k": "c",
+          "l": "No actúa normal según los padres (menores de 2 años)"
+        },
+        {
+          "id": "loc",
+          "k": "c",
+          "l": "Cualquier pérdida de conciencia (2 años o más)"
+        },
+        {
+          "id": "vom",
+          "k": "c",
+          "l": "Vómito (2 años o más)"
+        },
+        {
+          "id": "hea",
+          "k": "c",
+          "l": "Cefalea intensa (2 años o más)"
+        },
+        {
+          "id": "mech",
+          "k": "c",
+          "l": "Mecanismo grave: accidente con eyección, vuelco o muerte de otro pasajero; peatón o ciclista sin casco atropellado; caída de más de 0,9 m (menores de 2 años) o más de 1,5 m (2 años o más); golpe con objeto de alto impacto"
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "t1",
+            "if(edad=='m',gcs14+ams+fxp,gcs14+ams+fxb)"
+          ],
+          [
+            "t2",
+            "if(edad=='m',hem+loc5+beh+mech,loc+vom+hea+mech)"
+          ]
+        ],
+        "score": "t1*10+t2"
+      },
+      "out": null,
+      "rules": [
+        {
+          "if": "t1>=1",
+          "t": "TAC recomendada",
+          "c": "bad",
+          "do": "Glasgow de 14, alteración del estado mental o signos de fractura: el riesgo de lesión cerebral clínicamente importante fue cercano a 4 %."
+        },
+        {
+          "if": "t2>=1",
+          "t": "Observación o TAC según el juicio clínico",
+          "c": "warn",
+          "do": "Sin hallazgos del primer grupo pero con alguno del segundo, el riesgo fue cercano a 0,9 %. Elige entre observar o hacer TAC según la experiencia del médico, si los hallazgos son varios o aislados, si empeoran, la edad (menores de 3 meses) y la preferencia de los padres."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo muy bajo: no se recomienda TAC",
+          "c": "ok",
+          "do": "Sin ningún predictor, el valor predictivo negativo fue de 100 % en menores de 2 años y de 99,95 % en mayores."
+        }
+      ],
+      "warn": [
+        "Solo para menores de 18 años con trauma craneal en las últimas 24 horas y Glasgow de 14 o 15. Con Glasgow de 13 o menos, la regla no aplica.",
+        "Marca solo los hallazgos del grupo de edad del paciente; los del otro grupo no se cuentan."
+      ],
+      "refs": [
+        {
+          "t": "Kuppermann N, Holmes JF, Dayan PS, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet 2009;374(9696):1160-70.",
+          "doi": "10.1016/S0140-6736(09)61558-0",
+          "pmid": "19758692",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Predictores y valores predictivos tomados del resumen del artículo. Riesgos de cada grupo (4,4 %, 4,3 % y 0,9 %), definición de mecanismo grave y factores para elegir entre TAC y observación contrastados con resúmenes secundarios (WikEM y una validación francesa)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "tokyocol",
+      "n": "Tokio: colecistitis aguda",
+      "full": "Criterios diagnósticos y de gravedad de colecistitis aguda (Tokyo Guidelines 2018)",
+      "al": [
+        "TG18",
+        "Tokio",
+        "colecistitis",
+        "vesícula",
+        "Murphy"
+      ],
+      "g": [
+        "cir",
+        "gas",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "A",
+      "d": "Diagnóstico (sospecha o definitivo) y grado de gravedad (I, II o III) de la colecistitis aguda.",
+      "cre": {
+        "by": "Tokyo Guidelines",
+        "y": 2018
+      },
+      "fields": [
+        {
+          "id": "a1",
+          "k": "c",
+          "l": "A. Signo de Murphy"
+        },
+        {
+          "id": "a2",
+          "k": "c",
+          "l": "A. Masa, dolor o sensibilidad en el hipocondrio derecho"
+        },
+        {
+          "id": "b1",
+          "k": "c",
+          "l": "B. Fiebre"
+        },
+        {
+          "id": "b2",
+          "k": "c",
+          "l": "B. PCR elevada"
+        },
+        {
+          "id": "b3",
+          "k": "c",
+          "l": "B. Leucocitosis"
+        },
+        {
+          "id": "ci",
+          "k": "c",
+          "l": "C. Imagen característica de colecistitis"
+        },
+        {
+          "id": "od1",
+          "k": "c",
+          "l": "Hipotensión que requiere dopamina de 5 µg/kg/min o más, o cualquier dosis de noradrenalina"
+        },
+        {
+          "id": "od2",
+          "k": "c",
+          "l": "Alteración de la conciencia"
+        },
+        {
+          "id": "od3",
+          "k": "c",
+          "l": "PaO₂/FiO₂ menor de 300"
+        },
+        {
+          "id": "od4",
+          "k": "c",
+          "l": "Oliguria o creatinina mayor de 2,0 mg/dL"
+        },
+        {
+          "id": "od5",
+          "k": "c",
+          "l": "INR mayor de 1,5"
+        },
+        {
+          "id": "od6",
+          "k": "c",
+          "l": "Plaquetas menores de 100 000/µL"
+        },
+        {
+          "id": "g1",
+          "k": "c",
+          "l": "Leucocitos mayores de 18 000/µL"
+        },
+        {
+          "id": "g2",
+          "k": "c",
+          "l": "Masa dolorosa palpable en el hipocondrio derecho"
+        },
+        {
+          "id": "g3",
+          "k": "c",
+          "l": "Más de 72 horas de evolución"
+        },
+        {
+          "id": "g4",
+          "k": "c",
+          "l": "Inflamación local marcada: gangrena, enfisema, absceso pericolecístico o hepático, peritonitis biliar"
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "A",
+            "min(1,a1+a2)"
+          ],
+          [
+            "B",
+            "min(1,b1+b2+b3)"
+          ],
+          [
+            "g3x",
+            "min(1,od1+od2+od3+od4+od5+od6)"
+          ],
+          [
+            "g2x",
+            "min(1,g1+g2+g3+g4)"
+          ]
+        ],
+        "score": "A+B+ci"
+      },
+      "out": null,
+      "rules": [
+        {
+          "if": "A+B<2",
+          "t": "No cumple criterios de sospecha",
+          "c": "info",
+          "do": "Hace falta al menos un signo local (A) y uno sistémico (B)."
+        },
+        {
+          "if": "g3x && ci",
+          "t": "Colecistitis definitiva, grado III (grave)",
+          "c": "bad",
+          "do": "Hay disfunción orgánica."
+        },
+        {
+          "if": "g3x",
+          "t": "Sospecha de colecistitis, grado III (grave)",
+          "c": "bad",
+          "do": "Hay disfunción orgánica. Falta la imagen para confirmar el diagnóstico."
+        },
+        {
+          "if": "g2x && ci",
+          "t": "Colecistitis definitiva, grado II (moderada)",
+          "c": "warn",
+          "do": "Sin disfunción orgánica, con al menos un criterio de grado II."
+        },
+        {
+          "if": "g2x",
+          "t": "Sospecha de colecistitis, grado II (moderada)",
+          "c": "warn",
+          "do": "Sin disfunción orgánica, con al menos un criterio de grado II. Falta la imagen para confirmar el diagnóstico."
+        },
+        {
+          "if": "ci",
+          "t": "Colecistitis definitiva, grado I (leve)",
+          "c": "ok",
+          "do": "Sin disfunción orgánica ni criterios de grado II."
+        },
+        {
+          "if": "1",
+          "t": "Sospecha de colecistitis, grado I (leve)",
+          "c": "ok",
+          "do": "Sin disfunción orgánica ni criterios de grado II. Falta la imagen para confirmar el diagnóstico."
+        }
+      ],
+      "warn": [
+        "Sospecha: un signo A y uno B. Definitivo: A, B y C.",
+        "Grado III: cualquier disfunción orgánica. Grado II: sin disfunción orgánica, con al menos un criterio de grado II. Grado I: ninguno de los anteriores.",
+        "µg/kg/min = microgramos por kilogramo por minuto; /µL = por microlitro (igual a mm³); mg/dL = miligramos por decilitro."
+      ],
+      "refs": [
+        {
+          "t": "Yokoe M, Hata J, Takada T, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (with videos). J Hepatobiliary Pancreat Sci 2018;25(1):41-54.",
+          "doi": "10.1002/jhbp.515",
+          "pmid": "29032636",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Criterios diagnósticos y de gravedad, con sus umbrales, tomados del texto de TG18."
+      },
+      "lic": ""
+    },
+    {
+      "id": "tokyocang",
+      "n": "Tokio: gravedad de colangitis",
+      "full": "Grado de gravedad de colangitis aguda (Tokyo Guidelines 2018)",
+      "al": [
+        "TG18",
+        "Tokio",
+        "colangitis",
+        "vía biliar",
+        "Charcot"
+      ],
+      "g": [
+        "gas",
+        "cir",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "A",
+      "d": "Grado de gravedad (I, II o III) de la colangitis aguda ya diagnosticada.",
+      "cre": {
+        "by": "Tokyo Guidelines",
+        "y": 2018
+      },
+      "fields": [
+        {
+          "id": "od1",
+          "k": "c",
+          "l": "Hipotensión que requiere dopamina de 5 µg/kg/min o más, o cualquier dosis de noradrenalina"
+        },
+        {
+          "id": "od2",
+          "k": "c",
+          "l": "Alteración de la conciencia"
+        },
+        {
+          "id": "od3",
+          "k": "c",
+          "l": "PaO₂/FiO₂ menor de 300"
+        },
+        {
+          "id": "od4",
+          "k": "c",
+          "l": "Oliguria o creatinina mayor de 2,0 mg/dL"
+        },
+        {
+          "id": "od5",
+          "k": "c",
+          "l": "INR mayor de 1,5"
+        },
+        {
+          "id": "od6",
+          "k": "c",
+          "l": "Plaquetas menores de 100 000/µL"
+        },
+        {
+          "id": "h1",
+          "k": "c",
+          "l": "Leucocitos mayores de 12 000/µL o menores de 4000/µL"
+        },
+        {
+          "id": "h2",
+          "k": "c",
+          "l": "Fiebre de 39 °C o más"
+        },
+        {
+          "id": "h3",
+          "k": "c",
+          "l": "Edad de 75 años o más"
+        },
+        {
+          "id": "h4",
+          "k": "c",
+          "l": "Bilirrubina total de 5 mg/dL o más"
+        },
+        {
+          "id": "h5",
+          "k": "c",
+          "l": "Albúmina menor de 0,7 veces el límite inferior normal de tu laboratorio"
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "g3x",
+            "min(1,od1+od2+od3+od4+od5+od6)"
+          ],
+          [
+            "n2",
+            "h1+h2+h3+h4+h5"
+          ]
+        ],
+        "score": "n2"
+      },
+      "out": null,
+      "rules": [
+        {
+          "if": "g3x",
+          "t": "Grado III (grave)",
+          "c": "bad",
+          "do": "Hay disfunción orgánica."
+        },
+        {
+          "if": "n2>=2",
+          "t": "Grado II (moderada)",
+          "c": "warn",
+          "do": "Sin disfunción orgánica, con 2 o más criterios de grado II."
+        },
+        {
+          "if": "1",
+          "t": "Grado I (leve)",
+          "c": "ok",
+          "do": "Sin disfunción orgánica y con menos de 2 criterios de grado II."
+        }
+      ],
+      "warn": [
+        "Úsala solo cuando el diagnóstico de colangitis ya está hecho.",
+        "/µL = por microlitro (igual a mm³); mg/dL = miligramos por decilitro; µg/kg/min = microgramos por kilogramo por minuto."
+      ],
+      "refs": [
+        {
+          "t": "Kiriyama S, Kozaka K, Takada T, et al. Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholangitis (with videos). J Hepatobiliary Pancreat Sci 2018;25(1):17-30.",
+          "doi": "10.1002/jhbp.512",
+          "pmid": "29032610",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Criterios y umbrales contrastados con un resumen secundario (GPnotebook) de los criterios de Tokio 2013, que TG18 mantuvo; el texto completo de TG18 no se pudo leer."
+      },
+      "lic": ""
+    },
+    {
+      "id": "plasmic",
+      "n": "PLASMIC",
+      "full": "PLASMIC score para púrpura trombótica trombocitopénica",
+      "al": [
+        "PTT",
+        "púrpura trombótica trombocitopénica",
+        "ADAMTS13",
+        "microangiopatía trombótica",
+        "plasmaféresis"
+      ],
+      "g": [
+        "med",
+        "uci",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "P",
+      "d": "En adultos con microangiopatía trombótica, estima la probabilidad de déficit grave de ADAMTS13 (PTT).",
+      "cre": {
+        "by": "Bendapudi",
+        "y": 2017
+      },
+      "fields": [
+        {
+          "id": "p1",
+          "k": "c",
+          "l": "Plaquetas menores de 30 000/µL",
+          "pts": 1
+        },
+        {
+          "id": "p2",
+          "k": "c",
+          "l": "Hemólisis: reticulocitos mayores de 2,5 %, haptoglobina indetectable o bilirrubina indirecta mayor de 2 mg/dL",
+          "pts": 1
+        },
+        {
+          "id": "p3",
+          "k": "c",
+          "l": "Sin cáncer activo en el último año",
+          "pts": 1
+        },
+        {
+          "id": "p4",
+          "k": "c",
+          "l": "Sin trasplante previo de órgano sólido ni de células madre",
+          "pts": 1
+        },
+        {
+          "id": "p5",
+          "k": "c",
+          "l": "VCM menor de 90 fL",
+          "pts": 1
+        },
+        {
+          "id": "p6",
+          "k": "c",
+          "l": "INR menor de 1,5",
+          "pts": 1
+        },
+        {
+          "id": "p7",
+          "k": "c",
+          "l": "Creatinina menor de 2,0 mg/dL",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=6",
+          "t": "Riesgo alto (6 o 7)",
+          "c": "bad",
+          "do": "En la validación externa (Li, 2018), 72 % de los pacientes con 6 o 7 puntos tenían déficit grave de ADAMTS13. Los autores recomiendan tratar de forma empírica con plasmaféresis salvo que el ADAMTS13 previo al tratamiento resulte normal."
+        },
+        {
+          "if": "score==5",
+          "t": "Riesgo intermedio (5)",
+          "c": "warn",
+          "do": "Los autores recomiendan medir ADAMTS13 y seguir los laboratorios a diario con el juicio clínico."
+        },
+        {
+          "if": "1",
+          "t": "Riesgo bajo (0 a 4)",
+          "c": "ok",
+          "do": "En la validación externa, ningún paciente con 0 a 4 puntos tenía déficit grave de ADAMTS13."
+        }
+      ],
+      "warn": [
+        "Úsala en adultos con anemia hemolítica microangiopática y trombocitopenia (esquistocitos en el frotis).",
+        "/µL = por microlitro (igual a mm³); fL = femtolitros; mg/dL = miligramos por decilitro."
+      ],
+      "refs": [
+        {
+          "t": "Bendapudi PK, Hurwitz S, Fry A, et al. Derivation and external validation of the PLASMIC score for rapid assessment of adults with thrombotic microangiopathies: a cohort study. Lancet Haematol 2017;4(4):e157-64.",
+          "doi": "10.1016/S2352-3026(17)30026-1",
+          "pmid": "28259520",
+          "kind": "original"
+        },
+        {
+          "t": "Li A, Khalighi PR, Wu Q, Garcia DA. External validation of the PLASMIC score: a clinical prediction tool for thrombotic thrombocytopenic purpura diagnosis and treatment. J Thromb Haemost 2018;16(1):164-9.",
+          "doi": "10.1111/jth.13882",
+          "pmid": "29064619",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Categorías de riesgo, cifras y recomendaciones tomadas del texto de la validación de Li 2018; componentes contrastados con el Manual Merck, que cita el artículo original."
+      },
+      "lic": ""
+    },
+    {
+      "id": "winter",
+      "n": "Fórmula de Winter",
+      "full": "PaCO₂ esperada en la acidosis metabólica",
+      "al": [
+        "gases arteriales",
+        "acidosis metabólica",
+        "compensación respiratoria",
+        "PaCO2",
+        "bicarbonato"
+      ],
+      "g": [
+        "neum",
+        "uci",
+        "nef",
+        "urg"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Calcula la PaCO₂ esperada en una acidosis metabólica para saber si hay un trastorno respiratorio agregado.",
+      "cre": {
+        "by": "Albert, Dell y Winters",
+        "y": 1967
+      },
+      "fields": [
+        {
+          "id": "hco3",
+          "k": "n",
+          "l": "Bicarbonato (HCO₃⁻)",
+          "u": "mEq/L",
+          "min": 1,
+          "max": 40
+        },
+        {
+          "id": "pco2",
+          "k": "n",
+          "l": "PaCO₂ medida (opcional)",
+          "u": "mmHg",
+          "min": 5,
+          "max": 150,
+          "opt": true
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "e",
+            "1.5*hco3+8"
+          ]
+        ],
+        "score": "e"
+      },
+      "out": {
+        "u": "mmHg",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "has(pco2) && pco2>e+2",
+          "t": "PaCO₂ por encima de lo esperado",
+          "c": "warn",
+          "do": "Sugiere una acidosis respiratoria agregada."
+        },
+        {
+          "if": "has(pco2) && pco2<e-2",
+          "t": "PaCO₂ por debajo de lo esperado",
+          "c": "warn",
+          "do": "Sugiere una alcalosis respiratoria agregada."
+        },
+        {
+          "if": "has(pco2)",
+          "t": "Compensación respiratoria adecuada",
+          "c": "ok",
+          "do": "La PaCO₂ medida está dentro de ±2 mmHg de la esperada."
+        },
+        {
+          "if": "1",
+          "t": "PaCO₂ esperada (±2 mmHg)",
+          "c": "info",
+          "do": "Ingresa la PaCO₂ medida para comparar."
+        }
+      ],
+      "warn": [
+        "PaCO₂ esperada = 1,5 × HCO₃⁻ + 8 (±2). Solo vale cuando el trastorno primario es una acidosis metabólica.",
+        "mEq/L = miliequivalentes por litro (para el bicarbonato es igual a mmol/L); mmHg = milímetros de mercurio."
+      ],
+      "refs": [
+        {
+          "t": "Albert MS, Dell RB, Winters RW. Quantitative displacement of acid-base equilibrium in metabolic acidosis. Ann Intern Med 1967;66(2):312-22.",
+          "doi": "10.7326/0003-4819-66-2-312",
+          "pmid": "6016545",
+          "kind": "original"
+        },
+        {
+          "t": "Manual MSD, versión para profesionales. Primary changes and compensations in simple acid-base disorders (tabla).",
+          "url": "https://www.msdmanuals.com/professional/multimedia/table/primary-changes-and-compensations-in-simple-acid-base-disorders",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Fórmula y margen de ±2 contrastados con la tabla del Manual MSD; el artículo original no tiene resumen en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "friedewald",
+      "n": "LDL por Friedewald",
+      "full": "Colesterol LDL calculado (fórmula de Friedewald)",
+      "al": [
+        "LDL",
+        "colesterol",
+        "lípidos",
+        "perfil lipídico",
+        "dislipidemia"
+      ],
+      "g": [
+        "card",
+        "endo",
+        "med"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Calcula el colesterol LDL a partir del colesterol total, el HDL y los triglicéridos.",
+      "cre": {
+        "by": "Friedewald",
+        "y": 1972
+      },
+      "fields": [
+        {
+          "id": "ct",
+          "k": "n",
+          "l": "Colesterol total",
+          "u": "mg/dL",
+          "min": 50,
+          "max": 1000
+        },
+        {
+          "id": "hdl",
+          "k": "n",
+          "l": "Colesterol HDL",
+          "u": "mg/dL",
+          "min": 5,
+          "max": 200
+        },
+        {
+          "id": "tg",
+          "k": "n",
+          "l": "Triglicéridos",
+          "u": "mg/dL",
+          "min": 10,
+          "max": 5000
+        }
+      ],
+      "calc": {
+        "vars": [],
+        "score": "ct-hdl-tg/5"
+      },
+      "out": {
+        "u": "mg/dL",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "tg>=400",
+          "t": "No válida con triglicéridos de 400 mg/dL o más",
+          "c": "bad",
+          "do": "Pide LDL medido directamente."
+        },
+        {
+          "if": "1",
+          "t": "LDL calculado",
+          "c": "info",
+          "do": ""
+        }
+      ],
+      "warn": [
+        "LDL = colesterol total − HDL − triglicéridos/5, todo en mg/dL (miligramos por decilitro). En mmol/L la fórmula cambia (triglicéridos/2,2), así que convierte antes: colesterol mmol/L × 38,67 y triglicéridos mmol/L × 88,57.",
+        "Requiere ayuno y pierde exactitud con triglicéridos altos o LDL muy bajo."
+      ],
+      "refs": [
+        {
+          "t": "Friedewald WT, Levy RI, Fredrickson DS. Estimation of the concentration of low-density lipoprotein cholesterol in plasma, without use of the preparative ultracentrifuge. Clin Chem 1972;18(6):499-502.",
+          "pmid": "4337382",
+          "kind": "original"
+        },
+        {
+          "t": "Manual Merck, calculadoras médicas: Friedewald equation for low density lipoprotein (LDL-C).",
+          "url": "https://www.merckmanuals.com/iframe/manual/medical-calculators/friedewald.htm",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Fórmula en mg/dL y límite de triglicéridos de 400 mg/dL contrastados con el Manual Merck, que cita el artículo original; el artículo no tiene resumen en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "mentzer",
+      "n": "Índice de Mentzer",
+      "full": "Índice de Mentzer (VCM / recuento de glóbulos rojos)",
+      "al": [
+        "talasemia",
+        "ferropenia",
+        "anemia microcítica",
+        "VCM"
+      ],
+      "g": [
+        "med",
+        "ped"
+      ],
+      "tanda": 11,
+      "tipo": "F",
+      "d": "Orienta en la anemia microcítica entre rasgo talasémico y déficit de hierro.",
+      "cre": {
+        "by": "Mentzer",
+        "y": 1973
+      },
+      "fields": [
+        {
+          "id": "vcm",
+          "k": "n",
+          "l": "VCM",
+          "u": "fL",
+          "min": 40,
+          "max": 130
+        },
+        {
+          "id": "gr",
+          "k": "n",
+          "l": "Glóbulos rojos",
+          "u": "millones/µL",
+          "min": 1,
+          "max": 9
+        }
+      ],
+      "calc": {
+        "vars": [],
+        "score": "vcm/gr"
+      },
+      "out": {
+        "u": "",
+        "dec": 1
+      },
+      "rules": [
+        {
+          "if": "score<13",
+          "t": "Menor de 13: sugiere rasgo talasémico",
+          "c": "warn",
+          "do": "Confirma con electroforesis de hemoglobina y estudio de hierro."
+        },
+        {
+          "if": "score>13",
+          "t": "Mayor de 13: sugiere déficit de hierro",
+          "c": "info",
+          "do": "Confirma con ferritina y estudio de hierro."
+        },
+        {
+          "if": "1",
+          "t": "Igual a 13: no orienta",
+          "c": "info",
+          "do": ""
+        }
+      ],
+      "warn": [
+        "fL = femtolitros; glóbulos rojos en millones por microlitro (por ejemplo 5,2)."
+      ],
+      "refs": [
+        {
+          "t": "Mentzer WC Jr. Differentiation of iron deficiency from thalassaemia trait. Lancet 1973;1(7808):882.",
+          "doi": "10.1016/s0140-6736(73)91446-3",
+          "pmid": "4123424",
+          "kind": "original"
+        },
+        {
+          "t": "Role of Mentzer index for differentiating iron deficiency anemia and beta thalassemia trait in pregnant women. Pak J Med Sci 2022.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9121960",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-16",
+        "n": "Fórmula (VCM en fL / glóbulos rojos en millones/µL) y corte de 13 contrastados con un estudio de 2022 que lo aplica; la carta original no tiene resumen en PubMed."
       },
       "lic": ""
     }

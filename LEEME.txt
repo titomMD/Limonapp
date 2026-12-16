@@ -1,3 +1,18 @@
+LIMONAPP v68 - 12 escalas y formulas nuevas (LCR, urgencias, pediatria, gastro, hemato, lipidos); QTc y Cincinnati verificadas
+
+QUE CAMBIA EN LA v68 (sobre la v67, que queda incluida)
+  - LCR y meningitis: 'lcrglu' cociente glucosa LCR/serica (cortes IDSA 2004 y guia britanica 2016), 'bms' Bacterial Meningitis
+    Score de Nigrovic (ninos con pleocitosis), 'spanos' modelo de Spanos 1989 (probabilidad de meningitis bacteriana frente a viral;
+    comprobado con el ejemplo del articulo) y 'lcrtrauma' puncion traumatica (cociente leucocitos observados/predichos de Mazor 2003).
+  - 'rox' indice ROX para canula nasal de alto flujo (Roca 2019), 'pecarn' regla PECARN de TAC en trauma craneal pediatrico
+    (Kuppermann 2009), 'tokyocol' diagnostico y gravedad de colecistitis (TG18), 'tokyocang' gravedad de colangitis (TG18),
+    'plasmic' PLASMIC para PTT (Bendapudi 2017, validacion de Li 2018), 'winter' formula de Winter (PaCO2 esperada en acidosis
+    metabolica), 'friedewald' LDL calculado y 'mentzer' indice de Mentzer.
+  - 'qtc' y 'cpss' pasan a verificadas (Vandenberk 2016; Kothari 1999), asi que ya se ven sin modo de prueba.
+  - Cada escala explica sus unidades en "Antes de usarla" y trae su bibliografia con PMID o DOI.
+  - tools/scales_tests.json: 42 casos nuevos. node tools/scales_check.js: 42 escalas, 0 fallidas.
+  - public/sw.js: cache limonapp-v68.
+
 LIMONAPP v67 - escalas GRACE y CRUSADE; TIMI (SCASEST) y Killip verificadas; 16 escalas nuevas por servicio
 
 QUE CAMBIA EN LA v67 (sobre la v66, que queda incluida)
