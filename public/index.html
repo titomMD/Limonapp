@@ -679,6 +679,7 @@ body.gated .tabs,body.gated .tools{display:none}
 .prl{display:flex;flex-direction:column;gap:4px;margin:8px 0}
 .prrow{display:flex;flex-direction:row;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
 .prrow input{width:20px;height:20px;flex:none}
+#rxl{display:flex;flex-direction:column;gap:10px}
 .chips2.tk button[aria-current=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tl3{margin:10px 0}
 .sech{margin:18px 0 6px}
@@ -4172,7 +4173,7 @@ function tourStage(st){
   var intro=st.big==='intro',lg=(document.documentElement.getAttribute('data-theme')==='dark')?IMG.logo:IMG.logoL,h='';
   h+='<div class="tlogo"><img src="'+lg+'" alt="" width="92" height="86">'+(intro?'<svg class="tecg" viewBox="0 0 220 28" aria-hidden="true"><path d="M0 14h70l8-10 10 22 9-18 6 6h117" pathLength="1"/></svg>':'')+'</div>';
   h+='<div class="tk">'+(intro?'Bienvenido a La Ronda':'Todo en orden')+'</div><h3 id="tourT" class="tbig">'+tourFmt(st.t)+'</h3><p>'+esc(st.x)+'</p>';
-  if(intro)h+='<div class="tfeat"><span style="--d:.25s">'+tourIc('layers')+'Servicios y pacientes</span><span style="--d:.4s">'+tourIc('spark')+'Historias leídas con Gemini</span><span style="--d:.55s">'+tourIc('check')+'Pendientes automáticos</span></div>';
+  if(intro)h+='<div class="tfeat"><span style="--d:.25s">'+tourIc('layers')+'Censos por área y día</span><span style="--d:.4s">'+tourIc('spark')+'Historias leídas con Gemini</span><span style="--d:.55s">'+tourIc('check')+'Plantillas e insumos con código</span></div>';
   h+='<div class="row tbtns">'+(intro?'<button class="btn ghost" data-a="tourSkip">Ahora no</button><button class="btn primary tgo" data-a="tourNext">Empezar recorrido</button>':'<button class="btn ghost" data-a="tourPrev">Atrás</button><button class="btn primary tgo" data-a="tourSkip">Empezar a usar La Ronda</button>')+'</div>';
   if(!intro){var c='';for(var k=0;k<26;k++){c+='<i style="--x:'+Math.round(Math.random()*100)+'%;--d:'+(Math.random()*1.2).toFixed(2)+'s;--r:'+Math.round(Math.random()*360)+'deg;--c:var(--cf'+(k%4)+')"></i>';}h+='<div class="tconf" aria-hidden="true">'+c+'</div>';}
   return h;
@@ -6542,7 +6543,7 @@ function viewRx(){
     setTimeout(function(){rxCoLive(f);},0);
     return h+rxDetail(f);
   }
-  h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="services">‹ Servicios</button><h2>Recetario</h2><span></span></div>';
+  h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="tools">‹ Herramientas</button><h2>Recetario</h2><span></span></div>';
   if(!rxOn())return h+'<div class="empty">El recetario está apagado. Puedes activarlo en Cuenta.</div>';
   if(RX.st===0)rxLoad(function(){if(S.view==='rx')render();});
   if(RX.st===1||RX.st===0)return h+'<div class="empty">Cargando el recetario…</div>';
@@ -7337,12 +7338,21 @@ for(var k71 in AR)A[k71]=AR[k71];
 
 /* ---------- tutorial de La Ronda ---------- */
 TOUR=[
- {big:'intro',t:'Bienvenido a *La Ronda*',x:'El censo de tu servicio en un solo lugar: especialidad, área, día y paciente, compartido con tu equipo. El recorrido dura un minuto; puedes repetirlo con el botón «Tutorial».'},
- {s:'#tabs',ic:'tabs',k:'Navegación',t:'Las *cinco* pestañas',x:'Censos tiene tus especialidades y sus áreas. Presentar es para la ronda: escoges tus pacientes y los lees uno tras otro. Pendientes reúne lo que falta. Herramientas tiene plantillas, insumos con código, escalas, recetario y AIEPI. Equipo es tu gente y el chat. La cuenta está arriba.'},
- {s:'.arow[data-a=openService]',pre:'services',wait:'openService',ic:'layers',k:'Censos',t:'Cada especialidad tiene sus *áreas*',x:'Urgencias C1 a C4, piso hombres, interconsultas, Reanimación… Toca un área para ver su censo de hoy. Con «+ Área» creas las que te falten y, si quieres, las compartes con tu equipo.',tip:'Al tocarla pasas solo al siguiente paso.'},
- {s:'.dstrip',pre:'service',ic:'check',k:'El día',t:'El censo *de cada día*',x:'Arriba eliges el día. Los pacientes de ayer siguen hoy marcados «sin evolucionar» hasta que les escribes la evolución; los que salieron quedan en sus fechas y en Egresados.'},
- {s:'[data-a=newPatient]',pre:'service',ic:'plus',k:'Pacientes',t:'Agrega un *paciente*',x:'Con nombre completo, documento, edad, cama y diagnóstico. También puedes soltar el PDF de la historia clínica para que la app lo lea.'},
- {s:'.pgem',pre:'services',ic:'spark',k:'Potenciado con Gemini',t:'*Gemini* lee la historia contigo',x:'Al importar un PDF, Gemini identifica el diagnóstico, el contexto y las fechas. Nunca le enviamos el nombre ni el documento del paciente, y cada dato que propone trae su cita del PDF.'}
+ {big:'intro',t:'El censo de tu servicio, *compartido*',x:'El censo de tu servicio en un solo lugar: especialidad, área, día y paciente, compartido con tu equipo. El recorrido dura un par de minutos; puedes repetirlo cuando quieras con el botón «Tutorial».'},
+ {s:'#tabs',pre:'services',ic:'tabs',k:'Navegación',t:'Las *cinco* pestañas',x:'Censos tiene tus especialidades y sus áreas. Presentar es para la ronda. Pendientes reúne lo que falta por hacer. Herramientas tiene plantillas, insumos con código, escalas, recetario y AIEPI. Equipo es tu gente y el chat.'},
+ {s:'.arow[data-a=openService]',pre:'services',wait:'openService',ic:'layers',k:'Censos',t:'Cada especialidad tiene sus *áreas*',x:'Urgencias C1 a C4, piso hombres, interconsultas… Toca un área para ver su censo de hoy. Con «+ Área» creas las que te falten y, si quieres, las compartes con tu equipo.',tip:'Al tocarla pasas solo al siguiente paso.'},
+ {s:'.dstrip',pre:'service',ic:'clock',k:'El día',t:'El censo *de cada día*',x:'Arriba eliges el día. Los pacientes de ayer siguen hoy marcados «sin evolucionar» hasta que les escribes la evolución. Los que salieron quedan guardados en sus fechas y en Egresados.'},
+ {s:'[data-a=newPatient]',pre:'service',ic:'plus',k:'Pacientes',t:'Agrega un *paciente*',x:'Con nombre completo, documento (la cédula, que es el número de historia), edad, cama y diagnóstico. También puedes soltar el PDF de la historia clínica para que la app lo lea.'},
+ {s:'.daybar',pre:'patient',sec:'res',ic:'check',k:'La ficha',t:'Lo del *día* en un toque',x:'En la ficha tienes la barra del día: copiar la evolución de ayer, escribir una nueva, marcarlo como tuyo con «Es mío», darle prealta o salida, pasarlo a otra área y abrir sus plantillas e insumos.'},
+ {s:'#tabs [data-v=presenta]',pre:'services',ic:'users',k:'Ronda',t:'*Presentar* tus pacientes',x:'Escoge el área y marca los pacientes que vas a presentar, o toca «Los míos». La app te los muestra uno tras otro, con lo necesario para leerlos en la ronda.'},
+ {s:'#tabs [data-v=tools]',pre:'services',ic:'file',k:'Herramientas',t:'Plantillas, *insumos* y escalas',x:'Por especialidad: procedimientos con sus órdenes, insumos y códigos del software del hospital, plantillas de notas para copiar, escalas y calculadoras, recetario y, en pediatría, el AIEPI.'},
+ {s:'.pgem',pre:'services',ic:'spark',k:'Potenciado con Gemini',t:'*Gemini* lee la historia contigo',x:'Al importar un PDF, Gemini identifica el diagnóstico, el contexto y el motivo. Nunca le enviamos el nombre ni el documento del paciente, y cada dato que propone trae su cita del PDF.',tip:'Revisa siempre antes de guardar.'},
+ {s:'#cbFab',pre:'services',ic:'help',k:'Emergencias',t:'El *código azul* siempre a un toque',x:'El botón azul flotante está en toda la app, con pestañas para adulto, pediátrico, embarazada y recién nacido, reloj de ciclos y dosis por peso. Es un apoyo basado en las guías AHA/AAP: no reemplaza el protocolo de tu institución.'},
+ {s:'#tabs [data-v=team]',pre:'services',ic:'users',k:'Equipo',t:'Un censo *compartido*',x:'Crea tu equipo o únete con un código. Un área compartida la ven y editan todos los del equipo, y cada cambio queda con el nombre de quien lo hizo y la hora.'},
+ {s:'#acctBtn',pre:'services',ic:'cloud',k:'Tu cuenta',t:'Tu *cuenta*',x:'Arriba está tu cuenta: sincronización, apariencia, recetario y cerrar sesión. Al cerrar sesión, los datos se borran de ese celular y siguen en tu cuenta.'},
+ {ic:'phone',k:'Instalar en el celular',t:'Agrégala al inicio del *iPhone*',x:'1) Abre limonappp.netlify.app en Safari. 2) Toca Compartir, el cuadrado con la flecha hacia arriba. 3) Desliza y toca «Añadir a pantalla de inicio». 4) Deja el nombre «La Ronda» y toca «Añadir».',tip:'Después ábrela desde su ícono, a pantalla completa.'},
+ {s:'#helpFab',pre:'services',ic:'help',k:'Ayuda',t:'Cuando te *pierdas*',x:'El botón «Ayuda», con el limón, responde dudas de uso. Si algo falla o tienes una idea, la barra «Enviar sugerencia» llega directo a quien hace la app.'},
+ {big:'outro',t:'Listo: ya sabes *lo esencial*',x:'Abre un área, escribe las evoluciones del día y presenta tus pacientes. Cuando dudes, el limón de Ayuda te acompaña.'}
 ];
 setTimeout(function(){if(gAvail()&&!gOn())try{localStorage.setItem('rot_tour_done','1');}catch(e){}},300);
 LR.boot=Date.now();
