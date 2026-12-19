@@ -1,0 +1,1522 @@
+{
+"v": 1,
+"esp": {
+"medint": {
+"src": "Plantillas 2.0 · Medicina interna urgencias HUS-UIS (revisado el 19 dic 2026)",
+"proc": [
+{
+"id": "paracentesis",
+"n": "Paracentesis",
+"ord": [
+[
+"542801",
+"Paracentesis diagnóstica"
+],
+[
+"542802",
+"Paracentesis terapéutica"
+],
+[
+"21610H",
+"Si es guiada por ecografía"
+]
+],
+"ins": [
+[
+"1",
+"FMQ0164",
+"Equipo macrogoteo venoclisis",
+""
+],
+[
+"3",
+"FMQ3817",
+"Frasco recolección de orina",
+""
+],
+[
+"1",
+"FMQ1624",
+"Catéter intravenoso 14 G",
+"o FMQ0111 (16 G)"
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"FMQ0159",
+"Bolsa recolectora de orina adulto",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"N01BB52",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+"o lidocaína 2 % sin epinefrina"
+],
+[
+"4",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"1",
+"R02AA051",
+"Clorhexidina 4 % × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0182",
+"Llave de 3 vías",
+""
+],
+[
+"1",
+"FMQ0181",
+"Jeringa 50 mL",
+""
+],
+[
+"1",
+"",
+"Funda de ecógrafo",
+"si es ecoguiada"
+]
+],
+"ex": [
+[
+"903849",
+"Citoquímico de líquido ascítico"
+],
+[
+"903803",
+"Albúmina"
+],
+[
+"903863",
+"Proteínas totales en suero y otros fluidos"
+],
+[
+"903841",
+"Glucosa en otro fluido"
+],
+[
+"903828",
+"Deshidrogenasa láctica (LDH)"
+],
+[
+"903805",
+"Amilasa"
+],
+[
+"903809",
+"Bilirrubina total"
+],
+[
+"903868",
+"Triglicéridos"
+],
+[
+"901217",
+"Cultivo y antibiograma"
+],
+[
+"901107",
+"Coloración de Gram"
+],
+[
+"901109",
+"Tinta china (Cryptococcus)"
+],
+[
+"901002",
+"Antibiograma (MIC) automático"
+],
+[
+"903401",
+"ADA, según el caso"
+],
+[
+"901305",
+"KOH, según el caso"
+],
+[
+"901213",
+"Cultivo para hongos, según el caso"
+],
+[
+"901230",
+"Cultivo para micobacterias, según el caso"
+]
+],
+"obs": [
+"De suero: albúmina (903803), para el gradiente.",
+"No se pide GeneXpert en líquido ascítico.",
+"Si se necesita, se presta el ecógrafo del tercer piso; la funda se pide en la central de esterilización del 6.º piso, al lado de quirófanos."
+],
+"nota": "NOTA DE PROCEDIMIENTO - PARACENTESIS\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n\nPrevia firma de consentimiento informado, se traslada paciente a sala de procedimientos. Se posiciona en decúbito supino, se realiza asepsia y antisepsia en abdomen y se colocan campos estériles. Se traza línea imaginaria entre espina ilíaca anterosuperior ___ y ombligo; se verifica punto de punción en tercio distal y se infiltra con lidocaína al 1 % sin epinefrina. Se avanza catéter ___ G y se obtiene líquido ___. Se recogen ___ frascos: 1 para citoquímico, cultivos y demás exámenes; 1 para patología. Se evacúan ___ cc. Procedimiento sin complicaciones.\n\nPlan\n- De líquido ascítico se solicita: citoquímico, Gram, KOH, tinta china, albúmina, cultivo, proteínas totales, LDH, glucosa, fosfatasa alcalina, amilasa, triglicéridos, ADA, baciloscopia, cultivo para micobacterias, cultivo para hongos, patología\n- De suero se solicita: albúmina"
+},
+{
+"id": "toracentesis",
+"n": "Toracentesis",
+"ord": [
+[
+"345001",
+"Toracentesis diagnóstica"
+],
+[
+"345002",
+"Toracentesis evacuadora"
+],
+[
+"21611H",
+"Si es guiada por ecografía"
+]
+],
+"ins": [
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"3",
+"FMQ3817",
+"Frasco recolección de orina",
+""
+],
+[
+"1",
+"FMQ1624",
+"Catéter IV periférico 14 G",
+"o FMQ1683 (16 G)"
+],
+[
+"1",
+"FMQ0181",
+"Jeringa 50 mL",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"N01BB52",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+"o lidocaína 2 % sin epinefrina"
+],
+[
+"10",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"1",
+"R02AA05",
+"Clorhexidina 4 % × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0164",
+"Equipo macrogoteo venoclisis",
+""
+],
+[
+"1",
+"FMQ0182",
+"Llave de 3 vías",
+""
+]
+],
+"ex": [
+[
+"903863",
+"Proteínas totales"
+],
+[
+"903828",
+"LDH"
+],
+[
+"901217",
+"Cultivo y antibiograma"
+],
+[
+"901002",
+"Antibiograma (MIC) automático"
+],
+[
+"901107",
+"Coloración de Gram"
+],
+[
+"903401H2",
+"Adenosín deaminasa (ADA)"
+],
+[
+"901109",
+"Tinta china"
+],
+[
+"901213",
+"Cultivo para hongos"
+],
+[
+"901230",
+"Cultivo para micobacterias"
+]
+],
+"obs": [
+"Especifica si es derecha o izquierda.",
+"En suero (en observaciones: «en suero»): proteínas totales 903863 y LDH 903828, para los criterios de Light.",
+"Se solicita GeneXpert en líquido pleural.",
+"Radiografía de tórax de control después del procedimiento."
+],
+"nota": "NOTA DE PROCEDIMIENTO - TORACENTESIS\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n\nPrevia firma de consentimiento informado, se traslada paciente a sala de procedimientos. Se posiciona en sedente, se realiza asepsia y antisepsia en región subescapular ___ y se colocan campos estériles. Se verifica punto de punción a nivel del ___ espacio intercostal, línea medioescapular, y se infiltra con lidocaína al 1 % sin epinefrina. Con aguja ___ G se realiza punción única y se obtiene líquido ___. Se recoge muestra de ___ cc en 2 frascos: 1 para citoquímico, cultivos y demás laboratorios; 1 para patología. Se evacúan ___ cc. Procedimiento sin complicaciones.\n\nPlan\n- Se solicita radiografía de tórax de control\n- De líquido pleural se solicita: citoquímico, Gram, KOH, LDH, proteínas totales, albúmina, tinta china, cultivo, cultivo para hongos, ADA, baciloscopia, cultivo para micobacterias, patología\n- De suero se solicita: LDH, proteínas totales, albúmina, bilirrubinas, colesterol total"
+},
+{
+"id": "pl",
+"n": "Punción lumbar",
+"ord": [
+[
+"033101",
+"Punción lumbar diagnóstica y terapéutica"
+]
+],
+"ins": [
+[
+"1",
+"FMQ3817",
+"Frasco recolección de orina",
+"solo si va muestra a patología"
+],
+[
+"5",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"2",
+"FMQ0089",
+"Aguja espinal 20 × 3 ½",
+""
+],
+[
+"1",
+"R02AA051",
+"Clorhexidina 4 % × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0163",
+"Equipo extensión de anestesia",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"N01BB022",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+""
+],
+[
+"1",
+"FMQ1506",
+"Compresas estériles 45 × 45 cm, sobre × 5",
+""
+]
+],
+"ex": [
+[
+"901217",
+"Cultivo y antibiograma"
+],
+[
+"901109",
+"Tinta china (Cryptococcus)"
+],
+[
+"901305",
+"KOH"
+],
+[
+"901107",
+"Coloración de Gram"
+],
+[
+"906915",
+"VDRL"
+],
+[
+"901230",
+"Cultivo para micobacterias"
+],
+[
+"908873",
+"GeneXpert BK y cultivo"
+],
+[
+"908859H",
+"Panel de meningitis"
+]
+],
+"obs": [
+"Primero se hacen las órdenes de los exámenes y se avisa a la jefe de enfermería, para que dispensen los 3 tubos Falcon estériles de microbiología.",
+"El laboratorio pide que exista la orden de cultivo para microorganismos.",
+"Glucometría al momento de la punción."
+],
+"nota": "NOTA DE PUNCIÓN LUMBAR\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n\nPrevia firma de consentimiento informado, verificando indicaciones y contraindicaciones, se preparan insumos. Se posiciona en decúbito lateral ___, se realiza asepsia y antisepsia en región lumbar y se colocan campos estériles. Se verifica punto de punción entre apófisis espinosas de L3-L4 y se infiltra con ___ cc de lidocaína al 1 % sin epinefrina. Con aguja espinal n.º ___ se realiza punción única y se obtiene líquido ___, con presión de apertura de ___ cm H2O. Muestra distribuida así: frasco 1 para citoquímico; frasco 2 para cultivos y demás laboratorios; frasco 3 para patología.\nGlucometría: ___ mg/dL\n\nPlan\n- Mantener en decúbito supino a 0° por 4 horas\n- De LCR se solicita: citoquímico, Gram, KOH, tinta china, cultivo, cultivo para hongos, patología"
+},
+{
+"id": "cvc",
+"n": "Catéter venoso central",
+"ord": [
+[
+"21604H",
+"Además, si es guiado por ecografía"
+]
+],
+"ins": [
+[
+"7",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"1",
+"R02AA05",
+"Clorhexidina 4 % frasco × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"N01BB022",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+"o N01BB021 (2 %)"
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"FMQ0038",
+"Kit catéter venoso central 3 vías 7 × 20 cm",
+"o FMQ3158 si es de 2 vías"
+],
+[
+"1",
+"2187",
+"Fijador de catéter sin sutura",
+"si no hay, FMQ0883 seda 2/0 aguja recta"
+],
+[
+"1",
+"B05XA031",
+"Solución salina bolsa × 100 mL",
+""
+],
+[
+"1",
+"FMQ2188",
+"Guía para ecógrafo con gel estéril",
+""
+],
+[
+"1",
+"FMQ0521",
+"Apósito transparente para CVC",
+""
+],
+[
+"3",
+"FMQ2186",
+"Conector neutro de presión positiva",
+""
+],
+[
+"1",
+"1535 o 1536",
+"Funda de ecógrafo",
+""
+],
+[
+"1",
+"FMQ1506",
+"Compresas estériles 45 × 45 cm, sobre × 5",
+""
+]
+],
+"ex": [],
+"obs": [
+"No pidas la seda si vas a usar fijador sin sutura.",
+"Radiografía de tórax portátil después del procedimiento.",
+"Los dos documentos de plantillas no coinciden en todos los códigos de este kit: confirma con farmacia."
+],
+"nota": "NOTA DE PROCEDIMIENTO - IMPLANTE DE CATÉTER VENOSO CENTRAL\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n\nDe acuerdo con situación clínica, previo consentimiento informado, asepsia y antisepsia, colocación de campos quirúrgicos y anestesia local con lidocaína al 2 % sin epinefrina, se selecciona sitio de punción: vena ___. Se realiza punción única ___ (por reparo anatómico / guiada por ecografía), con retorno de sangre de aspecto venoso; se avanza guía metálica, se retira aguja, se dilatan tejidos blandos y se introduce catéter de ___ vías. Se retira guía, se comprueban las vías y se fija con ___. Procedimiento sin complicaciones. Se deja paciente estable.\n\nPlan\n- Se solicita radiografía de tórax portátil"
+},
+{
+"id": "mpt",
+"n": "Marcapasos transvenoso",
+"ord": [
+[
+"378102",
+"Marcapasos transvenoso"
+],
+[
+"389103",
+"Junto con el anterior"
+],
+[
+"21604H",
+"Además, si es guiado por ecografía"
+]
+],
+"ins": [
+[
+"7",
+"FMQ1497",
+"Gasa estéril",
+""
+],
+[
+"1",
+"",
+"Clorhexidina 4 % frasco × 120 mL",
+""
+],
+[
+"1",
+"",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"",
+"Lidocaína 2 % sin epinefrina amp × 10 mL",
+""
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"AGS0014",
+"Seda 2/0 aguja recta cortante",
+""
+],
+[
+"1",
+"FMQ1925",
+"Catéter con electrodos bipolares 6 Fr (110 cm)",
+""
+],
+[
+"1",
+"",
+"Solución salina bolsa × 100 mL",
+""
+]
+],
+"ex": [],
+"obs": [
+"En el documento algunos insumos traen códigos de otro formato; confírmalos en el software.",
+"Radiografía de tórax portátil después del procedimiento."
+],
+"nota": "NOTA DE PROCEDIMIENTO - MARCAPASOS TRANSVENOSO\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n\nDe acuerdo con situación clínica, previo consentimiento, asepsia y antisepsia, campos quirúrgicos y anestesia local con lidocaína ___ sin epinefrina, se selecciona sitio de punción: vena ___. Punción única ___, con retorno venoso; por técnica de Seldinger se avanza guía, se retira aguja, se dilatan tejidos blandos y se coloca introductor. Se fija con seda 2-0. Se avanza catéter de estimulación hasta ___ cm, se acoplan electrodos al generador y se verifica captura, dejando FC ___, salida ___, sensibilidad ___. Procedimiento sin complicaciones.\n\nPlan\n- Se solicita radiografía de tórax portátil"
+},
+{
+"id": "iot",
+"n": "Intubación orotraqueal",
+"ord": [],
+"ins": [],
+"ex": [],
+"obs": [
+"Radiografía de tórax portátil para verificar la posición del tubo."
+],
+"nota": "NOTA DE PROCEDIMIENTO - INTUBACIÓN OROTRAQUEAL\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n\nBajo protocolo de bioseguridad se preparan insumos para secuencia de intubación rápida, con terapia respiratoria y enfermería. Previa preoxigenación y premedicación con ___, se realiza laringoscopia con visualización de cuerdas vocales y se intuba con tubo n.º ___, fijado a ___ cm de la comisura labial. Se confirman signos clínicos: expansión torácica, columna de aire, saturación y auscultación.\n\nPlan\n- Se solicita radiografía de tórax portátil"
+},
+{
+"id": "tacev",
+"n": "TAC con contraste endovenoso",
+"ord": [
+[
+"879910",
+"TAC en reconstrucción tridimensional (angioTAC, urografía, cistoTAC, protocolo stroke y TEP)"
+]
+],
+"ins": [
+[
+"1",
+"B05XA032",
+"Solución salina 0,9 % bolsa × 250 mL",
+""
+],
+[
+"1",
+"FMQ1921",
+"Equipo extensión en Y doble válvula para administración de contraste",
+""
+],
+[
+"1",
+"FMQ1352",
+"Sistema para administración de medios de contraste",
+""
+],
+[
+"1",
+"FMQ0163",
+"Equipo extensión de anestesia",
+""
+],
+[
+"1",
+"FMQ0179",
+"Jeringa desechable 20 mL",
+""
+],
+[
+"2",
+"V08AB11",
+"Iobitridol 300 mg/50 mL (Xenetix)",
+"pregunta en farmacia cuál contraste hay"
+]
+],
+"ex": [],
+"obs": [
+"Firma el consentimiento de contraste.",
+"En observaciones del TAC: diagnósticos y si es doble contraste o solo endovenoso.",
+"Creatinina de no más de 2 días (no hace falta en trauma).",
+"Ayuno de 6 horas.",
+"TEP: TAC de tórax + 879910, y en observaciones «TAC con protocolo para TEP»."
+]
+},
+{
+"id": "rmc",
+"n": "Resonancia con contraste",
+"ord": [
+[
+"31307H",
+"RM de cerebro contrastada con técnica de vuelo"
+]
+],
+"ins": [
+[
+"1",
+"B05XA03-1",
+"Solución salina 0,9 % × 100 mL",
+""
+],
+[
+"1",
+"V08CA02",
+"Ácido gadotérico 0,5 mmol/mL frasco × 15 mL (Dotarem)",
+""
+],
+[
+"1",
+"FMQ3901",
+"Doble jeringa RM con tubo en Y",
+""
+]
+],
+"ex": [],
+"obs": [
+"Haz el consentimiento de contraste."
+]
+},
+{
+"id": "colono",
+"n": "Colonoscopia y preparación",
+"ord": [
+[
+"452305",
+"Colonoscopia total"
+]
+],
+"ins": [
+[
+"2",
+"",
+"Enema rectal",
+""
+],
+[
+"3",
+"",
+"Enema oral",
+""
+],
+[
+"1",
+"A06AD15-1",
+"Polietilenglicol (Nulytely) sobre × 110 g",
+""
+]
+],
+"ex": [],
+"obs": [
+"El polietilenglicol va en solicitud de procedimientos quirúrgicos.",
+"Preparación del día previo: primer litro de 4 a 5 p. m., segundo de 7 a 8 p. m., tercero de 10 a 11 p. m.",
+"Con falla renal o cardíaca: solo 2 sobres."
+]
+},
+{
+"id": "ekg",
+"n": "Electrocardiograma",
+"ord": [],
+"ins": [
+[
+"10",
+"FMQ0952",
+"Electrodos de electrocardiograma",
+""
+]
+],
+"ex": [],
+"obs": []
+}
+],
+"tpl": [
+{
+"id": "evo",
+"n": "Evolución (formato tabla del censo)",
+"t": "Evolución médica medicina interna - nota retrospectiva ronda 8 a. m.\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n___, Médico interno\n\nPaciente ___ de ___ años con las siguientes impresiones diagnósticas:\n- \n\nSubjetivo\n\nObjetivo\nSignos vitales: TA ___ mmHg, FC ___ lpm, FR ___ rpm, T ___ °C, SatO2 ___ % con FiO2 ___\nGlucometrías:\n- Estado general:\n- Cabeza y cuello:\n- Tórax:\n- Abdomen:\n- Extremidades:\n- Piel:\n- Neurológico:\n\nParaclínicos:\n\nAnálisis\n\nPlan\n- \nInfusiones y medicamentos\n- \nÓrdenes no farmacológicas\n- Control de signos vitales cada 4 horas y avisar cambios\n- Control de líquidos administrados y eliminados\n- Medidas anticaídas, antiescaras y antidelirium\n\nSe solicita\n\nPendiente"
+},
+{
+"id": "ic",
+"n": "Respuesta a interconsulta",
+"t": "RESPUESTA A INTERCONSULTA - MEDICINA INTERNA\nDr(a). ___, Médico internista\nDr(a). ___, Residente de medicina interna\n___, Médico interno\n\nMotivo de interconsulta:\nEspecialidad que interconsulta:\n\nIdentificación\n- Nombre:\n- Documento:\n- Edad:\n- Procedencia y residencia:\n- Escolaridad:\n- Ocupación:\n- Estado civil:\n- Seguridad social:\n- Fuente y calidad de la información:\n- Fecha de ingreso:\n- Fecha de valoración:\n\nResumen de historia clínica:\n\nAntecedentes:\n- Patológicos:\n- Quirúrgicos:\n- Farmacológicos:\n- Alérgicos:\n- Tóxicos:\n- Familiares:\n\nRevisión por sistemas:\n\nExamen físico\nSignos vitales: TA ___ mmHg, FC ___ lpm, FR ___ rpm, T ___ °C, SatO2 ___ %\n\nParaclínicos extrainstitucionales:\nParaclínicos institucionales:\n\nAnálisis\n\nImpresiones diagnósticas:\n\nPlan\n- \nSolicitudes\n- "
+},
+{
+"id": "nota",
+"n": "Nota aclaratoria",
+"t": "NOTA ACLARATORIA\n\nSe realiza nota aclaratoria al folio ___ del ___ (fecha y hora), en el que se registró por error ___. Lo correcto es: ___.\n\n___\n___"
+},
+{
+"id": "pretx",
+"n": "Nota pretransfusional",
+"t": "NOTA PRETRANSFUSIONAL\n\nPaciente ___ de ___ años con diagnóstico de ___, con ___ (hemoglobina / plaquetas / fibrinógeno) de ___, por lo que se indica transfusión de ___.\nSe verifica consentimiento informado, grupo y Rh, y se consideran aptas para transfundir.\n\nPlan\n- Transfundir ___ unidades de ___\n- Avisar si alteraciones o reacciones adversas\n- Monitoreo continuo de signos vitales durante la transfusión\n- Hemograma 6 horas después de la transfusión"
+},
+{
+"id": "defun",
+"n": "Nota de defunción",
+"t": "NOTA DE DEFUNCIÓN\n\nSe valora paciente: PA 0/0 mmHg, FC 0 lpm, FR 0 rpm, SatO2 no detectable.\nPupilas dilatadas no reactivas. No se palpan pulsos centrales ni periféricos. Sin respiración espontánea ni ruidos cardíacos a la auscultación.\nSe declara fallecido a las ___ del ___.\n\nResumen: ___\n\nPlan\n- Traslado a morgue\n- Se informa a familiares con protocolo de malas noticias\n- Se acompaña en duelo\n- Se diligencia certificado de defunción"
+}
+]
+},
+"urgencias": {
+"src": "Plantillas · Medicina de urgencias HUS (revisado el 19 dic 2026)",
+"proc": [
+{
+"id": "iot",
+"n": "Intubación orotraqueal (secuencia rápida)",
+"ord": [],
+"ins": [],
+"ex": [],
+"obs": [
+"Radiografía de tórax portátil."
+],
+"nota": "NOTA DE PROCEDIMIENTO: INTUBACIÓN OROTRAQUEAL (SECUENCIA RÁPIDA)\nHora: ___\nRealizado por: Dr(a). ___, Especialista en medicina de urgencias\n\nIndicación: ___\n\nSignos vitales previos: FC ___, TA ___ (TAM ___), SatO2 ___ %, FR ___\n\nPreparación: monitorización continua, acceso venoso, material de vía aérea y aspiración listos, preoxigenación durante ___ minutos con ___. Inducción con ___.\n\nTécnica: laringoscopia con hoja ___ n.º ___, Cormack-Lehane grado ___. Tubo n.º ___ al ___ intento, fijado a ___ cm de la comisura labial ___. Se confirma posición por auscultación de ambos campos pulmonares y epigastrio, expansión torácica y saturación.\n\nParámetros ventilatorios iniciales: Vt ___ cc, FR ___ rpm, FiO2 ___ %, PEEP ___ cmH2O.\n\nComplicaciones: ___\n\nPlan\n- Se solicita radiografía de tórax portátil"
+},
+{
+"id": "cvc",
+"n": "Catéter venoso central",
+"ord": [
+[
+"21604H",
+"Si es guiado por ecografía"
+]
+],
+"ins": [
+[
+"7",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"1",
+"R02AA05",
+"Clorhexidina 4 % frasco × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"N01BB022",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+"o N01BB021 (2 %)"
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"FMQ0038",
+"Kit catéter venoso central 3 vías 7 × 20 cm",
+"o FMQ3158 si es de 2 vías"
+],
+[
+"1",
+"2187",
+"Fijador de catéter sin sutura",
+"si no hay, FMQ0883 seda 2/0 aguja recta"
+],
+[
+"1",
+"B05XA031",
+"Solución salina bolsa × 100 mL",
+""
+],
+[
+"1",
+"FMQ2188",
+"Guía para ecógrafo con gel estéril",
+""
+],
+[
+"1",
+"FMQ0521",
+"Apósito transparente para CVC",
+""
+],
+[
+"3",
+"FMQ2186",
+"Conector neutro de presión positiva",
+""
+],
+[
+"1",
+"1535 o 1536",
+"Funda de ecógrafo",
+""
+],
+[
+"1",
+"FMQ1506",
+"Compresas estériles 45 × 45 cm, sobre × 5",
+""
+]
+],
+"ex": [],
+"obs": [
+"Se autoriza el inicio de medicamentos por vía central después de la radiografía."
+],
+"nota": "NOTA DE PROCEDIMIENTO - IMPLANTE DE CATÉTER VENOSO CENTRAL\nDr(a). ___, Especialista en medicina de urgencias\n\nDe acuerdo con situación clínica, previo consentimiento informado, asepsia y antisepsia, colocación de campos quirúrgicos y anestesia local con lidocaína al 2 % sin epinefrina, se selecciona sitio de punción: vena ___. Se realiza punción única ___ (por reparo anatómico / guiada por ecografía), con retorno de sangre de aspecto venoso; se avanza guía metálica, se retira aguja, se dilatan tejidos blandos y se introduce catéter de ___ vías. Se retira guía, se comprueban las vías y se fija con ___. Procedimiento sin complicaciones. Se deja paciente estable.\n\nPlan\n- Se solicita radiografía de tórax portátil"
+},
+{
+"id": "cathd",
+"n": "Catéter de hemodiálisis",
+"ord": [],
+"ins": [
+[
+"1",
+"FMQ3414",
+"Kit catéter de hemodiálisis 14 Fr × 17 cm curvo",
+""
+],
+[
+"1",
+"B01AB01",
+"Heparina sódica",
+""
+]
+],
+"ex": [],
+"obs": [
+"Radiografía de tórax portátil."
+]
+},
+{
+"id": "lineaa",
+"n": "Línea arterial",
+"ord": [],
+"ins": [
+[
+"1",
+"FMQ1506",
+"Compresas estériles 45 × 45 cm, sobre × 5",
+""
+]
+],
+"ex": [],
+"obs": [
+"Se fija con seda 2-0 a piel y se cubre con apósito."
+]
+},
+{
+"id": "para",
+"n": "Paracentesis",
+"ord": [
+[
+"542801",
+"Paracentesis diagnóstica"
+],
+[
+"542802",
+"Paracentesis terapéutica"
+],
+[
+"21610H",
+"Si es guiada por ecografía"
+]
+],
+"ins": [
+[
+"1",
+"FMQ0164",
+"Equipo macrogoteo venoclisis",
+""
+],
+[
+"3",
+"FMQ3817",
+"Frasco recolección de orina",
+""
+],
+[
+"1",
+"FMQ1624",
+"Catéter intravenoso 14 G",
+"o FMQ0111 (16 G)"
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"FMQ0159",
+"Bolsa recolectora de orina adulto",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"N01BB52",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+"o lidocaína 2 % sin epinefrina"
+],
+[
+"4",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"1",
+"R02AA051",
+"Clorhexidina 4 % × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0182",
+"Llave de 3 vías",
+""
+],
+[
+"1",
+"FMQ0181",
+"Jeringa 50 mL",
+""
+],
+[
+"1",
+"",
+"Funda de ecógrafo",
+"si es ecoguiada"
+]
+],
+"ex": [
+[
+"903849",
+"Citoquímico de líquido ascítico"
+],
+[
+"903803",
+"Albúmina"
+],
+[
+"903863",
+"Proteínas totales en suero y otros fluidos"
+],
+[
+"903841",
+"Glucosa en otro fluido"
+],
+[
+"903828",
+"Deshidrogenasa láctica (LDH)"
+],
+[
+"903805",
+"Amilasa"
+],
+[
+"903809",
+"Bilirrubina total"
+],
+[
+"903868",
+"Triglicéridos"
+],
+[
+"901217",
+"Cultivo y antibiograma"
+],
+[
+"901107",
+"Coloración de Gram"
+],
+[
+"901109",
+"Tinta china (Cryptococcus)"
+],
+[
+"901002",
+"Antibiograma (MIC) automático"
+],
+[
+"903401",
+"ADA, según el caso"
+],
+[
+"901305",
+"KOH, según el caso"
+],
+[
+"901213",
+"Cultivo para hongos, según el caso"
+],
+[
+"901230",
+"Cultivo para micobacterias, según el caso"
+]
+],
+"obs": [
+"De suero: albúmina (903803), para el gradiente.",
+"No se pide GeneXpert en líquido ascítico.",
+"Si se necesita, se presta el ecógrafo del tercer piso; la funda se pide en la central de esterilización del 6.º piso, al lado de quirófanos."
+]
+},
+{
+"id": "tora",
+"n": "Toracentesis",
+"ord": [
+[
+"345001",
+"Toracentesis diagnóstica"
+],
+[
+"345002",
+"Toracentesis evacuadora"
+],
+[
+"21611H",
+"Si es guiada por ecografía"
+]
+],
+"ins": [
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"3",
+"FMQ3817",
+"Frasco recolección de orina",
+""
+],
+[
+"1",
+"FMQ1624",
+"Catéter IV periférico 14 G",
+"o FMQ1683 (16 G)"
+],
+[
+"1",
+"FMQ0181",
+"Jeringa 50 mL",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"1",
+"N01BB52",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+"o lidocaína 2 % sin epinefrina"
+],
+[
+"10",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"1",
+"R02AA05",
+"Clorhexidina 4 % × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0164",
+"Equipo macrogoteo venoclisis",
+""
+],
+[
+"1",
+"FMQ0182",
+"Llave de 3 vías",
+""
+]
+],
+"ex": [
+[
+"903863",
+"Proteínas totales"
+],
+[
+"903828",
+"LDH"
+],
+[
+"901217",
+"Cultivo y antibiograma"
+],
+[
+"901002",
+"Antibiograma (MIC) automático"
+],
+[
+"901107",
+"Coloración de Gram"
+],
+[
+"903401H2",
+"Adenosín deaminasa (ADA)"
+],
+[
+"901109",
+"Tinta china"
+],
+[
+"901213",
+"Cultivo para hongos"
+],
+[
+"901230",
+"Cultivo para micobacterias"
+]
+],
+"obs": [
+"Especifica si es derecha o izquierda.",
+"En suero (en observaciones: «en suero»): proteínas totales 903863 y LDH 903828, para los criterios de Light.",
+"Se solicita GeneXpert en líquido pleural.",
+"Radiografía de tórax de control después del procedimiento."
+]
+},
+{
+"id": "pl",
+"n": "Punción lumbar",
+"ord": [
+[
+"033101",
+"Punción lumbar diagnóstica y terapéutica"
+]
+],
+"ins": [
+[
+"1",
+"FMQ3817",
+"Frasco recolección de orina",
+"solo si va muestra a patología"
+],
+[
+"5",
+"FMQ1496",
+"Gasa 7,5 × 7,5 cm no tejida",
+""
+],
+[
+"2",
+"FMQ0089",
+"Aguja espinal 20 × 3 ½",
+""
+],
+[
+"1",
+"R02AA051",
+"Clorhexidina 4 % × 120 mL",
+""
+],
+[
+"1",
+"D08AX081",
+"Alcohol antiséptico × 120 mL",
+""
+],
+[
+"1",
+"FMQ0163",
+"Equipo extensión de anestesia",
+""
+],
+[
+"1",
+"FMQ0178",
+"Jeringa 10 mL",
+""
+],
+[
+"3 pares",
+"FMQ0920",
+"Guantes estériles n.º 7 látex",
+"o FMQ0919 (n.º 7,5) o FMQ0918 (n.º 6,5)"
+],
+[
+"1",
+"N01BB022",
+"Lidocaína 1 % sin epinefrina amp × 10 mL",
+""
+],
+[
+"1",
+"FMQ1506",
+"Compresas estériles 45 × 45 cm, sobre × 5",
+""
+]
+],
+"ex": [
+[
+"901217",
+"Cultivo y antibiograma"
+],
+[
+"901109",
+"Tinta china (Cryptococcus)"
+],
+[
+"901305",
+"KOH"
+],
+[
+"901107",
+"Coloración de Gram"
+],
+[
+"906915",
+"VDRL"
+],
+[
+"901230",
+"Cultivo para micobacterias"
+],
+[
+"908873",
+"GeneXpert BK y cultivo"
+],
+[
+"908859H",
+"Panel de meningitis"
+]
+],
+"obs": [
+"Primero se hacen las órdenes de los exámenes y se avisa a la jefe de enfermería, para que dispensen los 3 tubos Falcon estériles de microbiología.",
+"El laboratorio pide que exista la orden de cultivo para microorganismos.",
+"Glucometría al momento de la punción."
+]
+},
+{
+"id": "cate",
+"n": "Orden de cateterismo (hemodinamia)",
+"ord": [
+[
+"876122",
+"Arteriografía coronaria con cateterismo izquierdo"
+],
+[
+"36060",
+"Inserción de prótesis intracoronaria (stent)"
+]
+],
+"ins": [],
+"ex": [],
+"obs": []
+},
+{
+"id": "doppler",
+"n": "Ecografías doppler",
+"ord": [
+[
+"882308",
+"Doppler arterial de miembros inferiores"
+],
+[
+"882317",
+"Doppler venoso de miembros inferiores"
+],
+[
+"882112",
+"Doppler de vasos del cuello"
+]
+],
+"ins": [],
+"ex": [],
+"obs": []
+},
+{
+"id": "tacev",
+"n": "TAC con contraste endovenoso",
+"ord": [
+[
+"879910",
+"TAC en reconstrucción tridimensional (angioTAC, urografía, cistoTAC, protocolo stroke y TEP)"
+],
+[
+"879161",
+"TAC de laringe o cuello"
+],
+[
+"879301",
+"TAC de tórax"
+],
+[
+"879420",
+"TAC de abdomen y pelvis"
+]
+],
+"ins": [
+[
+"1",
+"B05XA032",
+"Solución salina 0,9 % bolsa × 250 mL",
+""
+],
+[
+"1",
+"FMQ1921",
+"Equipo extensión en Y doble válvula para administración de contraste",
+""
+],
+[
+"1",
+"FMQ1352",
+"Sistema para administración de medios de contraste",
+""
+],
+[
+"1",
+"FMQ0163",
+"Equipo extensión de anestesia",
+""
+],
+[
+"1",
+"FMQ0179",
+"Jeringa desechable 20 mL",
+""
+],
+[
+"2",
+"V08AB11",
+"Iobitridol 300 mg/50 mL (Xenetix)",
+"pregunta en farmacia cuál contraste hay"
+]
+],
+"ex": [],
+"obs": [
+"Creatinina de no más de 2 días.",
+"Ayuno de 6 horas.",
+"Body TAC: insumos de TAC endovenoso y en solicitud de exámenes cuello, tórax y abdomen."
+]
+},
+{
+"id": "tacc",
+"n": "TAC de columna cervical",
+"ord": [
+[
+"879201",
+"× 2"
+],
+[
+"879205",
+"× 1"
+]
+],
+"ins": [],
+"ex": [],
+"obs": []
+},
+{
+"id": "reserva",
+"n": "Reserva de hemocomponentes",
+"ord": [
+[
+"911015H",
+"Especifica cuántas unidades"
+],
+[
+"911003H",
+"Especifica cuántas unidades"
+]
+],
+"ins": [],
+"ex": [],
+"obs": []
+}
+],
+"tpl": [
+{
+"id": "evo",
+"n": "Evolución (sala de reanimación)",
+"t": "EVOLUCIÓN MÉDICA URGENCIAS - SALA DE REANIMACIÓN\nDr(a). ___, Especialista en medicina de urgencias\n___, Médico interno\n\nPaciente ___ de ___ años con las siguientes impresiones diagnósticas:\n- \n\nSubjetivo\n\nObjetivo\nSignos vitales: TA ___ mmHg, FC ___ lpm, FR ___ rpm, T ___ °C, SatO2 ___ % con FiO2 ___\nGlucometrías:\n- Estado general:\n- Cabeza y cuello:\n- Tórax:\n- Abdomen:\n- Extremidades:\n- Genitourinario:\n- Piel:\n- Neurológico:\n\nParaclínicos:\nImágenes y procedimientos:\nValoraciones:\n\nAnálisis\n\nPlan\n- \nMedicamentos e infusiones\n- \nÓrdenes no farmacológicas\n- Escalas de riesgo de caídas y úlceras por presión por enfermería\n- Medidas anticaídas, antiescaras y antidelirium\n- Control de líquidos administrados y eliminados\n- Control de signos vitales cada 4 horas\n\nSe solicita\n\nPendiente"
+},
+{
+"id": "ic",
+"n": "Respuesta a interconsulta (urgencias)",
+"t": "RESPUESTA A INTERCONSULTA - MEDICINA DE URGENCIAS\nDr(a). ___, Especialista en medicina de urgencias\n___, Médico interno\n\nIdentificación:\n- Nombre:\n- Documento:\n- Edad:\n- Residencia:\n- Ocupación:\n- Escolaridad:\n- Estado civil:\n- Seguridad social:\n- Fecha de ingreso:\n- Fecha de valoración:\n\nMotivo de consulta:\n\nEnfermedad actual:\n\nAntecedentes:\n- Patológicos:\n- Quirúrgicos:\n- Traumáticos:\n- Alérgicos:\n- Farmacológicos:\n- Toxicológicos:\n- Transfusionales:\n- Familiares:\n\nRevisión por sistemas:\n\nExamen físico:\nSignos vitales: TA ___ mmHg, FC ___ lpm, FR ___ rpm, SatO2 ___ %, T ___ °C\n\nParaclínicos:\n\nAnálisis\n\nImpresiones diagnósticas:\n1. \n\nPlan\n- \nMedicamentos e infusiones:\n- \nSe solicita:\n- "
+},
+{
+"id": "nota",
+"n": "Nota aclaratoria",
+"t": "NOTA ACLARATORIA\n\nSe realiza nota aclaratoria al folio ___ del ___ (fecha y hora), en el que se registró por error ___. Lo correcto es: ___.\n\n___\n___"
+},
+{
+"id": "stroke",
+"n": "Activación de código ictus",
+"t": "ACTIVACIÓN CÓDIGO ICTUS\n\nFecha y hora de ingreso a urgencias:\nFecha y hora de inicio de síntomas (o última vez visto bien):\nBarthel previo:\nDéficit neurológico:\nGlasgow:\nGlucometría: ___ mg/dL\nTA: ___ mmHg\nNIHSS:\nTamizaje de disfagia (protocolo Yale):\n\nPlan\n- Hospitalización\n- Cabecera a 30°\n- Catéter heparinizado\n- Control de signos vitales y avisar cambios\n\nSolicitudes:\n- Resonancia magnética cerebral simple\n- Ecocardiograma transtorácico\n- Holter de 24 horas\n- Perfil lipídico, HbA1c\n\nInterconsultas:\n- Fisiatría, terapia ocupacional, terapia de lenguaje, fonoaudiología (test de disfagia)"
+},
+{
+"id": "fast",
+"n": "Protocolo FAST",
+"t": "Se realiza protocolo ecográfico FAST mediante evaluación de las ventanas pericárdica, hepatorrenal (espacio de Morison), esplenorrenal y pélvica. Hallazgos:\n- Pericárdica: ___\n- Hepatorrenal: ___\n- Esplenorrenal: ___\n- Pélvica: ___\nConclusión: FAST ___ (positivo / negativo)."
+},
+{
+"id": "defun",
+"n": "Nota de defunción",
+"t": "NOTA DE DEFUNCIÓN\n\nSe valora paciente: PA 0/0 mmHg, FC 0 lpm, FR 0 rpm, SatO2 no detectable.\nPupilas dilatadas no reactivas. No se palpan pulsos centrales ni periféricos. Sin respiración espontánea ni ruidos cardíacos a la auscultación.\nSe declara fallecido a las ___ del ___.\n\nResumen: ___\n\nPlan\n- Traslado a morgue\n- Se informa a familiares con protocolo de malas noticias\n- Se acompaña en duelo\n- Se diligencia certificado de defunción"
+}
+]
+}
+}
+}

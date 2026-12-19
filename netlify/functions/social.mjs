@@ -241,6 +241,84 @@ export default async (req) => {
 
   /* ---- pacientes compartidos: cada elemento (paciente, nota, pendiente) se fusiona por fecha de modificación ---- */
   const MAXSP = 4.5 * 1024 * 1024;
+  /* ---- v71 La Ronda: censos compartidos por equipo ----
+     Un área (censo) pertenece a un equipo: todos sus miembros la ven y la editan.
+     ar_<id> guarda el nombre, la especialidad y los grupos de camas; cada paciente del área es un paciente
+     compartido (sp_<id>) con team = código del equipo, y su presencia en el área es un blob vacío
+     ap_<área>_<paciente> (uno por paciente, así dos personas que agregan a la vez no se pisan). */
+  const teamOf = async (code) => { const tt = code && (await getJ('t_' + clean(code).toUpperCase())); return tt && !tt.dm && tt.members.includes(uid) ? tt : null; };
+  const canSp = async (d) => !!d && (d.access.includes(uid) || (!!d.team && !!(await teamOf(d.team))));
+  const grp = (g) => (Array.isArray(g) ? g.slice(0, 30).map((x) => ({ n: cl(x && x.n, 30), a: cl(x && x.a, 8), b: cl(x && x.b, 8), doc: cl(x && x.doc, 80) })).filter((x) => x.n) : []);
+  const arPts = async (aid) => (await store.list({ prefix: 'ap_' + aid + '_' })).blobs.map((x) => x.key.slice(('ap_' + aid + '_').length));
+  const arGet = async (aid) => { const ar = aid && (await getJ('ar_' + clean(aid))); if (!ar) return null; const tt = await teamOf(ar.team); return tt ? { ar, tt } : null; };
+  if (act === 'arList') {
+    const areas = [];
+    for (const c of me.teams) {
+      if (c.startsWith('D')) continue;
+      const tt = await getJ('t_' + c); if (!tt || tt.dm || !tt.members.includes(uid)) continue;
+      for (const aid of (tt.areas || [])) {
+        const ar = await getJ('ar_' + aid); if (!ar) continue;
+        areas.push({ id: ar.id, team: tt.code, teamName: tt.name, name: ar.name, k: ar.k, groups: ar.groups || [], mod: ar.mod || 0, pts: await arPts(ar.id) });
+      }
+    }
+    return J({ areas });
+  }
+  if (act === 'arCreate') {
+    const tt = await teamOf(b.team);
+    if (!tt) return E('No estás en ese equipo', 403);
+    tt.areas = Array.isArray(tt.areas) ? tt.areas : [];
+    if (tt.areas.length >= 40) return E('Este equipo ya tiene 40 censos');
+    const id = 'a' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+    const ar = { id, team: tt.code, name: cl(b.name, 60) || 'Censo', k: cl(b.k, 20), groups: grp(b.groups), by: uid, at: Date.now(), mod: Date.now() };
+    await putJ('ar_' + id, ar); tt.areas.push(id); await putJ('t_' + tt.code, tt);
+    return J({ area: { id, team: tt.code, teamName: tt.name, name: ar.name, k: ar.k, groups: ar.groups, mod: ar.mod, pts: [] } });
+  }
+  if (act === 'arEdit') {
+    const g = await arGet(b.area); if (!g) return E('Ese censo ya no existe o no estás en su equipo', 404);
+    if (b.name !== undefined) g.ar.name = cl(b.name, 60) || g.ar.name;
+    if (b.groups !== undefined) g.ar.groups = grp(b.groups);
+    if (b.k !== undefined) g.ar.k = cl(b.k, 20);
+    g.ar.mod = Date.now(); await putJ('ar_' + g.ar.id, g.ar);
+    return J({ ok: true, mod: g.ar.mod });
+  }
+  if (act === 'arDel') {
+    const g = await arGet(b.area); if (!g) return E('Ese censo ya no existe o no estás en su equipo', 404);
+    const adm = g.tt.owner === uid || (g.tt.admins || []).includes(uid) || g.ar.by === uid;
+    if (!adm) return E('Solo quien creó el censo o un administrador del equipo puede borrarlo', 403);
+    g.tt.areas = (g.tt.areas || []).filter((x) => x !== g.ar.id); await putJ('t_' + g.tt.code, g.tt);
+    for (const pid of await arPts(g.ar.id)) await store.delete('ap_' + g.ar.id + '_' + pid);
+    await store.delete('ar_' + g.ar.id);
+    return J({ ok: true });
+  }
+  if (act === 'arAddPt') {
+    const g = await arGet(b.area); if (!g) return E('Ese censo ya no existe o no estás en su equipo', 404);
+    const items = b.items && typeof b.items === 'object' ? b.items : null;
+    if (!items || JSON.stringify(items).length > MAXSP) return E('Paciente demasiado grande');
+    const id = Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+    const bn = cl(me.username || me.name, 60), now = Date.now(), out = {};
+    for (const k of Object.keys(items)) if (/^(p|e:[\w-]+|t:[\w-]+)$/.test(k)) out[k] = { v: items[k], m: now, r: 1, bn };
+    await putJ('sp_' + id, { id, owner: uid, access: [uid], team: g.tt.code, area: g.ar.id, rev: 1, mod: now, items: out, logn: 1, log: [{ id: 'init', n: 1, at: now, by: uid, who: who(), cargo: cargoOf(), op: 'share', label: 'Agregó el paciente al censo' }] });
+    await store.set('ap_' + g.ar.id + '_' + id, '1');
+    return J({ id, rev: 1 });
+  }
+  if (act === 'arMove') {
+    const id = clean(b.share), d = id && (await getJ('sp_' + id));
+    if (!d || !(await canSp(d))) return E('No tienes acceso a ese paciente', 403);
+    const g = await arGet(b.to); if (!g) return E('Ese censo ya no existe o no estás en su equipo', 404);
+    if (d.team && d.team !== g.tt.code) return E('Solo se puede pasar a otro censo del mismo equipo');
+    if (d.area) await store.delete('ap_' + d.area + '_' + id);
+    d.area = g.ar.id; d.team = g.tt.code; await putJ('sp_' + id, d);
+    await store.set('ap_' + g.ar.id + '_' + id, '1');
+    return J({ ok: true });
+  }
+  if (act === 'arRmPt') {
+    const id = clean(b.share), d = id && (await getJ('sp_' + id));
+    if (!d || !(await canSp(d))) return J({ ok: true });
+    if (d.area) await store.delete('ap_' + d.area + '_' + id);
+    await store.delete('sp_' + id);
+    return J({ ok: true });
+  }
+
   if (act === 'spCreate') {
     const items = b.items && typeof b.items === 'object' ? b.items : null;
     if (!items || JSON.stringify(items).length > MAXSP) return E('Paciente demasiado grande');
@@ -254,7 +332,7 @@ export default async (req) => {
     const res = [];
     for (const sh of (Array.isArray(b.shares) ? b.shares.slice(0, 40) : [])) {
       const id = clean(sh.id), d = id && (await getJ('sp_' + id));
-      if (!d || !d.access.includes(uid)) { res.push({ id, gone: true }); continue; }
+      if (!d || !(await canSp(d))) { res.push({ id, gone: true }); continue; }
       const ch = sh.changes && typeof sh.changes === 'object' ? sh.changes : {};
       let changed = false; const bn = cl(me.username || me.name, 60);
       const nrev = d.rev + 1;
@@ -277,7 +355,7 @@ export default async (req) => {
       }
       if (changed) {
         if (JSON.stringify(d.items).length > MAXSP) return E('Paciente demasiado grande');
-        d.rev = nrev; await putJ('sp_' + id, d);
+        d.rev = nrev; d.mod = Date.now(); await putJ('sp_' + id, d);
       }
       const since = Number(sh.since) || 0, out = {};
       for (const k of Object.keys(d.items)) if (d.items[k].r > since) out[k] = d.items[k];
