@@ -680,6 +680,16 @@ body.gated .tabs,body.gated .tools{display:none}
 .prrow{display:flex;flex-direction:row;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
 .prrow input{width:20px;height:20px;flex:none}
 #rxl{display:flex;flex-direction:column;gap:10px}
+.fmtl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:8px 0}
+.fmti{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.fmti.on{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
+.fmti.add{border-style:dashed}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.fcol{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fpre{max-height:60vh;overflow:auto;white-space:pre-wrap;font-size:13px;margin:0}
+textarea.fpre{min-height:340px;font:13.5px/1.5 ui-monospace,Menlo,monospace}
+
 .prech{flex-wrap:wrap;gap:6px;margin-top:4px}
 .chips2.tk button[aria-current=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tl3{margin:10px 0}
@@ -7124,10 +7134,9 @@ function viewTools(){
     (k==='urgencias'||k==='uci'||k==='medint'||k==='pediatria'?'<button class="pcard" data-a="cbOpen"><h3>Código azul</h3><div class="small muted">Cronómetro de reanimación y dosis.</div></button>':'')+'</div>';
   if(!LR.tools)return h+cards+'<div class="note">'+(LR.toolsErr?'No pude cargar las plantillas. Revisa la conexión y vuelve a abrir Plantillas.':'Cargando plantillas e insumos…')+'</div>';
   var D=LR.tools.esp&&LR.tools.esp[k];
-  if(!D)return h+cards+'<div class="card"><h3>Plantillas e insumos de '+esc(e?e.n:k)+'</h3><div class="small muted">Todavía no hay plantillas ni insumos de esta especialidad. Cuando consigas su documento de plantillas, pásalo y se agregan.</div></div>';
+  h+=lrFmtSec(k,D);
+  if(!D)return h+cards+'<div class="card"><h3>Insumos de '+esc(e?e.n:k)+'</h3><div class="small muted">Todavía no hay plantillas ni insumos de esta especialidad. Cuando consigas su documento de plantillas, pásalo y se agregan.</div></div>';
   h+='<div class="small muted">Fuente: '+esc(D.src)+'. Los códigos son los del software del hospital; si alguno cambió, avisa para corregirlo.</div>';
-  h+='<h3 class="sech">Plantillas de notas</h3>';
-  h+=D.tpl.map(function(t,i){var id='tp_'+k+'_'+i;return '<details class="card proc"><summary><b>'+esc(t.n)+'</b></summary><pre class="out" id="'+id+'">'+esc(t.t)+'</pre><div class="row"><button class="btn sm primary" data-a="lrCopy" data-id="'+id+'">Copiar plantilla</button></div></details>';}).join('');
   h+='<h3 class="sech">Procedimientos: órdenes, insumos y exámenes</h3>';
   h+=D.proc.map(function(pr,i){
     var id='pr_'+k+'_'+i;
@@ -7349,6 +7358,66 @@ var AR={
    delPatientData(S.patientId);save();go('service',{serviceId:sid});toast('Paciente borrado.');
  }
 };
+
+/* ---------- formatos por doctor: plantilla, ejemplo y bloc ---------- */
+var FMT_TIPOS=['Evolución','Respuesta a interconsulta','Nota de procedimiento','Nota aclaratoria','Historia de ingreso','Epicrisis o egreso','Otro'];
+function lrFmts(k,D){
+  var l=[];
+  ((LR.tools&&LR.tools.formatos)||[]).forEach(function(f){if(f.esp===k||f.esp==='*')l.push(f);});
+  (db.fmt||[]).forEach(function(f){if(f.esp===k||f.esp==='*')l.push(f);});
+  if(D&&D.tpl)D.tpl.forEach(function(t,i){l.push({id:'tp_'+k+'_'+i,esp:k,doctor:'Plantillas del servicio',tipo:t.n,plantilla:t.t,ejemplo:''});});
+  return l;
+}
+function lrPad(id){try{return localStorage.getItem('lr_pad_'+id)||'';}catch(e){return '';}}
+function lrFmtSec(k,D){
+  var l=lrFmts(k,D),docs=[];l.forEach(function(f){if(docs.indexOf(f.doctor)<0)docs.push(f.doctor);});
+  var dsel=S.fmtDoc&&docs.indexOf(S.fmtDoc)>=0?S.fmtDoc:'';
+  var vis=l.filter(function(f){return !dsel||f.doctor===dsel;});
+  var cur=vis.filter(function(f){return f.id===S.fmtId;})[0];
+  var h='<h3 class="sech">Plantillas de notas</h3>';
+  h+='<div class="small muted">Escoge el doctor y el tipo de nota: ves su plantilla, su ejemplo y tu bloc al lado. Tu bloc se guarda solo en este dispositivo mientras escribes.</div>';
+  h+='<div class="chips2 tk">'+['']. concat(docs).map(function(x){return '<button data-a="lrFmtDoc" data-v="'+esc(x)+'"'+(x===dsel?' aria-current="true"':'')+'>'+esc(x||'Todos')+'</button>';}).join('')+'</div>';
+  h+='<div class="fmtl">'+vis.map(function(f){return '<button class="fmti'+(cur===f?' on':'')+'" data-a="lrFmtOpen" data-id="'+esc(f.id)+'"><b>'+esc(f.tipo)+'</b><span class="small muted">'+esc(f.doctor)+(f.area?' · '+esc(f.area):'')+(f.mine?' · tuyo':'')+(lrPad(f.id)?' · <span class="mine">bloc con texto</span>':'')+'</span></button>';}).join('')+'<button class="fmti add" data-a="lrFmtNew"><b>+ Agregar formato</b><span class="small muted">De un doctor que te corrija</span></button></div>';
+  if(S.fmtNew)h+=lrFmtForm(k);
+  if(cur){
+    var pad=lrPad(cur.id);
+    h+='<div class="card fmtc"><div class="row spread"><div><h3 style="margin:0">'+esc(cur.tipo)+'</h3><div class="small muted">'+esc(cur.doctor)+(cur.cargo?' · '+esc(cur.cargo):'')+(cur.area?' · '+esc(cur.area):'')+'</div></div><button class="btn sm ghost" data-a="lrFmtClose">Cerrar</button></div>'+
+      (cur.resumen?'<div class="small">'+esc(cur.resumen)+'</div>':'')+
+      '<div class="fgrid">'+
+       '<div class="fcol"><div class="ttl2">Plantilla</div><pre class="out fpre" id="fmtP">'+esc(cur.plantilla||'')+'</pre><div class="row"><button class="btn sm" data-a="lrFmtUse">Pasar a mi bloc</button><button class="btn sm ghost" data-a="lrCopy" data-id="fmtP">Copiar</button></div></div>'+
+       '<div class="fcol"><div class="ttl2">Ejemplo</div>'+(cur.ejemplo?'<pre class="out fpre">'+esc(cur.ejemplo)+'</pre>':'<div class="small muted fpre">Todavía no hay ejemplo de este formato. Cuando un doctor te corrija una nota de este tipo, agrégala como formato con su ejemplo.</div>')+'</div>'+
+       '<div class="fcol"><div class="ttl2">Mi nota</div><textarea id="fmtPad" class="fpre" data-id="'+esc(cur.id)+'" placeholder="Escribe aquí mientras revisas la plantilla y el ejemplo">'+esc(pad)+'</textarea><pre class="out" id="fmtPadOut" hidden>'+esc(pad)+'</pre><div class="row"><button class="btn sm primary" data-a="lrFmtCopyPad">Copiar mi nota</button>'+(S.padClr?'<button class="btn sm danger" data-a="lrFmtClr">Sí, borrar el bloc</button>':'<button class="btn sm ghost" data-a="lrFmtClrAsk">Borrar bloc</button>')+'</div></div>'+
+      '</div>'+
+      (cur.checklist&&cur.checklist.length?'<details class="card proc"><summary><b>Revisa antes de firmar</b><span class="small muted"> · '+cur.checklist.length+' puntos</span></summary><ul class="small">'+cur.checklist.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></details>':'')+
+      (cur.mine?'<div class="row"><button class="btn sm ghost" data-a="lrFmtDel" data-id="'+esc(cur.id)+'">Borrar este formato</button></div>':'')+
+    '</div>';
+  }
+  return h;
+}
+function lrFmtForm(k){
+  return '<div class="card"><h3>Nuevo formato</h3>'+
+   '<div class="grid"><label>Doctor<input id="fnDoc" maxlength="60" placeholder="Ej. Dr. Santiago Guio"></label><label>Cargo<input id="fnCargo" maxlength="60" placeholder="Ej. Residente de medicina interna"></label></div>'+
+   '<div class="grid"><label>Tipo de nota<select id="fnTipo">'+FMT_TIPOS.map(function(t){return '<option>'+esc(t)+'</option>';}).join('')+'</select></label><label>Área (opcional)<input id="fnArea" maxlength="60" placeholder="Ej. Reanimación"></label></div>'+
+   '<label>Plantilla<textarea id="fnPl" rows="8" placeholder="Pega aquí la estructura que pide el doctor"></textarea></label>'+
+   '<label>Ejemplo (opcional)<textarea id="fnEj" rows="8" placeholder="Pega una nota corregida por él. Quita el nombre y el documento del paciente."></textarea></label>'+
+   '<div class="row"><button class="btn primary" data-a="lrFmtSave" data-k="'+esc(k)+'">Guardar formato</button><button class="btn ghost" data-a="lrFmtCancel">Cancelar</button></div></div>';
+}
+document.addEventListener('input',function(e){var el=e.target;if(!el||el.id!=='fmtPad')return;try{localStorage.setItem('lr_pad_'+el.dataset.id,el.value);}catch(x){}var o=document.getElementById('fmtPadOut');if(o)o.textContent=el.value;});
+AR.lrFmtDoc=function(el){S.fmtDoc=el.dataset.v||'';S.fmtId=null;render();};
+AR.lrFmtOpen=function(el){S.fmtId=el.dataset.id;S.padClr=false;render();var c=document.querySelector('.fmtc');if(c&&c.scrollIntoView)try{c.scrollIntoView({block:'start'});}catch(x){}};
+AR.lrFmtClose=function(){S.fmtId=null;render();};
+AR.lrFmtUse=function(){var t=document.getElementById('fmtPad'),p=document.getElementById('fmtP');if(!t||!p)return;if(t.value.trim()){toast('Tu bloc ya tiene texto. Bórralo primero si quieres empezar desde la plantilla.');return;}t.value=p.textContent;t.dispatchEvent(new Event('input',{bubbles:true}));t.focus();};
+AR.lrFmtCopyPad=function(){var t=document.getElementById('fmtPad');if(!t||!t.value.trim()){toast('Tu bloc está vacío.');return;}copyText(t.value,'fmtPadOut');};
+AR.lrFmtClrAsk=function(){S.padClr=true;render();};
+AR.lrFmtClr=function(){var id=S.fmtId;try{localStorage.removeItem('lr_pad_'+id);}catch(x){}S.padClr=false;render();toast('Bloc borrado.');};
+AR.lrFmtNew=function(){S.fmtNew=!S.fmtNew;render();};
+AR.lrFmtCancel=function(){S.fmtNew=false;render();};
+AR.lrFmtSave=function(el){
+  var d=val('fnDoc').trim(),pl=val('fnPl').trim();if(!d){toast('Escribe el nombre del doctor.');return;}if(!pl){toast('Pega la plantilla.');return;}
+  db.fmt=db.fmt||[];var f={id:'f_'+uid(),esp:el.dataset.k,doctor:d.slice(0,60),cargo:val('fnCargo').trim().slice(0,60),tipo:val('fnTipo')||'Otro',area:val('fnArea').trim().slice(0,60),plantilla:pl.slice(0,20000),ejemplo:val('fnEj').trim().slice(0,20000),mine:1};
+  db.fmt.push(f);S.fmtNew=false;S.fmtId=f.id;S.fmtDoc='';save();render();toast('Formato guardado en tu cuenta.');
+};
+AR.lrFmtDel=function(el){db.fmt=(db.fmt||[]).filter(function(f){return f.id!==el.dataset.id;});S.fmtId=null;save();render();toast('Formato borrado.');};
 for(var k71 in AR)A[k71]=AR[k71];
 
 /* ---------- tutorial de La Ronda ---------- */
@@ -7360,7 +7429,7 @@ TOUR=[
  {s:'[data-a=newPatient]',pre:'service',ic:'plus',k:'Pacientes',t:'Agrega un *paciente*',x:'Con nombre completo, documento (la cédula, que es el número de historia), edad, cama y diagnóstico. También puedes soltar el PDF de la historia clínica para que la app lo lea.'},
  {s:'.daybar',pre:'patient',sec:'res',ic:'check',k:'La ficha',t:'Lo del *día* en un toque',x:'En la ficha tienes la barra del día: copiar la evolución de ayer, escribir una nueva, marcarlo como tuyo con «Es mío», darle prealta o salida, pasarlo a otra área y abrir sus plantillas e insumos.'},
  {s:'#tabs [data-v=presenta]',pre:'services',ic:'users',k:'Ronda',t:'*Presentar* tus pacientes',x:'Escoge el área y marca los pacientes que vas a presentar, o toca «Los míos». La app te los muestra uno tras otro, con lo necesario para leerlos en la ronda.'},
- {s:'#tabs [data-v=tools]',pre:'services',ic:'file',k:'Plantillas',t:'Plantillas, *insumos* y escalas',x:'En la pestaña Plantillas, o con el botón «Plantillas e insumos» de cada área. Por especialidad: procedimientos con sus órdenes, insumos y códigos del software del hospital, plantillas de notas para copiar, escalas y calculadoras, recetario y, en pediatría, el AIEPI.'},
+ {s:'#tabs [data-v=tools]',pre:'services',ic:'file',k:'Plantillas',t:'Plantillas, *insumos* y escalas',x:'En la pestaña Plantillas, o con el botón «Plantillas e insumos» de cada área. Escoges el doctor y el tipo de nota y ves su plantilla, su ejemplo y tu bloc para escribir al lado. Además, por especialidad: procedimientos con sus órdenes, insumos y códigos del software del hospital, plantillas de notas para copiar, escalas y calculadoras, recetario y, en pediatría, el AIEPI.'},
  {s:'.pgem',pre:'services',ic:'spark',k:'Potenciado con Gemini',t:'*Gemini* lee la historia contigo',x:'Al importar un PDF, Gemini identifica el diagnóstico, el contexto y el motivo. Nunca le enviamos el nombre ni el documento del paciente, y cada dato que propone trae su cita del PDF.',tip:'Revisa siempre antes de guardar.'},
  {s:'#cbFab',pre:'services',ic:'help',k:'Emergencias',t:'El *código azul* siempre a un toque',x:'El botón azul flotante está en toda la app, con pestañas para adulto, pediátrico, embarazada y recién nacido, reloj de ciclos y dosis por peso. Es un apoyo basado en las guías AHA/AAP: no reemplaza el protocolo de tu institución.'},
  {s:'#tabs [data-v=team]',pre:'services',ic:'users',k:'Equipo',t:'Un censo *compartido*',x:'Crea tu equipo o únete con un código. Un área compartida la ven y editan todos los del equipo, y cada cambio queda con el nombre de quien lo hizo y la hora.'},

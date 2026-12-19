@@ -11,7 +11,8 @@ QUE CAMBIA EN LA v71 (sobre la v70, que queda incluida)
     claves ar_, ap_ y sp_ en Netlify Blobs).
   - Presentar (antes modo ronda): escoges los pacientes que vas a presentar o marcas los
     tuyos con "Es mio", y se leen uno tras otro.
-  - Herramientas: plantillas e insumos con codigo del software del hospital por
+  - Plantillas: formatos por doctor (plantilla, ejemplo y bloc al lado; formatos
+    propios en db.fmt, bloc en localStorage lr_pad_*), y por especialidad insumos con codigo del software del hospital por
     especialidad (vendor/censo/herramientas.json: medicina interna y urgencias), mas
     calculadoras, recetario, AIEPI y codigo azul.
   - Sesion obligatoria con Google. Al cerrar sesion se borran los datos de ese
