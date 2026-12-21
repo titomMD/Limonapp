@@ -1,3 +1,25 @@
+LA RONDA v71 (antes Limonapp) - central de censos
+
+QUE CAMBIA EN LA v71 (sobre la v70, que queda incluida)
+  - La app se llama La Ronda y se organiza como censo: Censos > especialidad > area
+    (p. ej. Medicina interna > Piso hombres) > dia > paciente.
+  - Cada dia muestra los pacientes que estaban ese dia: los que salen quedan guardados en
+    sus fechas y desaparecen de los dias siguientes (pestana Egresados).
+  - Nombre completo y documento (cedula = numero de historia) del paciente.
+  - Areas compartidas con un equipo: todos ven y editan el mismo censo, con registro de
+    quien cambio que y a que hora (servidor: acciones ar* en netlify/functions/social.mjs,
+    claves ar_, ap_ y sp_ en Netlify Blobs).
+  - Presentar (antes modo ronda): escoges los pacientes que vas a presentar o marcas los
+    tuyos con "Es mio", y se leen uno tras otro.
+  - Plantillas: formatos por doctor (plantilla, ejemplo y bloc al lado; formatos
+    propios en db.fmt, bloc en localStorage lr_pad_*), y por especialidad insumos con codigo del software del hospital por
+    especialidad (vendor/censo/herramientas.json: medicina interna y urgencias), mas
+    calculadoras, recetario, AIEPI y codigo azul.
+  - Sesion obligatoria con Google. Al cerrar sesion se borran los datos de ese
+    dispositivo (siguen en la cuenta).
+  - Los datos anteriores se conservan: los servicios viejos aparecen como areas.
+  - Privacidad y terminos actualizados (Ley 1581 de 2012, datos sensibles).
+
 LIMONAPP v70 - escala NIH completa y escalas de ictus
 
 QUE CAMBIA EN LA v70 (sobre la v69, que queda incluida)

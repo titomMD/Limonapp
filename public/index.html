@@ -1,4 +1,4 @@
-<!doctype html><html><head><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f7f5f0"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Limonapp"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" type="image/png" href="icon-192.png"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}/* v62 */
+<!doctype html><html><head><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f7f5f0"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="La Ronda"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" type="image/png" href="icon-192.png"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}/* v62 */
 .espc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}.espc span{font-size:12px;font-weight:550;color:var(--ink);background:var(--accent-soft);border-radius:99px;padding:3px 10px}
 .espbox{border:1px dashed var(--line,rgba(127,127,127,.35));border-radius:14px;padding:10px 12px;margin:10px 0}
 .cgrid{display:grid;gap:10px;margin:12px 0}
@@ -46,7 +46,7 @@ details.card.rxg,details.card.rxs{padding:0!important}.rxg>summary,.rxs>summary{
 </style></head><body>
 <!--
 NOTAS PARA RETOMAR ESTA APP EN UN CHAT NUEVO (v12, 21-oct-2026)
-App: "Limonapp" (antes Mis rotaciones) - notas por paciente/servicio, pendientes, entrega de turno, respaldo, historia clinica, UI español + aleman simultaneo (boton DE).
+App: "La Ronda" (antes Mis rotaciones) - notas por paciente/servicio, pendientes, entrega de turno, respaldo, historia clinica, UI español + aleman simultaneo (boton DE).
 Archivo unico: HTML + CSS + JS vanilla, sin dependencias. Datos en localStorage, clave 'rotaciones_v1' (por navegador/origen; el respaldo exporta/importa JSON).
 Estructura JS: render() -> viewServices / viewService / viewPatient / viewTasks / viewHandoff / viewBackup; acciones en el objeto con data-a="..." (nav, openService, openPatient, saveEntry, ...).
 Aleman: diccionario DE{} + applyDE() recorre los nodos de texto bajo .wrap (no toca dd, pre, textarea, .dx, .t). Textos nuevos en español -> añadir su par en DE{}.
@@ -61,7 +61,7 @@ Secciones del paciente (v10): SECS/secHtml/foldWrap/subTabs en viewPatient; chip
 Importacion limpia (v11): dropNoise() quita consentimientos informados (CONSH/CONS) y lineas administrativas (ADMIN) antes de separar el PDF; casilla input.noiseOn en dropZone; boton 'Limpiar' (A.cleanNoise) en Paraclinicos/Imagenes para entradas ya guardadas; tidyHx tambien lo aplica. rich() da estructura visual: encabezados .sh, etiquetas en negrita (lbl), fechas (.dt), valores clinicos (.val), parrafos largos partidos por oraciones (.pg).
 Lectura HUS (v12): pdfPages()->isHus()/husPage() lee cada pagina por su cabecera ('Pagina n/N', 'TITULO nFOLIO:', fecha de registro, paciente) y agrupa paginas del mismo folio; husKind() clasifica (ev/ic/in/ep/nt) y omite enfermeria, escalas, consentimientos, solicitudes; parseEvHUS (S/O/A/P por encabezados), parseIcHUS (servicio desde 'RESPUESTA A INTERCONSULTA POR X'), analyzeHus(). Formatos de otros hospitales siguen por analyzeAll. Tope EVMAX evoluciones al crear paciente.
 Privacidad: la app pide solo iniciales, edad, cama y 3 ultimos digitos de HC; avisa si detecta numeros largos.
-v31 (25-oct-2026) LOGIN CON SUPABASE: ya no se usa Netlify Identity. Proyecto Supabase 'Limonapp' (URL y clave publishable en SB_URL/SB_KEY, publicas por diseño; NUNCA guardar secret/service_role). Solo Google; correo y anonimo desactivados en Supabase. Cliente: SOLO @supabase/auth-js 2.117.2 empaquetado con esbuild en public/vendor/auth-js.supabase.js (expone window.LimonAuth.GoTrueClient; entrada: import {GoTrueClient} from '@supabase/auth-js'; window.LimonAuth={GoTrueClient}; npx esbuild --bundle --minify --format=iife). En el artifact (claude.ai) gAvail() es falso: no hay login ni carga la libreria. Flujo PKCE con redireccion completa; gOnSess() maneja INITIAL_SESSION/SIGNED_IN/SIGNED_OUT; sbUser() da u.id/u.email/u.jwt(forzar) como antes; gWho() pide /api/sync?whoami=1 para saber con que ID guarda el servidor los datos de la persona (G.uid) y asi gSt().uid de las cuentas anteriores no se reinicia. Servidor: netlify/functions/sync.mjs y social.mjs llevan el MISMO bloque AUTH (entre AUTH-BEGIN y AUTH-END): verifica el token ES256 con el JWKS del proyecto (WebCrypto, sin librerias), emisor, audiencia, vencimiento. Tabla LEGACY en ese bloque: huella SHA-256 del correo de Google verificado -> ID viejo de Netlify Identity (3 cuentas; el repositorio es publico, por eso no van los correos); quien no esta en la tabla usa su ID de Supabase (registro abierto). Para dar a alguien un ID existente hay que editar LEGACY en los dos archivos y desplegar. Llaves de datos no cambian: u_<id> (almacen limonapp), p_/t_/m_/e_/f_/sp_ (limonapp-social). Netlify Identity puede apagarse cuando todo funcione.
+v31 (25-oct-2026) LOGIN CON SUPABASE: ya no se usa Netlify Identity. Proyecto Supabase 'La Ronda' (URL y clave publishable en SB_URL/SB_KEY, publicas por diseño; NUNCA guardar secret/service_role). Solo Google; correo y anonimo desactivados en Supabase. Cliente: SOLO @supabase/auth-js 2.117.2 empaquetado con esbuild en public/vendor/auth-js.supabase.js (expone window.LimonAuth.GoTrueClient; entrada: import {GoTrueClient} from '@supabase/auth-js'; window.LimonAuth={GoTrueClient}; npx esbuild --bundle --minify --format=iife). En el artifact (claude.ai) gAvail() es falso: no hay login ni carga la libreria. Flujo PKCE con redireccion completa; gOnSess() maneja INITIAL_SESSION/SIGNED_IN/SIGNED_OUT; sbUser() da u.id/u.email/u.jwt(forzar) como antes; gWho() pide /api/sync?whoami=1 para saber con que ID guarda el servidor los datos de la persona (G.uid) y asi gSt().uid de las cuentas anteriores no se reinicia. Servidor: netlify/functions/sync.mjs y social.mjs llevan el MISMO bloque AUTH (entre AUTH-BEGIN y AUTH-END): verifica el token ES256 con el JWKS del proyecto (WebCrypto, sin librerias), emisor, audiencia, vencimiento. Tabla LEGACY en ese bloque: huella SHA-256 del correo de Google verificado -> ID viejo de Netlify Identity (3 cuentas; el repositorio es publico, por eso no van los correos); quien no esta en la tabla usa su ID de Supabase (registro abierto). Para dar a alguien un ID existente hay que editar LEGACY en los dos archivos y desplegar. Llaves de datos no cambian: u_<id> (almacen limonapp), p_/t_/m_/e_/f_/sp_ (limonapp-social). Netlify Identity puede apagarse cuando todo funcione.
 v48 (27-oct-2026) SS = 'se solicita': ssItems/ssMerge leen en texto libre (motivo, EA, plan, analisis) 'SS tac de torax, uroanalisis, psa. Junta de urologia con resultados' y crean paraclinicos (ordl), imagenes (ordi) y procedimientos/junta (proc); tambien 'se solicita', 'solicito' y 'se cita a junta de X'. Se funden con los pedidos de la tabla CUPS sin duplicar (ordHas con alias TAC/PSA/RMN...).
 v47 (27-oct-2026) ESTRUCTURA Y PENDIENTES: Servicios se divide en Hospitalizacion (servicios dentro, sin pacientes ctx 'amb') y Consulta externa (S.area; ambArea/ambCard, '+ Paciente de consulta' = newAmb); activeOf excluye 'amb'. Pestana 'Entrega' -> 'Entrega de turno'. Pendientes: filtros por servicio/Consulta externa (S.pf) y tipo (S.pt), filas compactas (.prow, ordRowC). CENSO: censoOpen/censoPanel eligen pacientes; lastHosp() deja solo la ultima hospitalizacion (entre salidas, sin consultas). RESPALDO: se quita el boton '!' de Cuenta y el aviso; copias automaticas en IndexedDB 'limonapp_snap' (snapSchedule/snapTake, max 12, 6 s tras cambios, solo si no esta sincronizado; snapClear al sincronizar); exportar/importar manual y restaurar copias en 'Avanzado'.
 v46 (27-oct-2026) IMPORTADOR HUS: folio 'SOLICITUD INTERCONSULTAS' (detectado por 'Se abre folio para') -> interconsulta pendiente con especialidad y motivo (parseIcReq), se funde con su respuesta (misma especialidad) o queda pendiente; icServ usa la especialidad de la firma (footSpec) y SERVS ampliado. CONSULTA EXTERNA/PREANESTESICA -> entradas type 'consulta' ctx 'amb' (husCons: motivo, EA, antecedentes, examen, dx, plan, ordenes; CUPS 89x -> procedimientos); paciente solo ambulatorio -> ctx 'amb'. EGRESO -> entrada 'salida' (tipo/destino) y paciente egresado si no hay evolucion/ingreso posterior (S.imp.exit). Ordenes: nombre del CUPS en vez de observaciones; las de hospitalizaciones previas o con >30 dias quedan x (no pendientes). meta.adm/bed ya no salen de consultas. accFix: 'Urologiia' -> 'Urologia' corregido (ia->ia con tilde).
@@ -78,7 +78,7 @@ v37 (27-oct-2026) ORDEN Y NOMBRES: pestaña Respaldo -> Cuenta (la vista sigue s
 v35 (25-oct-2026) IMAGENES EN LA CUENTA: netlify/functions/img.mjs (/api/img, misma verificacion AUTH, store de Blobs 'limonapp-img', claves i_<uid>_<id>_f|t, solo JPEG, 4 MB, tope 2000 archivos por usuario; GET/PUT/DELETE ?id=&k= y DELETE ?all=1). Cliente: imgPush/imgPull/imgBackfill; copia local sigue en IndexedDB; rot_imgup = IDs ya subidos; al ver una imagen que no esta local se baja. No se comparten con colegas ni van al respaldo.
 v32 (25-oct-2026) IMAGENES Y LECTURAS: entradas tipo img guardan data.imgs (IDs de JPEG), data.lecNo (1 = lectura oficial 'No leida aun', y se omite data.lec), data.lec (informe oficial, igual que antes), data.rd (lecturas por especialidad: [{s,t,at}]) y data.mia (mis hallazgos, igual que antes). Entradas antiguas con lec/mia se ven igual. Los JPEG NO van en rotaciones_v1 ni se sincronizan ni entran al respaldo: viven en IndexedDB 'limonapp-img' (almacen 'b', claves 'f:ID' imagen reducida a 2000 px y 't:ID' miniatura 320 px, ambas JPEG sin EXIF). En otro dispositivo se ve 'Solo en otro dispositivo'. Se borran al borrar la entrada, el paciente o todos los datos. Sin cambios en el servidor.
 -->
-<title>Limonapp</title>
+<title>La Ronda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('rot_theme2')||'light')}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -646,18 +646,74 @@ nav.tabs .tab[aria-current="page"] .n{background:var(--bad);color:#fff}
 @keyframes tShine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 @keyframes tFall{0%{opacity:1;transform:translateY(0) rotate(var(--r))}100%{opacity:0;transform:translateY(105vh) rotate(calc(var(--r) + 540deg))}}
 @media (prefers-reduced-motion:reduce){#tour *,.tcard,.tsp::after{animation:none!important;transition:none!important}.tfeat span{opacity:1;transform:none}.tconf{display:none}}
+/* ===== v71 La Ronda ===== */
+body.gated .tabs,body.gated .tools{display:none}
+.gate{max-width:520px;margin:6vh auto 0;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center;padding:0 16px}
+.gate h2{font-size:34px;margin:0}
+.gate p{margin:0;color:var(--muted)}
+.gate .gcat{max-width:180px}
+.gchk{display:flex;flex-direction:row;gap:10px;align-items:flex-start;text-align:left;font-size:14px;line-height:1.4}
+.gchk input{margin-top:3px;flex:none;width:20px;height:20px}
+.btn.big{font-size:17px;padding:12px 22px}
+.espc{background:var(--surface);border:var(--bw,1px) solid var(--line);border-radius:calc(14px*var(--rs,1));padding:12px 14px;margin:10px 0;display:flex;flex-direction:column;gap:8px}
+.espc h2{font-size:19px;margin:0}
+.arow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;width:100%;text-align:left;background:transparent;border:0;border-top:1px solid var(--line);padding:10px 2px;cursor:pointer;color:inherit;font:inherit}
+.arow:hover{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.arow .an{font-weight:600}
+.arow .as{font-size:13px;color:var(--muted)}
+.shb{font-size:11px;font-weight:600;border-radius:99px;padding:2px 8px;background:color-mix(in srgb,var(--accent) 16%,var(--surface));color:var(--accent);margin-left:6px;vertical-align:middle}
+.shb.off{background:color-mix(in srgb,#c0392b 14%,var(--surface));color:#c0392b}
+.pend{color:#b35c00;font-weight:600}
+.pcard.cz.due{border-left:4px solid #d98c1a}
+.mine{color:var(--accent);font-weight:600}
+.shline{margin:2px 0 6px}
+.lnk{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer;font:inherit}
+.dstrip{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.dstrip .fc[aria-current=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.dpick{display:flex;flex-direction:row;gap:6px;align-items:center;margin-left:auto}
+.dpick input{max-width:170px}
+.row.fil{flex-wrap:wrap;margin-bottom:6px}
+.ghd{font-weight:700;font-size:14px;margin:14px 0 6px;color:var(--muted)}
+.daybar{border-left:4px solid var(--accent)}
+.daybar .row{flex-wrap:wrap}
+.prl{display:flex;flex-direction:column;gap:4px;margin:8px 0}
+.prrow{display:flex;flex-direction:row;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
+.prrow input{width:20px;height:20px;flex:none}
+#rxl{display:flex;flex-direction:column;gap:10px}
+.fmtl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:8px 0}
+.fmti{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.fmti.on{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
+.fmti.add{border-style:dashed}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.fcol{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fpre{max-height:60vh;overflow:auto;white-space:pre-wrap;font-size:13px;margin:0}
+textarea.fpre{min-height:340px;font:13.5px/1.5 ui-monospace,Menlo,monospace}
+
+.prech{flex-wrap:wrap;gap:6px;margin-top:4px}
+.chips2.tk button[aria-current=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tl3{margin:10px 0}
+.sech{margin:18px 0 6px}
+.proc summary{cursor:pointer}
+.ttl2{font-weight:700;font-size:13px;margin:10px 0 4px;color:var(--muted)}
+table.cod{width:100%;border-collapse:collapse;font-size:14px}
+table.cod td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cod td.mono{font-family:var(--mono,ui-monospace,monospace);white-space:nowrap;font-size:13px}
+label.wide{grid-column:1/-1}
+#acctBtn[aria-current=page]{outline:2px solid var(--accent)}
+
 </style>
 
 <div class="wrap">
   <header class="top">
-    <div class="brand"><span class="mark"><img id="logo" alt="Limón" width="160" height="149"></span><div class="ttl"><h1>Limonapp</h1><span class="sub" id="status"></span></div></div>
-    <div class="tools" role="toolbar" aria-label="Ajustes de la app"><button class="btn tl" id="ckBtn" data-a="cmdk" title="Buscar o ir a… (Ctrl o ⌘ + K)"><span class="ti">⌕</span><span class="tt">Buscar</span></button><button class="btn tl" id="rfBtn" data-a="refreshApp" title="Recargar la app (útil en el iPhone cuando está en la pantalla de inicio)"><span class="ti">↻</span><span class="tt">Actualizar</span></button><button class="btn tl" id="tourBtn" data-a="tour" title="Ver otra vez el tutorial paso a paso"><span class="ti">?</span><span class="tt">Tutorial</span></button><button class="btn tl" id="themeBtn" data-a="toggleTheme" title="Cambiar entre tema oscuro y claro"><span class="ti">☾</span><span class="tt">Tema oscuro</span></button><button class="btn tl" id="biBtn" data-a="toggleBi" aria-pressed="true" title="Mostrar también los textos en alemán (Deutsch)"><span class="ti">Aa</span><span class="tt">Alemán</span></button></div>
+    <div class="brand"><span class="mark"><img id="logo" alt="Limón" width="160" height="149"></span><div class="ttl"><h1>La Ronda</h1><span class="sub" id="status"></span></div></div>
+    <div class="tools" role="toolbar" aria-label="Ajustes de la app"><button class="btn tl" id="ckBtn" data-a="cmdk" title="Buscar o ir a… (Ctrl o ⌘ + K)"><span class="ti">⌕</span><span class="tt">Buscar</span></button><button class="btn tl" id="rfBtn" data-a="refreshApp" title="Recargar la app (útil en el iPhone cuando está en la pantalla de inicio)"><span class="ti">↻</span><span class="tt">Actualizar</span></button><button class="btn tl" id="acctBtn" data-a="nav" data-v="backup" title="Tu cuenta, sincronización, respaldo y apariencia"><span class="ti">◉</span><span class="tt">Cuenta</span></button><button class="btn tl" id="tourBtn" data-a="tour" title="Ver otra vez el tutorial paso a paso"><span class="ti">?</span><span class="tt">Tutorial</span></button><button class="btn tl" id="themeBtn" data-a="toggleTheme" title="Cambiar entre tema oscuro y claro"><span class="ti">☾</span><span class="tt">Tema oscuro</span></button><button class="btn tl" id="biBtn" data-a="toggleBi" aria-pressed="true" title="Mostrar también los textos en alemán (Deutsch)"><span class="ti">Aa</span><span class="tt">Alemán</span></button></div>
     <img class="sitcat" id="sitcat" alt="" aria-hidden="true">
   </header>
   <main id="app"></main>
   <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 </div>
-<footer class="legal"><strong>Limonapp</strong>: herramienta gratuita de apoyo para organizar notas de rotación, pendientes y resúmenes de historias clínicas. <a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos de servicio</a></footer>
+<footer class="legal"><strong>La Ronda</strong>: censos de servicio compartidos, con plantillas, insumos y herramientas clínicas. <a href="privacidad.html">Política de privacidad</a> · <a href="terminos.html">Términos de servicio</a></footer>
 <div id="toast" class="toast" hidden></div>
 
 <script>
@@ -792,7 +848,7 @@ function aiRead(r){
   if(!(r&&r.hus&&r.docs&&r.docs.length&&gAvail()&&gUser()))return Promise.resolve(r);
   var c=aiCfg();
   if(!c.consent){
-    var okc=false;try{okc=confirm('Para leer mejor las historias clínicas, Limonapp envía el texto clínico del PDF (sin nombre, cédula ni teléfono) a Gemini, de Google. No se guarda en Limonapp. ¿Quieres usarlo?\n\nSi cancelas, la app usa el lector básico.');}catch(e){}
+    var okc=false;try{okc=confirm('Para leer mejor las historias clínicas, La Ronda envía el texto clínico del PDF (sin nombre, cédula ni teléfono) a Gemini, de Google. No se guarda en La Ronda. ¿Quieres usarlo?\n\nSi cancelas, la app usa el lector básico.');}catch(e){}
     c.consent=okc;aiSet(c);
     if(!okc){r.aiErr='Elegiste no usar la IA.';return Promise.resolve(r);}
   }
@@ -844,7 +900,7 @@ function aiSet(o){try{localStorage.setItem('rot_ai',JSON.stringify(o));return tr
 function aiClean(){var c=aiCfg();if(c.key||c.prov||c.model){delete c.key;delete c.prov;delete c.model;aiSet(c);}}
 aiClean();
 function aiReady(){return !!aiCfg().consent;}
-/* v44: IA compartida de Limonapp (la clave vive en el servidor; /api/ai pone topes y aprobación) */
+/* v44: IA compartida de La Ronda (la clave vive en el servidor; /api/ai pone topes y aprobación) */
 var AIW,AIWL=0,AIWT=0;
 function aiApi(path,opt){return gTokenP().then(function(t){opt=opt||{};opt.headers=Object.assign({Authorization:'Bearer '+t,'content-type':'application/json'},opt.headers||{});return fetch('/api/ai'+path,opt);}).then(function(r){return r.text().then(function(tx){var j=null;try{j=JSON.parse(tx);}catch(e){}if(!r.ok){var er=new Error((j&&j.error)||('Error '+r.status));er.code=j&&j.code;er.left=j&&j.left;throw er;}return j||{};});});}
 function aiWho(force){if(!gAvail()||!gUser())return;if(AIW!==undefined&&!force&&Date.now()-AIWT<60000)return;if(AIWL)return;AIWL=1;AIWT=Date.now();aiApi('?whoami=1').then(function(j){AIW=j;if(j.admin)return aiApi('?admin=usage').then(function(l){AIW.use=l;});}).catch(function(){AIW=null;}).then(function(){AIWL=0;if(S.view==='backup')render();});}
@@ -852,7 +908,7 @@ function aiLeftTxt(w){return w&&w.left?'Te quedan '+w.left.day+' usos hoy y '+w.
 function aiAdminCard(){
   if(!AIW||!AIW.admin)return '';
   var l=AIW.list||[],r=AIW.reqs||[];
-  return '<div class="card"><h3>IA de Limonapp: solicitudes y aprobados</h3><div class="small muted">Solo usan la IA quienes estén aprobados (y tú). Cada persona tiene un tope de 15 usos al día y 200 al mes.'+(AIW.paused?' <strong>Ahora está en pausa (apagada o tope del mes alcanzado).</strong>':'')+'</div>'+
+  return '<div class="card"><h3>IA de La Ronda: solicitudes y aprobados</h3><div class="small muted">Solo usan la IA quienes estén aprobados (y tú). Cada persona tiene un tope de 15 usos al día y 200 al mes.'+(AIW.paused?' <strong>Ahora está en pausa (apagada o tope del mes alcanzado).</strong>':'')+'</div>'+
    (r.length?'<h3 style="margin-top:10px">Solicitudes pendientes ('+r.length+')</h3>'+r.map(function(x){return '<div class="lk-sample" style="margin:6px 0"><strong>'+esc(x.n||'(sin nombre)')+'</strong><br><span class="small">'+esc(x.e)+' · contacto: '+esc(x.c)+'</span>'+(x.t?'<br><span class="small muted">'+esc(x.t)+'</span>':'')+'<div class="row" style="margin-top:6px"><button class="btn sm primary" data-a="aiAdmOk" data-e="'+esc(x.e)+'">Aprobar</button><button class="btn sm danger" data-a="aiAdmNo" data-e="'+esc(x.e)+'">Descartar</button></div></div>';}).join(''):'<div class="small muted" style="margin-top:8px">No hay solicitudes pendientes.</div>')+
    '<label>Aprobar directamente un correo de Google<input id="ai_adm" type="email" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="nombre@gmail.com"></label><div class="row"><button class="btn primary" data-a="aiAdmAdd">Aprobar</button></div>'+
    (l.length?'<h3 style="margin-top:10px">Aprobados ('+l.length+')</h3><ul class="small" style="padding-left:18px">'+l.map(function(u){return '<li>'+esc(u.e)+' <button class="btn sm danger" data-a="aiAdmDel" data-e="'+esc(u.e)+'">Quitar</button></li>';}).join('')+'</ul>':'<div class="small muted">Aún no has aprobado a nadie.</div>')+'</div>';
@@ -867,18 +923,18 @@ function aiCard(){
   var c=aiCfg();
   if(!AIW.allowed){
     var q=S.aiq||{};
-    return '<div class="card">'+h3+'<div class="small muted">Las funciones avanzadas de IA (corregir, ordenar en SOAP, revisar coherencia, resumir la entrega, alemán…) son un servicio de Limonapp con cupos limitados. <strong>Solicita acceso al creador.</strong></div>'+
+    return '<div class="card">'+h3+'<div class="small muted">Las funciones avanzadas de IA (corregir, ordenar en SOAP, revisar coherencia, resumir la entrega, alemán…) son un servicio de La Ronda con cupos limitados. <strong>Solicita acceso al creador.</strong></div>'+
      (AIW.requested?'<div class="note">Tu solicitud ya está enviada. Cuando te aprueben, esta tarjeta cambia sola. Si quieres avisarle además por correo, usa el botón de abajo.</div>':'')+
      '<label>Tu nombre<input id="ai_rn" value="'+esc(q.n||'')+'" maxlength="80" autocomplete="name" placeholder="Nombre y apellido"></label>'+
      '<label>Teléfono o correo para contactarte <span class="u">obligatorio</span><input id="ai_rc" value="'+esc(q.c||'')+'" maxlength="80" autocomplete="off" placeholder="Ej. 300 000 0000"></label>'+
      '<label>Mensaje (opcional)<textarea id="ai_rt" rows="2" maxlength="200" placeholder="Ej. Soy de 10.º semestre, roto en cirugía">'+esc(q.t||'')+'</textarea></label>'+
-     '<div class="note">Al tocar “Solicitar acceso”, Limonapp guarda tu nombre, el correo de tu cuenta y el contacto que escribas, solo para que el creador evalúe tu solicitud; se borran al aprobarla o descartarla. El botón de correo abre tu correo con el mensaje ya escrito (no se envía solo).</div>'+
+     '<div class="note">Al tocar “Solicitar acceso”, La Ronda guarda tu nombre, el correo de tu cuenta y el contacto que escribas, solo para que el creador evalúe tu solicitud; se borran al aprobarla o descartarla. El botón de correo abre tu correo con el mensaje ya escrito (no se envía solo).</div>'+
      '<div class="row"><button class="btn primary" data-a="aiReq">'+(AIW.requested?'Actualizar mi solicitud':'Solicitar acceso')+'</button><button class="btn" data-a="aiMail">Avisarle por correo</button></div></div>';
   }
-  return '<div class="card">'+h3+'<div class="small muted">Revisa y ordena tus notas con una IA. Servicio de Limonapp con topes de uso por persona.</div>'+
-   '<div class="note">Al tocar Enviar, el texto que ves en la ventana pasa por el servidor de Limonapp y llega a Google (Gemini), que lo procesa para responder. Mientras el servicio use el plan gratuito de Google, Google puede usar los textos enviados y las respuestas para mejorar sus productos, y personas de su equipo podrían revisarlos. Limonapp no los guarda ni los registra. No envíes nombres, cédulas ni teléfonos; la app tapa los números largos, pero no puede reconocer nombres. Es solo apoyo: verifica todo con el médico tratante.</div>'+
+  return '<div class="card">'+h3+'<div class="small muted">Revisa y ordena tus notas con una IA. Servicio de La Ronda con topes de uso por persona.</div>'+
+   '<div class="note">Al tocar Enviar, el texto que ves en la ventana pasa por el servidor de La Ronda y llega a Google (Gemini), que lo procesa para responder. Mientras el servicio use el plan gratuito de Google, Google puede usar los textos enviados y las respuestas para mejorar sus productos, y personas de su equipo podrían revisarlos. La Ronda no los guarda ni los registra. No envíes nombres, cédulas ni teléfonos; la app tapa los números largos, pero no puede reconocer nombres. Es solo apoyo: verifica todo con el médico tratante.</div>'+
    '<label class="row"><input type="checkbox" id="ai_consent"'+(c.consent?' checked':'')+'> Entiendo y acepto que el texto que envíe se procese así.</label>'+
-   '<div class="small'+(AIW.paused?'':' muted')+'" id="aiWho">'+esc(AIW.paused?'La IA de Limonapp está en pausa por ahora.':'Tienes acceso. '+aiLeftTxt(AIW))+'</div>'+
+   '<div class="small'+(AIW.paused?'':' muted')+'" id="aiWho">'+esc(AIW.paused?'La IA de La Ronda está en pausa por ahora.':'Tienes acceso. '+aiLeftTxt(AIW))+'</div>'+
    '<label>Instrucción extra para todas las respuestas (opcional, máx. 200 letras)<textarea id="ai_extra" rows="2" maxlength="200" placeholder="Ej. Usa las abreviaturas del HUS">'+esc(c.extra||'')+'</textarea></label>'+
    '<div class="row"><button class="btn primary" data-a="aiSave">Guardar</button></div></div>'+aiAdminCard();
 }
@@ -915,7 +971,7 @@ function aiOpen(){
   AIT=tg;
   var old=document.getElementById('aiModal');if(old)old.remove();
   var d=document.createElement('div');d.id='aiModal';d.className='tmodal';
-  d.innerHTML='<div class="tbox" role="dialog" aria-modal="true" aria-label="Asistente de IA"><div class="row spread"><h3>Asistente de IA · Limonapp</h3><button class="btn sm ghost" data-a="aiClose" aria-label="Cerrar">✕</button></div>'+
+  d.innerHTML='<div class="tbox" role="dialog" aria-modal="true" aria-label="Asistente de IA"><div class="row spread"><h3>Asistente de IA · La Ronda</h3><button class="btn sm ghost" data-a="aiClose" aria-label="Cerrar">✕</button></div>'+
    '<label>¿Qué necesitas?<select id="ai_pre">'+AIPRE.map(function(p){return '<option value="'+p[0]+'">'+esc(p[1])+'</option>';}).join('')+'</select></label>'+
    '<label id="ai_cwrap" hidden>Tu instrucción<textarea id="ai_cust" rows="2" placeholder="Ej. Hazme 3 preguntas de repaso sobre este caso"></textarea></label>'+
    (AIS.fields.length?'<label>¿Sobre qué parte de la nota?<select id="ai_scope">'+(AIS.sel?'<option value="sel"'+(AIS.sc==='sel'?' selected':'')+'>Solo el texto que seleccioné</option>':'')+'<option value="all"'+(AIS.sc==='all'?' selected':'')+'>Toda la nota ('+AIS.fields.filter(function(x){return x.v.trim();}).length+' secciones con texto)</option>'+AIS.fields.map(function(x){return '<option value="'+esc(x.id)+'">Solo: '+esc(x.lab)+'</option>';}).join('')+'</select></label>':'')+
@@ -925,7 +981,7 @@ function aiOpen(){
   document.body.appendChild(d);
   var sel=document.getElementById('ai_pre');sel.addEventListener('change',function(){document.getElementById('ai_cwrap').hidden=sel.value!=='custom';});
   var scs=document.getElementById('ai_scope');if(scs)scs.addEventListener('change',function(){var v=scs.value;AIS.sc=v;document.getElementById('ai_txt').value=aiScopeText(v);if(v==='all'){AIT=null;}else if(v==='sel'){AIT={id:AIS.sel.id,s:AIS.sel.s,e:AIS.sel.e};}else{var ff=document.getElementById(v);AIT={id:v,s:0,e:ff?ff.value.length:0};}});
-  aiApi('?whoami=1').then(function(w){AIW=Object.assign(AIW||{},w);aiStatus(w.paused?'La IA de Limonapp está en pausa por ahora.':!w.allowed?'Tu cuenta aún no tiene acceso. Pídeselo al administrador.':aiLeftTxt(w),w.paused||!w.allowed);}).catch(function(){});
+  aiApi('?whoami=1').then(function(w){AIW=Object.assign(AIW||{},w);aiStatus(w.paused?'La IA de La Ronda está en pausa por ahora.':!w.allowed?'Tu cuenta aún no tiene acceso. Pídeselo al administrador.':aiLeftTxt(w),w.paused||!w.allowed);}).catch(function(){});
 }
 function aiAfter(inst){var tw=document.getElementById('ai_tgtw'),tt=document.getElementById('ai_tgt');if(!AIS||!AIS.fields.length)return;if(tt)tt.value=aiGuess(inst);if(tw)tw.hidden=AIS.sc!=='all';var u=document.getElementById('ai_undo');if(u)u.hidden=true;}
 function aiStatus(m,bad){var s=document.getElementById('ai_st');if(s){s.textContent=m;s.className='small '+(bad?'':'muted');s.style.color=bad?'var(--bad)':'';}}
@@ -987,7 +1043,7 @@ var NAVIC={
  team:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19c.6-3.2 2.7-4.8 5.5-4.8s4.9 1.6 5.5 4.8"/><path d="M16 5.6a3 3 0 010 5.8M17.5 14.4c1.7.5 2.8 2 3.1 4.6"/></svg>',
  backup:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="3.6"/><path d="M5 20c.8-3.6 3.4-5.4 7-5.4s6.2 1.8 7 5.4"/></svg>'
 };
-function renderTabs(){
+function renderTabs_old(){
   var items=[['services','Servicios'],['tasks','Pendientes'],['handoff','Entrega de turno'],['team','Equipo'],['backup','Cuenta']];
   var cur=S.view==='service'||S.view==='patient'||S.view==='ronda'||S.view==='urg'||S.view==='calc'||S.view==='rx'?'services':S.view;
   var n=allPending();
@@ -1001,7 +1057,7 @@ function renderTabs(){
 function ambLast(p){var c=pEntries(p.id).filter(function(e){return e.type==='consulta';});return {n:c.length,at:c.length?c[0].at:''};}
 function ambCard(p){
   var l=ambLast(p),pc=pendCount(p.id);
-  return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><strong>'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+(p.hc?' · HC …'+esc(p.hc):'')+'</span></div>'+(pc?'<span class="pill vigilar">'+pc+' pend.</span>':'')+'</div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div><div class="small muted">'+l.n+' consulta'+(l.n===1?'':'s')+(l.at?' · última '+esc(dlong(l.at)):'')+'</div></button>';
+  return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><strong>'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+(p.hcn?' · Doc. '+esc(p.hcn):p.hc?' · HC …'+esc(p.hc):'')+'</span></div>'+(pc?'<span class="pill vigilar">'+pc+' pend.</span>':'')+'</div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div><div class="small muted">'+l.n+' consulta'+(l.n===1?'':'s')+(l.at?' · última '+esc(dlong(l.at)):'')+'</div></button>';
 }
 function ambArea(){
   var ps=db.patients.filter(function(p){return p.ctx==='amb';}),h='';
@@ -1017,10 +1073,10 @@ function ambArea(){
 function censoPanel(list){
   var c=S.censo,n=list.filter(function(p){return c.sel[p.id];}).length;
   return '<div class="card"><h3>Exportar censo (Word)</h3><div class="small muted">Elige los pacientes. Cada uno incluye solo su última hospitalización.</div><div class="row"><button class="btn sm" data-a="censoAll">Todos</button><button class="btn sm" data-a="censoNone">Ninguno</button></div>'+
-   list.map(function(p){return '<div class="task"><input type="checkbox" data-a="censoTog" data-id="'+p.id+'"'+(c.sel[p.id]?' checked':'')+' aria-label="Incluir"><span class="t"><span class="bed">Cama '+esc(p.bed||'—')+'</span> <strong>'+esc(p.ini)+'</strong> · '+esc(p.dx||'Sin diagnóstico')+'</span></div>';}).join('')+
+   list.map(function(p){return '<div class="task"><input type="checkbox" data-a="censoTog" data-id="'+p.id+'"'+(c.sel[p.id]?' checked':'')+' aria-label="Incluir"><span class="t"><span class="bed">Cama '+esc(p.bed||'—')+'</span> <strong>'+esc(pNm(p))+'</strong> · '+esc(p.dx||'Sin diagnóstico')+'</span></div>';}).join('')+
    '<div class="row"><button class="btn primary" data-a="censoGo"'+(n?'':' disabled')+'>Descargar ('+n+')</button><button class="btn" data-a="censoClose">Cancelar</button></div></div>';
 }
-function viewServices(){return viewServices0();}
+function viewServices_old(){return viewServices0();}
 function greet(){var h=new Date().getHours();return h<12?'Buenos días':h<19?'Buenas tardes':'Buenas noches';}
 var ICSEARCH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
 var GEMPILL='<button class="pgem" data-a="gemInfo" title="Gemini, de Google, ayuda a leer las historias clínicas en PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="gmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent)"/><stop offset="1" style="stop-color:var(--c-plan)"/></linearGradient></defs><path fill="url(#gmg)" d="M12 2c.8 5.6 4.4 9.2 10 10-5.6.8-9.2 4.4-10 10-.8-5.6-4.4-9.2-10-10 5.6-.8 9.2-4.4 10-10z"/></svg><span>Potenciado con <b>Gemini</b></span></button>';
@@ -1047,10 +1103,10 @@ function viewServices0(){
 }
 
 function patientForm(p){
-  p=p||S.impP||{ini:'',hc:'',age:'',sex:'M',bed:'',adm:today(),dx:'',sev:'estable',cont:''};
+  p=p||S.impP||{ini:'',nom:'',hc:'',age:'',sex:'M',bed:'',adm:lrDay(),dx:'',sev:'estable',cont:''};
   return '<div class="card"><h3>'+(p.id?'Datos del paciente':'Nuevo paciente')+'</h3>'+(p.id?'':dropZone('new')+impNote())+'<div class="grid">'+
-   '<label>Iniciales<input id="f_ini" maxlength="4" value="'+esc(p.ini)+'" placeholder="AB"></label>'+
-   '<label>N.º de historia clínica<input id="f_hcn" maxlength="14" inputmode="numeric" value="'+esc(p.hcn||(p.hc?'':''))+'" placeholder="Solo tú lo ves"></label>'+(p.hc&&!p.hcn?'<div class="small muted">Antes guardabas los últimos 3 dígitos: …'+esc(p.hc)+'</div>':'')+
+   '<label class="wide">Nombre completo<input id="f_nom" maxlength="90" autocomplete="off" value="'+esc(p.nom||'')+'" placeholder="Nombres y apellidos"></label><input type="hidden" id="f_ini" value="'+esc(p.ini||'')+'">'+
+   '<label>Documento (cédula = n.º de historia)<input id="f_hcn" maxlength="14" inputmode="numeric" value="'+esc(p.hcn||'')+'" placeholder="Ej. 1098000000"></label>'+(p.hc&&!p.hcn?'<div class="small muted">Antes guardabas los últimos 3 dígitos: …'+esc(p.hc)+'</div>':'')+
    '<label>Edad<input id="f_age" maxlength="3" inputmode="numeric" value="'+esc(p.age)+'"></label>'+
    '<label>Sexo<select id="f_sex"><option'+(p.sex==='M'?' selected':'')+'>M</option><option'+(p.sex==='F'?' selected':'')+'>F</option></select></label>'+
    '<label>Cama<input id="f_bed" maxlength="8" value="'+esc(p.bed)+'" placeholder="12"></label>'+
@@ -1062,7 +1118,7 @@ function patientForm(p){
    '<div class="row"><button class="btn primary" data-a="savePatient"'+(p.id?' data-id="'+p.id+'"':'')+'>Guardar</button><button class="btn ghost" data-a="cancelPatient">Cancelar</button></div></div>';
 }
 
-function viewService(){
+function viewService_old(){
   var s=svc(S.serviceId);if(!s){S.view='services';return viewServices();}
   var all=db.patients.filter(function(p){return p.serviceId===s.id&&p.ctx!=='amb';});
   var list=all.filter(function(p){return S.filter==='activos'?p.active:!p.active;}).sort(function(a,b){return String(a.bed).localeCompare(String(b.bed),undefined,{numeric:true});});
@@ -1072,7 +1128,7 @@ function viewService(){
   if(S.newPatient)h+=patientForm();
   h+=list.length?'<div class="cols">'+list.map(function(p){
     var pc=pendCount(p.id);
-    return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+(p.hc?' · HC …'+esc(p.hc):'')+'</span></div><span class="pill '+esc(p.sev)+'">'+esc(p.sev)+'</span></div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div>'+espHtml(p)+'<div class="row small muted"><span>Día '+hd(p)+'</span>'+(pc?'<span>·</span><span>'+pc+' pendientes</span>':'')+(p.sh?'<span>·</span><span class="shr'+(p.sh.upd?' upd':'')+'">Compartido'+(p.sh.upd?' · actualizado por '+esc(p.sh.upd.by||'un colega'):'')+'</span>':'')+'</div></button>';
+    return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+(p.hcn?' · Doc. '+esc(p.hcn):p.hc?' · HC …'+esc(p.hc):'')+'</span></div><span class="pill '+esc(p.sev)+'">'+esc(p.sev)+'</span></div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div>'+espHtml(p)+'<div class="row small muted"><span>Día '+hd(p)+'</span>'+(pc?'<span>·</span><span>'+pc+' pendientes</span>':'')+(p.sh?'<span>·</span><span class="shr'+(p.sh.upd?' upd':'')+'">Compartido'+(p.sh.upd?' · actualizado por '+esc(p.sh.upd.by||'un colega'):'')+'</span>':'')+'</div></button>';
   }).join('')+'</div>':'<div class="empty">'+art('sleep')+(S.filter==='activos'?'Sin pacientes activos. Agrega el primero con “+ Paciente”.':'Aún no hay pacientes egresados.')+'</div>';
   if(!svFixed(s))h+='<div class="card"><h3>Servicio</h3><div class="row"><div class="grow"><input id="renSvc" value="'+esc(s.name)+'" aria-label="Renombrar servicio"></div><button class="btn sm" data-a="renameService">Renombrar</button>'+
      (S.confirm==='svc'?'<button class="btn sm danger" data-a="delService">Confirmar: borrar servicio y todo su contenido</button>':'<button class="btn sm danger" data-a="askDelService">Borrar servicio</button>')+'</div></div>';
@@ -1586,7 +1642,7 @@ function obsTime(p){
   return d?d+' d '+h+' h':h?h+' h '+mi+' min':mi+' min';
 }
 function ctxLine(p){
-  if(p.ctx==='urg')return '<div class="row small"><span class="chip" style="--c:var(--c-triage)">Urgencias · observación</span><span class="muted">Lleva '+esc(obsTime(p))+(p.urgAt?' (desde '+esc(fmt(p.urgAt))+')':'')+'</span></div>';
+  if(p.ctx==='urg')return '<div class="row small"><span class="chip" style="--c:var(--c-triage)">Urgencias</span><span class="muted">Lleva '+esc(obsTime(p))+(p.urgAt?' (desde '+esc(fmt(p.urgAt))+')':'')+'</span></div>';
   if(p.ctx==='amb')return '<div class="row small"><span class="chip" style="--c:var(--c-consulta)">Consulta externa</span></div>';
   return '';
 }
@@ -1598,12 +1654,12 @@ var TRIN={I:1,II:2,III:3,IV:4,V:5};
 function viewUrg(){
   var ps=db.patients.filter(function(p){return p.active&&p.ctx==='urg';}).sort(function(a,b){return ((TRIN[triLvl(a)]||9)-(TRIN[triLvl(b)]||9))||String(a.urgAt||'').localeCompare(String(b.urgAt||''));});
   var sel=S.urgSel||{},ns=ps.filter(function(p){return sel[p.id];}).length,u=urgSvc();
-  var h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="services">‹ Servicios</button><h2>Urgencias · observación</h2><button class="btn sm primary" data-a="newUrg">+ Paciente a urgencias</button></div>';
+  var h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="services">‹ Censos</button><h2>Urgencias</h2><button class="btn sm primary" data-a="newUrg">+ Paciente a urgencias</button></div>';
   if(S.newPatient)h+=patientForm();
   h+='<div class="note">Marca a los pacientes que ya pasan a hospitalización y elige el servicio de destino. La lista va por nivel de triage y, dentro de cada nivel, de más a menos tiempo en observación.</div>';
   h+=ps.length?'<div class="cols">'+ps.map(function(p){
     var tl=triLvl(p),pc=pendCount(p.id);
-    return '<div class="pcard" style="cursor:default"><div class="row spread"><div class="row"><input type="checkbox" data-a="urgSel" data-id="'+p.id+'"'+(sel[p.id]?' checked':'')+' aria-label="Seleccionar para hospitalización" style="width:20px;height:20px"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+'</span></div>'+(tl?'<span class="chip" style="--c:var(--c-triage)">Triage '+esc(tl)+'</span>':'<span class="chip" style="--c:var(--c-nota)">Sin triage</span>')+'</div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div><div class="row small muted"><span>En observación '+esc(obsTime(p))+'</span>'+(pc?'<span>·</span><span>'+pc+' pendientes</span>':'')+'</div><div class="row"><button class="btn sm" data-a="openPatient" data-id="'+p.id+'">Abrir</button></div></div>';
+    return '<div class="pcard" style="cursor:default"><div class="row spread"><div class="row"><input type="checkbox" data-a="urgSel" data-id="'+p.id+'"'+(sel[p.id]?' checked':'')+' aria-label="Seleccionar para hospitalización" style="width:20px;height:20px"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+'</span></div>'+(tl?'<span class="chip" style="--c:var(--c-triage)">Triage '+esc(tl)+'</span>':'<span class="chip" style="--c:var(--c-nota)">Sin triage</span>')+'</div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div><div class="row small muted"><span>En observación '+esc(obsTime(p))+'</span>'+(pc?'<span>·</span><span>'+pc+' pendientes</span>':'')+'</div><div class="row"><button class="btn sm" data-a="openPatient" data-id="'+p.id+'">Abrir</button></div></div>';
   }).join('')+'</div>':'<div class="empty">'+art('sleep')+'Nadie en observación. Agrega un paciente con “+ Paciente a urgencias”.</div>';
   if(ns){
     var opts=db.services.filter(function(s){return !u||s.id!==u.id;});
@@ -1611,17 +1667,17 @@ function viewUrg(){
   }
   return h;
 }
-function viewPatient(){
+function viewPatient_0(){
   var p=pat(S.patientId);if(!p){S.view='services';return viewServices();}
   var s=svc(p.serviceId);
   var top=whereBar(p,s);
   var tabs=subTabs(p);
   if(S.sec!=='res'){
-    var slim='<div class="card slim"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+'</span><span class="small dxs">'+esc(cut(p.dx||'Sin diagnóstico',70))+'</span></div></div>';
+    var slim='<div class="card slim"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+'</span><span class="small dxs">'+esc(cut(p.dx||'Sin diagnóstico',70))+'</span></div></div>';
     var body=(S.editor?entryForm():'')+((p.ctx==='amb'&&HOSPK.indexOf(S.sec)>=0)?'<div class="note">Estás viendo la parte <strong>hospitalaria</strong> de este paciente (estancias previas). <button class="btn sm" data-a="goSec" data-k="consulta">Volver a sus consultas externas</button></div>':'')+secHtml(p,S.sec);
     return top+slim+tabs+'<div class="solo">'+body+'</div>';
   }
-  var h='<div class="card"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><h2>'+esc(p.ini)+'</h2><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+(p.hc?' · HC …'+esc(p.hc):'')+'</span></div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div>'+espHtml(p)+ctxLine(p)+'<div class="row small muted"><span>Ingreso '+esc(p.adm)+'</span><span>·</span><span>'+(p.active?'Día '+hd(p):'Egresó, '+hd(p)+' días')+'</span></div>'+
+  var h='<div class="card"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><h2>'+esc(pNm(p))+'</h2><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+(p.hcn?' · Doc. '+esc(p.hcn):p.hc?' · HC …'+esc(p.hc):'')+'</span></div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div>'+espHtml(p)+ctxLine(p)+'<div class="row small muted"><span>Ingreso '+esc(p.adm)+'</span><span>·</span><span>'+(p.active?'Día '+hd(p):'Egresó, '+hd(p)+' días')+'</span></div>'+
      (p.cont?'<div class="note"><strong>Si pasa X, hacer Y.</strong> '+esc(p.cont)+'</div>':'')+
      '<div class="row"><button class="btn sm" data-a="editPatient">Editar datos</button>'+espBtns(p)+ctxBtns(p)+'<button class="btn sm" data-a="ptSend" data-id="'+p.id+'">Enviar a un colega</button><button class="btn sm" data-a="censoPt" data-id="'+p.id+'">Exportar HC (Word)</button><button class="btn sm" data-a="mvOpen" data-id="'+p.id+'">Mover de servicio</button>'+(p.active?'':'<button class="btn sm" data-a="reactivate">Reactivar</button>')+
      (S.confirm==='pat'?'<button class="btn sm danger" data-a="delPatient">Confirmar: borrar paciente</button>':'<button class="btn sm danger" data-a="askDelPatient">Borrar paciente</button>')+'</div></div>';
@@ -1633,11 +1689,11 @@ function viewPatient(){
   return top+tabs+'<div class="solo">'+h+'</div>';
 }
 
-function whereBar(p,s){
+function whereBar_0(p,s){
   var amb=p.ctx==='amb',urg=p.ctx==='urg',tr;
-  if(amb)tr='<span class="sep">›</span><b>Paciente '+esc(p.ini)+'</b>';
-  else if(urg)tr='<span class="sep">›</span><button class="btn sm ghost" data-a="nav" data-v="urg">Urgencias</button><span class="sep">›</span><b>'+esc(p.ini)+'</b>';
-  else tr='<span class="sep">›</span><button class="btn sm ghost" data-a="openService" data-id="'+p.serviceId+'" data-f="'+(p.active?'activos':'egresados')+'">'+esc(s?s.name:'Servicio')+(p.active?'':' · egresados')+'</button><span class="sep">›</span><b>'+(p.bed?'Cama '+esc(p.bed)+' · ':'')+esc(p.ini)+'</b>';
+  if(amb)tr='<span class="sep">›</span><b>Paciente '+esc(pNm(p))+'</b>';
+  else if(urg)tr='<span class="sep">›</span><button class="btn sm ghost" data-a="nav" data-v="urg">Urgencias</button><span class="sep">›</span><b>'+esc(pNm(p))+'</b>';
+  else tr='<span class="sep">›</span><button class="btn sm ghost" data-a="openService" data-id="'+p.serviceId+'" data-f="'+(p.active?'activos':'egresados')+'">'+esc(s?s.name:'Servicio')+(p.active?'':' · egresados')+'</button><span class="sep">›</span><b>'+(p.bed?'Cama '+esc(p.bed)+' · ':'')+esc(pNm(p))+'</b>';
   return '<div class="where'+(amb?' amb':'')+'" role="navigation" aria-label="Dónde estás"><button class="btn sm ghost" data-a="'+(amb?'toArea':urg?'nav':'openService')+'"'+(amb?' data-v="amb"':urg?' data-v="urg"':' data-id="'+p.serviceId+'" data-f="'+(p.active?'activos':'egresados')+'"')+' aria-label="Volver">‹</button><button class="btn sm ghost'+(!amb?' on':'')+'" data-a="toArea" data-v="hosp">Hospitalización</button><button class="btn sm ghost'+(amb?' on':'')+'" data-a="toArea" data-v="amb">Consulta externa</button>'+tr+'<span class="pill '+esc(p.sev)+'" style="margin-left:auto">'+esc(p.sev)+'</span></div>';
 }
 function areaBar(cur,name){
@@ -1727,7 +1783,7 @@ function viewTasks(){
   h+='<div class="pfil">'+[['all','Todo'],['res','Resultados'],['task','Tareas'],['ic','Interconsultas']].map(function(t){return '<button class="tab sm" data-a="pfType" data-v="'+t[0]+'"'+(S.pt===t[0]?' aria-current="page"':'')+'>'+t[1]+'</button>';}).join('')+'</div>';
   var allp=[];groups.forEach(function(g){if(S.pf==='all'||S.pf===g.id)g.ps.forEach(function(p){allp.push(p);});});
   if(S.pp!=='all'&&!allp.some(function(p){return p.id===S.pp;}))S.pp='all';
-  h+='<div class="pfil"><select id="pfPat" data-a="pfPat" aria-label="Filtrar por paciente"><option value="all">Todos los pacientes</option>'+allp.map(function(p){return '<option value="'+p.id+'"'+(S.pp===p.id?' selected':'')+'>'+esc(p.ini)+(p.bed?' · cama '+esc(p.bed):'')+' ('+pendCount(p.id)+')</option>';}).join('')+'</select><select id="pfDate" data-a="pfDate" aria-label="Filtrar por fecha">'+PDATES.map(function(d){return '<option value="'+d[0]+'"'+(S.pd===d[0]?' selected':'')+'>'+d[1]+'</option>';}).join('')+'</select></div>';
+  h+='<div class="pfil"><select id="pfPat" data-a="pfPat" aria-label="Filtrar por paciente"><option value="all">Todos los pacientes</option>'+allp.map(function(p){return '<option value="'+p.id+'"'+(S.pp===p.id?' selected':'')+'>'+esc(pNm(p))+(p.bed?' · cama '+esc(p.bed):'')+' ('+pendCount(p.id)+')</option>';}).join('')+'</select><select id="pfDate" data-a="pfDate" aria-label="Filtrar por fecha">'+PDATES.map(function(d){return '<option value="'+d[0]+'"'+(S.pd===d[0]?' selected':'')+'>'+d[1]+'</option>';}).join('')+'</select></div>';
   h+='<div class="cols">';var shown=false;
   groups.filter(function(g){return S.pf==='all'||S.pf===g.id;}).forEach(function(g){
     var body=g.ps.filter(function(p){return S.pp==='all'||S.pp===p.id;}).map(function(p){
@@ -1736,7 +1792,7 @@ function viewTasks(){
       if(S.pt==='all'||S.pt==='res')rows+=pendOrders(p.id).filter(function(x){return pdOk(x.pl&&x.pl.at);}).map(function(x){return ordRowC(x.o,x.pl);}).join('');
       if(S.pt==='all'||S.pt==='ic')rows+=openICs(p.id).filter(function(e){return pdOk(e.at);}).map(function(e){return '<div class="prow"><span class="chip" style="--c:var(--c-interconsulta)">IC</span><span class="t">'+esc(e.data.serv||'Interconsulta')+(e.data.preg?' <span class="muted small">· '+esc(cut(e.data.preg,110))+'</span>':'')+'</span><button class="btn xs" data-a="toggleIC" data-id="'+e.id+'">Respondida</button></div>';}).join('');
       if(!rows)return '';
-      return '<div class="pgrp"><div class="row">'+(p.bed?'<span class="bed">Cama '+esc(p.bed)+'</span>':'')+'<button class="btn sm ghost" data-a="openPatient" data-id="'+p.id+'"><strong>'+esc(p.ini)+'</strong>'+(p.ctx==='amb'?'':' · día '+hd(p))+' ›</button></div>'+rows+'</div>';
+      return '<div class="pgrp"><div class="row">'+(p.bed?'<span class="bed">Cama '+esc(p.bed)+'</span>':'')+'<button class="btn sm ghost" data-a="openPatient" data-id="'+p.id+'"><strong>'+esc(pNm(p))+'</strong>'+(p.ctx==='amb'?'':' · día '+hd(p))+' ›</button></div>'+rows+'</div>';
     }).join('');
     if(!body)return;shown=true;
     h+='<div class="card"><h3>'+esc(g.name)+'</h3>'+body+'</div>';
@@ -1826,6 +1882,7 @@ function render(){render0();try{cbFab();}catch(e){}try{hlApply();}catch(e){}try{
 function render0(){
   if(!window.__mdx){window.__mdx=1;try{migDx();}catch(e){}}
   renderTabs();
+  if(lrGate())return;
   var v=S.view,html='';
   if(v==='services')html=viewServices();
   else if(v==='service')html=viewService();
@@ -1839,6 +1896,8 @@ function render0(){
   else if(v==='cb')html=viewCb();
   else if(v==='aiepi')html=viewAiepi();
   else if(v==='team')html=viewTeam();
+  else if(v==='presenta')html=viewPresenta();
+  else if(v==='tools')html=viewTools();
   else html=viewBackup();
   document.getElementById('app').innerHTML=html;
   applyDE();
@@ -1849,8 +1908,10 @@ function go(v,extra){if(v==='backup')S.snaps=undefined;S.newCtx=null;S.view=v;S.
 function val(id){var el=document.getElementById(id);return el?el.value:'';}
 function savePatientForm(id){
   var wasImp=!!S.imp;
-  var o={ini:val('f_ini').trim().toUpperCase(),hcn:val('f_hcn').replace(/\D/g,'').slice(0,14),hc:val('f_hcn').replace(/\D/g,'').slice(-3),age:val('f_age').replace(/\D/g,''),sex:val('f_sex'),bed:val('f_bed').trim(),adm:val('f_adm')||today(),dx:val('f_dx').trim(),sev:val('f_sev'),cont:val('f_cont').trim(),ctx:val('f_ctx')||'hosp'};
-  if(!o.ini){toast('Escribe las iniciales.');return;}
+  var nom_=val('f_nom').replace(/\s+/g,' ').trim();
+  var o={nom:nom_,ini:(lrIni(nom_)||val('f_ini')).trim().toUpperCase().slice(0,4),hcn:val('f_hcn').replace(/\D/g,'').slice(0,14),hc:val('f_hcn').replace(/\D/g,'').slice(-3),age:val('f_age').replace(/\D/g,''),sex:val('f_sex'),bed:val('f_bed').trim(),adm:val('f_adm')||today(),dx:val('f_dx').trim(),sev:val('f_sev'),cont:val('f_cont').trim(),ctx:val('f_ctx')||'hosp'};
+  if(!o.nom&&!o.ini){toast('Escribe el nombre del paciente.');return;}
+  if(!o.nom)delete o.nom;
   var exE=espRead(id?pat(id).serviceId:S.serviceId);if(exE)o.esp=exE;
   if(id){var p=pat(id);if(!o.hcn){o.hc=p.hc||'';o.hcn=p.hcn||'';}for(var k in o)p[k]=o[k];if(p.ctx==='urg'&&!p.urgAt)p.urgAt=new Date().toISOString();}
   else{o.id=uid();o.serviceId=(o.ctx==='urg'&&!S.imp)?ensureUrgSvc().id:S.serviceId;if(o.ctx==='urg')o.urgAt=new Date().toISOString();o.active=true;if(S.imp&&S.imp.exit){o.active=false;o.exitAt=S.imp.exit.at;}if(S.imp&&Object.keys(S.imp.hx).length)o.hx=S.imp.hx;db.patients.push(o);S.patientId=o.id;var staleE=[];if(S.imp&&S.imp.ev){var evE={id:uid(),patientId:o.id,type:'evolucion',at:S.imp.ev.at,data:S.imp.ev.data,est:S.imp.ev.est?1:undefined,by:S.imp.ev.by,svc:S.imp.ev.svc};db.entries.push(evE);if(S.imp.evOld)staleE.push(evE);}if(S.imp&&S.imp.extra)S.imp.extra.forEach(function(x){var n={id:uid(),patientId:o.id,type:x.type,at:x.at,data:x.data};if(x.status)n.status=x.status;if(x.est)n.est=1;if(x.by)n.by=x.by;if(x.svc)n.svc=x.svc;if(x.ctx)n.ctx=x.ctx;if(x.stale)staleE.push(n);db.entries.push(n);});ensurePlans(o.id);staleE.forEach(function(e){var pl=planOf(e);if(pl&&pl.data.ord)pl.data.ord.forEach(function(q){q.x=1;});});juntaTask(o,staleE);S.imp=null;S.impP=null;}
@@ -1900,7 +1961,7 @@ function saveEntry(){
   var at=fromLocal(val('e_at'));
   var saved=null;
   if(ed.entryId){var e=db.entries.filter(function(x){return x.id===ed.entryId;})[0];if(!(e.at&&toLocal(e.at)===val('e_at')))e.at=at;e.data=data;saved=e;}
-  else{var ne={id:uid(),patientId:S.patientId,type:ed.type,at:at,data:data,ctx:ctxOf(ed.type,pat(S.patientId))};if(ed.type==='interconsulta')ne.status='pendiente';db.entries.push(ne);saved=ne;
+  else{var ne={id:uid(),patientId:S.patientId,type:ed.type,at:at,data:data,ctx:ctxOf(ed.type,pat(S.patientId))};if(ed.type==='interconsulta')ne.status='pendiente';if(!ne.by&&(ed.type==='evolucion'||ed.type==='ingreso'))ne.by=lrMeName();db.entries.push(ne);saved=ne;
     if(ed.type==='salida'){var p=pat(S.patientId);p.active=false;p.exitAt=at;}}
   if(saved)ensurePlan(saved);
   if(saved&&ed.type==='traslado'&&!ed.entryId){
@@ -3424,10 +3485,10 @@ function viewCron(p){
 }
 /* Tutorial guiado */
 var TOUR=[
- {t:'Bienvenido a Limonapp',x:'Aquí llevas tus rotaciones: servicios, pacientes, notas y pendientes. Este recorrido dura un minuto. Puedes saltarlo y volver a verlo cuando quieras con el botón “?” de arriba.'},
+ {t:'Bienvenido a La Ronda',x:'Aquí llevas tus rotaciones: servicios, pacientes, notas y pendientes. Este recorrido dura un minuto. Puedes saltarlo y volver a verlo cuando quieras con el botón “?” de arriba.'},
  {s:'#tabs',t:'Las cuatro pestañas',x:'Servicios: tus rotaciones y sus pacientes. Pendientes: lo que falta, de todos tus pacientes juntos. Entrega: texto listo para la entrega de turno. Cuenta: tu sesión, la sincronización y el respaldo de tus datos.'},
  {s:'.pcard',t:'Servicios',x:'Cada rotación es un servicio (Urología, Cirugía pediátrica…). Toca uno para ver sus pacientes; abajo puedes crear servicios nuevos.'},
- {t:'Agregar un paciente',x:'Dentro de un servicio toca “+ Paciente”. Escribe solo iniciales, edad y cama (nunca nombre ni cédula), o suelta el PDF de la historia clínica del hospital y Limonapp la organiza sola.'},
+ {t:'Agregar un paciente',x:'Dentro de un servicio toca “+ Paciente”. Escribe solo iniciales, edad y cama (nunca nombre ni cédula), o suelta el PDF de la historia clínica del hospital y La Ronda la organiza sola.'},
  {t:'Primera pantalla: el Resumen',x:'Al abrir un paciente ves el Resumen: estado actual, historia del último ingreso, lista de problemas, tendencias de laboratorio, hitos y pendientes. Es una lectura automática; verifícala siempre con la historia original.'},
  {t:'Las demás secciones',x:'Ingreso, Evoluciones, Plan, Interconsultas, Paraclínicos, Imágenes y Pendientes: cada uno en su sección. Notas aclaratorias: corrigen o agregan algo a un folio ya emitido, anclado a ese folio. Cronología: todo en orden de fecha, con filtros y buscador. Importar PDF: suma documentos nuevos sin borrar nada.'},
  {t:'Cómo se leen las fechas',x:'Cada registro usa la fecha en que se hizo, nunca la de impresión del PDF. Si la app no logra leerla, la marca con “~” para que la revises.'},
@@ -3461,9 +3522,9 @@ function tourPlace(el){
 function tourStart(auto){tourI=0;tourShow();}
 window.addEventListener('resize',function(){if(document.getElementById('tour'))tourShow();});
 
-/* ===== v14/v31: cuenta Limonapp con Supabase Auth (Google) + sincronización (Netlify Functions + Blobs) ===== */
+/* ===== v14/v31: cuenta La Ronda con Supabase Auth (Google) + sincronización (Netlify Functions + Blobs) ===== */
 var G={st:'off',msg:'',busy:false,t:null,ok:false,uid:'',uidFor:''};
-/* v31: dirección y clave PÚBLICA (publishable) del proyecto Supabase 'Limonapp'. Son públicas por diseño; nunca poner aquí la clave secret/service_role. */
+/* v31: dirección y clave PÚBLICA (publishable) del proyecto Supabase 'La Ronda'. Son públicas por diseño; nunca poner aquí la clave secret/service_role. */
 var SB_URL='https://lwfsydrtxukbbviocrvv.supabase.co',SB_KEY='sb_publishable_l--NvMaDY0poJC4oWgHsxA_PvA7XiMv';
 var SB={c:null,u:null};
 function gSt(){try{return JSON.parse(localStorage.getItem('rot_gsync')||'null')||{};}catch(e){return {};}}
@@ -3518,10 +3579,10 @@ function gSync(manual){
   }
   var key=G.uid;if(!key){gUi('err','No pude identificar tu cuenta. Cierra sesión y vuelve a entrar.');return Promise.resolve();}
   if(G.busy){G.again=true;return Promise.resolve();}
-  if(gSt().uid!==key)gSet({uid:key,last:''});
+  if(gSt().uid!==key){if(gSt().uid)lrWipeLocal();gSet({uid:key,last:''});}
   G.busy=true;gUi('busy','Sincronizando…');
   var mod0=db.meta.mod||'';
-  function push(){var snap=JSON.stringify(db),sm=db.meta.mod||'';return gPut(snap).then(function(){gSet({last:sm});});}
+  function push(){var snap=JSON.stringify(lrSnap()),sm=db.meta.mod||'';return gPut(snap).then(function(){gSet({last:sm});});}
   return gGet().then(function(rd){
     var lm=db.meta.mod||'',ls=gSt().last||'';
     if(lm!==mod0){G.again=true;return '';}            /* cambiaste algo mientras consultaba: reintento luego */
@@ -3533,8 +3594,8 @@ function gSync(manual){
       return manual?'Todo al día.':'';
     }
     try{localStorage.setItem(KEY+'_antes',JSON.stringify(db));}catch(e){}
-    if(!ls&&!lm){db=rd;db.meta=db.meta||{};db.meta.mod=rm;persist();ensureBase();gSet({last:rm});return 'Traje tus datos desde tu cuenta.';}   /* dispositivo sin ediciones propias */
-    if(ls&&lm<=ls){db=rd;db.meta=db.meta||{};db.meta.mod=rm;persist();ensureBase();gSet({last:rm});return 'Traje los cambios hechos en otro dispositivo.';}
+    if(!ls&&!lm){db=lrKeepShared(rd);db.meta=db.meta||{};db.meta.mod=rm;persist();ensureBase();gSet({last:rm});return 'Traje tus datos desde tu cuenta.';}   /* dispositivo sin ediciones propias */
+    if(ls&&lm<=ls){db=lrKeepShared(rd);db.meta=db.meta||{};db.meta.mod=rm;persist();ensureBase();gSet({last:rm});return 'Traje los cambios hechos en otro dispositivo.';}
     mergeDb(db,rd);db.meta.mod=new Date().toISOString();persist();
     return push().then(function(){return 'Había cambios en los dos lados: los combiné (no se perdió nada; lo borrado en un lado puede reaparecer).';});
   }).then(function(m){G.busy=false;G.tries=0;gSet({when:new Date().toISOString()});gUi('ok','');if(m)toast(m);render();if(G.again){G.again=false;gAuto();}})
@@ -3552,7 +3613,7 @@ function gOnSess(ev,s){
   SB.u=nu;G.ok=true;
   if(!nu){
     if(old){tReset();G.busy=false;G.uid='';G.uidFor='';gUi('off','');toast('Sesión cerrada. Tus datos siguen en este dispositivo.');}
-    else{renderTabs();if(S.view==='backup'||S.view==='team')render();}
+    else{renderTabs();render();}
     return;
   }
   if(old&&old.id===nu.id)return;                    /* renovación de token u otro aviso: la persona sigue siendo la misma */
@@ -3571,15 +3632,15 @@ function gBoot(){
 function gCard(){
   var h='<div class="card"><h3>Cuenta y sincronización</h3>';
   if(!gAvail()){
-    return h+'<div class="small muted">La cuenta y la sincronización funcionan en el sitio publicado de Limonapp (no en esta vista previa). Entra desde la dirección de tu sitio.</div></div>';
+    return h+'<div class="small muted">La cuenta y la sincronización funcionan en el sitio publicado de La Ronda (no en esta vista previa). Entra desde la dirección de tu sitio.</div></div>';
   }
   var u=gUser();
-  h+='<div class="small muted">Con tu cuenta de Google tus datos se guardan en el servidor de esta app, ligados a ti, y los abres en cualquier dispositivo. Las iniciales, la cama y el contenido de las historias que importes quedan allí: no escribas nombres, cédulas ni teléfonos.</div>';
-  if(!gCons())h+='<label style="flex-direction:row;align-items:flex-start;gap:8px"><input type="checkbox" data-a="gCons" aria-label="Acepto"><span class="small">Entiendo que mis datos clínicos se guardarán en el servidor de Limonapp, asociados a mi cuenta, y que soy responsable de no incluir datos que identifiquen a pacientes.</span></label>';
+  h+='<div class="small muted">Con tu cuenta de Google tus datos se guardan en el servidor de esta app, ligados a ti, y los abres en cualquier dispositivo. Allí quedan los pacientes con su nombre, documento y notas: úsalos solo para su atención.</div>';
+  if(!gCons())h+='<label style="flex-direction:row;align-items:flex-start;gap:8px"><input type="checkbox" data-a="gCons" aria-label="Acepto"><span class="small">Entiendo que los datos de mis pacientes (nombre, documento e información clínica) se guardarán en el servidor de La Ronda, asociados a mi cuenta y a los equipos con los que comparta censos.</span></label>';
   h+='<div class="small muted"><a href="privacidad.html" target="_blank" rel="noopener">Política de privacidad</a> · <a href="terminos.html" target="_blank" rel="noopener">Términos de servicio</a></div>';
   if(u){
     h+='<div class="note">'+(G.st==='busy'?'Sincronizando…':G.st==='err'?esc(G.msg):'Sesión iniciada: '+esc(u.email||'')+(gSt().when?'. Última sincronización: '+esc(fmt(gSt().when)):''))+'</div>';
-    h+='<div class="row"><button class="btn primary" data-a="gSync"'+(gCons()?'':' disabled')+'>Sincronizar ahora</button><button class="btn danger" data-a="gLogout">Cerrar sesión</button></div>';
+    h+='<div class="row"><button class="btn primary" data-a="gSync"'+(gCons()?'':' disabled')+'>Sincronizar ahora</button>'+(S.confirm==='logout'?'<button class="btn danger" data-a="gLogout">Confirmar: cerrar sesión y borrar los pacientes de este dispositivo</button>':'<button class="btn danger" data-a="gLogout">Cerrar sesión</button>')+'</div>';
     h+='<div class="small muted">Se sincroniza solo unos segundos después de cada cambio. Si borras todo aquí, también se borra en tu cuenta en la siguiente sincronización.</div>';
   }else{
     h+='<div class="row"><button class="btn primary" data-a="gLogin"'+(G.ok?'':' disabled')+'>'+(G.ok?'Entrar con Google':'Cargando…')+'</button></div>';
@@ -3606,13 +3667,13 @@ function pixTitle(h){
     x+=6;
   }
   var w=x-1+1;
-  return '<svg class="pixt" viewBox="0 0 '+(w+1)+' 8" height="'+h+'" role="img" aria-label="Limonapp" shape-rendering="crispEdges">'+s+y+'</svg>';
+  return '<svg class="pixt" viewBox="0 0 '+(w+1)+' 8" height="'+h+'" role="img" aria-label="La Ronda" shape-rendering="crispEdges">'+s+y+'</svg>';
 }
 var LEMON=['....GG....','...GG.....','..YYYYYY..','.YYWYYYYY.','YYWYYYYYYY','YYYYYYYYYY','YYYYYYYYYD','.YYYYYYDD.','..YYDDDD..'];
 function pixLemon(px){return '<img class="pixl" src="'+IMG.logoL+'" height="'+px+'" width="'+px+'" alt="" aria-hidden="true">';}
 function pxOn(){return false;}
 function pxApply(){document.documentElement.classList.toggle('px',pxOn());var b=document.getElementById('pxBtn');if(b)b.setAttribute('aria-pressed',pxOn()?'true':'false');}
-function brandInit(){var h=document.querySelector('.brand h1');if(h)h.textContent='Limonapp';}
+function brandInit(){var h=document.querySelector('.brand h1');if(h)h.textContent='La Ronda';}
 /* ----- asistente de ayuda (sin IA: respuestas escritas de antemano) ----- */
 var HELP=[
  {t:'Crear un servicio o rotación',kw:['servicio','rotacion','crear servicio','nueva rotacion','agregar servicio','nuevo servicio'],a:'En la pestaña Servicios, abajo, está la tarjeta “Nuevo servicio o rotación”: escribe el nombre (Urología, Cirugía pediátrica…) y toca Agregar. Para renombrarlo o borrarlo, entra al servicio.',go:[['Ir a Servicios','nav:services']]},
@@ -3643,7 +3704,7 @@ var HELP=[
  {t:'Pendientes del turno',kw:['pendientes','tareas','por hacer','lista de tareas','turno'],a:'Dentro de cada paciente, la sección Pendientes guarda sus tareas. La pestaña Pendientes (arriba) reúne las de todos tus pacientes activos.',go:[['Ir a Pendientes','nav:tasks']]},
  {t:'Entrega de turno',kw:['entrega','entrega de turno','reporte','copiar entrega','handoff'],a:'En la pestaña Entrega se arma un texto con tus pacientes activos y sus pendientes. Elige el servicio y toca copiar para pegarlo donde lo necesites.',go:[['Ir a Entrega','nav:handoff']]},
  {t:'Respaldo y restaurar',kw:['respaldo','backup','copia de seguridad','restaurar','recuperar','exportar','guardar copia'],a:'En Cuenta toca “Generar respaldo” y copia el texto (guárdalo en tus notas o envíatelo). Para restaurar, pégalo en “Importar”: reemplaza lo que haya en ese dispositivo. Hazlo con frecuencia, sobre todo antes de borrar datos del navegador.',go:[['Ir a Cuenta','nav:backup']]},
- {t:'Iniciar sesión y sincronizar',kw:['login','logeo','sesion','iniciar sesion','entrar','cuenta','google','sincronizar','sincronizacion','correo','registrarme','registrar'],a:'Ve a Cuenta → “Cuenta y sincronización”. Marca el aviso de datos y toca “Entrar con Google”. Desde ahí tus datos se guardan en tu cuenta y se sincronizan solos unos segundos después de cada cambio. Funciona en el sitio publicado de Limonapp.',go:[['Ir a Cuenta','nav:backup']]},
+ {t:'Iniciar sesión y sincronizar',kw:['login','logeo','sesion','iniciar sesion','entrar','cuenta','google','sincronizar','sincronizacion','correo','registrarme','registrar'],a:'Ve a Cuenta → “Cuenta y sincronización”. Marca el aviso de datos y toca “Entrar con Google”. Desde ahí tus datos se guardan en tu cuenta y se sincronizan solos unos segundos después de cada cambio. Funciona en el sitio publicado de La Ronda.',go:[['Ir a Cuenta','nav:backup']]},
  {t:'Mis datos no aparecen en otro dispositivo',kw:['otro dispositivo','otro celular','otro computador','no aparecen','no sincroniza','no se sincroniza','celular','computador'],a:'Entra al mismo sitio, ve a Cuenta e inicia sesión con la misma cuenta. Marca el aviso de datos y toca “Sincronizar ahora”. Si ese dispositivo tenía datos propios, la app los combina con los de tu cuenta sin borrar nada.',go:[['Ir a Cuenta','nav:backup']]},
  {t:'Cerrar sesión',kw:['cerrar sesion','salir','logout','desconectar'],a:'En Cuenta → “Cuenta y sincronización” toca “Cerrar sesión”. Tus datos siguen en ese dispositivo y en tu cuenta.',go:[['Ir a Cuenta','nav:backup']]},
  {t:'Instalar la app en el celular',kw:['instalar','pantalla de inicio','app movil','instalarla','icono','pwa','android','iphone','añadir'],a:'iPhone (Safari): abre limonappp.netlify.app, toca Compartir (cuadrado con flecha hacia arriba), desliza el menú y toca “Añadir a pantalla de inicio”; si no aparece, toca “Ver más”. Luego “Añadir”. Android (Chrome): abre la página, toca el menú de tres puntos arriba a la derecha → “Instalar app” (o “Añadir a la pantalla de inicio”) → “Instalar”. Se abre como una app normal.',go:[]},
@@ -3656,7 +3717,7 @@ var HELP=[
  {t:'Consulta externa (primera vez o control)',kw:['consulta','consulta externa','primera vez','control','ambulatoria','ambulatorio'],a:'Dentro de un paciente toca “+ Consulta externa” (o crea el paciente con atención “Consulta externa”). Eliges si es primera vez o control, escribes el médico que atiende y la historia. Queda en la Cronología marcada como consulta externa, junto con urgencias y hospitalización; ahí puedes filtrar por tipo de atención.'},
  {t:'Exportar el censo a Word',kw:['censo','word','docx','exportar','imprimir','descargar historia'],a:'En un servicio toca “Exportar censo (Word)”: descarga un documento con una tabla de camas y, por paciente, todo en orden cronológico (ingreso, evoluciones, consultas, interconsultas, paraclínicos, imágenes, notas aclaratorias y pendientes). Dentro de un paciente, “Exportar HC (Word)” baja solo su historia. Lleva solo iniciales y los últimos 3 dígitos de la HC. Las fotos de las imágenes no van en el documento, solo sus lecturas.'},
  {t:'Procedimientos en el plan',kw:['procedimiento','procedimientos','cups','cirugia','solicitar procedimiento'],a:'En el Plan, el Ingreso, las Evoluciones y la Consulta hay una casilla “Procedimientos solicitados”: escribe uno por línea. Debajo puedes buscar en el catálogo (código CUPS o nombre) y tocar el resultado para añadirlo. Si no aparece, déjalo escrito a mano; se guarda igual y sale en el censo en Word.'},
- {t:'Lector de historias con IA',kw:['ia','inteligencia artificial','gemini','pdf','historia','importar','diagnostico'],a:'Si iniciaste sesión, al subir un PDF de historia clínica Limonapp usa Gemini (de Google) para identificar el diagnóstico actual, el contexto (hospitalizado, consulta externa o egresado) y el motivo de ingreso. La primera vez te pide aceptar. Se envía solo el texto clínico, sin nombre, cédula ni teléfono, y no se guarda. Cada dato que propone la IA se acepta solo si su cita está en el PDF, y siempre puedes corregirlo antes de guardar. Si la IA falla o llegas al límite del día, la app usa el lector básico.'},
+ {t:'Lector de historias con IA',kw:['ia','inteligencia artificial','gemini','pdf','historia','importar','diagnostico'],a:'Si iniciaste sesión, al subir un PDF de historia clínica La Ronda usa Gemini (de Google) para identificar el diagnóstico actual, el contexto (hospitalizado, consulta externa o egresado) y el motivo de ingreso. La primera vez te pide aceptar. Se envía solo el texto clínico, sin nombre, cédula ni teléfono, y no se guarda. Cada dato que propone la IA se acepta solo si su cita está en el PDF, y siempre puedes corregirlo antes de guardar. Si la IA falla o llegas al límite del día, la app usa el lector básico.'},
  {t:'Borrar un paciente o el ejemplo',kw:['borrar paciente','eliminar paciente','ejemplo','demo','borrar servicio'],a:'Para un paciente: abre su Resumen y toca “Borrar paciente” (pide confirmación). El paciente de ejemplo se quita desde Cuenta → “Borrar el ejemplo”.',go:[['Ir a Cuenta','nav:backup']]},
  {t:'Privacidad: qué datos no poner',kw:['privacidad','datos','nombre','cedula','telefono','seguridad','confidencial','seguro'],a:'Escribe solo iniciales, edad, cama y los 3 últimos dígitos de la historia. Nunca nombre completo, cédula, teléfono ni dirección. Si inicias sesión, tus datos quedan en el servidor de la app ligados a tu cuenta; la política de privacidad está enlazada al pie de la página.',go:[]},
  {t:'Se me perdieron los datos',kw:['perdi','perdieron','desaparecio','borraron','sin datos','vacia','recuperar datos'],a:'Los datos viven en el navegador de cada dispositivo; si borras los datos del sitio o cambias de navegador, no aparecen. Si tenías sesión iniciada, entra otra vez y toca “Sincronizar ahora”. Si tienes un respaldo, pégalo en Cuenta → Importar.',go:[['Ir a Cuenta','nav:backup']]},
@@ -3689,7 +3750,7 @@ function helpHtml(){
 function helpRender(){
   var f=document.getElementById('helpFab'),p=document.getElementById('helpBox');
   if(!f){f=document.createElement('button');f.id='helpFab';f.className='btn primary';f.setAttribute('data-a','helpToggle');f.setAttribute('aria-label','Abrir ayuda');f.innerHTML=pixLemon(20)+'<span>Ayuda</span>';document.body.appendChild(f);}
-  if(!p){p=document.createElement('div');p.id='helpBox';p.className='helpbox';p.setAttribute('role','dialog');p.setAttribute('aria-label','Ayuda de Limonapp');document.body.appendChild(p);}
+  if(!p){p=document.createElement('div');p.id='helpBox';p.className='helpbox';p.setAttribute('role','dialog');p.setAttribute('aria-label','Ayuda de La Ronda');document.body.appendChild(p);}
   p.hidden=!HB.open;f.hidden=HB.open;
   if(HB.open){var keep=(document.getElementById('helpIn')||{}).value||'';p.innerHTML=helpHtml();var i=document.getElementById('helpIn');if(i){i.value=keep;i.focus();}var b=document.getElementById('hbody');if(b)b.scrollTop=b.scrollHeight;}
 }
@@ -3700,7 +3761,7 @@ function helpAsk(q){
 }
 function helpWelcome(){
   if(HB.msgs.length)return;
-  HB.msgs.push({a:'Hola, soy Limón. Soy un asistente sencillo: no soy una IA, respondo con guías escritas de antemano sobre cómo usar Limonapp. Pregúntame con tus palabras o toca una opción.',sug:['Agregar un paciente','Importar una historia en PDF (paciente nuevo)','Iniciar sesión y sincronizar','Respaldo y restaurar','Ver el tutorial']});
+  HB.msgs.push({a:'Hola, soy Limón. Soy un asistente sencillo: no soy una IA, respondo con guías escritas de antemano sobre cómo usar La Ronda. Pregúntame con tus palabras o toca una opción.',sug:['Agregar un paciente','Importar una historia en PDF (paciente nuevo)','Iniciar sesión y sincronizar','Respaldo y restaurar','Ver el tutorial']});
 }
 function helpGoTo(t){
   HB.open=false;helpRender();
@@ -3820,7 +3881,7 @@ function tMsgHtml(m){
   else if(m.kind==='patient'){
     var p=m.pt||{},to=m.to&&tMember(m.to);
     inner='<div class="bub pt '+cls+'"><div class="bh" data-a="tSel" data-id="'+esc(m.id)+'"><strong>'+(mine?'Enviaste un paciente a '+esc(to?(tDisp(to)):'un colega'):esc(nm)+' te envía un paciente')+'</strong> <span class="muted small">'+esc(tTime(m.at))+(m.pin?' · Fijado':'')+'</span></div>'+tQuote(m)+
-      '<div class="ptc">'+(p.ini?'<div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age||'')+' a · '+esc(p.sex||'')+'</span></div>':'')+'<div class="ptx">'+esc(m.text)+'</div></div>'+
+      '<div class="ptc">'+(p.ini?'<div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age||'')+' a · '+esc(p.sex||'')+'</span></div>':'')+'<div class="ptx">'+esc(m.text)+'</div></div>'+
       '<div class="row">'+(!mine&&p.ini?(tLocalOf(m)?'<span class="muted small">Ya está en tus pacientes</span><button class="btn sm" data-a="tOpenPt" data-id="'+esc(tLocalOf(m).id)+'">Abrir</button>':'<button class="btn sm primary" data-a="tAddPt" data-id="'+esc(m.id)+'">Agregar a mis pacientes</button>'):'')+'</div></div>';
   }else if(m.kind==='file'&&m.file){
     inner='<div class="bub '+cls+'" data-a="tSel" data-id="'+esc(m.id)+'">'+(mine?'':'<div class="bn">'+esc(nm)+'</div>')+tQuote(m)+'<div class="ptc"><strong>PDF</strong> '+esc(m.file.name)+' <span class="muted small">'+Math.max(1,Math.round(m.file.size/1024))+' KB</span></div><div class="row"><button class="btn sm primary" data-a="tGetFile" data-id="'+esc(m.file.id)+'" data-n="'+esc(m.file.name)+'">Descargar</button></div><div class="bm">'+esc(tTime(m.at))+(m.pin?' · Fijado':'')+'</div></div>';
@@ -3880,7 +3941,7 @@ function tJoinCards(){return '<div class="card"><h3>Únete a un equipo</h3><div 
      '<div class="card"><h3>O crea uno nuevo</h3><label>Nombre del equipo<input id="tTeamName" maxlength="60" placeholder="Urología HUS, Internos 2026…"></label><div class="row"><button class="btn" data-a="tCreate">Crear equipo</button></div><div class="small muted">Recibirás un código para invitar a tus colegas.</div></div>';}
 function viewTeam0(){
   var h='<h2>Equipo</h2>';
-  if(!gAvail())return h+'<div class="card"><div class="small muted">Los perfiles, el equipo y el chat funcionan en el sitio publicado de Limonapp, con tu cuenta iniciada (no en esta vista previa).</div></div>';
+  if(!gAvail())return h+'<div class="card"><div class="small muted">Los perfiles, el equipo y el chat funcionan en el sitio publicado de La Ronda, con tu cuenta iniciada (no en esta vista previa).</div></div>';
   if(!gUser())return h+'<div class="card"><p>Para tener perfil, equipo y chat con tus colegas, inicia sesión.</p><div class="row"><button class="btn primary" data-a="gLogin"'+(G.ok?'':' disabled')+'>'+(G.ok?'Entrar con Google':'Cargando…')+'</button></div></div>';
   if(!gCons())return h+'<div class="card"><p>Antes de usar el equipo, acepta el aviso de datos en la pestaña Cuenta (tarjeta “Cuenta y sincronización”).</p><div class="row"><button class="btn primary" data-a="nav" data-v="backup">Ir a Respaldo</button></div></div>';
   if(!T.loaded){setTimeout(tLoad,0);return h+'<div class="card"><div class="small muted">'+(T.err?esc(T.err)+' ':'Cargando…')+'</div>'+(T.err?'<div class="row"><button class="btn sm" data-a="tRetry">Reintentar</button></div>':'')+'</div>';}
@@ -3977,7 +4038,7 @@ document.addEventListener('change',function(e){var el=e.target;if(el&&el.id==='t
 function tErrToast(e){toast(tErr(e));}
 var AT={
  ptSend:function(el){
-   if(!gAvail()||!gOn()){toast('Para enviar pacientes inicia sesión en el sitio de Limonapp.');return;}
+   if(!gAvail()||!gOn()){toast('Para enviar pacientes inicia sesión en el sitio de La Ronda.');return;}
    if(!gCons()){toast('Acepta primero el aviso de datos en Cuenta.');return;}
    var p=pat(el.dataset.id||S.patientId);if(!p)return;
    if(!T.loaded){tLoad().then(function(){if(!T.team){toast('Primero crea o únete a un equipo.');go('team');}else tModal(p);});return;}
@@ -4022,7 +4083,7 @@ var AT={
  tJoin:function(){tApi({action:'join',code:val('tCode')}).then(function(j){if(!T.teams.some(function(x){return x.code===j.team.code;}))T.teams.push(j.team);tSwitch(j.team.code);toast('Te uniste al equipo.');return tPoll(true);}).then(function(){render();}).catch(tErrToast);},
  tAskLeave:function(){T.confirmLeave=true;render();},
  tLeave:function(){var lc=T.team.code;tApi({action:'leave',team:lc}).then(function(){T.teams=T.teams.filter(function(x){return x.code!==lc;});delete T.cache[lc];T.team=null;tSwitch(T.teams[0]&&T.teams[0].code);toast('Saliste del equipo.');renderTabs();render();}).catch(tErrToast);},
- tInvite:function(){tClip('Únete a mi equipo en Limonapp ('+location.origin+'): entra a la pestaña Equipo y escribe el código '+T.team.code+'.','Invitación copiada.');},
+ tInvite:function(){tClip('Únete a mi equipo en La Ronda ('+location.origin+'): entra a la pestaña Equipo y escribe el código '+T.team.code+'.','Invitación copiada.');},
  tTab:function(el){T.tab=el.dataset.id;T.confirmLeave=false;render();},
  tConv:function(el){T.conv=el.dataset.id;tMarkSeen();tUnreadCalc();renderTabs();render();},
  tOpenChat:function(el){T.tab='chat';T.conv=el.dataset.id;tMarkSeen();tUnreadCalc();renderTabs();render();},
@@ -4071,12 +4132,12 @@ TOUR=[
  {big:'intro',t:'Tu cuaderno de turno, *ahora con IA*',x:'Servicios, pacientes, notas y pendientes en un solo lugar. El recorrido dura un par de minutos: toca “Siguiente” o haz lo que pide cada paso. Puedes repetirlo cuando quieras con el botón “Tutorial”.'},
  {s:'#tabs',ic:'tabs',k:'Navegación',t:'Las *cinco* pestañas',x:'Servicios es donde viven tus rotaciones y sus pacientes. Pendientes reúne lo que falta por hacer de todos tus pacientes. Entrega prepara el texto para el cambio de turno. Equipo es para tu perfil, tus colegas y el chat. Cuenta guarda tu sesión, la sincronización, el respaldo y la apariencia.'},
  {s:'.pcard[data-a=openService]',pre:'services',wait:'openService',ic:'layers',k:'Navegación',t:'Cada rotación es un *servicio*',x:'Urología, Cirugía pediátrica, Medicina interna… Toca uno para ver sus pacientes. Abajo puedes crear los servicios que te hagan falta.',tip:'Al tocarlo pasas solo al siguiente paso.'},
- {s:'[data-a=newPatient]',pre:'service',ic:'plus',k:'Pacientes',t:'Agrega un *paciente*',x:'Dentro de un servicio toca “+ Paciente”. Puedes escribir solo las iniciales, la edad y la cama, o soltar el PDF de la historia clínica del hospital para que Limonapp lo lea y lo organice por ti.',tip:'Nunca escribas nombre, cédula ni teléfono.'},
+ {s:'[data-a=newPatient]',pre:'service',ic:'plus',k:'Pacientes',t:'Agrega un *paciente*',x:'Dentro de un servicio toca “+ Paciente”. Puedes escribir solo las iniciales, la edad y la cama, o soltar el PDF de la historia clínica del hospital para que La Ronda lo lea y lo organice por ti.',tip:'Nunca escribas nombre, cédula ni teléfono.'},
  {s:'.pgem',pre:'services',ic:'spark',k:'Potenciado con Gemini',t:'*Gemini* lee la historia contigo',x:'Con tu sesión iniciada, al importar un PDF Gemini identifica el diagnóstico principal, el contexto de la atención (hospitalizado, consulta externa o egreso) y el motivo. El resto lo ordena el lector de la app, y cada dato que propone la IA va respaldado por una cita textual de la historia.',tip:'Solo viaja texto sin nombre ni cédula. Revisa siempre antes de guardar.'},
  {s:'#tabs [data-v=tasks]',pre:'services',ic:'check',k:'Pendientes',t:'Los pendientes *se arman solos*',x:'Los laboratorios e imágenes solicitados, las interconsultas sin respuesta y las juntas médicas pedidas se anotan en Pendientes, agrupados por servicio, hasta que los resuelvas.'},
  {s:'.chips2',pre:'services',ic:'layers',k:'Dónde atiendes',t:'Hospitalización, *consulta externa* y urgencias',x:'Además de tus servicios de hospitalización tienes Consulta externa (primera vez o control) y Urgencias, con triage, observación y el paso a hospitalización cuando el paciente se queda. Un mismo paciente puede aparecer en varios ámbitos y su cronología los junta.'},
  {s:'[data-a=toCalc]',pre:'services',ic:'chart',k:'Herramientas',t:'*Calculadoras* y escalas',x:'Decenas de calculadoras y escalas clínicas, ordenadas por especialidad: líquidos y electrolitos, insulina, dosis pediátricas por peso y más. Cada una muestra cómo se calcula y de qué guía sale.'},
- {s:'[data-a=toAiepi]',pre:'services',ic:'file',k:'Pediatría',t:'*AIEPI* a la mano',x:'Un acceso directo a la Herramienta Clínica de Primera Infancia del Ministerio de Salud, con sus módulos y su calculadora de dosis, junto a las calculadoras pediátricas de Limonapp.'},
+ {s:'[data-a=toAiepi]',pre:'services',ic:'file',k:'Pediatría',t:'*AIEPI* a la mano',x:'Un acceso directo a la Herramienta Clínica de Primera Infancia del Ministerio de Salud, con sus módulos y su calculadora de dosis, junto a las calculadoras pediátricas de La Ronda.'},
  {s:'#cbFab',pre:'services',ic:'help',k:'Emergencias',t:'El *código azul* siempre a un toque',x:'El botón azul flotante está en toda la app. Tiene una pestaña para adulto, pediátrico, embarazada y recién nacido, con reloj de ciclos de 2 minutos, registro de choques y medicamentos, y dosis por peso en pediatría y neonatos. Es un resumen de apoyo basado en las guías AHA/AAP 2025: no reemplaza el protocolo de tu institución.'},
  {ic:'file',k:'Medicamentos',t:'El *recetario* de fármacos',x:'Cada medicamento tiene su ficha: mecanismo, dosis en adultos y niños con cálculo por peso, ajustes, seguridad, interacciones, monitoreo y las fuentes de donde sale cada dato. Es un borrador que seguimos verificando, por eso empieza apagado: actívalo en Cuenta para consultarlo.',tip:'Cada dato dice si viene de una etiqueta oficial, de una guía o de otras fuentes.'},
  {s:'.pcard[data-a=openPatient]',pre:'service',wait:'openPatient',ic:'file',k:'Pacientes',t:'Abre la *ficha*',x:'Toca un paciente para abrir su ficha. Si un colega te lo compartió, verás la marca “Compartido” y cuándo se actualizó por última vez.'},
@@ -4090,10 +4151,10 @@ TOUR=[
  {s:'#tabs [data-v=team]',ic:'users',k:'Equipo',t:'Tus *colegas*, en la app',x:'Con tu sesión iniciada creas tu perfil, te unes a un equipo con un código y chateas con tus colegas. El indicador de color de arriba muestra si estás en turno (verde), en descanso (ámbar) o fuera de turno (rojo).'},
  {s:'#tabs [data-v=backup]',ic:'cloud',k:'Tus datos',t:'Tu cuenta y tus *datos*',x:'Sin iniciar sesión, todo queda solo en este dispositivo, así que haz respaldos seguido. En Cuenta, “Cuenta y sincronización” te deja entrar con Google para tener tus datos en cualquier dispositivo. Ahí mismo cambias la apariencia (color, letra y tamaño del texto) y activas el recetario.',tip:'Nunca escribas nombres, cédulas ni teléfonos de pacientes.'},
  {s:'.tools',ic:'palette',k:'Arriba a la derecha',t:'*Buscar*, actualizar y tema',x:'Buscar encuentra pacientes, camas y secciones al instante (también con Ctrl o ⌘ + K). Actualizar recarga la app cuando sale una versión nueva. Tutorial repite esta guía. Tema cambia entre oscuro y claro, y Alemán muestra u oculta los textos en alemán.'},
- {ic:'phone',k:'Instalar en el celular',t:'Agrégala al inicio del *iPhone*',x:'1) Abre limonappp.netlify.app en Safari (no en Chrome ni dentro de otra app). 2) Toca el botón Compartir, el cuadrado con una flecha hacia arriba, en la barra de abajo. 3) Desliza el menú hacia arriba y toca “Añadir a pantalla de inicio”. Si no la ves, toca “Ver más”. 4) Deja el nombre “Limonapp” y toca “Añadir”, arriba a la derecha.',tip:'Después ábrela desde su ícono: se ve como una app normal, a pantalla completa.'},
+ {ic:'phone',k:'Instalar en el celular',t:'Agrégala al inicio del *iPhone*',x:'1) Abre limonappp.netlify.app en Safari (no en Chrome ni dentro de otra app). 2) Toca el botón Compartir, el cuadrado con una flecha hacia arriba, en la barra de abajo. 3) Desliza el menú hacia arriba y toca “Añadir a pantalla de inicio”. Si no la ves, toca “Ver más”. 4) Deja el nombre “La Ronda” y toca “Añadir”, arriba a la derecha.',tip:'Después ábrela desde su ícono: se ve como una app normal, a pantalla completa.'},
  {ic:'phone',k:'Instalar en el celular',t:'Agrégala al inicio de *Android*',x:'1) Abre limonappp.netlify.app en Chrome. 2) Toca el menú de los tres puntos, arriba a la derecha. 3) Toca “Instalar app” (en algunos celulares dice “Añadir a la pantalla de inicio”). 4) Confirma con “Instalar”. El ícono aparece en tu pantalla de inicio y en el cajón de aplicaciones.',tip:'Si no ves “Instalar app”, recarga la página con el botón Actualizar y vuelve a abrir el menú.'},
  {s:'#helpFab',ic:'help',k:'Ayuda',t:'Cuando te *pierdas*',x:'El botón “Ayuda”, con el limón, responde dudas de uso con guías escritas de antemano. Escríbele con tus palabras. Y si algo falla o tienes una idea, la barra “Enviar sugerencia” del final de Servicios llega directo a quien hace la app.'},
- {big:'outro',t:'Listo: ya sabes *lo esencial*',x:'Importa tu primera historia desde un servicio y deja que Limonapp haga el trabajo pesado. Cuando dudes, el limón de Ayuda te acompaña.'}
+ {big:'outro',t:'Listo: ya sabes *lo esencial*',x:'Importa tu primera historia desde un servicio y deja que La Ronda haga el trabajo pesado. Cuando dudes, el limón de Ayuda te acompaña.'}
 ];
 var tourBusy=false;
 function tourFirstPatient(){var ps=db.patients.filter(function(p){return p.active;});return (S.serviceId&&ps.filter(function(p){return p.serviceId===S.serviceId;})[0])||ps[0]||db.patients[0];}
@@ -4122,9 +4183,9 @@ var tourPct=0;
 function tourStage(st){
   var intro=st.big==='intro',lg=(document.documentElement.getAttribute('data-theme')==='dark')?IMG.logo:IMG.logoL,h='';
   h+='<div class="tlogo"><img src="'+lg+'" alt="" width="92" height="86">'+(intro?'<svg class="tecg" viewBox="0 0 220 28" aria-hidden="true"><path d="M0 14h70l8-10 10 22 9-18 6 6h117" pathLength="1"/></svg>':'')+'</div>';
-  h+='<div class="tk">'+(intro?'Bienvenido a Limonapp':'Todo en orden')+'</div><h3 id="tourT" class="tbig">'+tourFmt(st.t)+'</h3><p>'+esc(st.x)+'</p>';
-  if(intro)h+='<div class="tfeat"><span style="--d:.25s">'+tourIc('layers')+'Servicios y pacientes</span><span style="--d:.4s">'+tourIc('spark')+'Historias leídas con Gemini</span><span style="--d:.55s">'+tourIc('check')+'Pendientes automáticos</span></div>';
-  h+='<div class="row tbtns">'+(intro?'<button class="btn ghost" data-a="tourSkip">Ahora no</button><button class="btn primary tgo" data-a="tourNext">Empezar recorrido</button>':'<button class="btn ghost" data-a="tourPrev">Atrás</button><button class="btn primary tgo" data-a="tourSkip">Empezar a usar Limonapp</button>')+'</div>';
+  h+='<div class="tk">'+(intro?'Bienvenido a La Ronda':'Todo en orden')+'</div><h3 id="tourT" class="tbig">'+tourFmt(st.t)+'</h3><p>'+esc(st.x)+'</p>';
+  if(intro)h+='<div class="tfeat"><span style="--d:.25s">'+tourIc('layers')+'Censos por área y día</span><span style="--d:.4s">'+tourIc('spark')+'Historias leídas con Gemini</span><span style="--d:.55s">'+tourIc('check')+'Plantillas e insumos con código</span></div>';
+  h+='<div class="row tbtns">'+(intro?'<button class="btn ghost" data-a="tourSkip">Ahora no</button><button class="btn primary tgo" data-a="tourNext">Empezar recorrido</button>':'<button class="btn ghost" data-a="tourPrev">Atrás</button><button class="btn primary tgo" data-a="tourSkip">Empezar a usar La Ronda</button>')+'</div>';
   if(!intro){var c='';for(var k=0;k<26;k++){c+='<i style="--x:'+Math.round(Math.random()*100)+'%;--d:'+(Math.random()*1.2).toFixed(2)+'s;--r:'+Math.round(Math.random()*360)+'deg;--c:var(--cf'+(k%4)+')"></i>';}h+='<div class="tconf" aria-hidden="true">'+c+'</div>';}
   return h;
 }
@@ -4212,14 +4273,14 @@ function fbSend(){
   if(FB.txt.trim().length<5){FB.msg='Escribe al menos unas palabras.';FB.err=1;fbModal();return;}
   if(!gOn()){
     FB.mail=1;FB.msg='Se abrió tu correo con el mensaje listo. Si no se abrió, toca “Copiar el texto” y envíalo a '+FBMAIL+'.';FB.err=0;fbModal();
-    try{location.href='mailto:'+FBMAIL+'?subject='+encodeURIComponent('Limonapp: '+fbTitle(FB.tipo))+'&body='+encodeURIComponent(fbMailBody());}catch(e){}
+    try{location.href='mailto:'+FBMAIL+'?subject='+encodeURIComponent('La Ronda: '+fbTitle(FB.tipo))+'&body='+encodeURIComponent(fbMailBody());}catch(e){}
     return;
   }
   FB.busy=1;FB.msg='';fbModal();
   var b=fbCtx();b.tipo=FB.tipo;b.texto=FB.txt;
   gTokenP().then(function(t){return fetch('/api/feedback',{method:'POST',headers:{Authorization:'Bearer '+t,'content-type':'application/json'},body:JSON.stringify(b)});})
   .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok)throw new Error(j.error||('Error '+r.status));return j;});})
-  .then(function(){FB.busy=0;FB.sent=1;FB.txt='';FB.msg='Recibido. Gracias por ayudar a mejorar Limonapp.';FB.err=0;fbModal();})
+  .then(function(){FB.busy=0;FB.sent=1;FB.txt='';FB.msg='Recibido. Gracias por ayudar a mejorar La Ronda.';FB.err=0;fbModal();})
   .catch(function(e){FB.busy=0;FB.err=1;FB.mail=1;var m=String(e&&e.message||e);FB.msg=(/Failed to fetch|NetworkError|Load failed/i.test(m)?'No pude enviarlo (¿sin conexión?).':m)+' Puedes enviarlo por correo con “Copiar el texto”.';fbModal();});
 }
 AT.fbOpen=function(){fbOpen();};
@@ -4310,7 +4371,7 @@ function sStable(o){if(o===null||typeof o!=='object')return JSON.stringify(o);if
 function sHash(s){var h=5381,i;for(i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return h+':'+s.length;}
 function scrubV(v,k){if(typeof v==='string')return k==='id'?v:ptScrub(v);if(Array.isArray(v))return v.map(function(x){return scrubV(x);});if(v&&typeof v==='object'){var o={};Object.keys(v).forEach(function(q){o[q]=scrubV(v[q],q);});return o;}return v;}
 var PNOSYNC={rnx:1,hcn:1,hc:1,id:1,serviceId:1,sh:1,demo:1,active:1,exitAt:1};
-function shItems(p){
+function shItems_0(p){
   var it={},o={};Object.keys(p).forEach(function(k){if(!PNOSYNC[k])o[k]=p[k];});it.p=scrubV(o);
   db.entries.forEach(function(e){if(e.patientId!==p.id)return;var c={};Object.keys(e).forEach(function(k){if(k!=='patientId')c[k]=e[k];});it['e:'+e.id]=scrubV(c);});
   db.tasks.forEach(function(t){if(t.patientId!==p.id)return;var c={};Object.keys(t).forEach(function(k){if(k!=='patientId')c[k]=t[k];});it['t:'+t.id]=scrubV(c);});
@@ -4322,7 +4383,7 @@ function shDiff(p){
   Object.keys(p.sh.base).forEach(function(k){if(!(k in cur)){ch[k]={v:null,m:now,h:''};n++;}});
   return {ch:ch,n:n};
 }
-function spSet(p,k,v){
+function spSet_0(p,k,v){
   if(k==='p'){if(!v)return;Object.keys(p).forEach(function(f){if(!PNOSYNC[f]&&!(f in v))delete p[f];});Object.keys(v).forEach(function(f){p[f]=v[f];});return;}
   var arr=k.charAt(0)==='e'?db.entries:db.tasks,id=k.slice(2),i=-1;
   arr.forEach(function(x,j){if(x.id===id)i=j;});
@@ -4399,6 +4460,7 @@ viewPatient=function(){
   var h=_vp.apply(this,arguments),p=pat(S.patientId);
   if(!p||!p.sh)return h;
   var u=p.sh.upd;
+  if(p.sh.area){var sv0=svc(p.serviceId);return (u?'<div class="note shb">Actualizado por '+esc(u.by||'un colega')+' ('+u.n+' cambio'+(u.n===1?'':'s')+', '+esc(fmt(u.at))+'). <button class="btn sm" data-a="spSeen">Entendido</button></div>':'')+h.replace('<div class="solo">','<div class="solo">'+shLogHtml(p));}
   return '<div class="note shb"><strong>Paciente compartido.</strong> '+(p.sh.gone?'Ya no tienes acceso a las actualizaciones.':'Los cambios que hagas llegan a tus colegas y los de ellos a ti.')+
     (u?' <span class="warn-t">Actualizado por '+esc(u.by||'un colega')+' ('+u.n+' cambio'+(u.n===1?'':'s')+', '+esc(fmt(u.at))+').</span> <button class="btn sm" data-a="spSeen">Entendido</button>':'')+
     ' <button class="btn sm ghost" data-a="spOff">Dejar de compartir conmigo</button></div>'+shLogHtml(p)+h;
@@ -4457,13 +4519,13 @@ function gResHtml(q){
   var r=gMatch(q);
   if(!r.length)return '<div class="small muted">Ningún paciente coincide con “'+esc(q)+'”.</div>';
   return r.map(function(p){var sv=svc(p.serviceId);
-    return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+'</span></div><span class="pill '+esc(p.sev)+'">'+esc(p.sev)+'</span></div><div class="small">HC '+esc(p.hcn||(p.hc?'…'+p.hc:'sin número'))+' · '+esc(sv?sv.name:'')+(p.active?'':' · egresado')+'</div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div></button>';
+    return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong>'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+'</span></div><span class="pill '+esc(p.sev)+'">'+esc(p.sev)+'</span></div><div class="small">HC '+esc(p.hcn||(p.hc?'…'+p.hc:'sin número'))+' · '+esc(sv?sv.name:'')+(p.active?'':' · egresado')+'</div><div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div></button>';
   }).join('');
 }
 /* ---------- v52: paleta de busqueda y comandos (Ctrl/⌘+K) ---------- */
 var CK={on:0,q:'',i:0,it:[]};
 function ckBuild(q){
-  var n=norm(q),out=[],NV=[['Servicios','services'],['Pendientes','tasks'],['Entrega de turno','handoff'],['Equipo','team'],['Cuenta y respaldo','backup'],['Urgencias · observación','urg']];
+  var n=norm(q),out=[],NV=[['Servicios','services'],['Pendientes','tasks'],['Entrega de turno','handoff'],['Equipo','team'],['Cuenta y respaldo','backup'],['Urgencias','urg']];
   var cmds=NV.map(function(x){return {g:'Ir a',t:x[0],run:function(){go(x[1]);}};});
   cmds.push({g:'Ir a',t:'Consulta externa',run:function(){go('services',{area:'amb'});}});
   cmds.push({g:'Ir a',t:'Hospitalización',run:function(){go('services',{area:'hosp'});}});
@@ -4519,7 +4581,7 @@ S.rn={sid:null,ord:'asc',mode:'short',one:false,i:0};
 try{var _rn=JSON.parse(localStorage.getItem('rot_rn')||'{}');['ord','mode','one'].forEach(function(k){if(_rn[k]!==undefined)S.rn[k]=_rn[k];});}catch(e){}
 function rnSave(){try{localStorage.setItem('rot_rn',JSON.stringify({ord:S.rn.ord,mode:S.rn.mode,one:S.rn.one}));}catch(e){}}
 function bedSort(a,b){return String(a.bed).localeCompare(String(b.bed),undefined,{numeric:true});}
-function rnPts(){var ps=activeOf(S.rn.sid).filter(function(p){return !p.rnx;}).sort(bedSort);if(S.rn.ord==='desc')ps.reverse();return ps;}
+function rnPts_old(){var ps=activeOf(S.rn.sid).filter(function(p){return !p.rnx;}).sort(bedSort);if(S.rn.ord==='desc')ps.reverse();return ps;}
 function pTasksAll(p){
   return openTasks(p.id).map(function(t){return {id:t.id,text:t.text,r:!!t.r,k:'t'};}).concat(openICs(p.id).map(function(e){return {id:e.id,text:'Interconsulta '+(e.data.serv||'')+': '+cut(e.data.preg,140),r:false,k:'ic'};}));
 }
@@ -4563,7 +4625,7 @@ function rnText(p,mode){
 }
 function rnCard(p){
   var mode=S.rn.mode,ts=pTasksAll(p);
-  return '<div class="card rnc" id="rn_'+p.id+'"><div class="row spread"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong class="rni">'+esc(p.ini)+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+' · día '+hd(p)+'</span></div><span class="pill '+esc(p.sev)+'">'+esc(p.sev)+'</span></div>'+espHtml(p)+
+  return '<div class="card rnc" id="rn_'+p.id+'"><div class="row spread"><div class="row"><span class="bed">Cama '+esc(p.bed||'—')+'</span><strong class="rni">'+esc(pNm(p))+'</strong><span class="muted small">'+esc(p.age)+' a · '+esc(p.sex)+' · día '+hd(p)+'</span></div><span class="pill '+esc(p.sev)+'">'+esc(p.sev)+'</span></div>'+espHtml(p)+
    (p.sh&&p.sh.upd?'<div class="note warn small">Actualizado por '+esc(p.sh.upd.by||'un colega')+' ('+p.sh.upd.n+' cambio'+(p.sh.upd.n===1?'':'s')+').</div>':'')+
    rnSecs(p,mode).map(function(s){return '<div class="rns"><div class="rnh">'+esc(s[0])+'</div><div class="rnt">'+esc(s[1])+'</div></div>';}).join('')+
    '<div class="rns rnp"><div class="rnh">Pendientes'+(ts.length?' ('+ts.length+')':'')+'</div>'+(ts.length?ts.map(function(t){return t.k==='t'?'<div class="task"><input type="checkbox" data-a="toggleTask" data-id="'+t.id+'" aria-label="Hecho"><span class="t">'+(t.r?'<span class="chip" style="--c:var(--c-interconsulta)">Ronda</span> ':'')+esc(t.text)+'</span></div>':'<div class="task"><span class="chip" style="--c:var(--c-interconsulta)">IC</span><span class="t">'+esc(t.text)+'</span></div>';}).join(''):'<div class="small muted">Ninguno.</div>')+
@@ -4572,7 +4634,7 @@ function rnCard(p){
 }
 function viewRonda(){
   var s=svc(S.rn.sid);if(!s){S.view='services';return viewServices();}
-  var R=S.rn,ps=rnPts(),h='<div class="row spread"><button class="btn sm ghost" data-a="rnBack">‹ Servicio</button><h2>Ronda · '+esc(s.name)+'</h2></div>';
+  var R=S.rn,ps=rnPts(),h='<div class="row spread"><button class="btn sm ghost" data-a="rnBack">‹ Presentar</button><h2>Presentar · '+esc(s.name)+'</h2></div>';
   h+='<div class="card rnctl"><div class="rngrp"><span class="small muted">Orden por cama</span><div class="row"><button class="fc" data-a="rnOrd" data-v="asc" aria-current="'+(R.ord==='asc')+'">Ascendente ↑</button><button class="fc" data-a="rnOrd" data-v="desc" aria-current="'+(R.ord==='desc')+'">Descendente ↓</button></div></div>'+
    '<div class="rngrp"><span class="small muted">Detalle</span><div class="row"><button class="fc" data-a="rnMode" data-v="short" aria-current="'+(R.mode==='short')+'">Corto y conciso</button><button class="fc" data-a="rnMode" data-v="long" aria-current="'+(R.mode==='long')+'">Largo y detallado</button></div></div>'+
    '<div class="rngrp"><span class="small muted">Vista</span><div class="row"><button class="fc" data-a="rnOne" data-v="0" aria-current="'+(!R.one)+'">Todos</button><button class="fc" data-a="rnOne" data-v="1" aria-current="'+(R.one)+'">Uno a uno</button></div></div>'+
@@ -4593,7 +4655,7 @@ function viewRonda(){
 document.addEventListener('change',function(e){if(e.target&&e.target.id==='rnSvc'){S.rn.sid=e.target.value;S.rn.i=0;render();}});
 var AT17={
  rnOpen:function(){var v=val('rnPick')||(db.services[0]&&db.services[0].id);if(!v)return;S.rn.sid=v;S.rn.i=0;go('ronda');},
- rnBack:function(){go('service',{serviceId:S.rn.sid,filter:'activos'});},
+ rnBack:function(){S.rn.only=null;go('presenta');},
  rnOrd:function(el){S.rn.ord=el.dataset.v;S.rn.i=0;rnSave();render();},
  rnMode:function(el){S.rn.mode=el.dataset.v;rnSave();render();},
  rnOne:function(el){S.rn.one=el.dataset.v==='1';rnSave();render();window.scrollTo(0,0);},
@@ -4783,7 +4845,7 @@ function docxBuild(title,sub,pats,idx){
       rows.map(function(r,ri){return '<w:tr>'+r.map(function(t,ci){return cell(t,W[ci],ri===0);}).join('')+'</w:tr>';}).join('')+'</w:tbl>');
   }
   pats.forEach(function(p,i){body.push(censoPatient(p,idx||i>0));});
-  body.push(wPar([wRun('Generado con Limonapp el '+fmtL(new Date().toISOString())+'. Solo iniciales y los últimos 3 dígitos de la historia clínica.',{i:1,c:'5A6A66',sz:16})]));
+  body.push(wPar([wRun('Generado con La Ronda el '+fmtL(new Date().toISOString())+'. Solo iniciales y los últimos 3 dígitos de la historia clínica.',{i:1,c:'5A6A66',sz:16})]));
   var NS='xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"';
   var sty='<w:styles '+NS+'><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/><w:sz w:val="21"/><w:lang w:val="es-CO"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="60" w:line="259" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>'+
    '<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>'+
@@ -4825,7 +4887,7 @@ function handPdf(){
       items.push({k:'sp',h:8});
     });
   });
-  return pdfBuild(items,'Limonapp · Entrega de turno '+now.toLocaleDateString('es-CO'));
+  return pdfBuild(items,'La Ronda · Entrega de turno '+now.toLocaleDateString('es-CO'));
 }
 function handName(){return 'Entrega-de-turno-'+new Date().toISOString().slice(0,10)+'.pdf';}
 function handExtra(){
@@ -4840,7 +4902,7 @@ var AT17b={
    if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:'Entrega de turno'}).catch(function(){});else{pdfDownload(bl,handName());}
  },
  handChat:function(){
-   if(!tAvail()){toast('Para enviar por el chat inicia sesión en el sitio de Limonapp.');return;}
+   if(!tAvail()){toast('Para enviar por el chat inicia sesión en el sitio de La Ronda.');return;}
    var go1=function(){
      if(!T.team){toast('Primero crea o únete a un equipo.');go('team');return;}
      tModalClose();var d=document.createElement('div');d.id='tModal';d.className='tmodal';d.setAttribute('role','dialog');
@@ -5087,7 +5149,7 @@ function rnPicker(){
   var all=activeOf(S.rn.sid).sort(bedSort),n=all.filter(function(p){return !p.rnx;}).length;
   return '<details class="card"><summary><strong>Pacientes en esta ronda ('+n+' de '+all.length+')</strong></summary><div class="small muted">Quita a quienes no vas a presentar. Es solo tu elección: no afecta a tus colegas ni a la ficha del paciente.</div>'+
    '<div class="row"><button class="btn sm" data-a="rnAll" data-v="1">Todos</button><button class="btn sm" data-a="rnAll" data-v="0">Ninguno</button></div>'+
-   all.map(function(p){return '<label class="rnpick"><input type="checkbox" data-a="rnTog" data-id="'+p.id+'"'+(p.rnx?'':' checked')+'><span>Cama '+esc(p.bed||'—')+' · <strong>'+esc(p.ini)+'</strong> <span class="muted small">'+esc(cut(p.dx||'',40))+'</span></span></label>';}).join('')+'</details>';
+   all.map(function(p){return '<label class="rnpick"><input type="checkbox" data-a="rnTog" data-id="'+p.id+'"'+(p.rnx?'':' checked')+'><span>Cama '+esc(p.bed||'—')+' · <strong>'+esc(pNm(p))+'</strong> <span class="muted small">'+esc(cut(p.dx||'',40))+'</span></span></label>';}).join('')+'</details>';
 }
 AT.rnTog=function(el){var p=pat(el.dataset.id);if(!p)return;if(el.checked||el.dataset.v==='in')delete p.rnx;else p.rnx=1;save();S.rn.i=0;render();};
 AT.rnOut=function(el){var p=pat(el.dataset.id);if(!p)return;p.rnx=1;save();S.rn.i=0;render();toast('Quitado de la ronda. Puedes volver a incluirlo en “Pacientes en esta ronda”.');};
@@ -5404,7 +5466,7 @@ var A={
    aiApi('',{method:'POST',body:JSON.stringify({pre:pre,text:txt,cust:pre==='custom'?inst:'',extra:c.extra||''})}).then(function(j){document.getElementById('ai_res').textContent=j.text;document.getElementById('ai_out').hidden=false;aiAfter(pre==='custom'?inst:'');AIW=Object.assign(AIW||{},{left:j.left});aiStatus(aiLeftTxt(j));}).catch(function(e){if(e.left)AIW=Object.assign(AIW||{},{left:e.left});aiStatus(e.message,1);}).then(function(){if(b0)b0.disabled=false;});
  },
  aiReq:function(){var n=(val('ai_rn')||'').trim(),c=(val('ai_rc')||'').trim(),t=(val('ai_rt')||'').trim();S.aiq={n:n,c:c,t:t};if(!c){toast('Escribe un teléfono o correo para contactarte.');return;}aiApi('?req=1',{method:'POST',body:JSON.stringify({name:n,contact:c,note:t})}).then(function(j){AIW=Object.assign(AIW||{},{requested:true,allowed:!!j.already||(AIW&&AIW.allowed)});toast(j.already?'Ya tienes acceso.':'Solicitud enviada.');render();}).catch(function(e){toast(e.message);});},
- aiMail:function(){var n=(val('ai_rn')||'').trim(),c=(val('ai_rc')||'').trim(),t=(val('ai_rt')||'').trim(),u=gUser();S.aiq={n:n,c:c,t:t};var body='Hola, quiero acceso a las funciones avanzadas de IA de Limonapp.\n\nNombre: '+n+'\nCorreo de mi cuenta de Google: '+(u&&u.email||'')+'\nContacto: '+c+(t?'\nMensaje: '+t:'')+'\n\nGracias.';var a=document.createElement('a');a.href='mailto:'+AICREATOR+'?subject='+encodeURIComponent('Solicitud de acceso a la IA de Limonapp')+'&body='+encodeURIComponent(body);a.style.display='none';document.body.appendChild(a);a.click();setTimeout(function(){a.remove();},500);},
+ aiMail:function(){var n=(val('ai_rn')||'').trim(),c=(val('ai_rc')||'').trim(),t=(val('ai_rt')||'').trim(),u=gUser();S.aiq={n:n,c:c,t:t};var body='Hola, quiero acceso a las funciones avanzadas de IA de La Ronda.\n\nNombre: '+n+'\nCorreo de mi cuenta de Google: '+(u&&u.email||'')+'\nContacto: '+c+(t?'\nMensaje: '+t:'')+'\n\nGracias.';var a=document.createElement('a');a.href='mailto:'+AICREATOR+'?subject='+encodeURIComponent('Solicitud de acceso a la IA de La Ronda')+'&body='+encodeURIComponent(body);a.style.display='none';document.body.appendChild(a);a.click();setTimeout(function(){a.remove();},500);},
  aiAdmAdd:function(){var e=(val('ai_adm')||'').trim();if(!e)return;aiApi('?admin=add',{method:'POST',body:JSON.stringify({email:e})}).then(function(j){AIW.list=j.users||[];AIW.reqs=j.reqs||[];toast('Aprobado.');render();}).catch(function(x){toast(x.message);});},
  aiAdmOk:function(el){aiApi('?admin=add',{method:'POST',body:JSON.stringify({email:el.dataset.e})}).then(function(j){AIW.list=j.users||[];AIW.reqs=j.reqs||[];toast('Aprobado.');render();}).catch(function(x){toast(x.message);});},
  aiAdmNo:function(el){aiApi('?admin=deny',{method:'POST',body:JSON.stringify({email:el.dataset.e})}).then(function(j){AIW.list=j.users||[];AIW.reqs=j.reqs||[];toast('Descartada.');render();}).catch(function(x){toast(x.message);});},
@@ -5835,7 +5897,7 @@ function espByName(nm){var n=norm(nm);for(var i=0;i<ESP.length;i++)if(ESP[i].re.
 function svFixed(s){var e=s&&s.k&&espBy(s.k);return !!(e&&e.base);}
 function svEsp(s){return s&&s.k?espBy(s.k):null;}
 function svFam(s){var e=svEsp(s);return e?FAM[e.fam]:null;}
-function ensureBase(){
+function ensureBase_old(){
   var ch=false,have={};
   db.services.forEach(function(s){if(!s.k){var e=espByName(s.name);if(e&&!have[e.k]){s.k=e.k;ch=true;}}if(s.k)have[s.k]=s;});
   ESP.forEach(function(e){
@@ -5943,7 +6005,7 @@ function calcFieldHtml(f,p){
 }
 function calcOpenHtml(c,p){
   var scoreSel=c.f.some(function(f){return f.k==='s';});
-  return '<div class="card"><div class="row spread"><h2 style="font-size:1.15rem">'+esc(c.n)+'</h2><button class="btn sm ghost" data-a="calcClose">Cerrar</button></div>'+(p?'<div class="small muted">Para '+esc(p.ini)+' · '+esc(p.age)+' a · '+esc(p.sex)+'. Cargué la edad y el sexo cuando la calculadora los usa.</div>':'')+
+  return '<div class="card"><div class="row spread"><h2 style="font-size:1.15rem">'+esc(c.n)+'</h2><button class="btn sm ghost" data-a="calcClose">Cerrar</button></div>'+(p?'<div class="small muted">Para '+esc(pNm(p))+' · '+esc(p.age)+' a · '+esc(p.sex)+'. Cargué la edad y el sexo cuando la calculadora los usa.</div>':'')+
    '<div class="small muted">'+esc(c.d)+'</div><div id="calcForm" class="cgrid">'+c.f.map(function(f){return calcFieldHtml(f,p);}).join('')+'</div>'+
    '<div id="cres" class="cres" aria-live="polite"></div>'+
    '<div class="row"><button class="btn primary" data-a="calcCopy">Copiar resultado</button><button class="btn" data-a="calcReset">Limpiar</button></div>'+
@@ -6147,7 +6209,7 @@ function scOpenHtml(s,p){
   var ok=scOk(s);
   var h='<div class="card"><div class="row spread"><h2 style="font-size:1.15rem">'+esc(s.n)+'</h2><button class="btn sm ghost" data-a="calcClose">Cerrar</button></div>'+
    '<div class="row" style="gap:6px;flex-wrap:wrap">'+scBadge(s)+'<span class="small muted">'+esc(s.full||'')+(s.cre?' · '+esc(scSrcTag(s)):'')+'</span></div>'+
-   (p?'<div class="small muted">Para '+esc(p.ini)+' · '+esc(p.age)+' a · '+esc(p.sex)+'. Cargué la edad y el sexo cuando la escala los usa.</div>':'')+
+   (p?'<div class="small muted">Para '+esc(pNm(p))+' · '+esc(p.age)+' a · '+esc(p.sex)+'. Cargué la edad y el sexo cuando la escala los usa.</div>':'')+
    '<div class="small muted">'+esc(s.d)+'</div>';
   if(!ok)h+='<div class="note small" style="margin:8px 0">Esta escala está en prueba: sus valores todavía no se han contrastado con la fuente primaria. No la uses para decidir.</div>';
   if(s.warn&&s.warn.length)h+='<div class="note small" style="margin:8px 0"><strong>Antes de usarla</strong><ul style="margin:4px 0 0 18px;padding:0">'+s.warn.map(function(w){return '<li>'+esc(w)+'</li>';}).join('')+'</ul></div>';
@@ -6492,7 +6554,7 @@ function viewRx(){
     setTimeout(function(){rxCoLive(f);},0);
     return h+rxDetail(f);
   }
-  h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="services">‹ Servicios</button><h2>Recetario</h2><span></span></div>';
+  h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="tools">‹ Plantillas</button><h2>Recetario</h2><span></span></div>';
   if(!rxOn())return h+'<div class="empty">El recetario está apagado. Puedes activarlo en Cuenta.</div>';
   if(RX.st===0)rxLoad(function(){if(S.view==='rx')render();});
   if(RX.st===1||RX.st===0)return h+'<div class="empty">Cargando el recetario…</div>';
@@ -6745,7 +6807,7 @@ function viewAiepi(){
   var h='<div class="row spread"><button class="btn sm ghost" data-a="aiepiBack">‹ Volver</button><h2>AIEPI</h2><span class="small muted">MinSalud</span></div>';
   h+='<div class="card"><h3>Herramienta Clínica de Primera Infancia</h3><div class="small">Es la actualización del AIEPI clínico del Ministerio de Salud y Protección Social de Colombia, para niños de 0 a 6 años. Tiene 16 módulos con los cuadros de clasificación, las alarmas y el plan de cuidado, y una calculadora de dosis propia.</div><div class="small muted" style="margin-top:6px">Los cuadros no se copian aquí: son del Ministerio y tienen derechos reservados. Así los consultas siempre en su versión vigente.</div><div class="row" style="margin-top:8px"><a class="btn primary" href="'+AIEPI_BASE+'" target="_blank" rel="noopener">Abrir la herramienta</a><a class="btn" href="'+AIEPI_BASE+'calculadora-de-dosis/" target="_blank" rel="noopener">Calculadora de dosis</a></div></div>';
   h+='<div class="card"><h3>Ir directo a un módulo</h3><div class="aiepig">'+AIEPI_MODS.map(function(m){return '<a class="aiepil" href="'+AIEPI_BASE+m[0]+'" target="_blank" rel="noopener">'+esc(m[1])+'</a>';}).join('')+'</div></div>';
-  h+='<div class="card"><h3>Calculadoras de Limonapp para niños</h3><div class="small muted" style="margin-bottom:6px">Cada una muestra de dónde sale su fórmula.</div><div class="aiepig">'+AIEPI_CALC.map(function(c){return '<button class="aiepil" data-a="aiepiCalc" data-id="'+c[0]+'">'+esc(c[1])+'</button>';}).join('')+'</div><div class="row" style="margin-top:8px"><button class="btn" data-a="cbOpen">Código azul pediátrico</button></div></div>';
+  h+='<div class="card"><h3>Calculadoras de La Ronda para niños</h3><div class="small muted" style="margin-bottom:6px">Cada una muestra de dónde sale su fórmula.</div><div class="aiepig">'+AIEPI_CALC.map(function(c){return '<button class="aiepil" data-a="aiepiCalc" data-id="'+c[0]+'">'+esc(c[1])+'</button>';}).join('')+'</div><div class="row" style="margin-top:8px"><button class="btn" data-a="cbOpen">Código azul pediátrico</button></div></div>';
   h+='<div class="note small">Necesita internet. El sitio ofrece la opción “Instalar la app” en su menú. Las orientaciones del Ministerio son para el ejercicio profesional de trabajadores de la salud; revisa sus <a href="'+AIEPI_BASE+'terminos-y-condiciones-de-uso/" target="_blank" rel="noopener">términos de uso</a>. Es una ayuda: no reemplaza el criterio clínico ni el protocolo de tu institución.</div>';
   return h;
 }
@@ -6776,6 +6838,612 @@ document.addEventListener('input',function(e){var el=e.target;if(!el)return;
 document.addEventListener('change',function(e){var el=e.target;if(el&&el.id==='cbAgeU'){CB.ageU=el.value;var s=document.getElementById('cbEst');if(s)s.innerHTML=cbEstHtml();}});
 
 for(var k_ in AT)A[k_]=AT[k_];
+
+/* ===================== v71: La Ronda — central de censos =====================
+   Especialidad > área (censo) > día > paciente. Un área es un servicio con k (especialidad) y ar=1;
+   si se comparte con un equipo lleva sa={id,team} y sus pacientes se sincronizan como pacientes compartidos
+   del equipo (acciones ar* en /api/social). El censo de un día son los pacientes que ya habían ingresado
+   y no habían salido; "evolucionado" = tiene evolución o ingreso con fecha de ese día. */
+var APPN='La Ronda';
+LONGNUM=/(?!)/;   /* v71: el censo usa nombre y documento; ya no se avisa por números largos */
+if(!espBy('urgencias'))ESP.unshift({k:'urgencias',n:'Medicina de urgencias',base:false,fam:'med',ca:['urg','card','neum','neu','gen'],re:/^(urgencias|medicina de urgencias|reanimacion|sala de reanimacion)$/});
+var LR={busy:false,t:null,last:0,err:'',areas:null,tools:null,toolsErr:false,tick:null};
+function pNm(p){return p?(p.nom||p.ini||'—'):'—';}
+function lrIni(n){return String(n||'').trim().split(/\s+/).filter(Boolean).slice(0,4).map(function(w){return w.charAt(0);}).join('').toUpperCase();}
+function lrDay(){return S.cday||today();}
+function lrAddDays(d,n){var x=new Date(d+'T12:00');x.setDate(x.getDate()+n);var m=x.getMonth()+1,dd=x.getDate();return x.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd;}
+function lrDayLbl(d){var t=today();if(d===t)return 'Hoy';if(d===lrAddDays(t,-1))return 'Ayer';try{return new Date(d+'T12:00').toLocaleDateString('es-CO',{weekday:'short',day:'numeric'});}catch(e){return d;}}
+function lrDayLong(d){try{return new Date(d+'T12:00').toLocaleDateString('es-CO',{weekday:'long',day:'numeric',month:'long'});}catch(e){return d;}}
+function lrAdm(p){return p.adm||today();}
+function lrExitDay(p){return p.exitAt?ldk(p.exitAt):null;}
+function lrOnDay(p,d){if(p.ctx==='amb')return false;if(lrAdm(p)>d)return false;if(p.active)return true;var x=lrExitDay(p);return !!x&&x>=d;}
+function lrEvOf(p,d){return db.entries.filter(function(e){return e.patientId===p.id&&(e.type==='evolucion'||e.type==='ingreso')&&ldk(e.at)===d;}).sort(function(a,b){return a.at<b.at?1:-1;})[0]||null;}
+function lrLastEvBefore(p,d){return db.entries.filter(function(e){return e.patientId===p.id&&e.type==='evolucion'&&ldk(e.at)<d;}).sort(function(a,b){return a.at<b.at?1:-1;})[0]||null;}
+function lrSalida(p){return db.entries.filter(function(e){return e.patientId===p.id&&e.type==='salida';}).sort(function(a,b){return a.at<b.at?1:-1;})[0]||null;}
+function lrMeId(){return (T.me&&T.me.id)||G.uid||'yo';}
+function lrMeName(){return (T.me&&(T.me.username||T.me.name))||((gUser()&&gUser().email)||'').split('@')[0]||'Yo';}
+function lrMine(p){return !!(p.mine&&p.mine.id===lrMeId());}
+function lrBedN(p){var m=String(p.bed||'').match(/\d+/);return m?parseInt(m[0],10):NaN;}
+function lrGroupOf(s,p){var g=(s.groups||[]),n=lrBedN(p);for(var i=0;i<g.length;i++){var a=parseInt(g[i].a,10),b=parseInt(g[i].b,10);if(!isNaN(n)&&!isNaN(a)&&!isNaN(b)&&n>=a&&n<=b)return i;}return -1;}
+function lrGroupsTxt(g){return (g||[]).map(function(x){return x.n+(x.a?': '+x.a+(x.b?'-'+x.b:''):'')+(x.doc?' · '+x.doc:'');}).join('\n');}
+function lrParseGroups(t){
+  return String(t||'').split(/\n/).map(function(l){l=l.trim();if(!l)return null;
+    var doc='';var k=l.indexOf('·');if(k>=0){doc=l.slice(k+1).trim();l=l.slice(0,k).trim();}
+    var m=l.match(/^(.+?)\s*[:(]\s*(\d+)\s*(?:-|–|a|al)\s*(\d+)\s*\)?$/i);
+    if(m)return {n:m[1].trim().slice(0,30),a:m[2],b:m[3],doc:doc.slice(0,80)};
+    return {n:l.slice(0,30),a:'',b:'',doc:doc.slice(0,80)};}).filter(Boolean).slice(0,30);
+}
+function lrAreas(){return db.services.filter(function(s){return true;});}
+function lrEspOf(s){if(s.k)return s.k;if(urgSvc()===s)return 'urgencias';return '';}
+
+/* ---------- servicios fijos: un área nueva (ar=1) nunca se funde con el servicio base de su especialidad ---------- */
+function ensureBase(){
+  var ch=false,have={};
+  db.services.forEach(function(s){if(s.ar)return;if(!s.k){var e=espByName(s.name);if(e&&!have[e.k]){s.k=e.k;ch=true;}}if(s.k)have[s.k]=s;});
+  ESP.forEach(function(e){if(!e.base||have[e.k])return;var s={id:'b_'+e.k,name:e.n,k:e.k};db.services.push(s);have[e.k]=s;ch=true;});
+  ESP.forEach(function(e){
+    var same=db.services.filter(function(s){return s.k===e.k&&!s.ar;});
+    if(same.length<2)return;
+    var keep=same.filter(function(s){return s.id==='b_'+e.k;})[0];if(!keep)return;
+    same.forEach(function(s){if(s===keep)return;db.patients.forEach(function(p){if(p.serviceId===s.id)p.serviceId=keep.id;});db.services=db.services.filter(function(x){return x!==s;});ch=true;});
+  });
+  if(ch)persist();
+  return ch;
+}
+
+/* ---------- entrada obligatoria ---------- */
+function lrHadSession(){try{return !!localStorage.getItem('limonapp-auth');}catch(e){return false;}}
+function lrGate(){
+  if(!gAvail()||gOn()||(!G.ok&&lrHadSession()&&Date.now()-(LR.boot||0)>6000)){document.body.classList.remove('gated');return false;}
+  document.body.classList.add('gated');
+  document.getElementById('tabs').innerHTML='';
+  var h='<section class="gate"><div class="gcat">'+art('wave','')+'</div><h2>La Ronda</h2><p>El censo de tu servicio, compartido con tu equipo: especialidad, área, día y paciente, con plantillas, insumos, escalas y recetario.</p>';
+  if(!G.ok)h+='<div class="note">Cargando…</div>';
+  else{
+    h+='<label class="gchk"><input type="checkbox" data-a="gCons"'+(gCons()?' checked':'')+'><span>Acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y los <a href="terminos.html" target="_blank" rel="noopener">términos</a>. Entiendo que guardaré datos de pacientes (nombre, documento e información clínica), que son datos sensibles, y que solo debo usarlos para su atención.</span></label>';
+    h+='<button class="btn primary big" data-a="gLogin"'+(gCons()?'':' disabled')+'>Entrar con Google</button>';
+    if(G.st==='err')h+='<div class="note bad">'+esc(G.msg)+'</div>';
+  }
+  h+='<div class="small muted">Para usar La Ronda hay que entrar con una cuenta de Google. Lo que tenías guardado en este dispositivo se sube a tu cuenta la primera vez que entres.</div></section>';
+  document.getElementById('app').innerHTML=h;
+  return true;
+}
+function lrWipeLocal(){
+  try{imgWipe();}catch(x){}
+  db={v:1,meta:{changes:0,lastBackup:null,mod:''},services:[],patients:[],entries:[],tasks:[]};persist();ensureBase();
+  try{localStorage.removeItem(KEY+'_antes');}catch(e){}
+  try{snapClear();}catch(e){}
+  gSet({uid:'',last:'',when:''});
+}
+
+/* ---------- navegación ---------- */
+NAVIC.presenta='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="11" rx="2"/><path d="M12 15.5v4M8.5 19.5h7M8 9h8M8 12h5"/></svg>';
+NAVIC.tools='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 005 5l-8 8a2.1 2.1 0 01-3-3l8-8a4 4 0 01-2-2z"/><path d="M4 4l5 5M3.5 8.5l5-5"/></svg>';
+function renderTabs(){
+  if(gAvail()&&!gOn()){document.getElementById('tabs').innerHTML='';return;}
+  var items=[['services','Censos'],['presenta','Presentar'],['tasks','Pendientes'],['tools','Plantillas'],['team','Equipo']];
+  var v=S.view,cur=(v==='service'||v==='patient'||v==='urg'||v==='handoff')?'services':v==='ronda'?'presenta':(v==='calc'||v==='rx'||v==='aiepi'||v==='cb')?'tools':v;
+  var n=allPending();
+  document.getElementById('tabs').innerHTML=items.map(function(i){
+    var badge=i[0]==='team'&&T.unread?'<span class="n">'+T.unread+'</span>':i[0]==='tasks'&&n?'<span class="n">'+n+'</span>':'';
+    return '<button class="tab" data-a="nav" data-v="'+i[0]+'"'+(cur===i[0]?' aria-current="page"':'')+'><span class="ic">'+NAVIC[i[0]]+'</span><span class="lb">'+i[1]+'</span>'+badge+'</button>';
+  }).join('');
+  var ab=document.getElementById('acctBtn');if(ab)ab.setAttribute('aria-current',v==='backup'?'page':'false');
+}
+
+/* ---------- inicio: especialidades y sus áreas ---------- */
+function lrGroupsByEsp(){
+  var out={},order=[];
+  db.services.forEach(function(s){
+    if(urgSvc()===s&&!s.k)s.k='urgencias';
+    var k=s.k||'otros';if(!out[k]){out[k]=[];order.push(k);}out[k].push(s);
+  });
+  if(!out.urgencias){out.urgencias=[];order.push('urgencias');}
+  order.sort(function(a,b){
+    function w(k){if(k==='urgencias')return -2;if(k==='otros')return 9999;var e=espBy(k);var i=ESP.indexOf(e);var used=(out[k]||[]).some(function(s){return db.patients.some(function(p){return p.serviceId===s.id&&p.active;})||s.ar;});return (used?0:1000)+i;}
+    return w(a)-w(b);
+  });
+  return {by:out,order:order};
+}
+function lrAreaStats(s){
+  var d=today(),ps=db.patients.filter(function(p){return p.serviceId===s.id&&p.ctx!=='amb'&&lrOnDay(p,d);});
+  var nev=ps.filter(function(p){return p.active&&!lrEvOf(p,d);}).length;
+  return {n:ps.length,nev:nev};
+}
+function viewServices(){
+  var g=lrGroupsByEsp(),np=allPending();
+  var h='<section class="hero2"><div class="hrow"><div class="hi">'+greet()+'</div>'+GEMPILL+'</div><h2 class="hl">Censos de <em>'+esc(lrDayLong(today()))+'</em></h2>'+
+    '<button class="cmdbar" data-a="cmdk">'+ICSEARCH+'<span>Buscar paciente, cama, documento o ir a…</span><kbd>⌘K</kbd></button>'+
+    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="lrCalcEsp" data-k="">Escalas</button><button data-a="lrRxGo">Recetario</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
+  if(db.patients.some(function(p){return p.demo;}))h+='<div class="note warn">Hay un paciente de ejemplo en Neurocirugía. Bórralo desde su ficha cuando termines de probar.</div>';
+  if(S.area==='amb')return h+'<div class="row"><button class="btn sm ghost" data-a="toArea" data-v="hosp">‹ Censos</button><h2>Consulta externa</h2></div>'+ambArea()+fbBar();
+  if(LR.err)h+='<div class="note bad">'+esc(LR.err)+'</div>';
+  var on=(db.meta&&db.meta.espOn)||{};
+  g.order.forEach(function(k){
+    var e=espBy(k),nm=k==='otros'?'Otros servicios':(e?e.n:k),areas=(g.by[k]||[]).filter(function(s){return lrAreaVisible(s);});
+    if(!(k==='urgencias'||on[k]||areas.length||(S.newArea&&S.newArea.k===k)))return;
+    h+='<section class="espc"><div class="row spread"><h2>'+esc(nm)+'</h2>'+(k!=='otros'?'<button class="btn sm" data-a="lrNewArea" data-k="'+esc(k)+'">+ Área</button>':'')+'</div>';
+    if(k==='urgencias'){var nu=db.patients.filter(function(p){return p.active&&p.ctx==='urg';}).length;h+='<button class="arow" data-a="nav" data-v="urg"><span class="an">Urgencias</span><span class="as">'+nu+(nu===1?' paciente':' pacientes')+'</span></button>';}
+    areas.filter(function(s){return !(k==='urgencias'&&urgSvc()===s);}).forEach(function(s){
+      var st=lrAreaStats(s);
+      h+='<button class="arow" data-a="openService" data-id="'+s.id+'"><span class="an">'+esc(lrAreaName(s))+(s.sa?' <span class="shb">'+esc(s.sa.teamName||'Equipo')+'</span>':'')+(s.sa&&s.sa.gone?' <span class="shb off">sin compartir</span>':'')+'</span><span class="as">'+st.n+(st.n===1?' paciente':' pacientes')+(st.nev?' · <b class="pend">'+st.nev+' sin evolucionar</b>':st.n?' · al día':'')+'</span></button>';
+    });
+    if(!areas.length&&k!=='urgencias')h+='<div class="small muted">Aún no tienes áreas aquí. Crea la primera:</div>';
+    h+=lrPresetChips(k,g.by[k]||[]);
+    if(k==='pediatria')h+='<div class="row small"><button class="btn sm ghost" data-a="lrTools" data-k="pediatria">AIEPI y herramientas de pediatría</button></div>';
+    if(S.newArea&&S.newArea.k===k)h+=lrAreaForm(k);
+    h+='</section>';
+  });
+  h+=lrEspAddCard();
+  h+=fbBar();
+  return h;
+}
+var LR_PRE={urgencias:['Reanimación'],medint:['Interconsultas','Urgencias','Piso hombres','Piso mujeres']};
+function lrAreaVisible(s){if(s.ar)return true;return db.patients.some(function(p){return p.serviceId===s.id&&p.ctx!=='amb';});}
+function lrAreaName(s){if(s.ar)return s.name;var e=espBy(s.k);return (s.id==='b_'+s.k||(e&&norm(s.name)===norm(e.n)))?'General':s.name;}
+function lrPresetChips(k,all){
+  var have={};all.forEach(function(s){have[norm(s.name)]=1;});
+  var l=(LR_PRE[k]||[]).filter(function(n){return !have[norm(n)];});
+  if(!l.length)return '';
+  return '<div class="row prech">'+l.map(function(n){return '<button class="btn sm ghost" data-a="lrNewArea" data-k="'+esc(k)+'" data-n="'+esc(n)+'">+ '+esc(n)+'</button>';}).join('')+'</div>';
+}
+function lrTeamsOpts(sel){
+  var ts=(T.teams||[]).filter(function(t){return !t.dm;});
+  return '<option value="">Solo yo (no compartir)</option>'+ts.map(function(t){return '<option value="'+esc(t.code)+'"'+(sel===t.code?' selected':'')+'>Compartir con '+esc(t.name)+'</option>';}).join('');
+}
+function lrAreaForm(k){
+  var e=espBy(k);
+  var teams=(T.teams||[]).filter(function(t){return !t.dm;});
+  return '<div class="card"><h3>Nueva área de '+esc(e?e.n:k)+'</h3>'+
+   '<label>Nombre del área<input id="naName" maxlength="60" value="'+esc((S.newArea&&S.newArea.n)||'')+'" placeholder="Ej. Urgencias C1 a C4, Piso hombres, Interconsultas, Reanimación"></label>'+
+   '<label>Grupos de camas (opcional, uno por línea)<textarea id="naGroups" rows="3" placeholder="C1: 7-21 · Dr(a). Ruiz&#10;C2: 22-33&#10;C3 PONAL: 34-39"></textarea></label>'+
+   '<label>¿Quién lo ve?<select id="naTeam">'+lrTeamsOpts('')+'</select></label>'+
+   (teams.length?'':'<div class="small muted">Para compartir el censo con tus compañeros, primero crea o únete a un equipo en Equipo.</div>')+
+   '<div class="row"><button class="btn primary" data-a="lrSaveArea" data-k="'+esc(k)+'">Crear área</button><button class="btn ghost" data-a="lrCancelArea">Cancelar</button></div></div>';
+}
+function lrEspAddCard(){
+  var have={},on=(db.meta&&db.meta.espOn)||{};db.services.forEach(function(s){if(s.k&&lrAreaVisible(s))have[s.k]=1;});have.urgencias=1;
+  var opts=ESP.filter(function(e){return !have[e.k]&&!on[e.k];});
+  if(!opts.length)return '';
+  return '<div class="card"><h3>Agregar especialidad</h3><div class="small muted">Cuando rotes por otro servicio, agrega su especialidad y luego sus áreas.</div><div class="row"><div class="grow"><select id="newEspK" aria-label="Especialidad">'+opts.map(function(e){return '<option value="'+e.k+'">'+esc(e.n)+'</option>';}).join('')+'</select></div><button class="btn primary" data-a="lrAddEsp">Agregar</button></div></div>';
+}
+
+/* ---------- censo de un área en un día ---------- */
+function lrChip(t,c){return '<span class="chip" style="--c:var('+c+')">'+esc(t)+'</span>';}
+function lrPtCard(s,p,d){
+  var ev=lrEvOf(p,d),ex=!p.active&&lrExitDay(p)===d,pc=pendCount(p.id),sl=ex?lrSalida(p):null;
+  var st=ex?lrChip('Salida'+(sl&&sl.data&&sl.data.tipo?': '+sl.data.tipo:''),'--c-salida,#8a5a00'):ev?lrChip('Evolucionado','--c-ok,#1d7a3a'):(p.active?lrChip('Sin evolucionar','--c-warn,#a86b00'):'');
+  var pre=p.active&&p.pre?lrChip('Prealta','--c-plan,#5b4bb7'):'';
+  var who=p.mine?(p.mine.id===lrMeId()?'<span class="mine">Tuyo</span>':'<span>Lo lleva '+esc(p.mine.n||'un colega')+'</span>'):'';
+  return '<button class="pcard cz'+(ev||ex?'':' due')+'" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><div class="row"><span class="bed">'+(p.bed?'Cama '+esc(p.bed):'Sin cama')+'</span><strong>'+esc(pNm(p))+'</strong></div><div class="row">'+st+pre+'</div></div>'+
+   '<div class="row small muted"><span>'+esc(p.age||'—')+' a · '+esc(p.sex||'')+'</span>'+(p.hcn?'<span>·</span><span>Doc. '+esc(p.hcn)+'</span>':'')+'<span>·</span><span>Día '+hd(p)+'</span></div>'+
+   '<div class="dx">'+esc(p.dx||'Sin diagnóstico')+'</div>'+
+   '<div class="row small muted">'+who+(pc?'<span>'+pc+' pendientes</span>':'')+(ev&&ev.by?'<span>Evolucionó '+esc(ev.by)+'</span>':'')+(p.sh&&p.sh.upd?'<span class="shr upd">Actualizado por '+esc(p.sh.upd.by||'un colega')+'</span>':'')+'</div></button>';
+}
+function viewService(){
+  var s=svc(S.serviceId);if(!s){S.view='services';return viewServices();}
+  var d=lrDay(),t=today(),e=espBy(lrEspOf(s));
+  var all=db.patients.filter(function(p){return p.serviceId===s.id&&p.ctx!=='amb';});
+  var onD=all.filter(function(p){return lrOnDay(p,d);}).sort(bedSort);
+  var f=S.cf2||'todos';
+  var list=f==='sin'?onD.filter(function(p){return p.active&&!lrEvOf(p,d);}):f==='mios'?onD.filter(lrMine):f==='egr'?all.filter(function(p){return !p.active;}).sort(function(a,b){return (b.exitAt||'')<(a.exitAt||'')?-1:1;}):onD;
+  var h='<div class="where" role="navigation" aria-label="Dónde estás"><button class="btn sm ghost" data-a="nav" data-v="services" aria-label="Volver">‹</button><button class="btn sm ghost" data-a="nav" data-v="services">Censos</button><span class="sep">›</span><span>'+esc(e?e.n:'Servicio')+'</span><span class="sep">›</span><b>'+esc(s.name)+'</b>'+(f!=='egr'?'<span class="sep">›</span><span>'+esc(lrDayLbl(d))+'</span>':'')+'</div>';
+  h+='<div class="row spread"><h2>'+esc(s.name)+'</h2><div class="row"><button class="btn sm" data-a="lrTools" data-k="'+esc(lrEspOf(s)||'medint')+'">Plantillas e insumos</button><button class="btn sm" data-a="lrPresentArea" data-id="'+s.id+'">Presentar</button><button class="btn sm" data-a="lrHand" data-id="'+s.id+'">Entrega de turno</button><button class="btn sm" data-a="censoOpen" data-id="'+s.id+'">Exportar (Word)</button><button class="btn sm primary" data-a="newPatient">+ Paciente</button></div></div>';
+  if(s.sa)h+='<div class="small muted shline">'+(s.sa.gone?'<span class="pend">Este censo ya no está compartido (lo borraron o saliste del equipo). Lo que tienes queda en tu dispositivo.</span>':'Compartido con '+esc(s.sa.teamName||'tu equipo')+'. Todos ven los cambios'+(LR.last?'; revisado '+esc(fmt(new Date(LR.last).toISOString())):'')+'. <button class="lnk" data-a="lrSyncNow">Actualizar ahora</button>')+'</div>';
+  var days=[];for(var i=-3;i<=0;i++)days.push(lrAddDays(t,i));if(days.indexOf(d)<0)days.unshift(d);
+  h+='<div class="dstrip" role="group" aria-label="Día del censo">'+days.map(function(x){return '<button class="fc" data-a="lrDay" data-v="'+x+'"'+(x===d&&f!=='egr'?' aria-current="true"':'')+'>'+esc(lrDayLbl(x))+'</button>';}).join('')+'<label class="dpick"><span class="small muted">Otra fecha</span><input type="date" id="lrDayPick" value="'+esc(d)+'" max="'+esc(t)+'"></label></div>';
+  var nsin=onD.filter(function(p){return p.active&&!lrEvOf(p,d);}).length,nm=onD.filter(lrMine).length,ne=all.filter(function(p){return !p.active;}).length;
+  h+='<div class="row fil"><button class="tab" data-a="lrF" data-v="todos"'+(f==='todos'?' aria-current="page"':'')+'>Todos ('+onD.length+')</button><button class="tab" data-a="lrF" data-v="sin"'+(f==='sin'?' aria-current="page"':'')+'>Sin evolucionar ('+nsin+')</button><button class="tab" data-a="lrF" data-v="mios"'+(f==='mios'?' aria-current="page"':'')+'>Míos ('+nm+')</button><button class="tab" data-a="lrF" data-v="egr"'+(f==='egr'?' aria-current="page"':'')+'>Egresados ('+ne+')</button></div>';
+  if(d!==t&&f!=='egr')h+='<div class="note">Estás viendo el censo del '+esc(lrDayLong(d))+'. Lo que agregues queda con su fecha real. <button class="lnk" data-a="lrDay" data-v="'+t+'">Volver a hoy</button></div>';
+  if(S.censo&&S.censo.sid===s.id)h+=censoPanel(f==='egr'?list:onD);
+  if(S.newPatient)h+=patientForm();
+  if(!list.length){h+='<div class="empty">'+art('sleep')+(f==='egr'?'Aún no hay egresados en esta área.':f==='mios'?'No has marcado pacientes como tuyos. Ábrelos y toca «Es mío».':f==='sin'?'Todos los pacientes de este día están evolucionados.':'No hay pacientes en este día. Agrega el primero con «+ Paciente».')+'</div>';}
+  else if(f==='egr'){
+    h+='<div class="cols">'+list.map(function(p){var sl=lrSalida(p);return '<button class="pcard" data-a="openPatient" data-id="'+p.id+'"><div class="row spread"><strong>'+esc(pNm(p))+'</strong><span class="small muted">'+(p.exitAt?'Salió el '+esc(dlong(p.exitAt.slice(0,10))):'')+'</span></div><div class="row small muted">'+(p.hcn?'<span>Doc. '+esc(p.hcn)+'</span>':'')+(sl&&sl.data&&sl.data.tipo?'<span>'+esc(sl.data.tipo)+'</span>':'')+(sl&&sl.data&&sl.data.dest?'<span>'+esc(sl.data.dest)+'</span>':'')+'</div><div class="dx">'+esc(p.dx||'')+'</div></button>';}).join('')+'</div>';
+  }else{
+    var gs=(s.groups||[]),buckets=gs.map(function(){return [];}),rest=[];
+    list.forEach(function(p){var i=lrGroupOf(s,p);if(i>=0)buckets[i].push(p);else rest.push(p);});
+    gs.forEach(function(g,i){if(!buckets[i].length)return;h+='<div class="ghd">'+esc(g.n)+(g.a?' · camas '+esc(g.a)+(g.b?' a '+esc(g.b):''):'')+(g.doc?' · '+esc(g.doc):'')+'</div><div class="cols">'+buckets[i].map(function(p){return lrPtCard(s,p,d);}).join('')+'</div>';});
+    if(rest.length)h+=(gs.length?'<div class="ghd">Sin grupo</div>':'')+'<div class="cols">'+rest.map(function(p){return lrPtCard(s,p,d);}).join('')+'</div>';
+  }
+  h+=lrAreaSettings(s);
+  return h;
+}
+function lrAreaSettings(s){
+  var fixed=svFixed(s)&&!s.ar;
+  var h='<details class="card"'+(S.lrSet?' open':'')+'><summary><h3 style="display:inline">Ajustes del área</h3></summary>';
+  h+='<label>Nombre<input id="asName" maxlength="60" value="'+esc(s.name)+'"'+(fixed?' disabled':'')+'></label>';
+  h+='<label>Grupos de camas (uno por línea; ej. «C1: 7-21 · Dr(a). Ruiz»)<textarea id="asGroups" rows="3">'+esc(lrGroupsTxt(s.groups))+'</textarea></label>';
+  h+='<div class="row"><button class="btn sm primary" data-a="lrSaveSet">Guardar</button></div>';
+  if(!s.sa){
+    var teams=(T.teams||[]).filter(function(t){return !t.dm;});
+    h+='<h3>Compartir con un equipo</h3><div class="small muted">Todos los del equipo verán y editarán este censo, con nombre y documento de los pacientes. Se suben los pacientes que ya tiene el área.</div>';
+    h+=teams.length?'<div class="row"><div class="grow"><select id="asTeam">'+teams.map(function(t){return '<option value="'+esc(t.code)+'">'+esc(t.name)+'</option>';}).join('')+'</select></div><button class="btn sm" data-a="lrShareArea">Compartir</button></div>':'<div class="small muted">Primero crea o únete a un equipo en Equipo.</div>';
+  }
+  if(!fixed)h+='<div class="row">'+(S.confirm==='svc'?'<button class="btn sm danger" data-a="lrDelArea">Confirmar: borrar el área'+(s.sa&&!s.sa.gone?' para todo el equipo':'')+'</button>':'<button class="btn sm danger" data-a="askDelService">Borrar área</button>')+'</div>';
+  return h+'</details>';
+}
+
+/* ---------- ficha: barra del día ---------- */
+function lrDayBar(p){
+  if(p.ctx==='amb')return '';
+  var d=lrDay(),ev=lrEvOf(p,d),prev=lrLastEvBefore(p,d),s=svc(p.serviceId),k=s?lrEspOf(s):'';
+  var h='<div class="card daybar"><div class="row spread"><div><b>'+(d===today()?'Hoy':esc(lrDayLong(d)))+':</b> '+(ev?'evolucionado'+(ev.by?' por '+esc(ev.by):'')+' a las '+esc(new Date(ev.at).toLocaleTimeString('es-CO',{hour:'2-digit',minute:'2-digit'})):(p.active?'<span class="pend">falta la evolución</span>':'egresado'))+'</div>'+(p.mine?'<span class="small muted">'+(lrMine(p)?'Es tuyo':'Lo lleva '+esc(p.mine.n||'un colega'))+'</span>':'')+'</div><div class="row">';
+  if(p.active){
+    if(!ev&&prev)h+='<button class="btn sm primary" data-a="lrCopyEv">Copiar la de ayer y editar</button>';
+    h+='<button class="btn sm'+(!ev&&!prev?' primary':'')+'" data-a="openNew" data-t="evolucion" data-s="evolucion">Nueva evolución</button>';
+    h+='<button class="btn sm" data-a="lrMine">'+(lrMine(p)?'Ya no es mío':'Es mío')+'</button>';
+    h+='<button class="btn sm" data-a="lrPre">'+(p.pre?'Quitar prealta':'Prealta')+'</button>';
+    h+='<button class="btn sm" data-a="openNew" data-t="salida" data-s="salida">Dar salida</button>';
+    h+='<button class="btn sm" data-a="lrMoveOpen">Pasar a otra área</button>';
+  }
+  if(k)h+='<button class="btn sm ghost" data-a="lrTools" data-k="'+esc(k)+'">Plantillas e insumos</button>';
+  h+='</div>';
+  if(S.lrMove){
+    var opts=db.services.filter(function(x){return x.id!==p.serviceId&&!(x.sa&&x.sa.gone);}).map(function(x){var e=espBy(lrEspOf(x));return '<option value="'+x.id+'">'+esc((e?e.n+' › ':'')+x.name)+(x.sa?' (compartido)':'')+'</option>';}).join('');
+    h+='<div class="row"><div class="grow"><select id="lrMoveTo" aria-label="Área de destino">'+opts+'</select></div><input id="lrMoveBed" placeholder="Cama nueva" maxlength="8" style="max-width:130px" value="'+esc(p.bed||'')+'"><button class="btn sm primary" data-a="lrMoveDo">Pasar</button><button class="btn sm ghost" data-a="lrMoveCancel">Cancelar</button></div>';
+  }
+  return h+'</div>';
+}
+function viewPatient(){
+  var p=pat(S.patientId);if(!p){S.view='services';return viewServices();}
+  var h=viewPatient_0();
+  var bar=lrDayBar(p),i=h.indexOf('<nav class="subtabs"');
+  return i>=0?h.slice(0,i)+bar+h.slice(i):bar+h;
+}
+
+/* ---------- presentar ---------- */
+function viewPresenta(){
+  var sid=S.prSid||S.serviceId||(db.services.filter(function(s){return activeOf(s.id).length;})[0]||db.services[0]||{}).id;
+  var s=svc(sid);
+  var h='<div class="row spread"><h2>Presentar</h2></div><div class="card"><div class="small muted">En la ronda se lee el censo. Escoge los pacientes que vas a presentar y la app te los muestra uno tras otro, en orden de cama.</div>';
+  h+='<label>Área<select id="prSvc">'+db.services.filter(function(x){return x.id===sid||activeOf(x.id).length;}).map(function(x){var e=espBy(lrEspOf(x));return '<option value="'+x.id+'"'+(x.id===sid?' selected':'')+'>'+esc((e?e.n+' › ':'')+x.name)+' ('+activeOf(x.id).length+')</option>';}).join('')+'</select></label></div>';
+  if(!s)return h;
+  var ps=activeOf(s.id).sort(bedSort),sel=S.prSel&&S.prSel.sid===s.id?S.prSel.ids:null;
+  if(!sel){sel={};var mine=ps.filter(lrMine);(mine.length?mine:[]).forEach(function(p){sel[p.id]=1;});S.prSel={sid:s.id,ids:sel};}
+  var n=ps.filter(function(p){return sel[p.id];}).length;
+  h+='<div class="row"><button class="btn sm" data-a="prPick" data-v="mios">Los míos</button><button class="btn sm" data-a="prPick" data-v="todos">Todos</button><button class="btn sm" data-a="prPick" data-v="ninguno">Ninguno</button></div>';
+  h+=ps.length?'<div class="prl">'+ps.map(function(p){return '<label class="prrow"><input type="checkbox" data-a="prTog" data-id="'+p.id+'"'+(sel[p.id]?' checked':'')+'><span class="bed">'+(p.bed?'Cama '+esc(p.bed):'—')+'</span><span class="grow"><b>'+esc(pNm(p))+'</b><span class="small muted"> · '+esc(cut(p.dx||'Sin diagnóstico',60))+'</span></span>'+(p.mine?'<span class="small muted">'+(lrMine(p)?'Tuyo':esc(p.mine.n||''))+'</span>':'')+'</label>';}).join('')+'</div>':'<div class="empty">Esta área no tiene pacientes activos.</div>';
+  h+='<div class="row"><button class="btn primary" data-a="prGo"'+(n?'':' disabled')+'>Empezar con '+n+(n===1?' paciente':' pacientes')+'</button></div>';
+  return h;
+}
+function rnPts(){var only=S.rn.only;var ps=activeOf(S.rn.sid).filter(function(p){return !p.rnx&&(!only||only.indexOf(p.id)>=0);}).sort(bedSort);if(S.rn.ord==='desc')ps.reverse();return ps;}
+
+/* ---------- herramientas por especialidad ---------- */
+function lrToolsLoad(){
+  if(LR.tools||LR.toolsBusy)return;LR.toolsBusy=true;
+  fetch('vendor/censo/herramientas.json').then(function(r){if(!r.ok)throw new Error('http');return r.json();}).then(function(j){LR.tools=j;LR.toolsBusy=false;if(S.view==='tools')render();}).catch(function(){LR.toolsBusy=false;LR.toolsErr=true;if(S.view==='tools')render();});
+}
+function lrProcText(pr){
+  var o=[pr.n.toUpperCase()];
+  if(pr.ord&&pr.ord.length){o.push('Órdenes:');pr.ord.forEach(function(x){o.push('- '+x[0]+' · '+x[1]);});}
+  if(pr.ins&&pr.ins.length){o.push('Insumos:');pr.ins.forEach(function(x){o.push('- '+x[0]+' · '+(x[1]?x[1]+' - ':'')+x[2]+(x[3]?' ('+x[3]+')':''));});}
+  if(pr.ex&&pr.ex.length){o.push('Exámenes:');pr.ex.forEach(function(x){o.push('- '+x[0]+' · '+x[1]);});}
+  return o.join('\n');
+}
+function viewTools(){
+  lrToolsLoad();
+  var k=S.toolK||(svc(S.serviceId)&&lrEspOf(svc(S.serviceId)))||'medint';
+  var used={};db.services.forEach(function(s){var x=lrEspOf(s);if(x)used[x]=1;});used.urgencias=1;used.medint=1;used.pediatria=1;
+  var es=ESP.filter(function(e){return used[e.k];});
+  var h='<div class="row spread"><h2>Plantillas e insumos</h2></div><div class="small muted">Escoge la especialidad: abajo salen sus plantillas de notas, los procedimientos con insumos y códigos, y sus herramientas.</div><div class="chips2 tk">'+es.map(function(e){return '<button data-a="lrTools" data-k="'+e.k+'"'+(e.k===k?' aria-current="true"':'')+'>'+esc(e.n)+'</button>';}).join('')+'</div>';
+  var e=espBy(k);
+  var cards='<div class="cols tl3"><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
+    (rxOn()?'<button class="pcard" data-a="toRx"><h3>Recetario</h3><div class="small muted">Fichas de medicamentos con dosis y fuentes.</div></button>':'<button class="pcard" data-a="lrRxOn"><h3>Recetario</h3><div class="small muted">Toca para activarlo: es un borrador en verificación.</div></button>')+
+    (k==='pediatria'||k==='neonato'||k==='cxped'?'<button class="pcard" data-a="toAiepi"><h3>AIEPI</h3><div class="small muted">Herramienta Clínica de Primera Infancia (MinSalud).</div></button>':'')+
+    (k==='urgencias'||k==='uci'||k==='medint'||k==='pediatria'?'<button class="pcard" data-a="cbOpen"><h3>Código azul</h3><div class="small muted">Cronómetro de reanimación y dosis.</div></button>':'')+'</div>';
+  h+=cards;
+  if(!LR.tools)return h+'<div class="note">'+(LR.toolsErr?'No pude cargar las plantillas. Revisa la conexión y vuelve a abrir Plantillas.':'Cargando plantillas e insumos…')+'</div>';
+  var D=LR.tools.esp&&LR.tools.esp[k];
+  h+=lrFmtSec(k,D);
+  if(!D)return h+'<div class="card"><h3>Insumos de '+esc(e?e.n:k)+'</h3><div class="small muted">Todavía no hay plantillas ni insumos de esta especialidad. Cuando consigas su documento de plantillas, pásalo y se agregan.</div></div>';
+  h+='<div class="small muted">Fuente: '+esc(D.src)+'. Los códigos son los del software del hospital; si alguno cambió, avisa para corregirlo.</div>';
+  h+='<h3 class="sech">Procedimientos: órdenes, insumos y exámenes</h3>';
+  h+=D.proc.map(function(pr,i){
+    var id='pr_'+k+'_'+i;
+    var b='<details class="card proc"'+(S.toolOpen===id?' open':'')+'><summary><b>'+esc(pr.n)+'</b><span class="small muted"> · '+(pr.ins.length?pr.ins.length+' insumos':'')+(pr.ord.length?(pr.ins.length?' · ':'')+pr.ord.length+' órdenes':'')+'</span></summary>';
+    if(pr.ord.length)b+='<div class="ttl2">Órdenes</div><table class="cod"><tbody>'+pr.ord.map(function(x){return '<tr><td class="mono">'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>';}).join('')+'</tbody></table>';
+    if(pr.ins.length)b+='<div class="ttl2">Insumos</div><table class="cod"><tbody>'+pr.ins.map(function(x){return '<tr><td class="mono">'+esc(x[1]||'—')+'</td><td>'+esc(x[2])+(x[3]?' <span class="muted">('+esc(x[3])+')</span>':'')+'</td><td class="mono">×'+esc(x[0])+'</td></tr>';}).join('')+'</tbody></table>';
+    if(pr.ex.length)b+='<div class="ttl2">Exámenes</div><table class="cod"><tbody>'+pr.ex.map(function(x){return '<tr><td class="mono">'+esc(x[0])+'</td><td>'+esc(x[1])+'</td></tr>';}).join('')+'</tbody></table>';
+    if(pr.obs&&pr.obs.length)b+='<ul class="small">'+pr.obs.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';
+    b+='<pre class="out" id="'+id+'_t" hidden>'+esc(lrProcText(pr))+'</pre>';
+    if(pr.nota)b+='<pre class="out" id="'+id+'_n" hidden>'+esc(pr.nota)+'</pre>';
+    b+='<div class="row">'+((pr.ord.length||pr.ins.length||pr.ex.length)?'<button class="btn sm primary" data-a="lrCopy" data-id="'+id+'_t">Copiar lista</button>':'')+(pr.nota?'<button class="btn sm" data-a="lrCopy" data-id="'+id+'_n">Copiar nota de procedimiento</button>':'')+'</div>';
+    return b+'</details>';
+  }).join('');
+  return h;
+}
+
+/* ---------- pacientes compartidos de un área: sin tachar números, con documento, y salida derivada de sus notas ---------- */
+var PNOSYNC_A={rnx:1,id:1,serviceId:1,sh:1,demo:1,active:1,exitAt:1};
+function shItems(p){
+  if(!(p.sh&&p.sh.area))return shItems_0(p);
+  var it={},o={};Object.keys(p).forEach(function(k){if(!PNOSYNC_A[k])o[k]=p[k];});it.p=JSON.parse(JSON.stringify(o));
+  db.entries.forEach(function(e){if(e.patientId!==p.id)return;var c={};Object.keys(e).forEach(function(k){if(k!=='patientId')c[k]=e[k];});it['e:'+e.id]=JSON.parse(JSON.stringify(c));});
+  db.tasks.forEach(function(t){if(t.patientId!==p.id)return;var c={};Object.keys(t).forEach(function(k){if(k!=='patientId')c[k]=t[k];});it['t:'+t.id]=JSON.parse(JSON.stringify(c));});
+  return it;
+}
+function lrDeriveExit(p){
+  var sl=lrSalida(p);
+  if(sl&&(!p.react||sl.at>p.react)){p.active=false;p.exitAt=sl.at;}
+  else{p.active=true;delete p.exitAt;}
+}
+function spSet(p,k,v){spSet_0(p,k,v);if(p.sh&&p.sh.area)lrDeriveExit(p);}
+
+/* ---------- sincronización de las áreas compartidas ---------- */
+
+function lrIsShared(p){return !!(p&&p.sh&&p.sh.area);}
+function lrSnap(){
+  var sh={};db.patients.forEach(function(p){if(lrIsShared(p))sh[p.id]=1;});
+  if(!Object.keys(sh).length)return db;
+  var o={};Object.keys(db).forEach(function(k){o[k]=db[k];});
+  o.patients=db.patients.filter(function(p){return !sh[p.id];});
+  o.entries=db.entries.filter(function(e){return !sh[e.patientId];});
+  o.tasks=db.tasks.filter(function(t){return !sh[t.patientId];});
+  return o;
+}
+function lrKeepShared(rd){
+  var keep=db.patients.filter(lrIsShared),ids={};keep.forEach(function(p){ids[p.id]=1;});
+  if(!keep.length)return rd;
+  rd.patients=(rd.patients||[]).filter(function(p){return !ids[p.id]&&!lrIsShared(p);}).concat(keep);
+  rd.entries=(rd.entries||[]).filter(function(e){return !ids[e.patientId];}).concat(db.entries.filter(function(e){return ids[e.patientId];}));
+  rd.tasks=(rd.tasks||[]).filter(function(t){return !ids[t.patientId];}).concat(db.tasks.filter(function(t){return ids[t.patientId];}));
+  return rd;
+}
+function lrDedupe(){
+  var by={},n=0;
+  db.patients.slice().forEach(function(p){
+    if(!(p.sh&&p.sh.id))return;var k=p.sh.id,o=by[k];
+    if(!o){by[k]=p;return;}
+    var keep=(String(o.id).indexOf('sh_')===0&&String(p.id).indexOf('sh_')!==0)?p:o,drop=keep===o?p:o;
+    db.entries=db.entries.filter(function(e){return e.patientId!==drop.id;});db.tasks=db.tasks.filter(function(t){return t.patientId!==drop.id;});
+    db.patients=db.patients.filter(function(x){return x!==drop;});by[k]=keep;
+    var cur=shItems(keep),base={};Object.keys(cur).forEach(function(q){base[q]=sHash(sStable(cur[q]));});keep.sh.base=base;keep.sh.rev=0;n++;
+  });
+  return n;
+}
+
+function whereBar(p,s){
+  if(p.ctx==='amb'||p.ctx==='urg')return whereBar_0(p,s);
+  var e=s&&espBy(lrEspOf(s));
+  return '<div class="where" role="navigation" aria-label="Dónde estás"><button class="btn sm ghost" data-a="openService" data-id="'+p.serviceId+'" aria-label="Volver">‹</button><button class="btn sm ghost" data-a="nav" data-v="services">Censos</button><span class="sep">›</span><span>'+esc(e?e.n:'Servicio')+'</span><span class="sep">›</span><button class="btn sm ghost" data-a="openService" data-id="'+p.serviceId+'">'+esc(s?s.name:'Área')+'</button><span class="sep">›</span><b>'+(p.bed?'Cama '+esc(p.bed)+' · ':'')+esc(pNm(p))+'</b>'+(p.active?'':'<span class="small muted">egresado</span>')+'<span class="pill '+esc(p.sev)+'" style="margin-left:auto">'+esc(p.sev)+'</span></div>';
+}
+function lrHasShared(){return db.services.some(function(s){return s.sa&&!s.sa.gone;});}
+function lrPull(force){
+  if(!tAvail()||LR.busy)return Promise.resolve();
+  if(!force&&!lrHasShared()&&LR.areas&&Date.now()-LR.last<120000)return Promise.resolve();
+  LR.busy=true;
+  return tApi({action:'arList'}).then(function(j){
+    LR.areas=j.areas||[];LR.err='';var ch=0,seen={},joins=[];
+    LR.areas.forEach(function(a){
+      seen[a.id]=1;
+      var s=db.services.filter(function(x){return x.sa&&x.sa.id===a.id;})[0];
+      if(!s){s={id:uid(),name:a.name,k:a.k||'',ar:1,groups:a.groups||[],sa:{id:a.id,team:a.team,teamName:a.teamName,mod:a.mod}};db.services.push(s);ch++;}
+      else{
+        if(s.sa.gone){delete s.sa.gone;ch++;}
+        if(s.sa.teamName!==a.teamName){s.sa.teamName=a.teamName;ch++;}
+        if((a.mod||0)!==(s.sa.mod||0)){s.name=a.name;s.groups=a.groups||[];if(a.k)s.k=a.k;s.sa.mod=a.mod;ch++;}
+      }
+      (a.pts||[]).forEach(function(sid){
+        var p=db.patients.filter(function(x){return x.sh&&x.sh.id===sid;})[0];
+        if(!p)joins.push({sid:sid,svc:s.id,area:a.id});
+        else if(p.serviceId!==s.id||p.sh.area!==a.id){p.serviceId=s.id;p.sh.area=a.id;ch++;}
+      });
+    });
+    db.services.forEach(function(s){if(s.sa&&!seen[s.sa.id]&&!s.sa.gone){s.sa.gone=1;ch++;}});
+    ch+=lrDedupe();
+    if(ch)dbTouch();
+    return lrJoin(joins);
+  }).then(function(n){
+    return lrRetryPending().then(function(){LR.busy=false;LR.last=Date.now();return spAny()?spSyncAll():null;}).then(function(){if(n&&!spBusyEdit())render();});
+  }).catch(function(e){LR.busy=false;var m=String(e&&e.message||e);if(!/Failed to fetch|NetworkError|Load failed/i.test(m))LR.err=m==='auth'?'La sesión venció: cierra sesión y vuelve a entrar.':'No pude traer los censos compartidos ('+m+').';});
+}
+function lrJoin(list){
+  if(!list.length)return Promise.resolve(0);
+  var batch=list.slice(0,30),rest=list.slice(30),n=0;
+  return tApi({action:'spSync',shares:batch.map(function(x){return {id:x.sid,since:0,changes:{}};})}).then(function(j){
+    (j.shares||[]).forEach(function(r){
+      var x=batch.filter(function(b){return b.sid===r.id;})[0];if(!x||r.gone)return;
+      if(db.patients.some(function(q){return q.sh&&q.sh.id===r.id;}))return;
+      var pv=r.items.p&&r.items.p.v;if(!pv)return;
+      var p={id:pat('sh_'+r.id)?uid():'sh_'+r.id,serviceId:x.svc,active:true};Object.keys(pv).forEach(function(f){p[f]=pv[f];});
+      db.patients.push(p);p.sh={id:r.id,area:x.area,base:{},rev:r.rev,upd:null};
+      try{spLog(p,r);}catch(e){}
+      Object.keys(r.items).forEach(function(k){if(k!=='p'&&r.items[k].v!==null)spSet_0(p,k,r.items[k].v);});
+      lrDeriveExit(p);
+      var cur=shItems(p);Object.keys(r.items).forEach(function(k){if(r.items[k].v!==null&&cur[k]!==undefined)p.sh.base[k]=sHash(sStable(cur[k]));});
+      n++;
+    });
+    if(n)dbTouch();
+    return lrJoin(rest).then(function(m){return n+m;});
+  });
+}
+function lrAdd(p,s){
+  if(!s||!s.sa||s.sa.gone)return Promise.resolve();
+  p.sh={area:s.sa.id,base:{},rev:0,pend:1};
+  var cur=shItems(p);
+  return tApi({action:'arAddPt',area:s.sa.id,items:cur}).then(function(j){
+    var base={};Object.keys(cur).forEach(function(k){base[k]=sHash(sStable(cur[k]));});
+    p.sh={id:j.id,area:s.sa.id,base:base,rev:j.rev,upd:null};dbTouch();
+  }).catch(function(e){p.sh={area:s.sa.id,base:{},rev:0,pend:1};dbTouch();throw e;});
+}
+function lrRetryPending(){
+  var ps=db.patients.filter(function(p){return p.sh&&p.sh.pend&&!p.sh.id;});
+  return ps.reduce(function(pr,p){return pr.then(function(){return lrAdd(p,svc(p.serviceId)).catch(function(){});});},Promise.resolve());
+}
+function lrShareArea(s,team){
+  return tApi({action:'arCreate',team:team,name:s.name,k:lrEspOf(s),groups:s.groups||[]}).then(function(j){
+    var a=j.area;s.ar=1;s.k=s.k||a.k;s.sa={id:a.id,team:a.team,teamName:a.teamName,mod:a.mod};
+    if(svFixed(s)&&s.id.indexOf('b_')===0){var ns={id:uid(),name:s.name,k:s.k,ar:1,groups:s.groups||[],sa:s.sa};delete s.sa;s.ar=undefined;db.services.push(ns);db.patients.forEach(function(p){if(p.serviceId===s.id)p.serviceId=ns.id;});s=ns;}
+    dbTouch();
+    var ps=db.patients.filter(function(p){return p.serviceId===s.id&&p.ctx!=='amb'&&!(p.sh&&p.sh.id);});
+    var i=0;
+    return ps.reduce(function(pr,p){return pr.then(function(){i++;toast('Subiendo pacientes al censo compartido: '+i+' de '+ps.length+'…');return lrAdd(p,s).catch(function(){});});},Promise.resolve()).then(function(){return s;});
+  });
+}
+function lrTick(){if(document.visibilityState!=='visible'||!tAvail())return;if(!T.loaded&&!T.loading){try{tLoad();}catch(e){}}lrPull(false);}
+if(!LR.tick)LR.tick=setInterval(lrTick,20000);
+setTimeout(lrTick,3500);
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')setTimeout(lrTick,500);});
+document.addEventListener('change',function(e){var el=e.target;if(!el)return;
+  if(el.id==='lrDayPick'&&el.value){S.cday=el.value>today()?today():el.value;if(S.cf2==='egr')S.cf2='todos';render();}
+  if(el.id==='prSvc'){S.prSid=el.value;S.prSel=null;render();}
+  if(el.id==='rnSvc'){S.rn.only=null;render();}
+});
+
+var AR={
+ lrNewArea:function(el){S.newArea={k:el.dataset.k,n:el.dataset.n||''};if(!T.loaded)tLoad().then(function(){render();});render();var f=document.getElementById('naName');if(f)f.focus();},
+ lrCancelArea:function(){S.newArea=null;render();},
+ lrSaveArea:function(el){
+   var n=val('naName').trim();if(!n){toast('Escribe el nombre del área.');return;}
+   var s={id:uid(),name:n.slice(0,60),k:el.dataset.k,ar:1,groups:lrParseGroups(val('naGroups'))},team=val('naTeam');
+   db.services.push(s);S.newArea=null;save();
+   if(team){toast('Creando el censo compartido…');lrShareArea(s,team).then(function(ns){save();go('service',{serviceId:ns.id});toast('Censo compartido creado.');}).catch(function(e){toast('No pude compartirlo ('+(e&&e.message||e)+'). Quedó solo en tu dispositivo.');render();});return;}
+   go('service',{serviceId:s.id});toast('Área creada.');
+ },
+ lrAddEsp:function(){var k=val('newEspK');var e=espBy(k);if(!e)return;db.meta=db.meta||{};db.meta.espOn=db.meta.espOn||{};db.meta.espOn[k]=1;save();render();toast('Especialidad agregada: ahora crea sus áreas.');},
+ lrDay:function(el){S.cday=el.dataset.v===today()?null:el.dataset.v;if(S.cf2==='egr')S.cf2='todos';render();},
+ lrF:function(el){S.cf2=el.dataset.v;S.newPatient=false;render();},
+ lrSyncNow:function(){lrPull(true).then(function(){toast('Censo actualizado.');render();});},
+ lrSaveSet:function(){
+   var s=svc(S.serviceId);if(!s)return;var fixed=svFixed(s)&&!s.ar;
+   var n=val('asName').trim(),g=lrParseGroups(val('asGroups'));
+   if(n&&!fixed)s.name=n.slice(0,60);s.groups=g;save();S.lrSet=true;render();
+   if(s.sa&&!s.sa.gone)tApi({action:'arEdit',area:s.sa.id,name:s.name,groups:g}).then(function(j){s.sa.mod=j.mod;dbTouch();toast('Guardado para todo el equipo.');}).catch(function(e){toast('Guardado aquí, pero no pude avisar al equipo ('+(e&&e.message||e)+').');});
+   else toast('Guardado.');
+ },
+ lrShareArea:function(){var s=svc(S.serviceId),team=val('asTeam');if(!s||!team)return;toast('Compartiendo…');lrShareArea(s,team).then(function(ns){save();go('service',{serviceId:ns.id});toast('Listo: el equipo ya ve este censo.');}).catch(function(e){toast('No pude compartirlo ('+(e&&e.message||e)+').');});},
+ lrDelArea:function(){
+   var s=svc(S.serviceId);if(!s)return;
+   var fin=function(){db.patients.filter(function(p){return p.serviceId===s.id;}).forEach(function(p){delPatientData(p.id);});db.services=db.services.filter(function(x){return x!==s;});save();go('services');toast('Área borrada.');};
+   if(s.sa&&!s.sa.gone){tApi({action:'arDel',area:s.sa.id}).then(fin).catch(function(e){S.confirm=null;render();toast(String(e&&e.message||e));});return;}
+   fin();
+ },
+ lrHand:function(el){S.hand=el.dataset.id;go('handoff');},
+ lrPresentArea:function(el){S.prSid=el.dataset.id;S.prSel=null;go('presenta');},
+ prPick:function(el){var s=svc(S.prSid||S.serviceId)||svc(S.prSel&&S.prSel.sid);if(!S.prSel)return;var ps=activeOf(S.prSel.sid),v=el.dataset.v,o={};ps.forEach(function(p){if(v==='todos'||(v==='mios'&&lrMine(p)))o[p.id]=1;});S.prSel.ids=o;render();},
+ prTog:function(el){if(!S.prSel)return;if(el.checked)S.prSel.ids[el.dataset.id]=1;else delete S.prSel.ids[el.dataset.id];var b=document.querySelector('[data-a=prGo]');var n=Object.keys(S.prSel.ids).length;if(b){b.disabled=!n;b.textContent='Empezar con '+n+(n===1?' paciente':' pacientes');}},
+ prGo:function(){if(!S.prSel)return;var ids=Object.keys(S.prSel.ids);if(!ids.length)return;S.rn.sid=S.prSel.sid;S.rn.only=ids;S.rn.i=0;go('ronda');},
+ lrMine:function(){var p=pat(S.patientId);if(!p)return;if(lrMine(p))delete p.mine;else p.mine={id:lrMeId(),n:lrMeName()};save();render();},
+ lrPre:function(){var p=pat(S.patientId);if(!p)return;if(p.pre)delete p.pre;else p.pre=today();save();render();},
+ lrCopyEv:function(){var p=pat(S.patientId);if(!p)return;var e=lrLastEvBefore(p,lrDay());if(!e)return;var d=JSON.parse(JSON.stringify(e.data||{}));delete d.tit;S.sec='evolucion';S.smax=30;S.editor={type:'evolucion',prefill:d};S.warned=false;render();window.scrollTo(0,0);toast('Copié la evolución del '+dlong(ldk(e.at))+': actualízala y guarda.');},
+ lrMoveOpen:function(){S.lrMove=!S.lrMove;render();},
+ lrMoveCancel:function(){S.lrMove=false;render();},
+ lrMoveDo:function(){
+   var p=pat(S.patientId),to=svc(val('lrMoveTo')),bed=val('lrMoveBed').trim();if(!p||!to)return;
+   var from=svc(p.serviceId),sharedFrom=!!(p.sh&&p.sh.area);
+   if(sharedFrom&&!(to.sa&&!to.sa.gone&&to.sa.team===(from&&from.sa&&from.sa.team))){toast('Un paciente de un censo compartido solo se puede pasar a otro censo del mismo equipo.');return;}
+   var done=function(){p.serviceId=to.id;if(bed)p.bed=bed.slice(0,8);S.lrMove=false;S.serviceId=to.id;save();render();toast('Pasó a '+to.name+'.');};
+   if(sharedFrom){tApi({action:'arMove',share:p.sh.id,to:to.sa.id}).then(function(){p.sh.area=to.sa.id;done();}).catch(function(e){toast('No pude pasarlo ('+(e&&e.message||e)+').');});return;}
+   done();
+   if(to.sa&&!to.sa.gone&&!(p.sh&&p.sh.id))lrAdd(p,to).catch(function(){toast('Se subirá al censo compartido cuando vuelva la conexión.');});
+ },
+ lrTools:function(el){S.toolK=el.dataset.k;go('tools');},
+ lrCalcEsp:function(el){var s=db.services.filter(function(x){return lrEspOf(x)===el.dataset.k;})[0];go('calc',{cpid:null,csid:s?s.id:null,cid:null,cq:'',carea:'',cbib:false});},
+ lrCopy:function(el){var x=document.getElementById(el.dataset.id);if(!x)return;copyText(x.textContent,el.dataset.id);},
+ savePatient:function(el){
+   var id=el.dataset.id,n0=db.patients.length;savePatientForm(id);
+   if(!id&&db.patients.length>n0){var p=db.patients[db.patients.length-1],s=svc(p.serviceId);if(s&&s.sa&&!s.sa.gone)lrAdd(p,s).catch(function(){toast('Se subirá al censo compartido cuando vuelva la conexión.');});}
+ },
+ reactivate:function(){var p=pat(S.patientId);p.active=true;delete p.exitAt;p.react=new Date().toISOString();save();render();},
+ gLogout:function(){
+   if(S.confirm!=='logout'){S.confirm='logout';render();return;}
+   S.confirm=null;
+   var out=function(){lrWipeLocal();try{tReset();}catch(e){}if(SB.c)SB.c.signOut({scope:'local'});S.view='services';render();};
+   if(gOn()&&gCons())gSync(false).then(out,out);else out();
+ },
+ delPatient:function(){
+   var p=pat(S.patientId),sid=S.serviceId;
+   if(p&&p.sh&&p.sh.id&&p.sh.area)tApi({action:'arRmPt',share:p.sh.id}).catch(function(){});
+   delPatientData(S.patientId);save();go('service',{serviceId:sid});toast('Paciente borrado.');
+ }
+};
+
+/* ---------- formatos por doctor: plantilla, ejemplo y bloc ---------- */
+var FMT_TIPOS=['Evolución','Respuesta a interconsulta','Nota de procedimiento','Nota aclaratoria','Historia de ingreso','Epicrisis o egreso','Otro'];
+function lrFmts(k,D){
+  var l=[];
+  ((LR.tools&&LR.tools.formatos)||[]).forEach(function(f){if(f.esp===k||f.esp==='*')l.push(f);});
+  (db.fmt||[]).forEach(function(f){if(f.esp===k||f.esp==='*')l.push(f);});
+  if(D&&D.tpl)D.tpl.forEach(function(t,i){l.push({id:'tp_'+k+'_'+i,esp:k,doctor:'Plantillas del servicio',tipo:t.n,plantilla:t.t,ejemplo:''});});
+  return l;
+}
+function lrPad(id){try{return localStorage.getItem('lr_pad_'+id)||'';}catch(e){return '';}}
+function lrFmtSec(k,D){
+  var l=lrFmts(k,D),docs=[];l.forEach(function(f){if(docs.indexOf(f.doctor)<0)docs.push(f.doctor);});
+  var dsel=S.fmtDoc&&docs.indexOf(S.fmtDoc)>=0?S.fmtDoc:'';
+  var vis=l.filter(function(f){return !dsel||f.doctor===dsel;});
+  var cur=vis.filter(function(f){return f.id===S.fmtId;})[0];
+  var h='<h3 class="sech">Plantillas de notas</h3>';
+  h+='<div class="small muted">Escoge el doctor y el tipo de nota: ves su plantilla, su ejemplo y tu bloc al lado. Tu bloc se guarda solo en este dispositivo mientras escribes.</div>';
+  h+='<div class="chips2 tk">'+['']. concat(docs).map(function(x){return '<button data-a="lrFmtDoc" data-v="'+esc(x)+'"'+(x===dsel?' aria-current="true"':'')+'>'+esc(x||'Todos')+'</button>';}).join('')+'</div>';
+  h+='<div class="fmtl">'+vis.map(function(f){return '<button class="fmti'+(cur===f?' on':'')+'" data-a="lrFmtOpen" data-id="'+esc(f.id)+'"><b>'+esc(f.tipo)+'</b><span class="small muted">'+esc(f.doctor)+(f.area?' · '+esc(f.area):'')+(f.mine?' · tuyo':'')+(lrPad(f.id)?' · <span class="mine">bloc con texto</span>':'')+'</span></button>';}).join('')+'<button class="fmti add" data-a="lrFmtNew"><b>+ Agregar formato</b><span class="small muted">De un doctor que te corrija</span></button></div>';
+  if(S.fmtNew)h+=lrFmtForm(k);
+  if(cur){
+    var pad=lrPad(cur.id);
+    h+='<div class="card fmtc"><div class="row spread"><div><h3 style="margin:0">'+esc(cur.tipo)+'</h3><div class="small muted">'+esc(cur.doctor)+(cur.cargo?' · '+esc(cur.cargo):'')+(cur.area?' · '+esc(cur.area):'')+'</div></div><button class="btn sm ghost" data-a="lrFmtClose">Cerrar</button></div>'+
+      (cur.resumen?'<div class="small">'+esc(cur.resumen)+'</div>':'')+
+      '<div class="fgrid">'+
+       '<div class="fcol"><div class="ttl2">Plantilla</div><pre class="out fpre" id="fmtP">'+esc(cur.plantilla||'')+'</pre><div class="row"><button class="btn sm" data-a="lrFmtUse">Pasar a mi bloc</button><button class="btn sm ghost" data-a="lrCopy" data-id="fmtP">Copiar</button></div></div>'+
+       '<div class="fcol"><div class="ttl2">Ejemplo</div>'+(cur.ejemplo?'<pre class="out fpre">'+esc(cur.ejemplo)+'</pre>':'<div class="small muted fpre">Todavía no hay ejemplo de este formato. Cuando un doctor te corrija una nota de este tipo, agrégala como formato con su ejemplo.</div>')+'</div>'+
+       '<div class="fcol"><div class="ttl2">Mi nota</div><textarea id="fmtPad" class="fpre" data-id="'+esc(cur.id)+'" placeholder="Escribe aquí mientras revisas la plantilla y el ejemplo">'+esc(pad)+'</textarea><pre class="out" id="fmtPadOut" hidden>'+esc(pad)+'</pre><div class="row"><button class="btn sm primary" data-a="lrFmtCopyPad">Copiar mi nota</button>'+(S.padClr?'<button class="btn sm danger" data-a="lrFmtClr">Sí, borrar el bloc</button>':'<button class="btn sm ghost" data-a="lrFmtClrAsk">Borrar bloc</button>')+'</div></div>'+
+      '</div>'+
+      (cur.checklist&&cur.checklist.length?'<details class="card proc"><summary><b>Revisa antes de firmar</b><span class="small muted"> · '+cur.checklist.length+' puntos</span></summary><ul class="small">'+cur.checklist.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></details>':'')+
+      (cur.mine?'<div class="row"><button class="btn sm ghost" data-a="lrFmtDel" data-id="'+esc(cur.id)+'">Borrar este formato</button></div>':'')+
+    '</div>';
+  }
+  return h;
+}
+function lrFmtForm(k){
+  return '<div class="card"><h3>Nuevo formato</h3>'+
+   '<div class="grid"><label>Doctor<input id="fnDoc" maxlength="60" placeholder="Ej. Dr. Santiago Guio"></label><label>Cargo<input id="fnCargo" maxlength="60" placeholder="Ej. Residente de medicina interna"></label></div>'+
+   '<div class="grid"><label>Tipo de nota<select id="fnTipo">'+FMT_TIPOS.map(function(t){return '<option>'+esc(t)+'</option>';}).join('')+'</select></label><label>Área (opcional)<input id="fnArea" maxlength="60" placeholder="Ej. Reanimación"></label></div>'+
+   '<label>Plantilla<textarea id="fnPl" rows="8" placeholder="Pega aquí la estructura que pide el doctor"></textarea></label>'+
+   '<label>Ejemplo (opcional)<textarea id="fnEj" rows="8" placeholder="Pega una nota corregida por él. Quita el nombre y el documento del paciente."></textarea></label>'+
+   '<div class="row"><button class="btn primary" data-a="lrFmtSave" data-k="'+esc(k)+'">Guardar formato</button><button class="btn ghost" data-a="lrFmtCancel">Cancelar</button></div></div>';
+}
+document.addEventListener('input',function(e){var el=e.target;if(!el||el.id!=='fmtPad')return;try{localStorage.setItem('lr_pad_'+el.dataset.id,el.value);}catch(x){}var o=document.getElementById('fmtPadOut');if(o)o.textContent=el.value;});
+AR.lrRxOn=function(){try{localStorage.setItem('rot_rx','1');}catch(e){}toast('Recetario activado. Es un borrador en verificación: confirma dosis antes de indicar.');S.rxd=null;go('rx');};
+AR.lrRxGo=function(){if(!rxOn()){A.lrRxOn();return;}S.rxd=null;go('rx');};
+AR.lrFmtDoc=function(el){S.fmtDoc=el.dataset.v||'';S.fmtId=null;render();};
+AR.lrFmtOpen=function(el){S.fmtId=el.dataset.id;S.padClr=false;render();var c=document.querySelector('.fmtc');if(c&&c.scrollIntoView)try{c.scrollIntoView({block:'start'});}catch(x){}};
+AR.lrFmtClose=function(){S.fmtId=null;render();};
+AR.lrFmtUse=function(){var t=document.getElementById('fmtPad'),p=document.getElementById('fmtP');if(!t||!p)return;if(t.value.trim()){toast('Tu bloc ya tiene texto. Bórralo primero si quieres empezar desde la plantilla.');return;}t.value=p.textContent;t.dispatchEvent(new Event('input',{bubbles:true}));t.focus();};
+AR.lrFmtCopyPad=function(){var t=document.getElementById('fmtPad');if(!t||!t.value.trim()){toast('Tu bloc está vacío.');return;}copyText(t.value,'fmtPadOut');};
+AR.lrFmtClrAsk=function(){S.padClr=true;render();};
+AR.lrFmtClr=function(){var id=S.fmtId;try{localStorage.removeItem('lr_pad_'+id);}catch(x){}S.padClr=false;render();toast('Bloc borrado.');};
+AR.lrFmtNew=function(){S.fmtNew=!S.fmtNew;render();};
+AR.lrFmtCancel=function(){S.fmtNew=false;render();};
+AR.lrFmtSave=function(el){
+  var d=val('fnDoc').trim(),pl=val('fnPl').trim();if(!d){toast('Escribe el nombre del doctor.');return;}if(!pl){toast('Pega la plantilla.');return;}
+  db.fmt=db.fmt||[];var f={id:'f_'+uid(),esp:el.dataset.k,doctor:d.slice(0,60),cargo:val('fnCargo').trim().slice(0,60),tipo:val('fnTipo')||'Otro',area:val('fnArea').trim().slice(0,60),plantilla:pl.slice(0,20000),ejemplo:val('fnEj').trim().slice(0,20000),mine:1};
+  db.fmt.push(f);S.fmtNew=false;S.fmtId=f.id;S.fmtDoc='';save();render();toast('Formato guardado en tu cuenta.');
+};
+AR.lrFmtDel=function(el){db.fmt=(db.fmt||[]).filter(function(f){return f.id!==el.dataset.id;});S.fmtId=null;save();render();toast('Formato borrado.');};
+for(var k71 in AR)A[k71]=AR[k71];
+
+/* ---------- tutorial de La Ronda ---------- */
+TOUR=[
+ {big:'intro',t:'El censo de tu servicio, *compartido*',x:'El censo de tu servicio en un solo lugar: especialidad, área, día y paciente, compartido con tu equipo. El recorrido dura un par de minutos; puedes repetirlo cuando quieras con el botón «Tutorial».'},
+ {s:'#tabs',pre:'services',ic:'tabs',k:'Navegación',t:'Las *cinco* pestañas',x:'Censos tiene tus especialidades y sus áreas. Presentar es para la ronda. Pendientes reúne lo que falta por hacer. Plantillas tiene las plantillas de notas, los insumos con código, las escalas, el recetario y el AIEPI. Equipo es tu gente y el chat.'},
+ {s:'.arow[data-a=openService]',pre:'services',wait:'openService',ic:'layers',k:'Censos',t:'Cada especialidad tiene sus *áreas*',x:'Urgencias, Reanimación, piso hombres, interconsultas… Toca un área para ver su censo de hoy. Con «+ Área» o con las sugeridas creas las que te falten y, si quieres, las compartes con tu equipo. Solo ves las especialidades que usas; las demás se agregan abajo.',tip:'Al tocarla pasas solo al siguiente paso.'},
+ {s:'.dstrip',pre:'service',ic:'clock',k:'El día',t:'El censo *de cada día*',x:'Arriba eliges el día. Los pacientes de ayer siguen hoy marcados «sin evolucionar» hasta que les escribes la evolución. Los que salieron quedan guardados en sus fechas y en Egresados.'},
+ {s:'[data-a=newPatient]',pre:'service',ic:'plus',k:'Pacientes',t:'Agrega un *paciente*',x:'Con nombre completo, documento (la cédula, que es el número de historia), edad, cama y diagnóstico. También puedes soltar el PDF de la historia clínica para que la app lo lea.'},
+ {s:'.daybar',pre:'patient',sec:'res',ic:'check',k:'La ficha',t:'Lo del *día* en un toque',x:'En la ficha tienes la barra del día: copiar la evolución de ayer, escribir una nueva, marcarlo como tuyo con «Es mío», darle prealta o salida, pasarlo a otra área y abrir sus plantillas e insumos.'},
+ {s:'#tabs [data-v=presenta]',pre:'services',ic:'users',k:'Ronda',t:'*Presentar* tus pacientes',x:'Escoge el área y marca los pacientes que vas a presentar, o toca «Los míos». La app te los muestra uno tras otro, con lo necesario para leerlos en la ronda.'},
+ {s:'#tabs [data-v=tools]',pre:'services',ic:'file',k:'Plantillas',t:'Plantillas, *insumos* y escalas',x:'En la pestaña Plantillas, o con el botón «Plantillas e insumos» de cada área. Escoges el doctor y el tipo de nota y ves su plantilla, su ejemplo y tu bloc para escribir al lado. Además, por especialidad: procedimientos con sus órdenes, insumos y códigos del software del hospital, plantillas de notas para copiar, escalas y calculadoras, recetario y, en pediatría, el AIEPI.'},
+ {s:'.pgem',pre:'services',ic:'spark',k:'Potenciado con Gemini',t:'*Gemini* lee la historia contigo',x:'Al importar un PDF, Gemini identifica el diagnóstico, el contexto y el motivo. Nunca le enviamos el nombre ni el documento del paciente, y cada dato que propone trae su cita del PDF.',tip:'Revisa siempre antes de guardar.'},
+ {s:'#cbFab',pre:'services',ic:'help',k:'Emergencias',t:'El *código azul* siempre a un toque',x:'El botón azul flotante está en toda la app, con pestañas para adulto, pediátrico, embarazada y recién nacido, reloj de ciclos y dosis por peso. Es un apoyo basado en las guías AHA/AAP: no reemplaza el protocolo de tu institución.'},
+ {s:'#tabs [data-v=team]',pre:'services',ic:'users',k:'Equipo',t:'Un censo *compartido*',x:'Crea tu equipo o únete con un código. Un área compartida la ven y editan todos los del equipo, y cada cambio queda con el nombre de quien lo hizo y la hora.'},
+ {s:'#acctBtn',pre:'services',ic:'cloud',k:'Tu cuenta',t:'Tu *cuenta*',x:'Arriba está tu cuenta: sincronización, apariencia, recetario y cerrar sesión. Al cerrar sesión, los datos se borran de ese celular y siguen en tu cuenta.'},
+ {ic:'phone',k:'Instalar en el celular',t:'Agrégala al inicio del *iPhone*',x:'1) Abre limonappp.netlify.app en Safari. 2) Toca Compartir, el cuadrado con la flecha hacia arriba. 3) Desliza y toca «Añadir a pantalla de inicio». 4) Deja el nombre «La Ronda» y toca «Añadir».',tip:'Después ábrela desde su ícono, a pantalla completa.'},
+ {s:'#helpFab',pre:'services',ic:'help',k:'Ayuda',t:'Cuando te *pierdas*',x:'El botón «Ayuda», con el limón, responde dudas de uso. Si algo falla o tienes una idea, la barra «Enviar sugerencia» llega directo a quien hace la app.'},
+ {big:'outro',t:'Listo: ya sabes *lo esencial*',x:'Abre un área, escribe las evoluciones del día y presenta tus pacientes. Cuando dudes, el limón de Ayuda te acompaña.'}
+];
+setTimeout(function(){if(gAvail()&&!gOn())try{localStorage.setItem('rot_tour_done','1');}catch(e){}},300);
+LR.boot=Date.now();
+setTimeout(function(){if(gAvail()&&!gOn())render();},6600);
+
 document.addEventListener('click',function(e){var el=e.target.closest('[data-a]');if(!el||el.tagName==='SELECT')return;var f=A[el.dataset.a];if(f){if(el.type==='checkbox'){f(el);}else f(el);}});
 document.addEventListener('change',function(e){var el=e.target;if(el.id==='handSel'){A.handSel(el);}
   if(el.id==='backupFile'&&el.files&&el.files[0]){var r=new FileReader();r.onload=function(){document.getElementById('backupIn').value=String(r.result||'');toast('Archivo cargado. Toca Restaurar.');};r.readAsText(el.files[0]);}});
