@@ -6954,7 +6954,7 @@ function viewServices(){
   var g=lrGroupsByEsp(),np=allPending();
   var h='<section class="hero2"><div class="hrow"><div class="hi">'+greet()+'</div>'+GEMPILL+'</div><h2 class="hl">Censos de <em>'+esc(lrDayLong(today()))+'</em></h2>'+
     '<button class="cmdbar" data-a="cmdk">'+ICSEARCH+'<span>Buscar paciente, cama, documento o ir a…</span><kbd>⌘K</kbd></button>'+
-    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
+    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="lrCalcEsp" data-k="">Escalas</button><button data-a="lrRxGo">Recetario</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
   if(db.patients.some(function(p){return p.demo;}))h+='<div class="note warn">Hay un paciente de ejemplo en Neurocirugía. Bórralo desde su ficha cuando termines de probar.</div>';
   if(S.area==='amb')return h+'<div class="row"><button class="btn sm ghost" data-a="toArea" data-v="hosp">‹ Censos</button><h2>Consulta externa</h2></div>'+ambArea()+fbBar();
   if(LR.err)h+='<div class="note bad">'+esc(LR.err)+'</div>';
@@ -7128,14 +7128,15 @@ function viewTools(){
   var es=ESP.filter(function(e){return used[e.k];});
   var h='<div class="row spread"><h2>Plantillas e insumos</h2></div><div class="small muted">Escoge la especialidad: abajo salen sus plantillas de notas, los procedimientos con insumos y códigos, y sus herramientas.</div><div class="chips2 tk">'+es.map(function(e){return '<button data-a="lrTools" data-k="'+e.k+'"'+(e.k===k?' aria-current="true"':'')+'>'+esc(e.n)+'</button>';}).join('')+'</div>';
   var e=espBy(k);
-  var cards='<h3 class="sech">Más herramientas</h3><div class="cols tl3"><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
-    (rxOn()?'<button class="pcard" data-a="toRx"><h3>Recetario</h3><div class="small muted">Fichas de medicamentos con dosis y fuentes.</div></button>':'<button class="pcard" data-a="nav" data-v="backup"><h3>Recetario</h3><div class="small muted">Está apagado: actívalo en Cuenta.</div></button>')+
+  var cards='<div class="cols tl3"><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
+    (rxOn()?'<button class="pcard" data-a="toRx"><h3>Recetario</h3><div class="small muted">Fichas de medicamentos con dosis y fuentes.</div></button>':'<button class="pcard" data-a="lrRxOn"><h3>Recetario</h3><div class="small muted">Toca para activarlo: es un borrador en verificación.</div></button>')+
     (k==='pediatria'||k==='neonato'||k==='cxped'?'<button class="pcard" data-a="toAiepi"><h3>AIEPI</h3><div class="small muted">Herramienta Clínica de Primera Infancia (MinSalud).</div></button>':'')+
     (k==='urgencias'||k==='uci'||k==='medint'||k==='pediatria'?'<button class="pcard" data-a="cbOpen"><h3>Código azul</h3><div class="small muted">Cronómetro de reanimación y dosis.</div></button>':'')+'</div>';
-  if(!LR.tools)return h+cards+'<div class="note">'+(LR.toolsErr?'No pude cargar las plantillas. Revisa la conexión y vuelve a abrir Plantillas.':'Cargando plantillas e insumos…')+'</div>';
+  h+=cards;
+  if(!LR.tools)return h+'<div class="note">'+(LR.toolsErr?'No pude cargar las plantillas. Revisa la conexión y vuelve a abrir Plantillas.':'Cargando plantillas e insumos…')+'</div>';
   var D=LR.tools.esp&&LR.tools.esp[k];
   h+=lrFmtSec(k,D);
-  if(!D)return h+cards+'<div class="card"><h3>Insumos de '+esc(e?e.n:k)+'</h3><div class="small muted">Todavía no hay plantillas ni insumos de esta especialidad. Cuando consigas su documento de plantillas, pásalo y se agregan.</div></div>';
+  if(!D)return h+'<div class="card"><h3>Insumos de '+esc(e?e.n:k)+'</h3><div class="small muted">Todavía no hay plantillas ni insumos de esta especialidad. Cuando consigas su documento de plantillas, pásalo y se agregan.</div></div>';
   h+='<div class="small muted">Fuente: '+esc(D.src)+'. Los códigos son los del software del hospital; si alguno cambió, avisa para corregirlo.</div>';
   h+='<h3 class="sech">Procedimientos: órdenes, insumos y exámenes</h3>';
   h+=D.proc.map(function(pr,i){
@@ -7150,7 +7151,6 @@ function viewTools(){
     b+='<div class="row">'+((pr.ord.length||pr.ins.length||pr.ex.length)?'<button class="btn sm primary" data-a="lrCopy" data-id="'+id+'_t">Copiar lista</button>':'')+(pr.nota?'<button class="btn sm" data-a="lrCopy" data-id="'+id+'_n">Copiar nota de procedimiento</button>':'')+'</div>';
     return b+'</details>';
   }).join('');
-  h+=cards;
   return h;
 }
 
@@ -7403,6 +7403,8 @@ function lrFmtForm(k){
    '<div class="row"><button class="btn primary" data-a="lrFmtSave" data-k="'+esc(k)+'">Guardar formato</button><button class="btn ghost" data-a="lrFmtCancel">Cancelar</button></div></div>';
 }
 document.addEventListener('input',function(e){var el=e.target;if(!el||el.id!=='fmtPad')return;try{localStorage.setItem('lr_pad_'+el.dataset.id,el.value);}catch(x){}var o=document.getElementById('fmtPadOut');if(o)o.textContent=el.value;});
+AR.lrRxOn=function(){try{localStorage.setItem('rot_rx','1');}catch(e){}toast('Recetario activado. Es un borrador en verificación: confirma dosis antes de indicar.');S.rxd=null;go('rx');};
+AR.lrRxGo=function(){if(!rxOn()){A.lrRxOn();return;}S.rxd=null;go('rx');};
 AR.lrFmtDoc=function(el){S.fmtDoc=el.dataset.v||'';S.fmtId=null;render();};
 AR.lrFmtOpen=function(el){S.fmtId=el.dataset.id;S.padClr=false;render();var c=document.querySelector('.fmtc');if(c&&c.scrollIntoView)try{c.scrollIntoView({block:'start'});}catch(x){}};
 AR.lrFmtClose=function(){S.fmtId=null;render();};
