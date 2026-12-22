@@ -6283,5 +6283,309 @@
    "v": "1",
    "c": "ok"
   }
+ },
+ {
+  "id": "hacor",
+  "name": "FC 125, pH 7,28, GCS 14, P/F 140, FR 38 = 1+3+2+4+2 = 12",
+  "v": {
+   "fc": 125,
+   "ph": 7.28,
+   "gcs": 14,
+   "pf": 140,
+   "fr": 38
+  },
+  "expect": {
+   "v": "12",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "hacor",
+  "name": "FC 100, pH 7,40, GCS 15, P/F 220, FR 24 = 0",
+  "v": {
+   "fc": 100,
+   "ph": 7.4,
+   "gcs": 15,
+   "pf": 220,
+   "fr": 24
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hacor",
+  "name": "justo en 5: P/F 120 (5) = 5, bajo",
+  "v": {
+   "fc": 100,
+   "ph": 7.4,
+   "gcs": 15,
+   "pf": 120,
+   "fr": 24
+  },
+  "expect": {
+   "v": "5",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hacor",
+  "name": "máximo 25",
+  "v": {
+   "fc": 140,
+   "ph": 7.1,
+   "gcs": 8,
+   "pf": 80,
+   "fr": 50
+  },
+  "expect": {
+   "v": "25",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "hacor22",
+  "name": "HACOR 0 + SOFA 4 + neumonía = 4,5, bajo",
+  "v": {
+   "fc": 100,
+   "ph": 7.4,
+   "gcs": 15,
+   "pf": 220,
+   "fr": 24,
+   "sofa": 4,
+   "neu": true,
+   "epc": false,
+   "sdra": false,
+   "inm": false,
+   "sch": false
+  },
+  "expect": {
+   "v": "4.5",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hacor22",
+  "name": "HACOR 12 + SOFA 6 + choque = 17,5, muy alto",
+  "v": {
+   "fc": 125,
+   "ph": 7.28,
+   "gcs": 14,
+   "pf": 140,
+   "fr": 38,
+   "sofa": 6,
+   "neu": false,
+   "epc": false,
+   "sdra": false,
+   "inm": false,
+   "sch": true
+  },
+  "expect": {
+   "v": "17.5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "macocha",
+  "name": "Mallampati III = 5",
+  "v": {
+   "mal": true
+  },
+  "expect": {
+   "v": "5",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "macocha",
+  "name": "coma + no anestesiólogo = 2",
+  "v": {
+   "coma": true,
+   "op": true
+  },
+  "expect": {
+   "v": "2",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "smartcop",
+  "name": "PAS baja + pH bajo = 4, moderado",
+  "v": {
+   "ed": "v",
+   "s": true,
+   "p": true
+  },
+  "expect": {
+   "v": "4",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "smartcop",
+  "name": "todo = 11",
+  "v": {
+   "ed": "j",
+   "s": true,
+   "m": true,
+   "a": true,
+   "r": true,
+   "t": true,
+   "c": true,
+   "o": true,
+   "p": true
+  },
+  "expect": {
+   "v": "11",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "bova",
+  "name": "troponina + VD = 4, estadio II",
+  "v": {
+   "trop": true,
+   "vd": true
+  },
+  "expect": {
+   "v": "4",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "bova",
+  "name": "todos = 7, estadio III",
+  "v": {
+   "pas": true,
+   "trop": true,
+   "vd": true,
+   "fc": true
+  },
+  "expect": {
+   "v": "7",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "air",
+  "name": "intermedio: vómito, FID, rebote leve, leucos 12.000 = 4... más PCR 60 = 6",
+  "v": {
+   "vom": true,
+   "fid": true,
+   "reb": "1",
+   "neu": "0",
+   "leu": "1",
+   "pcr": "2"
+  },
+  "expect": {
+   "v": "6",
+   "c": "warn"
+  }
+ },
+ {
+  "id": "air",
+  "name": "máximo 12",
+  "v": {
+   "vom": true,
+   "fid": true,
+   "reb": "3",
+   "tem": true,
+   "neu": "2",
+   "leu": "2",
+   "pcr": "2"
+  },
+  "expect": {
+   "v": "12",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "brugadatv",
+  "name": "paso 2 positivo",
+  "v": {
+   "p2": true
+  },
+  "expect": {
+   "t": "Taquicardia ventricular (paso 2)",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "brugadatv",
+  "name": "ninguno",
+  "v": {},
+  "expect": {
+   "c": "warn"
+  }
+ },
+ {
+  "id": "corticoeq",
+  "name": "40 mg de prednisona = 6 mg de dexametasona",
+  "v": {
+   "dosis": 40,
+   "de": "p",
+   "a": "d"
+  },
+  "expect": {
+   "v": "6"
+  }
+ },
+ {
+  "id": "corticoeq",
+  "name": "100 mg de hidrocortisona = 25 mg de prednisona",
+  "v": {
+   "dosis": 100,
+   "de": "h",
+   "a": "p"
+  },
+  "expect": {
+   "v": "25"
+  }
+ },
+ {
+  "id": "hacorepoc",
+  "name": "FC 125 (2), pH 7,22 (5), GCS 13 (4), P/F 160 (0), FR 32 (1) = 12",
+  "v": {
+   "fc": 125,
+   "ph": 7.22,
+   "gcs": 13,
+   "pf": 160,
+   "fr": 32
+  },
+  "expect": {
+   "v": "12",
+   "c": "bad"
+  }
+ },
+ {
+  "id": "hacorepoc",
+  "name": "FC 95, pH 7,36, GCS 15, P/F 200, FR 24 = 0",
+  "v": {
+   "fc": 95,
+   "ph": 7.36,
+   "gcs": 15,
+   "pf": 200,
+   "fr": 24
+  },
+  "expect": {
+   "v": "0",
+   "c": "ok"
+  }
+ },
+ {
+  "id": "hacorepoc",
+  "name": "máximo 27",
+  "v": {
+   "fc": 150,
+   "ph": 7.1,
+   "gcs": 9,
+   "pf": 90,
+   "fr": 45
+  },
+  "expect": {
+   "v": "27",
+   "c": "bad"
+  }
  }
 ]
