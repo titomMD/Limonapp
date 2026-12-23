@@ -1,3 +1,16 @@
+LA RONDA v72 - EKG-teca
+
+QUE CAMBIA EN LA v72 (sobre la v71)
+  - EKG-teca (vista 'ekg'): 27 patrones en 7 temas, cada uno con trazo esquematico
+    dibujado por la app (ekgSvg/ekgWave, sin imagenes externas), criterios con su
+    guia, explicacion docente y que hacer. Datos en vendor/censo/ekg.json. Marcada
+    como borrador. Acceso: boton EKG en Censos y tarjeta en Plantillas.
+  - Escalas nuevas en vendor/scales/scales.json (tanda 14, todas verificadas, con
+    pruebas en tools/scales_tests.json): HACOR, HACOR actualizado (2022), HACOR para
+    EPOC (2019), MACOCHA, SMART-COP, Bova, AIR (apendicitis), algoritmo de Brugada para
+    taquicardia de QRS ancho y equivalencia de corticoides. Total: 163 en scales.json
+    mas 92 calculadoras definidas en index.html.
+
 LA RONDA v71 (antes Limonapp) - central de censos
 
 QUE CAMBIA EN LA v71 (sobre la v70, que queda incluida)

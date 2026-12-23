@@ -680,6 +680,14 @@ body.gated .tabs,body.gated .tools{display:none}
 .prrow{display:flex;flex-direction:row;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer}
 .prrow input{width:20px;height:20px;flex:none}
 #rxl{display:flex;flex-direction:column;gap:10px}
+.ekgc{padding:10px}
+.ekgg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:6px}
+.ekgs{width:100%;height:auto;background:#fff;border-radius:8px;display:block}
+.ekgs .g1{stroke:#f3c9cf;stroke-width:.5}
+.ekgs .g2{stroke:#e48a96;stroke-width:1}
+.ekgs .tr{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:round}
+.ekgs .lb{font:11px system-ui,sans-serif;fill:#555}
+
 .fmtl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:8px 0}
 .fmti{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .fmti.on{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
@@ -1898,6 +1906,7 @@ function render0(){
   else if(v==='team')html=viewTeam();
   else if(v==='presenta')html=viewPresenta();
   else if(v==='tools')html=viewTools();
+  else if(v==='ekg')html=viewEkg();
   else html=viewBackup();
   document.getElementById('app').innerHTML=html;
   applyDE();
@@ -6922,7 +6931,7 @@ NAVIC.tools='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 function renderTabs(){
   if(gAvail()&&!gOn()){document.getElementById('tabs').innerHTML='';return;}
   var items=[['services','Censos'],['presenta','Presentar'],['tasks','Pendientes'],['tools','Plantillas'],['team','Equipo']];
-  var v=S.view,cur=(v==='service'||v==='patient'||v==='urg'||v==='handoff')?'services':v==='ronda'?'presenta':(v==='calc'||v==='rx'||v==='aiepi'||v==='cb')?'tools':v;
+  var v=S.view,cur=(v==='service'||v==='patient'||v==='urg'||v==='handoff')?'services':v==='ronda'?'presenta':(v==='calc'||v==='rx'||v==='aiepi'||v==='cb'||v==='ekg')?'tools':v;
   var n=allPending();
   document.getElementById('tabs').innerHTML=items.map(function(i){
     var badge=i[0]==='team'&&T.unread?'<span class="n">'+T.unread+'</span>':i[0]==='tasks'&&n?'<span class="n">'+n+'</span>':'';
@@ -6954,7 +6963,7 @@ function viewServices(){
   var g=lrGroupsByEsp(),np=allPending();
   var h='<section class="hero2"><div class="hrow"><div class="hi">'+greet()+'</div>'+GEMPILL+'</div><h2 class="hl">Censos de <em>'+esc(lrDayLong(today()))+'</em></h2>'+
     '<button class="cmdbar" data-a="cmdk">'+ICSEARCH+'<span>Buscar paciente, cama, documento o ir a…</span><kbd>⌘K</kbd></button>'+
-    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="lrCalcEsp" data-k="">Escalas</button><button data-a="lrRxGo">Recetario</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
+    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="lrCalcEsp" data-k="">Escalas</button><button data-a="lrRxGo">Recetario</button><button data-a="ekgGo">EKG</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
   if(db.patients.some(function(p){return p.demo;}))h+='<div class="note warn">Hay un paciente de ejemplo en Neurocirugía. Bórralo desde su ficha cuando termines de probar.</div>';
   if(S.area==='amb')return h+'<div class="row"><button class="btn sm ghost" data-a="toArea" data-v="hosp">‹ Censos</button><h2>Consulta externa</h2></div>'+ambArea()+fbBar();
   if(LR.err)h+='<div class="note bad">'+esc(LR.err)+'</div>';
@@ -7128,7 +7137,7 @@ function viewTools(){
   var es=ESP.filter(function(e){return used[e.k];});
   var h='<div class="row spread"><h2>Plantillas e insumos</h2></div><div class="small muted">Escoge la especialidad: abajo salen sus plantillas de notas, los procedimientos con insumos y códigos, y sus herramientas.</div><div class="chips2 tk">'+es.map(function(e){return '<button data-a="lrTools" data-k="'+e.k+'"'+(e.k===k?' aria-current="true"':'')+'>'+esc(e.n)+'</button>';}).join('')+'</div>';
   var e=espBy(k);
-  var cards='<div class="cols tl3"><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
+  var cards='<div class="cols tl3"><button class="pcard" data-a="ekgGo"><h3>EKG-teca</h3><div class="small muted">Patrones por tema con trazo, criterios y qué hacer.</div></button><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
     (rxOn()?'<button class="pcard" data-a="toRx"><h3>Recetario</h3><div class="small muted">Fichas de medicamentos con dosis y fuentes.</div></button>':'<button class="pcard" data-a="lrRxOn"><h3>Recetario</h3><div class="small muted">Toca para activarlo: es un borrador en verificación.</div></button>')+
     (k==='pediatria'||k==='neonato'||k==='cxped'?'<button class="pcard" data-a="toAiepi"><h3>AIEPI</h3><div class="small muted">Herramienta Clínica de Primera Infancia (MinSalud).</div></button>':'')+
     (k==='urgencias'||k==='uci'||k==='medint'||k==='pediatria'?'<button class="pcard" data-a="cbOpen"><h3>Código azul</h3><div class="small muted">Cronómetro de reanimación y dosis.</div></button>':'')+'</div>';
@@ -7403,6 +7412,117 @@ function lrFmtForm(k){
    '<div class="row"><button class="btn primary" data-a="lrFmtSave" data-k="'+esc(k)+'">Guardar formato</button><button class="btn ghost" data-a="lrFmtCancel">Cancelar</button></div></div>';
 }
 document.addEventListener('input',function(e){var el=e.target;if(!el||el.id!=='fmtPad')return;try{localStorage.setItem('lr_pad_'+el.dataset.id,el.value);}catch(x){}var o=document.getElementById('fmtPadOut');if(o)o.textContent=el.value;});
+/* ---------- v72: EKG-teca (trazos esquemáticos dibujados por la app) ---------- */
+var EKG={d:null,busy:false,err:false};
+function ekgLoad(){if(EKG.d||EKG.busy)return;EKG.busy=true;fetch('vendor/censo/ekg.json').then(function(r){if(!r.ok)throw new Error('http');return r.json();}).then(function(j){EKG.d=j;EKG.busy=false;if(S.view==='ekg')render();}).catch(function(){EKG.busy=false;EKG.err=true;if(S.view==='ekg')render();});}
+var EKGL={DI:{p:.1,q:.05,r:.7,s:.12,t:.22},DII:{p:.15,q:.08,r:1.2,s:.2,t:.3},DIII:{p:.07,q:.05,r:.5,s:.3,t:.12},aVR:{p:-.1,q:0,r:.12,s:.75,t:-.22},aVL:{p:.05,q:.08,r:.5,s:.2,t:.12},aVF:{p:.1,q:.05,r:.9,s:.2,t:.22},
+ V1:{p:.07,q:0,r:.2,s:1.0,t:.1},V2:{p:.08,q:0,r:.35,s:1.4,t:.5},V3:{p:.08,q:0,r:.75,s:.85,t:.45},V4:{p:.09,q:.03,r:1.3,s:.45,t:.4},V5:{p:.1,q:.08,r:1.4,s:.15,t:.35},V6:{p:.1,q:.08,r:1.1,s:.05,t:.3}};
+function ekgRng(seed){var s=seed||7;return function(){s=(s*16807)%2147483647;return (s-1)/2147483646;};}
+function ekgG(t,c,sd,a){var x=(t-c)/sd;return a*Math.exp(-0.5*x*x);}
+function ekgA(t,c,s1,s2,a){return ekgG(t,c,t<c?s1:s2,a);}
+function ekgSig(x,w){return 1/(1+Math.exp(-x/w));}
+function ekgBeat(t,b,o){
+  var v=0,qw=o.qw||0.09,qc=b.q;
+  if(b.p!=null&&o.p){if(o.pbi){v+=ekgG(t,b.p+0.035,0.018,o.p);v+=ekgG(t,b.p+0.075,0.02,-o.p*0.8);}else v+=ekgA(t,b.p+0.05,0.025,0.022,o.p);}
+  if(qc==null)return v;
+  if(o.prd&&b.p!=null)v-=o.prd*ekgSig(t-(b.p+0.1),0.006)*(1-ekgSig(t-(qc-qw/2),0.004));
+  var k=qw/0.09;
+  if(o.rsr){v+=ekgG(t,qc-qw*0.3,qw*0.08,o.r||0.25);v+=ekgG(t,qc,qw*0.09,-(o.s||0.4));v+=ekgG(t,qc+qw*0.3,qw*0.12,o.rr||0.9);}
+  else if(o.lbbb){v+=ekgG(t,qc-qw*0.2,qw*0.13,o.r||1.1);v+=ekgG(t,qc+qw*0.2,qw*0.13,(o.r||1.1)*1.0);v+=ekgG(t,qc,qw*0.2,(o.r||1.1)*0.35);}
+  else{
+    if(o.delta)v+=ekgG(t,qc-qw*0.42,0.024,o.delta);
+    if(o.q)v+=ekgG(t,qc-qw*0.3,qw*0.08,-o.q);
+    v+=ekgG(t,qc-qw*0.05,qw*0.12,o.r);
+    if(o.s)v+=ekgG(t,qc+qw*0.3,qw*0.1*(o.sw||1),-o.s);
+  }
+  var J=qc+qw/2;
+  if(o.rp)v+=ekgG(t,J+0.015,0.012,o.rp);
+  var tp=J+0.19+(o.qtx||0),ta=o.t,tws=o.tws||1;
+  if(o.coved){var u=Math.max(0,(t-J)/0.24);v+=ekgSig(t-J,0.004)*(1-ekgSig(t-(J+0.24),0.01))*(o.cv||0.4)*Math.cos(Math.min(1,u)*Math.PI/2);v+=ekgG(t,J+0.27,0.045,-(o.ct||0.3));return v;}
+  var st=o.st||0;
+  if(st){var e=ekgSig(t-J,0.005);if(o.up){var kk=Math.max(0,Math.min(1,(t-J)/(tp-0.04-J)));v+=st*e*(1-kk);}else if(o.conc){var f=1-ekgSig(t-(tp-0.03),0.03);v+=st*e*f*(0.75+0.25*Math.min(1,(t-J)/0.12));}else{var f2=1-ekgSig(t-(tp-0.02),0.03);v+=st*e*f2;}}
+  if(ta==='bi'){v+=ekgG(t,tp-0.05,0.035,o.ta||0.25);v+=ekgG(t,tp+0.05,0.04,-(o.ta||0.25)*1.1);}
+  else if(o.tsym)v+=ekgG(t,tp,0.05*tws,ta);
+  else v+=ekgA(t,tp,0.065*tws,0.042*tws,ta);
+  if(o.u)v+=ekgG(t,tp+0.17,0.04,o.u);
+  return v;
+}
+function ekgBeats(o,T){
+  var hr=o.hr||75,rr=60/hr,pr=o.pr||0.16,b=[],t=0.2,rnd=ekgRng(11),i=0;
+  if(o.blk==='m1'){var seq=[0.16,0.28,0.38,null];for(t=0.15;t<T;t+=rr){var x=seq[i%4];b.push({p:t,q:x==null?null:t+x});i++;}return b;}
+  if(o.blk==='m2'){for(t=0.15;t<T;t+=rr){b.push({p:t,q:(i%3===2)?null:t+0.18});i++;}return b;}
+  if(o.blk==='chb'){for(t=0.1;t<T;t+=rr)b.push({p:t,q:null});for(t=0.55;t<T;t+=60/36)b.push({p:null,q:t,esc:1});return b;}
+  while(t<T){b.push({p:o.p?t:null,q:t+pr});t+=o.af?rr*(0.6+rnd()*0.8):rr;}
+  return b;
+}
+function ekgWave(o,T){
+  var fs=250,n=Math.round(T*fs),out=[],rnd=ekgRng(5),i;
+  if(o.vf||o.tdp){var ph=[rnd()*6,rnd()*6,rnd()*6];
+    for(i=0;i<n;i++){var t=i/fs;out.push(o.vf?0.35*Math.sin(2*Math.PI*4.3*t+ph[0])+0.2*Math.sin(2*Math.PI*6.1*t+ph[1])+0.12*Math.sin(2*Math.PI*2.7*t+ph[2]):(0.25+0.85*Math.abs(Math.sin(Math.PI*0.45*t)))*Math.sin(2*Math.PI*4*t));}
+    return out;}
+  var bs=ekgBeats(o,T);
+  for(i=0;i<n;i++){var t2=i/fs,v2=0;
+    for(var j=0;j<bs.length;j++){var bb=bs[j],ref=bb.q!=null?bb.q:bb.p;if(Math.abs(t2-ref)>0.9)continue;v2+=ekgBeat(t2,bb,bb.esc?Object.assign({},o,{p:0,qw:o.escw||0.14}):o);}
+    if(o.af)v2+=(o.afa||0.05)*(Math.sin(2*Math.PI*6.3*t2)+0.7*Math.sin(2*Math.PI*8.7*t2+1));
+    if(o.flut){var ph2=(t2*5)%1;v2+=o.flut*(ph2<0.75?(0.5-ph2/0.75):(-0.5+(ph2-0.75)/0.25));}
+    out.push(v2);}
+  return out;
+}
+function ekgLeadOpts(w,l){var base=Object.assign({},EKGL[l.l]||EKGL.DII);var o=Object.assign(base,w,l);if(w.p===0||o.af||o.flut)o.p=0;delete o.L;return o;}
+function ekgSvg(o,lead,T){
+  T=T||6;var w=Math.round(T*125),px=0.5,mv=50,v=ekgWave(o,T),d='',mx=0.5,mn=-0.5;
+  v.forEach(function(x){if(x>mx)mx=x;if(x<mn)mn=x;});
+  var top=Math.ceil((mx*mv+18)/25)*25,h=top+Math.ceil((-mn*mv+12)/25)*25,base=top;
+  for(var i=0;i<v.length;i++)d+=(i?'L':'M')+(i*px).toFixed(1)+' '+(base-v[i]*mv).toFixed(1);
+  var g='';for(var gx=0;gx<=w;gx+=5)g+='<line x1="'+gx+'" y1="0" x2="'+gx+'" y2="'+h+'" class="'+(gx%25?'g1':'g2')+'"/>';
+  for(var gy=0;gy<=h;gy+=5)g+='<line x1="0" y1="'+gy+'" x2="'+w+'" y2="'+gy+'" class="'+(gy%25?'g1':'g2')+'"/>';
+  return '<svg class="ekgs" viewBox="0 0 '+w+' '+h+'" role="img" aria-label="Trazo esquemático en '+esc(lead)+'">'+g+'<path d="'+d+'" class="tr"/><text x="6" y="15" class="lb">'+esc(lead)+'</text></svg>';
+}
+function ekgFig(p){
+  var w=p.w||{},L=w.L||[{l:p.deriv||'DII'}],multi=L.length>1,T=w.dur||(multi?3:6);
+  return '<div class="'+(multi?'ekgg':'')+'">'+L.map(function(l){return ekgSvg(ekgLeadOpts(w,l),l.n||l.l,T);}).join('')+'</div>';
+}
+function viewEkg(){
+  ekgLoad();
+  var h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="tools">‹ Plantillas</button><h2>EKG-teca</h2><span></span></div>';
+  h+='<div class="note warn"><strong>Borrador en verificación.</strong> Los trazos son dibujos esquemáticos hechos por la app, no EKG reales. En cada patrón, "Criterios" dice de qué guía sale y "Para entenderlo" es explicación docente. Confírmalo antes de usarlo en turno.</div>';
+  if(!EKG.d)return h+'<div class="empty">'+(EKG.err?'No pude cargar la EKG-teca. Revisa la conexión.':'Cargando…')+'</div>';
+  var D=EKG.d,q=norm(S.ekq||''),tema=S.ekt||'';
+  if(S.ekid){
+    var p=D.p.filter(function(x){return x.id===S.ekid;})[0];
+    if(p){
+      h='<div class="row spread"><button class="btn sm ghost" data-a="ekBack">‹ EKG-teca</button><h2>'+esc(p.n)+'</h2><span></span></div>';
+      h+='<div class="small muted">'+esc(p.tema)+' · Borrador en verificación</div>';
+      h+='<div class="card ekgc">'+ekgFig(p)+'<div class="small muted">Derivaciones: '+esc(p.deriv)+'. Dibujo esquemático a 25 mm/s y 10 mm/mV (cada cuadro grande es 0,2 s y 0,5 mV). No reemplaza ver el EKG completo de 12 derivaciones.</div></div>';
+      h+='<div class="card"><h3>Criterios</h3><ul>'+p.crit.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul><div class="small muted">Fuente: '+esc(p.src)+'</div></div>';
+      h+='<div class="card"><h3>Para entenderlo</h3><div class="small muted">Explicación docente</div><p style="margin:0">'+esc(p.fis)+'</p></div>';
+      h+='<div class="card"><h3>Qué hacer</h3><p style="margin:0">'+esc(p.clin)+'</p><div class="small muted">Sigue siempre el protocolo de tu servicio.</div></div>';
+      return h;
+    }
+    S.ekid=null;
+  }
+  h+='<div class="card"><label>Buscar<input id="ekq" autocomplete="off" placeholder="Ej. bloqueo, potasio, ST, flutter" value="'+esc(S.ekq||'')+'"></label></div>';
+  h+='<div class="chips2 tk">'+['Todos'].concat(D.temas).map(function(t){var v=t==='Todos'?'':t;return '<button data-a="ekTema" data-v="'+esc(v)+'"'+(v===tema?' aria-current="true"':'')+'>'+esc(t)+'</button>';}).join('')+'</div>';
+  h+='<div id="ekl">'+ekgList()+'</div>';
+  h+='<div class="small muted">'+esc(D.src)+'</div>';
+  return h;
+}
+function ekgList(){
+  var D=EKG.d;if(!D)return '';var q=norm(S.ekq||''),tema=S.ekt||'',tk=q?q.split(' '):[];
+  var out='';
+  D.temas.forEach(function(t){
+    if(tema&&t!==tema)return;
+    var l=D.p.filter(function(p){if(p.tema!==t)return false;if(!tk.length)return true;var s=norm(p.n+' '+p.crit.join(' ')+' '+p.clin+' '+p.fis);return tk.every(function(w){return s.indexOf(w)>=0;});});
+    if(!l.length)return;
+    out+='<h3 class="sech">'+esc(t)+'</h3><div class="fmtl">'+l.map(function(p){return '<button class="fmti" data-a="ekOpen" data-id="'+esc(p.id)+'"><b>'+esc(p.n)+'</b><span class="small muted">'+esc(p.crit[0])+'</span></button>';}).join('')+'</div>';
+  });
+  return out||'<div class="empty">Ningún patrón coincide.</div>';
+}
+document.addEventListener('input',function(e){var el=e.target;if(el&&el.id==='ekq'){S.ekq=el.value;var l=document.getElementById('ekl');if(l)l.innerHTML=ekgList();}});
+AR.ekgGo=function(){S.ekid=null;go('ekg');};
+AR.ekTema=function(el){S.ekt=el.dataset.v||'';render();};
+AR.ekOpen=function(el){S.ekid=el.dataset.id;render();window.scrollTo(0,0);};
+AR.ekBack=function(){S.ekid=null;render();};
 AR.lrRxOn=function(){try{localStorage.setItem('rot_rx','1');}catch(e){}toast('Recetario activado. Es un borrador en verificación: confirma dosis antes de indicar.');S.rxd=null;go('rx');};
 AR.lrRxGo=function(){if(!rxOn()){A.lrRxOn();return;}S.rxd=null;go('rx');};
 AR.lrFmtDoc=function(el){S.fmtDoc=el.dataset.v||'';S.fmtId=null;render();};

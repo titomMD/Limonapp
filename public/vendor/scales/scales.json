@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "nota": "Escalas clínicas de Limonapp. Un solo archivo para todos los tipos: P puntaje por ítems, C clasificación, A algoritmo o regla de decisión, F fórmula. Ver tools/scales_check.js para el formato y las pruebas.",
   "scales": [
     {
@@ -21421,6 +21421,1246 @@
         "s": "verificada",
         "on": "2026-12-16",
         "n": "Variables, puntos y corte de 3 según Rossetti 2008; referencia comprobada en PubMed."
+      },
+      "lic": ""
+    },
+    {
+      "id": "hacor",
+      "n": "HACOR",
+      "full": "HACOR: frecuencia cardíaca, acidosis, conciencia, oxigenación y frecuencia respiratoria",
+      "al": [
+        "HACOR",
+        "ventilación no invasiva",
+        "VMNI",
+        "VNI",
+        "BiPAP",
+        "CPAP",
+        "intubación",
+        "insuficiencia respiratoria hipoxémica"
+      ],
+      "g": [
+        "urg",
+        "uci",
+        "neum"
+      ],
+      "tanda": 14,
+      "tipo": "P",
+      "d": "Predice el fracaso de la ventilación no invasiva en insuficiencia respiratoria hipoxémica. Se mide a la hora de iniciarla. De 0 a 25.",
+      "cre": {
+        "by": "Duan",
+        "y": 2017
+      },
+      "fields": [
+        {
+          "id": "fc",
+          "k": "n",
+          "l": "Frecuencia cardíaca",
+          "u": "lpm",
+          "min": 20,
+          "max": 250
+        },
+        {
+          "id": "ph",
+          "k": "n",
+          "l": "pH arterial",
+          "u": "",
+          "min": 6.5,
+          "max": 7.8
+        },
+        {
+          "id": "gcs",
+          "k": "n",
+          "l": "Glasgow",
+          "u": "puntos",
+          "min": 3,
+          "max": 15
+        },
+        {
+          "id": "pf",
+          "k": "n",
+          "l": "PaO₂/FiO₂",
+          "u": "mmHg",
+          "min": 20,
+          "max": 700
+        },
+        {
+          "id": "fr",
+          "k": "n",
+          "l": "Frecuencia respiratoria",
+          "u": "rpm",
+          "min": 4,
+          "max": 80
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "pfc",
+            "if(fc>=121,1,0)"
+          ],
+          [
+            "pph",
+            "if(ph>=7.35,0,if(ph>=7.30,2,if(ph>=7.25,3,4)))"
+          ],
+          [
+            "pgc",
+            "if(gcs>=15,0,if(gcs>=13,2,if(gcs>=11,5,10)))"
+          ],
+          [
+            "ppf",
+            "if(pf>=201,0,if(pf>=176,2,if(pf>=151,3,if(pf>=126,4,if(pf>=101,5,6)))))"
+          ],
+          [
+            "pfr",
+            "if(fr<=30,0,if(fr<=35,1,if(fr<=40,2,if(fr<=45,3,4))))"
+          ],
+          [
+            "hacor",
+            "pfc+pph+pgc+ppf+pfr"
+          ]
+        ],
+        "score": "hacor"
+      },
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>5",
+          "t": "Más de 5: riesgo alto de fracaso de la ventilación no invasiva",
+          "c": "bad",
+          "do": "En el estudio original, más de 5 a la hora predijo intubación con sensibilidad de 72,6 % y especificidad de 90,2 %. Entre quienes fracasaron con más de 5, intubar en las primeras 12 horas se asoció con menor mortalidad: considera no retrasar la intubación."
+        },
+        {
+          "if": "1",
+          "t": "5 o menos: riesgo bajo de fracaso",
+          "c": "ok",
+          "do": "Sigue vigilando: repite el puntaje si el paciente empeora."
+        }
+      ],
+      "warn": [
+        "lpm = latidos por minuto. rpm = respiraciones por minuto. pH: medida de la acidez de la sangre (el logaritmo negativo de la concentración de hidrogeniones; menos de 7,35 es acidemia). PaO₂/FiO₂: presión arterial de oxígeno en mmHg (milímetros de mercurio, la altura que esa presión levantaría una columna de mercurio) dividida por la fracción inspirada de oxígeno en decimales (50 % = 0,5). Ejemplo: PaO₂ 80 con FiO₂ 0,5 da 160.",
+        "Puntos de cada ítem: FC 121 lpm o más, 1. pH 7,30 a 7,34, 2; 7,25 a 7,29, 3; menos de 7,25, 4. Glasgow 13 a 14, 2; 11 a 12, 5; 10 o menos, 10. PaO₂/FiO₂ 176 a 200, 2; 151 a 175, 3; 126 a 150, 4; 101 a 125, 5; 100 o menos, 6. FR 31 a 35, 1; 36 a 40, 2; 41 a 45, 3; 46 o más, 4.",
+        "Validada en insuficiencia respiratoria hipoxémica, no en EPOC hipercápnico: para EPOC usa HACOR para EPOC. La versión actualizada de 2022 (HACOR actualizado) suma el diagnóstico y el SOFA y predice mejor."
+      ],
+      "refs": [
+        {
+          "t": "Duan J, Han X, Bai L, Zhou L, Huang S. Assessment of heart rate, acidosis, consciousness, oxygenation, and respiratory rate to predict noninvasive ventilation failure in hypoxemic patients. Intensive Care Med 2017;43(2):192-9.",
+          "kind": "original",
+          "doi": "10.1007/s00134-016-4601-3",
+          "pmid": "27812731"
+        },
+        {
+          "t": "Ramos-Júnior et al. Comparison of the clinimetric properties of the two versions of the HACOR scale. Acute Crit Care 2025 (reproduce los puntos de cada ítem).",
+          "doi": "10.4266/acc.000175",
+          "pmid": "40494599",
+          "kind": "validacion"
+        },
+        {
+          "t": "Duan J, et al. An updated HACOR score for predicting the failure of noninvasive ventilation. Crit Care 2022;26(1):196.",
+          "doi": "10.1186/s13054-022-04060-7",
+          "pmid": "35786223",
+          "kind": "validacion"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Rango 0 a 25, corte de más de 5 y rendimiento leídos en el resumen original (PubMed). Puntos de cada ítem cotejados en tres artículos que reproducen la tabla original: Duan 2022 (PMC9250742), un estudio brasileño de 2025 (PMC12151743) y uno indio de 2022 (PMC9363817)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "hacor22",
+      "n": "HACOR actualizado",
+      "full": "HACOR actualizado (2022): HACOR más diagnóstico y SOFA",
+      "al": [
+        "HACOR",
+        "HACOR actualizado",
+        "updated HACOR",
+        "ventilación no invasiva",
+        "VMNI",
+        "intubación",
+        "SOFA"
+      ],
+      "g": [
+        "urg",
+        "uci",
+        "neum"
+      ],
+      "tanda": 14,
+      "tipo": "F",
+      "d": "Suma al HACOR el SOFA previo y cinco diagnósticos de base. Se mide a la hora o dos horas de ventilación no invasiva.",
+      "cre": {
+        "by": "Duan",
+        "y": 2022
+      },
+      "fields": [
+        {
+          "id": "fc",
+          "k": "n",
+          "l": "Frecuencia cardíaca",
+          "u": "lpm",
+          "min": 20,
+          "max": 250
+        },
+        {
+          "id": "ph",
+          "k": "n",
+          "l": "pH arterial",
+          "u": "",
+          "min": 6.5,
+          "max": 7.8
+        },
+        {
+          "id": "gcs",
+          "k": "n",
+          "l": "Glasgow",
+          "u": "puntos",
+          "min": 3,
+          "max": 15
+        },
+        {
+          "id": "pf",
+          "k": "n",
+          "l": "PaO₂/FiO₂",
+          "u": "mmHg",
+          "min": 20,
+          "max": 700
+        },
+        {
+          "id": "fr",
+          "k": "n",
+          "l": "Frecuencia respiratoria",
+          "u": "rpm",
+          "min": 4,
+          "max": 80
+        },
+        {
+          "id": "sofa",
+          "k": "n",
+          "l": "SOFA antes de iniciar la ventilación no invasiva",
+          "u": "puntos",
+          "min": 0,
+          "max": 24
+        },
+        {
+          "id": "neu",
+          "k": "c",
+          "l": "Neumonía"
+        },
+        {
+          "id": "epc",
+          "k": "c",
+          "l": "Edema pulmonar cardiogénico"
+        },
+        {
+          "id": "sdra",
+          "k": "c",
+          "l": "SDRA de origen pulmonar"
+        },
+        {
+          "id": "inm",
+          "k": "c",
+          "l": "Inmunosupresión"
+        },
+        {
+          "id": "sch",
+          "k": "c",
+          "l": "Choque séptico"
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "pfc",
+            "if(fc>=121,1,0)"
+          ],
+          [
+            "pph",
+            "if(ph>=7.35,0,if(ph>=7.30,2,if(ph>=7.25,3,4)))"
+          ],
+          [
+            "pgc",
+            "if(gcs>=15,0,if(gcs>=13,2,if(gcs>=11,5,10)))"
+          ],
+          [
+            "ppf",
+            "if(pf>=201,0,if(pf>=176,2,if(pf>=151,3,if(pf>=126,4,if(pf>=101,5,6)))))"
+          ],
+          [
+            "pfr",
+            "if(fr<=30,0,if(fr<=35,1,if(fr<=40,2,if(fr<=45,3,4))))"
+          ],
+          [
+            "hacor",
+            "pfc+pph+pgc+ppf+pfr"
+          ],
+          [
+            "upd",
+            "hacor+0.5*sofa+2.5*neu-4*epc+3*sdra+1.5*inm+2.5*sch"
+          ]
+        ],
+        "score": "upd"
+      },
+      "out": {
+        "u": "puntos",
+        "dec": 1
+      },
+      "rules": [
+        {
+          "if": "score>14",
+          "t": "Más de 14: riesgo muy alto de fracaso (83,7 % en el estudio)",
+          "c": "bad",
+          "do": "Considera intubar sin esperar más."
+        },
+        {
+          "if": "score>10.5",
+          "t": "11 a 14: riesgo alto de fracaso (67,1 %)",
+          "c": "bad",
+          "do": "Considera intubación temprana y vigilancia estrecha."
+        },
+        {
+          "if": "score>7",
+          "t": "7,5 a 10,5: riesgo moderado de fracaso (38,2 %)",
+          "c": "warn",
+          "do": "Vigila de cerca y repite a las 12 y 24 horas."
+        },
+        {
+          "if": "1",
+          "t": "7 o menos: riesgo bajo de fracaso (12,4 %)",
+          "c": "ok",
+          "do": "Repite el puntaje si empeora."
+        }
+      ],
+      "warn": [
+        "lpm = latidos por minuto. rpm = respiraciones por minuto. pH: medida de la acidez de la sangre (el logaritmo negativo de la concentración de hidrogeniones; menos de 7,35 es acidemia). PaO₂/FiO₂: presión arterial de oxígeno en mmHg (milímetros de mercurio, la altura que esa presión levantaría una columna de mercurio) dividida por la fracción inspirada de oxígeno en decimales (50 % = 0,5). Ejemplo: PaO₂ 80 con FiO₂ 0,5 da 160.",
+        "Fórmula: HACOR + 0,5 × SOFA + 2,5 si neumonía − 4 si edema pulmonar cardiogénico + 3 si SDRA pulmonar + 1,5 si inmunosupresión + 2,5 si choque séptico. Los porcentajes son la tasa de fracaso a la 1 a 2 horas en el estudio.",
+        "Los puntos de los cinco ítems del HACOR se calculan igual que en la escala HACOR (ver sus notas)."
+      ],
+      "refs": [
+        {
+          "t": "Duan J, Chen L, Liu X, et al. An updated HACOR score for predicting the failure of noninvasive ventilation: a multicenter prospective observational study. Crit Care 2022;26(1):196.",
+          "kind": "original",
+          "doi": "10.1186/s13054-022-04060-7",
+          "pmid": "35786223"
+        },
+        {
+          "t": "Duan J, Han X, Bai L, Zhou L, Huang S. Assessment of heart rate, acidosis, consciousness, oxygenation, and respiratory rate to predict noninvasive ventilation failure in hypoxemic patients. Intensive Care Med 2017;43(2):192-9.",
+          "kind": "original",
+          "doi": "10.1007/s00134-016-4601-3",
+          "pmid": "27812731"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Fórmula de actualización, cortes y tasas de fracaso leídos en el texto completo de Duan 2022 (PubMed Central, PMC9250742). Los puntos de los cinco ítems son los del HACOR original, cotejados aparte."
+      },
+      "lic": ""
+    },
+    {
+      "id": "hacorepoc",
+      "n": "HACOR para EPOC",
+      "full": "HACOR para EPOC exacerbado con ventilación no invasiva",
+      "al": [
+        "HACOR",
+        "EPOC",
+        "ventilación no invasiva",
+        "VMNI",
+        "BiPAP",
+        "hipercapnia",
+        "intubación"
+      ],
+      "g": [
+        "urg",
+        "uci",
+        "neum"
+      ],
+      "tanda": 14,
+      "tipo": "P",
+      "d": "Versión del HACOR con otros pesos para EPOC exacerbado con acidosis respiratoria. Se mide a la 1 a 2 horas de ventilación no invasiva. De 0 a 27.",
+      "cre": {
+        "by": "Duan",
+        "y": 2019
+      },
+      "fields": [
+        {
+          "id": "fc",
+          "k": "n",
+          "l": "Frecuencia cardíaca",
+          "u": "lpm",
+          "min": 20,
+          "max": 250
+        },
+        {
+          "id": "ph",
+          "k": "n",
+          "l": "pH arterial",
+          "u": "",
+          "min": 6.5,
+          "max": 7.8
+        },
+        {
+          "id": "gcs",
+          "k": "n",
+          "l": "Glasgow",
+          "u": "puntos",
+          "min": 3,
+          "max": 15
+        },
+        {
+          "id": "pf",
+          "k": "n",
+          "l": "PaO₂/FiO₂",
+          "u": "mmHg",
+          "min": 20,
+          "max": 700
+        },
+        {
+          "id": "fr",
+          "k": "n",
+          "l": "Frecuencia respiratoria",
+          "u": "rpm",
+          "min": 4,
+          "max": 80
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "pfc",
+            "if(fc<100,0,if(fc<120,1,if(fc<140,2,3)))"
+          ],
+          [
+            "pph",
+            "if(ph>=7.35,0,if(ph>=7.30,2,if(ph>=7.25,3,if(ph>=7.20,5,8))))"
+          ],
+          [
+            "pgc",
+            "if(gcs>=15,0,if(gcs>=14,2,if(gcs>=13,4,if(gcs>=12,6,11))))"
+          ],
+          [
+            "ppf",
+            "if(pf>=150,0,if(pf>100,1,2))"
+          ],
+          [
+            "pfr",
+            "if(fr<30,0,if(fr<35,1,if(fr<40,2,3)))"
+          ]
+        ],
+        "score": "pfc+pph+pgc+ppf+pfr"
+      },
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>5",
+          "t": "Más de 5: riesgo alto de fracaso (50,2 % en el estudio)",
+          "c": "bad",
+          "do": "En este grupo, intubar en las primeras 48 horas se asoció con menor mortalidad: considera no retrasar la intubación."
+        },
+        {
+          "if": "1",
+          "t": "5 o menos: riesgo bajo de fracaso (5,8 %)",
+          "c": "ok",
+          "do": "Sigue vigilando y repite si empeora."
+        }
+      ],
+      "warn": [
+        "lpm = latidos por minuto. rpm = respiraciones por minuto. pH: medida de la acidez de la sangre (el logaritmo negativo de la concentración de hidrogeniones; menos de 7,35 es acidemia). PaO₂/FiO₂: presión arterial de oxígeno en mmHg (milímetros de mercurio, la altura que esa presión levantaría una columna de mercurio) dividida por la fracción inspirada de oxígeno en decimales (50 % = 0,5). Ejemplo: PaO₂ 80 con FiO₂ 0,5 da 160.",
+        "Puntos: FC 100 a 119, 1; 120 a 139, 2; 140 o más, 3. pH 7,30 a 7,34, 2; 7,25 a 7,29, 3; 7,20 a 7,24, 5; menos de 7,20, 8. Glasgow 14, 2; 13, 4; 12, 6; 11 o menos, 11. PaO₂/FiO₂ 101 a 149, 1; 100 o menos, 2. FR 30 a 34, 1; 35 a 39, 2; 40 o más, 3.",
+        "En EPOC la conciencia y el pH pesan más que la oxigenación, al revés que en el HACOR para hipoxemia. Fracaso: intubación o muerte durante la ventilación no invasiva."
+      ],
+      "refs": [
+        {
+          "t": "Duan J, Wang S, Liu P, et al. Early prediction of noninvasive ventilation failure in COPD patients: derivation, internal validation, and external validation of a simple risk score. Ann Intensive Care 2019;9(1):108.",
+          "doi": "10.1186/s13613-019-0585-9",
+          "pmid": "31565779",
+          "kind": "original"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Puntos de cada ítem (tabla 3), corte de más de 5 y tasas de fracaso leídos en el texto completo del artículo (PubMed Central, PMC6766459)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "macocha",
+      "n": "MACOCHA",
+      "full": "MACOCHA: predicción de intubación difícil en cuidado crítico",
+      "al": [
+        "MACOCHA",
+        "intubación difícil",
+        "vía aérea difícil",
+        "IOT",
+        "secuencia de intubación rápida",
+        "reanimación"
+      ],
+      "g": [
+        "urg",
+        "uci",
+        "ane"
+      ],
+      "tanda": 14,
+      "tipo": "P",
+      "d": "Predice intubación difícil en el paciente crítico con 7 ítems del paciente, la enfermedad y el operador. De 0 a 12.",
+      "cre": {
+        "by": "De Jong",
+        "y": 2013
+      },
+      "fields": [
+        {
+          "id": "mal",
+          "k": "c",
+          "l": "Mallampati III o IV",
+          "pts": 5
+        },
+        {
+          "id": "saos",
+          "k": "c",
+          "l": "Apnea obstructiva del sueño",
+          "pts": 2
+        },
+        {
+          "id": "cerv",
+          "k": "c",
+          "l": "Movilidad cervical reducida",
+          "pts": 1
+        },
+        {
+          "id": "boca",
+          "k": "c",
+          "l": "Apertura bucal menor de 3 cm",
+          "pts": 1
+        },
+        {
+          "id": "coma",
+          "k": "c",
+          "l": "Coma",
+          "pts": 1
+        },
+        {
+          "id": "hip",
+          "k": "c",
+          "l": "Hipoxemia grave (SpO₂ menor de 80 %)",
+          "pts": 1
+        },
+        {
+          "id": "op",
+          "k": "c",
+          "l": "Quien intuba no es anestesiólogo",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=3",
+          "t": "3 o más: intubación difícil probable",
+          "c": "bad",
+          "do": "Prepara el plan de vía aérea difícil antes de inducir: operador con más experiencia, videolaringoscopio, bougie, dispositivo supraglótico y equipo de vía quirúrgica a mano."
+        },
+        {
+          "if": "1",
+          "t": "Menos de 3: intubación difícil poco probable",
+          "c": "ok",
+          "do": "Valor predictivo negativo de 98 % en la validación; igual ten listo un plan B."
+        }
+      ],
+      "warn": [
+        "SpO₂: saturación de oxígeno por oximetría de pulso, en porcentaje. cm: centímetros (apertura entre los incisivos). Mallampati: lo que se ve de la orofaringe con la boca abierta y la lengua afuera; III y IV significan que no se ve la úvula completa.",
+        "En la validación externa, 3 o más tuvo sensibilidad de 73 %, especificidad de 89 % y valor predictivo negativo de 98 %. Validada en unidades de cuidado intensivo.",
+        "El corte de 3 o más es el de uso habitual en estudios posteriores; el artículo original da la sensibilidad y especificidad sin escribir el corte en el texto."
+      ],
+      "refs": [
+        {
+          "t": "De Jong A, Molinari N, Terzi N, et al. Early identification of patients at risk for difficult intubation in the intensive care unit: development and validation of the MACOCHA score in a multicenter cohort study. Am J Respir Crit Care Med 2013;187(8):832-9.",
+          "kind": "original",
+          "doi": "10.1164/rccm.201210-1851OC",
+          "pmid": "23348979"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Ítems y puntos leídos en la tabla 1 del artículo original (PubMed Central, PMC3642422); rendimiento leído en el resumen. El corte de 3 no está escrito en el texto del artículo: es el que usan los estudios y guías posteriores."
+      },
+      "lic": ""
+    },
+    {
+      "id": "smartcop",
+      "n": "SMART-COP",
+      "full": "SMART-COP: necesidad de soporte respiratorio intensivo o vasopresor en neumonía adquirida en la comunidad",
+      "al": [
+        "SMART-COP",
+        "neumonía",
+        "NAC",
+        "UCI",
+        "vasopresor",
+        "ventilación"
+      ],
+      "g": [
+        "urg",
+        "neum",
+        "med",
+        "uci",
+        "inf"
+      ],
+      "tanda": 14,
+      "tipo": "P",
+      "d": "Predice qué paciente con neumonía va a necesitar ventilación o vasopresor. Complementa al CURB-65 y al PSI, que predicen mortalidad. De 0 a 11.",
+      "cre": {
+        "by": "Charles",
+        "y": 2008
+      },
+      "fields": [
+        {
+          "id": "ed",
+          "k": "s",
+          "l": "Edad",
+          "o": [
+            {
+              "l": "50 años o menos",
+              "v": "j"
+            },
+            {
+              "l": "Más de 50 años",
+              "v": "v"
+            }
+          ]
+        },
+        {
+          "id": "s",
+          "k": "c",
+          "l": "Presión sistólica menor de 90 mmHg",
+          "pts": 2
+        },
+        {
+          "id": "m",
+          "k": "c",
+          "l": "Compromiso multilobar en la radiografía",
+          "pts": 1
+        },
+        {
+          "id": "a",
+          "k": "c",
+          "l": "Albúmina menor de 3,5 g/dL",
+          "pts": 1
+        },
+        {
+          "id": "r",
+          "k": "c",
+          "l": "Frecuencia respiratoria alta: 25 o más (50 años o menos) o 30 o más (más de 50 años)",
+          "pts": 1
+        },
+        {
+          "id": "t",
+          "k": "c",
+          "l": "Frecuencia cardíaca de 125 lpm o más",
+          "pts": 1
+        },
+        {
+          "id": "c",
+          "k": "c",
+          "l": "Confusión nueva",
+          "pts": 1
+        },
+        {
+          "id": "o",
+          "k": "c",
+          "l": "Oxigenación baja (ver la nota según la edad)",
+          "pts": 2
+        },
+        {
+          "id": "p",
+          "k": "c",
+          "l": "pH arterial menor de 7,35",
+          "pts": 2
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=7",
+          "t": "7 o más: riesgo muy alto (cerca de 2 de cada 3 necesitan ventilación o vasopresor)",
+          "c": "bad",
+          "do": "Valora UCI desde ya."
+        },
+        {
+          "if": "score>=5",
+          "t": "5 a 6: riesgo alto (cerca de 1 de cada 3)",
+          "c": "bad",
+          "do": "Valora UCI o cuidado intermedio."
+        },
+        {
+          "if": "score>=3",
+          "t": "3 a 4: riesgo moderado (cerca de 1 de cada 8)",
+          "c": "warn",
+          "do": "En el estudio, 3 o más identificó al 92 % de quienes necesitaron ventilación o vasopresor."
+        },
+        {
+          "if": "1",
+          "t": "0 a 2: riesgo bajo",
+          "c": "ok",
+          "do": ""
+        }
+      ],
+      "warn": [
+        "Oxigenación baja: en 50 años o menos, SpO₂ de 93 % o menos, PaO₂ menor de 70 mmHg o PaO₂/FiO₂ menor de 333. En más de 50 años, SpO₂ de 90 % o menos, PaO₂ menor de 60 mmHg o PaO₂/FiO₂ menor de 250.",
+        "mmHg = milímetros de mercurio. g/dL = gramos por decilitro (100 mL). lpm = latidos por minuto. SpO₂ = saturación por oximetría de pulso.",
+        "La edad solo cambia los cortes de frecuencia respiratoria y oxigenación; márcalos tú según la edad."
+      ],
+      "refs": [
+        {
+          "t": "Charles PG, Wolfe R, Whitby M, et al. SMART-COP: a tool for predicting the need for intensive respiratory or vasopressor support in community-acquired pneumonia. Clin Infect Dis 2008;47(3):375-84.",
+          "kind": "original",
+          "doi": "10.1086/589754",
+          "pmid": "18558884"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Ítems, puntos y corte de 3 o más leídos en el resumen original (PubMed). Cortes por edad y grupos de riesgo cotejados en la calculadora del Manual MSD, que cita a Charles 2008."
+      },
+      "lic": ""
+    },
+    {
+      "id": "bova",
+      "n": "Bova",
+      "full": "Puntaje de Bova para embolia pulmonar en paciente normotenso",
+      "al": [
+        "Bova",
+        "embolia pulmonar",
+        "TEP",
+        "riesgo intermedio",
+        "troponina",
+        "ventrículo derecho"
+      ],
+      "g": [
+        "urg",
+        "neum",
+        "card",
+        "med",
+        "uci"
+      ],
+      "tanda": 14,
+      "tipo": "P",
+      "d": "Separa, entre pacientes normotensos con embolia pulmonar, a los de riesgo intermedio-alto de complicaciones a 30 días. De 0 a 7.",
+      "cre": {
+        "by": "Bova",
+        "y": 2014
+      },
+      "fields": [
+        {
+          "id": "pas",
+          "k": "c",
+          "l": "Presión sistólica de 90 a 100 mmHg",
+          "pts": 2
+        },
+        {
+          "id": "trop",
+          "k": "c",
+          "l": "Troponina elevada",
+          "pts": 2
+        },
+        {
+          "id": "vd",
+          "k": "c",
+          "l": "Disfunción del ventrículo derecho (ecocardiograma o angiotomografía)",
+          "pts": 2
+        },
+        {
+          "id": "fc",
+          "k": "c",
+          "l": "Frecuencia cardíaca de 110 lpm o más",
+          "pts": 1
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>4",
+          "t": "Estadio III (más de 4): riesgo alto, 29,2 % de complicaciones a 30 días",
+          "c": "bad",
+          "do": "Hospitaliza con monitoreo; vigila signos de descompensación hemodinámica."
+        },
+        {
+          "if": "score>=3",
+          "t": "Estadio II (3 a 4): riesgo intermedio, 10,8 %",
+          "c": "warn",
+          "do": "Hospitaliza y vigila."
+        },
+        {
+          "if": "1",
+          "t": "Estadio I (0 a 2): riesgo bajo, 4,2 %",
+          "c": "ok",
+          "do": ""
+        }
+      ],
+      "warn": [
+        "Solo para pacientes sin hipotensión (presión sistólica de 90 mmHg o más). Si hay choque, es embolia de alto riesgo y esta escala no aplica.",
+        "mmHg = milímetros de mercurio. lpm = latidos por minuto. Complicaciones: muerte por embolia, colapso hemodinámico o recurrencia a 30 días."
+      ],
+      "refs": [
+        {
+          "t": "Bova C, Sanchez O, Prandoni P, et al. Identification of intermediate-risk patients with acute symptomatic pulmonary embolism. Eur Respir J 2014;44(3):694-703.",
+          "kind": "original",
+          "doi": "10.1183/09031936.00006114",
+          "pmid": "24696111"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Ítems, total de 7 y tasas por estadio leídos en el resumen original (PubMed). Puntos por ítem y límites de cada estadio cotejados en una tabla de Clin Res Cardiol 2020 (PMC7376081)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "air",
+      "n": "AIR (apendicitis)",
+      "full": "Appendicitis Inflammatory Response Score (AIR)",
+      "al": [
+        "AIR",
+        "apendicitis",
+        "fosa ilíaca derecha",
+        "Alvarado",
+        "PCR",
+        "dolor abdominal"
+      ],
+      "g": [
+        "urg",
+        "cir"
+      ],
+      "tanda": 14,
+      "tipo": "P",
+      "d": "Probabilidad de apendicitis con clínica, leucocitos, neutrófilos y proteína C reactiva. De 0 a 12. Rindió mejor que Alvarado.",
+      "cre": {
+        "by": "Andersson",
+        "y": 2008
+      },
+      "fields": [
+        {
+          "id": "vom",
+          "k": "c",
+          "l": "Vómito",
+          "pts": 1
+        },
+        {
+          "id": "fid",
+          "k": "c",
+          "l": "Dolor en fosa ilíaca derecha",
+          "pts": 1
+        },
+        {
+          "id": "reb",
+          "k": "s",
+          "l": "Rebote o defensa muscular",
+          "o": [
+            {
+              "l": "No",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "Leve",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "Moderado",
+              "v": "2",
+              "pts": 2
+            },
+            {
+              "l": "Intenso",
+              "v": "3",
+              "pts": 3
+            }
+          ]
+        },
+        {
+          "id": "tem",
+          "k": "c",
+          "l": "Temperatura de 38,5 °C o más",
+          "pts": 1
+        },
+        {
+          "id": "neu",
+          "k": "s",
+          "l": "Neutrófilos",
+          "o": [
+            {
+              "l": "Menos de 70 %",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "70 % a 84 %",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "85 % o más",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "leu",
+          "k": "s",
+          "l": "Leucocitos",
+          "o": [
+            {
+              "l": "Menos de 10.000/µL",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "10.000 a 14.900/µL",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "15.000/µL o más",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        },
+        {
+          "id": "pcr",
+          "k": "s",
+          "l": "Proteína C reactiva",
+          "o": [
+            {
+              "l": "Menos de 10 mg/L",
+              "v": "0",
+              "pts": 0
+            },
+            {
+              "l": "10 a 49 mg/L",
+              "v": "1",
+              "pts": 1
+            },
+            {
+              "l": "50 mg/L o más",
+              "v": "2",
+              "pts": 2
+            }
+          ]
+        }
+      ],
+      "out": {
+        "u": "puntos",
+        "dec": 0
+      },
+      "rules": [
+        {
+          "if": "score>=9",
+          "t": "9 a 12: probabilidad alta",
+          "c": "bad",
+          "do": "Valoración por cirugía."
+        },
+        {
+          "if": "score>=5",
+          "t": "5 a 8: probabilidad intermedia",
+          "c": "warn",
+          "do": "Observación activa, imagen o ambas."
+        },
+        {
+          "if": "1",
+          "t": "0 a 4: probabilidad baja",
+          "c": "ok",
+          "do": "Manejo ambulatorio si la evolución es buena y hay seguimiento."
+        }
+      ],
+      "warn": [
+        "µL = microlitro (milésima de mililitro). mg/L = miligramos por litro; ojo: si tu laboratorio reporta la PCR en mg/dL, multiplica por 10 (5 mg/dL = 50 mg/L).",
+        "°C = grados Celsius."
+      ],
+      "refs": [
+        {
+          "t": "Andersson M, Andersson RE. The appendicitis inflammatory response score: a tool for the diagnosis of acute appendicitis that outperforms the Alvarado score. World J Surg 2008;32(8):1843-9.",
+          "kind": "original",
+          "doi": "10.1007/s00268-008-9649-y",
+          "pmid": "18553045"
+        },
+        {
+          "t": "Di Saverio S, et al. WSES Jerusalem guidelines for diagnosis and treatment of acute appendicitis. World J Emerg Surg 2016;11:34.",
+          "doi": "10.1186/s13017-016-0090-5",
+          "kind": "guia"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Variables y rendimiento leídos en el resumen original (PubMed). Puntos cotejados en la guía WSES de Jerusalén 2016 y en la tabla que reproduce el score; bandas 0 a 4, 5 a 8 y 9 a 12 cotejadas en Radiopaedia."
+      },
+      "lic": ""
+    },
+    {
+      "id": "brugadatv",
+      "n": "Brugada (taquicardia de QRS ancho)",
+      "full": "Algoritmo de Brugada para taquicardia regular de QRS ancho",
+      "al": [
+        "Brugada",
+        "taquicardia ventricular",
+        "TV",
+        "QRS ancho",
+        "aberrancia",
+        "TSV con aberrancia",
+        "EKG",
+        "electrocardiograma"
+      ],
+      "g": [
+        "urg",
+        "card",
+        "uci"
+      ],
+      "tanda": 14,
+      "tipo": "A",
+      "d": "Cuatro pasos en orden para distinguir taquicardia ventricular de taquicardia supraventricular con aberrancia. Con un solo paso positivo es ventricular.",
+      "cre": {
+        "by": "Brugada",
+        "y": 1991
+      },
+      "fields": [
+        {
+          "id": "p1",
+          "k": "c",
+          "l": "Paso 1: ausencia de complejo RS en todas las derivaciones precordiales"
+        },
+        {
+          "id": "p2",
+          "k": "c",
+          "l": "Paso 2: intervalo RS mayor de 100 ms en alguna precordial"
+        },
+        {
+          "id": "p3",
+          "k": "c",
+          "l": "Paso 3: disociación auriculoventricular"
+        },
+        {
+          "id": "p4",
+          "k": "c",
+          "l": "Paso 4: criterios morfológicos de taquicardia ventricular en V1-V2 y en V6"
+        }
+      ],
+      "out": null,
+      "rules": [
+        {
+          "if": "p1",
+          "t": "Taquicardia ventricular (paso 1)",
+          "c": "bad",
+          "do": "Trátala como ventricular. Inestable: cardioversión sincrónica."
+        },
+        {
+          "if": "p2",
+          "t": "Taquicardia ventricular (paso 2)",
+          "c": "bad",
+          "do": "Trátala como ventricular. Inestable: cardioversión sincrónica."
+        },
+        {
+          "if": "p3",
+          "t": "Taquicardia ventricular (paso 3)",
+          "c": "bad",
+          "do": "Trátala como ventricular. Inestable: cardioversión sincrónica."
+        },
+        {
+          "if": "p4",
+          "t": "Taquicardia ventricular (paso 4)",
+          "c": "bad",
+          "do": "Trátala como ventricular. Inestable: cardioversión sincrónica."
+        },
+        {
+          "if": "1",
+          "t": "Ningún paso positivo: supraventricular con aberrancia",
+          "c": "warn",
+          "do": "Si dudas, trátala como ventricular: es el error más seguro."
+        }
+      ],
+      "warn": [
+        "Intervalo RS: del inicio de la R al punto más profundo de la S. ms = milisegundos; a 25 mm/s un cuadro pequeño es 40 ms, así que 100 ms son dos cuadros y medio.",
+        "QRS ancho: 120 ms o más (3 cuadros pequeños). En el estudio original, la sensibilidad fue 98,7 % y la especificidad 96,5 %; en estudios posteriores rindió menos.",
+        "Criterios morfológicos de taquicardia ventricular. Con patrón de bloqueo de rama derecha: en V1 R monofásica, qR o R más alta a la izquierda (oreja de conejo); en V6 relación R/S menor de 1 (rS o QS). Con patrón de bloqueo de rama izquierda: en V1 R ancha (más de 40 ms), S con muesca o descenso lento; en V6 onda Q o QS."
+      ],
+      "refs": [
+        {
+          "t": "Brugada P, Brugada J, Mont L, Smeets J, Andries EW. A new approach to the differential diagnosis of a regular tachycardia with a wide QRS complex. Circulation 1991;83(5):1649-59.",
+          "kind": "original",
+          "doi": "10.1161/01.cir.83.5.1649",
+          "pmid": "2022022"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Pasos 1 y 2, su orden y el rendimiento leídos en el resumen original (PubMed). Disociación AV y criterios morfológicos cotejados en la tabla de criterios de la guía ESC 2019 de taquicardia supraventricular, reproducida en Arrhythm Electrophysiol Rev 2020 (PMC7675136)."
+      },
+      "lic": ""
+    },
+    {
+      "id": "corticoeq",
+      "n": "Equivalencia de corticoides",
+      "full": "Conversión entre glucocorticoides por potencia antiinflamatoria",
+      "al": [
+        "corticoides",
+        "esteroides",
+        "prednisona",
+        "dexametasona",
+        "hidrocortisona",
+        "metilprednisolona",
+        "conversión"
+      ],
+      "g": [
+        "med",
+        "urg",
+        "endo",
+        "uci"
+      ],
+      "tanda": 14,
+      "tipo": "F",
+      "d": "Convierte una dosis de un glucocorticoide a su equivalente en otro, por potencia antiinflamatoria.",
+      "cre": {
+        "by": "Meikle",
+        "y": 1977
+      },
+      "fields": [
+        {
+          "id": "dosis",
+          "k": "n",
+          "l": "Dosis del corticoide actual",
+          "u": "mg",
+          "min": 0.1,
+          "max": 2000
+        },
+        {
+          "id": "de",
+          "k": "s",
+          "l": "Corticoide actual",
+          "o": [
+            {
+              "l": "Hidrocortisona",
+              "v": "h"
+            },
+            {
+              "l": "Prednisona",
+              "v": "p"
+            },
+            {
+              "l": "Prednisolona",
+              "v": "pl"
+            },
+            {
+              "l": "Metilprednisolona",
+              "v": "m"
+            },
+            {
+              "l": "Dexametasona",
+              "v": "d"
+            },
+            {
+              "l": "Betametasona",
+              "v": "b"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "k": "s",
+          "l": "Convertir a",
+          "o": [
+            {
+              "l": "Hidrocortisona",
+              "v": "h"
+            },
+            {
+              "l": "Prednisona",
+              "v": "p"
+            },
+            {
+              "l": "Prednisolona",
+              "v": "pl"
+            },
+            {
+              "l": "Metilprednisolona",
+              "v": "m"
+            },
+            {
+              "l": "Dexametasona",
+              "v": "d"
+            },
+            {
+              "l": "Betametasona",
+              "v": "b"
+            }
+          ]
+        }
+      ],
+      "calc": {
+        "vars": [
+          [
+            "e1",
+            "if(de=='h',20,if(de=='p',5,if(de=='pl',5,if(de=='m',4,if(de=='d',0.75,0.6)))))"
+          ],
+          [
+            "e2",
+            "if(a=='h',20,if(a=='p',5,if(a=='pl',5,if(a=='m',4,if(a=='d',0.75,0.6)))))"
+          ]
+        ],
+        "score": "dosis/e1*e2"
+      },
+      "out": {
+        "u": "mg",
+        "dec": 2
+      },
+      "rules": [
+        {
+          "if": "1",
+          "t": "Dosis equivalente",
+          "c": "info",
+          "do": "Equivalencia antiinflamatoria, no mineralocorticoide: la hidrocortisona retiene sodio y la dexametasona casi nada."
+        }
+      ],
+      "warn": [
+        "Equivalencias de uso habitual: 20 mg de hidrocortisona = 5 mg de prednisona o prednisolona = 4 mg de metilprednisolona = 0,75 mg de dexametasona = 0,6 mg de betametasona. mg = miligramos.",
+        "La duración también cambia: la hidrocortisona dura de 8 a 12 horas y la dexametasona de 36 a 72; por eso dosis equivalentes no reparten igual el efecto en el día."
+      ],
+      "refs": [
+        {
+          "t": "Meikle AW, Tyler FH. Potency and duration of action of glucocorticoids. Effects of hydrocortisone, prednisone and dexamethasone on human pituitary-adrenal function. Am J Med 1977;63(2):200-7.",
+          "kind": "original",
+          "doi": "10.1016/0002-9343(77)90233-9",
+          "pmid": "888843"
+        },
+        {
+          "t": "Liu D, Ahmet A, Ward L, et al. A practical guide to the monitoring and management of the complications of systemic corticosteroid therapy. Allergy Asthma Clin Immunol 2013;9(1):30.",
+          "doi": "10.1186/1710-1492-9-30",
+          "kind": "revision"
+        }
+      ],
+      "ver": {
+        "s": "verificada",
+        "on": "2026-12-22",
+        "n": "Equivalencias cotejadas en la tabla de Liu 2013 (Allergy Asthma Clin Immunol), que coincide con la referencia clásica de Meikle 1977."
       },
       "lic": ""
     }
