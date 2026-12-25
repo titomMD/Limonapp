@@ -1,3 +1,23 @@
+LA RONDA v73 - Biblioteca de antibioticos y bacterias
+
+QUE CAMBIA EN LA v73 (sobre la v72)
+  - Vista 'abx' (Antibioticos y bacterias): 38 bacterias, 35 antibioticos (o grupos) y
+    8 fichas de resistencia (BLEE, AmpC, KPC/OXA-48, NDM/VIM, Pseudomonas DTR, CRAB,
+    SARM, ERV). Datos en vendor/censo/abx.json, generados con tools/abx_build.py
+    (python3 -I tools/abx_build.py public/vendor/censo/abx.json).
+  - Cada bacteria: Gram y morfologia, enfermedades donde aparece con frecuencia,
+    antibioticos por nivel (de eleccion, alternativa, segun antibiograma, no cubre),
+    resistencias con cifras de Colombia (INS 2025, Antioquia 2025) y fuentes.
+  - Cada antibiotico: mecanismo, espectro, lo que no cubre, las bacterias que cubre
+    (cruce inverso) y botones a sus fichas del recetario para las dosis (la
+    biblioteca no trae dosis). Desde la ficha de un antibiotico en el recetario,
+    boton "Que bacterias cubre".
+  - Buscador comun (germen, antibiotico o enfermedad), filtros por grupo, tabla
+    cruzada con abreviaturas y bibliografia: cada fuente dice si se consulto en
+    linea para esta version o si es cita de referencia.
+  - Acceso: boton Antibioticos en Censos y tarjeta en Plantillas. Marcada como
+    borrador en verificacion. sw.js: cache limonapp-v73 con abx.json.
+
 LA RONDA v72 - EKG-teca
 
 QUE CAMBIA EN LA v72 (sobre la v71)

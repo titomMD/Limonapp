@@ -702,6 +702,24 @@ textarea.fpre{min-height:340px;font:13.5px/1.5 ui-monospace,Menlo,monospace}
 .chips2.tk button[aria-current=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tl3{margin:10px 0}
 .sech{margin:18px 0 6px}
+.abxlv{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;border-radius:6px;font-weight:700;font-size:13px;line-height:1}
+.abxlv.lv-p{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}
+.abxlv.lv-a{background:color-mix(in srgb,var(--ok) 9%,transparent);color:var(--ok)}
+.abxlv.lv-v{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.abxlv.lv-r{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.abxh{display:flex;align-items:center;gap:8px;margin:14px 0 6px;font-size:15px}
+.abxcl{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px}
+.abxleg{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.abxrefs{margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:13.5px}
+.abxtw{overflow:auto;max-height:72vh;margin:10px 0;border-radius:12px;background:var(--surface);box-shadow:var(--sh)}
+.abxt{border-collapse:separate;border-spacing:0;font-size:12px}
+.abxt th,.abxt td{padding:3px;text-align:center;border-bottom:1px solid var(--line)}
+.abxt thead th{position:sticky;top:0;background:var(--surface);z-index:2}
+.abxt .c0{position:sticky;left:0;background:var(--surface);z-index:1;text-align:left;white-space:nowrap;padding-right:8px}
+.abxt thead .c0{z-index:3}
+.abxth{all:unset;cursor:pointer;font-weight:650;font-size:11.5px;color:var(--ink)}
+.abxt thead .abxth{writing-mode:vertical-rl;transform:rotate(180deg);padding:4px 0}
+.abxth:hover{color:var(--accent)}
 .proc summary{cursor:pointer}
 .ttl2{font-weight:700;font-size:13px;margin:10px 0 4px;color:var(--muted)}
 table.cod{width:100%;border-collapse:collapse;font-size:14px}
@@ -1907,6 +1925,7 @@ function render0(){
   else if(v==='presenta')html=viewPresenta();
   else if(v==='tools')html=viewTools();
   else if(v==='ekg')html=viewEkg();
+  else if(v==='abx')html=viewAbx();
   else html=viewBackup();
   document.getElementById('app').innerHTML=html;
   applyDE();
@@ -6518,6 +6537,7 @@ function rxDetail(f){
   h+='<div class="card rxhead"><h2 style="margin:0 0 4px">'+esc(f.n)+'</h2>'+
    '<div class="rxchips"><span class="chip" style="--c:var(--c-plan)">'+esc(f.cl)+'</span><span class="chip" style="--c:var(--c-img)">'+esc(T.MC[f.mc]||f.mc)+'</span></div>'+
    '<div class="rxatc">'+(f.atc||[]).map(rxAtcPath).join('<br>')+'</div>'+
+   ((f.atc||[]).some(function(a){return /^(J01|J04|P01AB|A07AA11)/.test(a);})?'<div style="margin:6px 0"><button class="btn sm" data-a="abxFromRx" data-id="'+esc(f.id)+'">Qué bacterias cubre</button></div>':'')+
    '<div class="rxvr">Dosis '+rxBadge(v.d||0)+' Farmacología '+rxBadge(v.f||0)+' Seguridad '+rxBadge(v.s||0)+'</div>'+
    (rxLv(v)===0&&!(f.src&&f.src.length)?'<div class="note bad" style="margin-top:8px"><strong>Ficha rápida sin fuente confirmada.</strong> Se escribió de memoria para tener el vademécum a la mano y no se ha contrastado con una etiqueta o guía. Verifica la dosis, el ajuste renal y las interacciones en la fuente oficial o con farmacia antes de indicar.</div>':'')+(rxLv(v)<2?'<div class="note warn" style="margin-top:8px"><strong>No sustituye al vademécum.</strong> Confirma dosis y ajustes con la fuente oficial o con farmacia antes de indicar. Los bloques en «Borrador» aún no se han contrastado.</div>':'')+'</div>';
   if(f.al&&f.al.length)h+='<div class="card"><h3>Alertas</h3>'+f.al.map(function(x){var a=T.AL[x]||[x,''];return '<details class="rxalr"><summary><span class="rxal rxalb">'+esc(a[0])+'</span></summary><div class="small">'+esc(a[1])+'</div></details>';}).join('')+'</div>';
@@ -6931,7 +6951,7 @@ NAVIC.tools='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 function renderTabs(){
   if(gAvail()&&!gOn()){document.getElementById('tabs').innerHTML='';return;}
   var items=[['services','Censos'],['presenta','Presentar'],['tasks','Pendientes'],['tools','Plantillas'],['team','Equipo']];
-  var v=S.view,cur=(v==='service'||v==='patient'||v==='urg'||v==='handoff')?'services':v==='ronda'?'presenta':(v==='calc'||v==='rx'||v==='aiepi'||v==='cb'||v==='ekg')?'tools':v;
+  var v=S.view,cur=(v==='service'||v==='patient'||v==='urg'||v==='handoff')?'services':v==='ronda'?'presenta':(v==='calc'||v==='rx'||v==='aiepi'||v==='cb'||v==='ekg'||v==='abx')?'tools':v;
   var n=allPending();
   document.getElementById('tabs').innerHTML=items.map(function(i){
     var badge=i[0]==='team'&&T.unread?'<span class="n">'+T.unread+'</span>':i[0]==='tasks'&&n?'<span class="n">'+n+'</span>':'';
@@ -6963,7 +6983,7 @@ function viewServices(){
   var g=lrGroupsByEsp(),np=allPending();
   var h='<section class="hero2"><div class="hrow"><div class="hi">'+greet()+'</div>'+GEMPILL+'</div><h2 class="hl">Censos de <em>'+esc(lrDayLong(today()))+'</em></h2>'+
     '<button class="cmdbar" data-a="cmdk">'+ICSEARCH+'<span>Buscar paciente, cama, documento o ir a…</span><kbd>⌘K</kbd></button>'+
-    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="lrCalcEsp" data-k="">Escalas</button><button data-a="lrRxGo">Recetario</button><button data-a="ekgGo">EKG</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
+    '<div class="chips2"><button data-a="nav" data-v="tasks">Pendientes'+(np?' · '+np:'')+'</button><button data-a="nav" data-v="handoff">Entrega de turno</button><button data-a="nav" data-v="presenta">Presentar</button><button data-a="nav" data-v="tools">Plantillas e insumos</button><button data-a="lrCalcEsp" data-k="">Escalas</button><button data-a="lrRxGo">Recetario</button><button data-a="ekgGo">EKG</button><button data-a="abxGo">Antibióticos</button><button data-a="toArea" data-v="amb">Consulta externa</button></div></section>';
   if(db.patients.some(function(p){return p.demo;}))h+='<div class="note warn">Hay un paciente de ejemplo en Neurocirugía. Bórralo desde su ficha cuando termines de probar.</div>';
   if(S.area==='amb')return h+'<div class="row"><button class="btn sm ghost" data-a="toArea" data-v="hosp">‹ Censos</button><h2>Consulta externa</h2></div>'+ambArea()+fbBar();
   if(LR.err)h+='<div class="note bad">'+esc(LR.err)+'</div>';
@@ -7137,7 +7157,7 @@ function viewTools(){
   var es=ESP.filter(function(e){return used[e.k];});
   var h='<div class="row spread"><h2>Plantillas e insumos</h2></div><div class="small muted">Escoge la especialidad: abajo salen sus plantillas de notas, los procedimientos con insumos y códigos, y sus herramientas.</div><div class="chips2 tk">'+es.map(function(e){return '<button data-a="lrTools" data-k="'+e.k+'"'+(e.k===k?' aria-current="true"':'')+'>'+esc(e.n)+'</button>';}).join('')+'</div>';
   var e=espBy(k);
-  var cards='<div class="cols tl3"><button class="pcard" data-a="ekgGo"><h3>EKG-teca</h3><div class="small muted">Patrones por tema con trazo, criterios y qué hacer.</div></button><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
+  var cards='<div class="cols tl3"><button class="pcard" data-a="ekgGo"><h3>EKG-teca</h3><div class="small muted">Patrones por tema con trazo, criterios y qué hacer.</div></button><button class="pcard" data-a="abxGo"><h3>Antibióticos y bacterias</h3><div class="small muted">Qué cubre cada antibiótico, dónde aparece cada germen y las resistencias de Colombia.</div></button><button class="pcard" data-a="lrCalcEsp" data-k="'+esc(k)+'"><h3>Escalas y calculadoras</h3><div class="small muted">Primero las de '+esc(e?e.n:'la especialidad')+'; todas a un toque.</div></button>'+
     (rxOn()?'<button class="pcard" data-a="toRx"><h3>Recetario</h3><div class="small muted">Fichas de medicamentos con dosis y fuentes.</div></button>':'<button class="pcard" data-a="lrRxOn"><h3>Recetario</h3><div class="small muted">Toca para activarlo: es un borrador en verificación.</div></button>')+
     (k==='pediatria'||k==='neonato'||k==='cxped'?'<button class="pcard" data-a="toAiepi"><h3>AIEPI</h3><div class="small muted">Herramienta Clínica de Primera Infancia (MinSalud).</div></button>':'')+
     (k==='urgencias'||k==='uci'||k==='medint'||k==='pediatria'?'<button class="pcard" data-a="cbOpen"><h3>Código azul</h3><div class="small muted">Cronómetro de reanimación y dosis.</div></button>':'')+'</div>';
@@ -7541,6 +7561,114 @@ AR.lrFmtSave=function(el){
 };
 AR.lrFmtDel=function(el){db.fmt=(db.fmt||[]).filter(function(f){return f.id!==el.dataset.id;});S.fmtId=null;save();render();toast('Formato borrado.');};
 for(var k71 in AR)A[k71]=AR[k71];
+
+/* ---------- v73: biblioteca de antibióticos y bacterias (datos en vendor/censo/abx.json) ---------- */
+var ABX={d:null,busy:false,err:false};
+function abxLoad(){if(ABX.d||ABX.busy)return;ABX.busy=true;fetch('vendor/censo/abx.json').then(function(r){if(!r.ok)throw new Error('http');return r.json();}).then(function(j){ABX.d=j;ABX.busy=false;ABX.ia={};ABX.ib={};ABX.ir={};j.abx.forEach(function(a){ABX.ia[a.id]=a;});j.bac.forEach(function(b){ABX.ib[b.id]=b;});j.res.forEach(function(r){ABX.ir[r.id]=r;});if(S.view==='abx')render();}).catch(function(){ABX.busy=false;ABX.err=true;if(S.view==='abx')render();});}
+var ABXLV={p:'De elección',a:'Alternativa',v:'Según antibiograma',r:'No cubre'};
+function abxCell(c){var i=String(c||'').indexOf('|');return i<0?{l:c,n:''}:{l:c.slice(0,i),n:c.slice(i+1)};}
+function abxBadge(l){return '<span class="abxlv lv-'+l+'" title="'+esc(ABXLV[l]||'')+'">'+({p:'●',a:'○',v:'◐',r:'✕'}[l]||'')+'</span>';}
+function abxLegend(){return '<div class="abxleg">'+ABX.d.levels.map(function(x){return '<div>'+abxBadge(x[0])+' <b>'+esc(x[1])+':</b> <span class="muted">'+esc(x[2])+'</span></div>';}).join('')+'<div class="small muted">Un espacio vacío en la tabla quiere decir que la biblioteca no tiene ese dato, no que no cubra.</div></div>';}
+function abxRefs(ids){var R=ABX.d.refs;return '<div class="card"><h3>Fuentes</h3><ol class="abxrefs">'+ids.map(function(k){var r=R[k];if(!r)return '';return '<li>'+esc(r.t)+'<div class="small muted">'+(r.chk?'Consultada en línea para esta versión ('+esc(fmtDateEs(r.chk))+').':'Cita de referencia; no se volvió a abrir para esta versión.')+'</div></li>';}).join('')+'</ol></div>';}
+function fmtDateEs(s){var m=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],p=String(s).split('-');return p.length===3?(+p[2])+' '+m[(+p[1])-1]+' '+p[0]:s;}
+function abxIdxB(b){return norm(b.n+' '+b.s+' '+b.alias+' '+b.grupo+' '+b.gram+' '+b.morf+' '+b.enf.join(' '));}
+function abxIdxA(a){return norm(a.n+' '+a.c+' '+a.alias+' '+a.fam+' '+a.esp+' '+a.rxn.join(' '));}
+function abxIdxR(r){return norm(r.n+' '+r.quien+' '+r.que);}
+function abxMatch(s,tk){return tk.every(function(w){return s.indexOf(w)>=0;});}
+function abxItemB(b){return '<button class="fmti" data-a="abxOpen" data-id="b:'+esc(b.id)+'"><b>'+esc(b.n)+'</b><span class="small muted">'+esc(b.gram)+' · '+esc(b.enf.slice(0,2).join(' · '))+'</span></button>';}
+function abxItemA(a){return '<button class="fmti" data-a="abxOpen" data-id="a:'+esc(a.id)+'"><b>'+esc(a.n)+'</b><span class="small muted">'+esc(a.esp.length>110?a.esp.slice(0,108)+'…':a.esp)+'</span></button>';}
+function abxItemR(r){return '<button class="fmti" data-a="abxOpen" data-id="r:'+esc(r.id)+'"><b>'+esc(r.n)+'</b><span class="small muted">'+esc(r.quien)+'</span></button>';}
+function abxList(){
+  var D=ABX.d;if(!D)return '';var q=norm(S.abq||''),tk=q?q.split(' '):[],t=S.abt||'bac',g=S.abg||'',out='';
+  if(tk.length){
+    var lb=D.bac.filter(function(b){return abxMatch(abxIdxB(b),tk);}),la=D.abx.filter(function(a){return abxMatch(abxIdxA(a),tk);}),lr=D.res.filter(function(r){return abxMatch(abxIdxR(r),tk);});
+    if(lb.length)out+='<h3 class="sech">Bacterias</h3><div class="fmtl">'+lb.map(abxItemB).join('')+'</div>';
+    if(la.length)out+='<h3 class="sech">Antibióticos</h3><div class="fmtl">'+la.map(abxItemA).join('')+'</div>';
+    if(lr.length)out+='<h3 class="sech">Resistencias</h3><div class="fmtl">'+lr.map(abxItemR).join('')+'</div>';
+    return out||'<div class="empty">Nada coincide. Prueba con otra palabra: el nombre del germen, del antibiótico o de la enfermedad.</div>';
+  }
+  if(t==='bac'){D.gruposB.forEach(function(gr){if(g&&gr!==g)return;var l=D.bac.filter(function(b){return b.grupo===gr;});if(l.length)out+='<h3 class="sech">'+esc(gr)+'</h3><div class="fmtl">'+l.map(abxItemB).join('')+'</div>';});}
+  else if(t==='abx'){D.fams.forEach(function(f){if(g&&f!==g)return;var l=D.abx.filter(function(a){return a.fam===f;});if(l.length)out+='<h3 class="sech">'+esc(f)+'</h3><div class="fmtl">'+l.map(abxItemA).join('')+'</div>';});}
+  else if(t==='res'){out+='<div class="small muted" style="margin:8px 0">Qué es cada mecanismo, qué sigue sirviendo según la guía IDSA 2026 y cómo está en Colombia.</div><div class="fmtl">'+D.res.map(abxItemR).join('')+'</div>';}
+  else out+=abxTable();
+  return out;
+}
+function abxTable(){
+  var D=ABX.d,g=S.abg||'',bs=D.bac.filter(function(b){return !g||b.grupo===g;});
+  var h='<div class="abxtw"><table class="abxt"><thead><tr><th class="c0">Bacteria</th>'+D.abx.map(function(a){return '<th title="'+esc(a.n)+'"><button class="abxth" data-a="abxOpen" data-id="a:'+esc(a.id)+'">'+esc(a.c)+'</button></th>';}).join('')+'</tr></thead><tbody>';
+  bs.forEach(function(b){h+='<tr><th class="c0"><button class="abxth" data-a="abxOpen" data-id="b:'+esc(b.id)+'">'+esc(b.s)+'</button></th>'+D.abx.map(function(a){var c=b.cub[a.id];if(!c)return '<td></td>';var x=abxCell(c);return '<td title="'+esc(b.s+' + '+a.n+': '+ABXLV[x.l]+(x.n?'. '+x.n:''))+'">'+abxBadge(x.l)+'</td>';}).join('')+'</tr>';});
+  h+='</tbody></table></div>';
+  h+='<div class="card">'+abxLegend()+'<div class="small muted" style="margin-top:6px">'+D.abx.map(function(a){return '<b>'+esc(a.c)+'</b> '+esc(a.n);}).join(' · ')+'</div></div>';
+  return h;
+}
+function abxDetailB(b){
+  var D=ABX.d,h='<div class="small muted">'+esc(b.grupo)+' · '+esc(b.gram)+'</div>';
+  h+='<div class="card"><div class="small muted">'+esc(b.morf)+'</div></div>';
+  h+='<div class="card"><h3>Dónde aparece con frecuencia</h3><ul>'+b.enf.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>';
+  h+='<div class="card"><h3>Qué antibióticos le pegan</h3><div class="small muted">Cobertura general por espectro y guías. Lo que manda es el antibiograma del paciente y el perfil de tu hospital.</div>';
+  ['p','a','v','r'].forEach(function(l){var it=D.abx.filter(function(a){var c=b.cub[a.id];return c&&abxCell(c).l===l;});if(!it.length)return;
+    h+='<h4 class="abxh">'+abxBadge(l)+' '+esc(ABXLV[l])+'</h4><div class="abxcl">'+it.map(function(a){var x=abxCell(b.cub[a.id]);return '<button class="fmti" data-a="abxOpen" data-id="a:'+esc(a.id)+'"><b>'+esc(a.n)+'</b>'+(x.n?'<span class="small muted">'+esc(x.n)+'</span>':'')+'</button>';}).join('')+'</div>';});
+  h+='</div>';
+  h+='<div class="card"><h3>Resistencias que importan</h3><ul>'+b.res.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'+(b.res.join(' ').match(/INS|Antioquia|Colombia/)?'<div class="small muted">Las cifras son el porcentaje de aislamientos probados que resultaron resistentes, no el porcentaje de pacientes.</div>':'')+'</div>';
+  h+='<div class="card"><h3>Para recordar</h3><p style="margin:0">'+esc(b.clave)+'</p></div>';
+  return h+abxRefs(b.src);
+}
+function abxDetailA(a){
+  var D=ABX.d,h='<div class="small muted">'+esc(a.fam)+' · '+esc(a.c)+'</div>';
+  if(a.nota)h+='<div class="note warn">'+esc(a.nota)+'</div>';
+  h+='<div class="card"><h3>Cómo actúa</h3><p style="margin:0">'+esc(a.mech)+'</p></div>';
+  h+='<div class="card"><h3>Espectro</h3><p style="margin:0">'+esc(a.esp)+'</p><h4 class="abxh">No cubre o no sirve</h4><p style="margin:0">'+esc(a.no)+'</p></div>';
+  h+='<div class="card"><h3>Bacterias de la biblioteca</h3>';
+  var any=false;['p','a','v','r'].forEach(function(l){var it=D.bac.filter(function(b){var c=b.cub[a.id];return c&&abxCell(c).l===l;});if(!it.length)return;any=true;
+    h+='<h4 class="abxh">'+abxBadge(l)+' '+esc(ABXLV[l])+'</h4><div class="abxcl">'+it.map(function(b){var x=abxCell(b.cub[a.id]);return '<button class="fmti" data-a="abxOpen" data-id="b:'+esc(b.id)+'"><b>'+esc(b.s)+'</b>'+(x.n?'<span class="small muted">'+esc(x.n)+'</span>':'')+'</button>';}).join('')+'</div>';});
+  if(!any)h+='<div class="small muted">Aún no está cruzado con ninguna bacteria de la biblioteca.</div>';
+  h+='</div>';
+  if(a.rx.length)h+='<div class="card"><h3>Dosis</h3><div class="small muted">La biblioteca no trae dosis. Están en el recetario, con su fuente.</div><div class="chips2" style="margin-top:8px">'+a.rx.map(function(r,i){return '<button data-a="abxRx" data-id="'+esc(r)+'">'+esc(a.rxn[i]||r)+'</button>';}).join('')+'</div></div>';
+  return h+abxRefs(a.src);
+}
+function abxDetailR(r){
+  var h='<div class="small muted">'+esc(r.quien)+'</div>';
+  h+='<div class="card"><h3>Qué es</h3><p style="margin:0">'+esc(r.que)+'</p></div>';
+  h+='<div class="card"><h3>Qué sigue sirviendo</h3><p style="margin:0">'+esc(r.sirve)+'</p><h4 class="abxh">Qué evitar</h4><p style="margin:0">'+esc(r.evita)+'</p><div class="small muted" style="margin-top:6px">Algunos de estos antibióticos pueden no estar disponibles en tu hospital. En multirresistentes decide con infectología.</div></div>';
+  if(r.col)h+='<div class="card"><h3>En Colombia</h3><p style="margin:0">'+esc(r.col)+'</p><div class="small muted">Porcentaje de aislamientos probados que resultaron resistentes.</div></div>';
+  return h+abxRefs(r.src);
+}
+function viewAbx(){
+  abxLoad();
+  var h='<div class="row spread"><button class="btn sm ghost" data-a="nav" data-v="tools">‹ Plantillas</button><h2>Antibióticos y bacterias</h2><span></span></div>';
+  if(!ABX.d)return h+'<div class="empty">'+(ABX.err?'No pude cargar la biblioteca. Revisa la conexión.':'Cargando…')+'</div>';
+  var D=ABX.d;
+  if(S.abFromRx){var fr=S.abFromRx;S.abFromRx=null;var hit=D.abx.filter(function(a){return a.rx.indexOf(fr)>=0;})[0];if(hit){S.abid='a:'+hit.id;S.abStack=[];}}
+  if(S.abid){
+    var k=S.abid.slice(0,1),id=S.abid.slice(2),o=k==='b'?ABX.ib[id]:k==='a'?ABX.ia[id]:ABX.ir[id];
+    if(o){
+      h='<div class="row spread"><button class="btn sm ghost" data-a="abxBack">‹ '+((S.abStack&&S.abStack.length)?'Atrás':'Biblioteca')+'</button><h2>'+esc(k==='b'?o.s:o.n)+'</h2><span></span></div>';
+      if(k==='b')h+='<div style="font-weight:600;margin:-4px 0 6px">'+esc(o.n)+'</div>';
+      h+=(k==='b'?abxDetailB(o):k==='a'?abxDetailA(o):abxDetailR(o));
+      h+='<div class="small muted">Borrador en verificación · revisado el '+esc(fmtDateEs(D.rev))+'.</div>';
+      return h;
+    }
+    S.abid=null;
+  }
+  h+='<div class="note warn"><strong>Borrador en verificación.</strong> Es cobertura general según el espectro y las guías citadas en cada ficha. Lo que manda es el antibiograma del paciente y el perfil de resistencia del hospital. No trae dosis: cada antibiótico enlaza a su ficha del recetario.</div>';
+  h+='<div class="card"><label>Buscar<input id="abq" autocomplete="off" placeholder="Germen, antibiótico o enfermedad: pielonefritis, KPC, ceftriaxona" value="'+esc(S.abq||'')+'"></label></div>';
+  var t=S.abt||'bac';
+  h+='<div class="chips2 tk">'+[['bac','Bacterias'],['abx','Antibióticos'],['res','Resistencias'],['tab','Tabla']].map(function(x){return '<button data-a="abxTab" data-v="'+x[0]+'"'+(x[0]===t?' aria-current="true"':'')+'>'+x[1]+'</button>';}).join('')+'</div>';
+  var gl=t==='abx'?D.fams:(t==='bac'||t==='tab')?D.gruposB:null;
+  if(gl&&!S.abq)h+='<div class="chips2 abxg" style="margin-top:8px">'+['Todos'].concat(gl).map(function(x){var v=x==='Todos'?'':x;return '<button data-a="abxGrp" data-v="'+esc(v)+'"'+(v===(S.abg||'')?' aria-current="true"':'')+'>'+esc(x)+'</button>';}).join('')+'</div>';
+  h+='<div id="abl">'+abxList()+'</div>';
+  h+='<details class="card"><summary><b>Bibliografía de la biblioteca</b></summary><ol class="abxrefs">'+Object.keys(D.refs).map(function(k){var r=D.refs[k];return '<li>'+esc(r.t)+(r.chk?' <span class="small muted">(consultada '+esc(fmtDateEs(r.chk))+')</span>':'')+'</li>';}).join('')+'</ol></details>';
+  h+='<div class="small muted">'+esc(D.src)+'</div>';
+  return h;
+}
+document.addEventListener('input',function(e){var el=e.target;if(el&&el.id==='abq'){S.abq=el.value;var l=document.getElementById('abl');if(l)l.innerHTML=abxList();}});
+A.abxGo=function(){S.abid=null;S.abStack=[];go('abx');};
+A.abxTab=function(el){S.abt=el.dataset.v||'bac';S.abg='';render();};
+A.abxGrp=function(el){S.abg=el.dataset.v||'';render();};
+A.abxOpen=function(el){S.abStack=S.abStack||[];if(S.abid)S.abStack.push(S.abid);else S.absc=window.scrollY||0;S.abid=el.dataset.id;render();window.scrollTo(0,0);};
+A.abxBack=function(){S.abStack=S.abStack||[];if(S.abStack.length){S.abid=S.abStack.pop();render();window.scrollTo(0,0);}else{S.abid=null;render();window.scrollTo(0,S.absc||0);}};
+A.abxRx=function(el){var id=el.dataset.id;if(!rxOn()){try{localStorage.setItem('rot_rx','1');}catch(x){}toast('Recetario activado. Es un borrador en verificación: confirma dosis antes de indicar.');}go('rx',{rxd:id});};
+A.abxFromRx=function(el){go('abx',{abFromRx:el.dataset.id,abid:null,abStack:[]});};
 
 /* ---------- tutorial de La Ronda ---------- */
 TOUR=[
