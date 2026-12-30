@@ -34,23 +34,41 @@
  "mech": "Derivado del ácido propiónico que inhibe la COX-1 y la COX-2. Analgésico potente de acción rápida.",
  "ind": [
   {
-   "i": "Dolor e inflamación",
-   "a": "50 mg VO cada 6 a 8 h o 100 mg cada 12 h (máximo 300 mg al día). IV: 100 mg cada 8 a 12 h, máximo 200 mg al día.",
-   "p": "Mayores de 15 años: dosis de adulto."
+   "i": "Artritis reumatoide y artrosis (signos y síntomas)",
+   "a": "VO: 75 mg cada 8 h o 50 mg cada 6 h. Máximo 300 mg al día (no se han estudiado dosis mayores). Inicia más bajo en pacientes pequeños, debilitados o mayores de 75 años. Insuficiencia renal leve: máximo 150 mg al día; TFG <25 mL/min/1,73 m² o enfermedad renal terminal: máximo 100 mg al día. Albúmina <3,5 g/dL: dosis inicial máxima 100 mg al día.",
+   "p": "Seguridad y eficacia no establecidas en menores de 18 años (etiqueta FDA).",
+   "pr": "Tomar con alimentos, leche o antiácidos si hay molestia gástrica. No combinar con la forma de liberación prolongada.",
+   "f": "Etiqueta FDA (DailyMed, Orudis)"
+  },
+  {
+   "i": "Dolor leve a moderado y dismenorrea primaria",
+   "a": "VO: 25 a 50 mg cada 6 a 8 h según necesidad. Dosis únicas mayores de 75 mg no dan más analgesia; no se recomiendan más de 300 mg al día. Mismos topes en falla renal o hepática que arriba.",
+   "p": "Seguridad y eficacia no establecidas en menores de 18 años (etiqueta FDA).",
+   "f": "Etiqueta FDA (DailyMed, Orudis)"
+  },
+  {
+   "i": "Dolor posoperatorio y cólico renal (vía IV)",
+   "a": "IV: 100 a 300 mg al día (la ficha francesa no fija dosis por toma ni intervalo; en la práctica se usa 100 mg cada 8 a 12 h). Valora con cuidado el riesgo antes de pasar de 200 mg al día; las dosis mayores se reservan para el cólico renal. Cólico renal: máximo 48 h de tratamiento IV. Posoperatorio: la menor dosis el menor tiempo posible. En insuficiencia renal y en ancianos reduce la dosis inicial y ajusta según tolerancia renal.",
+   "p": "No indicado en menores de 15 años (RCP Francia).",
+   "pr": "Infusión IV lenta de unos 20 min. Si hay dolor o ardor en el sitio, se puede pasar en Y con SSN 0,9 % o DAD 5 %.",
+   "f": "RCP Francia (ANSM, ketoprofeno IV)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis; evitar si es grave.",
-  "h": "Reducir la dosis; evitar si es grave.",
-  "e": "Evitar desde las 20 semanas.",
-  "l": "Evitar o usar a corto plazo.",
-  "g": "Dosis menor y menor tiempo."
+  "r": "Etiqueta FDA (oral): insuficiencia renal leve, máximo 150 mg al día; TFG <25 mL/min/1,73 m² o enfermedad renal terminal, máximo 100 mg al día. RCP Francia (IV): contraindicado en insuficiencia renal grave; reducir dosis inicial en insuficiencia renal. La vida media pasa de unas 2 h a 5 a 9 h en falla renal moderada a grave.",
+  "h": "Etiqueta FDA: si la albúmina es <3,5 g/dL, dosis inicial máxima 100 mg al día; si además hay falla renal, empieza aún más bajo y vigila. Contraindicado en insuficiencia hepática grave (RCP Francia).",
+  "e": "Etiqueta FDA: entre las 20 y 30 semanas limita dosis y duración (si pasa de 48 h, considera ecografía por oligohidramnios); evítalo desde las 30 semanas por cierre prematuro del ductus. La ficha francesa lo contraindica desde el sexto mes (más de 24 semanas de amenorrea).",
+  "l": "No se recomienda en madres que amamantan (etiqueta FDA).",
+  "g": "Reduce la dosis inicial en mayores de 75 años (etiqueta FDA)."
  },
  "ci": [
-  "Hipersensibilidad a AINE",
-  "Úlcera o sangrado digestivo activo",
-  "Insuficiencia renal, hepática o cardíaca grave",
-  "Tercer trimestre"
+  "Hipersensibilidad al ketoprofeno",
+  "Asma, urticaria o reacción alérgica tras aspirina u otros AINE",
+  "Dolor perioperatorio de revascularización coronaria (CABG)",
+  "Úlcera péptica activa o antecedente de sangrado, úlcera o perforación digestiva (RCP Francia)",
+  "Sangrado activo digestivo, cerebrovascular u otro",
+  "Insuficiencia renal, hepática o cardíaca grave (RCP Francia)",
+  "Embarazo desde el sexto mes (RCP Francia); evitar desde las 30 semanas (FDA)"
  ],
  "fr": [
   "Dispepsia",
@@ -59,10 +77,11 @@
   "Mareo"
  ],
  "gr": [
-  "Sangrado gastrointestinal",
-  "Lesión renal",
-  "Eventos cardiovasculares",
-  "Reacciones de fotosensibilidad"
+  "Eventos trombóticos cardiovasculares (infarto, ACV), advertencia en recuadro",
+  "Sangrado, úlcera y perforación digestiva, advertencia en recuadro",
+  "Lesión renal aguda",
+  "Reacciones cutáneas graves y fotosensibilidad (sobre todo con el gel tópico)",
+  "Anafilaxia y broncoespasmo en asma sensible a aspirina"
  ],
  "it": [
   [
@@ -80,16 +99,36 @@
  ],
  "pres": [
   "Tabletas 100 mg",
-  "Ampolla 100 mg/2 mL",
+  "Cápsulas 50 y 75 mg (otras presentaciones internacionales)",
+  "Vial o ampolla 100 mg para uso IV o IM",
   "Gel tópico 2,5 %"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Orudis (ketoprofeno cápsulas) (DailyMed, Allegis Pharmaceuticals, revisión dic 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d",
+   "b": "indicaciones y dosis orales, ajuste renal, hepático y en ancianos, contraindicaciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "RCP de Kétoprofène Aguettant 100 mg solución para perfusión (Base de données publique des médicaments, ANSM Francia, 2026)",
+   "u": "https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=62719935",
+   "b": "indicaciones y dosis IV (posoperatorio, cólico renal), tiempo de infusión, duración máxima, contraindicaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral rápida y casi completa",
+  "vm": "≈2 h (5 a 9 h en falla renal moderada a grave)",
+  "met": "Hepático, glucuronidación",
+  "el": "Renal ≈80 % en 24 h, como glucurónido"
+ },
+ "pre": "Advertencias en recuadro (FDA): riesgo de eventos cardiovasculares trombóticos graves (infarto, ACV), contraindicado en el contexto de revascularización coronaria; y riesgo de sangrado, úlcera y perforación digestiva, que puede aparecer sin aviso y es mayor en ancianos.",
+ "et": "Ketoprofeno: «keto» por el grupo cetona (benzoílo) de la molécula y «-profeno», sufijo de los derivados del ácido propiónico (como ibuprofeno o flurbiprofeno).",
  "co": {
   "q": [
    "M01AE03"

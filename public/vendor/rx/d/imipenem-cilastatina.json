@@ -31,20 +31,35 @@
  "mech": "Carbapenémico de espectro muy amplio (grampositivos, gramnegativos, anaerobios y Pseudomonas). La cilastatina inhibe la deshidropeptidasa renal y evita su degradación. Más convulsivante que el meropenem.",
  "ind": [
   {
-   "i": "Infecciones graves polimicrobianas y por gramnegativos resistentes",
-   "a": "500 mg IV cada 6 h o 1 g cada 8 h; máximo 4 g al día.",
-   "p": "60 a 100 mg/kg al día cada 6 h; máximo 4 g al día. No para meningitis."
+   "i": "Infecciones por bacterias sensibles: vías respiratorias bajas, urinarias complicadas y no complicadas, intraabdominales, ginecológicas, septicemia, huesos y articulaciones, piel y tejidos blandos, endocarditis por S. aureus",
+   "a": "Depuración ≥90 mL/min. La dosis se elige por la sensibilidad del germen, no por el sitio:\n- Germen sensible: 500 mg IV cada 6 h o 1.000 mg cada 8 h.\n- Sensibilidad intermedia: 1.000 mg cada 6 h.\nMáximo 4 g al día. Con depuración menor ver ajuste renal (tabla).",
+   "p": "Solo infecciones fuera del SNC; máximo 4 g al día.\n- ≥3 meses: 15 a 25 mg/kg cada 6 h.\n- 4 semanas a 3 meses (≥1.500 g): 25 mg/kg cada 6 h.\n- 1 a 4 semanas: 25 mg/kg cada 8 h.\n- <1 semana: 25 mg/kg cada 12 h.\nNo recomendado en infecciones del SNC (convulsiones) ni en <30 kg con función renal alterada.",
+   "k": {
+    "lo": 15,
+    "hi": 25,
+    "int": "cada 6 h (≥3 meses)",
+    "maxd": "1 g por dosis; 4 g al día"
+   },
+   "pr": "Infunde 500 mg en 20 a 30 min y 1.000 mg en 40 a 60 min; si aparecen náuseas, baja la velocidad. Nunca en bolo IV directo.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Meningitis",
+   "a": "No indicado (etiqueta): por el riesgo de convulsiones prefiere meropenem.",
+   "p": "No indicado en infecciones del SNC en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Con depuración 30 a 60 mL/min: 500 mg cada 8 h; 15 a 29: 500 mg cada 12 h; <15: solo con diálisis.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Compatible con cautela.",
-  "g": "Ajustar a la función renal."
+  "r": "Dosis según depuración (mL/min) y sensibilidad del germen:\nDepuración | Sensible (opción A) | Sensible (opción B) | Intermedio\n≥90 | 500 mg cada 6 h | 1 g cada 8 h | 1 g cada 6 h\n60 a 89 | 400 mg cada 6 h | 500 mg cada 6 h | 750 mg cada 8 h\n30 a 59 | 300 mg cada 6 h | 500 mg cada 8 h | 500 mg cada 6 h\n15 a 29 | 200 mg cada 6 h | 500 mg cada 12 h | 500 mg cada 12 h\n<15: no lo uses salvo que inicie hemodiálisis en 48 h.\nHemodiálisis: dosis del tramo 15 a 29, después de la sesión. Diálisis peritoneal: sin datos suficientes.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Datos limitados en humanos; úsalo si el beneficio lo justifica (etiqueta).",
+  "l": "Pasa a la leche en pequeña cantidad; precaución.",
+  "g": "Ajusta a la depuración; más riesgo de convulsiones si la función renal está reducida."
  },
  "ci": [
-  "Alergia a carbapenémicos o reacción grave a β-lactámicos"
+  "Hipersensibilidad a cualquier componente del producto",
+  "Precaución en alergia grave a otros β-lactámicos (posible reacción cruzada)"
  ],
  "fr": [
   "Náuseas",
@@ -53,34 +68,45 @@
   "Rash"
  ],
  "gr": [
-  "Convulsiones (más con dosis altas, insuficiencia renal o lesión del SNC)",
-  "Colitis por C. difficile",
-  "Anafilaxia"
+  "Convulsiones y otros efectos del SNC (más con dosis altas, insuficiencia renal, lesión cerebral o antecedente de convulsiones)",
+  "Anafilaxia y reacciones de hipersensibilidad graves",
+  "Colitis por Clostridioides difficile"
  ],
  "it": [
   [
-   "Ganciclovir",
-   "convulsiones"
+   "Ácido valproico o divalproato",
+   "Bajan mucho los niveles de valproato y vuelven las crisis; no se recomienda la combinación: usa otro antibiótico o cambia el anticonvulsivante"
   ],
   [
-   "Valproato",
-   "baja mucho sus niveles (evitar)"
+   "Ganciclovir",
+   "Convulsiones generalizadas; evita salvo que el beneficio lo justifique"
   ],
   [
    "Probenecid",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Sube los niveles y la vida media del imipenem; no se recomienda"
   ]
  ],
  "pres": [
   "Vial 500 mg/500 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de imipenem y cilastatina para inyección (DailyMed, revisada 3/2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6ab0ca9e-9a79-4cab-9f09-470eda06952e",
+   "b": "indicaciones, dosis por sensibilidad, tabla renal, hemodiálisis, dosis pediátricas y neonatales, preparación, estabilidad, contraindicaciones, advertencias, interacciones"
+  },
+  {
+   "t": "Etiqueta de imipenem y cilastatina para inyección (DailyMed, revisada 3/2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6ab0ca9e-9a79-4cab-9f09-470eda06952e",
+   "b": "indicaciones, dosis por sensibilidad, tabla renal, hemodiálisis, dosis pediátricas y neonatales, preparación, estabilidad, contraindicaciones, advertencias, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DH51"
@@ -89,5 +115,18 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Vial de 500 mg imipenem/500 mg cilastatina. Reconstituye con unos 10 mL de SSN 0,9 %, DAD 5 % o mezclas dextrosa salina; agita y pasa la suspensión a 100 mL de la misma solución; enjuaga el vial con otros 10 mL y agrégalos. Agita hasta que quede clara (incolora a amarilla). No mezcles con otros antibióticos en la misma bolsa (los aminoglucósidos se pueden dar por separado). Estable 4 h a temperatura ambiente o 24 h refrigerada; no congelar. En neonatos no uses diluyentes con alcohol bencílico.",
+ "pre": "Alto potencial convulsivo: ajusta siempre la dosis a la depuración y evítalo en meningitis o lesión del SNC. Nunca con valproato.",
+ "mon": [
+  "Creatinina y depuración para ajustar la dosis",
+  "Estado neurológico (mioclonías, convulsiones)",
+  "Diarrea (C. difficile)"
+ ],
+ "et": "«Imipenem» une imino (su grupo formimidoil) y penem (el núcleo del anillo); en «cilastatina» la terminación -statina (del griego statós, detenido) alude a que frena la dehidropeptidasa renal.",
+ "pe": [
+  "La cilastatina no es antibiótico: impide que la dehidropeptidasa renal destruya el imipenem y protege el túbulo.",
+  "Para meningitis o pacientes con riesgo de convulsiones usa meropenem.",
+  "No cubre SAMR, Enterococcus faecium, Stenotrophomonas ni gérmenes atípicos."
+ ]
 }

@@ -1,0 +1,158 @@
+{
+ "id": "azul-de-metileno",
+ "n": "Azul de metileno",
+ "g": [
+  "Azul de metileno",
+  "cloruro de metiltioninio",
+  "ProvayBlue",
+  "methylene blue"
+ ],
+ "atc": [
+  "V03AB17"
+ ],
+ "cl": "Colorante tiazínico; antídoto de la metahemoglobinemia",
+ "mc": "reductor_methb",
+ "us": [
+  "antidoto",
+  "choque"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "anest",
+  "cirugia",
+  "pediatria",
+  "neonato",
+  "onco",
+  "urologia",
+  "cxonc",
+  "cardio"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "serotoninergico",
+  "hemolisis",
+  "anafilaxia",
+  "extravasacion"
+ ],
+ "et": "Colorante sintetizado en 1876 por Heinrich Caro. «Metileno» alude a sus grupos metilo, y «metiltioninio» describe su núcleo de fenotiazina con azufre (thio-) y grupos metilo.",
+ "mech": "La NADPH metahemoglobina reductasa del eritrocito lo convierte en leucoazul de metileno, que reduce el hierro férrico de la metahemoglobina a hierro ferroso, y la hemoglobina vuelve a transportar oxígeno. Depende del NADPH que produce la vía de la G6PD: con déficit de G6PD no funciona y además causa hemólisis. Por otro lado inhibe la óxido nítrico sintasa y la guanilato ciclasa, y por eso se usa en la vasoplejía.",
+ "pk": {
+  "abs": "IV",
+  "vm": "≈24 h",
+  "met": "Conjugación por UGT (menor por CYP); metabolito azure B",
+  "el": "≈40 % sin cambios en orina (orina azul verdosa)"
+ },
+ "ind": [
+  {
+   "i": "Metahemoglobinemia adquirida (por nitritos, nitratos, anestésicos locales como benzocaína o prilocaína, dapsona, entre otros)",
+   "a": "1 mg/kg IV en 5 a 30 min. Si la metahemoglobina sigue >30 % o persisten los síntomas, repetir 1 mg/kg a la hora. Máximo 2 dosis: si no resuelve, busca otra opción.\nTFG 15 a 59 mL/min: una sola dosis de 1 mg/kg; si a la hora sigue >30 % o con síntomas, busca alternativas.",
+   "p": "Misma dosis (la etiqueta incluye pacientes pediátricos y adultos): 1 mg/kg IV, repetible una vez a la hora. La etiqueta no da una dosis neonatal distinta.",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "dosis única; repetir a la hora si MetHb >30 % o síntomas",
+    "maxd": "2 dosis"
+   },
+   "pr": "Confirma una vía venosa permeable; nunca SC. Puede diluirse en 50 mL de dextrosa 5 % (menos dolor local, útil en niños) y usarse de inmediato. No diluir en cloruro de sodio: el cloruro baja su solubilidad.",
+   "f": "Etiqueta FDA ProvayBlue (feb 2024)"
+  },
+  {
+   "i": "Choque vasopléjico refractario, sobre todo después de cirugía cardíaca, también séptico o anafiláctico (uso fuera de etiqueta, según StatPearls)",
+   "a": "2 mg/kg IV en bolo de 20 a 30 min; algunos protocolos agregan infusión continua. No es estándar como profilaxis.",
+   "p": "Sin dosis pediátrica en la fuente.",
+   "pr": "Después la pulsioximetría marca falsamente bajo: usa gases arteriales.",
+   "f": "StatPearls (ene 2026)"
+  },
+  {
+   "i": "Encefalopatía por ifosfamida (uso fuera de etiqueta, según StatPearls)",
+   "a": "50 mg IV cada 4 h hasta que ceden los síntomas, individualizado según respuesta.",
+   "p": "Sin dosis pediátrica en la fuente.",
+   "f": "StatPearls (ene 2026)"
+  },
+  {
+   "i": "Marcación quirúrgica: mapeo de ganglio centinela e identificación de paratiroides (uso fuera de etiqueta, según StatPearls)",
+   "a": "Ganglio centinela: 1 a 5 mL de solución al 1 % peritumoral, subareolar o pericervical.\nParatiroides: 0,4 mg/kg IV 1 h antes de la cirugía (en desuso; neurotoxicidad con dosis acumuladas >5 mg/kg).",
+   "p": "Sin dosis pediátrica en la fuente.",
+   "f": "StatPearls (ene 2026)"
+  }
+ ],
+ "prep": "Conservar a 20 a 25 °C, protegido de la luz; no refrigerar ni congelar. Descartar lo no usado.",
+ "aj": {
+  "r": "TFG 60 a 89: sin ajuste. TFG 15 a 59: una sola dosis de 1 mg/kg en metahemoglobinemia.",
+  "h": "Metabolismo hepático extenso: vigila más tiempo por toxicidad e interacciones.",
+  "e": "Solo si el beneficio justifica el riesgo. La instilación intraamniótica se asoció a daño fetal grave. Vigila al recién nacido de madre tratada a término (hiperbilirrubinemia, hemólisis, metahemoglobinemia).",
+  "l": "Suspender la lactancia durante el tratamiento y hasta 8 días después.",
+  "g": "Sin ajuste específico; revisa los fármacos serotoninérgicos."
+ },
+ "ci": [
+  "Hipersensibilidad grave al azul de metileno u otro colorante tiazínico",
+  "Déficit de G6PD (anemia hemolítica)"
+ ],
+ "fr": [
+  "Orina azul verdosa",
+  "Cefalea",
+  "Náuseas y diarrea",
+  "Hipopotasemia e hipomagnesemia",
+  "Dolor en el sitio de infusión"
+ ],
+ "gr": [
+  "Síndrome serotoninérgico grave o fatal con ISRS, IRSN, IMAO u opioides (advertencia en recuadro)",
+  "Anemia hemolítica, a veces tardía",
+  "Anafilaxia",
+  "Confusión, mareo y alteraciones visuales",
+  "Dosis únicas ≥3 mg/kg: hipotensión y peor oxigenación; ≥20 mg/kg: hemólisis grave y muerte"
+ ],
+ "it": [
+  [
+   "ISRS, IRSN, IMAO, opioides (fentanilo, tramadol, meperidina), dextrometorfano",
+   "Síndrome serotoninérgico: evitar; si es urgente, vigila y suspende los serotoninérgicos hasta 72 h después"
+  ],
+  [
+   "Pulsioxímetro y BIS",
+   "SpO2 falsamente baja y caída del BIS: usa gases arteriales y otro monitor de profundidad anestésica"
+  ],
+  [
+   "Tiras de orina",
+   "Interfiere con pruebas de indicador azul (leucocito esterasa)"
+  ]
+ ],
+ "mon": [
+  "Metahemoglobina por cooximetría (no por pulsioximetría)",
+  "Hemoglobina y signos de hemólisis en los días siguientes",
+  "Signos de síndrome serotoninérgico",
+  "Presión arterial"
+ ],
+ "pre": "Advertencia en recuadro: síndrome serotoninérgico con fármacos serotoninérgicos y opioides. Descarta déficit de G6PD cuando sea posible. La respuesta puede ser pobre o con rebote en la metahemoglobinemia por anilinas o dapsona.",
+ "pres": [
+  "Solución inyectable 5 mg/mL (0,5 %): ampollas de 10 mg/2 mL y 50 mg/10 mL",
+  "Solución al 1 % para marcación quirúrgica (según disponibilidad)"
+ ],
+ "com": [
+  "ProvayBlue"
+ ],
+ "pe": [
+  "La cianosis «color chocolate» con SpO2 cerca de 85 % que no mejora con oxígeno sugiere metahemoglobinemia (otras fuentes).",
+  "Después de darlo la SpO2 cae de forma falsa: no lo tomes como empeoramiento."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "ProvayBlue (methylene blue) injection, prescribing information (FDA, revisada feb 2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/204630Orig1s023correctedlbl.pdf",
+   "b": "indicación, dosis, ajuste renal y hepático, preparación, advertencia en recuadro, contraindicaciones, embarazo, lactancia, farmacocinética, mecanismo, presentación"
+  },
+  {
+   "t": "Methylene Blue (StatPearls, actualizada ene 2026)",
+   "u": "https://www.statpearls.com/point-of-care/88827",
+   "b": "usos fuera de etiqueta y sus dosis (vasoplejía, ifosfamida, ganglio centinela, paratiroides), mecanismo, toxicidad"
+  }
+ ],
+ "rev": "2026-12-30"
+}

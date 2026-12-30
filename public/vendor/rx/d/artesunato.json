@@ -20,52 +20,96 @@
   "medint"
  ],
  "via": [
-  "iv"
+  "iv",
+  "im",
+  "rectal"
  ],
  "al": [],
- "mech": "Derivado hidrosoluble de la artemisinina que genera radicales libres a partir del grupo hemo y mata rápido los parásitos. Tratamiento de elección de la malaria grave por P. falciparum.",
+ "mech": "Derivado hidrosoluble de la artemisinina. Las esterasas de la sangre lo convierten rápido en dihidroartemisinina (DHA), cuyo puente endoperóxido se activa con el hierro del hemo y genera radicales libres que matan a los parásitos sanguíneos, incluidas formas jóvenes (anillos). Por eso baja la parasitemia más rápido que la quinina y reduce la mortalidad en malaria grave. No actúa sobre hipnozoitos.",
  "ind": [
   {
-   "i": "Malaria grave",
-   "a": "2,4 mg/kg IV a las 0, 12 y 24 h y luego una vez al día hasta poder usar la vía oral; después completar con una combinación oral con artemisinina (por ejemplo, artemeter-lumefantrina).",
-   "p": "2,4 mg/kg a las 0, 12 y 24 h (en <20 kg, 3 mg/kg)."
+   "i": "Malaria grave (tratamiento inicial), en adultos, niños y embarazadas de cualquier trimestre",
+   "a": "2,4 mg/kg IV en bolo lento a las 0, 12 y 24 h y luego una vez al día hasta que tolere la vía oral (mínimo 24 h de tratamiento parenteral). Después completar 3 días de una combinación con artemisinina por vía oral (p. ej. artemeter-lumefantrina). Agregar primaquina en dosis única si es P. falciparum, o el esquema estándar si hay P. vivax.",
+   "p": "Guía colombiana (adaptación OMS 2022): menores de 20 kg, 3 mg/kg por dosis; 20 kg o más, 2,4 mg/kg por dosis, con el mismo horario.\nEtiqueta FDA: 2,4 mg/kg sin ajuste por edad ni peso; pocos datos en menores de 6 meses.",
+   "pr": "Reconstituir el vial de 110 mg con 11 mL del diluyente de fosfato de sodio 0,3 M incluido (10 mg/mL). Girar suave sin agitar hasta disolver (hasta 5 a 6 min). Inyectar IV en 1 a 2 min y usar en las 1,5 h siguientes. No dar en infusión continua. Las presentaciones de 60 mg (OMS) se reconstituyen con bicarbonato de sodio 5 % y se diluyen según el inserto del producto (sin verificar).",
+   "f": "Etiqueta FDA (2022); GPC malaria MinSalud Colombia 2022"
+  },
+  {
+   "i": "Tratamiento previo a la remisión cuando no se puede dar tratamiento parenteral completo",
+   "a": "Dosis única de artesunato IM antes de remitir (quinina IM si no hay artesunato).",
+   "p": "Menores de 6 años sin acceso IM: artesunato rectal 10 mg/kg en dosis única y remisión inmediata.",
+   "f": "GPC malaria MinSalud Colombia 2022"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
+  "r": "Sin ajuste (la mayoría de pacientes con malaria grave tiene algo de falla renal).",
   "h": "Sin ajuste.",
-  "e": "Se usa en malaria grave en cualquier trimestre.",
-  "l": "Compatible.",
+  "e": "No retrasar el tratamiento en embarazo: la malaria grave no tratada tiene más riesgo que el fármaco. En animales hubo toxicidad embriofetal de relevancia clínica incierta.",
+  "l": "La DHA pasa a la leche; valorar beneficio de la lactancia frente a la necesidad materna.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad grave al artesunato (anafilaxia)"
  ],
  "fr": [
   "Mareo",
-  "Náuseas",
-  "Rash"
+  "Náuseas y vómito",
+  "Rash",
+  "Elevación de transaminasas",
+  "Reticulocitopenia transitoria"
  ],
  "gr": [
   "Hemólisis tardía (anemia 1 a 4 semanas después)",
-  "Hipoglucemia"
+  "Anafilaxia",
+  "Hipoglucemia (propia de la malaria grave)"
  ],
  "it": [
   [
-   "Inhibidores de CYP2A6",
-   "pueden subir los niveles"
+   "Ninguna importante en la etiqueta",
+   "Completar siempre con un esquema oral completo"
   ]
  ],
  "pres": [
-  "Vial 60 mg"
+  "Vial 60 mg con ampolla de bicarbonato de sodio 5 % (precalificado OMS)",
+  "Vial 110 mg con diluyente de fosfato (FDA)",
+  "Supositorios rectales (preremisión)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Artesunate for Injection 110 mg (FDA, Amivas, 2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/213036Orig1s001lbl.pdf",
+   "b": "indicación, dosis y horario, reconstitución, pediatría, hemólisis tardía, contraindicaciones, farmacocinética, embarazo, lactancia"
+  },
+  {
+   "t": "Guía de práctica clínica: diagnóstico y tratamiento de la malaria, GPC 67-2022 (MinSalud Colombia, sep 2022)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/Guia-atencion-clinica-malaria.pdf",
+   "b": "dosis pediátrica por peso, tratamiento previo a remisión IM y rectal, continuación oral y primaquina"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "IV o IM; conversión rápida a DHA",
+  "vm": "DHA cerca de 1,3 h (mediana); unión a proteínas 93 %",
+  "met": "Esterasas plasmáticas a DHA, luego glucuronidación",
+  "el": "Rápida; sin ajuste renal ni hepático"
+ },
+ "pre": "Hemólisis tardía postartesunato: puede aparecer 7 días o más después de iniciar y requerir transfusión; vigilar hemoglobina por 4 semanas. Si aparece hipotensión, disnea, urticaria o rash generalizado, considerar suspender y cambiar de antimalárico.",
+ "mon": [
+  "Parasitemia cada 12 a 24 h",
+  "Hemoglobina, bilirrubina y LDH semanal por 4 semanas (hemólisis tardía)",
+  "Glucemia",
+  "Función renal"
+ ],
+ "pe": [
+  "Es el tratamiento de elección de la malaria grave en todos los grupos, incluido el primer trimestre del embarazo.",
+  "El cambio a vía oral no termina el tratamiento: siempre se completa una combinación oral de 3 días.",
+  "Pide hemograma de control a la semana y a las 4 semanas por la hemólisis tardía."
+ ],
  "co": {
   "q": [
    "P01BF03"

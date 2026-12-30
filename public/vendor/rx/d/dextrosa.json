@@ -29,56 +29,116 @@
  "al": [
   "hiponatremia"
  ],
- "mech": "Aporta glucosa (la dextrosa al 5 % aporta 50 g/L, unas 170 kcal/L). Al metabolizarse queda agua libre: la dextrosa al 5 % es una solución hipotónica que no sirve para reanimar el volumen intravascular.",
+ "mech": "La dextrosa es D-glucosa. Aporta energía (3,4 kcal/g en forma monohidratada) y corrige la hipoglucemia de inmediato. Al metabolizarse a CO2 y agua deja agua libre: la DAD 5 % (50 g/L, unas 170 kcal/L) es isoosmolar en la bolsa pero se comporta como hipotónica en el cuerpo, por eso no sirve para reanimar volumen y puede causar hiponatremia. La DAD 50 % es muy hipertónica (más de 900 mOsm/L, en realidad unos 2.500) y daña la vena.",
  "ind": [
   {
-   "i": "Hipoglucemia grave",
-   "a": "25 g de glucosa IV: 50 mL de dextrosa al 50 % (o 250 mL de dextrosa al 10 %) en bolo; repetir según la glucemia. Seguir con infusión de dextrosa al 10 %.",
-   "p": "Neonatos y niños: dextrosa al 10 %, 2 a 5 mL/kg IV (0,2 a 0,5 g/kg)."
+   "i": "Hipoglucemia por insulina (dextrosa al 50 %)",
+   "a": "Adultos y niños ≥12 años: 10 a 25 g IV (20 a 50 mL de DAD 50 %) en dosis única, lento; repite según la glucemia. Mide la glucemia antes si es posible, pero no retrases el tratamiento. Al suspender, sigue con DAD 5 % o 10 % para evitar hipoglucemia de rebote. Velocidad máxima sin causar hiperglucemia: 0,5 g/kg/h.",
+   "p": "2 a 11 años: la etiqueta de DAD 50 % no da dosis fija; usa vena central o una concentración menor. Menores de 2 años y neonatos: la DAD 50 % no está indicada. Reanimación pediátrica (Manual MSD, tabla de reanimación): 0,5 a 1 g/kg de dextrosa, como DAD 10 % (5 a 10 mL/kg) en lactantes y DAD 10 % o 25 % en niños; evita concentraciones altas en lactantes y niños pequeños. Solo con hipoglucemia documentada.",
+   "pr": "Solo IV, nunca SC ni IM. Adultos: vena central o periférica grande; vigila la extravasación. No la pases con sangre por el mismo equipo. Descarta el sobrante.",
+   "f": "Etiqueta FDA (DailyMed); pediatría: Manual MSD",
+   "k": {
+    "lo": 500,
+    "hi": 1000,
+    "int": "dosis única IV, repetir según glucemia",
+    "maxd": "25 g por dosis (dosis de adulto)"
+   }
   },
   {
-   "i": "Mantenimiento de líquidos y portador de fármacos",
-   "a": "Dextrosa al 5 % con electrolitos según el balance."
+   "i": "Líquidos de mantenimiento, aporte calórico y vehículo de fármacos (DAD 5 % y 10 %)",
+   "a": "Según balance hídrico y glucemia, con electrolitos añadidos (la DAD sola aporta agua libre). Velocidad máxima de glucosa sin hiperglucemia: 0,5 g/kg/h (etiqueta de DAD 50 %). En niños, la fórmula de Holliday-Segar con solución isotónica y dextrosa (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed) para la velocidad máxima; resto sin verificar"
+  },
+  {
+   "i": "Hiperpotasemia, junto con insulina regular (uso habitual, fuera de esta etiqueta)",
+   "a": "25 g de dextrosa (50 mL de DAD 50 %) con 10 U de insulina regular IV si la glucemia es <250 mg/dL (sin verificar).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
-  "r": "Cuidar la hiperglucemia y la sobrecarga.",
-  "h": "Cuidar el aporte de glucosa.",
-  "e": "Compatible.",
+  "r": "Cuida la sobrecarga de volumen y el potasio; la DAD contiene aluminio, que se acumula con uso prolongado en falla renal.",
+  "h": "Riesgo de hipoglucemia en falla hepática; ajusta según glucemia.",
+  "e": "Compatible; vigila la glucemia materna (la hiperglucemia materna causa hiperinsulinismo e hipoglucemia neonatal).",
   "l": "Compatible.",
-  "g": "Cuidar la hiperglucemia."
+  "g": "Más riesgo de hiponatremia y de sobrecarga."
  },
  "ci": [
-  "Hiperglucemia grave",
-  "Hiponatremia hipotónica con la dextrosa al 5 % sola",
-  "Hemorragia intracraneal o ACV isquémico agudo (evitar hiperglucemia)"
+  "Hemorragia intracraneal o intraespinal",
+  "Deshidratación grave",
+  "Abstinencia alcohólica en paciente con déficit de tiamina (riesgo de encefalopatía de Wernicke o miocardiopatía): da tiamina antes",
+  "Hipersensibilidad a la dextrosa (o al maíz)"
  ],
  "fr": [
   "Hiperglucemia",
-  "Flebitis (dextrosa al 50 %)"
+  "Flebitis",
+  "Alteraciones de electrolitos"
  ],
  "gr": [
-  "Hiponatremia por agua libre",
-  "Encefalopatía de Wernicke si hay déficit de tiamina (dar tiamina antes en desnutridos o alcohólicos)",
-  "Necrosis por extravasación de soluciones hipertónicas"
+  "Hiponatremia y encefalopatía hiponatrémica",
+  "Hiperglucemia y estado hiperosmolar",
+  "Encefalopatía de Wernicke si falta tiamina",
+  "Flebitis, trombosis y necrosis por extravasación",
+  "Hipopotasemia e hipofosfatemia (síndrome de realimentación)",
+  "Sobrecarga de volumen y edema pulmonar",
+  "Anafilaxia (rara)"
  ],
  "it": [
   [
-   "Insulina",
-   "ajustar"
+   "Insulina e hipoglucemiantes",
+   "Ajusta según glucemia"
+  ],
+  [
+   "Fármacos que causan hiponatremia (diuréticos, ISRS, IRSN, análogos de vasopresina, carbamazepina, oxcarbazepina, citotóxicos)",
+   "Evita la DAD como líquido libre o vigila el sodio de cerca"
+  ],
+  [
+   "Sangre",
+   "No la pases por el mismo equipo (hemólisis y aglutinación)"
   ]
  ],
  "pres": [
-  "Bolsa de dextrosa al 5 % y al 10 %",
-  "Ampolla o frasco de dextrosa al 50 % (50 mL)"
+  "Bolsa de DAD 5 % y DAD 10 % (500 y 1.000 mL)",
+  "Ampolla o frasco de DAD 50 % (25 g en 50 mL)",
+  "Jeringa precargada DAD 50 % de 50 mL (otros mercados)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de dextrosa al 50 % inyectable (DailyMed, Hospira, revisión 1/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ed365da-4e62-4329-c1b9-c197ab4fb6e1",
+   "b": "hipoglucemia por insulina, dosis en adultos y desde 2 años, velocidad máxima, acceso venoso, contraindicaciones, advertencias (hiperglucemia, hiponatremia, flebitis, aluminio), neonatos, interacciones, presentaciones"
+  },
+  {
+   "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
+   "b": "dosis de reanimación en adultos y niños (amiodarona, dextrosa, dopamina, noradrenalina, fenilefrina, bicarbonato y otros)"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del latín «dexter», derecha: la D-glucosa desvía la luz polarizada hacia la derecha (dextrorrotatoria).",
+ "pk": {
+  "abs": "IV inmediata",
+  "vm": "No aplica (sustrato metabólico)",
+  "met": "Glucólisis y oxidación a CO2 y agua; depósito como glucógeno",
+  "el": "Pulmonar (CO2) y renal (agua); glucosuria si se supera el umbral"
+ },
+ "pre": "Hipertónica (DAD 50 %): flebitis, trombosis y necrosis si se extravasa. Infusión rápida: hiperglucemia, estado hiperosmolar y diuresis osmótica. Suspensión brusca: hipoglucemia de rebote. Riesgo de hiponatremia (más en niños, ancianos, con diuréticos o SIADH): vigila el sodio. Contiene aluminio. En neonatos de muy bajo peso, la infusión rápida eleva la osmolaridad y puede causar hemorragia intracerebral.",
+ "mon": [
+  "Glucemia capilar (a los 15 min tras un bolo y luego cada hora mientras haya riesgo)",
+  "Sodio, potasio y fósforo",
+  "Balance hídrico",
+  "Sitio de punción (flebitis, extravasación)"
+ ],
+ "ant": "No aplica.",
+ "pe": [
+  "Para hacer DAD 10 % rápido: 1 parte de DAD 50 % más 4 partes de agua estéril o SSN.",
+  "La DAD 5 % no es un líquido de reanimación: 2 de cada 3 litros terminan dentro de las células.",
+  "En el alcohólico o desnutrido, tiamina antes o junto con la dextrosa."
+ ],
  "co": {
   "q": [
    "B05BA03"

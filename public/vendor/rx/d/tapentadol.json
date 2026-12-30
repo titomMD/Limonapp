@@ -1,0 +1,158 @@
+{
+ "id": "tapentadol",
+ "n": "Tapentadol",
+ "g": [
+  "Tapentadol",
+  "Nucynta",
+  "Palexia",
+  "Tapentadol retard"
+ ],
+ "atc": [
+  "N02AX06"
+ ],
+ "cl": "Analgésico de acción central: agonista opioide μ e inhibidor de la recaptación de noradrenalina",
+ "mc": "opioide_mu",
+ "us": [
+  "dolor",
+  "neuropatico"
+ ],
+ "es": [
+  "cirugia",
+  "ortopedia",
+  "medint",
+  "onco",
+  "neuro",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "depresor_snc",
+  "serotoninergico",
+  "convulsiones",
+  "ajuste_renal"
+ ],
+ "et": "El nombre es una creación comercial; comparte con el tramadol la idea de un analgésico de doble mecanismo, pero el tapentadol no es un profármaco ni depende del CYP2D6.",
+ "mech": "Tiene dos acciones en una molécula: agonista del receptor opioide μ (con menos afinidad que la morfina) e inhibidor de la recaptación de noradrenalina en la médula, que refuerza la vía inhibitoria descendente del dolor. Esa segunda acción lo hace útil en dolor neuropático. A diferencia del tramadol, el efecto lo da la molécula original (no necesita activarse por CYP2D6) y su efecto serotoninérgico es menor, aunque el riesgo de síndrome serotoninérgico existe.",
+ "pk": {
+  "abs": "Oral, biodisponibilidad ≈32 % por primer paso; pico en ≈1,25 h (liberación inmediata)",
+  "vm": "≈4 h",
+  "met": "Hepático, sobre todo glucuronidación (≈97 %); vías menores CYP2C9, CYP2C19 y CYP2D6 sin metabolitos activos relevantes",
+  "el": "Renal ≈99 %, como conjugados"
+ },
+ "ind": [
+  {
+   "i": "Dolor agudo lo bastante intenso como para necesitar un opioide cuando las alternativas son inadecuadas (liberación inmediata, tabletas o solución oral)",
+   "a": "50 a 100 mg VO cada 4 a 6 h según necesidad, a la menor dosis eficaz. El primer día puede darse una segunda dosis 1 h después de la primera si el alivio es insuficiente. Máximo 700 mg el primer día y 600 mg al día los días siguientes.\nHepatopatía moderada (Child-Pugh 7 a 9): 50 mg no más de cada 8 h (máximo 3 dosis en 24 h). Hepatopatía grave o depuración <30 mL/min: no recomendado.",
+   "p": "Solución oral aprobada desde los 6 años y al menos 16 kg (etiqueta FDA):\n- 16 a <40 kg: 1,25 mg/kg cada 4 h según necesidad (dosis única máxima 1,25 mg/kg).\n- ≥40 kg: empieza con 50 mg cada 4 h y titula hasta 1,25 mg/kg (máximo 100 mg por dosis).\n- Máximo 7,5 mg/kg/día y no más de 600 mg al día; no más de 3 días.\n- No recomendado en niños con falla hepática o renal. En menores de 6 años o de 16 kg no mostró beneficio frente a placebo.",
+   "k": {
+    "lo": 1.25,
+    "hi": 1.25,
+    "int": "cada 4 h según necesidad",
+    "maxd": "100 mg por dosis; 7,5 mg/kg/día y 600 mg al día; máximo 3 días"
+   },
+   "pr": "La solución oral es de 20 mg/mL: mide siempre en mL con jeringa dosificadora (50 mg = 2,5 mL; 100 mg = 5 mL). Puede tomarse con o sin alimentos.",
+   "f": "Etiqueta FDA (Nucynta solución oral)"
+  },
+  {
+   "i": "Dolor crónico intenso que requiere opioide diario y continuo, y dolor neuropático por neuropatía diabética periférica en adultos (liberación prolongada)",
+   "a": "Sin opioide previo: 50 mg VO cada 12 h. Titula con aumentos de 50 mg cada 12 h no más de cada 3 días. Máximo 500 mg al día. Desde tapentadol de liberación inmediata: la misma dosis diaria total repartida en 2 tomas (por ejemplo, 50 mg cada 6 h = 100 mg ER cada 12 h).\nHepatopatía moderada: 50 mg no más de cada 24 h, máximo 100 mg al día. Hepatopatía grave o depuración <30 mL/min: no recomendado. No es para uso a necesidad.",
+   "p": "No aprobado en menores de 18 años (liberación prolongada).",
+   "pr": "Trágala entera; no la partas, mastiques ni tritures (libera la dosis de golpe).",
+   "f": "Etiqueta FDA (Nucynta ER)"
+  }
+ ],
+ "aj": {
+  "r": "Depuración 30 a 90 mL/min: sin ajuste. <30 mL/min: no recomendado.",
+  "h": "Child-Pugh 5 a 6: sin ajuste. Child-Pugh 7 a 9: liberación inmediata 50 mg cada 8 h como máximo (3 dosis al día); liberación prolongada 50 mg cada 24 h, máximo 100 mg al día. Child-Pugh 10 a 15: no recomendado.",
+  "e": "El uso prolongado causa síndrome de abstinencia neonatal; no se recomienda en el trabajo de parto.",
+  "l": "Puede pasar a la leche; vigila sedación y depresión respiratoria en el lactante.",
+  "g": "Empieza en el extremo bajo del rango y titula lento; el estreñimiento es más frecuente (12 % frente a 7 %)."
+ },
+ "ci": [
+  "Depresión respiratoria significativa",
+  "Asma bronquial aguda o grave sin monitoreo o sin equipo de reanimación",
+  "Obstrucción gastrointestinal conocida o sospechada, incluido íleo paralítico",
+  "Hipersensibilidad al tapentadol o a sus componentes",
+  "Uso de IMAO actual o en los últimos 14 días"
+ ],
+ "fr": [
+  "Náuseas y vómito",
+  "Mareo y somnolencia",
+  "Estreñimiento",
+  "Cefalea",
+  "Prurito",
+  "Boca seca"
+ ],
+ "gr": [
+  "Depresión respiratoria potencialmente mortal",
+  "Síndrome serotoninérgico",
+  "Convulsiones (baja el umbral)",
+  "Sedación profunda y muerte con benzodiacepinas",
+  "Adicción, abuso y uso indebido",
+  "Errores de dosificación con la solución oral (mg frente a mL)",
+  "Síndrome de abstinencia neonatal"
+ ],
+ "it": [
+  [
+   "IMAO",
+   "Contraindicado (o en los 14 días siguientes): síndrome serotoninérgico o toxicidad opioide"
+  ],
+  [
+   "ISRS, IRSN, tricíclicos, triptanes, tramadol",
+   "Síndrome serotoninérgico; suspende si se sospecha"
+  ],
+  [
+   "Benzodiacepinas, alcohol y otros depresores",
+   "Sedación profunda, depresión respiratoria y muerte"
+  ],
+  [
+   "Agonistas mixtos o parciales (buprenorfina, butorfanol, pentazocina)",
+   "Evita: menos analgesia o abstinencia"
+  ],
+  [
+   "Relajantes musculares",
+   "Más depresión respiratoria"
+  ]
+ ],
+ "mon": [
+  "Sedación y frecuencia respiratoria al iniciar y al subir la dosis",
+  "Signos de síndrome serotoninérgico si toma antidepresivos",
+  "Tránsito intestinal"
+ ],
+ "ant": "Naloxona IV titulada (dosis en la ficha de naloxona) revierte el componente opioide.",
+ "pre": "Advertencia en recuadro: errores de medicación con la solución oral (confusión entre mg y mL), adicción y abuso, depresión respiratoria, ingestión accidental en niños, riesgo con benzodiacepinas y abstinencia neonatal. No lo combines con IMAO. En Colombia disponible como Palexia (tabletas de liberación prolongada; no verificado en INVIMA).",
+ "pres": [
+  "Tabletas de liberación inmediata 50, 75 y 100 mg (no verificado en esta revisión)",
+  "Solución oral 20 mg/mL (etiqueta FDA)",
+  "Tabletas de liberación prolongada 50, 100, 150, 200 y 250 mg"
+ ],
+ "com": [
+  "Nucynta",
+  "Palexia"
+ ],
+ "pe": [
+  "A diferencia del tramadol, no depende del CYP2D6: el efecto es más predecible.",
+  "El componente noradrenérgico explica su utilidad en dolor neuropático diabético.",
+  "Máximo 500 mg al día en liberación prolongada y 600 mg al día (700 el primer día) en liberación inmediata."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Nucynta solución oral (tapentadol) (FDA, revisión 7/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/203794Orig1s010lbl.pdf",
+   "b": "indicación en adultos y niños desde 6 años, dosis de adulto y pediátrica, ajuste hepático y renal, contraindicaciones, advertencia en recuadro, mecanismo, farmacocinética, interacciones"
+  },
+  {
+   "t": "Etiqueta de Nucynta ER (tapentadol de liberación prolongada) (FDA, revisión 10/2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/200533s020lbl.pdf",
+   "b": "indicación en dolor crónico y neuropatía diabética, dosis inicial, titulación, máximo 500 mg al día, conversión, ajuste hepático y renal, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30"
+}

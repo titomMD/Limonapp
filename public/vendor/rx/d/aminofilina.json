@@ -3,8 +3,8 @@
  "n": "Aminofilina",
  "g": [
   "Aminofilina",
-  "Theophylline",
-  "Teofilina"
+  "Aminophylline",
+  "Teofilina etilendiamina"
  ],
  "atc": [
   "R03DA05"
@@ -18,7 +18,7 @@
   "neumo",
   "uci",
   "medint",
-  "medint"
+  "pediatria"
  ],
  "via": [
   "iv",
@@ -30,25 +30,31 @@
   "cyp",
   "alto_riesgo"
  ],
- "mech": "Sal de teofilina: inhibe la fosfodiesterasa, antagoniza la adenosina y relaja el músculo liso bronquial. Margen terapéutico estrecho (10 a 20 mcg/mL de teofilina) y muchas interacciones; hoy se usa poco en asma grave refractaria.",
+ "mech": "Sal de teofilina con etilendiamina (25 mg de aminofilina equivalen a 19,7 mg de teofilina, factor 0,8). La teofilina relaja el músculo liso bronquial y de los vasos pulmonares, en parte por inhibir fosfodiesterasas (sube el AMP cíclico) y por bloquear receptores de adenosina; también estimula el centro respiratorio y la contractilidad diafragmática. Su margen terapéutico es estrecho (la broncodilatación ocurre con 5 a 20 mcg/mL y los efectos adversos aumentan sobre 20 mcg/mL) y su depuración varía mucho entre personas, por eso se dosifica con niveles séricos.",
  "ind": [
   {
-   "i": "Broncoespasmo grave refractario",
-   "a": "Carga (si no tomaba teofilina): 5 a 6 mg/kg IV en 30 min; infusión de 0,5 a 0,7 mg/kg/h (menos en ancianos, cardiópatas o hepatópatas). Medir niveles.",
-   "p": "Carga 5 a 6 mg/kg; infusión 0,8 a 1 mg/kg/h según la edad."
+   "i": "Exacerbación aguda de asma u obstrucción reversible en otras enfermedades pulmonares crónicas (enfisema, bronquitis crónica), como adyuvante de los beta-2 inhalados y los corticoides sistémicos",
+   "a": "Carga (si no recibió teofilina en las 24 h previas): 5,7 mg/kg de aminofilina (4,6 mg/kg de teofilina) IV en 30 min, por peso ideal; produce un nivel cercano a 10 mcg/mL (6 a 16). Mide el nivel 30 min después de la carga: si es <10 mcg/mL, se puede dar otra carga; si es >20 mcg/mL, retrasa la infusión. Si ya recibía teofilina, mide el nivel antes y da carga solo si es <10 mcg/mL.\nTasa inicial tras la carga (mg/kg/h de teofilina; entre paréntesis, aminofilina):\nPoblación | Tasa | Máximo\nNiños de 1 a 9 años | 0,8 (1) | Según niveles\nNiños de 9 a 12 años | 0,7 (0,9) | Según niveles\nAdolescentes de 12 a 16 años fumadores | 0,7 (0,9) | Según niveles\nAdolescentes de 12 a 16 años no fumadores | 0,5 (0,6) | 900 mg/día de teofilina\nAdultos sanos no fumadores de 16 a 60 años | 0,4 (0,5) | 900 mg/día de teofilina\nMayores de 60 años | 0,3 (0,4) | 400 mg/día de teofilina\nDescompensación cardíaca, cor pulmonale, disfunción hepática, sepsis con falla multiorgánica o choque | 0,2 (0,25) | 400 mg/día de teofilina\nMide un segundo nivel a una vida media de iniciar (≈8 h en adultos no fumadores) y luego cada 24 h. No subas la dosis por síntomas agudos salvo que el nivel estable sea <10 mcg/mL, y no más de 25 % cada vez.",
+   "p": "Misma carga (5,7 mg/kg de aminofilina IV en 30 min). Infusión de teofilina: lactantes de 6 a 52 semanas, (0,008 x edad en semanas) + 0,21 mg/kg/h; 1 a 9 años, 0,8 mg/kg/h (1 mg/kg/h de aminofilina); 9 a 12 años, 0,7 mg/kg/h. Neonatos: 1 mg/kg de teofilina cada 12 h hasta los 24 días de vida y 1,5 mg/kg cada 12 h después (para un nivel de 7,5 mcg/mL en apnea neonatal). Segundo nivel a las ≈4 h en niños de 1 a 9 años.",
+   "pr": "Viene a 25 mg/mL. No la mezcles en jeringa con otros fármacos: agrégala sola a la solución IV. Si va por piggyback, cierra la línea principal mientras pasa. Es alcalina: no la mezcles con fármacos lábiles al álcali (adrenalina, noradrenalina, isoproterenol, penicilina G potásica). No uses la solución si tiene cristales o no es transparente. Protege de la luz. La etiqueta no especifica el diluyente.",
+   "f": "Etiqueta FDA (Hospira y American Regent)"
+  },
+  {
+   "i": "Ajuste por nivel sérico pico de teofilina (todas las indicaciones)",
+   "a": "Nivel (mcg/mL) | Qué hacer\n<9,9 | Si no hay control y la tolera, sube la infusión ≈25 %\n10 a 14,9 | Si hay control, mantén y repite el nivel cada 24 h; si no, considera otro fármaco\n15 a 19,9 | Considera bajar 10 % para más margen\n20 a 24,9 | Baja la infusión 25 % aunque no haya efectos adversos\n25 a 30 | Suspende 12 h (niños) o 24 h (adultos) y reinicia al menos 25 % más baja\n>30 | Suspende y trata la sobredosis; si se reinicia, al menos 50 % más baja\nSi hay náuseas, vómito persistente u otros signos de toxicidad, suspende y mide el nivel de inmediato.",
+   "p": "Igual (en 25 a 30 mcg/mL se suspende 12 h).",
+   "f": "Etiqueta FDA (Hospira)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste habitual.",
-  "h": "Reducir la dosis.",
-  "e": "Se usa con niveles.",
-  "l": "Compatible; vigilar irritabilidad del lactante.",
-  "g": "Reducir la dosis."
+  "r": "Sin ajuste en adultos. En lactantes menores de 3 meses la función renal reducida baja la depuración: reduce la tasa y vigila niveles (etiqueta).",
+  "h": "Cirrosis, hepatitis aguda o colestasis alargan la vida media (14 a 32 h): usa 0,2 mg/kg/h de teofilina (0,25 de aminofilina), máximo 400 mg/día, y guíate por niveles (etiqueta).",
+  "e": "Categoría C; no teratógena en ratones ni ratas. En el tercer trimestre la vida media sube a ≈13 h: vigila niveles (etiqueta).",
+  "l": "Pasa a la leche en concentraciones parecidas a las séricas maternas; es poco probable un efecto serio salvo que la madre tenga niveles tóxicos. Vigila irritabilidad en el lactante (etiqueta).",
+  "g": "Mayores de 60 años: depuración menor; inicia con 0,3 mg/kg/h de teofilina (0,4 de aminofilina), máximo 400 mg/día; no pases de 17 mg/h de teofilina (21 mg/h de aminofilina) salvo síntomas con nivel <10 mcg/mL (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad a xantinas",
-  "Arritmias no controladas",
-  "Convulsiones no controladas"
+  "Hipersensibilidad a la teofilina o a otros componentes, incluida la etilendiamina"
  ],
  "fr": [
   "Náuseas",
@@ -58,31 +64,91 @@
   "Cefalea"
  ],
  "gr": [
-  "Arritmias y convulsiones con niveles altos",
-  "Hipopotasemia",
-  "Taquicardia supraventricular"
+  "Toxicidad grave y potencialmente mortal si no se reduce la tasa en quien tiene depuración baja",
+  "Convulsiones (pueden ser la primera señal de toxicidad, sin náuseas previas)",
+  "Arritmias: taquicardia sinusal, taquicardia supraventricular, arritmias ventriculares",
+  "Vómito persistente",
+  "Hipopotasemia, hiperglucemia y acidosis metabólica en sobredosis"
  ],
  "it": [
   [
-   "Ciprofloxacino, eritromicina, cimetidina y fluvoxamina",
-   "suben los niveles"
+   "Ciprofloxacino (+40 %), eritromicina (+35 %), claritromicina (+25 %), enoxacino (+300 %)",
+   "Suben la teofilina: baja la dosis y mide niveles"
   ],
   [
-   "Tabaquismo, fenitoína y rifampicina",
-   "bajan los niveles"
+   "Cimetidina (+70 %), propranolol (+100 %), ticlopidina, disulfiram, alopurinol en dosis altas, verapamilo, anticonceptivos con estrógenos, pentoxifilina",
+   "Suben la teofilina"
+  ],
+  [
+   "Rifampicina, fenitoína, carbamazepina y fenobarbital",
+   "Bajan la teofilina (20 a 40 %); la teofilina también baja la fenitoína"
+  ],
+  [
+   "Tabaco o marihuana (y dejar de fumar)",
+   "Fumar acelera la depuración; al dejar de fumar sube el nivel: reduce la dosis"
+  ],
+  [
+   "Litio",
+   "Se necesita ≈60 % más de litio"
+  ],
+  [
+   "Benzodiacepinas (diazepam, midazolam, lorazepam)",
+   "La teofilina reduce su efecto sedante"
+  ],
+  [
+   "Halotano y ketamina",
+   "Arritmias (halotano) y convulsiones (ketamina)"
+  ],
+  [
+   "Pancuronio",
+   "Puede necesitarse más relajante"
   ]
  ],
  "pres": [
-  "Ampolla 250 mg/10 mL (aminofilina)",
-  "Tabletas de teofilina"
+  "Ampolla 250 mg/10 mL (25 mg/mL de aminofilina, equivalente a 19,7 mg/mL de teofilina)",
+  "Tabletas de teofilina de liberación prolongada"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de aminofilina inyectable USP 25 mg/mL (Hospira, Pfizer Labeling, revisada 12/2017)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4640",
+   "b": "dosis de carga, tasas de infusión por edad y condición, máximos diarios, ajuste por niveles séricos, compatibilidad, presentación"
+  },
+  {
+   "t": "Etiqueta de aminofilina inyectable (DailyMed, American Regent, 19/12/2017)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=754e8580-c710-4a60-8c4e-184be3cf1f41",
+   "b": "indicación, niveles terapéuticos, factores que bajan la depuración, interacciones (tabla II), embarazo, lactancia, vidas medias por población"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Aminofilina: «amino-» por la etilendiamina (una diamina) que acompaña a la teofilina para hacerla soluble, y «-filina» de teofilina, del griego «theos» (dios) y «phyllon» (hoja): la «hoja divina» del té, de donde se aisló.",
+ "pk": {
+  "abs": "IV (dosis completa)",
+  "vm": "Teofilina: 8,7 h en adultos asmáticos no fumadores; 3,4 h en niños de 1 a 4 años; 9,8 h en mayores de 60; 19 a 32 h en cirrosis, colestasis, edema pulmonar o sepsis; 20 a 30 h en prematuros (etiqueta)",
+  "met": "Hepático, sobre todo por CYP1A2 (otras fuentes)",
+  "el": "Renal como metabolitos (otras fuentes)"
+ },
+ "mon": [
+  "Nivel sérico de teofilina: 30 min tras la carga, a una vida media de iniciar y cada 24 h (meta 10 a 15 mcg/mL)",
+  "Frecuencia cardíaca y ritmo (monitor)",
+  "Náuseas, vómito, temblor, agitación",
+  "Potasio y glucosa",
+  "Interacciones nuevas o cambios en el tabaquismo"
+ ],
+ "pre": "Úsala con extrema precaución en úlcera péptica activa, epilepsia y arritmias (salvo bradiarritmias). Baja la tasa en neonatos, menores de 1 año, mayores de 60, edema pulmonar, falla cardíaca, cor pulmonale, fiebre de 39 °C o más por 24 h, hipotiroidismo, hepatopatía, sepsis, choque y al dejar de fumar. Hoy es de tercera línea en asma grave.",
+ "com": [
+  "Aminofilina genérica"
+ ],
+ "pe": [
+  "Calcula siempre en teofilina: aminofilina x 0,8 = teofilina.",
+  "Las convulsiones pueden aparecer sin náuseas previas: la toxicidad no siempre avisa.",
+  "Pregunta por ciprofloxacino, claritromicina y tabaco antes de dosificar."
+ ],
  "co": {
   "q": [
    "R03DA05"

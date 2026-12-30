@@ -43,33 +43,39 @@
   {
    "i": "Estatus epiléptico y crisis recurrentes graves",
    "a": "5 a 10 mg (preferible IV lento), repetible cada 10 a 15 min hasta un máximo de 30 mg. Si hace falta, puede repetirse el tratamiento a las 2 a 4 h, teniendo en cuenta los metabolitos activos. IM solo si no hay vía IV. Precaución extrema en enfermedad pulmonar crónica o inestabilidad cardiovascular. AES 2016 (nivel A): 0,15 a 0,2 mg/kg IV, máximo 10 mg por dosis, repetible una vez; es una de las tres primeras opciones (con lorazepam IV y midazolam IM), a los 5 minutos de crisis.",
-   "p": "De 3 meses a 17 años: 0,2 mg/kg (máximo 8 mg) IV lento en 1 min; si hace falta, a los 5 min una segunda dosis de 0,1 mg/kg (máximo 4 mg). Por vía rectal 0,5 mg/kg (otras fuentes). AES 2016 (nivel A): 0,15 a 0,2 mg/kg IV, máximo 10 mg, repetible una vez. Por vía rectal, 0,2 a 0,5 mg/kg, máximo 20 mg, en dosis única (nivel B) si no hay vía IV.",
+   "p": "De 3 meses a 17 años: 0,2 mg/kg (máximo 8 mg) IV lento en 1 min; si hace falta, a los 5 min una segunda dosis de 0,1 mg/kg (máximo 4 mg). AES 2016 (nivel A): 0,15 a 0,2 mg/kg IV, máximo 10 mg, repetible una vez. Por vía rectal, 0,2 a 0,5 mg/kg, máximo 20 mg, en dosis única (nivel B) si no hay vía IV.",
    "k": {
     "lo": 0.2,
     "hi": 0.2,
     "int": "IV lento en 1 min; segunda dosis a los 5 min de 0,1 mg/kg",
     "maxd": "8 mg la primera dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed) y AES 2016",
+   "pr": "IV directo lento, al menos 1 min por cada 5 mg en adultos y en 1 min en el estatus pediátrico, en vena grande. No diluir ni mezclar con otras soluciones (precipita)."
   },
   {
    "i": "Ansiedad",
    "a": "Moderada: 2 a 5 mg IM o IV, repetible en 3 a 4 h. Grave: 5 a 10 mg IM o IV, repetible en 3 a 4 h.",
-   "p": "Ver rango pediátrico en la etiqueta: la seguridad parenteral no está establecida en neonatos (≤30 días)."
+   "p": "Ver rango pediátrico en la etiqueta: la seguridad parenteral no está establecida en neonatos (≤30 días).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Abstinencia alcohólica aguda (agitación, temblor, delirium tremens inminente, alucinosis)",
    "a": "10 mg IM o IV al inicio; luego 5 a 10 mg a las 3 a 4 h si hace falta.",
-   "p": "—"
+   "p": "La etiqueta no da dosis pediátrica para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Espasmo muscular (patología local, parálisis cerebral, atetosis, síndrome de la persona rígida, tétanos)",
    "a": "5 a 10 mg IM o IV al inicio; luego 5 a 10 mg a las 3 a 4 h si hace falta. En tétanos pueden hacer falta dosis mayores.",
-   "p": "Tétanos en lactantes mayores de 30 días: 1 a 2 mg IM o IV lento, repetido cada 3 a 4 h. Niños de 5 años o más: 5 a 10 mg cada 3 a 4 h."
+   "p": "Tétanos en lactantes mayores de 30 días: 1 a 2 mg IM o IV lento, repetido cada 3 a 4 h. Niños de 5 años o más: 5 a 10 mg cada 3 a 4 h.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Procedimientos endoscópicos, premedicación y cardioversión",
    "a": "Endoscopia: titula IV hasta el efecto (arrastre del habla); en general 10 mg o menos, hasta 20 mg si no se usa narcótico; si no hay vía IV, 5 a 10 mg IM unos 30 min antes. Reduce el narcótico al menos un tercio. Premedicación quirúrgica: 10 mg IM. Cardioversión: 5 a 15 mg IV, 5 a 10 min antes.",
-   "p": "—"
+   "p": "La etiqueta no da dosis pediátrica para estos procedimientos.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
@@ -155,7 +161,7 @@
    "b": "diazepam IV 0,15 a 0,2 mg/kg (máx. 10 mg) y rectal 0,2 a 0,5 mg/kg (máx. 20 mg)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N05BA01"

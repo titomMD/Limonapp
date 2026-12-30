@@ -1,0 +1,101 @@
+{
+ "id": "insulina-degludec",
+ "n": "Insulina degludec",
+ "g": ["Insulina degludec", "Degludec", "Tresiba", "Tresiba FlexTouch", "Ryzodeg (con aspart)", "Xultophy (con liraglutida)"],
+ "atc": ["A10AE06"],
+ "cl": "Insulina basal, análogo de acción ultraprolongada",
+ "mc": "insulina",
+ "us": ["dm"],
+ "es": ["endo", "medint", "pediatria", "famil", "geria"],
+ "via": ["sc"],
+ "al": ["hipoglucemia", "alto_riesgo"],
+ "et": "Nombre de la OMS (DCI): «de-» por la treonina B30 que se quita y «-glu-dec» por el ácido hexadecanodioico (un diácido de 16 carbonos) unido por un espaciador de ácido glutámico a la lisina B29.",
+ "mech": "Análogo de insulina humana sin la treonina B30 y con un diácido graso unido a la lisina B29. En el tejido subcutáneo forma multihexámeros solubles que se van deshaciendo lentamente, y en sangre se une a la albúmina. El resultado es una liberación muy lenta y estable, con semivida de unas 25 h y efecto de más de 42 h. Activa el receptor de insulina como cualquier insulina.",
+ "pk": {
+  "abs": "Subcutánea; liberación lenta desde multihexámeros; estado estable en 3 a 4 días",
+  "vm": "Unas 25 h, independiente de la dosis; efecto de al menos 42 h",
+  "met": "Degradación como la insulina humana; más de 99 % unida a albúmina",
+  "el": "Degradación tisular y renal de la insulina"
+ },
+ "ind": [
+  {
+   "i": "Diabetes mellitus tipo 1 (insulina basal con insulina prandial)",
+   "a": "Sin insulina previa: un tercio a la mitad de la dosis total diaria (que suele ser 0,2 a 0,4 U/kg/día); el resto como insulina de acción corta con las comidas. Una vez al día a cualquier hora en adultos. Subir la dosis cada 3 a 4 días según glucemias.",
+   "p": "Desde 1 año (etiqueta). Una vez al día, siempre a la misma hora. Igual que en adultos, un tercio a la mitad de la dosis total como basal; dosis individual.",
+   "pr": "Subcutánea en muslo, brazo o abdomen, rotando el sitio. No IV, no en bomba, no mezclar ni diluir. Nunca pasar la dosis de la pluma a una jeringa.",
+   "f": "Etiqueta FDA de Tresiba (DailyMed, rev. 5/2024)"
+  },
+  {
+   "i": "Diabetes mellitus tipo 2",
+   "a": "Sin insulina previa: 10 U una vez al día. Subir cada 3 a 4 días según la glucemia en ayunas.",
+   "p": "Desde 1 año (etiqueta); dosis individual.",
+   "f": "Etiqueta FDA de Tresiba (DailyMed, rev. 5/2024)"
+  },
+  {
+   "i": "Cambio desde otra insulina basal (glargina, detemir o NPH)",
+   "a": "Adultos: la misma dosis total diaria en unidades que la insulina basal o intermedia previa.",
+   "p": "Desde 1 año: 80 % de la dosis total diaria de la insulina basal o intermedia previa, para bajar el riesgo de hipoglucemia.",
+   "f": "Etiqueta FDA de Tresiba (DailyMed, rev. 5/2024)"
+  },
+  {
+   "i": "Dosis olvidada",
+   "a": "Adultos: aplicarla apenas se note, durante las horas de vigilia, dejando al menos 8 h entre una dosis y la siguiente.",
+   "p": "En niños no aplicar por cuenta propia: consultar al médico y medir la glucemia más seguido.",
+   "f": "Etiqueta FDA de Tresiba (DailyMed, rev. 5/2024)"
+  }
+ ],
+ "aj": {
+  "r": "Sin diferencias farmacocinéticas importantes, ni siquiera en enfermedad renal terminal. Medir glucemia más seguido y ajustar de forma individual.",
+  "h": "Sin cambios farmacocinéticos en falla hepática leve, moderada o grave. Vigilar glucemia y ajustar.",
+  "e": "Un ensayo en embarazadas con diabetes tipo 1 no mostró riesgo materno ni fetal claro. Los hallazgos en animales se atribuyeron a hipoglucemia materna.",
+  "l": "No hay datos de su paso a la leche humana. Por ser insulina se considera compatible; vigilar glucemia materna.",
+  "g": "Metas menos estrictas y dosis conservadoras; menos hipoglucemia nocturna que con glargina U-100 en estudios."
+ },
+ "ci": [
+  "Durante una hipoglucemia",
+  "Hipersensibilidad a la insulina degludec o a sus excipientes"
+ ],
+ "fr": [
+  "Hipoglucemia",
+  "Nasofaringitis e infección respiratoria alta",
+  "Cefalea",
+  "Reacción en el sitio de inyección y lipodistrofia",
+  "Aumento de peso, edema periférico"
+ ],
+ "gr": [
+  "Hipoglucemia grave o que pone en riesgo la vida",
+  "Hipopotasemia",
+  "Anafilaxia",
+  "Retención de líquidos e insuficiencia cardíaca con tiazolidinedionas",
+  "Errores de dosis al confundir U-100 y U-200 o al pasar la dosis a jeringa"
+ ],
+ "it": [
+  ["Pioglitazona", "Retención de líquidos e insuficiencia cardíaca; vigilar"],
+  ["Sulfonilureas, otros antidiabéticos, IECA, salicilatos", "Más hipoglucemia; bajar la insulina si hace falta"],
+  ["Corticoides, tiazidas, antipsicóticos atípicos, simpaticomiméticos", "Suben la glucemia"],
+  ["Betabloqueadores, clonidina", "Enmascaran la hipoglucemia"]
+ ],
+ "mon": [
+  "Glucemia en ayunas cada 3 a 4 días al titular; HbA1c cada 3 meses",
+  "Potasio si hay riesgo",
+  "Sitios de inyección"
+ ],
+ "ant": "Hipoglucemia: glucosa oral 15 a 20 g; dextrosa IV o glucagón si no puede tragar. Por su efecto largo, vigilar la recurrencia por más tiempo.",
+ "pre": "No usar en cetoacidosis diabética. Nunca compartir plumas. La pluma U-200 marca de 2 en 2 unidades y la ventana muestra la dosis real: no hacer conversión. Por su efecto largo, un exceso de dosis da hipoglucemia que puede durar más de un día.",
+ "pres": [
+  "Pluma FlexTouch 100 U/mL de 3 mL (marca de 1 en 1 unidad)",
+  "Pluma FlexTouch 200 U/mL de 3 mL (marca de 2 en 2 unidades)",
+  "Frasco 100 U/mL de 10 mL (según país)"
+ ],
+ "com": ["Tresiba", "Ryzodeg 70/30 (degludec con aspart)", "Xultophy (degludec con liraglutida)"],
+ "pe": [
+  "Permite horario flexible en adultos: si cambia la hora, basta dejar al menos 8 h entre dosis.",
+  "Tarda 3 a 4 días en llegar a estado estable: no subir la dosis más rápido que eso.",
+  "Al pasar a degludec en niños, baja la dosis al 80 %; en adultos se cambia unidad por unidad."
+ ],
+ "v": {"d": 1, "f": 1, "s": 1},
+ "src": [
+  {"t": "Etiqueta de insulina degludec (Tresiba) (DailyMed, A-S Medication Solutions / Novo Nordisk, rev. 5/2024)", "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62128c8b-f613-44d9-af04-18d52c4348cd", "b": "indicaciones desde 1 año, dosis de inicio, cambio de insulina en adultos y niños, titulación, dosis olvidada, contraindicaciones, advertencias, presentaciones, embarazo, lactancia, falla renal y hepática, farmacocinética"}
+ ],
+ "rev": "2026-12-30"
+}

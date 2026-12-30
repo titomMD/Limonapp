@@ -23,60 +23,123 @@
  "al": [
   "cyp"
  ],
- "mech": "Bloquea la transferencia de cadena de la integrasa y evita que el ADN viral se integre en el genoma celular. Es parte del esquema de primera línea del VIH (con tenofovir y lamivudina o emtricitabina); barrera genética alta.",
+ "mech": "Inhibidor de la transferencia de cadena de la integrasa del VIH: se une al sitio activo de la integrasa (quelando los iones de magnesio) y evita que el ADN viral, ya retrotranscrito, se inserte en el ADN de la célula. Sin integración no hay provirus ni replicación. Tiene barrera genética alta (pocas resistencias en pacientes sin exposición previa). Inhibe los transportadores renales OCT2 y MATE1, lo que sube la creatinina sin bajar la filtración real y aumenta los niveles de metformina.",
  "ind": [
   {
-   "i": "Infección por VIH",
-   "a": "50 mg VO una vez al día; 50 mg cada 12 h con rifampicina, carbamazepina o fenitoína.",
-   "p": "Niños ≥20 kg: 50 mg al día; menores, dosis por peso."
+   "i": "Infección por VIH-1 en adultos sin exposición previa a inhibidores de la integrasa (primera línea, con dos inhibidores nucleosídicos como tenofovir más lamivudina o emtricitabina)",
+   "a": "50 mg VO una vez al día, con o sin comida.\nCon efavirenz, fosamprenavir/ritonavir, tipranavir/ritonavir, carbamazepina o rifampicina: 50 mg cada 12 h.\nEvitar con oxcarbazepina, fenitoína, fenobarbital, hierba de San Juan y nevirapina.",
+   "p": "Neonatos a término (≥37 semanas, ≥2 kg, <4 semanas), tabletas dispersables de 5 mg (Tivicay PD): del nacimiento a 14 días, 5 mg cada 2 días; de 15 días a <4 semanas, 5 mg al día. Sin datos en prematuros.\nDesde 4 semanas y 3 kg, tabletas dispersables una vez al día:\nPeso | Dosis diaria\n3 a <6 kg | 5 mg\n6 a <10 kg | 15 mg\n10 a <14 kg | 20 mg\n14 a <20 kg | 25 mg\n≥20 kg | 30 mg\nTabletas recubiertas (solo desde 14 kg): 14 a <20 kg, 40 mg; ≥20 kg, 50 mg una vez al día.\nCon inductores (rifampicina, carbamazepina, efavirenz): duplicar la dosis total diaria y dividirla cada 12 h.",
+   "pr": "Tableta dispersable: tragarla entera o dispersarla en 5 mL de agua (1 o 3 tabletas) o 10 mL (4, 5 o 6 tabletas) y darla en los 30 minutos siguientes. No cambiar de presentación sin recalcular la dosis.",
+   "f": "Etiqueta FDA (Tivicay, ago 2026)"
+  },
+  {
+   "i": "VIH-1 en adultos con experiencia previa a inhibidores de la integrasa y resistencia conocida o sospechada a esa clase",
+   "a": "50 mg VO cada 12 h. Eficacia reducida si hay mutación Q148 con 2 o más mutaciones adicionales. Evitar inductores metabólicos en lo posible.",
+   "f": "Etiqueta FDA (Tivicay, ago 2026)"
+  },
+  {
+   "i": "Cambio a terapia doble con rilpivirina en adultos con carga viral suprimida (<50 copias/mL) por al menos 6 meses, sin fracasos ni resistencias",
+   "a": "Dolutegravir 50 mg más rilpivirina 25 mg VO una vez al día (con comida por la rilpivirina).",
+   "f": "Etiqueta FDA (Tivicay, ago 2026)"
+  },
+  {
+   "i": "Profilaxis posexposición al VIH (exposición sexual, ocupacional o por violencia sexual) (uso fuera de etiqueta, según guías de profilaxis posexposición de CDC y OMS)",
+   "a": "50 mg VO una vez al día con tenofovir/emtricitabina por 28 días, iniciados lo antes posible y antes de 72 h (sin verificar en la guía original).",
+   "f": "Guías de profilaxis posexposición (sin abrir aquí; sin verificar)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste con depuración >30 mL/min; aumenta la creatinina por inhibir su secreción tubular sin afectar la TFG real.",
-  "h": "Evitar en Child-Pugh C.",
-  "e": "Se usa en el embarazo.",
-  "l": "Evitar la lactancia materna según las guías locales de VIH.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste en falla renal leve, moderada o grave en pacientes sin experiencia con inhibidores de la integrasa. Precaución en pacientes con experiencia en la clase y falla renal grave (la exposición baja 40 %). Datos insuficientes en diálisis. La creatinina sube cerca de 0,15 mg/dL en las primeras 4 semanas y luego se estabiliza: no es daño renal.",
+  "h": "Sin ajuste en Child-Pugh A o B. No se recomienda en Child-Pugh C (no estudiado). Más elevación de transaminasas con hepatitis B o C.",
+  "e": "Es de primera línea en el embarazo (OMS). La alerta inicial de defectos del tubo neural (Botswana 2018) no se confirmó: los estudios de vigilancia de Botswana y Eswatini muestran prevalencia similar a los comparadores (etiqueta).",
+  "l": "Pasa a la leche. En Estados Unidos se desaconseja la lactancia con VIH; la OMS y muchas guías de países de ingresos medios permiten lactar con carga viral suprimida. Seguir la guía nacional (Colombia: consultar con el programa de VIH).",
+  "g": "Sin ajuste; vigilar interacciones."
  },
  "ci": [
-  "Uso con dofetilida",
-  "Hipersensibilidad"
+  "Hipersensibilidad previa a dolutegravir",
+  "Uso con dofetilida"
  ],
  "fr": [
+  "Insomnio y sueños anormales",
   "Cefalea",
-  "Insomnio",
-  "Náuseas",
-  "Aumento de peso"
+  "Náuseas, diarrea",
+  "Aumento de peso",
+  "Aumento leve de creatinina (sin daño renal)"
  ],
  "gr": [
-  "Hipersensibilidad",
-  "Hepatotoxicidad",
-  "Síntomas neuropsiquiátricos"
+  "Reacciones de hipersensibilidad (rash, fiebre, compromiso de órganos): suspender de inmediato",
+  "Hepatotoxicidad, más con hepatitis B o C",
+  "Síndrome de reconstitución inmune",
+  "Depresión e ideación suicida (sobre todo con antecedente psiquiátrico)"
  ],
  "it": [
   [
-   "Cationes polivalentes (calcio, hierro, magnesio, aluminio)",
-   "separar 2 h antes o 6 h después"
+   "Antiácidos o laxantes con magnesio o aluminio, sucralfato, fármacos tamponados",
+   "Bajan mucho su absorción: dar dolutegravir 2 h antes o 6 h después."
+  ],
+  [
+   "Suplementos de calcio o hierro",
+   "Pueden tomarse juntos si es con comida; en ayunas, separar 2 h antes o 6 h después."
   ],
   [
    "Metformina",
-   "sube sus niveles"
+   "Sube su exposición 1,8 veces (2,5 veces con dosis cada 12 h); revisar la dosis de metformina y vigilar."
   ],
   [
-   "Inductores (rifampicina)",
-   "subir la dosis"
+   "Rifampicina, carbamazepina, efavirenz, fosamprenavir/ritonavir, tipranavir/ritonavir",
+   "Bajan sus niveles: subir a 50 mg cada 12 h (sin experiencia en la clase)."
+  ],
+  [
+   "Fenitoína, fenobarbital, oxcarbazepina, hierba de San Juan, nevirapina",
+   "Evitar: bajan sus niveles."
+  ],
+  [
+   "Dofetilida",
+   "Contraindicado: sube la dofetilida con riesgo de arritmia."
   ]
  ],
  "pres": [
-  "Tabletas 50 mg"
+  "Tabletas recubiertas 10, 25 y 50 mg",
+  "Tabletas dispersables 5 mg (Tivicay PD)",
+  "Combinación a dosis fija con tenofovir y lamivudina (TLD 300/300/50 mg), base del esquema de primera línea de la OMS"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Tivicay y Tivicay PD, información de prescripción (FDA, ViiV, revisada 08/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/204790s034lbl.pdf",
+   "b": "indicaciones, dosis de adulto, con inductores y con resistencia, dosis pediátricas y neonatales, no intercambiabilidad, renal, hepático, contraindicaciones, advertencias, cationes, metformina, vida media, creatinina, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Tegravir» es la raíz de la OMS para los inhibidores de la integrasa (raltegravir, elvitegravir, bictegravir, cabotegravir); «dolu» es un prefijo de fantasía que lo distingue.",
+ "pk": {
+  "abs": "Oral, con o sin comida. La tableta dispersable (Tivicay PD) tiene unas 1,6 veces más biodisponibilidad que la tableta recubierta: no son intercambiables mg por mg.",
+  "vm": "Unas 14 h (etiqueta).",
+  "met": "Hepático por UGT1A1 (principal) y CYP3A; los inductores de estas enzimas bajan mucho sus niveles.",
+  "el": "Heces sobre todo; poca eliminación renal sin cambios. En falla renal grave la exposición baja cerca de 40 %."
+ },
+ "mon": [
+  "Carga viral y CD4",
+  "Transaminasas, sobre todo con hepatitis B o C",
+  "Creatinina basal (esperar un aumento leve)",
+  "Glucemia si toma metformina",
+  "Síntomas de ánimo y sueño"
+ ],
+ "com": [
+  "Tivicay",
+  "Tivicay PD"
+ ],
+ "pe": [
+  "La subida de creatinina de las primeras semanas no es nefrotoxicidad: es bloqueo de su secreción tubular.",
+  "Las tabletas dispersables y las recubiertas no son intercambiables mg por mg.",
+  "En coinfección VIH y TB con rifampicina, se sube a 50 mg cada 12 h y se mantiene 2 semanas después de suspender la rifampicina (este último dato sin verificar).",
+  "Los cationes (antiácidos, hierro, calcio) son la causa más común de fracaso por interacción."
+ ],
  "co": {
   "q": [
    "J05AJ03"

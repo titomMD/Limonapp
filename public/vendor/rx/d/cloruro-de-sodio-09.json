@@ -3,10 +3,10 @@
  "n": "Solución salina al 0,9 % (suero fisiológico)",
  "g": [
   "Suero fisiológico",
-  "SSN 0",
-  "9 %",
-  "Cloruro de sodio 0",
-  "9 %"
+  "SSN 0,9 %",
+  "Cloruro de sodio 0,9 %",
+  "Solución salina normal",
+  "Salina isotónica"
  ],
  "atc": [
   "B05BB01"
@@ -30,43 +30,102 @@
  "al": [
   "hiponatremia"
  ],
- "mech": "Solución con 154 mEq/L de sodio y de cloruro (osmolaridad 308 mOsm/L): se queda en el espacio extracelular (el 25 % del volumen infundido permanece en el intravascular a los 30 min). Se prefiere para diluir fármacos y en hipovolemia con hiponatremia o alcalosis hipoclorémica.",
+ "mech": "Solución de 9 g/L de cloruro de sodio: 154 mEq/L de sodio y 154 de cloruro, osmolaridad calculada 308 mOsm/L, pH ≈5 (4,5 a 7). Al ser isotónica no mueve agua hacia las células y se reparte en el líquido extracelular: alrededor de una cuarta parte queda en el intravascular. Su cloruro supraplasmático baja la diferencia de iones fuertes y causa acidosis metabólica hiperclorémica con grandes volúmenes; también puede causar vasoconstricción renal por el cloruro. Es la solución de elección para diluir fármacos y en hipovolemia con hiponatremia, alcalosis hipoclorémica (vómito) o trauma craneoencefálico (evita líquidos hipotónicos).",
  "ind": [
   {
-   "i": "Reposición de volumen y deshidratación",
-   "a": "Bolo de 500 a 1.000 mL IV en 15 a 30 min según la respuesta y el estado cardíaco (en choque, 30 mL/kg en las primeras 3 h en sepsis); mantenimiento según el balance.",
-   "p": "Bolo de 10 a 20 mL/kg en 15 a 30 min; mantenimiento según la fórmula de Holliday-Segar con dextrosa."
+   "i": "Fuente de agua y electrolitos: reposición de volumen en hipovolemia, deshidratación y choque",
+   "a": "Etiqueta: dosis, volumen, velocidad y duración según edad, peso, estado clínico y otros tratamientos. Sepsis con hipoperfusión: al menos 30 mL/kg de cristaloide en las primeras 3 h, prefiriendo cristaloide balanceado sobre la SSN (Surviving Sepsis 2021). Bolos usuales de 500 a 1.000 mL en 15 a 30 min según respuesta (práctica habitual, sin verificar).",
+   "p": "Etiqueta: individualizada; los niños tienen más riesgo de hiponatremia y en prematuros de muy bajo peso la infusión rápida o excesiva puede causar hemorragia intracerebral. Bolos usuales de 10 a 20 mL/kg en 15 a 30 min (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021"
+  },
+  {
+   "i": "Diluyente de medicamentos y vehículo de infusiones",
+   "a": "Según el fármaco (compatibilidad y concentración final en la ficha de cada uno).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hiponatremia hipovolémica y alcalosis metabólica hipoclorémica (vómito, sonda nasogástrica)",
+   "a": "Volumen según déficit; no corrijas el sodio más de 8 a 10 mEq/L en 24 h por riesgo de desmielinización osmótica (sin verificar).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
-  "r": "Cuidar la sobrecarga de volumen y de sodio.",
-  "h": "Cuidar la sobrecarga en ascitis o edema.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Cuidar la sobrecarga."
+  "r": "Cuida la sobrecarga de volumen y de sodio en falla renal; la hipercloremia puede empeorar la función renal en grandes volúmenes.",
+  "h": "Cuida la sobrecarga en cirrosis con ascitis o edema.",
+  "e": "Sin estudios controlados; úsala si el beneficio lo justifica (etiqueta). Usada de forma rutinaria.",
+  "l": "Se desconoce si pasa a la leche (etiqueta); sin riesgo esperado.",
+  "g": "Más riesgo de hiponatremia y de sobrecarga."
  },
  "ci": [
-  "Sobrecarga de volumen o hipernatremia (relativa)"
+  "Ninguna conocida (etiqueta)",
+  "Precaución en sobrecarga de volumen, insuficiencia cardíaca, hipernatremia o edema"
  ],
  "fr": [
   "Edema con grandes volúmenes",
-  "Hipercloremia"
+  "Hipercloremia",
+  "Flebitis o dolor en el sitio"
  ],
  "gr": [
-  "Acidosis metabólica hiperclorémica con grandes volúmenes",
   "Sobrecarga de volumen y edema pulmonar",
-  "Hipernatremia"
+  "Acidosis metabólica hiperclorémica con grandes volúmenes",
+  "Hipernatremia",
+  "Hiponatremia y encefalopatía (en estados de ADH alta)",
+  "Desmielinización osmótica por corrección rápida del sodio",
+  "Hemorragia intracerebral en prematuros con infusión rápida",
+  "Reacciones de hipersensibilidad o a la infusión"
  ],
  "pres": [
-  "Bolsa 100, 250, 500 y 1.000 mL"
+  "Bolsa 100, 250, 500 y 1.000 mL",
+  "Minibolsa 50 y 100 mL para diluir",
+  "Ampolla 10 mL para dilución"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de cloruro de sodio 0,9 % inyectable USP (DailyMed, Baxter, rev. dic 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=123bd10a-90c7-499e-97f6-acf7e0f0fb4e",
+   "b": "composición, indicaciones, dosis individualizada, sin contraindicaciones conocidas, advertencias (sobrecarga, hiponatremia, hipernatremia, prematuros), acidosis hiperclorémica en reportes, embarazo"
+  },
+  {
+   "t": "Surviving Sepsis Campaign 2021, resumen de recomendaciones (American Family Physician, nov 2022)",
+   "u": "https://www.aafp.org/afp/2022/1100/practice-guidelines-sepsis",
+   "b": "30 mL/kg de cristaloide en 3 h; cristaloides balanceados preferidos sobre la SSN"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Normal» o «fisiológica» por error histórico: a fines del siglo XIX se creyó que 0,9 % era la concentración salina de la sangre; en realidad tiene más cloruro que el plasma (154 frente a ≈100 mEq/L).",
+ "pk": {
+  "abs": "IV",
+  "vm": "No aplica",
+  "met": "No se metaboliza",
+  "el": "Renal"
+ },
+ "pre": "Sobrecarga de volumen y edema pulmonar: evítala o vigila en pacientes de riesgo. Hiponatremia (más en niños, ancianos, posoperatorio y con diuréticos) e hipernatremia (hiperaldosteronismo, insuficiencia cardíaca, hepatopatía, nefropatía, preeclampsia, corticoides): corregir rápido cualquiera de las dos es peligroso. Con grandes volúmenes, acidosis hiperclorémica.",
+ "it": [
+  [
+   "Corticoides",
+   "Más retención de sodio y riesgo de hipernatremia"
+  ],
+  [
+   "Fármacos que causan hiponatremia (diuréticos, ISRS, desmopresina)",
+   "Vigila el sodio"
+  ]
+ ],
+ "mon": [
+  "Balance hídrico y signos de sobrecarga",
+  "Sodio, cloro y bicarbonato (gases)",
+  "Función renal"
+ ],
+ "ant": "No aplica.",
+ "pe": [
+  "Tiene 154 mEq/L de cloruro frente a unos 100 del plasma: con litros, acidosis hiperclorémica.",
+  "En trauma craneoencefálico se prefiere a líquidos hipotónicos como el lactato de Ringer (130 mEq/L de sodio).",
+  "Para diluir fármacos es la más compatible (anfotericina y algunos otros solo van en DAD 5 %)."
+ ],
  "co": {
   "q": [
    "B05BB01"

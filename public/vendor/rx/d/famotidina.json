@@ -25,23 +25,96 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Bloquea los receptores H2 de la célula parietal y reduce la secreción ácida (menos potente y de menor duración que los inhibidores de la bomba de protones). Se desarrolla tolerancia en pocos días.",
+ "mech": "Antagonista competitivo del receptor H2 de histamina en la membrana basolateral de la célula parietal. Sin la señal de histamina baja el AMP cíclico y la bomba de protones trabaja menos: cae la secreción ácida basal y nocturna, y también la estimulada por comida, cafeína e insulina. Es menos potente y dura menos que un inhibidor de bomba de protones, y con el uso continuo aparece tolerancia en pocos días.",
  "ind": [
   {
-   "i": "Úlcera péptica, reflujo y profilaxis de úlcera por estrés",
-   "a": "20 mg VO o IV cada 12 h; reflujo 20 a 40 mg al día.",
-   "p": "0,25 mg/kg IV cada 12 h (máximo 20 mg)."
+   "i": "Úlcera duodenal activa",
+   "a": "VO: 40 mg una vez al día (al acostarse) o 20 mg cada 12 h, hasta 8 semanas. IV (paciente hospitalizado o que no tolera la vía oral): 20 mg IV cada 12 h.\nAjuste renal (dosis máxima): depuración 30 a 60 mL/min, 20 mg al día o 40 mg en días alternos; <30 mL/min, 20 mg en días alternos (tabletas) o 10 mg al día (suspensión).",
+   "p": "≥40 kg: igual que el adulto. 1 a <17 años: 0,5 mg/kg una vez al día al acostarse o 0,25 mg/kg cada 12 h; se puede subir a 1 mg/kg una vez al día o 0,5 mg/kg cada 12 h; máximo 40 mg al día, por 8 semanas (suspensión). IV en 1 a 16 años: 0,25 mg/kg cada 12 h (máximo 40 mg al día); se ha usado hasta 0,5 mg/kg cada 12 h. No establecido en menores de 1 año.",
+   "k": {
+    "lo": 0.25,
+    "hi": 0.5,
+    "int": "cada 12 h",
+    "maxd": "40 mg al día"
+   },
+   "pr": "IV directo: diluye 20 mg (2 mL) en SSN 0,9 % hasta 5 o 10 mL y pasa en no menos de 2 min. Infusión: 20 mg en 100 mL de DAD 5 % en 15 a 30 min.",
+   "f": "Etiqueta FDA tabletas (DailyMed); etiqueta FDA inyectable y suspensión (DailyMed)"
+  },
+  {
+   "i": "Úlcera gástrica benigna activa",
+   "a": "40 mg VO una vez al día hasta 8 semanas (o 20 mg IV cada 12 h si no puede usar la vía oral). Ajuste renal igual que en úlcera duodenal.",
+   "p": "≥40 kg: igual que el adulto. 1 a <17 años: igual que en úlcera duodenal (0,5 mg/kg al día o 0,25 mg/kg cada 12 h; máximo 40 mg al día).",
+   "k": {
+    "lo": 0.25,
+    "hi": 0.5,
+    "int": "cada 12 h",
+    "maxd": "40 mg al día"
+   },
+   "f": "Etiqueta FDA tabletas (DailyMed)"
+  },
+  {
+   "i": "Reducción del riesgo de recurrencia de úlcera duodenal (mantenimiento)",
+   "a": "20 mg VO una vez al día por 1 año o según la clínica. Renal: 30 a 60 mL/min, 20 mg en días alternos; <30 mL/min, 10 mg en días alternos (requiere otra formulación).",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA tabletas (DailyMed)"
+  },
+  {
+   "i": "Reflujo gastroesofágico sintomático no erosivo",
+   "a": "20 mg VO cada 12 h hasta 6 semanas. Renal: 30 a 60 mL/min, 20 mg al día; <30 mL/min, 20 mg en días alternos. La dosis IV para reflujo no está establecida.",
+   "p": "Nacimiento a <3 meses: 0,5 mg/kg VO una vez al día; se puede subir a 1 mg/kg una vez al día, hasta 8 semanas, con medidas conservadoras (espesar tomas). 3 meses a <1 año: 0,5 mg/kg cada 12 h; se puede subir a 1 mg/kg cada 12 h (máximo 40 mg al día). 1 a <17 años: 0,5 mg/kg cada 12 h (máximo 40 mg cada 12 h) por 6 a 12 semanas. ≥40 kg: dosis de adulto.",
+   "k": {
+    "lo": 0.5,
+    "hi": 1,
+    "int": "cada 12 h (cada 24 h en <3 meses)",
+    "maxd": "40 mg al día en <1 año; 40 mg por dosis en 1 a 16 años"
+   },
+   "f": "Etiqueta FDA suspensión y tabletas (DailyMed)"
+  },
+  {
+   "i": "Esofagitis erosiva por reflujo (diagnosticada por endoscopia)",
+   "a": "20 mg o 40 mg VO cada 12 h hasta 12 semanas. Renal: 30 a 60 mL/min, 20 mg al día o 40 mg en días alternos (si el esquema era 20 mg cada 12 h) o 40 mg o 20 mg al día (si era 40 mg cada 12 h); <30 mL/min, 20 mg en días alternos o 20 mg al día respectivamente.",
+   "p": "1 a <17 años: 0,5 mg/kg cada 12 h (máximo 40 mg cada 12 h) por 6 a 12 semanas.",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "cada 12 h",
+    "maxd": "40 mg por dosis"
+   },
+   "f": "Etiqueta FDA tabletas (DailyMed)"
+  },
+  {
+   "i": "Estados hipersecretores (Zollinger-Ellison, adenomas endocrinos múltiples)",
+   "a": "VO: inicia 20 mg cada 6 h y ajusta; hasta 160 mg cada 6 h. IV: 20 mg cada 12 h, ajustando; algunos requieren dosis inicial mayor. Evitar en falla renal moderada o grave.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA tabletas (DailyMed); etiqueta inyectable"
+  },
+  {
+   "i": "Profilaxis de sangrado digestivo por estrés en paciente crítico con factores de riesgo (uso fuera de etiqueta, según SCCM y ASHP 2024)",
+   "a": "20 mg IV o VO cada 12 h (protocolo UAB 2025); SCCM y ASHP 2024 sugieren dosis bajas, hasta 40 mg al día de famotidina. Ajuste renal: depuración 30 a 60 mL/min, 20 mg al día; <30 mL/min, 20 mg en días alternos. SCCM y ASHP 2024: dar profilaxis solo con factores de riesgo (coagulopatía, choque, hepatopatía crónica; en neurocríticos se sugiere), con IBP o antagonista H2 a dosis bajas, enteral o IV, y suspender cuando el riesgo desaparece o antes del traslado fuera de UCI. Con nutrición enteral, solo si hay un factor de riesgo. La guía prefiere ligeramente el IBP (menos sangrado), sin efecto claro en la mortalidad.",
+   "p": "La guía es para adultos. En niños se usa la dosis IV de la etiqueta (0,25 mg/kg cada 12 h, máximo 40 mg al día).",
+   "f": "SCCM y ASHP 2024; protocolo UAB 2025",
+   "k": {
+    "lo": 0.25,
+    "hi": 0.25,
+    "int": "cada 12 h",
+    "maxd": "40 mg al día"
+   }
+  },
+  {
+   "i": "Urticaria refractaria y prevención del daño digestivo por AINE (uso fuera de etiqueta, según StatPearls)",
+   "a": "La fuente no da dosis; se usan las dosis orales habituales de la etiqueta (20 a 40 mg VO cada 12 h).",
+   "f": "StatPearls 2024"
   }
  ],
  "aj": {
-  "r": "Con depuración <50 mL/min: reducir la dosis a la mitad o alargar el intervalo.",
-  "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal; delirio en ancianos."
+  "r": "Por la etiqueta oral (dosis máxima por indicación):\nDepuración (mL/min) | Úlcera activa | Reflujo no erosivo | Mantenimiento\n30 a 60 | 20 mg al día o 40 mg en días alternos | 20 mg al día | 20 mg en días alternos\n<30 | 20 mg en días alternos (o 10 mg al día) | 20 mg en días alternos | 10 mg en días alternos\nIV (etiqueta inyectable): con depuración <50 mL/min, mitad de la dosis o intervalo de 36 a 48 h. Evitar en estados hipersecretores con falla renal. Riesgo de confusión, delirio y convulsiones si no se ajusta.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Sin estudios controlados; en animales sin daño fetal. Úsala si hace falta. No uses los viales multidosis con alcohol bencílico en embarazadas (etiqueta inyectable). La ASA la acepta para profilaxis de aspiración en anestesia obstétrica (StatPearls).",
+  "l": "Pasa a la leche; no se esperan efectos en el lactante (StatPearls).",
+  "g": "Más riesgo de confusión y delirio; ajusta a la función renal. Criterios de Beers 2023: evitar con depuración <50 mL/min o delirio."
  },
  "ci": [
-  "Hipersensibilidad a antagonistas H2"
+  "Hipersensibilidad grave (anafilaxia) a la famotidina o a otro antagonista H2 (sensibilidad cruzada)"
  ],
  "fr": [
   "Cefalea",
@@ -49,26 +122,90 @@
   "Estreñimiento"
  ],
  "gr": [
-  "Confusión en ancianos y con falla renal",
-  "Trombocitopenia (rara)"
+  "Efectos en sistema nervioso central: confusión, delirio, alucinaciones, agitación, convulsiones (ancianos y falla renal)",
+  "Trombocitopenia (rara)",
+  "Prolongación del QT en falla renal sin ajuste de dosis",
+  "Síndrome de jadeo en neonatos con viales que contienen alcohol bencílico"
  ],
  "it": [
   [
-   "Atazanavir y azoles",
-   "baja la absorción"
+   "Atazanavir, ketoconazol, itraconazol, dasatinib",
+   "Menor absorción por menos acidez; separa o evita"
+  ],
+  [
+   "Tizanidina",
+   "La famotidina (inhibe CYP1A2) puede subir sus niveles: hipotensión y sedación"
+  ],
+  [
+   "Antiácidos",
+   "Se pueden dar a la vez (etiqueta)"
   ]
  ],
  "pres": [
   "Tabletas 20 y 40 mg",
-  "Ampolla 20 mg/2 mL"
+  "Ampolla o vial 20 mg/2 mL (10 mg/mL)",
+  "Suspensión oral 40 mg/5 mL (presentación de EE. UU.; verificar disponibilidad local)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de famotidina tabletas (DailyMed, A-S Medication Solutions, rev. 10/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c32f8e2-f54a-422d-9c25-68692ea09001",
+   "b": "indicaciones y dosis orales en adultos y ≥40 kg, tabla de ajuste renal, contraindicaciones, advertencias"
+  },
+  {
+   "t": "Etiqueta de famotidina inyectable (DailyMed, Hikma, rev. 12/2022, publicada abr 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fdf16e5-145d-4c19-a318-fc6c10794b50",
+   "b": "dosis IV adulto y pediátrica, dilución, estabilidad, ajuste renal IV, farmacocinética, alcohol bencílico"
+  },
+  {
+   "t": "Etiqueta de famotidina suspensión oral (DailyMed)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a88e7069-230c-4105-ade0-a98968e18671",
+   "b": "dosis pediátricas por edad (neonatos a 16 años), reconstitución"
+  },
+  {
+   "t": "StatPearls: Famotidine (NCBI Bookshelf, actualizado 14 ene 2024)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK534778/",
+   "b": "usos fuera de etiqueta, farmacocinética, Beers, embarazo y lactancia"
+  },
+  {
+   "t": "SCCM y ASHP: guía de prevención de sangrado digestivo por estrés en adultos críticos (Crit Care Med 2024;52(8):e421)",
+   "u": "https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib",
+   "b": "a quién dar profilaxis, IBP o antagonista H2, dosis bajas recomendadas, cuándo suspender"
+  },
+  {
+   "t": "Protocolo de profilaxis de úlcera de estrés (UAB Trauma and Acute Care Surgery, actualización 19 may 2025)",
+   "u": "https://www.uab.edu/medicine/surgery/images/Trauma_and_Acute_Care_Surgery/Protocols/Stress_Ulcer_Prophylaxis_Guidelines.2025_Update_5-19-25.pdf",
+   "b": "dosis concretas de profilaxis (pantoprazol 40 mg al día, esomeprazol 40 mg al día, famotidina 20 mg cada 12 h con ajuste renal) y factores de riesgo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del prefijo libre «famo-» y el sufijo «-tidina», que la OMS usa para los antagonistas H2 (cimetidina, ranitidina, famotidina, nizatidina).",
+ "pk": {
+  "abs": "Oral 40 a 45 %; inicio en 1 h, pico de efecto 1 a 3 h; IV pico ≈30 min; efecto antisecretor 10 a 12 h",
+  "vm": "2,5 a 3,5 h; >20 h con depuración <10 mL/min y ≈24 h en anuria; 8 a 10,5 h en lactantes de 0 a 3 meses",
+  "met": "Mínimo; el único metabolito es el S-óxido",
+  "el": "Renal 65 a 70 % sin cambios"
+ },
+ "mon": [
+  "Función renal para ajustar la dosis",
+  "Estado mental en ancianos",
+  "Hemograma si hay sangrado o petequias"
+ ],
+ "pre": "Alivio de síntomas no descarta cáncer gástrico: estudia si la respuesta es mala o recae pronto. Ajusta la dosis en falla renal y ancianos por el riesgo neurológico. Los viales multidosis de 4 y 20 mL tienen alcohol bencílico: no en neonatos.",
+ "prep": "Inyectable 10 mg/mL. Diluido en agua, SSN, DAD 5 o 10 % o lactato de Ringer es estable 7 días a temperatura ambiente, pero por esterilidad úsalo pronto; si no, refrigera y usa en 48 h. Suspensión oral: reconstituir con 46 mL de agua (8 mg/mL), agitar antes de cada uso, desechar a los 30 días.",
+ "com": [
+  "Pepcid"
+ ],
+ "pe": [
+  "Es el antagonista H2 de elección en falla renal solo si ajustas la dosis; si no, confunde al anciano.",
+  "La tolerancia aparece en días: no sirve bien para supresión ácida prolongada; ahí ganan los IBP.",
+  "A diferencia de la cimetidina, casi no inhibe el citocromo P450."
+ ],
  "co": {
   "q": [
    "A02BA03"

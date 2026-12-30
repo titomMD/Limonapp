@@ -8,13 +8,16 @@
  "atc": [
   "N05AX12"
  ],
- "cl": "Antipsicótico atípico",
+ "cl": "Antipsicótico atípico (agonista parcial dopaminérgico, quinolinona)",
  "mc": "agon_parcial_d2",
  "us": [
-  "psicosis"
+  "psicosis",
+  "agitacion",
+  "depresion"
  ],
  "es": [
-  "psiq"
+  "psiq",
+  "pediatria"
  ],
  "via": [
   "vo",
@@ -23,55 +26,138 @@
  "al": [
   "cyp"
  ],
- "mech": "Agonista parcial de D2 y 5-HT1A y antagonista de 5-HT2A. Pocos efectos metabólicos y poca sedación, pero puede causar acatisia.",
+ "mech": "Agonista parcial de D2 y 5-HT1A y antagonista de 5-HT2A. Como agonista parcial actúa de «estabilizador»: baja la señal dopaminérgica donde sobra (vía mesolímbica, efecto antipsicótico) y la sube algo donde falta (vía mesocortical), y casi no sube la prolactina. Da poca sedación y pocos efectos metabólicos, pero es frecuente la acatisia y se asocia a conductas compulsivas.",
  "ind": [
   {
-   "i": "Esquizofrenia y manía",
-   "a": "10 a 15 mg VO al día; máximo 30 mg al día."
+   "i": "Esquizofrenia",
+   "a": "Iniciar y mantener 10 o 15 mg VO una vez al día; dosis mayores no fueron más eficaces. Máximo 30 mg/día. No subir antes de 2 semanas (tiempo para llegar al estado estable).",
+   "p": "Adolescentes de 13 a 17 años: iniciar 2 mg/día, subir a 5 mg a los 2 días y a 10 mg a los 2 días siguientes (meta 10 mg/día); aumentos posteriores de 5 mg; máximo 30 mg/día.",
+   "f": "Etiqueta FDA (Abilify, 2022)"
+  },
+  {
+   "i": "Trastorno bipolar I, episodio maníaco o mixto agudo (monoterapia o con litio o valproato)",
+   "a": "Monoterapia: iniciar 15 mg VO una vez al día; meta 15 mg/día, hasta 30 mg/día según respuesta. Junto a litio o valproato: iniciar 10 a 15 mg/día, meta 15 mg/día, máximo 30 mg/día. Más de 30 mg/día no evaluado.",
+   "p": "10 a 17 años (monoterapia o coadyuvante): iniciar 2 mg/día, subir a 5 mg a los 2 días y a 10 mg a los 2 días siguientes (meta 10 mg/día); aumentos de 5 mg; máximo 30 mg/día.",
+   "f": "Etiqueta FDA (Abilify, 2022)"
+  },
+  {
+   "i": "Depresión mayor, coadyuvante de un antidepresivo (adultos)",
+   "a": "Iniciar 2 a 5 mg/día VO; recomendado 5 a 10 mg/día; rango 2 a 15 mg/día; máximo 15 mg/día. Ajustes de hasta 5 mg/día con intervalos de al menos 1 semana.",
+   "p": "No aprobado en niños para esta indicación.",
+   "f": "Etiqueta FDA (Abilify, 2022)"
+  },
+  {
+   "i": "Irritabilidad asociada al trastorno autista (6 a 17 años)",
+   "a": "Indicación pediátrica.",
+   "p": "Iniciar 2 mg/día, subir a 5 mg/día y luego a 10 o 15 mg/día si hace falta; ajustes de hasta 5 mg/día con intervalos de al menos 1 semana. Recomendado 5 a 10 mg/día; máximo 15 mg/día.",
+   "f": "Etiqueta FDA (Abilify, 2022)"
+  },
+  {
+   "i": "Trastorno de Tourette (6 a 18 años)",
+   "a": "Indicación pediátrica.",
+   "p": "<50 kg: 2 mg/día y a los 2 días 5 mg/día (meta); subir a 10 mg/día si el control de tics no es óptimo, con intervalos ≥1 semana. Máximo 10 mg/día.\n≥50 kg: 2 mg/día por 2 días, 5 mg/día por 5 días y 10 mg/día desde el día 8 (meta); subir hasta 20 mg/día en pasos de 5 mg con intervalos ≥1 semana. Máximo 20 mg/día.",
+   "f": "Etiqueta FDA (Abilify, 2022)"
+  },
+  {
+   "i": "Agitación asociada a esquizofrenia o manía bipolar (inyección IM de liberación inmediata)",
+   "a": "9,75 mg IM (rango 5,25 a 15 mg; considerar 5,25 mg si se justifica). Si hace falta otra dosis, esperar al menos 2 h; máximo acumulado 30 mg/día. Pasar a VO 10 a 30 mg/día lo antes posible si se debe continuar.",
+   "p": "No aprobado en niños.",
+   "pr": "Vial de 9,75 mg/1,3 mL (7,5 mg/mL) para IM; no es la presentación de depósito mensual.",
+   "f": "Etiqueta FDA (Abilify, 2022)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste leve; cautela si es grave.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Sin ajuste fijo."
+  "r": "La parte leída de la etiqueta no trae ajuste renal (sin verificar).",
+  "h": "La parte leída de la etiqueta no trae ajuste hepático (sin verificar).",
+  "e": "La exposición en el tercer trimestre puede causar síntomas extrapiramidales o de abstinencia en el recién nacido.",
+  "l": "Pasa a la leche (dosis relativa del lactante 0,7 a 8,3 %); hay reportes de poca ganancia de peso en lactantes y de baja producción de leche. Valorar beneficio y riesgo.",
+  "g": "Advertencia en recuadro de mayor mortalidad y eventos cerebrovasculares en demencia."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al aripiprazol"
  ],
  "fr": [
-  "Acatisia",
-  "Náuseas",
+  "Acatisia e inquietud",
+  "Náuseas, vómito, estreñimiento",
   "Cefalea",
-  "Insomnio"
+  "Insomnio o somnolencia",
+  "Mareo",
+  "Temblor y síntomas extrapiramidales"
  ],
  "gr": [
-  "Aumento de mortalidad en demencia",
-  "Impulsividad (juego, compras)",
+  "Aumento de mortalidad en ancianos con psicosis por demencia (advertencia en recuadro)",
+  "Ideación y conducta suicida en niños, adolescentes y adultos jóvenes con el uso antidepresivo (advertencia en recuadro)",
+  "Eventos cerebrovasculares en ancianos con demencia",
+  "Juego patológico y otras conductas compulsivas (compras, atracones, sexualidad)",
   "Síndrome neuroléptico maligno",
-  "Discinesia tardía"
+  "Discinesia tardía",
+  "Hiperglucemia, dislipidemia y aumento de peso",
+  "Leucopenia, neutropenia y agranulocitosis",
+  "Convulsiones",
+  "Disfagia",
+  "Caídas e hipotensión ortostática"
  ],
  "it": [
   [
-   "Inhibidores de CYP2D6 y CYP3A4",
-   "reducir la dosis a la mitad"
+   "Inhibidores potentes de CYP2D6 (fluoxetina, paroxetina, quinidina) o de CYP3A4 (itraconazol, claritromicina)",
+   "Dar la mitad de la dosis; con ambos tipos a la vez, un cuarto"
   ],
   [
-   "Carbamazepina",
-   "baja los niveles"
+   "Metabolizadores lentos de CYP2D6",
+   "Mitad de la dosis; un cuarto si además reciben un inhibidor potente de CYP3A4"
+  ],
+  [
+   "Inductores potentes de CYP3A4 (carbamazepina, rifampicina)",
+   "Duplicar la dosis en 1 a 2 semanas; reducir al suspender el inductor"
+  ],
+  [
+   "Antihipertensivos",
+   "Más hipotensión"
+  ],
+  [
+   "Benzodiacepinas (lorazepam IM)",
+   "Más sedación e hipotensión ortostática"
   ]
  ],
  "pres": [
-  "Tabletas 5, 10, 15 y 30 mg"
+  "Tabletas 2, 5, 10, 15, 20 y 30 mg",
+  "Tabletas bucodispersables 10 y 15 mg",
+  "Solución oral 1 mg/mL",
+  "Inyectable IM 9,75 mg/1,3 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Abilify (aripiprazol tabletas, bucodispersables, solución oral e inyectable IM) (FDA, Otsuka, revisión 11/2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021436s048lbledit.pdf",
+   "b": "indicaciones, dosis y titulación por indicación y edad, inyección IM para agitación, ajustes por CYP2D6 y CYP3A4, sustitución por solución oral, advertencias en recuadro, contraindicaciones, advertencias, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Ari-» es de fantasía; «-piprazol» viene de su estructura con un anillo de piperazina, igual que su sucesor, el brexpiprazol.",
+ "pk": {
+  "abs": "Oral, una vez al día con o sin comida; la solución oral rinde más (sustituir mg por mg solo hasta 25 mg)",
+  "vm": "≈75 h aripiprazol y ≈94 h dehidroaripiprazol (sin verificar en la etiqueta leída)",
+  "met": "Hepático por CYP2D6 y CYP3A4 (metabolito activo dehidroaripiprazol)",
+  "el": "Heces y orina como metabolitos (porcentajes sin verificar)"
+ },
+ "mon": [
+  "Peso, glucosa y lípidos al inicio y periódicamente",
+  "Acatisia y síntomas extrapiramidales",
+  "Preguntar por impulsos de juego, compras o atracones",
+  "Ideación suicida en jóvenes (uso en depresión)",
+  "Hemograma si hay antecedente de leucopenia"
+ ],
+ "pre": "Advertencias en recuadro: mayor mortalidad en ancianos con psicosis por demencia (no aprobado para esa indicación) y aumento de ideación suicida en menores de 25 años cuando se usa como coadyuvante antidepresivo. Ajusta la dosis con inhibidores e inductores de CYP2D6 y CYP3A4.",
+ "pe": [
+  "No subas la dosis antes de 2 semanas: tarda en llegar al estado estable por su vida media larga.",
+  "La acatisia se confunde con agitación o ansiedad: pregúntala antes de subir la dosis.",
+  "La solución oral se intercambia mg por mg solo hasta 25 mg: quien toma 30 mg en tabletas recibe 25 mg de solución."
+ ],
  "co": {
   "q": [
    "N05AX12"

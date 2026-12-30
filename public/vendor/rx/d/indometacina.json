@@ -31,69 +31,154 @@
   "sangrado",
   "emb_evitar"
  ],
- "mech": "Inhibidor potente de la COX-1 y la COX-2. Es de los AINE con más efectos adversos en el SNC y el tubo digestivo; en neonatos se usa por vía IV para cerrar el ductus arterioso.",
+ "mech": "Inhibidor potente y no selectivo de COX-1 y COX-2: baja las prostaglandinas que median dolor, fiebre e inflamación, y también las que protegen la mucosa gástrica, mantienen el flujo renal y la agregación plaquetaria. En el prematuro, la prostaglandina E2 mantiene abierto el ductus arterioso; al bloquearla, el ductus se contrae y se cierra. En el útero reduce las contracciones (uso tocolítico). Tiene más efectos sobre el SNC (cefalea, mareo) que otros AINE.",
  "ind": [
   {
-   "i": "Gota aguda, espondilitis y dolor inflamatorio",
-   "a": "25 a 50 mg VO cada 8 a 12 h; gota aguda 50 mg cada 8 h hasta que ceda; máximo 200 mg al día."
+   "i": "Artritis reumatoide moderada a grave (incluidas exacerbaciones), espondilitis anquilosante y osteoartrosis",
+   "a": "25 mg VO 2 o 3 veces al día, con comida. Si hace falta, subir 25 o 50 mg por semana hasta un total de 150 a 200 mg al día. Con dolor nocturno o rigidez matinal se puede dar parte de la dosis al acostarse.",
+   "p": "No establecido en menores de 14 años en la etiqueta (sin verificar la frase exacta).",
+   "f": "Etiqueta FDA (DailyMed, 04/2025)"
   },
   {
-   "i": "Cierre del ductus arterioso persistente en el prematuro (neonatología)",
-   "p": "0,1 a 0,2 mg/kg IV cada 12 a 24 h, 3 dosis; ajustar por edad y diuresis."
+   "i": "Hombro doloroso agudo (bursitis o tendinitis)",
+   "a": "75 a 150 mg al día VO divididos en 3 o 4 tomas, por lo general 7 a 14 días.",
+   "f": "Etiqueta FDA (DailyMed, 04/2025)"
+  },
+  {
+   "i": "Artritis gotosa aguda",
+   "a": "50 mg VO 3 veces al día hasta que el dolor sea tolerable; luego reducir rápido hasta suspender.",
+   "f": "Etiqueta FDA (DailyMed, 04/2025)"
+  },
+  {
+   "i": "Cierre del ductus arterioso persistente hemodinámicamente significativo en prematuros de 500 a 1.750 g, si falla el manejo médico tras 48 h",
+   "p": "3 dosis IV con intervalos de 12 a 24 h, según la edad a la primera dosis:\nEdad a la 1.ª dosis | 1.ª | 2.ª | 3.ª\n<48 h | 0,2 mg/kg | 0,1 mg/kg | 0,1 mg/kg\n2 a 7 días | 0,2 mg/kg | 0,2 mg/kg | 0,2 mg/kg\n>7 días | 0,2 mg/kg | 0,25 mg/kg | 0,25 mg/kg\nNo dar la 2.ª o 3.ª dosis si hay anuria u oliguria marcada (diuresis <0,6 mL/kg/h) hasta que se normalice la función renal. Si el ductus se reabre, puede darse un segundo curso; si no responde, cirugía.",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.25,
+    "int": "cada 12 a 24 h, 3 dosis (según edad)",
+    "maxd": "0,25 mg/kg por dosis"
+   },
+   "pr": "Reconstituir con SSN o agua estéril sin conservantes (sin alcohol bencílico): 1 mL da 1 mg/mL y 2 mL dan 0,5 mg/mL (volúmenes habituales; sin verificar en la etiqueta abierta). Preparar justo antes de cada dosis; no diluir más con soluciones IV. Infundir en 20 a 30 minutos (literatura; la etiqueta no fija la velocidad). Evitar la extravasación.",
+   "f": "Etiqueta FDA de indometacina para inyección (Hospira, 07/2021)"
+  },
+  {
+   "i": "Tocólisis en amenaza de parto pretérmino antes de las 32 semanas, por 48 h para permitir corticoides (uso fuera de etiqueta, según ACOG)",
+   "a": "Dosis de carga de 50 a 100 mg (VO o rectal) y luego 25 a 50 mg VO cada 6 h por un máximo de 48 h (sin verificar en la guía original). No usar después de las 32 semanas (cierre del ductus fetal, oligohidramnios).",
+   "f": "ACOG (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Cefaleas que responden a indometacina (hemicránea paroxística, hemicránea continua) y pericarditis aguda (uso fuera de etiqueta)",
+   "a": "Cefaleas: 25 mg VO 3 veces al día, subiendo hasta 50 mg 3 veces al día; la respuesta completa es diagnóstica (sin verificar).\nPericarditis (ESC): 25 a 50 mg VO cada 8 h por 1 a 2 semanas con colchicina y protección gástrica, luego descenso (sin verificar).",
+   "f": "Guías de cefalea y ESC (sin abrir aquí; sin verificar)"
   }
  ],
  "aj": {
-  "r": "Evitar en insuficiencia renal significativa.",
-  "h": "Evitar si es grave.",
-  "e": "Evitar, sobre todo desde las 20 semanas.",
-  "l": "Evitar si es posible.",
-  "g": "Más reacciones del SNC: evitar."
+  "r": "Evitar en enfermedad renal avanzada salvo que el beneficio supere el riesgo; vigilar función renal en pacientes con riesgo (etiqueta). En el prematuro, contraindicada con falla renal significativa y suspender dosis si hay oliguria.",
+  "h": "Vigilar pruebas hepáticas; suspender si las alteraciones persisten o empeoran.",
+  "e": "Limitar el uso entre las 20 y 30 semanas y evitarlo desde las 30 semanas (riesgo de oligohidramnios, disfunción renal fetal y cierre prematuro del ductus) (etiqueta).",
+  "l": "Pasa a la leche; preferir otro AINE de vida media corta (sin verificar en la etiqueta abierta).",
+  "g": "Más riesgo digestivo, renal y del SNC (confusión, mareo); se considera inapropiado en mayores (criterios de Beers, sin verificar)."
  },
  "ci": [
-  "Hipersensibilidad a AINE",
-  "Úlcera o sangrado digestivo",
-  "Insuficiencia renal significativa",
-  "Tercer trimestre",
-  "En neonatos: sangrado activo, trombocitopenia, enterocolitis necrosante, insuficiencia renal"
+  "Hipersensibilidad a indometacina",
+  "Asma, urticaria o reacciones alérgicas tras aspirina u otros AINE",
+  "Dolor perioperatorio de cirugía de revascularización coronaria",
+  "Úlcera o sangrado digestivo activo (precaución mayor)",
+  "Prematuros (forma IV): infección no tratada, sangrado activo (sobre todo intracraneal o digestivo), trombocitopenia o coagulopatía, enterocolitis necrosante, falla renal significativa, cardiopatías que dependen del ductus (atresia pulmonar, tetralogía de Fallot grave, coartación grave)"
  ],
  "fr": [
-  "Cefalea",
-  "Mareo",
-  "Dispepsia",
-  "Náuseas"
+  "Cefalea (frecuente), mareo, somnolencia",
+  "Dispepsia, náuseas, dolor abdominal",
+  "Edema",
+  "En prematuros: oliguria transitoria, hiponatremia"
  ],
  "gr": [
-  "Sangrado digestivo",
-  "Lesión renal",
-  "Oliguria neonatal",
-  "Enterocolitis necrosante (neonatos)"
+  "Eventos cardiovasculares trombóticos (infarto, ACV) (advertencia en recuadro)",
+  "Sangrado, úlcera y perforación digestiva (advertencia en recuadro)",
+  "Lesión renal aguda e hiperpotasemia",
+  "Empeoramiento de depresión, epilepsia o parkinsonismo",
+  "Depósitos corneales y cambios retinianos con uso prolongado",
+  "En prematuros: enterocolitis necrosante, perforación intestinal, sangrado"
  ],
  "it": [
   [
-   "Anticoagulantes",
-   "sangrado"
+   "Diflunisal",
+   "Hemorragia digestiva mortal: no combinar."
   ],
   [
-   "Diuréticos e IECA",
-   "riesgo renal"
+   "Triamtereno",
+   "Falla renal aguda: no combinar."
   ],
   [
-   "Litio y metotrexato",
-   "niveles"
+   "Probenecid",
+   "Sube los niveles de indometacina: puede bastar una dosis menor."
+  ],
+  [
+   "Ciclosporina",
+   "Más nefrotoxicidad."
+  ],
+  [
+   "Litio, metotrexato, digoxina",
+   "Suben sus niveles: vigilar toxicidad y medir digoxina."
+  ],
+  [
+   "Anticoagulantes, antiagregantes, ISRS, corticoides",
+   "Más sangrado digestivo."
+  ],
+  [
+   "IECA, ARA II, diuréticos",
+   "Lesión renal y menor efecto antihipertensivo."
+  ],
+  [
+   "Aminoglucósidos y digoxina en prematuros",
+   "La indometacina baja la filtración y sube sus niveles: ajustar."
   ]
  ],
  "pres": [
   "Cápsulas 25 y 50 mg",
-  "Supositorios 100 mg",
-  "Vial IV 1 mg"
+  "Supositorios 100 mg (en otros mercados)",
+  "Vial IV 1 mg (polvo, uso neonatal)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de indometacina cápsulas (DailyMed, Preferred Pharmaceuticals, revisada 04/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3785c914-0037-49ef-b6f5-a5e868ae490b",
+   "b": "indicaciones y dosis orales, contraindicaciones, recuadro, advertencias de SNC y ojo, renal, hepático, embarazo, interacciones, presentaciones"
+  },
+  {
+   "t": "Indometacina para inyección, etiqueta (DrugCentral, copia de la etiqueta FDA de Hospira, 07/2021)",
+   "u": "https://drugcentral.org/label/938eb1ae-9fa3-40c8-bc62-bc6db26f6b45/view",
+   "b": "dosis neonatal por edad, criterios para suspender dosis, segundo curso, reconstitución, contraindicaciones neonatales"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De su estructura: «indol» (anillo heterocíclico, como el del triptófano) más «metacina» del grupo metoxi y el ácido acético. «-metacina» quedó como sufijo de los AINE indolacéticos (acemetacina).",
+ "pk": {
+  "abs": "Oral rápida y casi completa.",
+  "vm": "Unas 4,5 h en adultos (sin verificar en la etiqueta abierta); mucho más larga y variable en prematuros.",
+  "met": "Hepático (desmetilación y desacilación) con circulación enterohepática.",
+  "el": "Renal y biliar."
+ },
+ "mon": [
+  "Creatinina, potasio y presión arterial",
+  "Signos de sangrado digestivo",
+  "En prematuros: diuresis horaria, creatinina, sodio, plaquetas, ecocardiograma",
+  "Examen oftalmológico si el uso es prolongado"
+ ],
+ "pre": "Advertencia en recuadro de los AINE: riesgo cardiovascular y digestivo. No está indicada para tratamiento prolongado. Puede producir somnolencia: precaución al conducir.",
+ "com": [
+  "Indocin"
+ ],
+ "pe": [
+  "En el prematuro el ibuprofeno IV es alternativa con menos efectos renales; el paracetamol IV también se usa.",
+  "Como tocolítico solo antes de las 32 semanas y por 48 h: después cierra el ductus fetal.",
+  "Si una cefalea unilateral corta y repetitiva desaparece por completo con indometacina, el diagnóstico es casi seguro una hemicránea."
+ ],
  "co": {
   "q": [
    "M01AB01"

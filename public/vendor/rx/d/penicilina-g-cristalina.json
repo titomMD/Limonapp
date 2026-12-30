@@ -15,78 +15,177 @@
   "sepsis",
   "snc_inf",
   "endocarditis",
-  "ets"
+  "ets",
+  "resp",
+  "piel",
+  "profilaxis",
+  "obstetricia"
  ],
  "es": [
   "infecto",
   "medint",
   "pediatria",
-  "gineco"
+  "neonato",
+  "gineco",
+  "uci"
  ],
  "via": [
-  "iv"
+  "iv",
+  "im"
  ],
  "al": [
   "ajuste_renal",
   "hiperk",
-  "convulsiones"
+  "convulsiones",
+  "cdiff"
  ],
  "mech": "Inhibe las proteínas fijadoras de penicilina y bloquea la síntesis de la pared bacteriana (acción bactericida dependiente del tiempo). Muy activa contra estreptococos, Treponema pallidum, Neisseria meningitidis y muchos anaerobios; vida media de unos 30 min, por eso se da cada 4 a 6 h o en infusión continua.",
  "ind": [
   {
-   "i": "Infecciones graves por microorganismos sensibles (neumonía, endocarditis, meningitis, sífilis terciaria)",
-   "a": "2 a 4 millones de unidades IV cada 4 a 6 h. Neurosífilis: 18 a 24 millones de unidades al día (3 a 4 millones cada 4 h o infusión continua) por 10 a 14 días. Endocarditis: 12 a 24 millones al día según el germen.",
-   "p": "100.000 a 400.000 U/kg al día cada 4 a 6 h; meningitis 300.000 a 400.000 U/kg al día cada 4 a 6 h; máximo 24 millones al día."
+   "i": "Infecciones graves por estreptococos, incluido neumococo sensible: septicemia, empiema, neumonía, pericarditis, endocarditis, meningitis",
+   "a": "12 a 24 millones de UI al día IV o IM divididos cada 4 a 6 h.",
+   "p": "150.000 a 300.000 UI/kg/día divididos cada 4 a 6 h; duración según la infección.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Infecciones graves por estafilococo no productor de penicilinasa (poco frecuente)",
+   "a": "5 a 24 millones de UI al día divididos cada 4 a 6 h.",
+   "p": "150.000 a 300.000 UI/kg/día cada 4 a 6 h.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Meningitis por neumococo o meningococo; septicemia meningocócica",
+   "a": "Meningococo: 24 millones de UI al día (2 millones cada 2 h). Neumococo: 12 a 24 millones al día cada 4 a 6 h.",
+   "p": "250.000 UI/kg/día divididos cada 4 h por 7 a 14 días (máximo 12 a 20 millones al día).",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Neurosífilis, sífilis ocular y otosífilis",
+   "a": "CDC 2021: 18 a 24 millones de UI al día, 3 a 4 millones IV cada 4 h o en infusión continua, por 10 a 14 días. La etiqueta da 12 a 24 millones al día. Después puede añadirse penicilina benzatínica 2,4 millones IM semanal por 1 a 3 semanas.",
+   "p": "Fuera del periodo neonatal: 200.000 a 300.000 UI/kg/día (50.000 UI/kg cada 4 a 6 h) por 10 a 14 días (etiqueta).",
+   "f": "CDC 2021; etiqueta FDA"
+  },
+  {
+   "i": "Sífilis congénita",
+   "a": "No aplica.",
+   "p": "CDC 2021, neonatos con sífilis congénita probada, muy probable o posible: 50.000 UI/kg por dosis IV cada 12 h los primeros 7 días de vida y luego cada 8 h, por 10 días en total. Si se pierde más de 1 día, se reinicia el esquema. Desde 1 mes: 50.000 UI/kg IV cada 4 a 6 h (200.000 a 300.000 UI/kg/día) por 10 días.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Profilaxis intraparto de sepsis neonatal por estreptococo del grupo B (uso fuera de etiqueta, según CDC)",
+   "a": "5 millones de UI IV de carga y luego 2,5 a 3 millones IV cada 4 h hasta el parto.",
+   "f": "CDC (herramienta Prevent Group B Strep, basada en la guía 2010)"
+  },
+  {
+   "i": "Endocarditis por Erysipelothrix, por Listeria y meningitis por Listeria",
+   "a": "Erysipelothrix: 12 a 20 millones al día por 4 a 6 semanas. Listeria: 15 a 20 millones al día por 2 semanas (meningitis) o 4 semanas (endocarditis).",
+   "p": "La etiqueta no da dosis pediátrica para estas indicaciones.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Infecciones por clostridios (gangrena gaseosa, tétanos, botulismo, como coadyuvante) y ántrax",
+   "a": "Clostridios: 20 millones de UI al día. Ántrax: al menos 8 millones al día divididos cada 6 h (pueden necesitarse dosis mayores).",
+   "p": "La etiqueta no da dosis pediátrica para estas indicaciones.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Actinomicosis",
+   "a": "Cervicofacial: 1 a 6 millones de UI al día. Torácica o abdominal: 10 a 20 millones al día.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Difteria (coadyuvante de la antitoxina y estado de portador)",
+   "a": "2 a 3 millones de UI al día divididos por 10 a 12 días.",
+   "p": "150.000 a 250.000 UI/kg/día cada 6 h por 7 a 10 días.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Infección gonocócica diseminada (artritis, meningitis, endocarditis) por cepas sensibles",
+   "a": "10 millones de UI al día divididos; duración según la forma.",
+   "p": "Menores de 45 kg: artritis 100.000 UI/kg/día en 4 dosis por 7 a 10 días; meningitis 250.000 UI/kg/día cada 4 h por 10 a 14 días; endocarditis 250.000 UI/kg/día cada 4 h por 4 semanas. Desde 45 kg: 10 millones al día.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
+  },
+  {
+   "i": "Fusoespiroquetosis grave, infecciones por Pasteurella, fiebre por mordedura de rata y fiebre de Haverhill",
+   "a": "Fusoespiroquetosis: 5 a 10 millones al día. Pasteurella (bacteriemia, meningitis): 4 a 6 millones al día por 2 semanas. Mordedura de rata o Haverhill: 12 a 20 millones al día por 3 a 4 semanas.",
+   "p": "Mordedura de rata o Haverhill con endocarditis: 150.000 a 250.000 UI/kg/día cada 4 h por 4 semanas.",
+   "f": "Etiqueta FDA (DailyMed, Pfizerpen)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis y alargar el intervalo con depuración <30 mL/min.",
-  "h": "Sin ajuste.",
-  "e": "Es el tratamiento de elección de la sífilis en el embarazo.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "r": "Etiqueta (tras una dosis de carga completa):\nDepuración (mL/min/1,73 m²) | Mantenimiento\nMás de 10 (urémico) | La mitad de la dosis de carga cada 4 a 5 h\nMenos de 10 | La mitad de la dosis de carga cada 8 a 10 h\nCon hepatopatía y falla renal a la vez se necesita más ajuste. La hemodiálisis baja los niveles.",
+  "h": "Solo ajustar si coexiste falla renal.",
+  "e": "Sin daño fetal en animales; es el tratamiento de elección de la sífilis en el embarazo y de la profilaxis intraparto contra estreptococo del grupo B (CDC).",
+  "l": "Pasa a la leche; precaución (etiqueta), en la práctica compatible.",
+  "g": "Ajusta por función renal; vigila potasio con la sal potásica."
  },
  "ci": [
-  "Alergia grave a penicilinas (anafilaxia)",
-  "Hipersensibilidad a β-lactámicos"
+  "Antecedente de reacción anafiláctica a cualquier penicilina"
  ],
  "fr": [
-  "Reacción local o flebitis",
+  "Dolor o flebitis en el sitio de inyección",
   "Rash",
   "Fiebre",
   "Diarrea"
  ],
  "gr": [
   "Anafilaxia",
-  "Convulsiones con dosis altas o en insuficiencia renal",
-  "Hiperpotasemia (la presentación potásica aporta 1,7 mEq de K por millón de unidades)",
+  "Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica, DRESS, PEGA)",
+  "Hiperpotasemia grave o mortal con dosis IV altas de la sal potásica (1,68 mEq de K por millón)",
+  "Convulsiones y neurotoxicidad con dosis altas o en falla renal",
   "Reacción de Jarisch-Herxheimer en sífilis",
-  "Colitis por C. difficile"
+  "Colitis por Clostridioides difficile"
  ],
  "it": [
   [
    "Probenecid",
-   "sube los niveles"
+   "Bloquea la secreción tubular: sube y prolonga los niveles"
+  ],
+  [
+   "Tetraciclinas y otros bacteriostáticos",
+   "Pueden antagonizar el efecto bactericida"
   ],
   [
    "Metotrexato",
-   "aumenta su toxicidad"
+   "Menor eliminación y más toxicidad (otras fuentes)"
   ],
   [
-   "Anticoagulantes",
-   "puede alterar el INR"
+   "IECA, ARA II, espironolactona, suplementos de K",
+   "Más hiperpotasemia con la sal potásica"
   ]
  ],
  "pres": [
-  "Vial 1.000.000 y 5.000.000 UI (sódica o potásica)"
+  "Vial 1.000.000 y 5.000.000 UI (penicilina G sódica o potásica, polvo para inyección)",
+  "Vial 20.000.000 UI (solo infusión IV, etiqueta FDA)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Pfizerpen (penicilina G potásica para inyección) (DailyMed, Pfizer, dic 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8aaefb6-3f7d-4bc5-b40a-1c58c3054320",
+   "b": "todas las indicaciones con dosis adulto y pediátrica, ajuste renal, reconstitución, potasio, contraindicaciones, advertencias, vida media"
+  },
+  {
+   "t": "Guías de tratamiento de ITS 2021: neurosífilis, sífilis ocular y otosífilis (CDC, jul 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/neurosyphilis.htm",
+   "b": "dosis de neurosífilis"
+  },
+  {
+   "t": "Guías de tratamiento de ITS 2021: sífilis congénita (CDC, 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm",
+   "b": "dosis neonatal y de 1 mes o más en sífilis congénita"
+  },
+  {
+   "t": "Prevent Group B Strep: esquemas antibióticos intraparto (CDC, basado en la guía 2010)",
+   "u": "https://www2.cdc.gov/vaccines/m/gbs3/antibiotics.html",
+   "b": "dosis de profilaxis intraparto contra estreptococo del grupo B"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CE01"
@@ -95,5 +194,28 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Penicilina» viene de Penicillium, el hongo en el que Fleming la vio en 1928 (del latín penicillum, pincel, por la forma de sus conidióforos). «Bencil» nombra su cadena lateral y «cristalina» (acuosa) la distingue de las sales de depósito procaínica y benzatínica.",
+ "pk": {
+  "abs": "IV (o IM); el ácido gástrico la destruye",
+  "vm": "≈42 min (31 a 50) en adultos; 3,2 h en neonatos de 0 a 6 días y 1,4 h desde los 14 días; hasta ≈20 h en anuria",
+  "met": "Poco",
+  "el": "Renal rápida (secreción tubular, bloqueada por probenecid); la hemodiálisis la reduce"
+ },
+ "prep": "Reconstituir con agua estéril o SSN 0,9 %. Frasco de 5 millones: 18,2 mL dan 250.000 UI/mL; 8,2 mL dan 500.000 UI/mL; 3,2 mL dan 1.000.000 UI/mL. Frasco de 20 millones (solo infusión IV): 75 mL, 33 mL u 11,5 mL para esas mismas concentraciones. IM: mantener volumen pequeño (hasta 100.000 UI/mL duele poco). Infusión continua: agregar la dosis diaria al volumen de líquidos del día. Dosis IV de más de 10 millones: infundir lento por el potasio. Refrigerada, la solución dura unos 7 días. Sal potásica: 1,68 mEq de K por millón de UI; sódica (otras fuentes) aporta sodio en lugar de potasio.",
+ "mon": [
+  "Potasio (sal potásica) y sodio (sal sódica)",
+  "Función renal",
+  "Estado neurológico con dosis altas",
+  "Reacción de Jarisch-Herxheimer en las primeras 24 h del tratamiento de sífilis"
+ ],
+ "pre": "Pregunta por alergia a penicilinas y cefalosporinas. Con la sal potásica en dosis altas o en falla renal vigila el potasio y pasa la infusión lento. La etiqueta no recomienda el frasco de 20 millones para dosis menores de 1 millón por dosis.",
+ "com": [
+  "Pfizerpen"
+ ],
+ "pe": [
+  "Tiene vida media de 40 min: por eso cada 4 h o en infusión continua.",
+  "En sífilis congénita, si se pierde más de un día de tratamiento se empieza de nuevo (CDC).",
+  "La penicilina G cristalina, la procaínica y la benzatínica son la misma molécula con distintas sales: solo la cristalina se da IV."
+ ]
 }

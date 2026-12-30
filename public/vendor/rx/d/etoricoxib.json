@@ -29,23 +29,53 @@
  "mech": "Inhibidor selectivo de la COX-2 con una sola toma diaria (vida media de unas 22 h). Mismo riesgo cardiovascular y renal que los demás AINE.",
  "ind": [
   {
-   "i": "Artrosis, artritis reumatoide, espondilitis y gota aguda",
-   "a": "Artrosis 30 a 60 mg al día; artritis reumatoide y espondilitis 90 mg al día; gota aguda 120 mg al día, máximo 8 días. Dolor agudo: 90 mg al día."
+   "i": "Artrosis",
+   "a": "30 mg VO una vez al día; se puede subir a 60 mg al día. Máximo 60 mg al día.",
+   "p": "Contraindicado en menores de 16 años (ficha técnica).",
+   "pr": "VO una vez al día, con o sin alimentos (en ayunas el efecto empieza antes).",
+   "f": "Ficha técnica AEMPS (CIMA, Arcoxia)"
+  },
+  {
+   "i": "Artritis reumatoide y espondilitis anquilosante",
+   "a": "60 mg VO una vez al día; se puede subir a 90 mg al día y, al estabilizarse, volver a 60 mg. Máximo 90 mg al día.",
+   "p": "Contraindicado en menores de 16 años (ficha técnica).",
+   "pr": "VO una vez al día, con o sin alimentos (en ayunas el efecto empieza antes).",
+   "f": "Ficha técnica AEMPS (CIMA, Arcoxia)"
+  },
+  {
+   "i": "Artritis gotosa aguda (dolor e inflamación)",
+   "a": "120 mg VO una vez al día, solo durante el período sintomático agudo y máximo 8 días.",
+   "p": "Contraindicado en menores de 16 años (ficha técnica).",
+   "pr": "VO una vez al día, con o sin alimentos (en ayunas el efecto empieza antes).",
+   "f": "Ficha técnica AEMPS (CIMA, Arcoxia)"
+  },
+  {
+   "i": "Dolor moderado tras cirugía dental (corto plazo)",
+   "a": "90 mg VO una vez al día, máximo 3 días.",
+   "p": "Contraindicado en menores de 16 años (ficha técnica).",
+   "pr": "VO una vez al día, con o sin alimentos (en ayunas el efecto empieza antes).",
+   "f": "Ficha técnica AEMPS (CIMA, Arcoxia)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <30 mL/min.",
-  "h": "Reducir la dosis en insuficiencia hepática; evitar si es grave.",
-  "e": "Evitar desde las 20 semanas.",
-  "l": "Evitar.",
-  "g": "Menor dosis eficaz."
+  "r": "Depuración ≥30 mL/min: sin ajuste. <30 mL/min: contraindicado. La hemodiálisis no lo elimina de forma importante.",
+  "h": "Child-Pugh 5 a 6 (leve): máximo 60 mg al día. Child-Pugh 7 a 9 (moderada): máximo 30 mg al día. Child-Pugh ≥10 o albúmina <25 g/L: contraindicado.",
+  "e": "Contraindicado en todo el embarazo (ficha técnica); en el último trimestre puede causar cierre prematuro del ductus e inercia uterina.",
+  "l": "Contraindicado en la lactancia (ficha técnica).",
+  "g": "Sin ajuste, con precaución."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Úlcera o sangrado digestivo activo",
-  "Hipertensión no controlada",
-  "Enfermedad cardiovascular establecida",
-  "Insuficiencia renal o hepática grave"
+  "Hipersensibilidad al etoricoxib",
+  "Úlcera péptica activa o sangrado digestivo activo",
+  "Broncoespasmo, rinitis, pólipos nasales, angioedema o urticaria tras aspirina, AINE o coxib",
+  "Embarazo y lactancia",
+  "Disfunción hepática grave (albúmina <25 g/L o Child-Pugh ≥10)",
+  "Depuración de creatinina <30 mL/min",
+  "Menores de 16 años",
+  "Enfermedad inflamatoria intestinal",
+  "Insuficiencia cardíaca NYHA II a IV",
+  "Hipertensión mal controlada (PA constantemente >140/90 mmHg)",
+  "Cardiopatía isquémica, enfermedad arterial periférica o enfermedad cerebrovascular establecidas"
  ],
  "fr": [
   "Dispepsia",
@@ -62,28 +92,65 @@
  ],
  "it": [
   [
-   "Anticoagulantes",
-   "aumentan el sangrado"
+   "Warfarina",
+   "120 mg al día suben el INR ≈13 %; vigila el INR al inicio o al cambiar la dosis"
   ],
   [
-   "Antihipertensivos",
-   "menor efecto"
+   "IECA, ARA II y diuréticos",
+   "Riesgo de deterioro renal; hidrata y vigila creatinina"
   ],
   [
-   "Anticonceptivos orales",
-   "aumenta el etinilestradiol"
+   "Anticonceptivos orales y terapia estrogénica",
+   "Sube el etinilestradiol 37 % (60 mg) a 50 a 60 % (120 mg): más riesgo trombótico"
+  ],
+  [
+   "Metotrexato, litio, digoxina",
+   "Suben sus niveles; vigila toxicidad"
+  ],
+  [
+   "Ciclosporina y tacrolimus",
+   "Más nefrotoxicidad"
+  ],
+  [
+   "Rifampicina",
+   "Baja el etoricoxib ≈65 %"
+  ],
+  [
+   "Aspirina en dosis bajas",
+   "No anula su efecto antiplaquetario pero suma riesgo de úlcera"
   ]
  ],
  "pres": [
   "Tabletas 60, 90 y 120 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Ficha técnica de Arcoxia 30, 60, 90 y 120 mg comprimidos (AEMPS CIMA, revisión 05/2021)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/64928/FichaTecnica_64928.html",
+   "b": "indicaciones, dosis por indicación y topes, ajuste hepático y renal, contraindicaciones, embarazo, lactancia, interacciones, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral ≈100 %, pico en ≈1 h",
+  "vm": "≈22 h (estado estable en unos 7 días)",
+  "met": "Hepático, sobre todo CYP3A4",
+  "el": "Orina ≈70 % y heces ≈20 %, como metabolitos"
+ },
+ "mon": [
+  "Presión arterial a las 2 semanas de iniciar y luego periódicamente (puede subirla)",
+  "Función renal y hepática en tratamientos prolongados"
+ ],
+ "pe": [
+  "Es el coxib que más sube la presión arterial: controla la PA a las 2 semanas.",
+  "La dosis de 120 mg es solo para la gota aguda y por 8 días como máximo."
+ ],
+ "et": "Etoricoxib: el sufijo «-coxib» identifica a los inhibidores selectivos de la COX-2.",
  "co": {
   "q": [
    "M01AH05"

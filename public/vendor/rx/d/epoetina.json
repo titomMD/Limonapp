@@ -26,51 +26,114 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Eritropoyetina recombinante que estimula las células progenitoras eritroides. Se usa en anemia por enfermedad renal crónica o por quimioterapia con hemoglobina baja; no con metas de hemoglobina altas.",
+ "mech": "Glucoproteína recombinante idéntica a la eritropoyetina humana que produce el riñón. Se une al receptor de eritropoyetina de los progenitores eritroides en la médula ósea (CFU-E), evita su apoptosis y estimula su proliferación y maduración: sube los reticulocitos en 1 a 2 semanas y la hemoglobina en 2 a 6 semanas. Necesita hierro disponible para funcionar. En la enfermedad renal crónica falta la eritropoyetina endógena; en cáncer y VIH la médula está suprimida. Metas de hemoglobina altas aumentan trombosis, ACV, infarto y muerte.",
  "ind": [
   {
-   "i": "Anemia de la enfermedad renal crónica y de la quimioterapia",
-   "a": "50 a 100 U/kg SC o IV tres veces por semana, titulando para Hb entre 10 y 11 g/dL (no pasar de 11 a 12); con hierro suficiente."
+   "i": "Anemia por enfermedad renal crónica, en diálisis",
+   "a": "Inicia si la Hb es <10 g/dL: 50 a 100 U/kg tres veces por semana IV o SC (IV preferida en hemodiálisis). Reduce o suspende cuando la Hb se acerque o pase de 11 g/dL. Titulación: no subas más de una vez cada 4 semanas; si la Hb sube >1 g/dL en 2 semanas, baja la dosis 25 % o más; si no sube >1 g/dL en 4 semanas, súbela 25 %; si no hay respuesta en 12 semanas, suspende.",
+   "p": "Desde 1 mes de edad: inicia si la Hb es <10 g/dL con 50 U/kg tres veces por semana IV o SC; reduce o suspende si la Hb se acerca o pasa de 12 g/dL.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Anemia por enfermedad renal crónica, sin diálisis",
+   "a": "Considera iniciar solo si la Hb es <10 g/dL, la velocidad de caída hace probable transfundir y se busca reducir transfusiones: 50 a 100 U/kg tres veces por semana IV o SC. Reduce o suspende si la Hb pasa de 10 g/dL. Misma regla de titulación.",
+   "p": "Igual que en diálisis: 50 U/kg tres veces por semana; reduce o suspende si la Hb se acerca o pasa de 12 g/dL.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Anemia por zidovudina en VIH (eritropoyetina endógena ≤500 mU/mL)",
+   "a": "100 U/kg tres veces por semana IV o SC. Si la Hb no sube en 8 semanas, aumenta 50 a 100 U/kg cada 4 a 8 semanas hasta 300 U/kg. Suspende si la Hb pasa de 12 g/dL; suspende del todo si no responde a 300 U/kg en 8 semanas.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Anemia por quimioterapia mielosupresora en tumores no mieloides, con al menos 2 meses más de quimioterapia planeada (no cuando la meta es curar)",
+   "a": "Inicia si la Hb es <10 g/dL: 150 U/kg SC tres veces por semana o 40.000 U SC semanal. Baja 25 % si la Hb sube >1 g/dL en 2 semanas o llega al nivel que evita transfundir. Si en 4 semanas sube <1 g/dL y sigue <10 g/dL, sube a 300 U/kg tres veces por semana o 60.000 U semanal. Suspende si no responde en 8 semanas o al terminar la quimioterapia.",
+   "p": "5 a 18 años: 600 U/kg IV semanal; puede subirse a 900 U/kg semanal (máximo 60.000 U) con los mismos criterios.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Reducir transfusiones en cirugía electiva no cardíaca ni vascular (Hb >10 y ≤13 g/dL)",
+   "a": "300 U/kg SC al día por 15 días (10 días antes, el día de la cirugía y 4 días después), o 600 U/kg SC en 4 dosis: 21, 14 y 7 días antes y el día de la cirugía. Se recomienda profilaxis de trombosis venosa.",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Es la indicación principal; las metas de Hb se definen por diálisis o no. En hemodiálisis se prefiere IV.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Datos humanos limitados; efectos fetales en animales a dosis clínicas. Si se usa, solo viales sin alcohol bencílico.",
+  "l": "Con viales multidosis (alcohol bencílico) la etiqueta aconseja no amamantar durante el tratamiento ni por al menos 2 semanas tras la última dosis; usa viales sin conservante.",
+  "g": "Sin ajuste; más riesgo trombótico y de hipertensión."
  },
  "ci": [
   "Hipertensión no controlada",
-  "Aplasia pura de células rojas por anticuerpos anti-EPO previa",
-  "Hipersensibilidad"
+  "Aplasia pura de células rojas tras tratamiento con cualquier agente estimulante de la eritropoyesis",
+  "Reacción alérgica grave a la epoetina",
+  "Viales multidosis con alcohol bencílico en neonatos, lactantes, embarazo y lactancia"
  ],
  "fr": [
   "Hipertensión",
+  "Artralgia, mialgia",
   "Cefalea",
-  "Dolor articular"
+  "Fiebre, náuseas",
+  "Reacción en el sitio de inyección"
  ],
  "gr": [
-  "Eventos cardiovasculares y trombosis con Hb alta",
-  "Crecimiento tumoral",
-  "Aplasia pura de células rojas"
+  "Muerte, infarto, ACV y tromboembolismo con Hb altas",
+  "Trombosis del acceso vascular",
+  "Progresión o recurrencia tumoral",
+  "Hipertensión y encefalopatía hipertensiva, convulsiones",
+  "Aplasia pura de células rojas por anticuerpos",
+  "Reacciones alérgicas graves y reacciones cutáneas graves"
  ],
  "it": [
   [
    "Hierro",
-   "necesario para la respuesta"
+   "Necesario para la respuesta: corrige el déficit antes y durante"
   ]
  ],
  "pres": [
-  "Vial 2.000, 4.000 y 10.000 UI"
+  "Vial o jeringa prellenada 2.000, 3.000, 4.000 y 10.000 UI",
+  "Vial multidosis 10.000 UI/mL y 20.000 UI/mL (con alcohol bencílico)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Epogen (epoetina alfa) (FDA, Amgen, 2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103234s5378lbl.pdf",
+   "b": "advertencia en recuadro, indicaciones, dosis por indicación en adultos y niños, metas de hemoglobina, titulación, hierro, contraindicaciones, administración, embarazo, lactancia, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Eritropoyetina»: del griego «erythros», rojo, y «poiein», hacer: la hormona que hace glóbulos rojos; «epoetina» es la denominación de la forma recombinante.",
+ "pk": {
+  "abs": "SC: pico en 5 a 24 h; IV inmediata",
+  "vm": "IV en ERC: 4 a 13 h (más larga por vía SC)",
+  "met": "Degradación por unión al receptor y por proteólisis",
+  "el": "Mínima renal"
+ },
+ "prep": "No la agites, no la congeles, no la diluyas y protégela de la luz. Inspecciona antes. Refrigerada a 2 a 8 °C. El vial multidosis (con alcohol bencílico) se descarta 21 días después de abierto y está contraindicado en neonatos, lactantes, embarazo y lactancia: usa en ellos viales sin conservante y no los mezcles con solución salina bacteriostática.",
+ "pre": "Advertencia en recuadro: los agentes estimulantes de la eritropoyesis aumentan el riesgo de muerte, infarto, ACV, tromboembolismo venoso, trombosis del acceso vascular y progresión o recurrencia tumoral. En ERC, buscar Hb >11 g/dL aumentó esos riesgos sin beneficio: usa la menor dosis que evite transfusiones. En cáncer acortó la supervivencia en varios tumores: úsala solo para anemia por quimioterapia y no cuando la meta es curativa. En cirugía, da profilaxis de trombosis venosa. Evalúa el hierro antes y durante: da hierro si la ferritina es <100 mcg/L o la saturación de transferrina <20 %.",
+ "mon": [
+  "Hemoglobina semanal al iniciar y tras cambios de dosis; luego al menos mensual",
+  "Ferritina y saturación de transferrina",
+  "Presión arterial",
+  "Signos de trombosis"
+ ],
+ "com": [
+  "Epogen",
+  "Procrit",
+  "Eprex",
+  "Retacrit (biosimilar)"
+ ],
+ "pe": [
+  "No subas la dosis más de una vez cada 4 semanas: la hemoglobina tarda en responder.",
+  "Sin hierro suficiente no funciona: ferritina <100 o saturación <20 %, da hierro.",
+  "Meta en ERC: evitar transfusiones, no normalizar la hemoglobina."
+ ],
  "co": {
   "q": [
    "B03XA01"

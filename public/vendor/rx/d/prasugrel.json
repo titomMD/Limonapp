@@ -1,0 +1,122 @@
+{
+ "id": "prasugrel",
+ "n": "Prasugrel",
+ "g": [
+  "Prasugrel",
+  "Effient",
+  "Efient"
+ ],
+ "atc": [
+  "B01AC22"
+ ],
+ "cl": "Antiagregante tienopiridínico, antagonista irreversible del receptor P2Y12 (profármaco)",
+ "mc": "p2y12",
+ "us": [
+  "antiagreg"
+ ],
+ "es": [
+  "cardio",
+  "uci",
+  "medint"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "sangrado",
+  "alto_riesgo"
+ ],
+ "et": "El sufijo «-grel» agrupa a los antiagregantes que bloquean el receptor P2Y12 (clopidogrel, prasugrel, ticagrelor, cangrelor); «-grel» viene de «agregación».",
+ "mech": "Es un profármaco que se activa en un solo paso por CYP3A4 y CYP2B6 (más eficiente que el clopidogrel, que necesita dos pasos y depende del CYP2C19). Su metabolito activo se une de forma irreversible al receptor P2Y12 de la plaqueta e impide que el ADP active la glucoproteína IIb/IIIa: la plaqueta queda inhibida toda su vida (7 a 10 días). Por eso inhibe más, más rápido y con menos variabilidad que el clopidogrel, pero sangra más.",
+ "pk": {
+  "abs": "Oral rápida; inhibición plaquetaria a los 30 min de la carga (otras fuentes)",
+  "vm": "Metabolito activo ≈7 h (el efecto dura la vida de la plaqueta)",
+  "met": "Hidrólisis intestinal y activación por CYP3A4 y CYP2B6",
+  "el": "Renal ≈68 % y fecal ≈27 % como metabolitos inactivos (otras fuentes)"
+ },
+ "ind": [
+  {
+   "i": "Síndrome coronario agudo (angina inestable, IAM sin elevación del ST o con elevación del ST) manejado con intervención coronaria percutánea: reducción de eventos trombóticos, incluida la trombosis del stent",
+   "a": "Carga de 60 mg VO, luego 10 mg una vez al día, con o sin alimentos, junto con aspirina 75 a 325 mg al día. Peso menor de 60 kg: considera 5 mg al día. Mayores de 75 años: en general no se recomienda (salvo alto riesgo con diabetes o infarto previo; la ficha europea propone 5 mg al día en ese caso, no contrastada aquí). Duración de la doble antiagregación según guía (habitualmente hasta 12 meses; no contrastado aquí).",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "pr": "En pacientes que reciben morfina, la absorción del metabolito activo se retrasa y reduce; considera un antiagregante parenteral si se necesita efecto rápido. La tableta puede triturarse por sonda (otras fuentes).",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste en falla renal leve a moderada; poca experiencia en enfermedad renal terminal.",
+  "h": "Sin ajuste en falla hepática leve a moderada; en falla hepática grave hay poca experiencia y más riesgo de sangrado (otras fuentes).",
+  "e": "Sin datos suficientes; úsalo solo si el beneficio lo justifica.",
+  "l": "Se desconoce si pasa a la leche.",
+  "g": "Mayores de 75 años: no recomendado en general (más sangrado mortal e intracraneal), salvo alto riesgo (diabetes o infarto previo)."
+ },
+ "ci": [
+  "Sangrado patológico activo (úlcera péptica sangrante, hemorragia intracraneal)",
+  "Antecedente de accidente isquémico transitorio o ACV",
+  "Hipersensibilidad grave al prasugrel (incluido angioedema)"
+ ],
+ "fr": [
+  "Sangrado menor (epistaxis, equimosis)",
+  "Hipertensión",
+  "Cefalea",
+  "Dolor de espalda",
+  "Disnea",
+  "Náuseas"
+ ],
+ "gr": [
+  "Sangrado grave y mortal, incluida hemorragia intracraneal",
+  "Púrpura trombocitopénica trombótica",
+  "Hipersensibilidad y angioedema (también en alérgicos a otras tienopiridinas)",
+  "Trombosis del stent, infarto y muerte si se suspende antes de tiempo"
+ ],
+ "it": [
+  [
+   "Warfarina y otros anticoagulantes",
+   "Más sangrado"
+  ],
+  [
+   "AINE de uso crónico",
+   "Más sangrado digestivo"
+  ],
+  [
+   "Fibrinolíticos",
+   "Más sangrado; no se ha estudiado bien la combinación"
+  ],
+  [
+   "Morfina y otros opioides",
+   "Retrasan y reducen la absorción del metabolito activo"
+  ]
+ ],
+ "mon": [
+  "Signos de sangrado y hemoglobina",
+  "Plaquetas si hay sospecha de púrpura trombocitopénica trombótica (anemia, esquistocitos, trombocitopenia)",
+  "Adherencia: no suspender sin hablar con cardiología"
+ ],
+ "ant": "No hay antídoto. Ante sangrado grave: transfusión de plaquetas (las plaquetas nuevas pueden inhibirse si el metabolito sigue circulando, en las primeras horas) y medidas de soporte (otras fuentes).",
+ "pre": "Advertencia en recuadro: sangrado grave o mortal. No lo uses en sangrado activo ni con antecedente de AIT o ACV. En general no se recomienda en mayores de 75 años. No lo inicies si es probable una revascularización quirúrgica urgente; suspéndelo al menos 7 días antes de cualquier cirugía si es posible. Otros factores de riesgo de sangrado: peso <60 kg, anticoagulantes, AINE, fibrinolíticos.",
+ "pres": [
+  "Tabletas recubiertas de 5 mg y 10 mg"
+ ],
+ "com": [
+  "Effient",
+  "Efient"
+ ],
+ "pe": [
+  "Tres situaciones en que no conviene: ACV o AIT previo, edad ≥75 años y peso <60 kg (en este último, 5 mg).",
+  "En TRITON-TIMI 38, frente al clopidogrel redujo eventos isquémicos (sobre todo infarto no fatal) pero aumentó el sangrado.",
+  "Suspende 7 días antes de cirugía (clopidogrel 5 días; ticagrelor 3 a 5 días según la ficha de cada uno)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de prasugrel tabletas (DailyMed, American Health Packaging, actualización 3/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35aa7f3e-bbd8-4eae-b61f-29d1abca2224",
+   "b": "indicación, carga y mantenimiento, ajuste por peso, advertencia en recuadro, contraindicaciones, interacciones, farmacología, poblaciones especiales"
+  }
+ ],
+ "rev": "2026-12-30"
+}

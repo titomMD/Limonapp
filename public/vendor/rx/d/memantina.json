@@ -25,48 +25,92 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Antagonista no competitivo del receptor NMDA de baja afinidad: reduce la excitotoxicidad por glutamato. Para el alzhéimer moderado a grave, sola o con un inhibidor de la colinesterasa.",
+ "mech": "Antagonista no competitivo de baja afinidad del receptor NMDA (bloquea el canal abierto). En el alzhéimer, la activación tónica excesiva del receptor por glutamato causa ruido sináptico y excitotoxicidad; la memantina lo reduce sin bloquear la transmisión fisiológica por su baja afinidad y salida rápida del canal.",
  "ind": [
   {
-   "i": "Enfermedad de Alzheimer moderada a grave",
-   "a": "5 mg VO al día; subir 5 mg por semana hasta 10 mg cada 12 h (20 mg al día)."
+   "i": "Demencia tipo Alzheimer moderada a grave (sola o con un inhibidor de colinesterasa)",
+   "a": "Titulación con al menos 1 semana entre cada paso:\n- Semana 1: 5 mg una vez al día\n- Semana 2: 5 mg cada 12 h (10 mg al día)\n- Semana 3: 5 mg y 10 mg en tomas separadas (15 mg al día)\n- Semana 4 en adelante: 10 mg cada 12 h (20 mg al día, dosis objetivo)\nFalla renal grave (depuración 5 a 29 mL/min por Cockcroft-Gault): dosis objetivo 5 mg cada 12 h.\nSi se omiten varios días, reiniciar con dosis menor y volver a titular.",
+   "p": "No aprobada en niños; dos estudios en autismo de 6 a 12 años no mostraron eficacia (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: máximo 10 mg al día.",
-  "h": "Sin ajuste leve a moderado.",
-  "l": "No aplica.",
-  "g": "Sin ajuste fijo."
+  "r": "Depuración (mL/min) | Dosis objetivo\n30 o más | 10 mg cada 12 h\n5 a 29 | 5 mg cada 12 h",
+  "h": "Leve a moderada: sin ajuste. Grave: cautela (no estudiada).",
+  "e": "Sin datos humanos adecuados; en ratas, menor osificación y peso fetal a dosis altas.",
+  "l": "Sin datos sobre paso a la leche.",
+  "g": "Ajustar según la depuración de creatinina."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a memantina o a excipientes"
  ],
  "fr": [
   "Mareo",
   "Cefalea",
   "Estreñimiento",
-  "Somnolencia"
+  "Confusión",
+  "Somnolencia",
+  "Hipertensión"
  ],
  "gr": [
   "Convulsiones",
-  "Confusión"
+  "Confusión o agitación",
+  "Alucinaciones"
  ],
  "it": [
   [
-   "Ketamina y dextrometorfano",
-   "antagonistas NMDA, efectos aditivos"
+   "Alcalinizantes urinarios (acetazolamida, bicarbonato de sodio)",
+   "Menos eliminación y más niveles; usar con cautela"
+  ],
+  [
+   "Otros antagonistas NMDA (amantadina, ketamina, dextrometorfano)",
+   "No evaluados; usar con cautela por efectos aditivos"
+  ],
+  [
+   "Fármacos con secreción tubular catiónica (metformina, cimetidina, hidroclorotiazida, triamtereno, quinidina)",
+   "Pueden cambiar los niveles de ambos"
+  ],
+  [
+   "Donepezilo",
+   "Sin interacción farmacocinética; se combinan"
   ]
  ],
  "pres": [
-  "Tabletas 10 y 20 mg"
+  "Tabletas 10 mg",
+  "Tabletas 5 mg",
+  "Solución oral y cápsulas de liberación prolongada (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de memantina clorhidrato tabletas (DailyMed, Ajanta Pharma, nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=292671f2-f221-4a3d-a110-a266a9527e04",
+   "b": "indicación, titulación, ajuste renal y hepático, advertencias, farmacocinética, interacciones, embarazo, lactancia, pediatría"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral completa; pico en 3 a 7 h; la comida no la afecta",
+  "vm": "60 a 80 h",
+  "met": "Metabolismo hepático parcial, sin papel importante de CYP450. Unión a proteínas 45 %",
+  "el": "Renal, 48 % sin cambios, con secreción tubular activa. La orina alcalina (pH 8) reduce la depuración cerca de 80 % y la acumula"
+ },
+ "pre": "Las condiciones que alcalinizan la orina (acidosis tubular renal, infección urinaria por Proteus, dietas vegetarianas estrictas, uso de bicarbonato o acetazolamida) aumentan los niveles. Precaución en epilepsia.",
+ "mon": [
+  "Función renal (depuración) para la dosis objetivo",
+  "Confusión o mareo al subir la dosis",
+  "Cognición y función a los 3 a 6 meses"
+ ],
+ "pe": [
+  "Se combina con donepezilo en alzhéimer moderado a grave: actúan por mecanismos distintos y sin interacción.",
+  "Revisar el pH urinario si sube la toxicidad sin explicación: la orina alcalina la acumula.",
+  "Si se suspende varios días, no reiniciar con la dosis plena."
+ ],
+ "et": "Químicamente es 3,5-dimetil-1-adamantanamina, un derivado de la amantadina (núcleo adamantano).",
  "co": {
   "q": [
    "N06DX01"

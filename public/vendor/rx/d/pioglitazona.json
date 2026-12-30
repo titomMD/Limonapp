@@ -1,0 +1,152 @@
+{
+ "id": "pioglitazona",
+ "n": "Pioglitazona",
+ "g": [
+  "Pioglitazona",
+  "Actos",
+  "Glustin",
+  "Zactos",
+  "Pioglitazona + metformina"
+ ],
+ "atc": [
+  "A10BG03"
+ ],
+ "cl": "Tiazolidinediona (glitazona), sensibilizador de insulina",
+ "mc": "tzd",
+ "us": [
+  "dm",
+  "hepato"
+ ],
+ "es": [
+  "endo",
+  "medint",
+  "gastro",
+  "famil"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "hepatotox",
+  "cyp"
+ ],
+ "et": "«Glitazona» viene de las tiazolidinedionas (anillo tiazolidina con dos grupos cetona) que bajan la glucosa; «pio-» es un prefijo propio sin significado químico.",
+ "mech": "Agonista del receptor nuclear PPAR-gamma, sobre todo en el tejido adiposo. Cambia la expresión de genes que aumentan la captación de glucosa y la sensibilidad a la insulina en grasa, músculo e hígado, redistribuye grasa del hígado y las vísceras al tejido subcutáneo y baja los ácidos grasos libres. Solo funciona si hay insulina endógena. No causa hipoglucemia sola. Retiene sodio y agua en el túbulo colector, de ahí el edema y el riesgo de insuficiencia cardíaca.",
+ "pk": {
+  "abs": "Oral, buena absorción, con o sin comida",
+  "vm": "Pioglitazona 3 a 7 h; metabolitos activos 16 a 24 h (efecto completo tarda semanas)",
+  "met": "Hepático por CYP2C8 (y CYP3A4 en menor grado); los inhibidores de CYP2C8 triplican su exposición",
+  "el": "Heces y bilis principalmente"
+ },
+ "ind": [
+  {
+   "i": "Diabetes mellitus tipo 2 en adultos (sola o con metformina, sulfonilurea o insulina)",
+   "a": "Inicio 15 o 30 mg VO una vez al día. Subir de 15 en 15 mg según la HbA1c. Máximo 45 mg una vez al día. Con insuficiencia cardíaca NYHA I o II, iniciar con 15 mg. Con gemfibrozilo u otro inhibidor fuerte de CYP2C8, máximo 15 mg al día. Con insulina, bajar la insulina 10 a 25 % si aparece hipoglucemia; con sulfonilurea, bajar la sulfonilurea.",
+   "p": "No recomendada en menores de 18 años: seguridad y eficacia no establecidas (etiqueta).",
+   "pr": "Con o sin comida. Pedir pruebas hepáticas antes de iniciar.",
+   "f": "Etiqueta FDA (DailyMed, rev. 6/2025)"
+  },
+  {
+   "i": "Esteatohepatitis asociada a disfunción metabólica (MASH, antes EHNA) en personas con prediabetes o diabetes tipo 2 (uso fuera de etiqueta)",
+   "a": "30 a 45 mg VO una vez al día, la dosis usada en los ensayos. 15 mg al día causa menos aumento de peso y se está estudiando. Pesar beneficio contra aumento de peso, edema, pérdida ósea e insuficiencia cardíaca.",
+   "p": "No se usa en niños.",
+   "f": "Revisión de Cusi y colaboradores (PMC10877217, ~2024) que resume las guías AASLD y AACE"
+  }
+ ],
+ "aj": {
+  "r": "La etiqueta no pide ajuste por función renal. Retiene líquidos: cuidado en ERC con sobrecarga de volumen.",
+  "h": "Pedir transaminasas antes de iniciar. No iniciar si hay enfermedad hepática activa o ALT mayor de 2,5 veces el límite superior (práctica habitual, sin verificar); si aparece daño hepático, suspender y estudiar, y no reiniciar si no hay otra causa.",
+  "e": "Datos humanos limitados. La diabetes mal controlada es un riesgo; en el embarazo se prefiere insulina.",
+  "l": "Sin datos en leche humana; pasa a la leche de rata. Se prefiere otra opción.",
+  "g": "Más riesgo de edema, insuficiencia cardíaca y fracturas; empezar con 15 mg."
+ },
+ "ci": [
+  "Inicio en insuficiencia cardíaca NYHA III o IV",
+  "Hipersensibilidad a la pioglitazona",
+  "No usar en cáncer de vejiga activo (advertencia)",
+  "No sirve en diabetes tipo 1 ni en cetoacidosis"
+ ],
+ "fr": [
+  "Edema periférico",
+  "Aumento de peso",
+  "Infección respiratoria alta, cefalea, sinusitis",
+  "Mialgia",
+  "Anemia leve por hemodilución"
+ ],
+ "gr": [
+  "Insuficiencia cardíaca congestiva nueva o empeorada (advertencia en recuadro)",
+  "Cáncer de vejiga",
+  "Fracturas, sobre todo en mujeres (miembros distales)",
+  "Edema macular diabético",
+  "Falla hepática (reportes poscomercialización)",
+  "Hipoglucemia si se combina con insulina o sulfonilurea"
+ ],
+ "it": [
+  [
+   "Gemfibrozilo y otros inhibidores fuertes de CYP2C8",
+   "Triplican la exposición: máximo 15 mg al día"
+  ],
+  [
+   "Rifampicina y otros inductores de CYP2C8",
+   "Bajan el nivel; ajustar el tratamiento de la diabetes"
+  ],
+  [
+   "Insulina",
+   "Más edema e insuficiencia cardíaca y más hipoglucemia; vigilar y bajar insulina 10 a 25 % si hace falta"
+  ],
+  [
+   "Sulfonilureas",
+   "Hipoglucemia; bajar la sulfonilurea"
+  ],
+  [
+   "Topiramato",
+   "Puede bajar la exposición a pioglitazona"
+  ]
+ ],
+ "mon": [
+  "Peso, edema y síntomas de insuficiencia cardíaca, sobre todo al iniciar o subir la dosis",
+  "Transaminasas antes de iniciar y si hay síntomas hepáticos",
+  "HbA1c cada 3 meses (el efecto pleno tarda 8 a 12 semanas)",
+  "Examen de ojos periódico (edema macular)",
+  "Hematuria o síntomas urinarios (cáncer de vejiga)",
+  "Salud ósea en mujeres"
+ ],
+ "pre": "Advertencia en recuadro: las tiazolidinedionas causan o empeoran la insuficiencia cardíaca. No recomendada en insuficiencia cardíaca sintomática; contraindicado iniciarla en NYHA III o IV. Si aparece insuficiencia cardíaca, manejarla y considerar suspender o bajar la dosis.",
+ "pres": [
+  "Tabletas 15 mg",
+  "Tabletas 30 mg",
+  "Tabletas 45 mg",
+  "Combinación con metformina (según país)"
+ ],
+ "com": [
+  "Actos"
+ ],
+ "pe": [
+  "No baja la glucosa sola por debajo de lo normal: la hipoglucemia aparece cuando se combina.",
+  "Es de las pocas opciones con beneficio histológico en MASH en diabéticos.",
+  "El efecto completo tarda 2 a 3 meses: no subir la dosis antes de ver la HbA1c."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de pioglitazona tabletas (DailyMed, Rising Pharma / Bryant Ranch, rev. 6/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6397fb4c-081b-4abd-ab4b-0a3fbf99e663",
+   "b": "advertencia en recuadro, indicación, dosis de inicio, máxima y con inhibidores de CYP2C8, contraindicaciones, advertencias, interacciones, embarazo, lactancia, uso pediátrico, presentaciones"
+  },
+  {
+   "t": "Cusi K y col., artículo sobre manejo de MASH en diabetes tipo 2 (PubMed Central, ~2024)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10877217",
+   "b": "uso en MASH: dosis de 30 a 45 mg de los ensayos, cuidados"
+  },
+  {
+   "t": "Guía práctica AASLD sobre MASLD (2023)",
+   "u": "https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-metabolic-dysfunction-associated-steatotic",
+   "b": "guía de referencia sobre MASH (no abierta en detalle)"
+  }
+ ],
+ "rev": "2026-12-30"
+}

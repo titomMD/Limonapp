@@ -16,7 +16,6 @@
  "es": [
   "psiq",
   "neuro",
-  "medint",
   "medint"
  ],
  "via": [
@@ -27,26 +26,34 @@
  "al": [
   "anticolinergico"
  ],
- "mech": "Bloquea los receptores muscarínicos en el estriado y restablece el equilibrio con la dopamina. Revierte la distonía aguda y el parkinsonismo inducidos por antipsicóticos.",
+ "mech": "Anticolinérgico de acción central: bloquea los receptores muscarínicos (sobre todo M1) del cuerpo estriado. Cuando un antipsicótico bloquea los receptores D2, la acetilcolina estriatal queda sin freno y aparecen distonía y parkinsonismo; el biperideno restablece ese equilibrio entre dopamina y acetilcolina.",
  "ind": [
   {
-   "i": "Distonía aguda y parkinsonismo por antipsicóticos",
-   "a": "Distonía aguda: 2,5 a 5 mg IM o IV lento (máximo 10 mg al día). Parkinsonismo: 2 mg VO cada 8 a 12 h.",
-   "p": "0,04 mg/kg IM."
+   "i": "Síntomas extrapiramidales por neurolépticos y fármacos similares: distonía aguda, acatisia, parkinsonismo",
+   "a": "IM o IV lenta: 2,5 a 5 mg (0,5 a 1 mL de la ampolla de 5 mg/mL) en dosis única; si hace falta, repetir a los 30 min. Máximo 10 a 20 mg al día. Si los síntomas ceden durante la inyección, detenerla. Continuar luego por vía oral (comprimidos 2 mg; la pauta oral habitual de 2 mg cada 8 a 12 h está sin verificar).",
+   "p": "Ficha española: no establecida la seguridad ni la eficacia en menores de 18 años. La dosis de 0,04 mg/kg IM que aparece en algunas referencias pediátricas quedó sin verificar.",
+   "pr": "IV siempre lenta. Desechar lo que sobre de la ampolla abierta.",
+   "f": "Ficha técnica AEMPS de Akinetón 5 mg/mL inyectable (jun 2019)"
+  },
+  {
+   "i": "Síndromes parkinsonianos, sobre todo con rigidez y temblor (incluidas las crisis oculógiras)",
+   "a": "Casos graves o crisis oculógiras: iniciar con 10 a 20 mg al día IM o IV lenta (2 a 4 mL), repartidos en varias dosis a lo largo del día. Empezar bajo y subir según respuesta; suspender de forma gradual.",
+   "p": "No establecido en menores de 18 años (ficha española).",
+   "f": "Ficha técnica AEMPS de Akinetón 5 mg/mL inyectable (jun 2019)"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Cautela.",
-  "e": "Si es necesario.",
-  "l": "Evitar.",
-  "g": "Evitar (criterios de Beers): delirio y retención."
+  "r": "Sin datos farmacocinéticos: iniciar con la menor dosis y ajustar (ficha española).",
+  "h": "Sin datos farmacocinéticos: iniciar con la menor dosis y ajustar (ficha española).",
+  "e": "Se desconoce si causa daño fetal: solo si es claramente necesario.",
+  "l": "Probablemente pasa a la leche: interrumpir la lactancia durante el tratamiento (ficha española).",
+  "g": "Cautela, sobre todo con lesión cerebral orgánica o tendencia a convulsiones; los anticolinérgicos están en la lista de Beers (delirium, retención urinaria, estreñimiento)."
  },
  "ci": [
+  "Hipersensibilidad al biperideno o a los excipientes",
   "Glaucoma de ángulo cerrado",
-  "Obstrucción gastrointestinal",
-  "Megacolon",
-  "Retención urinaria"
+  "Obstrucción gastrointestinal, megacolon o íleo",
+  "Retención urinaria por obstrucción (otras fuentes)"
  ],
  "fr": [
   "Boca seca",
@@ -56,31 +63,62 @@
   "Retención urinaria"
  ],
  "gr": [
-  "Delirium y alucinaciones",
+  "Delirium, confusión y alucinaciones (sobre todo en ancianos)",
   "Taquicardia",
-  "Íleo"
+  "Íleo y retención urinaria",
+  "Convulsiones en pacientes predispuestos",
+  "Potencial de abuso por efecto euforizante (otras fuentes)"
  ],
  "it": [
   [
-   "Otros anticolinérgicos",
-   "suma de efectos"
+   "Otros anticolinérgicos (tricíclicos, antihistamínicos, clozapina)",
+   "Suma de efectos anticolinérgicos"
   ],
   [
    "Levodopa",
-   "puede aumentar la discinesia"
+   "Puede aumentar las discinesias"
+  ],
+  [
+   "Metoclopramida",
+   "Antagonismo en el tubo digestivo"
   ]
  ],
  "pres": [
   "Tabletas 2 mg",
-  "Ampolla 5 mg/mL"
+  "Ampolla 5 mg/mL (1 mL)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Ficha técnica de Akinetón 5 mg/mL solución inyectable (AEMPS CIMA, jun 2019)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/28994/FT_28994.html",
+   "b": "indicaciones, dosis IM e IV, máximos, pediatría, ancianos, contraindicaciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Biperideno» alude a su estructura química: un anillo bicíclico (biciclohepteno) y un grupo piperidino. «Akinetón» viene del griego a- (sin) y kínesis (movimiento), por la acinesia parkinsoniana que trata.",
+ "pk": {
+  "abs": "IM o IV: efecto en minutos",
+  "vm": "IV: bifásica, 1,5 h (rápida) y 24 h (terminal); oral 11 a 24 h",
+  "met": "Hepático",
+  "el": "Renal y biliar como metabolitos; unión a proteínas ≈95 %"
+ },
+ "mon": [
+  "Respuesta a los 10 a 30 min de la dosis parenteral",
+  "Estado mental en ancianos",
+  "Diuresis y tránsito intestinal",
+  "Presión intraocular si hay riesgo de glaucoma"
+ ],
+ "ant": "La intoxicación anticolinérgica grave se trata con soporte; la fisostigmina se reserva para casos seleccionados (otras fuentes).",
+ "pe": [
+  "La distonía aguda suele ceder en minutos tras la dosis IM o IV: si no, repite a los 30 min.",
+  "No lo des de forma rutinaria con todo antipsicótico: úsalo cuando aparezcan síntomas extrapiramidales o hay alto riesgo.",
+  "Retirarlo de golpe puede rebotar el parkinsonismo."
+ ],
  "co": {
   "q": [
    "N04AA02"

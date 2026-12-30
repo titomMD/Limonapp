@@ -39,35 +39,46 @@
  "ind": [
   {
    "i": "Gota crónica e hiperuricemia",
-   "a": "Empezar con 100 mg VO al día y subir de a 100 mg cada semana hasta lograr ácido úrico <6 mg/dL; máximo 800 mg al día. Empezar con profilaxis contra brotes (colchicina o AINE).",
-   "p": "No establecida en gota."
+   "a": "Empezar con 100 mg VO al día y subir de a 100 mg cada semana hasta ácido úrico ≤6 mg/dL; máximo 800 mg al día. Control habitual: gota leve 200 a 300 mg al día; gota tofácea moderada a grave 400 a 600 mg al día. Con falla renal la dosis inicial es menor (ver ajuste renal) y se sube de a 50 mg cada 2 a 4 semanas. Iniciar profilaxis de brotes (colchicina o AINE) y mantenerla hasta normalizar el ácido úrico y varios meses sin brotes. Si viene de un uricosúrico, bajar este en varias semanas mientras se sube el alopurinol.",
+   "p": "No establecida en gota (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, alopurinol, rev abr 2025)"
   },
   {
    "i": "Hiperuricemia asociada a tratamiento oncológico",
-   "a": "300 a 800 mg VO al día.",
-   "p": "100 mg/m² VO cada 8 a 12 h (equivale a 10 mg/kg al día; máximo 800 mg al día). Algunas referencias usan la dosis de adulto desde los 11 años. No se ha estudiado con depuración <20 mL/min ni en diálisis."
+   "a": "300 a 800 mg VO al día. Iniciar 24 a 48 h antes de la quimioterapia y suspender cuando pase el riesgo de lisis (unos 2 a 3 días después de iniciarla). Ajuste renal propio de esta indicación: TFG 10 a 20 mL/min 200 mg al día; <10 mL/min 100 mg al día; diálisis 50 mg cada 12 h o 100 mg cada 24 h.",
+   "p": "100 mg/m² VO cada 8 a 12 h (equivale a 10 mg/kg al día; máximo 800 mg al día). Si la superficie corporal es <0,5 m², considerar otra formulación.",
+   "f": "Etiqueta FDA (DailyMed, alopurinol, rev abr 2025)",
+   "k": {
+    "lo": 3.3,
+    "hi": 5,
+    "int": "cada 8 a 12 h (10 mg/kg/día)",
+    "maxd": "800 mg al día"
+   }
   },
   {
    "i": "Errores congénitos del metabolismo de purinas, como déficit de HPRT o de APRT (fuera de etiqueta)",
    "a": "No aplica.",
-   "p": "Lo define el especialista. Datos de series:\n- Déficit de HPRT: media de 6,4 mg/kg al día. El exceso puede causar cálculos de xantina; ajustar con la oxipurina en orina.\n- Déficit de APRT: 25 a 200 mg al día (mediana 100 mg). Protege la función renal si se empieza en la infancia."
+   "p": "Lo define el especialista. Datos de series:\n- Déficit de HPRT: media de 6,4 mg/kg al día. El exceso puede causar cálculos de xantina; ajustar con la oxipurina en orina.\n- Déficit de APRT: 25 a 200 mg al día (mediana 100 mg). Protege la función renal si se empieza en la infancia. (sin verificar)",
+   "f": "Series de casos (resumen previo con MediSearch, oct 2026; sin verificar en esta revisión)"
   },
   {
    "i": "Cálculos de oxalato de calcio recurrentes con hiperuricosuria",
-   "a": "200 a 300 mg VO al día, en una o varias tomas.",
-   "p": "No establecida."
+   "a": "200 a 300 mg VO al día, en una toma o dividida; ajustar según el urato en orina de 24 h. Sin datos para dar dosis en insuficiencia renal.",
+   "p": "No establecida.",
+   "f": "Etiqueta FDA (DailyMed, alopurinol, rev abr 2025)"
   }
  ],
  "aj": {
-  "r": "Dosis inicial en gota, según la filtración glomerular (TFG, mL/min):\nTFG | Dosis inicial\nMás de 60 | Sin cambio\n30 a 60 | 50 mg al día\n15 a 30 | 50 mg día por medio\n5 a 15 | 50 mg dos veces por semana\nMenos de 5 | 50 mg una vez por semana\nSubir de a 50 mg cada 2 a 4 semanas.\nHiperuricemia por tratamiento oncológico:\nTFG | Dosis\n20 a 60 | Sin cambio\n10 a 20 | 200 mg al día\nMenos de 10 | 100 mg al día\nDiálisis | 50 mg c/12 h o 100 mg c/24 h\nCálculos de oxalato de calcio: no hay datos suficientes para dar dosis con insuficiencia renal.",
+  "r": "Dosis inicial en gota, según la filtración glomerular (TFG, mL/min):\nTFG | Dosis inicial\nMás de 60 | Sin cambio\n30 a 60 | 50 mg al día\n15 a 30 | 50 mg día por medio\n5 a 15 | 50 mg dos veces por semana\nMenos de 5 | 50 mg una vez por semana\nSubir de a 50 mg cada 2 a 4 semanas.\nHiperuricemia por tratamiento oncológico:\nTFG | Dosis\n20 a 60 | Sin cambio\n10 a 20 | 200 mg al día\nMenos de 10 | 100 mg al día\nDiálisis | 50 mg c/12 h o 100 mg c/24 h\nCálculos de oxalato de calcio: no hay datos suficientes para dar dosis con insuficiencia renal.\nNiños con enfermedad renal crónica estadio 1 a 3: se usaron 5 mg/kg al día con seguridad en un estudio; en enfermedad avanzada o diálisis pediátrica no hay evidencia directa (dato previo, sin verificar).",
   "h": "Precaución; vigilar transaminasas.",
-  "e": "Usar solo si es necesario.",
-  "l": "Pasa a la leche; precaución.",
-  "g": "Empezar con dosis menor por la función renal.\nNiños con enfermedad renal crónica 1 a 3: se usaron 5 mg/kg al día con seguridad en un estudio.\nEnfermedad avanzada o diálisis pediátrica: no hay evidencia directa."
+  "e": "La etiqueta actual dice que puede causar daño fetal (datos humanos limitados; sin teratogenicidad en ratas ni conejos).",
+  "l": "La etiqueta actual aconseja no amamantar durante el tratamiento y hasta 1 semana después de la última dosis.",
+  "g": "Empezar con dosis menor según la función renal."
  },
  "ci": [
-  "Hipersensibilidad a alopurinol",
-  "Reacción cutánea grave previa al fármaco"
+  "Hipersensibilidad al alopurinol o sus componentes",
+  "Reacción cutánea grave previa al fármaco",
+  "No usar en portadores de HLA-B*58:01 salvo que el beneficio supere claramente el riesgo (no es contraindicación formal)"
  ],
  "fr": [
   "Rash",
@@ -84,15 +95,19 @@
  "it": [
   [
    "Azatioprina o mercaptopurina",
-   "Reducir su dosis a 1/3 o 1/4; riesgo de mielosupresión"
+   "Con 300 a 600 mg al día de alopurinol, bajar su dosis a un tercio o un cuarto; riesgo de mielosupresión"
   ],
   [
-   "Ampicilina o amoxicilina",
-   "Más rash"
+   "Pegloticasa",
+   "No iniciar o suspender el alopurinol (enmascara la pérdida de respuesta)"
   ],
   [
-   "Tiazidas",
-   "Más riesgo de hipersensibilidad y falla renal"
+   "Capecitabina y fluorouracilo",
+   "Evitar la combinación"
+  ],
+  [
+   "Tiazidas, ampicilina, amoxicilina, bendamustina",
+   "Más reacciones cutáneas"
   ],
   [
    "Warfarina, ciclosporina",
@@ -120,11 +135,16 @@
   "Hidratación abundante: meta de diuresis ≥2 L al día."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
  "src": [
+  {
+   "t": "Etiqueta de alopurinol tabletas (DailyMed, Cardinal Health, fabricante Zydus, revisión abr 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2462b4b5-8313-4e4d-93ac-839de4a29520",
+   "b": "dosis por indicación, pediatría oncológica, ajuste renal por TFG, embarazo, lactancia, HLA-B*58:01, interacciones"
+  },
   {
    "t": "Etiqueta de alopurinol tabletas (DailyMed, A-S Medication Solutions, 12 oct 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb1cb8ea-cf1c-4ad3-afeb-c11986f0e9bc",
@@ -136,7 +156,7 @@
    "b": "pediatría, guías EAU/ESPU, series"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "M04AA01"

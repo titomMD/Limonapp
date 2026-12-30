@@ -4,7 +4,8 @@
  "g": [
   "Semaglutida",
   "Ozempic",
-  "Wegovy"
+  "Wegovy",
+  "Rybelsus"
  ],
  "atc": [
   "A10BJ06"
@@ -12,34 +13,61 @@
  "cl": "Agonista del receptor de GLP-1",
  "mc": "glp1",
  "us": [
-  "dm"
+  "dm",
+  "hepato"
  ],
  "es": [
   "endo",
-  "medint"
+  "medint",
+  "cardio",
+  "nefro",
+  "pediatria",
+  "gastro"
  ],
  "via": [
   "sc",
   "vo"
  ],
  "al": [],
- "mech": "Agonista de GLP-1 de aplicación semanal (vida media de unos 7 días). Gran efecto en la glucemia y en el peso; reduce eventos cardiovasculares y, en enfermedad renal diabética, la progresión.",
+ "mech": "Análogo de GLP-1 (94 % de homología) con una sustitución que lo protege de la DPP-4 y una cadena de ácido graso que se une a la albúmina: vida media de una semana. Activa el receptor de GLP-1: más insulina dependiente de glucosa, menos glucagón, vaciamiento gástrico más lento y menos apetito. Reduce eventos cardiovasculares mayores y, en diabetes con enfermedad renal crónica, la progresión renal (estudio FLOW).",
  "ind": [
   {
-   "i": "Diabetes tipo 2",
-   "a": "0,25 mg SC una vez por semana por 4 semanas; luego 0,5 mg y, si hace falta, 1 mg o 2 mg semanal."
+   "i": "Diabetes mellitus tipo 2 en adultos (glucemia); reducción de eventos cardiovasculares mayores con enfermedad cardiovascular establecida; reducción de deterioro renal, enfermedad renal terminal y muerte cardiovascular en diabéticos con enfermedad renal crónica (Ozempic inyectable)",
+   "a": "0,25 mg SC una vez por semana por 4 semanas (solo para tolerancia); luego 0,5 mg semanal.\nSi hace falta más control: 1 mg semanal tras al menos 4 semanas con 0,5 mg, y 2 mg semanal tras al menos 4 semanas con 1 mg. Máximo 2 mg por semana.\nProtección renal y cardiovascular: subir a 1 mg semanal tras al menos 4 semanas con 0,5 mg.\nDosis olvidada: aplicarla dentro de los 5 días; si pasaron más de 5 días, saltarla y seguir el día habitual. Se puede cambiar el día si hay al menos 2 días (más de 48 h) entre dosis.",
+   "p": "No establecida en menores de 18 años para diabetes (etiqueta).",
+   "pr": "SC en abdomen, muslo o brazo, a cualquier hora, con o sin comida, rotando el sitio.",
+   "f": "Etiqueta FDA Ozempic (dic 2026)"
+  },
+  {
+   "i": "Diabetes mellitus tipo 2 en adultos, vía oral (Rybelsus)",
+   "a": "Formulación clásica: 3 mg VO una vez al día por 1 mes (solo para tolerancia), luego 7 mg; si hace falta, 14 mg tras al menos 1 mes. La ficha europea actual permite 25 y 50 mg (máximo 50 mg al día).\nFormulación nueva, bioequivalente: 1,5 mg equivale a 3 mg, 4 mg a 7 mg y 9 mg a 14 mg.\nUn solo comprimido al día; no tomar dos para sumar dosis.",
+   "p": "No establecida en menores de 18 años (ficha técnica EMA).",
+   "pr": "En ayunas (al menos 8 h), tragar entero con un sorbo de agua (hasta unos 120 mL); esperar al menos 30 minutos antes de comer, beber o tomar otros medicamentos. No partir ni masticar.",
+   "f": "Ficha técnica EMA Rybelsus (en español)"
+  },
+  {
+   "i": "Cambio de Rybelsus a semaglutida oral de nueva marca (Ozempic tabletas, Estados Unidos)",
+   "a": "Rybelsus 3 mg pasa a 1,5 mg; 7 mg a 4 mg; 14 mg a 9 mg (o 25 mg si hace falta tras 30 días). Empezar al día siguiente de la última toma. No son intercambiables mg a mg. Desde Ozempic inyectable: empezar tabletas una semana después de la última inyección (0,5 mg pasa a 4 o 9 mg; 1 mg a 9 o 25 mg; 2 mg a 25 mg).",
+   "f": "Etiqueta FDA Ozempic tabletas (dic 2026)"
+  },
+  {
+   "i": "Obesidad o sobrepeso con comorbilidad en adultos y obesidad en niños desde 12 años; reducción de eventos cardiovasculares mayores en adultos con enfermedad cardiovascular y obesidad o sobrepeso; esteatohepatitis asociada a disfunción metabólica (MASH) no cirrótica con fibrosis F2 a F3 en adultos (Wegovy)",
+   "a": "Escalada SC una vez por semana:\nSemanas | Dosis semanal\n1 a 4 | 0,25 mg\n5 a 8 | 0,5 mg\n9 a 12 | 1 mg\n13 a 16 | 1,7 mg\n17 en adelante | mantenimiento\nMantenimiento: peso y protección cardiovascular, 2,4 mg semanal (recomendado) o 1,7 mg; MASH, 2,4 mg (bajar a 1,7 mg si no tolera y considerar volver a subir). Si una subida no se tolera, retrasarla 4 semanas.\nDosis olvidada: si la siguiente está a más de 2 días, aplicarla cuanto antes; si está a menos de 2 días, saltarla. Con 2 o más dosis seguidas perdidas, reanudar o reiniciar la escalada.",
+   "p": "Desde 12 años con obesidad: misma escalada y mantenimiento de 2,4 mg semanal (recomendado) o 1,7 mg. No establecida en menores de 12 años ni para protección cardiovascular o MASH en niños (etiqueta).",
+   "f": "Etiqueta FDA Wegovy (ene 2026)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Suspender al menos 2 meses antes de buscar embarazo.",
-  "l": "Evitar.",
+  "r": "Sin ajuste, incluida falla renal terminal (etiqueta). Vigila la función renal si hay vómito o diarrea por riesgo de lesión renal aguda por deshidratación.",
+  "h": "Sin ajuste (etiqueta).",
+  "e": "Datos humanos limitados y riesgo fetal en animales: usar solo si el beneficio lo justifica. Suspender al menos 2 meses antes de un embarazo planeado por su larga eliminación (etiqueta FDA). Ficha EMA de Rybelsus: no usar en el embarazo.",
+  "l": "Sin datos en humanos; pasa a la leche en ratas (etiqueta). Ficha EMA de Rybelsus: no usar en la lactancia.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Antecedente de carcinoma medular de tiroides o MEN 2",
-  "Embarazo"
+  "Antecedente personal o familiar de carcinoma medular de tiroides",
+  "Neoplasia endocrina múltiple tipo 2 (MEN 2)",
+  "Hipersensibilidad grave a la semaglutida o a sus excipientes"
  ],
  "fr": [
   "Náuseas",
@@ -48,27 +76,90 @@
   "Estreñimiento"
  ],
  "gr": [
-  "Pancreatitis",
-  "Retinopatía diabética (empeoramiento si baja rápido la glucemia)",
-  "Colelitiasis",
-  "Vaciamiento gástrico retardado (anestesia)"
+  "Tumores de células C de tiroides (en roedores; advertencia en recuadro)",
+  "Pancreatitis aguda",
+  "Complicaciones de retinopatía diabética (si la glucosa baja rápido)",
+  "Hipoglucemia con insulina o secretagogos",
+  "Lesión renal aguda por depleción de volumen",
+  "Reacciones digestivas graves; no recomendada en gastroparesia grave",
+  "Enfermedad aguda de vesícula",
+  "Neuropatía óptica isquémica anterior no arterítica",
+  "Broncoaspiración en anestesia general o sedación profunda",
+  "Hipersensibilidad: anafilaxia y angioedema"
  ],
  "it": [
   [
    "Insulina y sulfonilureas",
-   "más hipoglucemia"
+   "Más hipoglucemia: baja la dosis de estas"
+  ],
+  [
+   "Medicamentos orales (sobre todo de margen estrecho)",
+   "El retraso del vaciamiento gástrico puede cambiar su absorción; con la forma oral, tomar los otros 30 minutos después"
+  ],
+  [
+   "Otros agonistas de GLP-1",
+   "No combinar"
   ]
  ],
  "pres": [
-  "Pluma 0,25, 0,5, 1 y 2 mg"
+  "Pluma Ozempic 2 mg/3 mL (dosis 0,25 o 0,5 mg), 4 mg/3 mL (1 mg) y 8 mg/3 mL (2 mg)",
+  "Plumas Wegovy de dosis única 0,25, 0,5, 1, 1,7 y 2,4 mg",
+  "Tabletas Rybelsus 3, 7 y 14 mg (formulación nueva 1,5, 4 y 9 mg; también 25 y 50 mg en Europa)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Ozempic inyectable, semaglutida (FDA, Novo Nordisk, dic 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+   "b": "indicaciones en diabetes, enfermedad renal y cardiovascular, escalada, dosis olvidada, contraindicaciones, advertencias, embarazo, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de Wegovy, semaglutida (FDA, Novo Nordisk, ene 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf",
+   "b": "indicaciones en obesidad, protección cardiovascular y MASH, escalada, mantenimiento, pediatría, dosis olvidada"
+  },
+  {
+   "t": "Ficha técnica de Rybelsus, semaglutida oral (EMA, en español)",
+   "u": "https://www.ema.europa.eu/en/documents/product-information/rybelsus-epar-product-information_es.pdf",
+   "b": "posología oral, equivalencia de formulaciones, forma de administración, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de Ozempic tabletas, semaglutida oral (FDA, Novo Nordisk, dic 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+   "b": "cambio desde Rybelsus y desde Ozempic inyectable"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "El sufijo «-glutida» marca a los análogos de GLP-1; «sema-» es el prefijo propio.",
+ "pk": {
+  "abs": "SC: biodisponibilidad de 89 %; estado estable en 4 a 5 semanas. Oral: muy baja y depende del ayuno (por eso las reglas de toma)",
+  "vm": "Alrededor de 1 semana; permanece unas 5 semanas en circulación después de la última dosis",
+  "met": "Proteólisis y betaoxidación de la cadena de ácido graso",
+  "el": "Orina y heces como metabolitos"
+ },
+ "prep": "Ozempic: plumas de 2 mg/3 mL (dosis de 0,25 o 0,5 mg), 4 mg/3 mL (1 mg) y 8 mg/3 mL (2 mg). Wegovy: plumas de una sola dosis 0,25, 0,5 y 1 mg/0,5 mL, 1,7 y 2,4 mg/0,75 mL. No compartir la pluma aunque se cambie la aguja.",
+ "mon": [
+  "HbA1c y glucometría",
+  "Fondo de ojo en retinopatía previa",
+  "Peso",
+  "Función renal si hay síntomas digestivos",
+  "Avisar antes de cirugía o sedación"
+ ],
+ "pre": "Advertencia en recuadro: tumores de células C de tiroides. Por su vida media de 1 semana, sus efectos (incluido el vaciamiento gástrico lento) persisten días después de suspenderla: el paciente debe avisar antes de procedimientos con sedación o anestesia.",
+ "com": [
+  "Ozempic",
+  "Wegovy",
+  "Rybelsus"
+ ],
+ "pe": [
+  "Ozempic y Wegovy son la misma molécula con dosis máximas distintas (2 mg frente a 2,4 mg semanales).",
+  "La forma oral solo funciona si se toma en ayunas con poca agua y se espera 30 minutos.",
+  "0,25 mg no controla la glucosa: es la dosis de arranque."
+ ],
  "co": {
   "q": [
    "A10BJ06"

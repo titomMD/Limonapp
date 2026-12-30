@@ -25,61 +25,143 @@
   "qt",
   "hipoglucemia"
  ],
- "mech": "Se concentra en la vacuola digestiva del parásito e impide detoxificar el grupo hemo. En Colombia el P. falciparum es resistente: se usa sobre todo en P. vivax, P. malariae y P. ovale, según el protocolo del Instituto Nacional de Salud.",
+ "mech": "4-aminoquinolina que se concentra en la vacuola digestiva ácida del parásito (forma sanguínea) e impide que polimerice el grupo hemo tóxico en hemozoína; el hemo libre mata al parásito. No actúa sobre los hipnozoitos hepáticos: en P. vivax y P. ovale se suma primaquina para la cura radical. P. falciparum en Colombia es resistente a cloroquina.",
  "ind": [
   {
-   "i": "Malaria por Plasmodium vivax (con primaquina)",
-   "a": "Cloroquina base: 10 mg/kg el día 1, 10 mg/kg el día 2 y 5 mg/kg el día 3; o 600 mg base al inicio y 300 mg a las 6, 24 y 48 h.",
-   "p": "10 mg/kg base el día 1 y 2; 5 mg/kg el día 3."
+   "i": "Malaria no complicada por P. vivax, P. ovale, P. malariae o P. knowlesi en zonas sensibles a cloroquina (en vivax y ovale, junto con primaquina)",
+   "a": "Cloroquina base VO por 3 días (total 25 mg/kg; no usar dosis totales menores):\n- Día 1: 10 mg/kg\n- Día 2: 10 mg/kg\n- Día 3: 5 mg/kg\nEsquema antiguo equivalente: 10 mg/kg y luego 5 mg/kg a las 6, 24 y 48 h.\nEn adulto de 60 kg o más suele equivaler a 600 mg base los días 1 y 2 y 300 mg el día 3 (cálculo por peso).\nSi no se conoce la especie, tratar como P. falciparum.\nEtiqueta FDA (adulto): 1 g de sal (600 mg base), luego 500 mg de sal (300 mg base) a las 6 a 8 h y 500 mg de sal en cada uno de los 2 días siguientes (total 2,5 g de sal, 1,5 g base, en 3 días).",
+   "p": "Misma dosis por kg: 10 mg/kg base los días 1 y 2 y 5 mg/kg el día 3. Etiqueta FDA: primera dosis 10 mg base/kg (máximo 600 mg base) y luego dosis por peso hasta un total de 25 mg base/kg; la segunda dosis máximo 300 mg base.",
+   "k": {
+    "lo": 5,
+    "hi": 10,
+    "int": "una vez al día por 3 días (10, 10 y 5 mg/kg de base)",
+    "maxd": "Total 25 mg/kg de base en 3 días"
+   },
+   "pr": "Dosis siempre en mg de BASE: 250 mg de fosfato de cloroquina equivalen a 150 mg de base.",
+   "f": "GPC malaria MinSalud Colombia 2022; etiqueta FDA (DrugCentral)"
+  },
+  {
+   "i": "Profilaxis de recaídas de P. vivax u P. ovale en embarazo y lactancia (en lugar de primaquina), y profilaxis de malaria en zonas sin resistencia",
+   "a": "Guía colombiana: cloroquina una vez por semana hasta terminar el embarazo y la lactancia; luego primaquina según G6PD.\nDosis de profilaxis del adulto (etiqueta FDA): 500 mg de sal (300 mg base) una vez por semana, el mismo día. Para viajeros, iniciar 2 semanas antes (si no se puede, carga de 1 g de sal en 2 tomas separadas 6 h) y seguir 8 semanas después de salir de la zona.",
+   "p": "Dosis semanal por peso sin superar la del adulto (etiqueta; la cifra en mg/kg no fue legible en la copia consultada).",
+   "f": "GPC malaria MinSalud Colombia 2022; etiqueta FDA (DrugCentral)"
+  },
+  {
+   "i": "Amebiasis extraintestinal (absceso hepático), junto con un amebicida intestinal",
+   "a": "1 g de sal (600 mg base) al día por 2 días y luego 500 mg de sal (300 mg base) al día por 2 a 3 semanas.",
+   "f": "Etiqueta FDA (DrugCentral)"
   }
  ],
  "aj": {
-  "r": "Reducir con depuración <10 mL/min.",
-  "h": "Cautela.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste fijo."
+  "r": "Puede causar proteinuria y caída de la filtración; la falla renal aumenta el riesgo de retinopatía. Vigilar la función renal, sobre todo en ancianos.",
+  "h": "Cautela en hepatopatía, alcoholismo o con hepatotóxicos (se concentra en el hígado).",
+  "e": "Los datos observacionales no muestran más malformaciones ni aborto. Se usa en embarazo para P. vivax y como profilaxis semanal hasta el parto (guía colombiana).",
+  "l": "El lactante recibe cerca de 0,7 % de la dosis materna: no lo protege, necesita su propia profilaxis. Se usa como profilaxis semanal durante la lactancia (guía colombiana).",
+  "g": "Elegir la dosis con cuidado y vigilar la función renal."
  },
  "ci": [
-  "Maculopatía",
-  "Hipersensibilidad a 4-aminoquinolinas"
+  "Hipersensibilidad a 4-aminoquinolinas",
+  "Cambios retinianos o del campo visual, para usos distintos a la malaria aguda"
  ],
  "fr": [
-  "Náuseas",
-  "Prurito",
+  "Náuseas y molestias digestivas",
+  "Prurito (frecuente en personas de piel negra)",
   "Cefalea",
-  "Visión borrosa"
+  "Visión borrosa transitoria"
  ],
  "gr": [
-  "Prolongación del QT y arritmias",
+  "Miocardiopatía, bloqueos, prolongación del QT y torsades",
   "Retinopatía con uso prolongado",
-  "Hemólisis con déficit de G6PD",
-  "Sobredosis grave por cardiotoxicidad"
+  "Hipoglucemia grave",
+  "Hemólisis en déficit de G6PD",
+  "Miopatía y neuropatía",
+  "Convulsiones y reacciones extrapiramidales",
+  "Empeoramiento de psoriasis y porfiria",
+  "Sobredosis mortal (sobre todo en niños)"
  ],
  "it": [
   [
-   "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
-  ],
-  [
    "Antiácidos y caolín",
-   "separar 4 h"
+   "Separar al menos 4 h"
   ],
   [
-   "Ciclosporina y digoxina",
-   "suben los niveles"
+   "Ampicilina",
+   "Separar al menos 2 h"
+  ],
+  [
+   "Cimetidina",
+   "Evitar: sube los niveles"
+  ],
+  [
+   "Amiodarona, moxifloxacino y otros que prolongan el QT",
+   "Más riesgo de arritmia"
+  ],
+  [
+   "Insulina y antidiabéticos",
+   "Hipoglucemia"
+  ],
+  [
+   "Ciclosporina",
+   "Puede subir de golpe; vigilar niveles"
+  ],
+  [
+   "Mefloquina",
+   "Más riesgo de convulsiones"
+  ],
+  [
+   "Praziquantel",
+   "Baja su biodisponibilidad"
+  ],
+  [
+   "Tamoxifeno",
+   "Evitar: toxicidad retiniana"
+  ],
+  [
+   "Vacuna antirrábica intradérmica",
+   "Puede bajar la respuesta de anticuerpos"
   ]
  ],
  "pres": [
-  "Tabletas 150 mg (fosfato 250 mg)"
+  "Tabletas de fosfato de cloroquina 250 mg (150 mg base)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Guía de práctica clínica: diagnóstico y tratamiento de la malaria, GPC 67-2022 (Ministerio de Salud y Protección Social de Colombia, sep 2022; adaptación de la guía OMS 2022)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/Guia-atencion-clinica-malaria.pdf",
+   "b": "esquemas y dosis nacionales de cloroquina, primaquina, artemeter-lumefantrina y artesunato; embarazo; déficit de G6PD"
+  },
+  {
+   "t": "Etiqueta de fosfato de cloroquina tabletas 250 mg (DrugCentral, Rising Pharma / Natco, jun 2026)",
+   "u": "https://drugcentral.org/label/ee944d28-f596-4163-a502-e779c0d622bc/view",
+   "b": "indicaciones, dosis de tratamiento, profilaxis y amebiasis, contraindicaciones, advertencias, interacciones, farmacocinética, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Rápida y casi completa",
+  "vm": "Larga, por gran depósito en tejidos (hígado, bazo, riñón, pulmón); la etiqueta consultada no da la cifra",
+  "met": "Hepático a desetilcloroquina; unión a proteínas 55 %",
+  "el": "Renal lenta, más rápida con orina ácida"
+ },
+ "pre": "Retinopatía irreversible con uso prolongado (más de 2,3 mg/kg al día de peso real, más de 5 años, falla renal, tamoxifeno): examen basal y anual según riesgo. Miocardiopatía, bloqueos y QT largo. Hipoglucemia grave. La ingestión accidental en niños puede ser mortal incluso con pocas tabletas.",
+ "mon": [
+  "EKG si hay cardiopatía o fármacos que prolongan el QT",
+  "Glucemia",
+  "Hemograma en uso prolongado",
+  "Examen oftalmológico en uso prolongado",
+  "Parasitemia de control"
+ ],
+ "pe": [
+  "Toda dosis se calcula en mg de base: confundir sal con base da subdosis o sobredosis.",
+  "En Colombia P. falciparum es resistente a cloroquina: se trata con artemeter-lumefantrina.",
+  "La sobredosis es rápidamente mortal (arritmias, choque): pocas tabletas pueden matar a un niño."
+ ],
+ "ant": "No hay antídoto específico. En intoxicación grave se han usado diazepam a dosis altas y adrenalina con ventilación mecánica (sin verificar en esta revisión).",
  "co": {
   "q": [
    "P01BA01"

@@ -39,23 +39,25 @@
   {
    "i": "Hipertensión (adultos y niños mayores de 6 años)",
    "a": "Inicio 50 mg una vez al día; se puede subir hasta 100 mg una vez al día. Con posible depleción de volumen (por ejemplo, con diuréticos), inicia con 25 mg.",
-   "p": "Dosis inicial 0,7 mg/kg una vez al día (hasta 50 mg) en comprimido o suspensión. No se estudiaron dosis mayores de 1,4 mg/kg (ni más de 100 mg). No se recomienda en menores de 6 años ni con filtrado glomerular <30 mL/min/1,73 m².",
+   "p": "Dosis inicial 0,7 mg/kg una vez al día (hasta 50 mg) en comprimido o suspensión. No se estudiaron dosis mayores de 1,4 mg/kg (ni más de 100 mg). No se recomienda en menores de 6 años ni con filtrado glomerular <30 mL/min/1,73 m². La guía AAP 2017 da el mismo esquema (inicio 0,7 mg/kg hasta 50 mg; máximo 1,4 mg/kg hasta 100 mg).",
    "k": {
     "lo": 0.7,
     "hi": 0.7,
     "int": "VO una vez al día, dosis inicial (mayores de 6 años)",
     "maxd": "50 mg"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Novadoz 2026); AAP 2017 vía AAFP 2018",
+   "pr": "Si el niño no traga tabletas, la etiqueta describe una suspensión extemporánea de 2,5 mg/mL; agítala antes de cada dosis."
   },
   {
    "i": "Hipertensión con hipertrofia ventricular izquierda (reducción del riesgo de ACV)",
    "a": "50 mg una vez al día; añade hidroclorotiazida 12,5 mg o sube el losartán a 100 mg, y luego hidroclorotiazida 25 mg si hace falta. El beneficio no aplica en personas negras.",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed, Novadoz 2026)"
   },
   {
    "i": "Nefropatía diabética tipo 2 con creatinina elevada y proteinuria",
    "a": "50 mg una vez al día; sube a 100 mg una vez al día según la presión.",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed, Novadoz 2026)"
   }
  ],
  "aj": {
@@ -113,7 +115,7 @@
  "ant": "No hay.",
  "pre": "Advertencia en recuadro: toxicidad fetal. Corrige la depleción de volumen o sal antes de iniciar. Vigila la función renal y el potasio. Estenosis bilateral de la arteria renal: riesgo de insuficiencia renal aguda (otras fuentes).",
  "pres": [
-  "Tabletas 25, 50 y 100 mg",
+  "Tabletas 50 y 100 mg (las más registradas en Colombia; existe también 25 mg)",
   "Suspensión oral 2,5 mg/mL (preparación extemporánea, ver etiqueta)"
  ],
  "com": [
@@ -134,9 +136,14 @@
    "t": "Etiqueta de losartán potásico (tabletas) (DailyMed, Novadoz Pharmaceuticals Llc, Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5edb843a-66ed-4950-9ed0-393e6a5d7c99",
    "b": "dosis en adultos y niños, ajuste hepático, contraindicaciones, interacciones, embarazo, lactancia"
+  },
+  {
+   "t": "Riley M y col. High Blood Pressure in Children and Adolescents, eTable A, basada en la guía AAP 2017 (American Family Physician, oct 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html",
+   "b": "dosis pediátrica inicial y máxima"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09CA01"

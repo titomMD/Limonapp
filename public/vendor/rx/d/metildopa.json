@@ -23,62 +23,114 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "Se convierte en alfa-metilnorepinefrina, agonista α2 central, que reduce el tono simpático. Es el antihipertensivo de elección más antiguo y seguro en el embarazo.",
+ "mech": "Profármaco que entra a las neuronas noradrenérgicas y se convierte en alfa-metilnoradrenalina, un falso neurotransmisor que estimula los receptores α2 centrales del tronco encefálico. Así reduce la salida simpática y la resistencia vascular periférica, sin bajar mucho el gasto ni el flujo renal. Tiene la mayor experiencia de seguridad fetal entre los antihipertensivos.",
  "ind": [
   {
-   "i": "Hipertensión (incluida la del embarazo)",
-   "a": "250 mg VO cada 8 a 12 h; subir cada 2 días hasta 500 a 2.000 mg al día en 2 a 3 tomas (máximo 3 g).",
-   "p": "10 mg/kg al día en 2 a 4 tomas; máximo 65 mg/kg al día o 3 g."
+   "i": "Hipertensión arterial",
+   "a": "Inicio 250 mg VO cada 8 a 12 h (2 o 3 veces al día) durante 48 h. Ajusta no antes de cada 2 días, subiendo de preferencia la dosis de la noche. Mantenimiento 500 mg a 2 g al día en 2 a 4 tomas; máximo 3 g al día. Si ya recibe otros antihipertensivos distintos de tiazida, limita la dosis inicial a 500 mg al día; una tiazida se puede añadir sin cambiar su dosis.",
+   "p": "Inicio 10 mg/kg/día VO en 2 a 4 tomas; ajusta según respuesta. Máximo 65 mg/kg/día o 3 g al día, lo que sea menor. No hay estudios pediátricos controlados.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hipertensión crónica en el embarazo (opción de segunda línea según ACOG; de uso tradicional en Colombia)",
+   "a": "Dos o tres veces al día, hasta 3.000 mg al día (ACOG 2019). Inicio habitual 250 mg cada 8 a 12 h y aumentos según la presión (etiqueta). ACOG prefiere labetalol o nifedipino de liberación prolongada y deja la metildopa como alternativa. No sirve para la crisis hipertensiva aguda por su inicio lento.",
+   "f": "ACOG 2019 (resumen AAFP) y etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Alargar el intervalo a cada 12 a 24 h si hay deterioro renal.",
-  "h": "Contraindicado en hepatopatía activa.",
-  "e": "Seguro; de elección en el embarazo.",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "Responden a dosis menores porque se elimina por riñón. Es dializable: la presión puede subir tras la hemodiálisis.",
+  "h": "Contraindicada en hepatopatía activa (hepatitis aguda, cirrosis activa) y si hubo daño hepático previo por metildopa.",
+  "e": "Categoría B; los reportes publicados indican que el riesgo fetal es remoto. Cruza la placenta. Alternativa de ACOG para la hipertensión crónica del embarazo.",
+  "l": "Pasa a la leche; precaución (etiqueta). Se considera compatible con la lactancia por la baja dosis que recibe el lactante (otras fuentes). En el posparto se prefiere cambiarla por su riesgo de depresión (otras fuentes).",
+  "g": "Más riesgo de síncope; dosis más bajas y vigila la función renal."
  },
  "ci": [
-  "Hepatopatía activa",
-  "Uso de IMAO",
-  "Antecedente de hepatitis por metildopa",
-  "Depresión grave"
+  "Hepatopatía activa (hepatitis aguda o cirrosis activa)",
+  "Trastorno hepático previo asociado a metildopa",
+  "Uso de inhibidores de la MAO",
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
-  "Somnolencia",
-  "Boca seca",
-  "Mareo",
+  "Sedación y somnolencia (sobre todo al inicio)",
+  "Boca seca y congestión nasal",
+  "Mareo e hipotensión ortostática",
+  "Cefalea",
   "Depresión"
  ],
  "gr": [
-  "Hepatotoxicidad",
-  "Anemia hemolítica autoinmune (Coombs positivo)",
-  "Fiebre medicamentosa"
+  "Coombs directo positivo (10 a 20 % a los 6 a 12 meses) y, rara vez, anemia hemolítica autoinmune",
+  "Hepatitis y necrosis hepática (rara, a veces fatal); no reiniciarla",
+  "Fiebre medicamentosa (en las primeras semanas)",
+  "Granulocitopenia y trombocitopenia (raras)",
+  "Depresión y pesadillas"
  ],
  "it": [
   [
-   "Hierro oral",
-   "baja su absorción"
+   "Inhibidores de la MAO",
+   "Contraindicado (crisis hipertensiva)"
+  ],
+  [
+   "Sulfato ferroso o gluconato ferroso",
+   "Reducen la absorción de metildopa (otras fuentes)"
   ],
   [
    "Litio",
-   "toxicidad"
+   "Más toxicidad por litio; vigila litemia"
   ],
   [
-   "IMAO",
-   "contraindicado"
+   "Otros antihipertensivos y anestésicos",
+   "Hipotensión aditiva; puede requerir menos anestésico"
+  ],
+  [
+   "Levodopa",
+   "Interferencia mutua y más efectos sobre el SNC (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 250 y 500 mg"
+  "Tabletas 250 mg",
+  "Tabletas 500 mg",
+  "Tabletas 125 mg (otra etiqueta)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de metildopa tabletas (DailyMed, Carilion Materials Management, dic 2015)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e503c0bf-c326-48fb-8967-0f476eaa8961",
+   "b": "dosis adulto y pediátrica, renal, adulto mayor, contraindicaciones, Coombs, hepatotoxicidad, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Managing Chronic Hypertension in Pregnant Women: ACOG Practice Bulletin 203 (AAFP, 15 dic 2019)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2019/1215/p782.html",
+   "b": "metildopa como segunda opción en hipertensión crónica del embarazo, hasta 3 g al día"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Metildopa» es la dopa (dihidroxifenilalanina) con un grupo metilo en el carbono alfa: alfa-metil-dopa.",
+ "pk": {
+  "abs": "Oral variable (≈25 a 50 %, otras fuentes)",
+  "vm": "≈105 min en plasma; efecto máximo a las 4 a 6 h y dura 12 a 24 h",
+  "met": "Hepático e intestinal (conjugado sulfato)",
+  "el": "Renal ≈70 % de lo absorbido; dializable; cruza la placenta"
+ },
+ "mon": [
+  "Presión arterial y ortostatismo",
+  "Hemograma basal y periódico",
+  "Coombs directo antes y a los 6 y 12 meses",
+  "Pruebas hepáticas en las primeras 6 a 12 semanas o si hay fiebre",
+  "Estado de ánimo"
+ ],
+ "pre": "Suspende si aparece fiebre, alteración de las pruebas hepáticas o ictericia, y no la reinicies. Un Coombs positivo complica las pruebas cruzadas para transfusión. Puede oscurecer la orina expuesta al aire.",
+ "com": [
+  "Aldomet"
+ ],
+ "pe": [
+  "Su inicio es lento (4 a 6 h): no es para la crisis hipertensiva del embarazo, donde se usan labetalol IV, hidralazina IV o nifedipino oral.",
+  "Si aparece anemia en una embarazada que la toma, piensa en hemólisis y pide Coombs."
+ ],
  "co": {
   "q": [
    "C02AB01"

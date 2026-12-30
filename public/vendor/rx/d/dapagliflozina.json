@@ -26,23 +26,42 @@
  "al": [
   "nefrotox"
  ],
- "mech": "Inhibe el cotransportador sodio-glucosa 2 en el túbulo proximal y aumenta la excreción urinaria de glucosa y sodio. Reduce hospitalizaciones por insuficiencia cardíaca y progresión de la enfermedad renal crónica, con o sin diabetes.",
+ "mech": "Inhibe el cotransportador sodio-glucosa tipo 2 (SGLT2) del túbulo proximal, que reabsorbe la mayor parte de la glucosa filtrada. Aumenta la glucosuria (baja la glucosa sin depender de la insulina) y la natriuresis. El sodio que llega a la mácula densa restablece la retroalimentación tubuloglomerular, contrae la arteriola aferente y baja la presión intraglomerular: así protege el riñón. La natriuresis y la diuresis osmótica bajan precarga y poscarga, lo que explica parte del beneficio en insuficiencia cardiaca, con o sin diabetes.",
  "ind": [
   {
-   "i": "Insuficiencia cardíaca, enfermedad renal crónica y diabetes tipo 2",
-   "a": "10 mg VO una vez al día."
+   "i": "Insuficiencia cardiaca en adultos (reduce muerte cardiovascular, hospitalización y visitas urgentes por IC), con fracción de eyección reducida, levemente reducida o preservada",
+   "a": "10 mg VO una vez al día. Puede iniciarse con TFGe de 25 o más; no iniciar con TFGe menor de 25, pero si baja de 25 durante el tratamiento se puede continuar 10 mg.",
+   "p": "No establecida en niños (etiqueta).",
+   "f": "Etiqueta FDA (jun 2026)"
+  },
+  {
+   "i": "Enfermedad renal crónica en adultos con riesgo de progresión, con o sin diabetes (reduce deterioro de TFGe, enfermedad renal terminal, muerte cardiovascular y hospitalización por IC)",
+   "a": "10 mg VO una vez al día. Iniciar con TFGe de 25 o más; si baja de 25 en tratamiento, puede continuar. No es eficaz en riñón poliquístico ni con inmunosupresión actual o reciente por enfermedad renal. En diálisis no se estudió; en los estudios no se obligó a suspenderla al iniciar diálisis.",
+   "p": "No establecida en niños (etiqueta).",
+   "f": "Etiqueta FDA (jun 2026)"
+  },
+  {
+   "i": "Diabetes tipo 2 con enfermedad cardiovascular establecida o múltiples factores de riesgo: reducción de hospitalización por insuficiencia cardiaca",
+   "a": "10 mg VO una vez al día (TFGe 25 o más para iniciar).",
+   "f": "Etiqueta FDA (jun 2026)"
+  },
+  {
+   "i": "Diabetes mellitus tipo 2 (control glucémico) en adultos y niños desde 10 años",
+   "a": "Inicio 5 mg VO una vez al día; puede subirse a 10 mg una vez al día. Para control glucémico no se recomienda con TFGe menor de 45 (pierde efecto).",
+   "p": "Desde 10 años: inicio 5 mg una vez al día, se puede subir a 10 mg; misma restricción renal (TFGe 45 o más) (etiqueta).",
+   "f": "Etiqueta FDA (jun 2026)"
   }
  ],
  "aj": {
-  "r": "No iniciar con TFG <25 mL/min/1,73 m² (en IC y ERC puede mantenerse); el efecto glucémico disminuye con TFG baja.",
-  "h": "No iniciar ajuste en hepatopatía leve a moderada.",
-  "e": "Evitar en segundo y tercer trimestre.",
-  "l": "Evitar.",
-  "g": "Vigilar la depleción de volumen."
+  "r": "TFGe (mL/min/1,73 m²) | Conducta\n45 o más | Todas las indicaciones, dosis habitual\n25 a menos de 45 | IC, ERC y riesgo cardiovascular: 10 mg. Control glucémico: no recomendado\nMenos de 25 | No iniciar; si ya la recibe puede continuar 10 mg\nDiálisis | No estudiada\nMás riesgo de depleción de volumen, hipotensión y lesión renal con falla renal (etiqueta).",
+  "h": "Sin ajuste en falla hepática leve a grave; en grave, valora riesgo y beneficio (etiqueta).",
+  "e": "No recomendada en el segundo y tercer trimestre (efectos renales en animales) (etiqueta).",
+  "l": "No recomendada durante la lactancia (etiqueta).",
+  "g": "Sin cambio de dosis; más hipotensión en adultos mayores (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Diabetes tipo 1 (riesgo de cetoacidosis)"
+  "Hipersensibilidad grave a la dapagliflozina (anafilaxia, angioedema)",
+  "Limitaciones: no usar para control glucémico en diabetes tipo 1 (riesgo de cetoacidosis) ni con TFGe menor de 45 para ese fin"
  ],
  "fr": [
   "Infección genital micótica",
@@ -51,27 +70,69 @@
   "Depleción de volumen"
  ],
  "gr": [
-  "Cetoacidosis euglucémica",
-  "Gangrena de Fournier (rara)",
-  "Hipotensión",
-  "Lesión renal por depleción de volumen"
+  "Cetoacidosis, a veces euglucémica (glucosa por debajo de lo típico); mucho mayor riesgo en diabetes tipo 1",
+  "Depleción de volumen: hipotensión sintomática y lesión renal aguda",
+  "Urosepsis y pielonefritis",
+  "Gangrena de Fournier (fascitis necrosante del periné)",
+  "Infecciones micóticas genitales",
+  "Hipoglucemia con insulina o sulfonilureas"
  ],
  "it": [
   [
-   "Diuréticos de asa e insulina o sulfonilureas",
-   "hipovolemia e hipoglucemia; ajustar dosis"
+   "Insulina y sulfonilureas",
+   "Más hipoglucemia: puede hacer falta bajar su dosis"
+  ],
+  [
+   "Diuréticos de asa",
+   "Más depleción de volumen e hipotensión; valora reducir el diurético"
+  ],
+  [
+   "Litio",
+   "Los inhibidores de SGLT2 pueden bajar el litio; vigila niveles (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 5 y 10 mg"
+  "Tabletas 5 y 10 mg",
+  "Combinación fija con metformina de liberación prolongada"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Farxiga, dapagliflozina (FDA, AstraZeneca, jun 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202293s035lbl.pdf",
+   "b": "indicaciones, dosis por indicación y TFGe, pediatría, cirugía, advertencias, poblaciones especiales, mecanismo, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "El sufijo «-gliflozina» marca a los inhibidores de SGLT2 y viene de la florizina (phlorizin), glucósido de la corteza del manzano que fue el primer inhibidor de SGLT conocido; «dapa-» es el prefijo propio.",
+ "pk": {
+  "abs": "Biodisponibilidad oral de 78 %; pico a las 2 h",
+  "vm": "Unas 12,9 h",
+  "met": "UGT1A9 a 3-O-glucurónido inactivo; CYP mínimo",
+  "el": "Orina 75 % (menos de 2 % como fármaco sin cambios)"
+ },
+ "prep": "Antes de iniciar: evalúa función renal y volumen, y corrige la hipovolemia. Suspende al menos 3 días antes de cirugía o ayuno prolongado si es posible; reinicia cuando el paciente esté estable y comiendo. Dosis olvidada: tomarla al recordar, sin duplicar.",
+ "mon": [
+  "TFGe y volumen antes de iniciar y en controles (un descenso inicial pequeño de la TFGe es esperable)",
+  "Cetonas si hay malestar, náuseas o dolor abdominal, aunque la glucosa esté normal",
+  "Signos de infección urinaria o genital y de Fournier",
+  "Presión arterial"
+ ],
+ "pre": "Suspende 3 días antes de cirugía o ayuno prolongado y en enfermedad aguda con poca ingesta (riesgo de cetoacidosis euglucémica). Mide cetonas en sangre si hay síntomas compatibles aunque la glucosa sea normal.",
+ "com": [
+  "Forxiga",
+  "Farxiga",
+  "Xigduo (con metformina)"
+ ],
+ "pe": [
+  "En IC y ERC la dosis es siempre 10 mg y no depende de la diabetes.",
+  "El efecto glucémico se pierde con TFGe baja, pero el renal y el cardiaco no.",
+  "Una caída inicial de la TFGe de hasta un 30 % es hemodinámica y no obliga a suspender (otras fuentes)."
+ ],
  "co": {
   "q": [
    "A10BK01"

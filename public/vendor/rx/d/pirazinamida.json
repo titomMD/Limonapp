@@ -25,55 +25,121 @@
  "al": [
   "hepatotox"
  ],
- "mech": "Profármaco convertido en ácido pirazinoico en medio ácido; actúa sobre bacilos en reposo dentro de los macrófagos. Se da los primeros 2 meses.",
+ "mech": "Profármaco: la pirazinamidasa micobacteriana (gen pncA) lo convierte en ácido pirazinoico, que se acumula en medio ácido dentro del bacilo y altera el potencial de membrana, el transporte y la síntesis de energía. Actúa sobre bacilos semidormidos en el ambiente ácido de los macrófagos y del caseum inflamatorio; por eso acorta el tratamiento de 9 a 6 meses cuando se da los 2 primeros meses. Mycobacterium bovis es naturalmente resistente (le falta la pirazinamidasa funcional). Inhibe la secreción tubular de urato y produce hiperuricemia.",
  "ind": [
   {
-   "i": "Fase intensiva de la tuberculosis (2 meses)",
-   "a": "25 mg/kg VO al día (rango 20 a 30; unos 1,5 a 2 g al día).",
-   "p": "30 a 40 mg/kg al día."
+   "i": "Tuberculosis activa, fase intensiva (los 2 primeros meses de HRZE), en adultos y niños. También en retratamiento y en algunos esquemas para TB resistente a isoniazida o rifampicina. Siempre con otros antituberculosos.",
+   "a": "Diaria por peso magro (ATS/CDC/IDSA 2016):\nPeso | Dosis diaria\n40 a 55 kg | 1.000 mg\n56 a 75 kg | 1.500 mg\n76 a 90 kg | 2.000 mg (máximo)\nEquivale a unos 25 mg/kg al día (rango 20 a 30 mg/kg).\nIntermitente con tratamiento observado: 3 veces por semana 1.500, 2.500 y 3.000 mg según las mismas bandas; 2 veces por semana 2.000, 3.000 y 4.000 mg.\nLa etiqueta da 15 a 30 mg/kg al día, sin pasar de 3 g al día, y 50 a 70 mg/kg 2 veces por semana.",
+   "p": "Diaria: 35 mg/kg (rango 30 a 40 mg/kg) una vez al día (OMS y ATS/CDC/IDSA 2016), máximo 2 g al día según el Manual MSD. 2 veces por semana: 50 mg/kg (máximo 2 g). La etiqueta da 15 a 30 mg/kg al día.",
+   "k": {
+    "lo": 30,
+    "hi": 40,
+    "int": "una vez al día",
+    "maxd": "2 g al día"
+   },
+   "f": "ATS/CDC/IDSA 2016; Manual MSD; etiqueta FDA"
+  },
+  {
+   "i": "Meningitis tuberculosa en niños, esquema intensivo corto de 6 meses de la OMS (HRZ-Eto)",
+   "p": "Dosis más alta que la estándar, alrededor de 35 a 45 mg/kg al día, junto con isoniazida y rifampicina a dosis altas y etionamida (OMS 2022) (sin verificar: la tabla de la OMS es una imagen y no se pudo leer el número).",
+   "f": "OMS, manual operativo de TB en niños y adolescentes (tbksp.who.int)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: dar 3 veces por semana.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "Se usa.",
-  "l": "Compatible.",
-  "g": "Más riesgo de hepatitis."
+  "r": "Depuración (mL/min) | Dosis\n≥30 | Dosis habitual diaria\n<30 o hemodiálisis | 25 a 35 mg/kg (máximo 3.000 mg) 3 veces por semana, no a diario\nEn hemodiálisis darla después de la sesión (ATS/CDC/IDSA 2016). La etiqueta dice que no parece necesario reducir la dosis en falla renal, pero sugiere usar el extremo bajo del rango; el ácido pirazinoico se acumula y por eso las guías espacian.",
+  "h": "Contraindicada en daño hepático grave. Es la más hepatotóxica del esquema y su toxicidad depende de la dosis; en hepatopatía previa a menudo se arman esquemas sin pirazinamida (consultar al especialista).",
+  "e": "La OMS la recomienda en el embarazo como parte del esquema estándar. En Estados Unidos algunas guías la omiten por falta de datos, lo que alarga el tratamiento a 9 meses. Etiqueta: dar solo si es claramente necesario.",
+  "l": "Pasa a la leche en pequeñas cantidades; se considera compatible con vigilancia del lactante.",
+  "g": "Más riesgo de hepatotoxicidad y de gota; calcula la dosis por peso magro y vigila la función renal."
  },
  "ci": [
-  "Hepatopatía grave",
-  "Gota aguda (relativa)"
+  "Daño hepático grave",
+  "Hipersensibilidad a pirazinamida",
+  "Gota aguda"
  ],
  "fr": [
-  "Artralgias",
-  "Hiperuricemia",
-  "Náuseas"
+  "Hiperuricemia asintomática (casi universal)",
+  "Artralgias (no gotosas), sobre todo de hombros y rodillas",
+  "Náuseas, vómito, anorexia",
+  "Rash y fotosensibilidad"
  ],
  "gr": [
-  "Hepatotoxicidad",
-  "Hiperuricemia y gota",
-  "Artralgias"
+  "Hepatotoxicidad dependiente de la dosis, que puede aparecer en cualquier momento del tratamiento",
+  "Gota aguda (suspender si hay artritis gotosa)",
+  "Trombocitopenia y anemia sideroblástica (raras)",
+  "Descompensación de la glucemia en diabéticos"
  ],
  "it": [
   [
-   "Alopurinol",
-   "menor efecto en la uricemia"
+   "Rifampicina e isoniazida",
+   "Suma de hepatotoxicidad; vigilar transaminasas."
   ],
   [
-   "Rifampicina e isoniazida",
-   "más hepatotoxicidad"
+   "Alopurinol, probenecid, colchicina",
+   "La pirazinamida antagoniza su efecto sobre el ácido úrico; ajustar."
+  ],
+  [
+   "Rifampicina más pirazinamida sin isoniazida (esquema de 2 meses para infección latente)",
+   "Hepatitis grave y muertes; ese esquema ya no se recomienda."
   ]
  ],
  "pres": [
-  "Tabletas 500 mg"
+  "Tabletas 500 mg",
+  "Combinación a dosis fijas HRZE (pirazinamida 400 mg) y pediátrica dispersable HRZ (pirazinamida 150 mg) del programa de TB"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de pirazinamida tabletas 500 mg (DrugCentral, copia de la etiqueta FDA de Par Pharmaceutical, revisada 03/2017)",
+   "u": "https://drugcentral.org/label/257bd8cf-74d7-45db-bf25-354a8d26634e/view",
+   "b": "indicaciones, dosis de etiqueta, máximo 3 g, contraindicaciones, gota y hepatotoxicidad, embarazo, lactancia, falla renal, farmacocinética"
+  },
+  {
+   "t": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis, tabla 3 (Clin Infect Dis, 2016)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366011/table/CIW566TB3",
+   "b": "dosis pediátricas diarias y 2 veces por semana"
+  },
+  {
+   "t": "Dosing of Oral First-Line Anti-TB Drugs (Manual MSD, versión profesional)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/dosing-of-oral-first-line-anti-tb-drugs",
+   "b": "bandas de peso de adulto (diaria, 3 y 2 veces por semana), máximos pediátricos"
+  },
+  {
+   "t": "Tuberculosis treatment guidelines, ajuste renal (Texas DSHS, basado en ATS/CDC/IDSA 2016)",
+   "u": "https://www.dshs.texas.gov/sites/default/files/RLHO-Region2%263/tuberculosis-treatment-guidelines.pdf",
+   "b": "25 a 35 mg/kg 3 veces por semana con depuración <30 mL/min y hemodiálisis, dosis por peso magro"
+  },
+  {
+   "t": "Recommended dosages for first-line TB medicines in children (OMS, TB Knowledge Sharing Platform)",
+   "u": "https://tbksp.who.int/en/node/2144",
+   "b": "esquema intensivo corto de meningitis con dosis más altas"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De su estructura: pirazina (anillo heterocíclico con dos nitrógenos) más carboxamida. Es el análogo pirazínico de la nicotinamida.",
+ "pk": {
+  "abs": "Oral buena; pico en unas 2 h (sin verificar en la etiqueta abierta).",
+  "vm": "Unas 9 a 10 h con función renal y hepática normales; se alarga en falla renal o hepática (etiqueta).",
+  "met": "Hepático: hidrólisis a ácido pirazinoico (activo) y luego hidroxilación a ácido 5-hidroxipirazinoico.",
+  "el": "Renal: cerca de 70 % de una dosis en orina en 24 h, sobre todo por filtración glomerular. Buena penetración en LCR."
+ },
+ "mon": [
+  "AST, ALT y bilirrubina basales y luego según riesgo o síntomas",
+  "Ácido úrico basal",
+  "Artralgias, ictericia, orina oscura",
+  "Glucemia en diabéticos"
+ ],
+ "pre": "Suspender y no reiniciar si aparecen signos de daño hepatocelular. Usar con mucho cuidado en diabetes, gota, porfiria y hepatopatía.",
+ "pe": [
+  "Gracias a la pirazinamida el tratamiento de la TB sensible dura 6 meses; si no se puede usar en la fase intensiva, el tratamiento se alarga a 9 meses.",
+  "La hiperuricemia es esperada: no se trata si no hay gota, y sirve de indicio de adherencia.",
+  "M. bovis (y la vacuna BCG) es resistente de forma natural a la pirazinamida.",
+  "Por la acumulación de ácido pirazinoico en falla renal la dosis se espacia a 3 veces por semana, no se reduce el mg/kg."
+ ],
  "co": {
   "q": [
    "J04AK01"

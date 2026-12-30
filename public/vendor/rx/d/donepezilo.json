@@ -22,61 +22,114 @@
   "vo"
  ],
  "al": [
+  "bradicardia",
   "qt"
  ],
- "mech": "Inhibe de forma reversible la acetilcolinesterasa y aumenta la acetilcolina en la sinapsis cortical. Mejora de forma modesta la cognición y la función en el alzhéimer leve a moderado.",
+ "mech": "Inhibidor reversible y selectivo de la acetilcolinesterasa central. Aumenta la acetilcolina en las sinapsis corticales que pierden neuronas colinérgicas en el alzhéimer. Mejora de forma modesta la cognición y la función, sin frenar la enfermedad. Su efecto vagotónico explica la bradicardia y el bloqueo AV, y su acción colinérgica, las náuseas, la diarrea y el aumento de secreción ácida.",
  "ind": [
   {
-   "i": "Enfermedad de Alzheimer",
-   "a": "5 mg VO por la noche; subir a 10 mg al día tras 4 a 6 semanas; en Alzheimer moderado a grave, hasta 23 mg al día."
+   "i": "Demencia tipo Alzheimer leve a moderada",
+   "a": "5 mg VO una vez al día en la noche, justo antes de dormir. Subir a 10 mg solo después de 4 a 6 semanas con 5 mg. Máximo 10 mg al día.",
+   "p": "No aplica.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Demencia tipo Alzheimer moderada a grave",
+   "a": "5 mg en la noche; 10 mg después de 4 a 6 semanas; 23 mg una vez al día solo después de al menos 3 meses con 10 mg. Máximo 23 mg al día (más náuseas, vómito, pérdida de peso y sangrado digestivo con 23 mg).",
+   "pr": "La tableta de 23 mg no se parte, tritura ni mastica.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "l": "No aplica.",
-  "g": "Iniciar con 5 mg."
+  "r": "Sin ajuste: la depuración no cambia en falla renal moderada a grave.",
+  "h": "Depuración 20 % menor en cirrosis alcohólica estable; usar con cautela.",
+  "e": "Datos humanos insuficientes; en animales hubo posibles efectos fetales.",
+  "l": "Sin datos sobre paso a la leche.",
+  "g": "Es la población objetivo; iniciar con 5 mg y vigilar frecuencia cardíaca, peso y síntomas digestivos."
  },
  "ci": [
-  "Hipersensibilidad a piperidinas"
+  "Hipersensibilidad a donepezilo o a derivados de piperidina"
  ],
  "fr": [
   "Náuseas",
   "Diarrea",
-  "Insomnio",
+  "Vómito",
+  "Insomnio y sueños vívidos",
   "Calambres",
-  "Pérdida de peso"
+  "Anorexia y pérdida de peso",
+  "Fatiga"
  ],
  "gr": [
-  "Bradicardia, síncope y bloqueo AV",
-  "Úlcera gastrointestinal",
-  "Prolongación del QT",
-  "Broncoespasmo"
+  "Bradicardia, bloqueo AV y síncope",
+  "Úlcera péptica y sangrado digestivo (más con 23 mg)",
+  "Prolongación del QT y torsades (sin verificar en esta etiqueta)",
+  "Convulsiones",
+  "Obstrucción urinaria",
+  "Broncoespasmo en asmáticos o EPOC"
  ],
  "it": [
   [
-   "Betabloqueadores y digoxina",
-   "más bradicardia"
+   "Succinilcolina",
+   "Prolonga el bloqueo neuromuscular"
   ],
   [
-   "Anticolinérgicos",
-   "se antagonizan"
+   "Betabloqueadores, digoxina, verapamilo, diltiazem",
+   "Más bradicardia"
   ],
   [
-   "Inhibidores de CYP2D6 y 3A4",
-   "suben los niveles"
+   "Anticolinérgicos (oxibutinina, difenhidramina, tricíclicos)",
+   "Se antagonizan los efectos"
+  ],
+  [
+   "Inhibidores de CYP2D6 y CYP3A4 (ketoconazol, quinidina)",
+   "Suben los niveles"
+  ],
+  [
+   "Inductores (rifampicina, carbamazepina, fenitoína)",
+   "Bajan los niveles"
+  ],
+  [
+   "AINE",
+   "Más riesgo de úlcera y sangrado"
   ]
  ],
  "pres": [
-  "Tabletas 5 y 10 mg"
+  "Tabletas 5 mg",
+  "Tabletas 10 mg",
+  "Tabletas 23 mg (otros mercados)",
+  "Tabletas orodispersables 5 y 10 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de donepezilo tabletas (DailyMed, Upsher-Smith / TWi, may 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693",
+   "b": "indicaciones, dosis y escalones de 5, 10 y 23 mg, advertencias, contraindicaciones, falla renal y hepática, farmacocinética, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral, con o sin comida; la tableta de 23 mg tiene el pico a las 8 h",
+  "vm": "Cerca de 70 h; estado estable en unos 15 días",
+  "met": "Hepático por CYP2D6 y CYP3A4, y glucuronidación",
+  "el": "Renal y hepática; la depuración no cambia en falla renal moderada a grave y baja 20 % en cirrosis alcohólica estable"
+ },
+ "pre": "Precaución en enfermedad del nodo sinusal, bloqueos de conducción, asma o EPOC, úlcera péptica o uso de AINE, epilepsia y obstrucción urinaria. Avisar al anestesiólogo: prolonga el efecto de la succinilcolina.",
+ "mon": [
+  "Frecuencia cardíaca y síncope",
+  "Peso",
+  "Síntomas digestivos y signos de sangrado",
+  "Cognición y función a los 3 a 6 meses"
+ ],
+ "pe": [
+  "Darlo en la noche; si da insomnio o pesadillas se puede pasar a la mañana.",
+  "Antes de una cirugía, recordar que alarga la succinilcolina.",
+  "Revisar siempre la frecuencia cardíaca: el síncope por bradicardia en ancianos es una causa de caídas."
+ ],
  "co": {
   "q": [
    "N06DA02"

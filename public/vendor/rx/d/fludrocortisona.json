@@ -17,31 +17,52 @@
  "es": [
   "endo",
   "medint",
-  "nefro"
+  "nefro",
+  "pediatria",
+  "uci",
+  "cardio"
  ],
  "via": [
   "vo"
  ],
  "al": [
-  "hiperk"
+  "hipopotasemia"
  ],
- "mech": "Corticoide sintético con potente acción mineralocorticoide: aumenta la reabsorción renal de sodio y la excreción de potasio e hidrógeno.",
+ "mech": "Corticoide sintético (9-alfa-fluoro derivado de la hidrocortisona) con acción mineralocorticoide muy potente y glucocorticoide modesta. Se une al receptor de mineralocorticoides del túbulo distal y colector: aumenta la reabsorción de sodio (y con él de agua) y la excreción de potasio e hidrógeno. Así expande el volumen y sube la presión arterial.",
  "ind": [
   {
-   "i": "Insuficiencia suprarrenal primaria e hipotensión ortostática",
-   "a": "0,05 a 0,1 mg VO al día (hasta 0,3 mg); ajustar según la presión, el sodio y el potasio."
+   "i": "Insuficiencia suprarrenal primaria (enfermedad de Addison) como reemplazo parcial, junto con glucocorticoide",
+   "a": "0,1 mg VO al día (rango 0,1 mg 3 veces por semana a 0,2 mg al día), junto con hidrocortisona 10 a 30 mg al día repartida (o cortisona 10 a 37,5 mg al día). Si aparece hipertensión transitoria, bajar a 0,05 mg al día. Ajustar por presión, renina, sodio y potasio.",
+   "p": "Seguridad y eficacia no establecidas en la etiqueta; vigilar crecimiento.",
+   "f": "Etiqueta FDA (DailyMed, Teva 2019)"
+  },
+  {
+   "i": "Síndrome adrenogenital perdedor de sal (hiperplasia suprarrenal congénita)",
+   "a": "0,1 a 0,2 mg VO al día.",
+   "p": "La etiqueta no da dosis pediátrica. En lactantes con hiperplasia suprarrenal congénita perdedora de sal se usan dosis de 0,05 a 0,2 mg al día más suplemento de cloruro de sodio (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed, Teva 2019)"
+  },
+  {
+   "i": "Hipotensión ortostática neurógena o síncope vasovagal refractario (uso fuera de etiqueta)",
+   "a": "0,05 a 0,1 mg VO al día, subir hasta 0,2 mg al día; vigilar hipertensión en decúbito, edema e hipopotasemia (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
+  },
+  {
+   "i": "Choque séptico, junto con hidrocortisona (uso fuera de etiqueta, esquema del ensayo APROCCHSS)",
+   "a": "0,05 mg (50 mcg) VO o por sonda una vez al día por 7 días, con hidrocortisona 50 mg IV cada 6 h (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Cautela.",
-  "e": "Se usa si es necesario.",
-  "l": "Compatible.",
-  "g": "Vigilar la presión."
+  "r": "Precaución: retención de sodio y agua; vigilar edema y potasio.",
+  "h": "Precaución (puede retener más líquido en cirrosis).",
+  "e": "Usar solo si es claramente necesaria (categoría C antigua). Observar al recién nacido si la madre recibió dosis importantes.",
+  "l": "Los corticoides pasan a la leche; precaución (etiqueta).",
+  "g": "Más riesgo de hipertensión, edema e insuficiencia cardiaca: dosis bajas."
  },
  "ci": [
-  "Infecciones fúngicas sistémicas",
-  "Hipersensibilidad"
+  "Infecciones micóticas sistémicas",
+  "Hipersensibilidad a corticoides"
  ],
  "fr": [
   "Edema",
@@ -50,18 +71,44 @@
   "Cefalea"
  ],
  "gr": [
-  "Hipertensión y edema",
-  "Hipopotasemia",
-  "Insuficiencia cardíaca en cardiópatas"
+  "Hipertensión y edema, aumento de peso",
+  "Hipopotasemia y alcalosis metabólica",
+  "Insuficiencia cardiaca en cardiópatas",
+  "Hipertensión en decúbito (en hipotensión ortostática)",
+  "Infecciones enmascaradas"
  ],
  "it": [
   [
-   "Diuréticos de asa y tiazidas",
-   "más hipopotasemia"
+   "Diuréticos de asa o tiazidas y anfotericina B",
+   "Más hipopotasemia"
   ],
   [
    "Digoxina",
-   "más toxicidad si cae el potasio"
+   "Más arritmias si cae el potasio"
+  ],
+  [
+   "Anticoagulantes orales",
+   "Cambia la respuesta del INR"
+  ],
+  [
+   "Antidiabéticos",
+   "Menor efecto; ajustar"
+  ],
+  [
+   "Aspirina",
+   "Más riesgo de úlcera y menor efecto de la aspirina"
+  ],
+  [
+   "Barbitúricos, fenitoína, rifampicina",
+   "Aumentan su depuración: puede requerir más dosis"
+  ],
+  [
+   "Estrógenos y esteroides anabólicos",
+   "Ajustar dosis; más edema"
+  ],
+  [
+   "Vacuna de viruela y otras vacunas a dosis altas",
+   "Evitar"
   ]
  ],
  "pres": [
@@ -69,11 +116,17 @@
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de fludrocortisona acetato tabletas (DailyMed, Teva, rev. nov 2019)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5cffa20-9a22-43c5-9e89-3225852c2dfa",
+   "b": "indicaciones, dosis, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H02AA02"
@@ -82,5 +135,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "Oral rápida y buena",
+  "vm": "Plasmática 3,5 h o más; biológica 18 a 36 h",
+  "met": "Hígado",
+  "el": "Renal como metabolitos"
+ },
+ "mon": [
+  "Presión arterial acostado y de pie",
+  "Sodio y potasio séricos periódicos",
+  "Peso y edema",
+  "Renina plasmática en Addison (meta en rango normal alto)"
+ ],
+ "pre": "Retiene mucho sodio: vigila presión, peso y potasio; puede requerir suplemento de potasio o restricción de sal.",
+ "com": [
+  "Florinef",
+  "Astonin"
+ ],
+ "pe": [
+  "0,1 mg de fludrocortisona tiene un efecto mineralocorticoide mucho mayor que el de la hidrocortisona de reemplazo: en Addison casi siempre se necesitan ambas.",
+  "En insuficiencia suprarrenal secundaria (hipofisaria) normalmente no hace falta, porque la aldosterona depende de la renina y no de la ACTH."
+ ],
+ "et": "Fludro- por el flúor en posición 9-alfa, que multiplica la potencia mineralocorticoide; -cortisona por la hormona de la corteza suprarrenal de la que deriva."
 }

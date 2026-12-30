@@ -29,61 +29,150 @@
   "inmunosup",
   "teratogeno"
  ],
- "mech": "Su metabolito activo (ácido micofenólico) inhibe la IMP deshidrogenasa y bloquea la síntesis de guanosina en los linfocitos T y B, que dependen de la vía de novo.",
+ "mech": "Profármaco: se hidroliza rápido a ácido micofenólico, inhibidor reversible y no competitivo de la inosina monofosfato deshidrogenasa (IMPDH), sobre todo la isoforma tipo II de los linfocitos activados. Así bloquea la síntesis de novo de nucleótidos de guanina. Los linfocitos T y B dependen casi solo de esa vía (no tienen buena vía de rescate), por eso el efecto es bastante selectivo: frena su proliferación, la producción de anticuerpos y la glicosilación de moléculas de adhesión.",
  "ind": [
   {
-   "i": "Trasplante y nefritis lúpica",
-   "a": "1 a 1,5 g VO cada 12 h (trasplante); 1 a 1,5 g cada 12 h en nefritis lúpica; IV equivalente."
+   "i": "Profilaxis del rechazo en trasplante renal (con ciclosporina o tacrolimus y corticoides)",
+   "a": "1 g VO o IV cada 12 h (2 g al día). Con depuración <25 mL/min/1,73 m² fuera del periodo posoperatorio, no pasar de 1 g cada 12 h.",
+   "p": "Desde 3 meses: 600 mg/m² VO cada 12 h, máximo 2 g al día (suspensión 200 mg/mL). Con superficie corporal 1,25 a <1,5 m², 750 mg cada 12 h en cápsulas; ≥1,5 m², 1 g cada 12 h.",
+   "pr": "IV: iniciar en las primeras 24 h tras el trasplante, hasta 14 días, y pasar a VO en cuanto se tolere. Infusión en no menos de 2 h, nunca en bolo.",
+   "f": "Etiqueta FDA (CellCept, jul 2026)"
+  },
+  {
+   "i": "Profilaxis del rechazo en trasplante cardiaco",
+   "a": "1,5 g VO o IV cada 12 h (3 g al día).",
+   "p": "Desde 3 meses: iniciar con 600 mg/m² cada 12 h y subir hasta 900 mg/m² cada 12 h, máximo 3 g al día. Con superficie corporal ≥1,25 m², las dosis en cápsulas de la tabla renal al inicio.",
+   "pr": "IV en infusión de al menos 2 h.",
+   "f": "Etiqueta FDA (CellCept, jul 2026)"
+  },
+  {
+   "i": "Profilaxis del rechazo en trasplante hepático",
+   "a": "1,5 g VO cada 12 h (3 g al día), o 1 g IV cada 12 h (2 g al día).",
+   "p": "Desde 3 meses: iniciar con 600 mg/m² cada 12 h y subir hasta 900 mg/m² cada 12 h, máximo 3 g al día.",
+   "pr": "IV en infusión de al menos 2 h.",
+   "f": "Etiqueta FDA (CellCept, jul 2026)"
+  },
+  {
+   "i": "Nefritis lúpica proliferativa (clases III y IV ± V): inducción y mantenimiento (uso fuera de etiqueta, según KDIGO 2024 y EULAR 2023)",
+   "a": "Inducción: 2 a 3 g al día VO divididos cada 12 h (por ejemplo 1 a 1,5 g cada 12 h) por unos 6 meses, con corticoide (y en esquemas combinados con belimumab o un inhibidor de calcineurina).\nMantenimiento: 1 a 2 g al día por al menos 3 años en total (sin verificar en la guía original).",
+   "p": "Lupus pediátrico: 600 mg/m² cada 12 h, máximo 3 g al día (sin verificar).",
+   "f": "KDIGO 2024 y EULAR 2023 (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Otras enfermedades autoinmunes como ahorrador de corticoides (enfermedad pulmonar intersticial de la esclerosis sistémica, hepatitis autoinmune, miastenia gravis, vasculitis, dermatomiositis) (uso fuera de etiqueta)",
+   "a": "Habitualmente 1 a 1,5 g VO cada 12 h, subiendo de forma progresiva desde 500 mg cada 12 h para mejorar la tolerancia digestiva (sin verificar).",
+   "f": "Sin fuente abierta (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Evitar dosis >1 g cada 12 h con depuración <25 mL/min.",
-  "h": "Sin ajuste.",
-  "e": "Contraindicado (malformaciones y pérdida gestacional); anticoncepción obligatoria.",
-  "l": "Evitar.",
-  "g": "Cautela."
+  "r": "Trasplante renal con filtración <25 mL/min/1,73 m² fuera del posoperatorio inmediato: no pasar de 1 g cada 12 h y vigilar. Función retardada del injerto: sin ajuste, pero vigilar. Trasplante cardiaco o hepático con falla renal crónica grave: solo si el beneficio supera el riesgo (etiqueta).",
+  "h": "Sin ajuste en trasplante renal con hepatopatía parenquimatosa grave (sin verificar en la etiqueta abierta).",
+  "e": "Contraindicado en la práctica: pérdida del embarazo en el primer trimestre y malformaciones (oído, cara, labio y paladar, extremidades, corazón) (advertencia en recuadro). Prueba de embarazo (sensibilidad ≥25 mUI/mL) antes de iniciar, repetida 8 a 10 días después y en los controles. Mujeres: anticoncepción durante el tratamiento y 6 semanas después. Hombres y sus parejas: anticoncepción durante y al menos 90 días después. No donar sangre hasta 6 semanas después ni semen hasta 90 días después.",
+  "l": "Se desconoce si pasa a la leche; no se puede descartar riesgo. Sopesar el beneficio de la lactancia frente a la necesidad materna (etiqueta).",
+  "g": "Más riesgo de infecciones, sangrado digestivo y edema pulmonar; dosis habitual con vigilancia."
  },
  "ci": [
-  "Embarazo",
-  "Hipersensibilidad"
+  "Hipersensibilidad (incluida anafilaxia) a micofenolato mofetilo, ácido micofenólico o sus componentes",
+  "Alergia al polisorbato 80 (solo la forma IV)",
+  "Embarazo (por el riesgo fetal; no usar salvo que no haya alternativa)"
  ],
  "fr": [
-  "Diarrea",
-  "Náuseas",
-  "Leucopenia",
-  "Vómito"
+  "Diarrea, náuseas, vómito, dolor abdominal",
+  "Leucopenia, anemia",
+  "Infecciones (urinarias, citomegalovirus, herpes)",
+  "Hipertensión, edema periférico",
+  "Temblor, cefalea"
  ],
  "gr": [
-  "Teratogenicidad",
-  "Infecciones y reactivación viral",
-  "Mielosupresión",
-  "Linfomas y cáncer de piel"
+  "Toxicidad embriofetal (advertencia en recuadro)",
+  "Linfomas y otras neoplasias, sobre todo de piel (advertencia en recuadro)",
+  "Infecciones graves y oportunistas, reactivación de hepatitis B y C, nefropatía por virus BK, leucoencefalopatía multifocal progresiva (advertencia en recuadro)",
+  "Neutropenia grave y aplasia pura de células rojas",
+  "Sangrado, perforación y úlceras digestivas"
  ],
  "it": [
   [
-   "Antiácidos con magnesio y aluminio",
-   "bajan la absorción"
+   "Antiácidos con magnesio o aluminio y sevelamer",
+   "Bajan su absorción: darlos al menos 2 h después del micofenolato."
   ],
   [
-   "Aciclovir y ganciclovir",
-   "suben ambos"
+   "Inhibidores de bomba de protones",
+   "Bajan la exposición al ácido micofenólico; vigilar la eficacia."
+  ],
+  [
+   "Colestiramina",
+   "Baja el área bajo la curva cerca de 40 % al cortar la circulación enterohepática."
+  ],
+  [
+   "Rifampicina",
+   "Baja mucho la exposición; vigilar."
+  ],
+  [
+   "Ciclosporina",
+   "Baja la exposición al ácido micofenólico (30 a 50 % más sin ciclosporina): ajustar al cambiar a tacrolimus o suspenderla."
+  ],
+  [
+   "Aciclovir, valaciclovir, ganciclovir, valganciclovir",
+   "Compiten por la secreción tubular; vigilar toxicidad, sobre todo en falla renal."
   ],
   [
    "Anticonceptivos orales",
-   "puede bajar la eficacia"
+   "Baja levonorgestrel cerca de 15 %: agregar método de barrera."
+  ],
+  [
+   "Vacunas vivas atenuadas",
+   "Evitar."
+  ],
+  [
+   "Azatioprina",
+   "No combinarlos (doble antimetabolito; mielosupresión) (sin verificar en la etiqueta abierta)."
   ]
  ],
  "pres": [
   "Tabletas 500 mg",
-  "Cápsulas 250 mg"
+  "Cápsulas 250 mg",
+  "Polvo para suspensión oral 200 mg/mL",
+  "Vial IV 500 mg",
+  "Micofenolato sódico (otra sal): tabletas gastrorresistentes 180 y 360 mg"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "CellCept (micofenolato mofetilo), información de prescripción (FDA, Genentech, revisada 07/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050759s063s065lbl.pdf",
+   "b": "indicaciones, dosis de adulto y pediátricas por órgano, preparación IV, falla renal, neutropenia, contraindicaciones, recuadro, embarazo y anticoncepción, lactancia, interacciones, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De ácido micofenólico, aislado del hongo Penicillium («myco», hongo, y «fenol» por su anillo fenólico). «Mofetilo» es el éster morfolinoetílico que mejora la absorción.",
+ "pk": {
+  "abs": "Oral rápida y casi completa; se convierte en ácido micofenólico (activo).",
+  "vm": "Ácido micofenólico: unas 18 h VO y 17 h IV (etiqueta).",
+  "met": "Hepático: glucuronidación del ácido micofenólico a MPAG (inactivo), que vuelve al intestino por la bilis y se reabsorbe (circulación enterohepática, de ahí el segundo pico).",
+  "el": "Renal como MPAG; se acumula en falla renal."
+ },
+ "mon": [
+  "Hemograma semanal el primer mes, cada 2 semanas en los meses 2 y 3 y mensual el resto del primer año; interrumpir o reducir si neutrófilos <1.300/µL",
+  "Prueba de embarazo antes, a los 8 a 10 días y en los controles",
+  "Creatinina",
+  "Carga viral de citomegalovirus y BK según el protocolo de trasplante",
+  "Piel (cáncer) y protección solar"
+ ],
+ "pre": "Advertencia en recuadro: toxicidad embriofetal, neoplasias e infecciones graves. El micofenolato mofetilo y el micofenolato sódico (Myfortic) no son intercambiables mg por mg (1 g de mofetilo equivale a unos 720 mg de micofenolato sódico, sin verificar).",
+ "prep": "Vial IV de 500 mg: reconstituir cada vial con 14 mL de dextrosa al 5 %. Para 1 g, diluir 2 viales reconstituidos en 140 mL de dextrosa al 5 %; para 1,5 g, 3 viales en 210 mL. Concentración final 6 mg/mL. Infundir en no menos de 2 h, iniciando en las 4 h siguientes a la preparación. No mezclar con otros fármacos ni pasar por el mismo catéter a la vez. Es teratógeno: no inhalar el polvo ni tocarlo; si cae en piel, lavar con agua y jabón (etiqueta).",
+ "com": [
+  "CellCept"
+ ],
+ "pe": [
+  "La diarrea es el efecto que más obliga a bajar la dosis; dividir en 3 o 4 tomas o pasar a micofenolato sódico puede ayudar.",
+  "En la mujer en edad fértil, la prueba de embarazo y la anticoncepción son obligatorias.",
+  "No se combina con azatioprina: ambos son antimetabolitos.",
+  "Al suspender la ciclosporina los niveles de ácido micofenólico suben."
+ ],
  "co": {
   "q": [
    "L04AA06"

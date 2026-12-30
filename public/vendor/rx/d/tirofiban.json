@@ -1,0 +1,134 @@
+{
+ "id": "tirofiban",
+ "n": "Tirofibán",
+ "g": [
+  "Tirofibán",
+  "tirofiban",
+  "Aggrastat"
+ ],
+ "atc": [
+  "B01AC17"
+ ],
+ "cl": "Antiagregante IV no peptídico, inhibidor reversible de la glucoproteína IIb/IIIa",
+ "mc": "gp2b3a",
+ "us": [
+  "antiagreg"
+ ],
+ "es": [
+  "cardio",
+  "uci"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "sangrado",
+  "alto_riesgo",
+  "ajuste_renal"
+ ],
+ "et": "El sufijo «-fibán» agrupa a los antagonistas del receptor del fibrinógeno (la glucoproteína IIb/IIIa): tirofibán, lamifibán. «Tiro-» viene de su origen químico, un derivado de la tirosina.",
+ "mech": "Bloquea de forma reversible la glucoproteína IIb/IIIa, el receptor por el que el fibrinógeno une una plaqueta con otra. Como es la vía final común de la agregación, la inhibe sin importar qué la activó (ADP, trombina, tromboxano, colágeno). Por eso es el antiagregante más potente, y también el que más sangra. Al ser reversible y de semivida corta, la función plaquetaria vuelve en 4 a 8 h tras suspenderlo.",
+ "pk": {
+  "abs": "IV",
+  "vm": "≈2 h",
+  "met": "Mínimo",
+  "el": "Sobre todo renal sin cambio; la depuración baja ≈40 % con depuración <60 mL/min y >50 % con <30 mL/min. Se elimina por hemodiálisis"
+ },
+ "ind": [
+  {
+   "i": "Síndrome coronario agudo sin elevación del ST: reducción de eventos trombóticos (pauta de la etiqueta FDA, la de uso habitual hoy)",
+   "a": "Bolo de 25 mcg/kg IV en 5 min (en 3 min en la pauta europea), luego 0,15 mcg/kg/min hasta por 18 h. Depuración ≤60 mL/min: mismo bolo y luego 0,075 mcg/kg/min. Siempre con aspirina y heparina.",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "pr": "Bolo: desde el frasco de 250 mcg/mL (15 mL) o desde la bolsa premezclada de 50 mcg/mL. Ejemplo con 50 mcg/mL en 70 kg: bolo 1.750 mcg = 35 mL en 5 min; infusión 0,15 mcg/kg/min = 10,5 mcg/min = 12,6 mL/h. Puede pasar por la misma vía que heparina.",
+   "f": "Etiqueta FDA (Aggrastat 2019)"
+  },
+  {
+   "i": "Pautas europeas: SCA sin elevación del ST sin angiografía en las primeras 4 h; SCA sin elevación del ST con ICP en las primeras 4 h o IAM con elevación del ST para ICP primaria",
+   "a": "Sin angiografía precoz: 0,4 mcg/kg/min por 30 min, luego 0,1 mcg/kg/min al menos 48 h (máximo 108 h en total).\nCon ICP en 4 h o ICP primaria: bolo de 25 mcg/kg en 3 min, luego 0,15 mcg/kg/min por 12 a 24 h (hasta 48 h).\nDepuración <30 mL/min: reduce la dosis 50 %. Sin ajuste en ancianos.",
+   "p": "No establecido en menores de 18 años.",
+   "f": "Ficha técnica europea (HPRA 2013)"
+  }
+ ],
+ "aj": {
+  "r": "Etiqueta FDA: depuración ≤60 mL/min, mantenimiento de 0,075 mcg/kg/min (bolo igual). Ficha europea: depuración <30 mL/min, reduce 50 %. Se remueve por hemodiálisis, pero no hay datos de seguridad en diálisis.",
+  "h": "Ficha europea: contraindicado en insuficiencia hepática grave.",
+  "e": "Sin datos suficientes; úsalo solo si el beneficio lo justifica.",
+  "l": "Se desconoce si pasa a la leche.",
+  "g": "Sin ajuste de dosis; más riesgo de sangrado."
+ },
+ "ci": [
+  "Hipersensibilidad al tirofibán (incluida anafilaxia)",
+  "Trombocitopenia con exposición previa a un inhibidor IIb/IIIa",
+  "Sangrado interno activo o diátesis hemorrágica",
+  "Cirugía mayor o trauma grave en el último mes (6 semanas en la ficha europea)",
+  "Ficha europea además: ACV en 30 días o cualquier ACV hemorrágico, enfermedad intracraneal, sangrado relevante en 30 días, hipertensión maligna, plaquetas <100.000/mm³, TP >1,3 veces lo normal o INR >1,5, falla hepática grave"
+ ],
+ "fr": [
+  "Sangrado menor en el sitio de punción",
+  "Náuseas",
+  "Cefalea",
+  "Fiebre"
+ ],
+ "gr": [
+  "Sangrado grave (retroperitoneal, digestivo, intracraneal)",
+  "Trombocitopenia aguda (incluso grave en horas)",
+  "Anafilaxia"
+ ],
+ "it": [
+  [
+   "Heparina, enoxaparina, otros anticoagulantes",
+   "Más sangrado (se usan juntos de forma protocolizada)"
+  ],
+  [
+   "Fibrinolíticos",
+   "Más sangrado"
+  ],
+  [
+   "Otros antiagregantes (aspirina, P2Y12)",
+   "Más sangrado"
+  ],
+  [
+   "Otro inhibidor IIb/IIIa",
+   "No combinar"
+  ]
+ ],
+ "mon": [
+  "Plaquetas a las 6 h de iniciar y luego a diario; si se confirma trombocitopenia, suspende tirofibán y heparina",
+  "Hemoglobina y hematocrito",
+  "TTPa o ACT de la heparina",
+  "Sitio de punción arterial"
+ ],
+ "ant": "No hay antídoto. Suspende la infusión: la agregación vuelve casi a lo normal en 4 a 8 h. La transfusión de plaquetas es poco útil mientras haya fármaco libre en sangre (otras fuentes).",
+ "pre": "Hay dos pautas distintas (FDA y europea). Revisa cuál usa tu protocolo. Retira la vaina arterial cuando el TTPa sea <45 s o el ACT <150 s, con la heparina suspendida (otras fuentes).",
+ "pres": [
+  "Bolsa premezclada 50 mcg/mL de 250 mL (12,5 mg)",
+  "Frasco 50 mcg/mL de 100 mL (5 mg)",
+  "Frasco para bolo 250 mcg/mL de 15 mL (3,75 mg); en Europa concentrado 250 mcg/mL de 50 mL para diluir"
+ ],
+ "com": [
+  "Aggrastat"
+ ],
+ "pe": [
+  "Hoy se usa sobre todo como rescate en la sala de hemodinamia (gran carga de trombo, flujo lento), no de rutina (práctica según guías; no contrastado aquí).",
+  "Los inhibidores IIb/IIIa actúan sobre la vía final común: por eso son los antiagregantes más potentes.",
+  "Mide plaquetas a las 6 h: la trombocitopenia puede aparecer en horas."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Aggrastat (tirofibán) (FDA, revisión 5/2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/020912s027%2C020913s026lbl.pdf",
+   "b": "indicación, bolo y mantenimiento, ajuste renal, presentaciones, contraindicaciones, trombocitopenia, interacciones, farmacocinética"
+  },
+  {
+   "t": "Ficha técnica de Aggrastat 250 mcg/mL concentrado (HPRA, Irlanda, revisión 11/2013)",
+   "u": "https://assets.hpra.ie/products/Human/29277/LicenseSPC_PA1720-001-001_26112013152041.pdf",
+   "b": "pauta europea: infusión de carga 0,4 mcg/kg/min sin angiografía precoz, bolo 25 mcg/kg en ICP y en IAMCEST, ajuste renal del 50 %, contraindicaciones europeas"
+  }
+ ],
+ "rev": "2026-12-30"
+}

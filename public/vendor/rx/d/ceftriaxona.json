@@ -15,16 +15,23 @@
   "resp",
   "abdominal",
   "itu",
-  "piel"
+  "piel",
+  "snc_inf",
+  "ets",
+  "endocarditis",
+  "profilaxis",
+  "osea"
  ],
  "es": [
   "medint",
   "pediatria",
+  "neonato",
   "infecto",
   "cirugia",
   "urologia",
   "uci",
-  "neurocx"
+  "neurocx",
+  "gineco"
  ],
  "via": [
   "iv",
@@ -50,34 +57,126 @@
     "hi": 37.5,
     "int": "cada 12 h (50 a 75 mg/kg/día)",
     "maxd": "1 g por dosis (2 g al día)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Hikma)",
+   "pr": "IV: infusión de 30 min (60 min en neonatos) diluida en SSN 0,9 % o DAD 5 %. IM: reconstituir con agua estéril o lidocaína al 1 % (esa mezcla nunca IV). No usar diluyentes con calcio (Ringer, Hartmann)."
   },
   {
    "i": "Meningitis bacteriana",
-   "a": "El tope de la etiqueta es 4 g al día; el esquema habitual de las guías es 2 g IV cada 12 h.",
-   "p": "Dosis inicial de 100 mg/kg (máximo 4 g); luego 100 mg/kg/día (máximo 4 g) una vez al día o cada 12 h, por 7 a 14 días.",
+   "a": "Etiqueta: tope de 4 g al día. IDSA: 4 g al día IV (2 g cada 12 h) por 7 a 21 días o más según el germen; asociada a ventriculitis o meningitis nosocomial: 2 g cada 12 h.",
+   "p": "Etiqueta: carga de 100 mg/kg (máximo 4 g) y luego 100 mg/kg/día (máximo 4 g) una vez al día o cada 12 h por 7 a 14 días. IDSA: lactantes y niños 80 a 100 mg/kg/día (máximo 4 g/día).",
    "k": {
     "lo": 50,
     "hi": 50,
     "int": "cada 12 h (100 mg/kg/día)",
     "maxd": "2 g por dosis (4 g al día)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Hikma); IDSA (vía Drugs.com (resumen de guías))"
   },
   {
    "i": "Otitis media aguda",
    "a": "No es indicación habitual en adultos.",
-   "p": "Una sola dosis IM de 50 mg/kg, máximo 1 g.",
+   "p": "Etiqueta: una sola dosis IM de 50 mg/kg (máximo 1 g). AAP: desde 1 mes, 50 mg/kg IM una vez al día por 1 a 3 días (máximo 1 g por dosis) en otitis que falla al tratamiento oral.",
    "k": {
     "lo": 50,
     "hi": 50,
     "int": "dosis única IM",
     "maxd": "1 g"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Hikma); AAP (vía Drugs.com (resumen de guías))"
   },
   {
-   "i": "Gonorrea no complicada y profilaxis quirúrgica",
-   "a": "Gonorrea (etiqueta): 250 mg IM en dosis única; la guía CDC actual recomienda 500 mg (otras fuentes). Profilaxis quirúrgica: 1 g IV de 30 min a 2 h antes de la cirugía.",
-   "p": "—"
+   "i": "Gonorrea no complicada (uretra, cérvix, recto, faringe) y conjuntivitis gonocócica",
+   "a": "CDC: 500 mg IM dosis única (1 g si pesa 150 kg o más). Conjuntivitis gonocócica: 1 g IM dosis única. La etiqueta todavía dice 250 mg IM (esquema antiguo).",
+   "p": "CDC: >45 kg, igual que el adulto; ≤45 kg, 25 a 50 mg/kg IV o IM dosis única (máximo 125 mg). Oftalmía neonatal gonocócica: 25 a 50 mg/kg IV o IM dosis única (máximo 125 mg).",
+   "f": "CDC (vía Drugs.com (resumen de guías)); etiqueta FDA"
+  },
+  {
+   "i": "Infección gonocócica diseminada",
+   "a": "CDC: artritis o artritis-dermatitis, 1 g IV o IM al día por al menos 7 días; endocarditis o meningitis, 1 a 2 g IV cada 12 a 24 h (4 semanas en endocarditis; 10 a 14 días en meningitis).",
+   "p": "CDC: neonatos 25 a 50 mg/kg al día por 7 días (10 a 14 si hay meningitis); ≤45 kg, 50 mg/kg al día por 7 días (máximo 1 g/día); >45 kg, 1 g al día por 7 días.",
+   "f": "CDC (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Enfermedad pélvica inflamatoria y epididimitis (uso según CDC)",
+   "a": "Ambulatoria: ceftriaxona IM dosis única más doxiciclina (y metronidazol en EPI). El resumen consultado da 250 mg IM; la guía CDC 2021 la subió a 500 mg IM (1 g si ≥150 kg) (sin verificar). Hospitalizada: 1 a 2 g IV al día (etiqueta, enfermedad pélvica).",
+   "f": "CDC (vía Drugs.com (resumen de guías)); etiqueta FDA"
+  },
+  {
+   "i": "Profilaxis antibiótica quirúrgica",
+   "a": "Etiqueta: 1 g IV de 30 min a 2 h antes. ASHP/IDSA/SIS/SHEA: 2 g IV dosis única en los 60 min previos a la incisión.",
+   "p": "ASHP/IDSA/SIS/SHEA (desde 1 año): 50 a 75 mg/kg IV dosis única, máximo 2 g.",
+   "k": {
+    "lo": 50,
+    "hi": 75,
+    "int": "dosis única antes de la incisión",
+    "maxd": "2 g"
+   },
+   "f": "Etiqueta FDA (DailyMed, Hikma); ASHP/IDSA/SIS/SHEA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Endocarditis infecciosa por estreptococos sensibles, HACEK y enterococo (en combinación) (uso según AHA)",
+   "a": "Estreptococos en válvula nativa: 2 g IV o IM al día por 4 semanas (2 semanas si se combina con gentamicina); válvula protésica: 2 g al día por 6 semanas. HACEK: 2 g al día. Enterococo faecalis (con ampicilina): 2 g IV cada 12 h por 6 semanas.",
+   "p": "AHA (desde 1 año): 100 mg/kg/día divididos cada 12 h u 80 mg/kg una vez al día; máximo 4 g/día; 4 a 6 semanas o más.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "cada 12 h (100 mg/kg/día)",
+    "maxd": "2 g por dosis; 4 g al día"
+   },
+   "f": "AHA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Neumonía adquirida en la comunidad",
+   "a": "1 a 2 g IV o IM al día por 4 a 14 días (etiqueta: infecciones respiratorias bajas). Las guías ATS/IDSA de neumonía hospitalizada la combinan con un macrólido (sin verificar la dosis en esta revisión).",
+   "p": "50 a 75 mg/kg/día cada 12 h o una vez al día, máximo 2 g/día; en niños con VIH (PIDS/AAP) 50 a 100 mg/kg al día, máximo 4 g/día.",
+   "k": {
+    "lo": 25,
+    "hi": 37.5,
+    "int": "cada 12 h (50 a 75 mg/kg/día)",
+    "maxd": "2 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed, Hikma); Drugs.com (resumen de guías)"
+  },
+  {
+   "i": "Enfermedad de Lyme con carditis, meningitis o artritis (uso según IDSA)",
+   "a": "2 g IV al día: carditis o meningitis 14 a 21 días; artritis 14 días (hasta 28).",
+   "p": "50 a 75 mg/kg IV al día, máximo 2 g por dosis.",
+   "k": {
+    "lo": 50,
+    "hi": 75,
+    "int": "una vez al día",
+    "maxd": "2 g"
+   },
+   "f": "IDSA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Sífilis en alérgicos a penicilina (alternativa, según CDC)",
+   "a": "Sífilis temprana: 1 g IM o IV al día por 10 a 14 días (CDC 2021: 10 días; dosis óptima no definida). Neurosífilis: 2 g IV o IM al día por 10 a 14 días (guía CDC/NIH/IDSA de VIH).",
+   "f": "CDC 2021; CDC/NIH/HIVMA-IDSA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Profilaxis de contactos de enfermedad meningocócica (según CDC) y chancroide",
+   "a": "Meningococo: 250 mg IM dosis única. Chancroide: 250 mg IM dosis única.",
+   "p": "Meningococo: menores de 15 años 125 mg IM dosis única; desde 15 años 250 mg. Chancroide (AAP, desde 1 mes): 50 mg/kg IM, máximo 250 mg.",
+   "f": "CDC y AAP (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Profilaxis de endocarditis en procedimientos dentales en quien no puede tomar vía oral (según AHA)",
+   "a": "1 g IV o IM 30 a 60 min antes.",
+   "p": "50 mg/kg IV o IM (máximo 1 g).",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "dosis única antes del procedimiento",
+    "maxd": "1 g"
+   },
+   "f": "AHA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Fiebre tifoidea y salmonelosis invasiva (uso según la guía CDC/NIH/IDSA de infecciones oportunistas en VIH)",
+   "a": "1 g IV cada 24 h; de 7 días a 6 semanas según CD4 y bacteriemia.",
+   "f": "CDC/NIH/HIVMA-IDSA (vía Drugs.com (resumen de guías))"
   }
  ],
  "aj": {
@@ -131,7 +230,8 @@
  "ant": "No hay.",
  "pre": "No la uses en neonatos con hiperbilirrubinemia, prematuros ni con calcio IV. El diluyente con lidocaína de la presentación IM no se debe usar IV. Si sospechas Chlamydia, añade cobertura específica: ceftriaxona no actúa contra ella.",
  "pres": [
-  "Vial 250 mg, 500 mg, 1 g y 2 g (polvo para inyección)"
+  "Vial 1 g (polvo para inyección; registros INVIMA vigentes)",
+  "Vial 250 mg, 500 mg y 2 g (otras fuentes)"
  ],
  "com": [
   "Rocephin"
@@ -142,7 +242,7 @@
   "La ficha pediátrica de meningitis (100 mg/kg/día, máx. 4 g) es de la etiqueta; no la confundas con la dosis de otitis (dosis única IM)."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -151,9 +251,19 @@
    "t": "Etiqueta de ceftriaxona para inyección (DailyMed, Hikma Pharmaceuticals Usa Inc., Oct 02, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8351aa37-552d-471d-b293-c564dcb6ec29",
    "b": "dosis adulto y pediátrica, contraindicaciones en neonatos, calcio, embarazo, lactancia"
+  },
+  {
+   "t": "Ceftriaxone dosage (Drugs.com, consultado dic 2026)",
+   "u": "https://www.drugs.com/dosage/ceftriaxone.html",
+   "b": "dosis de guías: gonorrea y gonococo diseminado CDC, meningitis IDSA, endocarditis AHA, Lyme IDSA, profilaxis quirúrgica ASHP, meningococo, otitis AAP, sífilis, tifoidea"
+  },
+  {
+   "t": "Guías de ITS 2021: sífilis primaria y secundaria (CDC, jul 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm",
+   "b": "ceftriaxona como alternativa en alérgicos"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DD04"
@@ -181,5 +291,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Ceftriaxona» viene de cefalosporina (del hongo Cephalosporium) y de su anillo triazina de la cadena lateral («-triax-»)."
 }

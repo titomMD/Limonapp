@@ -40,7 +40,9 @@
   {
    "i": "Reversión de la depresión por opioides (incluida la respiratoria) y diagnóstico de sobredosis de opioides sospechada o conocida",
    "a": "Sobredosis: 0,4 a 2 mg IV, repetible cada 2 a 3 min. Si no hay respuesta tras 10 mg, cuestiona que sea intoxicación por opioides. Si no hay vía IV, usa IM o SC. Nasal (Narcan 4 mg): un atomizador en una fosa nasal; si no despierta, repite cada 2 a 3 min.",
-   "p": "Sobredosis: 0,01 mg/kg IV; si no hay mejoría, una segunda dosis de 0,1 mg/kg. Sin vía IV: IM o SC en dosis divididas (la AAP no recomienda IM ni SC porque la absorción puede ser errática)."
+   "p": "Sobredosis: 0,01 mg/kg IV; si no hay mejoría, una segunda dosis de 0,1 mg/kg. Sin vía IV: IM o SC en dosis divididas (la AAP no recomienda IM ni SC porque la absorción puede ser errática).",
+   "f": "Etiqueta FDA (DailyMed, inyectable y nasal)",
+   "pr": "IV directa sin diluir (0,4 mg/mL). Nasal: un atomizador de 4 mg en una fosa nasal con el paciente acostado boca arriba; si hay que repetir, usa un atomizador nuevo y alterna la fosa nasal."
   },
   {
    "i": "Depresión posoperatoria por opioides",
@@ -50,27 +52,33 @@
     "lo": 0.005,
     "hi": 0.01,
     "int": "IV por incremento, cada 2 a 3 min, posoperatorio"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "Para titular, se puede diluir 0,4 mg (1 mL) en 9 mL de solución salina (0,04 mg/mL) y dar 2,5 a 5 mL por vez (otras fuentes)."
   },
   {
    "i": "Neonato con depresión por opioides",
-   "a": "—",
+   "a": "No aplica (entrada para recién nacidos).",
    "p": "Dosis inicial 0,01 mg/kg IV, IM o SC, repetible según las pautas de adultos para depresión posoperatoria. Si la madre recibió opioides poco antes del parto, mejor dar la naloxona directamente al neonato.",
    "k": {
     "lo": 0.01,
     "hi": 0.01,
     "int": "IV, IM o SC en el neonato"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Infusión continua (cuando el opioide dura más que la naloxona)",
    "a": "Diluye 2 mg en 500 mL de solución salina 0,9 % o dextrosa al 5 % (0,004 mg/mL). Usa la mezcla dentro de 24 h. Titula la velocidad según la respuesta. La razón y la velocidad habituales de la infusión son de otras fuentes.",
-   "p": "—"
+   "p": "La etiqueta no da una pauta pediátrica de infusión; titula con la misma dilución según la respuesta.",
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "2 mg en 500 mL de solución salina 0,9 % o dextrosa al 5 % (0,004 mg/mL); úsala en 24 h. No la mezcles con soluciones alcalinas ni con preparaciones con bisulfito o metabisulfito (otras fuentes)."
   },
   {
    "i": "Adyuvante en choque séptico",
    "a": "La etiqueta lo menciona (sube la presión por horas), pero no se ha demostrado que mejore la supervivencia y la dosis óptima no está establecida.",
-   "p": "No se ha establecido seguridad ni eficacia."
+   "p": "No se ha establecido seguridad ni eficacia.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
@@ -157,7 +165,7 @@
    "b": "instrucciones de uso por vía nasal"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "V03AB15"

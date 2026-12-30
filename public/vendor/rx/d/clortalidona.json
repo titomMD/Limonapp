@@ -27,62 +27,116 @@
   "hiponatremia",
   "nefrotox"
  ],
- "mech": "Diurético tiazídico de acción larga (48 a 72 h) que inhibe el cotransportador Na+/Cl- del túbulo contorneado distal. Conserva el efecto con depuración baja (estudio CLICK).",
+ "mech": "Diurético tipo tiazida que inhibe el cotransportador Na⁺-Cl⁻ del túbulo contorneado distal. Aumenta la excreción de sodio, cloro, potasio y magnesio y reduce la de calcio. Su semivida muy larga (≈40 h) le da efecto de 48 a 72 h y control de la presión las 24 h, lo que la distingue de la hidroclorotiazida. El estudio CLICK mostró que baja la presión aun con enfermedad renal crónica estadio 4 (otras fuentes).",
  "ind": [
   {
-   "i": "Hipertensión y edema",
-   "a": "12,5 a 25 mg VO al día (hasta 50 mg)."
+   "i": "Hipertensión arterial, sola o con otros antihipertensivos",
+   "a": "Etiqueta: inicio 25 mg VO una vez al día en la mañana con comida; si no basta, 50 mg y luego 100 mg, o agrega otro antihipertensivo. Más de 100 mg al día no suele añadir beneficio; el mantenimiento puede ser menor. Las guías de hipertensión (ACC/AHA) usan 12,5 a 25 mg al día (sin verificar aquí).",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Edema (coadyuvante) por falla cardíaca, cirrosis, corticoides o estrógenos, y disfunción renal (síndrome nefrótico, glomerulonefritis aguda, falla renal crónica)",
+   "a": "Inicio 50 a 100 mg VO al día o 100 mg en días alternos. Algunos necesitan 150 a 200 mg con ese intervalo, o hasta 200 mg al día.",
+   "p": "No establecida (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Útil incluso con depuración <30 mL/min en hipertensión resistente.",
-  "h": "Cautela.",
-  "e": "Evitar.",
-  "l": "Compatible a dosis bajas.",
-  "g": "Iniciar con 12,5 mg."
+  "r": "Cautela en enfermedad renal grave: puede precipitar azoemia y acumularse. Contraindicada en anuria. Puede seguir siendo eficaz con depuración baja (estudio CLICK, otras fuentes).",
+  "h": "Cautela: los cambios de líquidos y electrolitos pueden precipitar coma hepático.",
+  "e": "Sin daño fetal en animales y sin estudios humanos adecuados; cruza la placenta. Úsala solo si es claramente necesaria; no se usa para el edema fisiológico del embarazo.",
+  "l": "Las tiazidas pasan a la leche; decide entre suspender la lactancia o el fármaco.",
+  "g": "Inicia con dosis baja (12,5 mg) por riesgo de hiponatremia e hipopotasemia (otras fuentes)."
  },
  "ci": [
   "Anuria",
-  "Hipersensibilidad a sulfonamidas",
-  "Hiponatremia o hipopotasemia graves"
+  "Hipersensibilidad a la clortalidona o a otros derivados de sulfonamidas"
  ],
  "fr": [
   "Hipopotasemia",
   "Hiponatremia",
   "Hiperuricemia",
   "Hiperglucemia",
-  "Mareo"
+  "Mareo, hipotensión ortostática",
+  "Fotosensibilidad"
  ],
  "gr": [
   "Hiponatremia grave",
   "Hipopotasemia con arritmias",
   "Gota",
-  "Pancreatitis"
+  "Pancreatitis",
+  "Reacciones de hipersensibilidad, más en alergia o asma",
+  "Coma hepático en cirróticos"
  ],
  "it": [
   [
    "Digoxina",
-   "más toxicidad con hipopotasemia"
+   "La hipopotasemia aumenta la toxicidad digitálica"
+  ],
+  [
+   "Corticoides y ACTH",
+   "Más hipopotasemia"
   ],
   [
    "Litio",
-   "sube la litemia"
+   "Sube la litemia (otras fuentes)"
   ],
   [
    "AINE",
-   "menor efecto"
+   "Menor efecto diurético y antihipertensivo (otras fuentes)"
+  ],
+  [
+   "Insulina e hipoglucemiantes orales",
+   "Puede cambiar su requerimiento"
+  ],
+  [
+   "Relajantes no despolarizantes (tubocurarina)",
+   "Más respuesta"
+  ],
+  [
+   "Otros antihipertensivos",
+   "Potencia su efecto"
   ]
  ],
  "pres": [
-  "Tabletas 12,5, 25 y 50 mg"
+  "Tabletas 25 y 50 mg",
+  "Tabletas 12,5 mg (otras marcas)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de clortalidona tabletas (DailyMed, Sun Pharmaceutical Industries, rev. dic 2017)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acdd4b78-0d80-4e61-b706-a58eef64d56c",
+   "b": "indicaciones, dosis en hipertensión y edema, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Clortalidona» alude a su estructura: un anillo de ftalimidina (de «ftálico», derivado del naftaleno) con un cloro («clor-»); es «tipo tiazida» porque no tiene el anillo benzotiadiazina.",
+ "pk": {
+  "abs": "Oral; diuresis desde ≈2,6 h",
+  "vm": "≈40 h; efecto hasta 72 h",
+  "met": "Mínimo; se concentra en eritrocitos (unión a anhidrasa carbónica); unión a proteínas ≈75 %",
+  "el": "Renal, sobre todo sin cambios"
+ },
+ "mon": [
+  "Sodio, potasio y magnesio a las 2 a 4 semanas y periódicamente",
+  "Creatinina",
+  "Glucemia y ácido úrico",
+  "Presión arterial"
+ ],
+ "pre": "Hipopotasemia e hiponatremia son más frecuentes que con hidroclorotiazida a dosis equivalentes por su acción más larga.",
+ "com": [
+  "Hygroton"
+ ],
+ "pe": [
+  "Equivalencia aproximada: 12,5 mg de clortalidona ≈ 25 mg de hidroclorotiazida (otras fuentes).",
+  "Una dosis olvidada importa menos por su semivida de ≈40 h."
+ ],
  "co": {
   "q": [
    "C03BA04"

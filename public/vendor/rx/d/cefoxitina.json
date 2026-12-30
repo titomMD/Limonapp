@@ -1,0 +1,145 @@
+{
+ "id": "cefoxitina",
+ "n": "Cefoxitina",
+ "g": [
+  "Cefoxitina",
+  "Cefoxitin",
+  "Mefoxin"
+ ],
+ "atc": [
+  "J01DC01"
+ ],
+ "cl": "Cefamicina (cefalosporina de segunda generación con actividad anaerobia)",
+ "mc": "betalact",
+ "us": [
+  "profilaxis",
+  "abdominal",
+  "piel",
+  "itu",
+  "resp",
+  "osea",
+  "sepsis",
+  "obstetricia"
+ ],
+ "es": [
+  "cirugia",
+  "gineco",
+  "infecto",
+  "urologia",
+  "pediatria",
+  "cxped",
+  "ortopedia"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "ajuste_renal",
+  "cdiff"
+ ],
+ "et": "«Cef-» por cefalosporina; la «-oxitina» viene de la cefamicina natural de Streptomyces de la que deriva, con un grupo metoxi que la protege de β-lactamasas.",
+ "mech": "Inhibe la síntesis de pared al unirse a las PBP. El grupo 7-α-metoxi la hace estable frente a muchas β-lactamasas, incluidas las de Bacteroides fragilis: por eso cubre anaerobios intestinales además de grampositivos y enterobacterias. Es un inductor potente de AmpC.",
+ "pk": {
+  "abs": "IV",
+  "vm": "41 a 59 min (51 a 90 min en ancianos)",
+  "met": "Mínimo",
+  "el": "Renal ≈85 % sin cambios en 6 h; el probenecid alarga sus niveles"
+ },
+ "ind": [
+  {
+   "i": "Infecciones respiratorias bajas, urinarias, intraabdominales, ginecológicas (endometritis, celulitis pélvica, enfermedad pélvica inflamatoria), septicemia, huesos y articulaciones, piel y tejidos blandos",
+   "a": "Rango habitual 1 a 2 g IV cada 6 a 8 h.\nGravedad | Dosis diaria | Pauta\nNo complicada (neumonía, IVU, piel) | 3 a 4 g | 1 g cada 6 a 8 h\nModerada a grave | 6 a 8 g | 1 g cada 4 h o 2 g cada 6 a 8 h\nGangrena gaseosa y similares | 12 g | 2 g cada 4 h o 3 g cada 6 h\nMáximo 12 g/día. En enfermedad pélvica inflamatoria agregar cobertura de clamidia.\nFalla renal: carga de 1 a 2 g y luego según la tabla de ajuste.",
+   "p": "Desde 3 meses: 80 a 160 mg/kg/día repartidos en 4 a 6 dosis (las dosis altas para infecciones graves); máximo 12 g/día. De 0 a 3 meses no hay recomendación (seguridad no establecida). En falla renal ajustar como en adultos.",
+   "k": {
+    "lo": 20,
+    "hi": 40,
+    "int": "cada 6 h (80 a 160 mg/kg/día)",
+    "maxd": "2 g por dosis habitual; 12 g/día"
+   },
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Profilaxis quirúrgica en cirugía gastrointestinal limpia contaminada, histerectomía vaginal o abdominal",
+   "a": "2 g IV 30 a 60 minutos antes de la incisión; luego 2 g cada 6 h por no más de 24 h.",
+   "p": "Desde 3 meses: 30 a 40 mg/kg IV con los mismos tiempos.",
+   "k": {
+    "lo": 30,
+    "hi": 40,
+    "int": "30 a 60 min antes de la incisión; repetir cada 6 h hasta 24 h",
+    "maxd": "2 g por dosis"
+   },
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Profilaxis en cesárea",
+   "a": "2 g IV en dosis única al pinzar el cordón, o 2 g al pinzar el cordón y luego 2 g a las 4 y a las 8 h de la primera dosis.",
+   "f": "Etiqueta FDA"
+  }
+ ],
+ "prep": "Reconstitución: frasco de 1 g con 10 mL (≈95 mg/mL); frasco de 2 g con 10 mL (≈180 mg/mL) o 20 mL (≈95 mg/mL). Diluyentes: agua estéril, agua bacteriostática, salina 0,9 % o dextrosa 5 % (no usar diluyente con alcohol bencílico en menores de 3 meses). IV directa: 1 o 2 g en 10 mL de agua estéril en 3 a 5 minutos. Infusión: diluir en 50 a 1.000 mL de salina 0,9 %, dextrosa 5 % o 10 % o lactato de Ringer. Reconstituida: 6 h a temperatura ambiente o 1 semana refrigerada; ya diluida, 18 h más a temperatura ambiente o 48 h refrigerada. No mezclar en la misma solución con aminoglucósidos. Puede oscurecerse sin perder potencia.",
+ "aj": {
+  "r": "Carga de 1 a 2 g y luego:\nDepuración (mL/min) | Dosis | Intervalo\n30 a 50 | 1 a 2 g | cada 8 a 12 h\n10 a 29 | 1 a 2 g | cada 12 a 24 h\n5 a 9 | 0,5 a 1 g | cada 12 a 24 h\n<5 | 0,5 a 1 g | cada 24 a 48 h\nHemodiálisis: 1 a 2 g después de cada sesión y luego mantenimiento según la tabla.",
+  "h": "Sin ajuste.",
+  "e": "Sin teratogenicidad en ratas y ratones; sin estudios humanos adecuados. Usar si es claramente necesario (es de uso habitual en profilaxis de cesárea).",
+  "l": "Pasa a la leche en baja concentración; usar con precaución.",
+  "g": "Vida media más larga; ajustar por depuración."
+ },
+ "ci": [
+  "Hipersensibilidad a cefoxitina o a cefalosporinas"
+ ],
+ "fr": [
+  "Flebitis",
+  "Exantema",
+  "Diarrea",
+  "Eosinofilia",
+  "Elevación de transaminasas",
+  "Coombs directo positivo"
+ ],
+ "gr": [
+  "Anafilaxia",
+  "Diarrea por Clostridioides difficile",
+  "Anemia hemolítica (rara)",
+  "Nefrotoxicidad con aminoglucósidos"
+ ],
+ "it": [
+  [
+   "Probenecid",
+   "Alarga y sube los niveles"
+  ],
+  [
+   "Aminoglucósidos",
+   "Más nefrotoxicidad; no mezclar en la misma solución"
+  ]
+ ],
+ "mon": [
+  "Función renal",
+  "Signos de alergia",
+  "Diarrea"
+ ],
+ "pre": "Precaución en alergia a penicilinas. Por su vida media corta, en cirugías largas redosificar (cada 2 h según guías de profilaxis; no contrastado aquí).",
+ "pres": [
+  "Polvo para solución inyectable 1 g (frasco)",
+  "Polvo para solución inyectable 2 g (frasco)"
+ ],
+ "com": [
+  "Mefoxin"
+ ],
+ "pe": [
+  "Cubre anaerobios (Bacteroides) con una sola molécula: por eso se usa en profilaxis de cirugía colorrectal y apendicectomía.",
+  "Su vida media es menor de 1 hora: la profilaxis pierde efecto rápido en cirugías largas.",
+  "Las tasas de resistencia de B. fragilis han subido; para tratar infección intraabdominal establecida suele preferirse otra opción según el antibiograma local."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Mefoxin (cefoxitina) información de prescripción (FDA, Mylan Institutional, rev. feb 2017)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/050517s053lbl.pdf",
+   "b": "indicaciones, dosis adulta por gravedad, tabla renal, dosis pediátrica, profilaxis quirúrgica y en cesárea, preparación y estabilidad, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30"
+}

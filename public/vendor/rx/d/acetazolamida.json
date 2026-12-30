@@ -1,0 +1,175 @@
+{
+ "id": "acetazolamida",
+ "n": "Acetazolamida",
+ "g": [
+  "Acetazolamida",
+  "Acetazolamide",
+  "Diamox"
+ ],
+ "atc": [
+  "S01EC01"
+ ],
+ "cl": "Inhibidor de la anhidrasa carbónica (sulfonamida no antibiótica)",
+ "mc": "inh_ac",
+ "us": [
+  "oftalmologia_uso",
+  "conv",
+  "edema",
+  "altitud"
+ ],
+ "es": [
+  "oft",
+  "neuro",
+  "medint",
+  "neurocx",
+  "uci"
+ ],
+ "via": [
+  "vo",
+  "iv"
+ ],
+ "al": [
+  "hipopotasemia"
+ ],
+ "et": "El nombre resume su química: acet(il) + (tiadi)azol + (sulfon)amida.",
+ "mech": "Inhibe la anhidrasa carbónica, enzima que convierte CO2 y agua en ácido carbónico. En el túbulo proximal baja la reabsorción de bicarbonato: orina alcalina, pérdida de sodio, potasio y agua, y acidosis metabólica hiperclorémica leve. En el ojo reduce la producción de humor acuoso y baja la presión intraocular. La acidosis estimula la ventilación, base de su uso en el mal de montaña.",
+ "pk": {
+  "abs": "Oral buena; IV inmediata",
+  "vm": "No consta en la etiqueta (otras fuentes ≈4 a 8 h; sin verificar)",
+  "met": "No se metaboliza; alta unión a proteínas y gran distribución en eritrocitos",
+  "el": "Renal sin cambios; dializable"
+ },
+ "ind": [
+  {
+   "i": "Glaucoma crónico de ángulo abierto",
+   "a": "250 mg a 1 g VO o IV cada 24 h; si es >250 mg, en dosis repartidas. Más de 1 g/día no suele agregar efecto.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Glaucoma secundario y glaucoma agudo de ángulo cerrado antes de cirugía (cuando la cirugía se debe aplazar)",
+   "a": "Habitual 250 mg cada 4 h; algunos responden a 250 mg cada 12 h por poco tiempo. En casos agudos: 500 mg de inicio y luego 125 a 250 mg cada 4 h. La vía IV se prefiere para alivio rápido.",
+   "pr": "IV directa (vía preferida en la etiqueta del inyectable). IM no recomendada.",
+   "f": "Etiqueta FDA (tabletas e inyectable)"
+  },
+  {
+   "i": "Epilepsia (ausencias y crisis no localizadas), como coadyuvante",
+   "a": "8 a 30 mg/kg/día en dosis repartidas; rango óptimo 375 a 1.000 mg/día. Si se agrega a otro anticonvulsivante: iniciar 250 mg una vez al día y subir. Más de 1 g/día no suele dar más efecto.",
+   "p": "La etiqueta da la dosis por kilo (8 a 30 mg/kg/día repartida) pero declara que la seguridad y eficacia en niños no están establecidas; el uso prolongado se asoció a retraso del crecimiento por acidosis crónica.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Edema por falla cardíaca (coadyuvante) y edema por fármacos",
+   "a": "Falla cardíaca: 250 a 375 mg (≈5 mg/kg) una vez al día en la mañana. Si deja de responder, no subir la dosis: saltar un día. Mejor en días alternos o 2 días sí y uno de descanso.\nEdema por fármacos: 250 a 375 mg una vez al día por 1 o 2 días y luego un día de descanso.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Prevención o alivio del mal agudo de montaña",
+   "a": "500 a 1.000 mg/día VO en dosis repartidas; en ascenso rápido (rescate, militares) 1.000 mg/día. Iniciar 24 a 48 h antes del ascenso y seguir 48 h en altura (o más si hay síntomas). En ensayos de prevención se usó 250 mg cada 8 a 12 h.",
+   "f": "Etiqueta FDA"
+  }
+ ],
+ "prep": "Inyectable: reconstituir cada frasco de 500 mg con al menos 5 mL de agua estéril (≈100 mg/mL). Sin conservante. Estabilidad: la etiqueta dice 3 días refrigerado o 12 h a temperatura ambiente en una sección y uso dentro de 12 h en otra; usa el límite de 12 h. No IM.",
+ "aj": {
+  "r": "Contraindicada en enfermedad renal marcada. La etiqueta no da tabla por depuración; se acumula en falla renal y es dializable.",
+  "h": "Contraindicada en cirrosis y enfermedad hepática marcada (puede precipitar encefalopatía al alcalinizar la orina y aumentar el amonio).",
+  "e": "Teratogénica en animales (defectos de extremidades); sin estudios en humanos. Usar solo si el beneficio supera el riesgo.",
+  "l": "Posibles reacciones graves en el lactante; decidir entre suspender la lactancia o el fármaco.",
+  "g": "Más riesgo de hipopotasemia, acidosis y confusión; vigila electrolitos."
+ },
+ "ci": [
+  "Hipersensibilidad a acetazolamida (posible reacción cruzada con sulfonamidas)",
+  "Sodio o potasio séricos bajos",
+  "Enfermedad renal o hepática marcada; cirrosis",
+  "Insuficiencia suprarrenal",
+  "Acidosis hiperclorémica",
+  "Uso prolongado en glaucoma crónico de ángulo cerrado no congestivo"
+ ],
+ "fr": [
+  "Parestesias en manos, pies y alrededor de la boca",
+  "Alteración del gusto (bebidas gaseosas saben mal)",
+  "Poliuria",
+  "Náuseas y anorexia",
+  "Somnolencia o confusión",
+  "Acidosis metabólica leve"
+ ],
+ "gr": [
+  "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica",
+  "Necrosis hepática fulminante",
+  "Agranulocitosis, anemia aplásica y otras discrasias",
+  "Anafilaxia",
+  "Cálculos renales",
+  "Hipopotasemia y acidosis metabólica"
+ ],
+ "it": [
+  [
+   "Aspirina a dosis altas",
+   "Anorexia, taquipnea, letargia, acidosis, coma y muerte; evitar"
+  ],
+  [
+   "Fenitoína",
+   "Sube sus niveles; más riesgo de osteomalacia en uso crónico"
+  ],
+  [
+   "Primidona",
+   "Baja su absorción y su efecto"
+  ],
+  [
+   "Litio",
+   "Aumenta su excreción y baja el nivel"
+  ],
+  [
+   "Bicarbonato de sodio",
+   "Más riesgo de cálculos renales"
+  ],
+  [
+   "Ciclosporina",
+   "Puede subir sus niveles"
+  ],
+  [
+   "Metenamina",
+   "Pierde su efecto antiséptico urinario (orina alcalina)"
+  ],
+  [
+   "Antidiabéticos",
+   "La glucemia puede subir o bajar"
+  ]
+ ],
+ "mon": [
+  "Electrolitos (sodio, potasio, bicarbonato)",
+  "Hemograma si es uso prolongado",
+  "Presión intraocular en glaucoma",
+  "Función renal y hepática"
+ ],
+ "pre": "Es una sulfonamida: suspende ante exantema o cualquier reacción de hipersensibilidad (se han descrito muertes por reacciones graves). Precaución con aspirina a dosis altas. No es un diurético eficaz por sí solo a largo plazo porque la acidosis que causa le hace perder efecto.",
+ "pres": [
+  "Tabletas 250 mg",
+  "Polvo para inyección 500 mg (frasco ampolla)"
+ ],
+ "com": [
+  "Diamox"
+ ],
+ "pe": [
+  "Pierde efecto diurético en días porque la acidosis que produce reduce el bicarbonato filtrado: por eso la etiqueta aconseja días alternos.",
+  "Uso fuera de etiqueta común en hospitalización: alcalosis metabólica por diuréticos de asa e hipertensión intracraneal idiopática; esas dosis no se contrastaron aquí.",
+  "En glaucoma agudo es un puente hasta la cirugía o el láser, no el tratamiento definitivo."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Diamox (acetazolamida) tabletas (FDA, Teva, rev. oct 2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/008943s054lbl.pdf",
+   "b": "indicaciones y dosis por indicación, contraindicaciones, advertencias por sulfonamida, interacciones, embarazo, lactancia, pediatría"
+  },
+  {
+   "t": "Etiqueta de acetazolamida sódica para inyección 500 mg (DailyMed, Sagent Pharmaceuticals, abr 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58093032-8480-4d0f-82be-92e643bdbea4",
+   "b": "dosis IV, reconstitución, estabilidad, IM no recomendada"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -25,58 +25,127 @@
   "convulsiones",
   "cyp"
  ],
- "mech": "Inhibe la recaptación de noradrenalina y dopamina. No causa disfunción sexual ni aumento de peso; sirve también para dejar de fumar, pero baja el umbral convulsivo.",
+ "mech": "Inhibidor de la recaptación de noradrenalina y dopamina (IRND), sin efecto serotoninérgico. Por eso no causa disfunción sexual ni aumento de peso. Ayuda a dejar de fumar al reducir el deseo y la abstinencia de nicotina (efecto dopaminérgico). Baja el umbral convulsivo de forma dependiente de la dosis.",
  "ind": [
   {
-   "i": "Depresión y cesación del tabaco",
-   "a": "Liberación sostenida: 150 mg VO al día por 3 días y luego 150 mg cada 12 h (máximo 300 mg al día); en tabaquismo, 150 mg cada 12 h por 7 a 12 semanas."
+   "i": "Depresión mayor (tabletas XL de liberación prolongada, una vez al día)",
+   "a": "150 mg VO una vez al día en la mañana; a los 4 días subir a la dosis objetivo de 300 mg una vez al día en la mañana. Para suspender, bajar a 150 mg antes de retirar.\nAl cambiar desde tabletas IR o SR, usar la misma dosis total al día.\nHepatopatía moderada a grave: máximo 150 mg cada 2 días.\nLa etiqueta advierte riesgo de convulsiones dependiente de la dosis; no exceder la dosis indicada.",
+   "p": "No aprobado en niños (etiqueta).",
+   "pr": "Tragar entera; no partir, triturar ni masticar.",
+   "f": "Etiqueta FDA (DailyMed, bupropión XL)"
+  },
+  {
+   "i": "Prevención de episodios depresivos estacionales (trastorno afectivo estacional)",
+   "a": "Iniciar en otoño, antes de los síntomas: 150 mg XL una vez al día en la mañana; a los 7 días se puede subir a 300 mg. Continuar en invierno y suspender a inicios de primavera (si estaba en 300 mg, bajar a 150 mg antes de retirar).",
+   "f": "Etiqueta FDA (DailyMed, bupropión XL)"
+  },
+  {
+   "i": "Ayuda para dejar de fumar (tabletas SR)",
+   "a": "150 mg SR VO una vez al día por 3 días y luego 150 mg cada 12 h (al menos 8 h entre dosis). Máximo 300 mg al día. Iniciar 1 semana antes de la fecha de dejar de fumar (fijar la fecha en las primeras 2 semanas). Duración 7 a 12 semanas y reevaluar. Se puede combinar con parche de nicotina vigilando la presión arterial.\nHepatopatía moderada a grave: máximo 150 mg cada 2 días.",
+   "p": "No aprobado en niños.",
+   "pr": "Tragar entera; con o sin comida.",
+   "f": "Etiqueta FDA (DailyMed, bupropión SR)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis.",
-  "h": "Reducir la dosis; máximo 150 mg cada 2 días en cirrosis grave.",
-  "e": "Datos limitados.",
-  "l": "Pasa a la leche.",
-  "g": "Iniciar bajo."
+  "r": "TFG menor de 90 mL/min: considerar bajar la dosis o la frecuencia y vigilar (se acumulan metabolitos).",
+  "h": "Child-Pugh A (5 a 6): considerar bajar dosis o frecuencia. Child-Pugh B o C (7 a 15): máximo 150 mg cada 2 días.",
+  "e": "Registro sin aumento global de malformaciones con exposición en el primer trimestre. Usar si el beneficio supera el riesgo.",
+  "l": "Pasa a la leche; el lactante recibe cerca de 2 % de la dosis materna ajustada al peso. Usar con precaución.",
+  "g": "Iniciar bajo; más sensibilidad y posible acumulación por menor función renal."
  },
  "ci": [
-  "Epilepsia o riesgo de convulsiones",
-  "Bulimia o anorexia nerviosa",
-  "Abstinencia brusca de alcohol o benzodiacepinas",
-  "Uso de IMAO en 14 días"
+  "Trastorno convulsivo",
+  "Bulimia o anorexia nerviosa, actual o previa",
+  "Suspensión brusca de alcohol, benzodiacepinas, barbitúricos o antiepilépticos",
+  "IMAO a la vez o en los 14 días previos; iniciar en paciente con linezolid o azul de metileno IV",
+  "Hipersensibilidad"
  ],
  "fr": [
   "Insomnio",
   "Cefalea",
   "Boca seca",
   "Náuseas",
-  "Ansiedad"
+  "Ansiedad o agitación",
+  "Temblor"
  ],
  "gr": [
-  "Convulsiones dependientes de la dosis",
-  "Aumento de la presión arterial",
-  "Ideación suicida en menores de 25 años"
+  "Convulsiones (dependientes de la dosis)",
+  "Hipertensión",
+  "Eventos neuropsiquiátricos (psicosis, ideación suicida)",
+  "Viraje a manía",
+  "Glaucoma de ángulo cerrado",
+  "Reacciones de hipersensibilidad, incluido síndrome de Stevens-Johnson"
  ],
  "it": [
   [
-   "Inhibidores de CYP2D6",
-   "aumentan los niveles de los sustratos (antidepresivos, betabloqueadores)"
+   "Sustratos de CYP2D6 (antidepresivos, antipsicóticos, metoprolol, flecainida, propafenona)",
+   "Suben sus niveles; bajar su dosis"
   ],
   [
-   "Fármacos que bajan el umbral convulsivo",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Tamoxifeno, codeína",
+   "Menos activación por bloqueo de CYP2D6 (sin verificar en esta etiqueta)"
+  ],
+  [
+   "Inductores de CYP2B6 (carbamazepina, rifampicina, ritonavir)",
+   "Bajan el bupropión"
+  ],
+  [
+   "Fármacos que bajan el umbral convulsivo (antipsicóticos, tramadol, teofilina, corticoides)",
+   "Más riesgo de convulsiones"
+  ],
+  [
+   "IMAO",
+   "Contraindicado: crisis hipertensiva"
+  ],
+  [
+   "Digoxina",
+   "Puede bajar sus niveles"
+  ],
+  [
+   "Levodopa y amantadina",
+   "Más efectos adversos neuropsiquiátricos"
   ]
  ],
  "pres": [
-  "Tabletas de liberación prolongada 150 y 300 mg"
+  "Tabletas de liberación prolongada (XL) 150 y 300 mg",
+  "Tabletas de liberación sostenida (SR) 150 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de bupropión XL tabletas de liberación prolongada (DailyMed, ScieGen / Bryant Ranch Prepack, jun 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8499470a-8d01-4348-b67b-8f49728031cb",
+   "b": "depresión y trastorno afectivo estacional, dosis, hepatopatía, falla renal, vida media de metabolitos"
+  },
+  {
+   "t": "Etiqueta de bupropión SR para cesación del tabaco (DailyMed, Actavis, sep 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a591e33a-52f0-41c8-a00b-4a1afcc3dc4c",
+   "b": "dosis en tabaquismo, contraindicaciones, advertencias, interacciones, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral; liberación sostenida (SR) o prolongada (XL)",
+  "vm": "Bupropión cerca de 21 h; hidroxibupropión 20 h; eritrohidrobupropión 33 h; treohidrobupropión 37 h",
+  "met": "Hepático por CYP2B6 a hidroxibupropión (activo). Bupropión y sus metabolitos inhiben CYP2D6",
+  "el": "Renal, como metabolitos (se acumulan en falla renal)"
+ },
+ "pre": "Advertencia en recuadro: más pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes. En cesación del tabaco se han descrito cambios de ánimo, psicosis e ideación suicida: suspender y consultar. Medir la presión arterial, sobre todo si se combina con parche de nicotina.",
+ "mon": [
+  "Presión arterial",
+  "Ánimo y conducta (ideación suicida, agitación)",
+  "Antecedente o riesgo de convulsiones antes de iniciar"
+ ],
+ "pe": [
+  "Buena opción si preocupa la disfunción sexual o el aumento de peso con ISRS.",
+  "Nunca en paciente con convulsiones, bulimia o anorexia, ni durante la abstinencia de alcohol o benzodiacepinas.",
+  "SR y XL no son intercambiables tableta por tableta: cambia la frecuencia, no la dosis total."
+ ],
  "co": {
   "q": [
    "N06AX12"

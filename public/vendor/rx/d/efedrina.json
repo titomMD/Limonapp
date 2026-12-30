@@ -20,61 +20,114 @@
   "gineco"
  ],
  "via": [
-  "iv",
-  "im"
+  "iv"
  ],
  "al": [
   "alto_riesgo"
  ],
- "mech": "Libera noradrenalina y activa directamente los receptores α y β: sube la presión y la frecuencia cardíaca. Se usa en bolos para corregir hipotensión anestésica; hay taquifilaxia con dosis repetidas.",
+ "mech": "Amina simpaticomimética de acción mixta: estimula directamente receptores α y β y además libera noradrenalina de las terminales simpáticas. Aumenta la frecuencia, el gasto cardíaco y la resistencia periférica, y así sube la presión. Como parte de su efecto depende de las reservas de noradrenalina, las dosis repetidas pierden efecto (taquifilaxia).",
  "ind": [
   {
-   "i": "Hipotensión durante la anestesia",
-   "a": "5 a 10 mg IV en bolo, repetible cada 3 a 5 min; máximo 50 mg en total (se discute según el caso)."
+   "i": "Hipotensión clínicamente importante en el contexto de la anestesia (incluida la raquídea en cesárea)",
+   "a": "Bolo IV de 5 a 10 mg; repite según necesidad titulando a la meta de presión. Dosis total máxima 50 mg. En pacientes ≥65 años inicia en la parte baja del rango.",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
+   "pr": "Vial de 50 mg/mL: toma 1 mL (50 mg) y diluye con 9 mL de dextrosa al 5 % o solución salina 0,9 % para obtener 5 mg/mL; de ahí toma cada bolo (1 a 2 mL = 5 a 10 mg). Las jeringas prellenadas de 5 mg/mL ya vienen listas y no se diluyen. Inyección IV lenta y lava la vía. Desecha lo no usado (dosis única).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Se usa en cesárea.",
-  "l": "Compatible a dosis única.",
-  "g": "Sin ajuste."
+  "r": "Se elimina por riñón: con falla renal la semivida se alarga y el efecto dura más. Vigila tras el primer bolo (etiqueta).",
+  "h": "Sin datos en la etiqueta.",
+  "e": "Datos en humanos sin riesgo de malformaciones. Cruza la placenta; se ha descrito acidosis metabólica neonatal (pH de arteria umbilical ≤7,2) tras exposición materna: vigila al recién nacido. La hipotensión no tratada en la raquídea de cesárea es peor para el feto.",
+  "l": "Un caso describe paso a la leche; sin datos de efecto en el lactante. Valora beneficio y riesgo.",
+  "g": "Inicia en la parte baja del rango y vigila la función renal."
  },
  "ci": [
-  "Hipertensión grave",
-  "Taquiarritmias",
-  "Uso de IMAO"
+  "La etiqueta actual no declara contraindicaciones",
+  "Evita o usa con mucha cautela con IMAO, hipertensión grave o taquiarritmias (precaución clínica, otras fuentes)"
  ],
  "fr": [
-  "Taquicardia",
-  "Hipertensión",
-  "Ansiedad",
-  "Temblor"
+  "Náuseas y vómito",
+  "Taquicardia y palpitaciones",
+  "Hipertensión reactiva",
+  "Ansiedad, inquietud, temblor"
  ],
  "gr": [
-  "Hipertensión y arritmias",
-  "Taquifilaxia"
+  "Hipertensión grave posparto e ictus cuando se combina con oxitócicos (metilergonovina)",
+  "Arritmias",
+  "Taquifilaxia con dosis repetidas",
+  "Acidosis metabólica neonatal"
  ],
  "it": [
   [
-   "IMAO",
-   "crisis hipertensiva"
+   "Oxitocina y oxitócicos (metilergonovina), clonidina, propofol, IMAO, atropina",
+   "Potencian el efecto presor; vigila la presión"
   ],
   [
-   "Anestésicos halogenados",
-   "arritmias"
+   "Alfabloqueadores, betabloqueadores, reserpina, quinidina",
+   "Reducen el efecto presor"
+  ],
+  [
+   "Guanetidina",
+   "La efedrina reduce su efecto antihipertensivo"
+  ],
+  [
+   "Rocuronio",
+   "La efedrina en la inducción puede acelerar el inicio del bloqueo"
+  ],
+  [
+   "Anestesia epidural",
+   "Puede acortar la analgesia sensitiva"
+  ],
+  [
+   "Teofilina",
+   "Más náuseas, nerviosismo e insomnio"
+  ],
+  [
+   "Digitálicos",
+   "Más riesgo de arritmias"
   ]
  ],
  "pres": [
-  "Ampolla 50 mg/mL (se diluye)"
+  "Ampolla o vial 50 mg/mL (1 mL) para diluir a 5 mg/mL",
+  "Jeringa prellenada lista para usar 5 mg/mL (25 mg/5 mL y 50 mg/10 mL) (otra etiqueta)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de efedrina sulfato inyectable 5 mg/mL lista para usar (DailyMed, Fresenius Kabi USA, revisada 9/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c021fe1b-3ac3-4577-b780-f6a3070908a1",
+   "b": "indicación, dosis, dosis máxima, advertencias, interacciones, embarazo, lactancia, renal, adulto mayor, mecanismo, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de efedrina sulfato 50 mg/mL (DailyMed, Lifestar Pharma, abr 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49fc67d1-3b30-456b-951c-ca7f703432ab",
+   "b": "dilución del vial de 50 mg/mL a 5 mg/mL"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Efedrina» viene de Ephedra, el arbusto (ma huang en la medicina china) de donde se aisló en 1885; el nombre del género viene del griego ephedra, «sentado sobre», por cómo crece la planta.",
+ "pk": {
+  "abs": "IV inmediata",
+  "vm": "≈6 h (dato tras dosis oral; la etiqueta no da la semivida IV)",
+  "met": "Vía no bien conocida; parte a norefedrina",
+  "el": "Renal (efedrina y norefedrina); se prolonga en falla renal"
+ },
+ "mon": [
+  "Presión arterial cada 1 a 3 min tras cada bolo",
+  "Frecuencia cardíaca",
+  "En el posparto con oxitócicos: presión estrecha",
+  "Recién nacido de madre expuesta: pH y estado ácido-base si hay sospecha"
+ ],
+ "pre": "Ten listo otro vasopresor por la taquifilaxia. Usarla para prevenir la hipotensión (profilaxis) da más hipertensión que usarla para tratarla. Cuidado al combinarla con oxitócicos en el posparto.",
+ "pe": [
+  "En la raquídea de cesárea muchas guías prefieren fenilefrina porque la efedrina se asocia a más acidosis fetal; la efedrina sirve sobre todo si hay bradicardia.",
+  "Si tras 3 a 5 bolos ya no responde, piensa en taquifilaxia y cambia de vasopresor."
+ ],
  "co": {
   "q": [
    "C01CA26"

@@ -24,50 +24,116 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Sal de aluminio y sacarosa que forma una barrera viscosa sobre la úlcera y se une a las proteínas del cráter; poca absorción sistémica. Requiere pH ácido.",
+ "mech": "Complejo de sacarosa octasulfato e hidróxido de aluminio. En medio ácido se polimeriza en una pasta viscosa con carga negativa que se pega a las proteínas con carga positiva expuestas en el cráter de la úlcera, formando una barrera contra el ácido, la pepsina y las sales biliares. También adsorbe pepsina y sales biliares y estimula prostaglandinas locales. No neutraliza el ácido ni reduce su secreción.",
  "ind": [
   {
-   "i": "Úlcera duodenal y gástrica y profilaxis de úlcera por estrés",
-   "a": "1 g VO cada 6 h, 1 hora antes de las comidas y al acostarse, o 2 g cada 12 h."
+   "i": "Úlcera duodenal activa (tratamiento a corto plazo, hasta 8 semanas)",
+   "a": "1 g VO cada 6 h (cuatro veces al día) con el estómago vacío: 1 h antes de cada comida y al acostarse, por 4 a 8 semanas. En ancianos empieza por el extremo bajo.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Mantenimiento tras cicatrizar la úlcera duodenal",
+   "a": "1 g VO cada 12 h.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de sangrado digestivo por estrés en paciente crítico (uso fuera de etiqueta, según SCCM y ASHP 2024)",
+   "a": "La guía define dosis baja de sucralfato como hasta 4 g al día (1 g cada 6 h) y prefiere un IBP o un antagonista H2 como primera línea. El protocolo UAB 2025 no lo recomienda de rutina (en SUP-ICU no redujo el sangrado frente a placebo).",
+   "p": "La guía es para adultos.",
+   "f": "SCCM y ASHP 2024; protocolo UAB 2025"
   }
  ],
  "aj": {
-  "r": "Evitar o usar con cuidado con depuración baja (acumula aluminio).",
+  "r": "Precaución en falla renal crónica y diálisis: acumula aluminio (osteodistrofia, encefalopatía). Evita el uso prolongado y la combinación con otros productos con aluminio.",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "e": "Sin estudios adecuados en humanos; en animales sin daño fetal. Mínima absorción: se considera de bajo riesgo.",
+  "l": "Se desconoce si pasa a la leche; con su absorción mínima el riesgo es bajo.",
+  "g": "Empieza por el extremo bajo de la dosis."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al sucralfato o a sus excipientes"
  ],
  "fr": [
-  "Estreñimiento",
+  "Estreñimiento (2 %)",
   "Boca seca",
-  "Náuseas"
+  "Náuseas",
+  "Flatulencia"
  ],
  "gr": [
-  "Acumulación de aluminio en insuficiencia renal",
-  "Formación de bezoar",
-  "Hiperglucemia por la sacarosa en diabéticos"
+  "Acumulación de aluminio en falla renal",
+  "Bezoar (vaciamiento gástrico lento, nutrición por sonda)",
+  "Aspiración de la tableta en pacientes con disfagia",
+  "Hiperglucemia en diabéticos (descrita en otras etiquetas)",
+  "Reacciones de hipersensibilidad"
  ],
  "it": [
   [
-   "Quinolonas, levotiroxina, digoxina, fenitoína, warfarina",
-   "bajan su absorción; separar 2 h"
+   "Quinolonas, tetraciclina, ketoconazol, levotiroxina, digoxina, fenitoína, quinidina, teofilina, cimetidina",
+   "Baja su absorción; dalos al menos 2 h antes del sucralfato"
+  ],
+  [
+   "Antiácidos",
+   "No los des en la media hora previa o posterior"
+  ],
+  [
+   "Warfarina",
+   "Se han descrito tiempos de protrombina bajos; vigila el INR"
+  ],
+  [
+   "Nutrición enteral por sonda",
+   "Riesgo de bezoar y de que se tape la sonda"
   ]
  ],
  "pres": [
   "Tabletas 1 g",
-  "Suspensión 1 g/10 mL"
+  "Suspensión oral 1 g/10 mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de sucralfato tabletas 1 g (DailyMed, A-S Medication Solutions, actualizada 29 jun 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=793d033d-d341-4910-8dda-d43d8fd03a4d",
+   "b": "indicaciones, dosis, advertencias renales, bezoar, aspiración, interacciones, embarazo, lactancia"
+  },
+  {
+   "t": "SCCM y ASHP: guía de prevención de sangrado digestivo por estrés en adultos críticos (Crit Care Med 2024;52(8):e421)",
+   "u": "https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib",
+   "b": "a quién dar profilaxis, IBP o antagonista H2, dosis bajas recomendadas, cuándo suspender"
+  },
+  {
+   "t": "Protocolo de profilaxis de úlcera de estrés (UAB Trauma and Acute Care Surgery, actualización 19 may 2025)",
+   "u": "https://www.uab.edu/medicine/surgery/images/Trauma_and_Acute_Care_Surgery/Protocols/Stress_Ulcer_Prophylaxis_Guidelines.2025_Update_5-19-25.pdf",
+   "b": "dosis concretas de profilaxis (pantoprazol 40 mg al día, esomeprazol 40 mg al día, famotidina 20 mg cada 12 h con ajuste renal) y factores de riesgo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «sucr-» (sacarosa) y «-alfato», por ser un octasulfato de sacarosa unido a hidróxido de aluminio.",
+ "pk": {
+  "abs": "Mínima por vía digestiva (actúa localmente); se absorbe algo de aluminio",
+  "vm": "No aplica (efecto local); el efecto dura ≈6 h",
+  "met": "No se metaboliza",
+  "el": "Heces casi todo; el aluminio absorbido se elimina por riñón"
+ },
+ "mon": [
+  "Glucemia en diabéticos",
+  "Función renal si el uso es prolongado"
+ ],
+ "pre": "No es para uso IV. Cuidado en disfagia por riesgo de aspirar la tableta (se puede dispersar en agua). Separa los demás medicamentos.",
+ "com": [
+  "Carafate",
+  "Antepsin"
+ ],
+ "pe": [
+  "Necesita ácido para activarse: darlo junto con un IBP le quita parte del efecto.",
+  "Actúa sobre el cráter, no sobre el ácido: por eso es más útil en úlcera que en reflujo.",
+  "Es la causa clásica de que una quinolona oral no funcione si se dan juntos."
+ ],
  "co": {
   "q": [
    "A02BX02"

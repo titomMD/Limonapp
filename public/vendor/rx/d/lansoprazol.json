@@ -1,0 +1,175 @@
+{
+ "id": "lansoprazol",
+ "n": "Lansoprazol",
+ "g": [
+  "Lansoprazol",
+  "Prevacid",
+  "Prevacid SoluTab",
+  "Ogastro",
+  "Lanzopral",
+  "IBP"
+ ],
+ "atc": [
+  "A02BC03"
+ ],
+ "cl": "Inhibidor de la bomba de protones (IBP)",
+ "mc": "ibp",
+ "us": [
+  "reflujo",
+  "hemorragia_digestiva"
+ ],
+ "es": [
+  "gastro",
+  "medint",
+  "cirugia",
+  "pediatria",
+  "famil",
+  "geria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "cdiff",
+  "hipomagnesemia",
+  "cyp"
+ ],
+ "et": "El sufijo «-prazol» de la OMS agrupa los bencimidazoles inhibidores de la bomba de protones; «lanso-» es un prefijo de fantasía para distinguirlo.",
+ "mech": "Profármaco que se activa en el medio ácido del canalículo de la célula parietal y se une de forma covalente e irreversible a la H+/K+ ATPasa (bomba de protones), el último paso de la secreción de ácido. Por eso actúa mejor si se toma 30 minutos antes de la comida, cuando las bombas se activan, y su efecto dura más que su vida media (hay que fabricar bombas nuevas).",
+ "pk": {
+  "abs": "Oral rápida en cápsula con microgránulos gastrorresistentes; la comida baja la absorción",
+  "vm": "Unas 1,5 h (3,2 a 7,2 h en hepatopatía crónica); efecto de más de 24 h",
+  "met": "Hepático por CYP2C19 y CYP3A4",
+  "el": "Heces y orina como metabolitos"
+ },
+ "ind": [
+  {
+   "i": "Úlcera duodenal",
+   "a": "Tratamiento: 15 mg VO una vez al día por 4 semanas. Mantenimiento de la cicatrización: 15 mg una vez al día.",
+   "p": "No es indicación pediátrica en la etiqueta.",
+   "pr": "30 minutos antes del desayuno. La cápsula no se mastica ni se tritura; se puede abrir y espolvorear sobre compota.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  },
+  {
+   "i": "Úlcera gástrica benigna",
+   "a": "30 mg VO una vez al día hasta 8 semanas.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  },
+  {
+   "i": "Úlcera gástrica por AINE: cicatrización y prevención",
+   "a": "Cicatrización: 30 mg una vez al día por 8 semanas. Reducción del riesgo si sigue con AINE: 15 mg una vez al día hasta 12 semanas.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  },
+  {
+   "i": "Enfermedad por reflujo gastroesofágico sintomática (no erosiva)",
+   "a": "15 mg VO una vez al día hasta 8 semanas.",
+   "p": "1 a 11 años: 30 kg o menos, 15 mg una vez al día; más de 30 kg, 30 mg una vez al día, hasta 12 semanas; si persisten los síntomas tras 2 semanas o más, se puede subir hasta 30 mg cada 12 h. 12 a 17 años: 15 mg una vez al día hasta 8 semanas. No fue eficaz en lactantes de 1 mes a menos de 1 año con reflujo sintomático.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  },
+  {
+   "i": "Esofagitis erosiva",
+   "a": "Tratamiento: 30 mg VO una vez al día hasta 8 semanas (se pueden considerar 8 semanas más). Mantenimiento: 15 mg una vez al día.",
+   "p": "1 a 11 años: igual que en reflujo (15 mg si pesa 30 kg o menos, 30 mg si pesa más; hasta 12 semanas). 12 a 17 años: 30 mg una vez al día hasta 8 semanas; mantenimiento 15 mg una vez al día.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  },
+  {
+   "i": "Erradicación de Helicobacter pylori",
+   "a": "Terapia triple: lansoprazol 30 mg + amoxicilina 1 g + claritromicina 500 mg, todos cada 12 h, por 10 a 14 días. Terapia dual: lansoprazol 30 mg + amoxicilina 1 g, ambos cada 8 h por 14 días (si no se puede usar claritromicina). Las guías actuales prefieren 14 días y esquemas según resistencia local.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  },
+  {
+   "i": "Estados de hipersecreción patológica (síndrome de Zollinger-Ellison)",
+   "a": "Inicio 60 mg VO una vez al día; ajustar según la respuesta. Se han usado hasta 90 mg cada 12 h; dosis mayores de 120 mg al día se reparten.",
+   "f": "Etiqueta FDA de Prevacid (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste.",
+  "h": "En hepatopatía grave considerar bajar la dosis: la vida media sube de 1,5 h a 3 a 7 h y la exposición hasta 5 veces.",
+  "e": "Los datos disponibles con IBP no muestran aumento claro de malformaciones (sin verificar en esta etiqueta).",
+  "l": "Pasa poco a la leche; generalmente compatible (sin verificar).",
+  "g": "Sin ajuste; usar la menor dosis y el menor tiempo por riesgo de fracturas, C. difficile e hipomagnesemia."
+ },
+ "ci": [
+  "Hipersensibilidad grave al lansoprazol o a sus componentes",
+  "Uso con rilpivirina (contraindicación de clase de los IBP, sin verificar en esta etiqueta)"
+ ],
+ "fr": [
+  "Diarrea",
+  "Dolor abdominal, náuseas",
+  "Cefalea",
+  "Estreñimiento"
+ ],
+ "gr": [
+  "Diarrea por Clostridioides difficile",
+  "Fracturas de cadera, muñeca y columna con uso prolongado y dosis altas",
+  "Hipomagnesemia con uso de más de 3 meses",
+  "Nefritis intersticial aguda",
+  "Déficit de vitamina B12 con uso prolongado",
+  "Lupus cutáneo o sistémico",
+  "Pólipos de glándulas fúndicas"
+ ],
+ "it": [
+  [
+   "Clopidogrel",
+   "Interacción por CYP2C19 menor que con omeprazol, pero existe (sin verificar)"
+  ],
+  [
+   "Metotrexato a dosis altas",
+   "Puede subir sus niveles"
+  ],
+  [
+   "Rilpivirina, atazanavir, nelfinavir",
+   "Necesitan ácido para absorberse: evitar"
+  ],
+  [
+   "Ketoconazol, itraconazol, sales de hierro, micofenolato",
+   "Absorben menos sin ácido"
+  ],
+  [
+   "Tacrolimus",
+   "Puede subir su nivel"
+  ],
+  [
+   "Teofilina",
+   "El lansoprazol puede bajar un poco su nivel"
+  ]
+ ],
+ "mon": [
+  "Revisar la indicación y desescalar si ya no hace falta",
+  "Magnesio si el uso es largo o hay digoxina o diuréticos",
+  "Vitamina B12 si el uso es de años"
+ ],
+ "pre": "Las advertencias de la clase IBP (C. difficile, fracturas, hipomagnesemia, nefritis intersticial, B12, lupus) se tomaron del conocimiento general de la clase y no se contrastaron en esta revisión.",
+ "pres": [
+  "Cápsulas de liberación retardada 15 mg y 30 mg",
+  "Tabletas bucodispersables (SoluTab) 15 mg y 30 mg"
+ ],
+ "com": [
+  "Prevacid",
+  "Ogastro"
+ ],
+ "pe": [
+  "La dosis de reflujo no erosivo es la mitad (15 mg) que la de esofagitis erosiva (30 mg).",
+  "La tableta bucodispersable sirve por sonda y en niños que no tragan cápsulas.",
+  "No hay presentación IV en muchos países: para hemorragia digestiva se usa omeprazol o esomeprazol IV."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 0
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Prevacid (lansoprazol) cápsulas y SoluTab (DailyMed, reempaque Physicians Total Care; rev. 6/2011)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7140f8d9-e478-4f69-a4eb-3fd4c9414576",
+   "b": "tabla de dosis por indicación en adultos y niños, esquemas para H. pylori, hipersecreción, falla hepática, presentaciones, contraindicaciones"
+  },
+  {
+   "t": "Etiqueta de Prevacid (FDA, accessdata, 2020)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020406s092%2C021428s039lbl.pdf",
+   "b": "versión más reciente de la etiqueta (no abierta en esta revisión)"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -25,74 +25,140 @@
  "al": [
   "hipoglucemia"
  ],
- "mech": "Bloquea los receptores β1, β2 y α1: baja la frecuencia cardíaca y la poscarga, y reduce la mortalidad en insuficiencia cardíaca con fracción de eyección reducida.",
+ "mech": "Betabloqueador no selectivo (β1 y β2) sin actividad simpaticomimética intrínseca, con bloqueo α1 que produce vasodilatación y baja la poscarga, más un efecto antioxidante. Reduce la frecuencia, el consumo de oxígeno y la activación neurohormonal crónica que remodela el ventrículo; por eso reduce la mortalidad en falla cardíaca con fracción de eyección reducida y tras el infarto con disfunción ventricular.",
  "ind": [
   {
-   "i": "Insuficiencia cardíaca con FEVI reducida",
-   "a": "Iniciar con 3,125 mg VO cada 12 h con comida; duplicar cada 2 semanas hasta 25 mg cada 12 h (50 mg cada 12 h si pesa más de 85 kg). Empezar solo con el paciente estable y sin congestión."
+   "i": "Falla cardíaca crónica leve a grave con fracción de eyección reducida (de origen isquémico o miocardiopático), sumado a diurético, IECA o ARA II",
+   "a": "Inicio 3,125 mg VO cada 12 h con comida durante 2 semanas; si lo tolera, sube a 6,25, 12,5 y 25 mg cada 12 h a intervalos de al menos 2 semanas. Se han dado hasta 50 mg cada 12 h a pacientes de más de 85 kg con falla leve a moderada. Antes de cada aumento revisa mareo, bradicardia y retención de líquido; reduce la dosis si la frecuencia baja de 55 lpm. Si empeora la congestión, sube el diurético antes de bajar el carvedilol.",
+   "p": "Eficacia no establecida en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Hipertensión",
-   "a": "6,25 mg cada 12 h; subir hasta 25 mg cada 12 h."
+   "i": "Disfunción ventricular izquierda (FEVI ≤40 %) tras infarto de miocardio, clínicamente estable",
+   "a": "Inicio 6,25 mg VO cada 12 h (se puede empezar más bajo si hay bradicardia, hipotensión o retención); a los 3 a 10 días sube a 12,5 mg y luego a la meta de 25 mg cada 12 h.",
+   "f": "Etiqueta FDA (DailyMed)",
+   "p": "No establecida (etiqueta)."
+  },
+  {
+   "i": "Hipertensión arterial",
+   "a": "Inicio 6,25 mg VO cada 12 h; a intervalos de 1 a 2 semanas sube a 12,5 mg y luego a 25 mg cada 12 h. Dosis total máxima 50 mg al día.",
+   "f": "Etiqueta FDA (DailyMed)",
+   "p": "No establecida (etiqueta)."
+  },
+  {
+   "i": "Profilaxis primaria y secundaria de sangrado variceal en hipertensión portal (uso fuera de etiqueta, según Baveno VII)",
+   "a": "6,25 mg una vez al día y a los 3 días 6,25 mg cada 12 h; máximo 12,5 mg al día (sin verificar). Suspender si la presión sistólica baja de 90 mmHg o hay ascitis refractaria con hipotensión.",
+   "f": "Baveno VII (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Contraindicado en hepatopatía grave.",
-  "e": "Evitar si es posible.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Los niveles son más altos con falla renal moderada a grave y no se remueve por hemodiálisis; sin ajuste definido: vigila la función renal en riesgo (sobre todo en falla cardíaca con presión baja).",
+  "h": "Contraindicado en insuficiencia hepática grave.",
+  "e": "Categoría C: efectos fetales en animales a dosis altas; úsalo si el beneficio justifica el riesgo. Los betabloqueadores se asocian a restricción del crecimiento y a bradicardia e hipoglucemia neonatal (otras fuentes).",
+  "l": "Se desconoce si pasa a la leche humana (sí en ratas); decide entre suspender la lactancia o el fármaco.",
+  "g": "Niveles ≈50 % más altos en ancianos y más mareo: titula despacio."
  },
  "ci": [
-  "Asma o broncoespasmo",
-  "Bloqueo AV de 2.º o 3.º grado sin marcapasos",
-  "Bradicardia grave",
-  "Choque cardiogénico",
-  "Insuficiencia cardíaca descompensada que requiere inotrópicos",
-  "Hepatopatía grave"
+  "Asma bronquial o condiciones broncoespásticas relacionadas",
+  "Bloqueo AV de segundo o tercer grado, síndrome del seno enfermo o bradicardia grave sin marcapasos",
+  "Choque cardiogénico o falla cardíaca descompensada que requiere inotrópico IV",
+  "Insuficiencia hepática grave",
+  "Hipersensibilidad grave al carvedilol"
  ],
  "fr": [
-  "Mareo",
+  "Mareo e hipotensión ortostática",
   "Fatiga",
   "Bradicardia",
-  "Hipotensión",
-  "Edema"
+  "Aumento de peso y edema",
+  "Hiperglucemia",
+  "Diarrea"
  ],
  "gr": [
+  "Descompensación de la falla cardíaca al iniciar o subir la dosis",
   "Bradicardia y bloqueo AV",
-  "Descompensación de la IC al iniciar o subir",
+  "Síncope por hipotensión",
+  "Exacerbación de angina, infarto o arritmias al suspender de golpe",
   "Broncoespasmo",
-  "Enmascara la hipoglucemia",
-  "Síndrome de retiro al suspender de golpe"
+  "Enmascara la hipoglucemia y la tirotoxicosis",
+  "Síndrome del iris flácido en cirugía de catarata (por bloqueo α1)"
  ],
  "it": [
   [
-   "Verapamilo y diltiazem",
-   "bradicardia y bloqueo"
+   "Inhibidores de CYP2D6 (fluoxetina, paroxetina, quinidina)",
+   "Suben los niveles del R(+) carvedilol: más bloqueo α"
   ],
   [
    "Digoxina",
-   "sube sus niveles"
-  ],
-  [
-   "Insulina y antidiabéticos",
-   "enmascara la hipoglucemia"
+   "Sube la digoxina y suma bradicardia"
   ],
   [
    "Rifampicina",
-   "baja los niveles"
+   "Baja los niveles de carvedilol"
+  ],
+  [
+   "Amiodarona",
+   "Duplica el S(-) carvedilol: más bradicardia"
+  ],
+  [
+   "Ciclosporina",
+   "Sube la ciclosporina: vigila niveles"
+  ],
+  [
+   "Verapamilo y diltiazem",
+   "Bradicardia, bloqueo y falla; vigila ECG y presión"
+  ],
+  [
+   "Clonidina",
+   "Si se suspenden, retira primero el carvedilol días antes"
+  ],
+  [
+   "Insulina e hipoglucemiantes",
+   "Enmascara la hipoglucemia y puede subir la glucemia"
+  ],
+  [
+   "Reserpina e IMAO",
+   "Más hipotensión y bradicardia"
   ]
  ],
  "pres": [
-  "Tabletas 3,125, 6,25, 12,5 y 25 mg"
+  "Tabletas 3,125; 6,25; 12,5 y 25 mg"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de carvedilol tabletas (DailyMed, Marlex Pharmaceuticals, dic 2017)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0d55eaa-7869-4d07-a92a-85ea0c598462",
+   "b": "indicaciones y dosis en falla cardíaca, posinfarto e hipertensión, renal, hepático, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría, adulto mayor, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Carvedilol»: el sufijo «-olol» marca a los betabloqueadores (de propranolol); «-dilol» se reserva para los que además vasodilatan por bloqueo α1, y «carv-» viene de su núcleo carbazol.",
+ "pk": {
+  "abs": "Oral ≈25 a 35 % por primer paso; con comida se absorbe más lento y baja la hipotensión ortostática",
+  "vm": "7 a 10 h",
+  "met": "Hepático extenso (CYP2D6 y CYP2C9); los metabolizadores lentos de CYP2D6 tienen niveles más altos",
+  "el": "Biliar y fecal"
+ },
+ "mon": [
+  "Frecuencia cardíaca y presión (también de pie) en cada titulación",
+  "Peso diario y síntomas de congestión",
+  "Glucemia en diabéticos",
+  "Función renal en falla cardíaca"
+ ],
+ "pre": "Inícialo solo con el paciente estable, euvolémico y sin inotrópicos. No lo suspendas de golpe: baja en 1 a 2 semanas. Tómalo con comida.",
+ "com": [
+  "Coreg",
+  "Dilatrend"
+ ],
+ "pe": [
+  "Baja más la presión que otros betabloqueadores por el bloqueo α1: útil en falla cardíaca hipertensa, molesto si la presión es límite.",
+  "Si la falla se congestiona al subir la dosis, primero sube el diurético.",
+  "Reduce la dosis si la frecuencia baja de 55 lpm."
+ ],
  "co": {
   "q": [
    "C07AG02"

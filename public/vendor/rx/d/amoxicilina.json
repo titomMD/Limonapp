@@ -13,7 +13,9 @@
  "us": [
   "resp",
   "itu",
-  "piel"
+  "piel",
+  "profilaxis",
+  "ets"
  ],
  "es": [
   "pediatria",
@@ -46,7 +48,8 @@
     "hi": 12.5,
     "int": "cada 12 h",
     "maxd": "500 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Las mismas infecciones si son graves, e infecciones de vías respiratorias bajas",
@@ -57,12 +60,91 @@
     "hi": 22.5,
     "int": "cada 12 h",
     "maxd": "875 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Erradicación de Helicobacter pylori y úlcera duodenal (solo adultos)",
-   "a": "Triple: amoxicilina 1 g + claritromicina 500 mg + lansoprazol 30 mg, los tres cada 12 h por 14 días. Doble: amoxicilina 1 g + lansoprazol 30 mg cada 8 h por 14 días.",
-   "p": "No establecido en niños (etiqueta)."
+   "a": "Etiqueta: triple, amoxicilina 1 g + claritromicina 500 mg + lansoprazol 30 mg, los tres cada 12 h por 14 días; doble, amoxicilina 1 g + lansoprazol 30 mg cada 8 h por 14 días. Los esquemas actuales con bismuto o vonoprazán de las guías de gastroenterología no se contrastaron aquí.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Otitis media aguda en niños (uso según AAP/AAFP)",
+   "a": "En adultos se usa la dosis de infección grave de la etiqueta.",
+   "p": "80 a 90 mg/kg/día VO en 2 dosis. Duración: 10 días en menores de 2 años o enfermedad grave; 5 a 7 días desde los 6 años con enfermedad leve a moderada.",
+   "k": {
+    "lo": 40,
+    "hi": 45,
+    "int": "cada 12 h (80 a 90 mg/kg/día)",
+    "maxd": "Tope habitual 4 g al día (dato de neumonía PIDS/IDSA)"
+   },
+   "f": "AAP/AAFP (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Neumonía adquirida en la comunidad (uso según ATS/IDSA 2019 en adultos y PIDS/IDSA 2011 en niños)",
+   "a": "ATS/IDSA: 1 g VO cada 8 h (adulto sano sin comorbilidades), mínimo 5 días y hasta 48 a 72 h sin fiebre y estable. Etiqueta: 500 mg cada 8 h o 875 mg cada 12 h.",
+   "p": "PIDS/IDSA (mayores de 3 a 4 meses): empírica 90 mg/kg/día en 2 dosis (máximo 4 g al día); neumococo con CMI ≤2: 90 mg/kg/día en 2 dosis o 45 mg/kg/día en 3; estreptococo del grupo A: 50 a 75 mg/kg/día en 2 dosis; H. influenzae: 75 a 100 mg/kg/día en 3 dosis.",
+   "k": {
+    "lo": 45,
+    "hi": 45,
+    "int": "cada 12 h (90 mg/kg/día)",
+    "maxd": "4 g al día"
+   },
+   "f": "ATS/IDSA y PIDS/IDSA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Faringitis por estreptococo del grupo A (uso según IDSA 2012 y AHA 2009)",
+   "a": "1 g VO una vez al día o 500 mg cada 12 h por 10 días.",
+   "p": "50 mg/kg una vez al día (máximo 1 g) o 25 mg/kg cada 12 h (máximo 500 mg por dosis), por 10 días.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "una vez al día por 10 días",
+    "maxd": "1 g al día"
+   },
+   "f": "IDSA 2012 (resumen AAFP 2013); AHA 2009"
+  },
+  {
+   "i": "Profilaxis de endocarditis infecciosa antes de procedimientos dentales en pacientes de alto riesgo (uso según AHA)",
+   "a": "2 g VO dosis única 30 a 60 min antes del procedimiento.",
+   "p": "50 mg/kg VO dosis única (máximo 2 g) 30 a 60 min antes.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "dosis única antes del procedimiento",
+    "maxd": "2 g"
+   },
+   "f": "AHA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Enfermedad de Lyme (eritema migratorio, carditis, artritis) (uso según IDSA)",
+   "a": "500 mg VO cada 8 h por 14 a 28 días según la forma.",
+   "p": "50 mg/kg/día en 3 dosis (máximo 500 mg por dosis) por 14 a 28 días.",
+   "k": {
+    "lo": 16.7,
+    "hi": 16.7,
+    "int": "cada 8 h (50 mg/kg/día)",
+    "maxd": "500 mg por dosis"
+   },
+   "f": "IDSA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Infección por Chlamydia trachomatis en el embarazo (alternativa a azitromicina, según CDC)",
+   "a": "500 mg VO cada 8 h por 7 días.",
+   "f": "CDC (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Ántrax cutáneo y profilaxis posexposición por cepas sensibles a penicilina (alternativa oral, según CDC y AAP)",
+   "a": "1 g VO cada 8 h; 60 días en posexposición, 7 a 10 días en cutáneo natural.",
+   "p": "AAP (desde 1 mes): 75 mg/kg/día cada 8 h, máximo 1 g por dosis. En neonatos hay esquemas por edad gestacional (consultar la guía; no se copian aquí por inconsistencias en el resumen).",
+   "k": {
+    "lo": 25,
+    "hi": 25,
+    "int": "cada 8 h (75 mg/kg/día)",
+    "maxd": "1 g por dosis"
+   },
+   "f": "CDC y AAP (vía Drugs.com (resumen de guías))"
   }
  ],
  "aj": {
@@ -122,9 +204,9 @@
  "ant": "No hay.",
  "pre": "Antes de iniciar pregunta por alergia a penicilinas y cefalosporinas. Ajusta con depuración <30 mL/min. Tratamiento mínimo 10 días en faringitis por S. pyogenes (previene fiebre reumática).",
  "pres": [
-  "Cápsulas 250 y 500 mg",
-  "Tabletas 500 y 875 mg",
-  "Polvo para suspensión 125, 200, 250 y 400 mg/5 mL"
+  "Cápsulas 500 mg",
+  "Tabletas 500 mg, 875 mg y 1 g",
+  "Polvo para suspensión 125, 250, 400 y 500 mg/5 mL (varía por marca; registros INVIMA vigentes)"
  ],
  "com": [
   "Amoxil"
@@ -132,8 +214,8 @@
  "pe": [
   "Cubre solo cepas β-lactamasa negativas: si el germen produce β-lactamasa, usa amoxicilina-clavulánico.",
   "El rash morbiliforme con mononucleosis no equivale a alergia verdadera.",
-  "Las guías pediátricas usan dosis altas (80 a 90 mg/kg/día) en otitis media y neumonía; esa cifra no figura en la etiqueta FDA y no se contrastó aquí.",
-  "Con orina de glucosa por Clinitest o Benedict puede dar falso positivo; usa tiras de glucosa oxidasa."
+  "Con orina de glucosa por Clinitest o Benedict puede dar falso positivo; usa tiras de glucosa oxidasa.",
+  "En otitis y neumonía pediátricas las guías usan dosis altas (80 a 90 mg/kg/día) para vencer al neumococo con sensibilidad intermedia; la dosis de la etiqueta (25 a 45 mg/kg/día) queda corta."
  ],
  "v": {
   "d": 1,
@@ -145,9 +227,19 @@
    "t": "Etiqueta de amoxicilina (DailyMed, Remedyrepack Inc., Oct 21, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82c0c5d1-df2d-4352-bd12-99f955af569e",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo"
+  },
+  {
+   "t": "Amoxicillin dosage (Drugs.com, consultado dic 2026)",
+   "u": "https://www.drugs.com:443/dosage/amoxicillin.html",
+   "b": "dosis de guías: otitis media AAP, neumonía ATS/IDSA y PIDS/IDSA, profilaxis de endocarditis AHA, Lyme IDSA, ántrax CDC/AAP, clamidia en embarazo CDC"
+  },
+  {
+   "t": "IDSA actualiza la guía de faringitis por estreptococo del grupo A (American Family Physician, 2013)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2013/0901/p338.html",
+   "b": "dosis de faringitis una vez al día"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CA04"
@@ -188,5 +280,6 @@
   ],
   "mas": 53,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Suspensión: reconstituir con agua según el frasco, agitar antes de cada toma; una vez reconstituida suele durar 14 días (refrigerada preferible; ver el inserto). Puede tomarse con o sin comida; al inicio de la comida se tolera mejor."
 }

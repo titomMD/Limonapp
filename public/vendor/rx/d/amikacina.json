@@ -42,26 +42,36 @@
  },
  "ind": [
   {
-   "i": "Infección grave por gramnegativos (urinaria complicada, sepsis, intraabdominal)",
-   "a": "15 mg/kg al día IV o IM, dividido en 7,5 mg/kg cada 12 h o 5 mg/kg cada 8 h. Máximo 1,5 g al día.\nEn obesos calcular sobre masa magra o peso ajustado.\nCon función renal reducida: intervalo en horas ≈ 9 × creatinina sérica (mg/dL). Es una regla clásica aproximada; guíate por niveles.\nExiste el esquema de dosis única diaria alta (intervalo extendido), con pico alto y valle indetectable; según protocolo local.",
-   "p": "Niños: 15 mg/kg al día en 2 a 3 dosis.\nNeonatos: carga de 10 mg/kg y luego 7,5 mg/kg cada 12 h (verificar). La dosis depende de la edad gestacional y los prematuros tienen más toxicidad: medir niveles siempre.",
+   "i": "Infecciones graves por gramnegativos sensibles (incluida Pseudomonas): sepsis, IVU complicada, respiratorias, intraabdominal, hueso, piel, SNC; S. aureus (incluido SAMR) como segunda línea; sepsis neonatal cuando otros aminoglucósidos no sirven",
+   "a": "15 mg/kg al día IV o IM, en 2 o 3 dosis iguales (7,5 mg/kg cada 12 h o 5 mg/kg cada 8 h). Máximo 1,5 g al día en pacientes pesados (etiqueta de EE. UU.). Tratamientos de más de 14 días: seguridad no establecida.\nEn obesos calcula sobre peso ajustado o magro (otras fuentes).\nNiveles objetivo (ficha de Nueva Zelanda): pico 15 a 30 mcg/mL; valle que no pase de 5 a 10 mcg/mL.\nExiste el esquema de dosis única diaria alta (intervalo extendido), según protocolo local (otras fuentes, sin dosis en esta revisión).",
+   "p": "Niños: 15 mg/kg al día en 2 o 3 dosis.\nNeonatos y prematuros: carga de 10 mg/kg y luego 7,5 mg/kg cada 12 h (máximo 15 mg/kg/día); en prematuros no hay pauta firme: mide niveles siempre.",
    "k": {
     "lo": 5,
     "hi": 7.5,
     "int": "cada 8 a 12 h",
     "maxd": "1,5 g al día"
-   }
+   },
+   "pr": "IM de preferencia según la ficha; IV en infusión al 0,25 % (2,5 mg/mL) en SSN o DAD 5 % durante 30 a 60 min en adultos y niños, y 1 a 2 h en neonatos. Usa la solución en 12 h.",
+   "f": "Ficha Medsafe (Pfizer 2023); etiqueta de EE. UU. (Drugs.com)"
+  },
+  {
+   "i": "Infección urinaria no complicada por gérmenes no Pseudomonas",
+   "a": "500 mg al día IV o IM en 2 dosis iguales (250 mg cada 12 h).",
+   "p": "Según peso: 15 mg/kg al día (ficha).",
+   "f": "Ficha Medsafe (Pfizer 2023)"
   }
  ],
  "aj": {
-  "r": "Imprescindible ajustar: intervalo (h) ≈ 9 × creatinina sérica, o reducir la dosis, y guiarse por niveles.",
+  "r": "Imprescindible ajustar y medir niveles. Dos métodos (ficha):\n- Alargar el intervalo: intervalo (h) ≈ creatinina sérica (mg/dL) × 9, con la dosis normal (no lo uses en ancianos).\n- Reducir la dosis según la depuración, empezando con 7,5 mg/kg.\nNiveles: pico 15 a 30 mcg/mL; valle ≤5 a 10 mcg/mL.",
   "h": "No se metaboliza; sin ajuste, pero hay más riesgo renal en cirrosis.",
   "e": "Puede causar daño fetal (sordera congénita); evitar salvo riesgo vital.",
   "l": "Pasa a la leche en poca cantidad; poca absorción oral del lactante.",
   "g": "Más nefro y ototoxicidad: dosis según depuración."
  },
  "ci": [
-  "Hipersensibilidad a aminoglucósidos"
+  "Hipersensibilidad a la amikacina o a los excipientes (contiene metabisulfito de sodio)",
+  "Daño renal o del VIII par previo por otros nefro u ototóxicos",
+  "Miastenia gravis"
  ],
  "fr": [
   "Ototoxicidad leve (tinnitus)",
@@ -123,9 +133,19 @@
    "t": "MediSearch (consulta compartida, 28 oct 2026)",
    "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
    "b": "contraste de puntos específicos"
+  },
+  {
+   "t": "Ficha técnica DBL Amikacin 500 mg/2 mL (Medsafe Nueva Zelanda, Pfizer, 22 sep 2023)",
+   "u": "https://medsafe.govt.nz/profs/Datasheet/a/Amikacininj.pdf",
+   "b": "indicaciones, dosis adulto, niño y neonato, IVU, vías, infusión, ajuste renal, niveles objetivo, contraindicaciones, advertencias, embarazo y lactancia"
+  },
+  {
+   "t": "Ficha técnica DBL Amikacin 500 mg/2 mL (Medsafe Nueva Zelanda, Pfizer, 22 sep 2023)",
+   "u": "https://medsafe.govt.nz/profs/Datasheet/a/Amikacininj.pdf",
+   "b": "indicaciones, dosis adulto, niño y neonato, IVU, vías, infusión, ajuste renal, niveles objetivo, contraindicaciones, advertencias, embarazo y lactancia"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01GB06"

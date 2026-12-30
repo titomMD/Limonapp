@@ -13,7 +13,8 @@
  "mc": "betalact",
  "us": [
   "resp",
-  "piel"
+  "piel",
+  "profilaxis"
  ],
  "es": [
   "medint",
@@ -23,55 +24,117 @@
  "via": [
   "vo"
  ],
- "al": [],
- "mech": "Penicilina estable al ácido gástrico, de uso oral; mismo mecanismo que la penicilina G contra estreptococos y anaerobios orales.",
+ "al": [
+  "cdiff"
+ ],
+ "mech": "Inhibe las proteínas fijadoras de penicilina (PBP) y bloquea el entrecruzamiento del peptidoglicano: bactericida dependiente del tiempo. Es la misma acción y espectro de la penicilina G (estreptococos, neumococo sensible, anaerobios orales), pero su cadena lateral la protege del ácido gástrico y permite la vía oral. No resiste β-lactamasas.",
  "ind": [
   {
-   "i": "Faringoamigdalitis estreptocócica",
-   "a": "500 mg VO cada 12 h (o 250 mg cada 6 h) por 10 días.",
-   "p": "Niños <27 kg: 250 mg cada 12 h; ≥27 kg: 500 mg cada 12 h por 10 días (o 25 a 50 mg/kg al día en 2 a 4 tomas)."
+   "i": "Faringoamigdalitis por estreptococo del grupo A, escarlatina y erisipela leve (sin bacteriemia)",
+   "a": "Etiqueta (adultos y mayores de 12 años): 125 a 250 mg VO cada 6 a 8 h por 10 días. IDSA 2012: adolescentes y adultos 250 mg cada 6 h o 500 mg cada 12 h por 10 días. AHA 2009 (prevención primaria): >27 kg, 500 mg cada 8 a 12 h por 10 días.",
+   "p": "IDSA 2012: niños, 250 mg VO cada 12 h o cada 8 h por 10 días. La etiqueta no da esquema pediátrico separado. AHA 2009: ≤27 kg, 250 mg cada 8 a 12 h por 10 días.",
+   "f": "Etiqueta FDA (DailyMed); IDSA 2012 (resumen AAFP 2013); AHA 2009"
+  },
+  {
+   "i": "Infecciones neumocócicas respiratorias leves a moderadas",
+   "a": "250 a 500 mg VO cada 6 h hasta 2 días sin fiebre.",
+   "p": "La etiqueta no da dosis pediátrica para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Infecciones leves de piel y tejidos blandos por estafilococo sensible a penicilina G",
+   "a": "250 a 500 mg VO cada 6 a 8 h, guiada por cultivo y antibiograma (la mayoría de S. aureus producen penicilinasa).",
+   "p": "La etiqueta no da dosis pediátrica para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Fusoespiroquetosis (gingivitis y faringitis de Vincent) leve a moderada",
+   "a": "250 a 500 mg VO cada 6 a 8 h.",
+   "p": "La etiqueta no da dosis pediátrica para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Prevención de recurrencias de fiebre reumática o corea (profilaxis secundaria)",
+   "a": "Etiqueta: 125 a 250 mg VO cada 12 h, de forma continua. AHA 2009: 250 mg cada 12 h (protege menos que la penicilina benzatínica mensual; para pacientes de menor riesgo).",
+   "p": "AHA 2009: 250 mg VO cada 12 h, igual que el adulto.",
+   "f": "Etiqueta FDA (DailyMed); AHA 2009 (resumen AAFP 2010)"
+  },
+  {
+   "i": "Erradicación en portador crónico de estreptococo del grupo A con faringitis recurrente (casos seleccionados)",
+   "a": "IDSA 2012 (esquema pediátrico): penicilina V 50 mg/kg/día en 4 dosis por 10 días (máximo 2.000 mg/día) más rifampicina 20 mg/kg/día una vez al día los últimos 4 días (máximo 600 mg/día).",
+   "p": "Penicilina V 50 mg/kg/día en 4 dosis por 10 días (máximo 2 g/día) + rifampicina 20 mg/kg/día los últimos 4 días (máximo 600 mg/día).",
+   "k": {
+    "lo": 12.5,
+    "hi": 12.5,
+    "int": "cada 6 h (50 mg/kg/día)",
+    "maxd": "500 mg por dosis; 2 g al día"
+   },
+   "f": "IDSA 2012 (resumen AAFP 2013)"
   }
  ],
  "aj": {
-  "r": "Alargar el intervalo con depuración <10 mL/min.",
+  "r": "La etiqueta no da ajuste renal; la excreción se retrasa mucho en falla renal. Otras fuentes alargan el intervalo con depuración <10 mL/min (sin verificar).",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "e": "Se considera segura en el embarazo (otras fuentes; esta etiqueta no trae la sección).",
+  "l": "Pasa a la leche en poca cantidad; compatible (otras fuentes).",
+  "g": "Sin ajuste; vigila la función renal."
  },
  "ci": [
-  "Alergia a penicilinas"
+  "Antecedente de hipersensibilidad a cualquier penicilina"
  ],
  "fr": [
+  "Náuseas y vómito",
   "Diarrea",
-  "Náuseas",
+  "Dolor epigástrico",
+  "Lengua negra vellosa",
   "Rash"
  ],
  "gr": [
-  "Anafilaxia",
-  "Colitis por C. difficile"
+  "Anafilaxia (puede ser mortal; reacción cruzada con cefalosporinas)",
+  "Colitis por Clostridioides difficile (hasta 2 meses después)",
+  "Sobrecrecimiento de hongos con uso prolongado"
  ],
  "it": [
   [
    "Metotrexato",
-   "aumenta su toxicidad"
+   "Las penicilinas reducen su eliminación renal y aumentan su toxicidad (otras fuentes)"
   ],
   [
-   "Anticonceptivos orales",
-   "mínima o ninguna interferencia"
+   "Probenecid",
+   "Sube y prolonga los niveles de penicilina (otras fuentes)"
+  ],
+  [
+   "Tetraciclinas y otros bacteriostáticos",
+   "Pueden antagonizar el efecto bactericida (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 250 y 500 mg",
-  "Suspensión oral"
+  "Tabletas 250 mg (400.000 UI) y 500 mg (800.000 UI)",
+  "Polvo para suspensión oral 125 y 250 mg/5 mL (otras fuentes)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de penicilina V potásica tabletas (DailyMed, PD-Rx Pharmaceuticals, oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73cd20d5-2521-4b93-a221-fa3fe490eba6",
+   "b": "indicaciones, dosis por indicación, contraindicaciones, advertencias, farmacocinética, presentaciones"
+  },
+  {
+   "t": "IDSA actualiza la guía de faringitis por estreptococo del grupo A (American Family Physician, 2013; resumen de IDSA 2012)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2013/0901/p338.html",
+   "b": "dosis de faringitis en niños, adolescentes y adultos; erradicación del portador crónico"
+  },
+  {
+   "t": "Guías AHA de prevención de fiebre reumática (American Family Physician 2010, resumen de AHA 2009)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2010/0201/p346.html",
+   "b": "dosis de faringitis por peso y profilaxis secundaria con penicilina V"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CE02"
@@ -80,5 +143,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Fenoximetil» describe el grupo fenoximetilo de la cadena lateral (fenol + oxígeno + metilo), que la vuelve estable al ácido gástrico; la «V» la puso Eli Lilly en los años 50 por orden de la serie de penicilinas.",
+ "pk": {
+  "abs": "Estable al ácido; solo ≈25 % de la dosis se absorbe. Niveles algo mayores en ayunas, pero puede darse con comida; logra niveles 2 a 5 veces mayores que la penicilina G oral",
+  "vm": "≈30 a 60 min (otras fuentes)",
+  "met": "Poco",
+  "el": "Renal rápida; se retrasa en neonatos, lactantes pequeños y falla renal. Unión a proteínas ≈80 %"
+ },
+ "mon": [
+  "Reacciones alérgicas",
+  "Diarrea persistente",
+  "Adherencia al esquema de 10 días en faringitis"
+ ],
+ "pre": "No la uses en la fase aguda de neumonía grave, empiema, bacteriemia, pericarditis, meningitis o artritis séptica. La vía oral no es confiable si hay vómito, diarrea o enfermedad grave. Precaución en pacientes con alergias múltiples o asma.",
+ "com": [
+  "Pen-Vee K",
+  "Veetids"
+ ],
+ "pe": [
+  "250 mg equivalen a 400.000 UI.",
+  "En faringitis el objetivo de los 10 días completos es prevenir la fiebre reumática.",
+  "La etiqueta todavía trae profilaxis de endocarditis con penicilina V (2 g antes y 1 g 6 h después); las guías AHA actuales usan amoxicilina 2 g en dosis única (otras fuentes)."
+ ]
 }

@@ -26,23 +26,42 @@
  "al": [
   "nefrotox"
  ],
- "mech": "Inhibidor de SGLT2 con beneficio cardiovascular y renal demostrado (EMPA-REG, EMPEROR), con o sin diabetes.",
+ "mech": "Inhibidor selectivo de SGLT2 en el túbulo proximal: aumenta la glucosuria y la natriuresis. La natriuresis restablece la retroalimentación tubuloglomerular y baja la presión intraglomerular (protección renal) y reduce la precarga y la poscarga (beneficio en insuficiencia cardiaca). Demostró reducir muerte cardiovascular en diabéticos con enfermedad cardiovascular (EMPA-REG OUTCOME) y beneficio en IC (EMPEROR) y ERC (EMPA-KIDNEY).",
  "ind": [
   {
-   "i": "Insuficiencia cardíaca, enfermedad renal crónica y diabetes tipo 2",
-   "a": "10 mg VO una vez al día (25 mg en diabetes si hace falta)."
+   "i": "Insuficiencia cardiaca en adultos (reduce muerte cardiovascular y hospitalización por IC), con cualquier fracción de eyección",
+   "a": "10 mg VO una vez al día en la mañana, con o sin comida. La etiqueta no da un corte de TFGe para iniciar; los estudios no incluyeron TFGe menor de 20 ni diálisis.",
+   "p": "No establecida en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, ene 2026)"
+  },
+  {
+   "i": "Enfermedad renal crónica en adultos con riesgo de progresión (reduce deterioro de TFGe, enfermedad renal terminal, muerte cardiovascular y hospitalización)",
+   "a": "10 mg VO una vez al día. No recomendada en riñón poliquístico ni con inmunosupresión IV reciente o prednisona mayor de 45 mg al día. Sin datos con TFGe menor de 20 ni en diálisis.",
+   "p": "No establecida en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, ene 2026)"
+  },
+  {
+   "i": "Diabetes tipo 2 con enfermedad cardiovascular establecida: reducción de muerte cardiovascular",
+   "a": "10 mg VO una vez al día.",
+   "f": "Etiqueta FDA (DailyMed, ene 2026)"
+  },
+  {
+   "i": "Diabetes mellitus tipo 2 (control glucémico) en adultos y niños desde 10 años",
+   "a": "10 mg VO una vez al día; si tolera y hace falta más control, 25 mg una vez al día. No recomendada para control glucémico con TFGe menor de 30.",
+   "p": "Desde 10 años: 10 mg una vez al día, se puede subir a 25 mg. En niños hay más hipoglucemia aun sin insulina (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, ene 2026)"
   }
  ],
  "aj": {
-  "r": "No iniciar con TFG <20 mL/min/1,73 m².",
-  "h": "Sin ajuste.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Vigilar volumen."
+  "r": "Control glucémico: no recomendada con TFGe menor de 30 (pierde efecto). IC, ERC y riesgo cardiovascular: 10 mg; sin datos con TFGe menor de 20 ni en diálisis. Más depleción de volumen e infección urinaria cuanto peor la función renal (etiqueta).",
+  "h": "Puede usarse; la exposición sube 23, 47 y 75 % en falla hepática leve, moderada y grave (Child-Pugh) (etiqueta).",
+  "e": "No recomendada en el segundo y tercer trimestre (efectos renales en ratas) (etiqueta).",
+  "l": "No recomendada durante la lactancia (etiqueta).",
+  "g": "Más depleción de volumen e infecciones urinarias, sobre todo desde los 75 años (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Diabetes tipo 1"
+  "Hipersensibilidad a la empagliflozina o a un excipiente (se ha visto angioedema)",
+  "Limitaciones: no recomendada para control glucémico en diabetes tipo 1 ni con TFGe menor de 30"
  ],
  "fr": [
   "Infección genital micótica",
@@ -50,26 +69,70 @@
   "Poliuria"
  ],
  "gr": [
-  "Cetoacidosis euglucémica",
-  "Gangrena de Fournier (rara)",
-  "Depleción de volumen"
+  "Cetoacidosis, a veces euglucémica (glucosa por debajo de lo típico); mucho mayor riesgo en diabetes tipo 1",
+  "Depleción de volumen: hipotensión sintomática y lesión renal aguda",
+  "Urosepsis y pielonefritis",
+  "Gangrena de Fournier (fascitis necrosante del periné)",
+  "Infecciones micóticas genitales",
+  "Hipoglucemia con insulina o sulfonilureas",
+  "Amputación de miembros inferiores",
+  "Reacciones de hipersensibilidad (angioedema)"
  ],
  "it": [
   [
-   "Diuréticos e insulina",
-   "ajustar dosis"
+   "Insulina y sulfonilureas",
+   "Más hipoglucemia: puede hacer falta bajar su dosis"
+  ],
+  [
+   "Diuréticos (sobre todo de asa)",
+   "Más depleción de volumen e hipotensión"
+  ],
+  [
+   "Litio",
+   "Los inhibidores de SGLT2 pueden bajar el litio; vigila niveles (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 10 y 25 mg"
+  "Tabletas 10 y 25 mg",
+  "Combinaciones fijas con metformina y con linagliptina"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Jardiance, empagliflozina (DailyMed, Boehringer Ingelheim/Cardinal Health, ene 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075",
+   "b": "indicaciones, dosis por indicación y TFGe, pediatría, cirugía, advertencias, poblaciones especiales, mecanismo, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«-gliflozina», sufijo de los inhibidores de SGLT2, derivado de la florizina del manzano; «empa-» es el prefijo propio.",
+ "pk": {
+  "abs": "Oral, con o sin comida",
+  "vm": "Unas 12,4 h",
+  "met": "Glucuronidación (UGT2B7, UGT1A3, UGT1A8, UGT1A9)",
+  "el": "54 % en orina (la mitad sin cambios) y 41 % en heces"
+ },
+ "prep": "Antes de iniciar: evalúa función renal y volumen y corrige la hipovolemia. Suspende al menos 3 días antes de cirugía o ayuno prolongado si es posible; reinicia cuando esté estable y comiendo. Dosis olvidada: tomarla al recordar, sin duplicar.",
+ "mon": [
+  "TFGe y volumen antes de iniciar y en controles",
+  "Cetonas si hay síntomas, aunque la glucosa sea normal",
+  "Signos de infección urinaria o genital, Fournier y lesiones en pies",
+  "Presión arterial"
+ ],
+ "pre": "Suspende 3 días antes de cirugía o ayuno prolongado y en enfermedad aguda con poca ingesta (riesgo de cetoacidosis euglucémica). Revisa los pies en pacientes con riesgo de amputación.",
+ "com": [
+  "Jardiance",
+  "Synjardy (con metformina)",
+  "Glyxambi (con linagliptina)"
+ ],
+ "pe": [
+  "En IC y ERC la dosis es 10 mg; 25 mg solo agrega control glucémico.",
+  "Se toma en la mañana para que la diuresis no moleste en la noche."
+ ],
  "co": {
   "q": [
    "A10BK03"

@@ -28,63 +28,125 @@
  "al": [
   "emb_evitar"
  ],
- "mech": "Relaja directamente el músculo liso de las arterias (por mecanismos que afectan el calcio intracelular y el óxido nítrico) sin dilatar las venas; causa taquicardia refleja y retención de líquido. Se usa en hipertensión del embarazo y, con dinitrato de isosorbida, en insuficiencia cardíaca.",
+ "mech": "Vasodilatador directo de las arteriolas: interfiere con la liberación de calcio intracelular en el músculo liso arterial (mecanismo no del todo aclarado) y casi no actúa sobre las venas. Baja la resistencia periférica y la presión diastólica, y en respuesta aumentan la frecuencia, el gasto cardíaco y la renina, con retención de sodio y agua; por eso suele combinarse con betabloqueador y diurético. En falla cardíaca, junto con el dinitrato de isosorbida, reduce la poscarga y aporta óxido nítrico.",
  "ind": [
   {
-   "i": "Crisis hipertensiva del embarazo (preeclampsia grave)",
-   "a": "IV: 5 mg en bolo lento; repetir 5 a 10 mg cada 20 a 30 min hasta la meta (máximo 20 mg)."
+   "i": "Hipertensión esencial (oral), sola o como coadyuvante",
+   "a": "10 mg VO cuatro veces al día los primeros 2 a 4 días; 25 mg cuatro veces al día el resto de la primera semana; desde la segunda semana 50 mg cuatro veces al día. Mantenimiento con la menor dosis eficaz. Los resistentes pueden necesitar hasta 300 mg al día; considera combinar con tiazida o betabloqueador.",
+   "p": "Inicio 0,75 mg/kg/día VO en 4 tomas; sube gradualmente en 3 a 4 semanas. Máximo 7,5 mg/kg/día o 200 mg al día. Sin estudios controlados en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Hipertensión",
-   "a": "10 a 50 mg VO cada 6 h; máximo 300 mg al día.",
-   "p": "0,75 mg/kg al día en 4 tomas; máximo 7,5 mg/kg al día."
+   "i": "Hipertensión esencial grave cuando no se puede dar por vía oral o hay que bajar la presión con urgencia (inyectable)",
+   "a": "20 a 40 mg IV en bolo o IM, repetido según necesidad. Mide la presión con frecuencia. Con falla renal marcada pueden bastar dosis menores. La mayoría pasa a la vía oral en 24 a 48 h.",
+   "p": "1,7 a 3,5 mg/kg/día IV o IM divididos en 4 a 6 dosis. Sin estudios controlados en niños.",
+   "pr": "Usa el vial apenas se abre. No lo agregues a soluciones de infusión. Descarta si cambia de color al contacto con metal. Bolo IV directo.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hipertensión grave aguda en el embarazo o el posparto (PAS ≥160 o PAD ≥110 mmHg sostenida 15 min o más) (primera línea según ACOG, alternativa al labetalol)",
+   "a": "5 a 10 mg IV en 2 min y mide la presión a los 20 min. Si sigue ≥160/110: 10 mg IV en 2 min y mide a los 20 min. Si persiste, cambia a otro antihipertensivo (labetalol IV). Se prefiere como primera opción si hay asma, cardiopatía o falla cardíaca. Monitoreo de presión cada 10 min la primera hora y luego más espaciado. Avisa si la PAS baja de 110, la PAD de 70 o cambia la frecuencia fetal.",
+   "pr": "Bolo IV en 2 min, del vial de 20 mg/mL (diluir 1 mL en 9 mL de salina da 2 mg/mL y facilita medir 5 a 10 mg; práctica habitual, sin verificar).",
+   "f": "Protocolo UIHC 2020 basado en ACOG"
+  },
+  {
+   "i": "Falla cardíaca con fracción de eyección reducida, en combinación con dinitrato de isosorbida (pacientes afrodescendientes en clase III a IV, o intolerantes a IECA, ARA II o ARNI) (combinación BiDil aprobada; uso según guías AHA/ACC)",
+   "a": "Hidralazina 37,5 mg con dinitrato de isosorbida 20 mg VO tres veces al día; sube a 75 mg con 40 mg tres veces al día según tolerancia (sin verificar).",
+   "f": "Guías AHA/ACC de falla cardíaca (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Alargar el intervalo si la depuración es <10 mL/min.",
-  "h": "Reducir.",
-  "e": "Se usa en embarazo.",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "Con falla renal marcada pueden bastar dosis menores (etiqueta).",
+  "h": "Metabolismo hepático: usa con cautela (sin dosis definida en la etiqueta).",
+  "e": "Categoría C: teratógena en ratones a dosis muy altas, no en ratas; sin estudios humanos adecuados. ACOG la usa de primera línea en la hipertensión grave del embarazo.",
+  "l": "Se desconoce si pasa a la leche (etiqueta); precaución.",
+  "g": "Inicia con dosis bajas: más hipotensión."
  },
  "ci": [
-  "Lupus eritematoso",
-  "Cardiopatía reumática mitral",
-  "Aneurisma disecante de la aorta",
-  "Enfermedad coronaria (si no se da con betabloqueador)"
+  "Hipersensibilidad a la hidralazina",
+  "Enfermedad coronaria",
+  "Valvulopatía mitral reumática"
  ],
  "fr": [
   "Cefalea",
-  "Taquicardia",
-  "Palpitaciones",
-  "Rubor"
+  "Taquicardia y palpitaciones",
+  "Anorexia, náuseas, vómito, diarrea",
+  "Rubor",
+  "Congestión nasal"
  ],
  "gr": [
-  "Síndrome lupus-like con dosis altas y acetiladores lentos",
-  "Taquicardia que precipita isquemia",
-  "Hipotensión"
+  "Síndrome similar al lupus, incluida glomerulonefritis (más con dosis altas y acetiladores lentos): suspende",
+  "Angina, isquemia en el ECG e infarto",
+  "Hipotensión profunda (con diazóxido)",
+  "Neuritis periférica (agrega piridoxina)",
+  "Discrasias sanguíneas (leucopenia, agranulocitosis, púrpura)"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "contrarrestan la taquicardia"
+   "Contrarrestan la taquicardia refleja (combinación útil)"
+  ],
+  [
+   "Diazóxido inyectable",
+   "Hipotensión profunda; observa varias horas"
+  ],
+  [
+   "IMAO",
+   "Cautela"
   ],
   [
    "Otros antihipertensivos",
-   "efecto aditivo"
+   "Efecto aditivo"
   ]
  ],
  "pres": [
-  "Tabletas 25 y 50 mg",
-  "Ampolla 20 mg/mL"
+  "Tabletas 10, 25, 50 y 100 mg",
+  "Ampolla o vial 20 mg/mL (1 mL)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de hidralazina clorhidrato tabletas (DailyMed, RemedyRepack, sep 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51c293c1-70e7-48c7-8af1-a8b74312ed56",
+   "b": "dosis oral adulto y pediátrica, contraindicaciones, advertencias, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Etiqueta de hidralazina clorhidrato inyectable (DailyMed, ProPharma/Fresenius Kabi, rev. abr 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3855c3da-ff25-8301-e063-6294a90a22b3",
+   "b": "dosis IV e IM adulto y pediátrica, administración, embarazo, lactancia"
+  },
+  {
+   "t": "Emergent Therapy for Acute-Onset, Severe Hypertension during Pregnancy and the Postpartum Period (UIHC, basado en ACOG CO 692, oct 2020)",
+   "u": "https://www.healthcare.uiowa.edu/familymedicine/fpinfo/OB/OB2020/Severe%20HTN%20Pregnancy%2010.28.2020.pdf",
+   "b": "algoritmo IV 5 a 10 mg y 10 mg cada 20 min en el embarazo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Hidralazina» viene de su estructura: una ftalazina (anillo de dos nitrógenos derivado del naftaleno) con un grupo hidrazina («hidr-» + «azina»).",
+ "pk": {
+  "abs": "Oral rápida, pico a las 1 a 2 h; la comida aumenta los niveles. IV o IM: efecto en minutos, máximo a los 10 a 80 min",
+  "vm": "3 a 7 h",
+  "met": "Hepático, por acetilación polimórfica: los acetiladores lentos tienen niveles más altos y necesitan menos dosis",
+  "el": "Renal (metabolitos); unión a proteínas ≈87 %"
+ },
+ "mon": [
+  "Presión arterial y frecuencia cardíaca",
+  "Hemograma y anticuerpos antinucleares antes y periódicamente en tratamiento prolongado",
+  "Síntomas de lupus (artralgias, fiebre, serositis)",
+  "En obstetricia: frecuencia cardíaca fetal"
+ ],
+ "pre": "Puede desencadenar angina por la taquicardia refleja: combínala con betabloqueador si hay riesgo coronario. Puede empeorar la isquemia cerebral si hay hipertensión intracraneal.",
+ "com": [
+  "Apresoline"
+ ],
+ "pe": [
+  "Su efecto IV es menos predecible que el del labetalol y la hipotensión puede tardar en aparecer: espera los 20 min antes de repetir.",
+  "Acetilador lento + dosis altas = más riesgo de lupus inducido."
+ ],
  "co": {
   "q": [
    "C02DB02"

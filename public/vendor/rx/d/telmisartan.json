@@ -25,59 +25,114 @@
   "hiperk",
   "emb_evitar"
  ],
- "mech": "Antagonista del receptor AT1 con la vida media más larga de su grupo (unas 24 h). Eliminación biliar: útil cuando falla el riñón.",
+ "et": "El sufijo «-sartán» identifica a los antagonistas del receptor de angiotensina II.",
+ "mech": "Bloquea el receptor AT1 de la angiotensina II con la vida media más larga de su grupo (≈24 h), lo que cubre bien el ascenso matutino de la presión. Se elimina casi todo por la bilis sin cambios. En pacientes de alto riesgo que no toleran IECA reduce infarto, ACV y muerte cardiovascular (estudio ONTARGET/TRANSCEND).",
+ "pk": {
+  "abs": "Biodisponibilidad 42 % (40 mg) a 58 % (160 mg); la comida la reduce un poco; en hepatopatía se acerca al 100 %",
+  "vm": "≈24 h",
+  "met": "Conjugación a glucurónido inactivo; no usa CYP450",
+  "el": ">97 % sin cambios por heces (bilis); no lo remueve la hemodiálisis"
+ },
  "ind": [
   {
-   "i": "Hipertensión y reducción del riesgo cardiovascular",
-   "a": "40 a 80 mg VO al día."
+   "i": "Hipertensión arterial",
+   "a": "Inicio 40 mg VO una vez al día; rango 40 a 80 mg una vez al día, con o sin comida. La mayor parte del efecto se ve a las 2 semanas y el máximo a las 4. Si no basta con 80 mg, agrega un diurético.",
+   "p": "Seguridad y eficacia no establecidas en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, Ascend 2026)"
+  },
+  {
+   "i": "Reducción del riesgo de infarto, ACV o muerte cardiovascular en mayores de 55 años de alto riesgo que no pueden tomar IECA",
+   "a": "80 mg VO una vez al día. No se sabe si dosis menores reducen el riesgo. Vigila la presión al iniciar y ajusta los otros antihipertensivos.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Máximo 40 mg al día en hepatopatía leve a moderada; evitar si es grave u obstrucción biliar.",
-  "e": "Contraindicado.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste inicial, incluso en hemodiálisis; en diálisis vigila la hipotensión ortostática. No se remueve por hemodiálisis.",
+  "h": "Se elimina por bilis: en insuficiencia hepática u obstrucción biliar inicia con dosis bajas y titula despacio (los niveles suben). La etiqueta no da una cifra.",
+  "e": "Advertencia en recuadro: los fármacos del sistema renina-angiotensina usados en el 2.º y 3.er trimestre reducen la función renal fetal y aumentan la morbimortalidad fetal y neonatal (oligohidramnios). Suspéndelo en cuanto se detecte el embarazo.",
+  "l": "No se recomienda amamantar por riesgo de hipotensión, hiperpotasemia y daño renal en el lactante (etiqueta).",
+  "g": "Sin ajuste inicial."
  },
  "ci": [
-  "Embarazo",
-  "Obstrucción biliar",
-  "Hipersensibilidad"
+  "Hipersensibilidad al telmisartán (anafilaxia o angioedema)",
+  "Uso con aliskireno en diabéticos",
+  "Embarazo (advertencia en recuadro; suspender al detectarlo)"
  ],
  "fr": [
   "Mareo",
-  "Hiperpotasemia",
-  "Dolor de espalda"
+  "Dolor de espalda",
+  "Sinusitis",
+  "Diarrea",
+  "Hipotensión"
  ],
  "gr": [
-  "Lesión renal aguda",
+  "Toxicidad fetal (advertencia en recuadro)",
+  "Hipotensión sintomática con depleción de volumen o sal",
   "Hiperpotasemia",
-  "Fetotoxicidad"
+  "Deterioro de la función renal o insuficiencia renal aguda (estenosis bilateral de arterias renales, falla cardiaca grave)",
+  "Angioedema (raro)"
  ],
  "it": [
   [
    "Digoxina",
-   "sube sus niveles"
+   "Sube el pico de digoxina ≈49 %: mide niveles"
   ],
   [
-   "Potasio y ahorradores de potasio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Ramipril",
+   "Duplica la exposición al ramipril y aumenta la disfunción renal: no se recomienda combinarlos"
   ],
   [
-   "AINE",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Potasio, ahorradores de potasio, trimetoprima y sustitutos de sal",
+   "Hiperpotasemia: vigila el potasio"
+  ],
+  [
+   "AINE, incluidos los inhibidores de COX-2",
+   "Menor efecto antihipertensivo y riesgo de lesión renal, sobre todo en ancianos o deshidratados"
+  ],
+  [
+   "Litio",
+   "Sube el litio y su toxicidad: mide niveles"
+  ],
+  [
+   "IECA o aliskireno (doble bloqueo)",
+   "Más hipotensión, hiperpotasemia y daño renal; aliskireno contraindicado en diabéticos"
   ]
  ],
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio",
+  "Niveles de digoxina si se combinan"
+ ],
+ "ant": "No hay.",
+ "pre": "Advertencia en recuadro: toxicidad fetal. Cautela en obstrucción biliar y hepatopatía. Corrige la depleción de volumen antes de iniciar.",
  "pres": [
-  "Tabletas 40 y 80 mg"
+  "Tabletas 40 y 80 mg (existe también 20 mg)"
+ ],
+ "com": [
+  "Micardis"
+ ],
+ "pe": [
+  "Por su eliminación biliar es útil en enfermedad renal crónica, pero sigue subiendo el potasio.",
+  "Es el único ARA II con indicación de prevención cardiovascular sin hipertensión (alto riesgo con intolerancia a IECA)."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de telmisartán tabletas (DailyMed, PD-Rx, distribuido por Ascend, nov 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10",
+   "b": "dosis en hipertensión y prevención cardiovascular, contraindicaciones, lactancia"
+  },
+  {
+   "t": "Etiqueta de Micardis (DailyMed, Physicians Total Care, original de Boehringer Ingelheim, feb 2012)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bb7bc69-7752-4c16-9c60-e61eb5355a4d",
+   "b": "ajuste hepático y renal, interacciones, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09CA07"

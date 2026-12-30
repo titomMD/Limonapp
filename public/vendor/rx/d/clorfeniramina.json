@@ -17,37 +17,71 @@
  "es": [
   "medint",
   "pediatria",
-  "medint",
-  "derma"
+  "derma",
+  "uci"
  ],
  "via": [
   "vo",
   "iv",
-  "im"
+  "im",
+  "sc"
  ],
  "al": [
   "anticolinergico",
   "depresor_snc"
  ],
- "mech": "Antagonista H1 de primera generación: atraviesa la barrera hematoencefálica, por lo que es sedante y anticolinérgico.",
+ "mech": "Antagonista (agonista inverso) H1 de primera generación del grupo de las alquilaminas. Bloquea la histamina periférica (prurito, habones, rinorrea, edema) y, al cruzar la barrera hematoencefálica, causa sedación; tiene efecto anticolinérgico moderado. En anafilaxia es coadyuvante para la piel y el prurito, nunca sustituto de la adrenalina.",
  "ind": [
   {
-   "i": "Alergia, urticaria y reacciones agudas",
-   "a": "4 mg VO cada 4 a 6 h (máximo 24 mg al día); IV o IM 10 a 20 mg (máximo 40 mg al día).",
-   "p": "2 a 5 años: 1 mg cada 4 a 6 h; 6 a 11: 2 mg cada 4 a 6 h; máximo según la edad."
+   "i": "Urticaria aguda, angioedema, alergia a picaduras de insectos, reacciones a fármacos y sueros, reacciones de desensibilización, prurito intenso inespecífico, rinitis alérgica y vasomotora (vía parenteral)",
+   "a": "10 a 20 mg IV, IM o SC por dosis; máximo 40 mg en 24 h.",
+   "p": "Por edad o peso, por dosis:\nEdad | Dosis\n1 mes a 1 año | 0,25 mg/kg\n1 a 5 años | 2,5 a 5 mg o 0,2 mg/kg\n6 a 12 años | 5 a 10 mg o 0,2 mg/kg\n12 a 18 años | 10 a 20 mg o 0,2 mg/kg",
+   "k": {
+    "lo": 0.2,
+    "hi": 0.25,
+    "int": "por dosis IV, IM o SC",
+    "maxd": "según edad; adulto máximo 40 mg al día"
+   },
+   "pr": "IV lenta en 1 min (la inyección rápida da hipotensión o estimulación del SNC). En menores de 1 año diluye con solución salina 0,9 %: 0,2 mL llevados a 2 mL dan 1 mg/mL.",
+   "f": "Ficha técnica UK (emc)"
+  },
+  {
+   "i": "Anafilaxia, como coadyuvante después de la adrenalina",
+   "a": "10 a 20 mg IV lenta (en 1 min), junto con adrenalina, corticoide, oxígeno y soporte. Máximo 40 mg en 24 h.",
+   "p": "Mismas dosis por edad que arriba.",
+   "pr": "IV lenta en 1 min con la jeringa más pequeña adecuada. Puede dar somnolencia, mareo o hipotensión transitoria.",
+   "f": "Ficha técnica UK (emc)"
+  },
+  {
+   "i": "Reacción transfusional",
+   "a": "10 a 20 mg SC, repetible hasta 40 mg en 24 h; luego vía oral hasta que cedan los síntomas.",
+   "p": "Mismas dosis por edad.",
+   "f": "Ficha técnica UK (emc)"
+  },
+  {
+   "i": "Prevención de reacciones tardías a penicilina u otros fármacos",
+   "a": "10 mg IM justo antes del otro fármaco, en jeringa aparte. No sirve para prevenir la anafilaxia en quien ya es alérgico a ese fármaco.",
+   "p": "No especificada en la ficha.",
+   "f": "Ficha técnica UK (emc)"
+  },
+  {
+   "i": "Rinitis alérgica y otras alergias respiratorias altas (estornudos, rinorrea, prurito nasal u ocular) por vía oral",
+   "a": "12 años o más: 1 tableta de 4 mg cada 4 a 6 h; no más de 6 tabletas (24 mg) en 24 h.",
+   "p": "6 a menos de 12 años: media tableta (2 mg) cada 4 a 6 h; no más de 3 tabletas enteras (12 mg) en 24 h. Menores de 6 años: no usar la tableta de venta libre.",
+   "f": "Etiqueta FDA de venta libre (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Cautela.",
-  "e": "Compatible.",
-  "l": "Evitar.",
-  "g": "Evitar (criterios de Beers)."
+  "r": "Sin ajuste en la ficha consultada.",
+  "h": "Cautela en hepatopatía (ficha técnica).",
+  "e": "Seguridad en embarazo no demostrada: úsala solo si es claramente necesaria; en el tercer trimestre puede dar reacciones en el recién nacido (ficha técnica).",
+  "l": "Puede inhibir la lactancia y pasa a la leche: valora beneficio y riesgo (ficha técnica).",
+  "g": "Más efectos anticolinérgicos neurológicos (confusión) en ancianos (ficha técnica); evitar por criterios de Beers (otras fuentes)."
  },
  "ci": [
-  "Glaucoma de ángulo cerrado",
-  "Retención urinaria",
-  "Menores de 2 años (según etiqueta)"
+  "Hipersensibilidad a la clorfeniramina o a otros antihistamínicos",
+  "Estados de precoma",
+  "Uso de IMAO en los 14 días previos"
  ],
  "fr": [
   "Somnolencia",
@@ -56,31 +90,61 @@
   "Retención urinaria"
  ],
  "gr": [
-  "Delirio en ancianos",
-  "Depresión respiratoria en niños pequeños con sobredosis"
+  "Hipotensión transitoria o estimulación del SNC con inyección IV rápida",
+  "Sedación y deterioro psicomotor",
+  "Efectos anticolinérgicos neurológicos (confusión, excitación) en niños y ancianos",
+  "Toxicidad por fenitoína (inhibe su metabolismo)"
  ],
  "it": [
   [
    "IMAO",
-   "contraindicado"
+   "Contraindicado en los 14 días previos"
   ],
   [
-   "Alcohol y depresores del SNC",
-   "sumación"
+   "Hipnóticos, ansiolíticos, alcohol",
+   "Más somnolencia"
+  ],
+  [
+   "Fenitoína",
+   "La clorfeniramina inhibe su metabolismo: riesgo de toxicidad por fenitoína"
   ]
  ],
  "pres": [
-  "Tabletas 4 mg",
   "Ampolla 10 mg/mL",
+  "Tabletas 4 mg",
   "Jarabe 2 mg/5 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Ficha técnica de Chlorphenamine Maleate 10 mg/mL solución inyectable (emc, Reino Unido, Wockhardt, revisada 11/2017)",
+   "u": "https://www.medicines.org.uk/emc/product/1986/smpc",
+   "b": "indicaciones, dosis IV, IM y SC en adultos y niños por edad, anafilaxia, reacción transfusional, prevención de reacciones a fármacos, contraindicaciones, advertencias, interacción con fenitoína, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de clorfeniramina maleato tabletas de venta libre (DailyMed, reempacado por Bryant Ranch Prepack, 25/06/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee052b39-1658-4071-b081-5433c87b5e4a",
+   "b": "dosis oral por edad, máximo en 24 h, advertencias de venta libre"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Clorfeniramina: «cloro» (un átomo de cloro en el anillo), «fenil» y «-amina» (propilamina); en Europa la denominación oficial es clorfenamina.",
+ "mon": [
+  "Presión arterial con la dosis IV",
+  "Sedación"
+ ],
+ "pre": "Cautela en epilepsia, glaucoma o presión intraocular alta, hiperplasia prostática, hipertensión grave o cardiopatía, bronquitis, bronquiectasias, asma, hepatopatía y tirotoxicosis. Avisa que no conduzca.",
+ "com": [
+  "Chlor-Trimeton"
+ ],
+ "pe": [
+  "IV siempre lenta, en 1 minuto.",
+  "En anafilaxia va después de la adrenalina."
+ ],
  "co": {
   "q": [
    "R06AB04"

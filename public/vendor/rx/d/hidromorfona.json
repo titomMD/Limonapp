@@ -1,0 +1,175 @@
+{
+ "id": "hidromorfona",
+ "n": "Hidromorfona",
+ "g": [
+  "Hidromorfona",
+  "hydromorphone",
+  "Dilaudid",
+  "Hidromorfona clorhidrato"
+ ],
+ "atc": [
+  "N02AA03"
+ ],
+ "cl": "Opioide agonista μ puro, semisintético (derivado de la morfina), de alta potencia",
+ "mc": "opioide_mu",
+ "us": [
+  "dolor"
+ ],
+ "es": [
+  "cirugia",
+  "ortopedia",
+  "uci",
+  "urologia",
+  "medint",
+  "anest",
+  "onco",
+  "pediatria"
+ ],
+ "via": [
+  "iv",
+  "im",
+  "sc",
+  "vo"
+ ],
+ "al": [
+  "depresor_snc",
+  "alto_riesgo",
+  "ajuste_renal"
+ ],
+ "et": "«Hidromorfona» une «hidro-» (de la hidrogenación de un doble enlace de la morfina) con «morfona» (cetona derivada de la morfina, que a su vez viene de Morfeo, dios griego de los sueños). Es literalmente una morfina hidrogenada convertida en cetona.",
+ "mech": "Agonista puro de los receptores opioides μ (y en menor grado δ) en el sistema nervioso central y la médula espinal. Al activar el receptor μ, acoplado a proteína Gi, cierra canales de calcio presinápticos y abre canales de potasio postsinápticos, lo que frena la liberación de glutamato y sustancia P y la transmisión del dolor. Es unas 5 a 7 veces más potente que la morfina por vía IV. Al no tener metabolito 6-glucurónido activo como la morfina, muchos clínicos la prefieren en falla renal, pero su metabolito 3-glucurónido (neuroexcitador) también se acumula.",
+ "pk": {
+  "abs": "IV inicio en 5 min, pico 10 a 20 min; IM y SC inicio en 15 min. Oral con gran primer paso (biodisponibilidad baja)",
+  "vm": "≈2,3 h (IV)",
+  "met": "Hepático por glucuronidación (más del 95 % a hidromorfona-3-glucurónido); no depende del CYP",
+  "el": "Renal, sobre todo como glucurónido; poco fármaco sin cambio"
+ },
+ "ind": [
+  {
+   "i": "Dolor agudo o crónico lo bastante intenso como para necesitar un opioide cuando las alternativas son inadecuadas (paciente sin opioide previo)",
+   "a": "IV: 0,2 a 1 mg cada 2 a 3 h según necesidad, inyectada lentamente en al menos 2 a 3 min. En ancianos o debilitados empieza con 0,2 mg.\nIM o SC: 1 a 2 mg cada 2 a 3 h según necesidad (puede empezarse con menos en el paciente sin opioide previo).\nOral (tabletas): 2 a 4 mg cada 4 a 6 h según necesidad. Solución oral 1 mg/mL: 2,5 a 10 mg cada 3 a 6 h.\nTitula hasta analgesia adecuada con la menor dosis eficaz. Falla renal o hepática: empieza con 1/4 a 1/2 de la dosis inicial usual.",
+   "p": "No aprobado en menores de 18 años (etiqueta: seguridad y eficacia no establecidas). Uso pediátrico fuera de etiqueta (revisión de Rodieux 2022, que compila varias referencias):\n- IV: 0,01 a 0,02 mg/kg por dosis cada 3 a 4 h en mayores de 6 meses o 10 kg; máximo 0,5 mg por dosis en algunas fuentes; >50 kg: 1 a 1,5 mg.\n- Oral: 0,03 a 0,06 mg/kg por dosis cada 3 a 4 h; máximo 1,3 mg por dosis en <50 kg; >50 kg: 1 a 2 mg.\n- Infusión IV: 0,003 a 0,006 mg/kg/h.\n- Menores de 6 meses o 10 kg: empezar con cerca del 25 % de la dosis por kg habitual.",
+   "k": {
+    "lo": 0.01,
+    "hi": 0.02,
+    "int": "cada 3 a 4 h (IV, >6 meses)",
+    "maxd": "0,5 mg por dosis en algunas fuentes (IV)"
+   },
+   "pr": "IV: inyecta lento, en no menos de 2 a 3 min (más rápido aumenta el riesgo de depresión respiratoria e hipotensión). Puede diluirse en 5 a 10 mL de SSN 0,9 % para titular. Un ligero tinte amarillo no indica pérdida de potencia.",
+   "f": "Etiqueta FDA (DailyMed); pediatría: Rodieux et al. 2022"
+  },
+  {
+   "i": "Cambio desde otro opioide (paciente que ya recibe opioides)",
+   "a": "Convierte la dosis diaria total del opioide actual a hidromorfona con una tabla de equivalencias y redúcela a la mitad por tolerancia cruzada incompleta; reparte el total en el número de dosis del intervalo. Equivalencia orientativa: hidromorfona IV es unas 5 a 7 veces más potente que la morfina IV. Es más seguro quedarse corto y rescatar que sobrestimar.",
+   "p": "No aprobado en niños. Mismo principio de conversión con reducción del 50 % (otras fuentes).",
+   "f": "Etiqueta FDA (DailyMed); relación de potencia: Rodieux et al. 2022"
+  },
+  {
+   "i": "Retiro del opioide en paciente con dependencia física",
+   "a": "Reduce de forma gradual, 25 a 50 % cada 2 a 4 días, vigilando síntomas de abstinencia. No suspender de golpe.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Empieza con 1/4 a 1/2 de la dosis inicial usual según la gravedad y titula lento. El metabolito hidromorfona-3-glucurónido se acumula y puede causar mioclonías, agitación y convulsiones en falla renal grave o diálisis.",
+  "h": "Empieza con 1/4 a 1/2 de la dosis inicial usual según la gravedad (la farmacocinética en falla hepática grave no se ha estudiado).",
+  "e": "El uso prolongado en el embarazo puede causar síndrome de abstinencia neonatal; no se recomienda durante el trabajo de parto ni justo antes si hay otras técnicas más apropiadas (depresión respiratoria del recién nacido).",
+  "l": "Pasa en baja cantidad a la leche; vigila sedación y dificultad respiratoria en el lactante.",
+  "g": "Empieza en el extremo bajo (0,2 mg IV) y titula lento; más sensibles a la depresión respiratoria y del SNC."
+ },
+ "ci": [
+  "Depresión respiratoria significativa",
+  "Asma bronquial aguda o grave sin monitoreo o sin equipo de reanimación",
+  "Obstrucción gastrointestinal conocida o sospechada, incluido íleo paralítico",
+  "Hipersensibilidad a la hidromorfona, sus sales o a medicamentos con sulfitos"
+ ],
+ "fr": [
+  "Náuseas y vómito",
+  "Estreñimiento",
+  "Somnolencia y mareo",
+  "Prurito",
+  "Sudoración",
+  "Retención urinaria",
+  "Boca seca"
+ ],
+ "gr": [
+  "Depresión respiratoria potencialmente mortal",
+  "Sedación profunda, coma y muerte con benzodiacepinas u otros depresores",
+  "Hipotensión grave",
+  "Síndrome serotoninérgico con fármacos serotoninérgicos",
+  "Insuficiencia suprarrenal",
+  "Convulsiones y mioclonías (por acumulación de metabolito)",
+  "Adicción, abuso y uso indebido",
+  "Síndrome de abstinencia neonatal"
+ ],
+ "it": [
+  [
+   "Benzodiacepinas, alcohol y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria y muerte; úsalos juntos solo si no hay alternativa y a la menor dosis"
+  ],
+  [
+   "IMAO (incluido linezolid)",
+   "No se recomienda con IMAO ni en los 14 días siguientes a suspenderlos"
+  ],
+  [
+   "Serotoninérgicos (ISRS, IRSN, tricíclicos, triptanes)",
+   "Riesgo de síndrome serotoninérgico; suspende si se sospecha"
+  ],
+  [
+   "Agonistas-antagonistas o agonistas parciales (nalbufina, butorfanol, buprenorfina)",
+   "Reducen la analgesia o precipitan abstinencia; evita"
+  ],
+  [
+   "Relajantes musculares",
+   "Más depresión respiratoria"
+  ],
+  [
+   "Anticolinérgicos",
+   "Más retención urinaria y estreñimiento grave"
+  ]
+ ],
+ "mon": [
+  "Frecuencia respiratoria, saturación y nivel de sedación (escala de sedación), sobre todo en las primeras 24 a 72 h y tras cada aumento",
+  "Dolor con escala validada",
+  "Tránsito intestinal (indica laxante preventivo)",
+  "Función renal en uso prolongado"
+ ],
+ "ant": "Naloxona IV titulada (dosis en la ficha de naloxona) o nalmefeno. Su efecto puede durar menos que el de la hidromorfona: vigila hasta que la respiración espontánea sea estable. En el dependiente físico, titula con dosis pequeñas para no precipitar abstinencia.",
+ "pre": "Advertencia en recuadro: adicción, abuso y uso indebido; depresión respiratoria potencialmente mortal; riesgo con benzodiacepinas y otros depresores; síndrome de abstinencia neonatal. Es unas 5 a 7 veces más potente que la morfina: confundirlas (o confundir la formulación concentrada de alta potencia con la habitual) ha causado muertes. Verifica la concentración del frasco o ampolla antes de cargar.",
+ "pres": [
+  "Ampolla o jeringa prellenada 0,2 mg/mL, 0,5 mg/0,5 mL, 1 mg/mL y 2 mg/mL (etiqueta FDA)",
+  "Tabletas 2 mg, 4 mg y 8 mg; solución oral 1 mg/mL (etiqueta FDA)",
+  "En Colombia circula sobre todo como ampolla 2 mg/mL y tabletas (no verificado en INVIMA)"
+ ],
+ "com": [
+  "Dilaudid"
+ ],
+ "pe": [
+  "Hidromorfona 1 mg IV equivale aproximadamente a morfina 5 a 7 mg IV; escribe siempre el nombre completo para no confundirlas.",
+  "Indica laxante desde el primer día: la tolerancia al estreñimiento no aparece.",
+  "En falla renal es preferible a la morfina, pero no es inocua: titula lento y vigila mioclonías."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Dilaudid inyectable (hidromorfona) (DailyMed, Fresenius Kabi USA, revisión 6/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d",
+   "b": "indicación, dosis IV, IM y SC, ajuste renal y hepático, contraindicaciones, advertencia en recuadro, interacciones, farmacocinética, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de hidromorfona tabletas y solución oral (DailyMed, Bryant Ranch Prepack, revisión 6/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2427814c-f32b-8ac5-99b8-5e886fd2d001",
+   "b": "dosis oral inicial, presentaciones orales, ajuste renal y hepático, falta de aprobación pediátrica"
+  },
+  {
+   "t": "Rodieux F, et al. Hydromorphone prescription for pain in children: what place in clinical practice? (Frontiers in Pediatrics, 2022; PMC9083226)",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9083226/",
+   "b": "dosis pediátricas IV, oral, PCA e infusión recopiladas de varias referencias; relación de potencia con morfina"
+  }
+ ],
+ "rev": "2026-12-30"
+}

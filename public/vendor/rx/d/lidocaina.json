@@ -13,80 +13,175 @@
  "cl": "Anestésico local / antiarrítmico",
  "mc": "anest_local",
  "us": [
-  "anestesia_local"
+  "anestesia_local",
+  "arritmia",
+  "neuropatico"
  ],
  "es": [
   "anest",
   "medint",
   "cardio",
   "cirugia",
-  "derma"
+  "derma",
+  "uci",
+  "gineco"
  ],
  "via": [
+  "sc",
   "iv",
   "topica",
-  "sc"
+  "regional"
  ],
  "al": [
-  "alto_riesgo"
+  "alto_riesgo",
+  "convulsiones"
  ],
- "mech": "Bloquea los canales de sodio dependientes de voltaje: impide la conducción del impulso nervioso (anestesia local) y la despolarización en el tejido isquémico (antiarrítmico clase Ib). Inicio rápido y duración de 1 a 2 h; con adrenalina se prolonga y se reduce el sangrado.",
+ "mech": "Bloquea los canales de sodio dependientes de voltaje. En el nervio impide la conducción del impulso (anestesia local, inicio rápido y duración intermedia de 1 a 2 h; más con adrenalina, que además reduce el sangrado y la absorción). En el corazón es antiarrítmico clase Ib: se une sobre todo al canal inactivado de tejido despolarizado o isquémico, acorta el potencial de acción del tejido ventricular y casi no afecta al auricular, por eso sirve en arritmias ventriculares y no en supraventriculares. Toxicidad aparente con niveles venosos de más de 6 mcg/mL.",
  "ind": [
   {
-   "i": "Infiltración y bloqueo locales",
-   "a": "Solución al 1 o 2 %: máximo 4,5 mg/kg (hasta 300 mg) sin adrenalina y 7 mg/kg (hasta 500 mg) con adrenalina. 1 % = 10 mg/mL.",
-   "p": "Máximo 4,5 mg/kg; con adrenalina 7 mg/kg."
+   "i": "Infiltración local (percutánea)",
+   "a": "0,5 % o 1 %: 1 a 60 mL (5 a 300 mg). Máximo por dosis en adultos: sin adrenalina 4,5 mg/kg (en general no más de 300 mg); con adrenalina 7 mg/kg (en general no más de 500 mg).",
+   "p": "Mayores de 3 años con masa magra normal: la dosis máxima se calcula por peso; ejemplo de la etiqueta, niño de 5 años y 23 kg, no más de 75 a 100 mg (3,3 a 4,4 mg/kg). Usar la menor concentración y dosis eficaz; puede diluirse en NaCl 0,9 %.",
+   "f": "Etiqueta FDA (Xylocaine, Fresenius Kabi, rev 10/2024)"
   },
   {
-   "i": "Arritmia ventricular (TV o FV refractaria)",
-   "a": "1 a 1,5 mg/kg IV en bolo; repetir 0,5 a 0,75 mg/kg cada 5 a 10 min hasta 3 mg/kg en total; infusión de 1 a 4 mg/min.",
-   "p": "1 mg/kg IV en bolo; infusión 20 a 50 mcg/kg/min."
+   "i": "Bloqueos de nervio periférico",
+   "a": "Nervios periféricos: 0,5 %, 10 a 60 mL (50 a 300 mg; máximo 4 mg/kg). Plexo braquial: 1,5 %, 15 a 20 mL (225 a 300 mg). Dental: 2 %, 1 a 5 mL (20 a 100 mg). Intercostal: 1 %, 3 mL (30 mg). Paravertebral: 1 %, 3 a 5 mL (30 a 50 mg). Pudendo: 1 %, 10 mL (100 mg) por lado. Ganglio estrellado: 1 %, 5 mL (50 mg).",
+   "p": "Mismo cálculo de dosis máxima por peso que en infiltración.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Analgesia o anestesia epidural y caudal, y dosis de prueba",
+   "a": "Epidural torácica o lumbar: 1 %, 5 a 10 mL (50 a 100 mg; 2 a 3 mL por dermatoma). Analgesia epidural lumbar: 1 %, 25 a 30 mL (250 a 300 mg). Anestesia epidural lumbar: 1,5 %, 15 a 20 mL (225 a 300 mg). Caudal obstétrica: 1 %, 20 a 30 mL (200 a 300 mg). Caudal quirúrgica: 1,5 %, 15 a 20 mL (225 a 300 mg). Dosis de prueba: 3 mL de lidocaína 1,5 % con adrenalina 1:200.000 (45 mg y 15 mcg). Dar en incrementos de 3 a 5 mL; en técnica continua no repetir la dosis máxima antes de 90 min.",
+   "pr": "Solo soluciones sin conservante (MPF) para vía epidural y caudal. No se recomienda la vía intratecal con estas soluciones.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Bloqueo paracervical obstétrico",
+   "a": "1 %, 10 mL (100 mg) por lado; máximo 200 mg en total cada 90 min, repartidos y con unos 5 min entre un lado y otro. Vigilar la frecuencia cardíaca fetal.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Anestesia regional IV (bloqueo de Bier)",
+   "a": "Solo frasco de 0,5 % de 50 mL de dosis única, sin adrenalina; no pasar de 4 mg/kg.",
+   "p": "Soluciones diluidas (0,25 a 0,5 %) y no más de 3 mg/kg en total.",
+   "pr": "Con torniquete funcionante; no desinflarlo antes del tiempo mínimo de protocolo.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Arritmias ventriculares agudas (durante manipulación cardíaca o potencialmente mortales, p. ej. en infarto agudo)",
+   "a": "Bolo IV de 1 mg/kg y luego infusión continua de 20 a 50 mcg/kg/min (1 a 4 mg/min en 70 kg). Rara vez hace falta más de 24 h; tras 24 h reducir la velocidad a la mitad (se enlentece su eliminación). Falla cardíaca, hepatopatía, poscirugía cardíaca o mayores de 70 años: la mitad de la dosis de carga y mantenimiento menor.",
+   "p": "Bolo de 1 mg/kg y luego 30 mcg/kg/min; la etiqueta dice que la seguridad y eficacia en niños no están establecidas.",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "bolo IV antes de la infusión",
+    "maxd": "Luego infusión de 30 mcg/kg/min (etiqueta)"
+   },
+   "pr": "Premezcla de lidocaína en DAD 5 % al 0,4 % (4 mg/mL): 1 a 4 mg/min = 15 a 60 mL/h; al 0,8 % (8 mg/mL) = 7,5 a 30 mL/h. Con ECG continuo: suspender si se alarga el PR, se ensancha el QRS o empeora la arritmia. No añadir otros fármacos a la bolsa.",
+   "f": "Etiqueta FDA (lidocaína en dextrosa 5 %, DailyMed, rev 11/2019)"
+  },
+  {
+   "i": "Paro cardíaco por FV o TV sin pulso refractaria a la desfibrilación (alternativa a la amiodarona)",
+   "a": "1 a 1,5 mg/kg IV o IO; si hace falta, segunda dosis de 0,5 a 0,75 mg/kg (AHA 2018, clase IIb). Tras la recuperación de la circulación puede considerarse lidocaína profiláctica cuando una FV recurrente sería difícil de tratar (p. ej. durante el traslado).",
+   "p": "La guía AHA 2018 citada es de adultos; para niños usa la guía PALS vigente (esta ficha no trae la dosis pediátrica de paro).",
+   "f": "AHA 2018 actualización de ACLS (Circulation 2018)"
+  },
+  {
+   "i": "Dolor de neuralgia posherpética (parche al 5 %)",
+   "a": "Hasta 3 parches sobre piel intacta en la zona más dolorosa, una sola vez por hasta 12 h en cada periodo de 24 h. Pueden cortarse con tijeras antes de quitar el protector. En pacientes debilitados o con eliminación reducida, áreas más pequeñas.",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "f": "Etiqueta FDA (Lidoderm, 2010)"
   }
  ],
  "aj": {
-  "h": "Reducir la dosis en insuficiencia hepática o cardíaca (menor depuración).",
-  "e": "Se usa en el parto.",
-  "l": "Compatible.",
-  "g": "Reducir la dosis."
+  "r": "La falla renal no cambia la cinética de la lidocaína, pero pueden acumularse metabolitos.",
+  "h": "Metabolismo hepático: la semivida puede duplicarse o más. Dosis menores y más vigilancia, sobre todo con dosis repetidas; en la infusión antiarrítmica, la mitad de la carga y mantenimiento menor.",
+  "e": "Décadas de uso sin riesgo identificado de malformaciones o aborto. Atraviesa la placenta; vigilar hipotensión materna (decúbito lateral izquierdo) y la frecuencia cardíaca fetal.",
+  "l": "Pasa a la leche en poca cantidad y con mala biodisponibilidad oral para el lactante.",
+  "g": "Dosis reducidas según edad y estado físico. En la infusión antiarrítmica, mayores de 70 años: la mitad de la carga."
  },
  "ci": [
-  "Hipersensibilidad a anestésicos locales amídicos",
-  "Bloqueo AV de alto grado sin marcapasos (uso IV)",
-  "Con adrenalina: evitar en zonas de circulación terminal (dedos, nariz, pene) según criterio"
+  "Hipersensibilidad a la lidocaína o a anestésicos amídicos",
+  "Uso IV antiarrítmico: síndrome de Stokes-Adams, Wolff-Parkinson-White, bloqueo sinoauricular, AV o intraventricular grave sin marcapasos",
+  "Premezcla en dextrosa: alergia al maíz",
+  "Con adrenalina: cantidades muy restringidas en zonas de circulación terminal (dedos, nariz, oreja, pene) según la etiqueta"
  ],
  "fr": [
-  "Mareo",
-  "Parestesias",
-  "Sabor metálico",
-  "Somnolencia"
+  "Mareo, somnolencia",
+  "Parestesias peribucales",
+  "Sabor metálico, tinnitus",
+  "Hipotensión y bradicardia",
+  "Reacción local en el parche"
  ],
  "gr": [
-  "Toxicidad sistémica: tinnitus, parestesias periorales, convulsiones, arritmias y paro (emulsión lipídica al 20 % como antídoto)",
-  "Metahemoglobinemia con dosis altas"
+  "Toxicidad sistémica: inquietud, tinnitus, visión borrosa, temblor, convulsiones, depresión respiratoria, arritmias y paro",
+  "Metahemoglobinemia (más riesgo con déficit de G6PD y en menores de 6 meses)",
+  "Bradicardia, bloqueo y asistolia con la infusión IV",
+  "Aceleración ventricular en fibrilación auricular",
+  "Bloqueo raquídeo alto por inyección intratecal accidental",
+  "Condrólisis con infusión intraarticular (uso no aprobado)"
  ],
  "it": [
   [
-   "Betabloqueadores, cimetidina",
-   "reducen su depuración"
+   "Propranolol y otros betabloqueadores, cimetidina",
+   "Reducen su depuración y suben los niveles"
   ],
   [
-   "Otros antiarrítmicos",
-   "efectos aditivos"
+   "IMAO, tricíclicos, betabloqueadores no selectivos, oxitócicos ergóticos",
+   "Hipertensión, bradicardia o arritmias con las soluciones con adrenalina"
+  ],
+  [
+   "Otros antiarrítmicos y anestésicos locales",
+   "Efectos tóxicos aditivos"
+  ],
+  [
+   "Agentes oxidantes (nitratos, dapsona, sulfonamidas)",
+   "Más metahemoglobinemia"
   ]
  ],
  "pres": [
-  "Solución 1 % y 2 % con y sin adrenalina",
-  "Gel 2 %",
+  "Solución inyectable 1 % y 2 % sin adrenalina",
+  "Solución 1 % y 2 % con adrenalina 1:100.000 o 1:200.000",
+  "Solución 0,5 % (50 mL) para bloqueo de Bier y 1,5 % en algunos mercados",
+  "Premezcla en DAD 5 % al 0,4 % y 0,8 % (antiarrítmico)",
+  "Gel 2 % y jalea",
   "Parche 5 %",
-  "Ampolla 2 % IV (antiarrítmico)"
+  "Aerosol 10 % (vía aérea)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Xylocaine y Xylocaine con adrenalina inyectable (FDA, Fresenius Kabi, rev 10/2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/006488s100lbl.pdf",
+   "b": "tabla de dosis por procedimiento, máximos de adultos y niños, Bier, advertencias, poblaciones especiales, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Etiqueta de lidocaína en dextrosa 5 % (DailyMed, rev 11/2019, actualizada ene 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7dff29d9-522d-40eb-a9d9-42377912d640",
+   "b": "dosis antiarrítmica, ajustes, contraindicaciones"
+  },
+  {
+   "t": "Panchal AR y col. 2018 AHA Focused Update on ACLS: antiarrhythmic drugs during and immediately after cardiac arrest (Circulation 2018)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7324904",
+   "b": "dosis en paro cardíaco"
+  },
+  {
+   "t": "Etiqueta de Lidoderm, parche de lidocaína 5 % (FDA, Endo, 2010)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/020612s011lbl.pdf",
+   "b": "dosis del parche"
+  },
+  {
+   "t": "Rescate lipídico para toxicidad sistémica por anestésicos locales (hoja clínica, Universidad del Sur de Alabama, actualizada 25-feb-2022)",
+   "u": "https://southalabama.edu/colleges/com/departments/surgery/resources/cardiovascular/lipid-rescue-for-local-anesthetic-systemic-toxicity.pdf",
+   "b": "dosis de emulsión lipídica al 20 % y medidas de reanimación en la toxicidad sistémica"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01BB02"
@@ -95,5 +190,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Lido-» viene de su nombre químico (dietil-amino-acetoxilidida, «xilocaína» en la marca original de Astra, 1948) + «-caína», sufijo de los anestésicos locales tomado de «cocaína».",
+ "pk": {
+  "abs": "Completa por vía parenteral; mayor en bloqueo intercostal y menor en subcutáneo; la adrenalina la retrasa. Oral con gran primer paso",
+  "vm": "1,5 a 2 h tras bolo IV (el doble o más en hepatopatía; se prolonga tras 24 h de infusión)",
+  "met": "Hepático rápido (N-desalquilación) a MEGX y glicinexilidida, menos potentes; unión a proteínas 60 a 80 %",
+  "el": "Renal: 90 % como metabolitos, menos de 10 % sin cambios"
+ },
+ "prep": "1 % = 10 mg/mL; 2 % = 20 mg/mL. Las soluciones con adrenalina contienen metabisulfito de sodio. Frascos multidosis llevan metilparabeno: no usarlos en epidural, caudal ni Bier. Conservar a 20 a 25 °C protegido de la luz; desechar sobrantes de frascos de dosis única.",
+ "mon": [
+  "Signos vitales y estado de conciencia tras cada inyección",
+  "ECG continuo en la infusión antiarrítmica (PR, QRS)",
+  "Signos de toxicidad: parestesias peribucales, tinnitus, confusión",
+  "Niveles séricos en infusiones de más de 24 h o con hepatopatía si están disponibles"
+ ],
+ "ant": "Toxicidad sistémica por anestésicos locales: emulsión lipídica al 20 %, bolo de 1,5 mL/kg de peso magro IV en 1 min (unos 100 mL en 70 kg), repetible 1 o 2 veces si persiste el colapso; infusión de 0,25 mL/kg/min (duplicar a 0,5 mL/kg/min si sigue la hipotensión) hasta al menos 10 min después de la estabilidad; máximo unos 10 a 12 mL/kg en los primeros 30 min. Evitar vasopresina, bloqueadores de calcio, betabloqueadores y más anestésico local; adrenalina en dosis bajas (menos de 1 mcg/kg); benzodiacepina para las convulsiones; RCP si hay paro.",
+ "pre": "Verifica la concentración: la de 2 % tiene el doble de mg por mL que la de 1 %. Solo donde haya equipo de reanimación. Aspira antes de inyectar y fracciona la dosis.",
+ "pe": [
+  "Regla rápida: 1 % = 10 mg/mL. Un adulto de 70 kg tolera unos 30 mL de lidocaína al 1 % sin adrenalina (300 mg).",
+  "La adrenalina sube el tope a 7 mg/kg porque frena la absorción.",
+  "Como antiarrítmico solo sirve en arritmias ventriculares."
+ ]
 }

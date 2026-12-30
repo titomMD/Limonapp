@@ -26,26 +26,35 @@
  "al": [
   "alto_riesgo",
   "depresor_snc",
-  "cyp"
+  "cyp",
+  "abuso"
  ],
- "mech": "Agonista opioide μ (y algo κ) de buena biodisponibilidad oral. Se metaboliza en el hígado por CYP3A4 (a noroxicodona) y CYP2D6 (a oximorfona).",
+ "mech": "Agonista opioide puro, sobre todo del receptor μ. Buena biodisponibilidad oral, por eso por vía oral es alrededor del doble de potente que la morfina oral (el factor de conversión de la etiqueta: 1 mg de morfina oral equivale a 0,5 mg de oxicodona). Se metaboliza por CYP3A4 (a noroxicodona, débil) y CYP2D6 (a oximorfona, activa pero en poca cantidad), de modo que los inhibidores e inductores de CYP3A4 cambian mucho sus niveles.",
  "ind": [
   {
-   "i": "Dolor moderado a grave",
-   "a": "Liberación inmediata: 5 a 10 mg VO cada 4 a 6 h. Liberación prolongada: 10 mg cada 12 h, titulando cada 1 a 2 días; no triturar las tabletas de liberación prolongada.",
-   "p": "Liberación inmediata 0,05 a 0,15 mg/kg cada 4 a 6 h (máximo 5 mg por dosis inicial); solo con experiencia pediátrica."
+   "i": "Dolor agudo lo bastante intenso como para requerir un opioide cuando otras opciones no bastan (liberación inmediata)",
+   "a": "Pacientes sin tolerancia a opioides: 5 a 15 mg VO cada 4 a 6 h según necesidad, con la menor dosis eficaz; titular según respuesta. Para suspender tras uso prolongado: bajar 10 a 25 % de la dosis diaria cada 2 a 4 semanas.",
+   "p": "La etiqueta de liberación inmediata dice que la seguridad y eficacia en niños no se han evaluado.",
+   "f": "Etiqueta FDA (oxicodona tabletas, rev 06/2026)"
+  },
+  {
+   "i": "Dolor intenso que requiere opioide diario, continuo y prolongado (liberación prolongada; no para uso según necesidad)",
+   "a": "Sin tolerancia a opioides: 10 mg VO cada 12 h. Ajustar cada 1 a 2 días subiendo 25 a 50 % de la dosis diaria. Las tabletas de 60 y 80 mg, las dosis únicas de más de 40 mg y las diarias de más de 80 mg son solo para pacientes tolerantes (al menos 30 mg de oxicodona oral al día o equivalente por una semana o más). Tragar enteras: partirlas, masticarlas o triturarlas libera toda la dosis y puede ser mortal.",
+   "p": "Solo en pacientes tolerantes de 11 años o más: al menos 5 días seguidos de opioide y mínimo 20 mg/día de oxicodona o equivalente los 2 días previos. Dosis diaria = dosis previa en mg/día por el factor de conversión (oxicodona 1, hidrocodona 0,9, hidromorfona 4, morfina 0,5, tramadol 0,17), dividida en 2 tomas cada 12 h, redondeando hacia abajo; no usar si da menos de 20 mg/día. Subir alrededor de 25 % de la dosis diaria por ajuste.",
+   "f": "Etiqueta FDA (OxyContin, rev 10/2019)"
   }
  ],
  "aj": {
-  "r": "Iniciar con un tercio a la mitad de la dosis si la depuración es <60 mL/min.",
-  "h": "Iniciar con un tercio a la mitad de la dosis; titular con cuidado.",
-  "l": "Evitar en lactancia (sedación del lactante).",
-  "g": "Iniciar con dosis bajas."
+  "r": "Depuración de creatinina menor de 60 mL/min: los niveles suben alrededor de 50 %. Empezar con dosis menores de lo habitual y titular con cuidado (etiqueta, sin fracción fija).",
+  "h": "Liberación prolongada: empezar con un tercio a la mitad de la dosis inicial recomendada y titular con cuidado. Liberación inmediata: dosis menor de lo habitual.",
+  "e": "El uso prolongado en el embarazo causa síndrome de abstinencia neonatal (advertencia en recuadro).",
+  "l": "Pasa a la leche. Con dosis de liberación inmediata menores de 60 mg al día es poco probable una exposición relevante, pero vigila sedación y respiración del lactante.",
+  "g": "Mayores de 65 años: niveles alrededor de 15 % más altos. Empezar por el extremo bajo; en ancianos debilitados sin tolerancia, un tercio a la mitad de la dosis de liberación prolongada."
  },
  "ci": [
   "Depresión respiratoria significativa",
-  "Asma grave aguda",
-  "Íleo paralítico",
+  "Asma bronquial aguda o grave en un entorno sin monitoreo ni equipo de reanimación",
+  "Obstrucción digestiva conocida o sospechada, incluido el íleo paralítico",
   "Hipersensibilidad a la oxicodona"
  ],
  "fr": [
@@ -56,40 +65,53 @@
   "Prurito"
  ],
  "gr": [
-  "Depresión respiratoria",
-  "Dependencia y mal uso",
-  "Íleo",
-  "Hipotensión"
+  "Depresión respiratoria potencialmente mortal (recuadro)",
+  "Adicción, abuso y mal uso (recuadro)",
+  "Ingestión accidental mortal, sobre todo en niños (recuadro)",
+  "Síndrome de abstinencia neonatal (recuadro)",
+  "Íleo e hipotensión grave",
+  "Insuficiencia suprarrenal"
  ],
  "it": [
   [
-   "Depresores del SNC (benzodiacepinas, alcohol, gabapentinoides)",
-   "sumación"
+   "Benzodiacepinas, alcohol, gabapentinoides y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria, coma y muerte (recuadro)"
   ],
   [
-   "Inhibidores de CYP3A4 (claritromicina, ritonavir, azoles)",
-   "aumentan los niveles"
+   "Inhibidores de CYP3A4 (macrólidos, azoles, inhibidores de proteasa)",
+   "Suben la oxicodona: depresión respiratoria (recuadro). Al suspender un inhibidor los niveles bajan"
   ],
   [
-   "Inductores (rifampicina, carbamazepina)",
-   "disminuyen el efecto"
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Bajan el efecto; al suspenderlos los niveles suben"
   ],
   [
-   "IMAO",
-   "evitar"
+   "IMAO y serotoninérgicos",
+   "Evitar IMAO; riesgo de síndrome serotoninérgico"
   ]
  ],
  "pres": [
-  "Tabletas de liberación inmediata 5 y 10 mg",
-  "Tabletas de liberación prolongada 10, 20, 40 mg"
+  "Tabletas de liberación inmediata 5, 10, 15, 20 y 30 mg",
+  "Tabletas de liberación prolongada 10, 15, 20, 30, 40, 60 y 80 mg (60 y 80 mg solo en pacientes tolerantes)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de oxicodona clorhidrato tabletas de liberación inmediata (DailyMed, reempaque Bryant Ranch, rev 06/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb33bf7f-aa70-4e8a-91b2-4e0400dc328e",
+   "b": "indicación, dosis inicial, retiro, poblaciones especiales, contraindicaciones, recuadro, interacciones, lactancia, presentaciones"
+  },
+  {
+   "t": "Etiqueta de OxyContin (FDA, Purdue, rev 10/2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022272s043lbl.pdf",
+   "b": "dosis de liberación prolongada en adultos y en mayores de 11 años tolerantes, conversión, falla hepática y renal, ancianos"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N02AA05"
@@ -98,5 +120,19 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Del nombre químico 14-hidroxi-dihidro-codeinona: «oxi-» por el grupo hidroxilo y «-codona» por derivar de la codeína (codeinona); la sintetizaron en Alemania en 1916 a partir de la tebaína.",
+ "mon": [
+  "Frecuencia respiratoria y sedación, sobre todo al empezar o subir la dosis",
+  "Dolor y función",
+  "Estreñimiento (laxante preventivo)",
+  "Señales de mal uso"
+ ],
+ "ant": "Naloxona; con liberación prolongada la depresión puede reaparecer y requerir infusión.",
+ "pre": "Advertencia en recuadro: adicción y mal uso, depresión respiratoria potencialmente mortal, ingestión accidental, síndrome de abstinencia neonatal, interacciones con CYP3A4 y riesgo con benzodiacepinas. No triturar las tabletas de liberación prolongada.",
+ "pe": [
+  "La de liberación prolongada no sirve para dolor según necesidad.",
+  "Factor de la etiqueta: morfina oral por 0,5 da oxicodona oral.",
+  "Revisa siempre interacciones por CYP3A4 (claritromicina, fluconazol, ritonavir)."
+ ]
 }

@@ -27,27 +27,48 @@
   "qt",
   "hipoglucemia"
  ],
- "mech": "Amina débil que se acumula en lisosomas, eleva el pH e interfiere con el procesamiento de antígenos y la señal de los receptores Toll; también actúa contra Plasmodium. Se usa en lupus, artritis reumatoide y malaria.",
+ "mech": "4-aminoquinolina, análoga de la cloroquina con un grupo hidroxilo (menos tóxica). Base débil que se acumula en los lisosomas y eleva su pH: dificulta el procesamiento y la presentación de antígenos y la señalización de los receptores Toll (TLR7 y TLR9), lo que explica su efecto inmunomodulador en lupus y artritis reumatoide. En el parásito de la malaria impide la detoxificación del hemo como la cloroquina.",
  "ind": [
   {
-   "i": "Lupus eritematoso sistémico y artritis reumatoide",
-   "a": "200 a 400 mg VO al día; máximo 5 mg/kg al día de peso real, para limitar el riesgo de retinopatía. Examen oftalmológico basal y anual tras 5 años de uso."
+   "i": "Artritis reumatoide (adultos)",
+   "a": "Inicio: 400 a 600 mg VO al día en una o varias tomas. Crónico: 200 a 400 mg al día. El efecto es acumulativo y tarda semanas a meses. No pasar de 5 mg/kg al día de peso real (más riesgo de retinopatía).",
+   "pr": "Con comida o leche. No triturar ni partir la tableta (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Profilaxis o tratamiento de malaria sensible",
-   "a": "Profilaxis: 400 mg VO una vez por semana. Tratamiento: según el protocolo local."
+   "i": "Lupus eritematoso sistémico y lupus discoide crónico (adultos)",
+   "a": "200 mg VO una vez al día, o 400 mg al día en una o dos tomas. No pasar de 5 mg/kg al día de peso real.",
+   "pr": "Con comida o leche.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Malaria no complicada por P. falciparum, P. malariae, P. vivax o P. ovale sensibles (no para malaria grave ni resistente; en vivax y ovale, sumar primaquina)",
+   "a": "800 mg VO al inicio y luego 400 mg a las 6, 24 y 48 h (total 2.000 mg).",
+   "p": "31 kg o más: 13 mg/kg (máximo 800 mg) al inicio y luego 6,5 mg/kg (máximo 400 mg) a las 6, 24 y 48 h (total 31 mg/kg, máximo 2.000 mg). Menos de 31 kg: no recomendado con tabletas de 200 mg.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de malaria en zonas sin resistencia a cloroquina",
+   "a": "400 mg VO una vez por semana, el mismo día. Iniciar 2 semanas antes de viajar, seguir durante la estancia y 4 semanas después de salir.",
+   "p": "31 kg o más: 6,5 mg/kg (máximo 400 mg) una vez por semana con el mismo esquema.",
+   "k": {
+    "lo": 6.5,
+    "hi": 6.5,
+    "int": "una vez por semana",
+    "maxd": "400 mg por dosis"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Reducir con depuración <30 mL/min.",
-  "h": "Cautela.",
-  "e": "Se usa en lupus durante el embarazo.",
-  "l": "Compatible.",
-  "g": "Sin ajuste fijo."
+  "r": "Puede requerir reducir la dosis; la falla renal aumenta el riesgo de retinopatía.",
+  "h": "Puede requerir reducir la dosis.",
+  "e": "Los datos publicados no muestran más malformaciones mayores ni aborto; atraviesa la placenta. Se mantiene en lupus durante el embarazo.",
+  "l": "Pasa a la leche en niveles bajos, sin efectos adversos reportados en lactantes.",
+  "g": "Iniciar con la dosis más baja recomendada."
  },
  "ci": [
-  "Hipersensibilidad a 4-aminoquinolinas",
-  "Maculopatía previa"
+  "Hipersensibilidad a 4-aminoquinolinas"
  ],
  "fr": [
   "Náuseas",
@@ -58,35 +79,85 @@
  ],
  "gr": [
   "Retinopatía (dosis acumulada y duración)",
-  "Prolongación del QT",
-  "Hipoglucemia",
+  "Miocardiopatía, arritmias y prolongación del QT",
+  "Hipoglucemia grave",
+  "Reacciones cutáneas graves (SJS, NET, DRESS, PEGA)",
+  "Mielosupresión",
+  "Hemólisis en déficit de G6PD",
   "Miopatía y neuropatía",
-  "Anemia hemolítica con déficit de G6PD"
+  "Reacciones neuropsiquiátricas e ideación suicida",
+  "Empeoramiento de psoriasis y porfiria"
  ],
  "it": [
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Evitar: arritmias"
   ],
   [
-   "Digoxina",
-   "sube los niveles"
+   "Insulina y antidiabéticos",
+   "Hipoglucemia: puede requerir bajar su dosis"
   ],
   [
-   "Antiácidos",
-   "separar 4 h"
+   "Cimetidina",
+   "Evitar: sube los niveles"
+  ],
+  [
+   "Rifampicina",
+   "Evitar: menos eficacia"
+  ],
+  [
+   "Antiácidos y caolín",
+   "Separar al menos 4 h"
+  ],
+  [
+   "Digoxina y ciclosporina",
+   "Suben sus niveles"
+  ],
+  [
+   "Mefloquina y antiepilépticos",
+   "Más riesgo de convulsiones"
+  ],
+  [
+   "Metotrexato",
+   "Interacción descrita en la etiqueta; vigilar"
   ]
  ],
  "pres": [
-  "Tabletas 200 mg"
+  "Tabletas 200 mg (equivalen a 155 mg de hidroxicloroquina base)",
+  "Tabletas 400 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de hidroxicloroquina sulfato tabletas 200 mg (DailyMed, Chartwell RX, dic 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e09aeca-0cec-4a88-9dde-a2098a08b877",
+   "b": "todas las indicaciones y dosis en adultos y niños de 31 kg o más, tope por peso, advertencias, contraindicaciones, farmacocinética, interacciones, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Biodisponibilidad oral cerca de 79 %",
+  "vm": "Terminal en sangre total 40 a 50 días (la efectiva es menor); estado estable en cerca de 6 semanas con 400 mg al día",
+  "met": "Hepático por CYP2C8, CYP3A4 y CYP2D6; unión a proteínas 50 %",
+  "el": "Renal 16 a 30 % sin cambios"
+ },
+ "pre": "Retinopatía irreversible ligada a dosis acumulada y duración: examen basal en el primer año (agudeza visual, campo visual y OCT) y luego anual en pacientes de alto riesgo o desde los 5 años de uso en los de bajo riesgo. Evitar con QT largo o factores de riesgo; corregir potasio y magnesio. Hipoglucemia grave posible.",
+ "mon": [
+  "Examen oftalmológico basal y anual según riesgo",
+  "EKG si hay factores de riesgo de QT",
+  "Hemograma en uso prolongado",
+  "Glucemia en diabéticos",
+  "Fuerza y reflejos en uso prolongado"
+ ],
+ "pe": [
+  "El tope de 5 mg/kg al día se calcula con el peso real, no el ideal.",
+  "En lupus no se suspende en el embarazo: baja el riesgo de brotes.",
+  "La vida media de semanas explica que el efecto y la toxicidad tarden en aparecer y en irse."
+ ],
  "co": {
   "q": [
    "P01BA02"

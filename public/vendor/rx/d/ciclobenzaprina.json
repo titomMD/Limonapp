@@ -29,21 +29,25 @@
  "mech": "Relajante muscular de estructura similar a los antidepresivos tricíclicos; actúa en el tronco encefálico y reduce el espasmo del músculo esquelético asociado a lesiones agudas. No sirve para la espasticidad de origen neurológico.",
  "ind": [
   {
-   "i": "Espasmo muscular agudo asociado a lesiones",
-   "a": "5 a 10 mg VO cada 8 h por 2 a 3 semanas como máximo."
+   "i": "Espasmo muscular de condiciones musculoesqueléticas agudas y dolorosas (complemento del reposo y la fisioterapia)",
+   "a": "5 mg VO cada 8 h; según respuesta subir a 10 mg cada 8 h. Máximo 10 mg cada 8 h (30 mg al día). Solo por 2 a 3 semanas. Ancianos y hepatopatía leve: iniciar 5 mg y subir despacio (en ancianos considerar dosis menos frecuentes).",
+   "p": "Seguridad y eficacia no establecidas en menores de 15 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, ciclobenzaprina)"
   }
  ],
  "aj": {
-  "h": "Evitar en hepatopatía moderada a grave.",
-  "e": "Si es necesario.",
-  "l": "Evitar.",
-  "g": "Evitar (criterios de Beers)."
+  "h": "Leve: precaución, iniciar 5 mg y subir despacio. Moderada a grave: no recomendada (sin datos).",
+  "e": "Sin estudios adecuados en humanos; usar solo si es claramente necesario.",
+  "l": "Se desconoce si pasa a la leche (los tricíclicos sí pasan): precaución.",
+  "g": "Iniciar 5 mg, subir despacio y espaciar las dosis; usar solo si es claramente necesaria (criterios de Beers la desaconsejan por efectos anticolinérgicos y sedación).",
+  "r": "La etiqueta no da ajuste renal."
  },
  "ci": [
-  "IMAO en 14 días",
-  "Infarto de miocardio reciente",
-  "Arritmias o bloqueo de conducción",
-  "Insuficiencia cardíaca",
+  "Hipersensibilidad",
+  "Uso de IMAO o en los 14 días siguientes a suspenderlos",
+  "Fase aguda de recuperación de un infarto",
+  "Arritmias, bloqueo cardíaco o trastornos de la conducción",
+  "Insuficiencia cardíaca congestiva",
   "Hipertiroidismo"
  ],
  "fr": [
@@ -53,30 +57,60 @@
   "Fatiga"
  ],
  "gr": [
-  "Síndrome serotoninérgico",
-  "Arritmias en sobredosis",
-  "Delirio en ancianos"
+  "Síndrome serotoninérgico con ISRS, IRSN, tricíclicos, tramadol, bupropión, meperidina, verapamilo o IMAO",
+  "Arritmias y efectos tipo tricíclico en sobredosis",
+  "Delirio y caídas en ancianos",
+  "Retención urinaria y crisis de glaucoma de ángulo cerrado"
  ],
  "it": [
   [
-   "IMAO, ISRS, tramadol",
-   "síndrome serotoninérgico"
+   "IMAO",
+   "Contraindicado (crisis hipertensiva, convulsiones, síndrome serotoninérgico)"
   ],
   [
-   "Depresores del SNC",
-   "sumación"
+   "ISRS, IRSN, tricíclicos, tramadol, bupropión, meperidina, verapamilo",
+   "Síndrome serotoninérgico; suspender si aparece"
+  ],
+  [
+   "Alcohol, barbitúricos y otros depresores",
+   "Suman sedación"
+  ],
+  [
+   "Anticolinérgicos",
+   "Suman efectos anticolinérgicos"
+  ],
+  [
+   "Guanetidina y similares",
+   "Puede bloquear su efecto antihipertensivo"
   ]
  ],
  "pres": [
   "Tabletas 5 y 10 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de ciclobenzaprina tabletas (DailyMed, A-S Medication Solutions, reempaque de Solco, revisión feb 2017)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f976e5f-b9c1-48e1-94f4-e85a8fd03fb9",
+   "b": "indicación, dosis, duración, ancianos, hepático, pediatría, contraindicaciones, advertencias, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral, biodisponibilidad 33 a 55 %",
+  "vm": "≈18 h (8 a 37 h)",
+  "met": "Hepático por CYP3A4 y CYP1A2 (y en menor grado CYP2D6); circulación enterohepática",
+  "el": "Renal, como glucurónidos"
+ },
+ "pe": [
+  "No sirve para la espasticidad de origen cerebral o medular (para eso baclofeno o tizanidina).",
+  "Su estructura es casi la de la amitriptilina: piensa en sus mismos efectos y contraindicaciones."
+ ],
+ "et": "Ciclobenzaprina: «ciclo-» y «benzo-» por sus anillos aromáticos, y «-aprina» por su parentesco con los tricíclicos dibenzocicloheptenos.",
  "co": {
   "q": [
    "M03BX08"

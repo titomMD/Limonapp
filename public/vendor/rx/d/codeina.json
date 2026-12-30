@@ -25,33 +25,41 @@
  ],
  "al": [
   "depresor_snc",
-  "cyp"
+  "cyp",
+  "emb_evitar"
  ],
- "mech": "Profármaco: el CYP2D6 convierte una pequeña parte en morfina, que produce la analgesia y la supresión de la tos. La respuesta varía mucho según el polimorfismo: en metabolizadores ultrarrápidos hay riesgo de toxicidad por morfina.",
+ "mech": "Opioide débil y profármaco. Por sí misma tiene poca afinidad por el receptor mu; su analgesia depende de que el CYP2D6 convierta 5 a 10 % de la dosis en morfina. El resto se conjuga (70 a 80 % a codeína-6-glucurónido) o pasa a norcodeína por CYP3A4. Por eso su efecto varía con la genética: los metabolizadores lentos casi no se alivian y los ultrarrápidos forman mucha morfina y pueden morir por depresión respiratoria, sobre todo niños. Suprime la tos al actuar en el centro bulbar de la tos.",
  "ind": [
   {
-   "i": "Dolor leve a moderado",
-   "a": "15 a 60 mg VO cada 4 a 6 h; máximo 360 mg al día (a menudo combinada con acetaminofén).",
-   "p": "No usar en menores de 12 años; en adolescentes de 12 a 18 años evitar tras amigdalectomía o adenoidectomía y con apnea del sueño."
+   "i": "Dolor leve a moderado en el que se justifica un opioide y las alternativas no opioides no bastan o no se toleran",
+   "a": "15 a 60 mg VO cada 4 h según necesidad. Dosis únicas mayores de 60 mg no dan más analgesia y sí más efectos adversos. Máximo 360 mg en 24 h. Titula a la menor dosis eficaz. Para suspender tras uso prolongado, baja 25 a 50 % cada 2 a 4 días. En falla renal o hepática empieza con dosis menores o intervalos más largos.",
+   "p": "Contraindicada en menores de 12 años y en menores de 18 años tras amigdalectomía o adenoidectomía (etiqueta). En 12 a 18 años, evítala con obesidad, apnea del sueño o enfermedad pulmonar grave.",
+   "f": "Etiqueta FDA"
   },
   {
-   "i": "Tos seca intensa",
-   "a": "10 a 20 mg VO cada 4 a 6 h; máximo 120 mg al día."
+   "i": "Tos improductiva (tratamiento sintomático), en 12 años o más",
+   "a": "Jarabe de 1,26 mg/mL de codeína fosfato: 15 mL (≈19 mg de codeína fosfato, 14 mg de codeína base) cada 6 h, máximo 4 dosis al día, por no más de 3 días. Usa la menor dosis eficaz y bájala al mejorar. En ancianos, menor dosis máxima e intervalo más largo.",
+   "p": "12 a 18 años: igual que el adulto, pero no se recomienda si la función respiratoria está comprometida. Contraindicada en menores de 12 años.",
+   "f": "Ficha técnica AEMPS (CIMA)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis con depuración <30 mL/min.",
-  "h": "Reducir la dosis.",
-  "e": "Evitar cerca del parto (depresión neonatal).",
-  "l": "Evitar: riesgo de toxicidad opioide en el lactante (especialmente metabolizadores ultrarrápidos).",
-  "g": "Iniciar con dosis bajas."
+  "r": "La depuración baja y los metabolitos se acumulan: inicia con dosis menores o intervalos más largos y titula despacio (etiqueta).",
+  "h": "Sin estudios formales: inicia con dosis menores o intervalos más largos y titula despacio (etiqueta).",
+  "e": "El uso prolongado causa síndrome de abstinencia neonatal, potencialmente mortal; ten naloxona disponible para el recién nacido. No se recomienda en el trabajo de parto si hay otras opciones (etiqueta). La ficha española no la recomienda en el primer trimestre.",
+  "l": "No se recomienda la lactancia (FDA) y está contraindicada (ficha española): la codeína y la morfina pasan a la leche y hubo al menos una muerte de un lactante cuya madre era metabolizadora ultrarrápida.",
+  "g": "65 años o más: más sensibles; empieza en el extremo bajo, titula despacio y vigila depresión respiratoria y del SNC (etiqueta)."
  },
  "ci": [
   "Menores de 12 años",
-  "Postoperatorio de amigdalectomía o adenoidectomía en <18 años",
-  "Metabolizador ultrarrápido de CYP2D6 conocido",
-  "Lactancia",
-  "Depresión respiratoria"
+  "Menores de 18 años tras amigdalectomía o adenoidectomía",
+  "Metabolizador ultrarrápido de CYP2D6 conocido (ficha española)",
+  "Depresión respiratoria significativa",
+  "Asma aguda o grave sin monitoreo ni equipo de reanimación; EPOC (ficha española, en tos)",
+  "Obstrucción gastrointestinal conocida o sospechada, incluido íleo paralítico",
+  "Uso de IMAO o en los 14 días previos",
+  "Lactancia (ficha española)",
+  "Hipersensibilidad a la codeína"
  ],
  "fr": [
   "Estreñimiento",
@@ -60,29 +68,87 @@
   "Mareo"
  ],
  "gr": [
-  "Depresión respiratoria (especialmente en niños y metabolizadores ultrarrápidos)",
-  "Dependencia"
+  "Depresión respiratoria potencialmente mortal (más en niños y metabolizadores ultrarrápidos)",
+  "Adicción, abuso y mal uso",
+  "Ingesta accidental mortal en niños",
+  "Síndrome de abstinencia neonatal",
+  "Sedación profunda, coma y muerte con benzodiacepinas, alcohol u otros depresores",
+  "Insuficiencia suprarrenal e hipotensión grave",
+  "Íleo y estreñimiento grave"
  ],
  "it": [
   [
-   "Inhibidores de CYP2D6 (fluoxetina, paroxetina, bupropión)",
-   "disminuyen el efecto analgésico"
+   "Inhibidores de CYP3A4 (eritromicina, claritromicina, ketoconazol, ritonavir)",
+   "Suben la codeína y la morfina formada: riesgo de depresión respiratoria; al suspender un inductor pasa lo mismo"
   ],
   [
-   "Depresores del SNC",
-   "sumación"
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Bajan la eficacia o precipitan abstinencia"
+  ],
+  [
+   "Inhibidores de CYP2D6 (paroxetina, fluoxetina, bupropión, quinidina)",
+   "Menos morfina y menos analgesia; al suspenderlos sube la toxicidad"
+  ],
+  [
+   "Benzodiacepinas, alcohol y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria, coma y muerte: evita la combinación"
+  ],
+  [
+   "IMAO",
+   "Contraindicado (también 14 días después)"
+  ],
+  [
+   "Serotoninérgicos",
+   "Riesgo de síndrome serotoninérgico (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 30 mg (a menudo asociada a acetaminofén 500 mg)"
+  "Tabletas 15, 30 y 60 mg de codeína sulfato (etiqueta FDA)",
+  "Tabletas combinadas con acetaminofén (p. ej. 500 mg con 30 mg de codeína)",
+  "Jarabe de codeína fosfato"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de codeína sulfato tabletas (FDA accessdata, NDA 022402, revisada 9/2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/022402s010s011lbl.pdf",
+   "b": "indicación en dolor, dosis inicial y máxima, titulación, retiro, contraindicaciones, advertencia en recuadro, falla renal y hepática, ancianos, embarazo, lactancia, interacciones CYP, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Ficha técnica de Codeisan 1,26 mg/mL jarabe (codeína fosfato) (CIMA AEMPS, revisada 1/2026)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/5255/FichaTecnica_5255.html",
+   "b": "indicación en tos improductiva, dosis, intervalo, duración máxima, contraindicaciones (menores de 12 años, metabolizadores ultrarrápidos, lactancia, EPOC y asma aguda), advertencias"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Codeína: del griego «kṓdeia», la cabeza o cápsula de la amapola de donde se obtiene el opio.",
+ "pk": {
+  "abs": "Oral buena",
+  "vm": "≈3 h (codeína y metabolitos) (etiqueta)",
+  "met": "Hepático: 70 a 80 % a codeína-6-glucurónido; 5 a 10 % a morfina por CYP2D6; ≈10 % a norcodeína por CYP3A4 (etiqueta)",
+  "el": "Renal"
+ },
+ "mon": [
+  "Frecuencia respiratoria y sedación, sobre todo al inicio y al subir la dosis",
+  "Estreñimiento",
+  "Signos de mal uso",
+  "Naloxona disponible"
+ ],
+ "ant": "Naloxona.",
+ "pre": "Advertencia en recuadro: adicción y mal uso, depresión respiratoria mortal, ingesta accidental, muertes en niños metabolizadores ultrarrápidos, abstinencia neonatal, interacciones con CYP3A4 y combinación con benzodiacepinas. No la uses en niños ni en lactancia. La codeína puede dar positivo para opiáceos en pruebas de orina.",
+ "com": [
+  "Tylenol con codeína",
+  "Winadeine"
+ ],
+ "pe": [
+  "Su eficacia depende del CYP2D6: hay personas en quienes no sirve y otras en quienes es peligrosa.",
+  "En niños menores de 12 años nunca, ni para dolor ni para tos.",
+  "Con acetaminofén combinado, vigila no pasar de la dosis máxima de acetaminofén."
+ ],
  "co": {
   "q": [
    "R05DA04"

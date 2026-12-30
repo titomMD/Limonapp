@@ -203,7 +203,19 @@
   "D10": "Antiacneicos",
   "S": "Órganos de los sentidos",
   "P03": "Ectoparasiticidas",
-  "D08": "Antisépticos y desinfectantes"
+  "D08": "Antisépticos y desinfectantes",
+  "N04A": "Anticolinérgicos (antiparkinsonianos)",
+  "N04B": "Dopaminérgicos",
+  "N06A": "Antidepresivos",
+  "N06B": "Psicoestimulantes y fármacos para el TDAH",
+  "N07A": "Parasimpaticomiméticos",
+  "N07C": "Preparados contra el vértigo",
+  "G02C": "Otros ginecológicos (incluye inhibidores de la prolactina)",
+  "N05AH": "Diazepinas, oxazepinas, tiazepinas y oxepinas",
+  "A01": "Preparados estomatológicos",
+  "J06": "Sueros inmunes e inmunoglobulinas",
+  "J07": "Vacunas",
+  "R07": "Otros productos para el sistema respiratorio (surfactantes)"
  },
  "MC": {
   "cox": "Inhibición de la ciclooxigenasa (AINE)",
@@ -405,7 +417,41 @@
   "antiemetico_5ht3": "Antagonista del receptor 5-HT3",
   "antiemetico_nk1": "Antagonista del receptor NK1",
   "sulfato_mg": "Magnesio (sal de magnesio)",
-  "potasio_rep": "Reposición de potasio"
+  "potasio_rep": "Reposición de potasio",
+  "ryr": "Antagonista del receptor de rianodina (RyR1) del músculo esquelético",
+  "anest_inhal": "Anestésico general inhalado (halogenado)",
+  "sensib_ca": "Sensibilizador al calcio (inodilatador)",
+  "antiarr_ia": "Antiarrítmico clase IA (bloqueo de canales de sodio y potasio)",
+  "antiarr_ic": "Antiarrítmico clase IC (bloqueo potente de canales de sodio)",
+  "gp2b3a": "Inhibidor de la glucoproteína IIb/IIIa plaquetaria",
+  "beta_agon": "Agonista β1 y β2 no selectivo",
+  "alfa1_vasc": "Bloqueo α1-adrenérgico vascular y prostático (quinazolinas: prazosina, doxazosina)",
+  "inh_ac": "Inhibidor de la anhidrasa carbónica",
+  "equinocandina": "Equinocandina: inhibe la síntesis de β-1,3-D-glucano de la pared fúngica",
+  "agon_nic_helminto": "Agonista nicotínico del helminto: parálisis espástica del gusano",
+  "ca_flunarizina": "Bloqueador de la entrada de calcio no selectivo (antivertiginoso, flunarizina)",
+  "histaminergico": "Análogo de histamina (agonista H1 débil y antagonista H3)",
+  "agon_d2d3": "Agonista dopaminérgico no ergótico (D2/D3)",
+  "psicoestimulante": "Psicoestimulante (bloquea la recaptación de dopamina y noradrenalina)",
+  "tzd": "Agonista PPAR-gamma (tiazolidinediona, sensibilizador de insulina)",
+  "modulador_motilidad": "Modulador de la motilidad intestinal (agonista opioide periférico mu, kappa y delta)",
+  "acido_biliar": "Ácido biliar hidrofílico (litolítico y colerético)",
+  "antiespumante": "Antiespumante (baja la tensión superficial de las burbujas de gas)",
+  "antiacido": "Antiácido (neutraliza el ácido gástrico)",
+  "secretolitico": "Secretolítico y mucocinético (más surfactante y depuración ciliar)",
+  "anticuerpo_reversor": "Fragmento de anticuerpo que neutraliza un anticoagulante (reversor específico)",
+  "factores_coag": "Reposición de factores de coagulación (hemoderivado)",
+  "reactivador_ache": "Reactivador de la acetilcolinesterasa (oxima)",
+  "quelante_hierro": "Quelante de hierro",
+  "reductor_methb": "Reductor de la metahemoglobina (colorante tiazínico)",
+  "quelante_cianuro": "Fijador de cianuro (forma cianocobalamina)",
+  "rescate_lipidico": "Emulsión lipídica IV (sumidero lipídico y aporte energético)",
+  "antiveneno": "Inmunoglobulinas equinas que neutralizan el veneno (antiveneno)",
+  "antag_oxitocina": "Antagonista del receptor de oxitocina (tocolítico)",
+  "prostaglandina_e2": "Prostaglandina E2 (maduración cervical)",
+  "inmunizacion_pasiva": "Inmunoglobulina específica (inmunización pasiva)",
+  "surfactante": "Surfactante pulmonar exógeno (baja la tensión superficial alveolar)",
+  "vacuna": "Vacuna (inmunización activa)"
  },
  "US": {
   "dolor": "Dolor",
@@ -490,7 +536,20 @@
   "hemorragia_obst": "Hemorragia posparto y uterotónicos",
   "hepato": "Hepatopatía y cirrosis",
   "oftalmologia_uso": "Oftalmología (glaucoma e infecciones oculares)",
-  "emesis": "Náuseas y vómito"
+  "emesis": "Náuseas y vómito",
+  "htp": "Hipertensión pulmonar",
+  "hipertermia_maligna": "Hipertermia maligna",
+  "hic": "Hipertensión intracraneal / edema cerebral",
+  "altitud": "Mal agudo de montaña",
+  "vertigo": "Vértigo y cinetosis (mareo por movimiento)",
+  "miastenia": "Miastenia gravis",
+  "hsa": "Hemorragia subaracnoidea (vasoespasmo)",
+  "tdah": "TDAH y narcolepsia",
+  "prolactina": "Hiperprolactinemia e inhibición de la lactancia",
+  "piernas_inquietas": "Síndrome de piernas inquietas",
+  "acromegalia": "Acromegalia",
+  "inmunizacion": "Vacunación y profilaxis posexposición",
+  "neonatal": "Neonatología (apnea, ductus, dificultad respiratoria)"
  },
  "VIA": {
   "vo": "Oral",
@@ -505,7 +564,10 @@
   "vaginal": "Vaginal",
   "nasal": "Nasal",
   "oftalmica": "Oftálmica",
-  "dispositivo": "Dispositivo intrauterino"
+  "dispositivo": "Dispositivo intrauterino",
+  "intracavernosa": "Intracavernosa",
+  "intratraqueal": "Intratraqueal",
+  "regional": "Regional (infiltración, bloqueo de nervio, epidural o raquídea)"
  },
  "AL": {
   "nefrotox": [
@@ -623,6 +685,50 @@
   "bradicardia": [
    "Riesgo de bradicardia",
    "Puede causar bradicardia o bloqueo; revisa frecuencia cardíaca y ECG."
+  ],
+  "hipertermia_maligna": [
+   "Desencadena hipertermia maligna",
+   "En personas con susceptibilidad genética (mutación de RyR1) puede causar rigidez, hipercapnia, acidosis, hiperpotasemia e hipertermia. Pregunta antecedentes familiares y ten dantroleno disponible."
+  ],
+  "hipotension": [
+   "Hipotensión",
+   "Puede bajar la presión arterial (ortostática o por infusión rápida); vigila la presión y levanta al paciente despacio."
+  ],
+  "neutropenia": [
+   "Neutropenia / agranulocitosis",
+   "Puede bajar los neutrófilos y causar infecciones graves; pide hemograma ante fiebre o dolor de garganta y sigue el esquema de control."
+  ],
+  "suicidio": [
+   "Ideación suicida (recuadro)",
+   "Los antidepresivos aumentan pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes; vigila de cerca al inicio y en cada cambio de dosis."
+  ],
+  "abuso": [
+   "Abuso y dependencia",
+   "Sustancia controlada con potencial de abuso, mal uso y adicción; evalúa el riesgo antes de recetar y durante el tratamiento."
+  ],
+  "extrapiramidal": [
+   "Efectos extrapiramidales",
+   "Puede causar parkinsonismo, distonía, acatisia o discinesia tardía; vigila los movimientos anormales, sobre todo en ancianos."
+  ],
+  "fibrosis": [
+   "Fibrosis y valvulopatía (ergóticos)",
+   "Los derivados ergóticos pueden causar valvulopatía cardíaca y fibrosis pleural, pericárdica o retroperitoneal; ecocardiograma antes y durante el tratamiento."
+  ],
+  "anafilaxia": [
+   "Riesgo de anafilaxia",
+   "Puede causar anafilaxia o reacciones de hipersensibilidad graves; ten adrenalina y soporte a mano y vigila durante y después de la administración."
+  ],
+  "hemolisis": [
+   "Riesgo de hemólisis",
+   "Puede causar hemólisis (por ejemplo con déficit de G6PD o tras exposición a sangre Rh incompatible); vigila hemoglobina, bilirrubina y color de la orina."
+  ],
+  "hemoderivado": [
+   "Derivado de plasma humano",
+   "Se fabrica con plasma humano: riesgo teórico de transmitir agentes infecciosos. Registra nombre del producto y lote."
+  ],
+  "hipofosfatemia": [
+   "Causa hipofosfatemia",
+   "Puede bajar el fósforo de forma sintomática y prolongada (debilidad, osteomalacia, fracturas); mide el fósforo antes de repetir y si hay síntomas."
   ]
  },
  "VERL": {

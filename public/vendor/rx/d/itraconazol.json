@@ -1,0 +1,185 @@
+{
+ "id": "itraconazol",
+ "n": "Itraconazol",
+ "g": [
+  "Itraconazol",
+  "Itraconazole",
+  "Sporanox",
+  "Itranax"
+ ],
+ "atc": [
+  "J02AC02"
+ ],
+ "cl": "Antifúngico triazólico oral de amplio espectro",
+ "mc": "azol",
+ "us": [
+  "hongos"
+ ],
+ "es": [
+  "infecto",
+  "derma",
+  "medint",
+  "neumo",
+  "famil"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "cyp",
+  "hepatotox",
+  "qt",
+  "emb_evitar",
+  "cardiotox"
+ ],
+ "et": "La terminación «-conazol» es la raíz de los antifúngicos azólicos sistémicos; «itra-» es de fantasía.",
+ "mech": "Inhibe la 14-α-desmetilasa (CYP51) del hongo y bloquea la síntesis de ergosterol de la membrana. Cubre Histoplasma, Blastomyces, Paracoccidioides, Sporothrix, Aspergillus, dermatofitos y Candida. Es también un inhibidor potente del CYP3A4 humano y de la glicoproteína P, de ahí sus muchas interacciones. Tiene efecto inotrópico negativo.",
+ "pk": {
+  "abs": "Cápsulas ≈55 %, máxima con comida completa y pH ácido; la solución oral se absorbe más y en ayunas (no son intercambiables)",
+  "vm": "16 a 28 h dosis única; 34 a 42 h en dosis repetidas; estado estable ≈15 días",
+  "met": "Hepático por CYP3A4 a hidroxi-itraconazol (activo)",
+  "el": "Metabolitos: orina ≈35 % y heces ≈54 %; no dializable; persiste en uñas ≥6 meses"
+ },
+ "ind": [
+  {
+   "i": "Blastomicosis e histoplasmosis (pulmonar crónica cavitaria y diseminada no meníngea)",
+   "a": "200 mg VO una vez al día; si no mejora, subir de 100 en 100 mg hasta máximo 400 mg/día (dosis >200 mg/día en dos tomas). Infección que amenaza la vida: carga de 200 mg cada 8 h los primeros 3 días. Duración mínima 3 meses y hasta que resuelva la infección.",
+   "p": "No establecido en niños (etiqueta). Histoplasmosis en niños (guía de infecciones oportunistas pediátricas, VIH): carga de 2 a 5 mg/kg por dosis (máximo 200 mg) cada 8 h por 3 días y luego 2 a 5 mg/kg por dosis (máximo 200 mg) cada 12 h; 12 meses en histoplasmosis diseminada leve a moderada y al menos 12 semanas en la pulmonar primaria. Profilaxis secundaria: solución oral 5 a 10 mg/kg una vez al día (máximo 200 mg).",
+   "k": {
+    "lo": 2,
+    "hi": 5,
+    "int": "cada 12 h (cada 8 h los 3 primeros días)",
+    "maxd": "200 mg por dosis"
+   },
+   "f": "Etiqueta FDA; guía de infecciones oportunistas pediátricas (clinicalinfo.hiv.gov)"
+  },
+  {
+   "i": "Aspergilosis pulmonar y extrapulmonar en intolerancia o refractariedad a anfotericina B",
+   "a": "200 a 400 mg VO al día; en infección grave carga de 200 mg cada 8 h por 3 días.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Onicomicosis por dermatofitos (paciente no inmunocomprometido)",
+   "a": "Uñas de los pies (con o sin manos): 200 mg una vez al día por 12 semanas seguidas.\nSolo uñas de las manos: 2 pulsos de 200 mg cada 12 h por 1 semana, separados por 3 semanas sin fármaco.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Paracoccidioidomicosis (leve a moderada)",
+   "a": "200 mg VO una vez al día, tras almuerzo o cena, por 9 a 18 meses (promedio 12). En sida se usan dosis altas de 600 mg/día cuidando interacciones con antirretrovirales. Formas graves: anfotericina B primero (uso fuera de etiqueta, según guía brasileña 2017).",
+   "p": "5 a 10 mg/kg/día en una toma (segunda línea; el trimetoprim sulfametoxazol es la primera en niños, según guía brasileña 2017).",
+   "f": "Guía brasileña de paracoccidioidomicosis 2017"
+  },
+  {
+   "i": "Cromoblastomicosis, esporotricosis, talaromicosis y aspergilosis pulmonar crónica (indicaciones de la Lista de Medicamentos Esenciales de la OMS)",
+   "a": "Cromoblastomicosis: 200 a 400 mg/día en un estudio y 100 a 200 mg/día en otro más pequeño (OMS). Esporotricosis linfocutánea: 200 mg al día por 3 a 6 meses (sin verificar). Talaromicosis: anfotericina 2 semanas y luego itraconazol oral 10 semanas (dosis de itraconazol sin verificar).",
+   "f": "OMS, Lista de Medicamentos Esenciales (uso fuera de etiqueta)"
+  },
+  {
+   "i": "Candidiasis orofaríngea y esofágica (solo la solución oral)",
+   "a": "Solución oral 200 mg al día (orofaríngea 1 a 2 semanas; esofágica 3 semanas) (sin verificar). Las cápsulas no están aprobadas para esta indicación.",
+   "f": "Etiqueta FDA de la solución oral (dosis sin verificar)"
+  }
+ ],
+ "aj": {
+  "r": "Exposición más baja en falla renal moderada (AUC −30 %) y grave (−40 %); la diálisis no la cambia. Usar con precaución y valorar la respuesta.",
+  "h": "En cirrosis la vida media casi se duplica. Evitar con transaminasas elevadas salvo infección grave; vigilar de cerca.",
+  "e": "Teratogénico en animales. Contraindicado para onicomicosis en embarazo o si planea embarazo; en infecciones sistémicas solo si el beneficio supera el riesgo. Iniciar el día 2 o 3 de la menstruación y anticoncepción eficaz hasta 2 meses después.",
+  "l": "Pasa a la leche; valorar riesgo y beneficio.",
+  "g": "Datos limitados; revisar función de órganos e interacciones."
+ },
+ "ci": [
+  "Falla cardíaca o disfunción ventricular (para tratar onicomicosis)",
+  "Embarazo o deseo de embarazo (para tratar onicomicosis)",
+  "Hipersensibilidad al itraconazol",
+  "Uso con metadona, disopiramida, dofetilida, dronedarona, quinidina, isavuconazol, ergotamínicos, irinotecán, lurasidona, midazolam oral, pimozida, triazolam, felodipino, nisoldipino, ivabradina, ranolazina, eplerenona, cisaprida, naloxegol, lomitapida, lovastatina, simvastatina, avanafil, ticagrelor, finerenona y voclosporina",
+  "Colchicina, fesoterodina o solifenacina en pacientes con falla renal o hepática",
+  "Venetoclax durante el inicio y la titulación en leucemia linfocítica crónica"
+ ],
+ "fr": [
+  "Náuseas, dolor abdominal, diarrea",
+  "Cefalea",
+  "Exantema",
+  "Elevación de transaminasas",
+  "Hipopotasemia",
+  "Edema"
+ ],
+ "gr": [
+  "Falla cardíaca congestiva (advertencia en recuadro)",
+  "Hepatotoxicidad grave y falla hepática",
+  "Arritmias y torsades con fármacos que interaccionan",
+  "Seudohiperaldosteronismo (hipertensión e hipopotasemia)",
+  "Neuropatía periférica",
+  "Pérdida auditiva"
+ ],
+ "it": [
+  [
+   "Sustratos de CYP3A4 de margen estrecho (ver contraindicaciones)",
+   "Suben mucho sus niveles; muchos están contraindicados"
+  ],
+  [
+   "Rifampicina, rifabutina, carbamazepina, fenitoína, fenobarbital, isoniazida, efavirenz, nevirapina",
+   "Bajan el itraconazol hasta niveles ineficaces; no se recomiendan"
+  ],
+  [
+   "Inhibidores de bomba, antagonistas H2 y antiácidos",
+   "Bajan la absorción de las cápsulas; separar los antiácidos 2 h"
+  ],
+  [
+   "Calcioantagonistas",
+   "Suman efecto inotrópico negativo y suben sus niveles"
+  ],
+  [
+   "Fentanilo, alfentanilo, estatinas, antipsicóticos",
+   "Suben sus niveles; ajustar o evitar"
+  ]
+ ],
+ "mon": [
+  "Pruebas hepáticas (al menos en tratamientos largos)",
+  "Signos de falla cardíaca",
+  "Potasio y presión arterial",
+  "Nivel sérico en infecciones graves: >1 mcg/mL en estado estable; bajar si >3 a 4 mcg/mL por cromatografía (guía pediátrica de VIH)",
+  "Revisión de interacciones antes de iniciar"
+ ],
+ "pre": "Advertencia en recuadro: no usar cápsulas para onicomicosis si hay falla cardíaca o disfunción ventricular; suspender si aparecen signos de falla cardíaca. Muchas interacciones por CYP3A4 pueden alargar el QT y causar torsades. Tomar las cápsulas con una comida completa.",
+ "pres": [
+  "Cápsulas 100 mg",
+  "Solución oral 10 mg/mL (no intercambiable con las cápsulas)"
+ ],
+ "com": [
+  "Sporanox"
+ ],
+ "pe": [
+  "Cápsulas con comida y bebida ácida; la solución oral en ayunas. Cambiar de una a otra no es mg por mg.",
+  "En Colombia es el pilar de la paracoccidioidomicosis, la histoplasmosis no grave y la esporotricosis.",
+  "Antes de recetarlo, revisa todas las medicinas del paciente: es uno de los inhibidores de CYP3A4 más potentes.",
+  "Usos en dermatología (pitiriasis versicolor, tiñas, candidiasis vulvovaginal) existen con esquemas cortos; esas dosis no se contrastaron aquí."
+ ],
+ "v": {
+  "d": 0,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Sporanox (itraconazol) cápsulas, información de prescripción (FDA, Janssen, 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/020083s072lbl.pdf",
+   "b": "advertencia en recuadro, indicaciones, dosis por indicación, carga en infecciones graves, contraindicaciones, interacciones, embarazo, falla renal y hepática, farmacocinética, diferencia con la solución oral"
+  },
+  {
+   "t": "Brazilian guidelines for the clinical management of paracoccidioidomycosis (Shikanai-Yasuda y cols., Rev Soc Bras Med Trop, 2017)",
+   "u": "https://www.scielo.br/j/rsbmt/a/Ynd6SxcPqLjtqkFyVp678zj/?lang=en",
+   "b": "itraconazol 200 mg/día en adultos, 5 a 10 mg/kg/día en niños, 9 a 18 meses, toma tras comida, embarazo"
+  },
+  {
+   "t": "Guidelines for the prevention and treatment of opportunistic infections in children with HIV: histoplasmosis (clinicalinfo.hiv.gov)",
+   "u": "https://clinicalinfo.hiv.gov/en/node/9336",
+   "b": "dosis pediátrica de itraconazol en histoplasmosis (carga y mantenimiento), profilaxis secundaria, niveles séricos"
+  },
+  {
+   "t": "WHO Model List of Essential Medicines: itraconazol (eEML, recomendación 497)",
+   "u": "https://list.essentialmeds.org/recommendations/497",
+   "b": "indicaciones aceptadas por la OMS (histoplasmosis, esporotricosis, paracoccidioidomicosis, talaromicosis, cromoblastomicosis, aspergilosis pulmonar crónica) y dosis de cromoblastomicosis"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -24,53 +24,106 @@
  "al": [
   "hepatotox"
  ],
- "mech": "Se une a la proteína NPC1L1 del borde en cepillo del intestino delgado y reduce la absorción del colesterol de la dieta y de la bilis. Baja el LDL unos 15 a 20 %; se suma a una estatina.",
+ "et": "Nombre de origen químico; no pertenece a ninguna familia con sufijo común (es el primer inhibidor de la absorción intestinal de colesterol).",
+ "mech": "Se une a la proteína NPC1L1 del borde en cepillo del intestino delgado y bloquea la absorción del colesterol de la dieta y de la bilis. Llega menos colesterol al hígado, que responde aumentando los receptores de LDL. Baja el LDL de forma moderada y se suma a la estatina, que actúa sobre la síntesis. Su forma glucuronidada es activa y recircula por la vía enterohepática, lo que alarga su efecto.",
+ "pk": {
+  "abs": "Se glucuroniza rápido en intestino e hígado; el glucurónido (activo) es 80 a 90 % del fármaco en plasma; recirculación enterohepática",
+  "vm": "≈22 h (ezetimiba y su glucurónido)",
+  "met": "Conjugación con ácido glucurónico (fase II); oxidación mínima",
+  "el": "≈78 % por heces (sobre todo sin cambios) y ≈11 % por orina (como glucurónido)"
+ },
  "ind": [
   {
-   "i": "Hipercolesterolemia (sola o con estatina)",
-   "a": "10 mg VO una vez al día."
+   "i": "Hiperlipidemia primaria en adultos (incluida la hipercolesterolemia familiar heterocigota), con estatina o sola si no se puede bajar más el LDL de otra forma; dislipidemia mixta en adultos con fenofibrato",
+   "a": "10 mg VO una vez al día, con o sin comida. Mide el LDL desde las 4 semanas. Si se olvida una dosis, tómala apenas se recuerde sin duplicar la siguiente.",
+   "pr": "Con resinas (colestiramina) dala al menos 2 h antes o 4 h después de la resina.",
+   "f": "Etiqueta FDA (DailyMed, Sandoz 2024)"
+  },
+  {
+   "i": "Hipercolesterolemia familiar heterocigota (niños desde 10 años, con estatina) y homocigota (adultos y niños desde 10 años, con estatina y otros tratamientos)",
+   "a": "10 mg VO una vez al día.",
+   "p": "Desde 10 años: 10 mg VO una vez al día.",
+   "f": "Etiqueta FDA (DailyMed, Sandoz 2024)"
+  },
+  {
+   "i": "Sitosterolemia familiar homocigota (adultos y niños desde 9 años)",
+   "a": "10 mg VO una vez al día.",
+   "p": "Desde 9 años: 10 mg VO una vez al día.",
+   "f": "Etiqueta FDA (DailyMed, Sandoz 2024)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "No se recomienda en hepatopatía moderada a grave.",
-  "e": "Evitar.",
-  "l": "Evitar.",
+  "r": "Sin ajuste de dosis. En insuficiencia renal grave (≤30 mL/min/1,73 m²) la exposición sube ≈1,5 veces.",
+  "h": "No se recomienda en insuficiencia hepática moderada o grave (Child-Pugh B o C): la exposición sube 3 a 4 veces. Leve: sin ajuste.",
+  "e": "Datos humanos insuficientes; úsala solo si el beneficio justifica el riesgo fetal. Si se combina con estatina, sigue las indicaciones de la estatina (suspender al reconocer el embarazo).",
+  "l": "No se sabe si pasa a la leche humana (sí en ratas). Úsala solo si el beneficio justifica el riesgo para el lactante.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Hepatopatía activa (cuando se da con estatina)"
+  "Hipersensibilidad a la ezetimiba (anafilaxia, angioedema, rash, urticaria)",
+  "Combinación con estatina, fenofibrato u otro hipolipemiante cuando ese fármaco esté contraindicado en el paciente"
  ],
  "fr": [
+  "Infección respiratoria alta",
   "Diarrea",
-  "Dolor abdominal",
-  "Fatiga"
+  "Artralgias",
+  "Sinusitis",
+  "Dolor en extremidades"
  ],
  "gr": [
-  "Hepatotoxicidad con estatina",
-  "Miopatía (rara)"
+  "Elevación de transaminasas (más con estatina)",
+  "Miopatía y rabdomiólisis (raras; casi siempre con estatina)",
+  "Colelitiasis con fibratos",
+  "Anafilaxia y angioedema"
  ],
  "it": [
   [
    "Ciclosporina",
-   "sube los niveles de ambos"
+   "Suben los niveles de ezetimiba y de ciclosporina: mide la ciclosporina"
+  ],
+  [
+   "Fibratos distintos del fenofibrato (gemfibrozilo)",
+   "No se recomienda: colelitiasis"
   ],
   [
    "Colestiramina",
-   "separar 2 h antes o 4 h después"
+   "Baja la exposición ≈55 %: separa las tomas (2 h antes o 4 h después)"
+  ],
+  [
+   "Warfarina",
+   "Efecto mínimo; vigila el INR al iniciar (etiqueta)"
   ]
  ],
+ "mon": [
+  "LDL desde las 4 semanas",
+  "Transaminasas si se combina con estatina y según la estatina"
+ ],
+ "ant": "No hay.",
+ "pre": "Cuando se combina con estatina aplican todas las precauciones y contraindicaciones de la estatina.",
  "pres": [
   "Tabletas 10 mg"
  ],
+ "com": [
+  "Zetia",
+  "Ezetrol"
+ ],
+ "pe": [
+  "Es el segundo escalón habitual cuando la estatina a dosis máxima tolerada no alcanza la meta de LDL.",
+  "No hay que ajustarla por función renal."
+ ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de ezetimiba tabletas 10 mg (DailyMed, Bryant Ranch Prepack, fabricado para Sandoz, abr 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03609879-bad2-4e75-83fe-1e1a2fd300c3",
+   "b": "indicaciones con edades, dosis, ajuste hepático y renal, contraindicaciones, embarazo, lactancia, interacciones, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C10AX09"

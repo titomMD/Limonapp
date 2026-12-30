@@ -1,0 +1,154 @@
+{
+ "id": "procainamida",
+ "n": "Procainamida",
+ "g": [
+  "Procainamida",
+  "procainamide",
+  "Pronestyl",
+  "Procan"
+ ],
+ "atc": [
+  "C01BA02"
+ ],
+ "cl": "Antiarrítmico clase IA (bloqueador de canales de sodio con efecto sobre potasio)",
+ "mc": "antiarr_ia",
+ "us": [
+  "arritmia"
+ ],
+ "es": [
+  "cardio",
+  "uci",
+  "medint",
+  "pediatria"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "qt",
+  "alto_riesgo",
+  "ajuste_renal",
+  "cardiotox"
+ ],
+ "et": "«Procainamida» es la amida de la procaína: se obtuvo cambiando el enlace éster del anestésico local procaína por una amida, lo que la hizo resistente a las esterasas y útil por boca y en infusión como antiarrítmico (1951).",
+ "mech": "Bloquea los canales de sodio rápidos en estado abierto: baja la velocidad de la fase 0, enlentece la conducción y ensancha el QRS. Bloquea además canales de potasio (sobre todo su metabolito NAPA, que es clase III) y prolonga la repolarización y el QT. Así alarga el periodo refractario de aurículas, ventrículos y vías accesorias, lo que explica que sea útil en la taquicardia ventricular monomorfa estable y en la fibrilación auricular preexcitada (Wolff-Parkinson-White), donde bloquear el nodo AV sería peligroso.",
+ "pk": {
+  "abs": "IV inmediata; también IM",
+  "vm": "Procainamida ≈3 a 4 h con función renal normal; NAPA más larga, ambas se alargan en falla renal",
+  "met": "Acetilación hepática a N-acetilprocainamida (NAPA), activa (más rápida en acetiladores rápidos)",
+  "el": "Renal (procainamida y NAPA); la hemodiálisis las remueve, la diálisis peritoneal no"
+ },
+ "ind": [
+  {
+   "i": "Arritmias ventriculares documentadas que amenazan la vida (taquicardia ventricular sostenida)",
+   "a": "Carga IV, una de dos formas:\n- Bolos lentos de 100 mg cada 5 min, sin pasar de 50 mg/min, hasta suprimir la arritmia o llegar a 500 mg; luego espera al menos 10 min antes de seguir.\n- Infusión de 500 a 600 mg en 25 a 30 min (20 mg/mL a 1 mL/min).\nMáximo 1 g por serie de bolos o carga. Mantenimiento: 2 a 6 mg/min.\nIM: 50 mg/kg/día repartidos cada 3 a 6 h. Arritmias de la anestesia o la cirugía: 100 a 500 mg IM.\nSuspende temporalmente si la presión arterial baja 15 mm Hg o más, o si hay trastorno de conducción persistente; un QRS que se ensancha más de 25 % sugiere sobredosis. Reduce la dosis en falla renal y en ancianos. Inicia siempre en hospital con monitoreo.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta). Ver la indicación pediátrica de reanimación.",
+   "pr": "Carga: 1 g (10 mL de la ampolla de 100 mg/mL) en 40 mL de DAD 5 % = 20 mg/mL. Mantenimiento: 2 mg/mL (1 g en 500 mL) a 1 a 3 mL/min, o 4 mg/mL (1 g en 250 mL) a 0,5 a 1,5 mL/min. Paciente en decúbito, con presión arterial y ECG continuos.",
+   "f": "Etiqueta FDA (Hospira)"
+  },
+  {
+   "i": "Taquicardia de complejo ancho estable (taquicardia ventricular monomorfa) y fibrilación auricular preexcitada (uso según guía AHA)",
+   "a": "20 a 50 mg/min IV hasta que se suprima la arritmia, aparezca hipotensión, el QRS se ensanche más de 50 % o se alcance el máximo de 17 mg/kg. Mantenimiento: 1 a 4 mg/min. Evítala si el QT está prolongado o hay insuficiencia cardíaca.",
+   "p": "15 mg/kg IV en 30 a 60 min (tabla de reanimación del Manual MSD); úsala con asesoría de cardiología pediátrica.",
+   "k": {
+    "lo": 15,
+    "hi": 15,
+    "int": "dosis de carga única en 30 a 60 min",
+    "maxd": "una carga; vigilar presión arterial, QRS y QT"
+   },
+   "f": "AHA 2025 (algoritmo de taquiarritmia del adulto); Manual MSD (pediatría)"
+  }
+ ],
+ "aj": {
+  "r": "Reduce la dosis o alarga el intervalo en falla renal o creatinina elevada (sin tabla de cifras en la etiqueta); NAPA se acumula y prolonga el QT. Mide niveles de procainamida y NAPA. La hemodiálisis las remueve.",
+  "h": "Precaución; la acetilación ocurre en el hígado.",
+  "e": "Úsala solo si es claramente necesaria.",
+  "l": "Procainamida y NAPA pasan a la leche.",
+  "g": "La eliminación renal baja ≈25 % a los 50 años y ≈50 % a los 75: reduce la dosis."
+ },
+ "ci": [
+  "Bloqueo AV completo (y evita el de segundo grado o el hemibloqueo sin marcapasos)",
+  "Lupus eritematoso sistémico establecido",
+  "Torsades de pointes",
+  "Hipersensibilidad a la procainamida (posible reacción cruzada con procaína)"
+ ],
+ "fr": [
+  "Hipotensión (sobre todo IV rápida)",
+  "Ensanchamiento del QRS y prolongación del QT",
+  "Náuseas, vómito y diarrea",
+  "ANA positivos con el uso prolongado"
+ ],
+ "gr": [
+  "Torsades de pointes y otras proarritmias",
+  "Hipotensión grave y bloqueos de conducción",
+  "Síndrome similar al lupus (artralgias, serositis)",
+  "Discrasias sanguíneas: agranulocitosis, neutropenia, trombocitopenia (≈0,5 %), a veces mortales",
+  "Aumento de mortalidad en posinfarto con arritmias no graves (lección del estudio CAST)"
+ ],
+ "it": [
+  [
+   "Otros fármacos que prolongan el QT (amiodarona, sotalol, macrólidos, antipsicóticos)",
+   "Suman riesgo de torsades; evita combinarlos"
+  ],
+  [
+   "Otros antiarrítmicos",
+   "Efectos aditivos sobre conducción y contractilidad"
+  ],
+  [
+   "Relajantes neuromusculares",
+   "Puede potenciar el bloqueo"
+  ],
+  [
+   "Anticolinérgicos",
+   "Suman efecto"
+  ],
+  [
+   "Cimetidina y trimetoprim",
+   "Aumentan sus niveles al reducir su secreción renal (otras fuentes)"
+  ]
+ ],
+ "mon": [
+  "ECG continuo: QRS (suspende si se ensancha más de 50 % según AHA, o 25 % según etiqueta) y QT",
+  "Presión arterial con el paciente acostado",
+  "Niveles: procainamida terapéutica 3 a 10 mcg/mL (toxicidad creciente por encima de 10)",
+  "Hemograma semanal los primeros 3 meses en uso prolongado",
+  "Creatinina"
+ ],
+ "ant": "No hay antídoto específico. Ante toxicidad (QRS ancho, hipotensión) suspende y da soporte (el bicarbonato de sodio para el QRS ancho es una medida de otras fuentes); la hemodiálisis remueve procainamida y NAPA.",
+ "pre": "Advertencia en recuadro: el uso prolongado lleva a ANA positivos con o sin síndrome lupoide; reevalúa si aparecen. Riesgo de discrasias sanguíneas graves. Contiene metabisulfito de sodio (sensibilidad a sulfitos). No la uses para extrasístoles asintomáticas.",
+ "pres": [
+  "Ampolla o frasco de 100 mg/mL (10 mL = 1 g)"
+ ],
+ "com": [
+  "Pronestyl"
+ ],
+ "pe": [
+  "En fibrilación auricular preexcitada (WPW) es de elección si el paciente está estable: no bloquea el nodo AV.",
+  "Tres razones para detener la carga: se suprime la arritmia, hay hipotensión o el QRS se ensancha más de 50 %; o llegaste a 17 mg/kg.",
+  "Disponibilidad limitada en Colombia (no verificada en INVIMA)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de procainamida clorhidrato inyectable (Hospira / Pfizer, vigente 8/7/2026)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4587",
+   "b": "indicación, dosis IV de carga e infusión, dosis IM, criterios de suspensión, ajuste por edad y riñón, contraindicaciones, advertencia en recuadro, discrasias, farmacocinética, niveles terapéuticos"
+  },
+  {
+   "t": "Adult Tachyarrhythmia With a Pulse Algorithm (American Heart Association, 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-Tachycardia-250514.pdf?sc_lang=en",
+   "b": "dosis de 20 a 50 mg/min, máximo 17 mg/kg, criterios de suspensión, mantenimiento 1 a 4 mg/min, evitar si QT largo o insuficiencia cardíaca"
+  },
+  {
+   "t": "Medications commonly used for resuscitation (tabla, Manual MSD profesional)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
+   "b": "dosis pediátrica de 15 mg/kg en 30 a 60 min"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -3,7 +3,10 @@
  "n": "Octreótido",
  "g": [
   "Octreótido",
-  "Sandostatin"
+  "Octreotide",
+  "Sandostatin",
+  "Sandostatin LAR",
+  "Mycapssa"
  ],
  "atc": [
   "H01CB02"
@@ -12,72 +15,133 @@
  "mc": "somatostatina",
  "us": [
   "hemorragia_digestiva",
-  "diarrea"
+  "diarrea",
+  "cancer",
+  "hipoglu",
+  "hepato"
  ],
  "es": [
   "gastro",
   "medint",
   "onco",
-  "cirugia"
+  "cirugia",
+  "uci",
+  "endo",
+  "pediatria"
  ],
  "via": [
   "sc",
-  "iv"
+  "iv",
+  "im",
+  "vo"
  ],
- "al": [],
- "mech": "Análogo de acción prolongada de la somatostatina: reduce el flujo esplácnico y la presión portal, inhibe la secreción de hormonas gastrointestinales y de crecimiento y disminuye la secreción pancreática.",
+ "al": [
+  "bradicardia",
+  "hipoglucemia"
+ ],
+ "mech": "Octapéptido análogo de la somatostatina, de acción más prolongada. Se une sobre todo a los receptores SSTR2 y SSTR5: inhibe la secreción de hormona de crecimiento, insulina, glucagón, gastrina, VIP, serotonina y otras hormonas digestivas, reduce la secreción pancreática e intestinal y contrae la circulación esplácnica, con lo que baja el flujo y la presión portal.",
  "ind": [
   {
-   "i": "Hemorragia por varices esofágicas",
-   "a": "50 mcg IV en bolo y luego 25 a 50 mcg/h en infusión por 2 a 5 días, junto con endoscopia."
+   "i": "Hemorragia aguda por várices esofágicas (uso fuera de etiqueta, junto con endoscopia y antibiótico)",
+   "a": "50 mcg IV en bolo y luego 50 mcg/h en infusión continua por 2 a 5 días; puede repetirse el bolo en la primera hora si sigue sangrando.",
+   "p": "1 a 5 mcg/kg/h IV en infusión continua, con o sin bolo inicial (uso fuera de etiqueta, según AHFS).",
+   "pr": "Diluir en SSN 0,9 % o DAD 5 %; la dilución es estable 24 h. Concentraciones pediátricas estándar: 2,5, 10 o 50 mcg/mL.",
+   "f": "Monografía AHFS (drugs.com)"
   },
   {
-   "i": "Acromegalia, tumores carcinoides y diarrea secretora",
-   "a": "100 a 200 mcg SC cada 8 h (acromegalia y carcinoide), titulando."
+   "i": "Tumores carcinoides: diarrea grave y rubor",
+   "a": "SC: 100 a 600 mcg al día en 2 a 4 dosis las primeras 2 semanas; mantenimiento mediano unos 450 mcg al día (hasta 1.500 mcg al día; poca experiencia por encima de 750).\nLAR IM: tras al menos 2 semanas de tolerar la SC, 20 mg cada 4 semanas por 2 meses; luego 30 mg si falta control o 10 mg si 20 mg controla bien; máximo 30 mg. Seguir la SC 2 semanas al pasar a LAR.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA vía monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Crisis carcinoide (por ejemplo en anestesia o manipulación del tumor)",
+   "a": "50 a 500 mcg IV rápido, repetir según necesidad, o infusión de 50 mcg/h por 8 a 24 h.",
+   "f": "Monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Tumores secretores de VIP (VIPoma): diarrea acuosa grave",
+   "a": "SC: 200 a 300 mcg al día repartidos (rango 150 a 750 mcg); rara vez hace falta más de 450 mcg al día. LAR igual que en carcinoide.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA vía monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Acromegalia sin control con cirugía, radioterapia o bromocriptina",
+   "a": "SC: 50 mcg 3 veces al día y titular por GH e IGF-1; habitual 300 a 600 mcg al día (hasta 1.500). LAR IM: 20 mg cada 4 semanas por 3 meses, luego ajustar; máximo 40 mg cada 4 semanas. Oral (Mycapssa): 20 mg 2 veces al día, subir de 20 mg en 20 mg; máximo 80 mg al día.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA vía monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Otros usos fuera de etiqueta: hipoglucemia por sulfonilureas, hiperinsulinismo, síndrome hepatorrenal (con midodrina y albúmina), fístulas enterocutáneas, angiodisplasias digestivas, poliquistosis hepática",
+   "a": "La monografía AHFS los reconoce sin dar una dosis específica; usar el protocolo del servicio (toxicología, hepatología o cirugía).",
+   "f": "Monografía AHFS (drugs.com)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis en diálisis.",
-  "h": "Reducir en cirrosis.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Diálisis: depuración 50 % menor; LAR iniciar con 10 mg cada 4 semanas y ajustar la SC de mantenimiento. Otras fallas renales: LAR 20 mg cada 4 semanas.",
+  "h": "Cirrosis: vida media más larga; LAR iniciar con 10 mg cada 4 semanas.",
+  "e": "Datos limitados; usar solo si es claramente necesario. Al normalizar GH e IGF-1 puede volver la fertilidad: aconsejar anticoncepción.",
+  "l": "Se desconoce si pasa a la leche; valorar beneficio y riesgo.",
+  "g": "Empezar por la parte baja del rango (menor depuración)."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al octreótido o a sus componentes"
  ],
  "fr": [
-  "Diarrea",
-  "Náuseas",
-  "Dolor abdominal",
-  "Hiperglucemia o hipoglucemia"
+  "Diarrea, esteatorrea, náuseas y dolor abdominal",
+  "Dolor en el sitio de inyección",
+  "Hiperglucemia o hipoglucemia",
+  "Barro biliar y colelitiasis",
+  "Cefalea"
  ],
  "gr": [
-  "Bradicardia",
-  "Colelitiasis con uso prolongado",
-  "Alteración de la glucemia"
+  "Bradicardia, alteraciones de conducción y bloqueo AV (sobre todo IV en infusión o dosis altas)",
+  "Colelitiasis y complicaciones biliares",
+  "Hipoglucemia o hiperglucemia",
+  "Hipotiroidismo por menor TSH",
+  "Déficit de vitamina B12",
+  "Eventos graves y muertes en menores de 2 años con comorbilidad grave"
  ],
  "it": [
   [
-   "Betabloqueadores y bloqueadores de calcio",
-   "más bradicardia"
+   "Betabloqueadores y calcioantagonistas",
+   "Bradicardia aditiva"
+  ],
+  [
+   "Insulina e hipoglucemiantes orales",
+   "Cambios de glucemia: ajustar dosis"
   ],
   [
    "Ciclosporina",
-   "baja los niveles"
+   "Baja sus niveles; riesgo de rechazo"
+  ],
+  [
+   "Bromocriptina",
+   "Sube su exposición cerca del 40 %"
+  ],
+  [
+   "Lutecio Lu-177 dotatato",
+   "Suspender octreótido antes (24 h la SC, 4 semanas la LAR)"
   ]
  ],
  "pres": [
-  "Ampolla 0,1 mg/mL y 0,05 mg/mL",
-  "Frasco de liberación prolongada 20 mg"
+  "Ampollas 0,05 mg/mL, 0,1 mg/mL y 0,5 mg/mL (SC o IV)",
+  "Vial de liberación prolongada LAR 10, 20 y 30 mg (IM)",
+  "Cápsulas de liberación retardada 20 mg (Mycapssa)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Octreotide acetate, monografía AHFS (drugs.com)",
+   "u": "https://www.drugs.com/monograph/octreotide.html",
+   "b": "usos aprobados y fuera de etiqueta, dosis adulto y pediátricas, ajustes, administración, advertencias, farmacocinética, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H01CB02"
@@ -86,5 +150,25 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "SC rápida y completa (pico en 0,4 h); LAR con pico inicial, valle a los 3 a 5 días y segundo pico a las 2 a 3 semanas; oral con 90 % menos absorción si hay comida",
+  "vm": "1,7 a 1,9 h SC (más en cirrosis, ancianos y diálisis); efecto hasta 12 h",
+  "met": "Hepático",
+  "el": "32 % sin cambio en orina; depuración 50 % menor en diálisis"
+ },
+ "prep": "Ampollas para uso SC o IV. IV: diluir en 50 a 200 mL de SSN 0,9 % o DAD 5 % y pasar en 15 a 30 min, o bolo en 3 min; en urgencia, bolo rápido. Dilución estable 24 h. SC: menor volumen posible, rotar sitios. LAR: solo IM glútea (no deltoides), atemperar el kit 30 a 60 min antes de reconstituir; nunca IV.",
+ "mon": [
+  "Glucemia",
+  "Frecuencia cardiaca y ECG en infusión continua",
+  "Ecografía de vesícula en uso prolongado",
+  "TSH, vitamina B12 en uso crónico",
+  "GH e IGF-1 en acromegalia"
+ ],
+ "com": [
+  "Sandostatin",
+  "Sandostatin LAR",
+  "Mycapssa"
+ ],
+ "et": "Octr- por octa (ocho): es un octapéptido; -eótido es el sufijo de los análogos de la somatostatina (lanreótido, pasireótido)."
 }

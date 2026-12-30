@@ -24,54 +24,134 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Agonista α2-adrenérgico central selectivo: sedación cooperativa (el paciente despierta con estímulos) con poca depresión respiratoria, más analgesia y simpatolisis; produce bradicardia e hipotensión.",
+ "mech": "Agonista α2-adrenérgico central muy selectivo. En el locus coeruleus reduce la descarga noradrenérgica y produce una sedación parecida al sueño natural: el paciente se despierta con estímulos y coopera, con poca depresión respiratoria. Suma analgesia leve (médula espinal) y simpatolisis, por eso baja la frecuencia cardíaca y la presión. Con la carga rápida puede subir la presión de forma transitoria por estímulo α2B periférico vascular.",
  "ind": [
   {
-   "i": "Sedación en UCI y en procedimientos",
-   "a": "Carga opcional de 1 mcg/kg en 10 min (se omite si hay inestabilidad); infusión de 0,2 a 0,7 mcg/kg/h, hasta 1,4 mcg/kg/h.",
-   "p": "Uso fuera de etiqueta en niños: 0,2 a 1 mcg/kg/h."
+   "i": "Sedación de adultos intubados en ventilación mecánica en UCI (máximo 24 h por etiqueta)",
+   "a": "Carga: 1 mcg/kg IV en 10 min. Se puede omitir si viene de otro sedante o si hay inestabilidad hemodinámica.\nMantenimiento: 0,2 a 0,7 mcg/kg/h, titulado a la sedación buscada.\nMayores de 65 años y hepatopatía: considerar reducir la dosis.\nPuede seguir durante la extubación; no hace falta suspenderla antes.\nLa etiqueta no la indica por más de 24 h (más tiempo se asocia a tolerancia, taquifilaxia y más efectos adversos), aunque en la práctica se usa por más tiempo.",
+   "pr": "Usar bomba de infusión. Concentración final 4 mcg/mL. Si viene ya diluida (frasco o bolsa de 4 mcg/mL) no necesita más dilución. Si es concentrado de 100 mcg/mL: tomar 2 mL y llevar a 50 mL con SSN 0,9 % (o 4 mL en 96 mL). No dar en bolo rápido (bradicardia y paro sinusal).",
+   "f": "Etiqueta FDA (DailyMed, Precedex)"
+  },
+  {
+   "i": "Sedación de procedimientos en adultos no intubados (antes y durante cirugía u otros procedimientos)",
+   "a": "Carga: 1 mcg/kg IV en 10 min; en procedimientos poco invasivos (cirugía oftálmica) puede bastar 0,5 mcg/kg en 10 min.\nMantenimiento: iniciar 0,6 mcg/kg/h y titular entre 0,2 y 1 mcg/kg/h.\nMayores de 65 años: carga de 0,5 mcg/kg en 10 min y considerar mantenimiento menor.\nHepatopatía: considerar reducir.",
+   "pr": "Igual dilución a 4 mcg/mL; bomba de infusión.",
+   "f": "Etiqueta FDA (DailyMed, Precedex)"
+  },
+  {
+   "i": "Intubación con fibrobroncoscopio en paciente despierto",
+   "a": "Carga de 1 mcg/kg IV en 10 min y luego 0,7 mcg/kg/h hasta asegurar el tubo endotraqueal.",
+   "f": "Etiqueta FDA (DailyMed, Precedex)"
+  },
+  {
+   "i": "Sedación de niños no intubados para procedimientos no invasivos (1 mes a menos de 18 años)",
+   "a": "No aplica.",
+   "p": "Carga IV en 10 min:\n- 1 mes a menos de 2 años: 1,5 mcg/kg\n- 2 a menos de 18 años: 2 mcg/kg\nReducir la carga si está indicado.\nMantenimiento (1 mes a menos de 18 años): iniciar 1,5 mcg/kg/h y titular entre 0,5 y 1,5 mcg/kg/h.\nPuede haber agitación o delirium breve al despertar.",
+   "pr": "Concentración 4 mcg/mL en bomba de infusión.",
+   "f": "Etiqueta FDA (DailyMed, Precedex, mayo 2026)"
+  },
+  {
+   "i": "Sedación en UCI pediátrica y premedicación intranasal (uso fuera de etiqueta, según revisión pediátrica J Clin Med 2020)",
+   "a": "No aplica.",
+   "p": "No hay dosis estándar de mantenimiento en UCI pediátrica en esta revisión; se describen bolo de 1 mcg/kg y 0,8 mcg/kg/h (posbroncoscopia).\nNeonatos: carga de 0,2 a 0,3 mcg/kg y luego infusión baja, titulada (mediana 0,4 mcg/kg/h); en prematuros la vida media es más larga y se usan dosis menores.\nIntranasal (premedicación o sedación para imágenes): 1 a 3 mcg/kg; en estudios recientes 2 a 4 mcg/kg.\nCon infusiones prolongadas (más de 0,5 mcg/kg/h por varios días) 71 % de los lactantes tuvo abstinencia: desmontar despacio.",
+   "pr": "Intranasal: se usa la solución sin diluir con atomizador.",
+   "f": "Revisión narrativa, J Clin Med 2020 (PMC)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo; titular.",
-  "h": "Reducir la dosis.",
-  "l": "Dato limitado.",
-  "g": "Reducir la dosis."
+  "r": "Sin ajuste: la farmacocinética no cambia en falla renal grave (depuración menor de 30 mL/min). Sus metabolitos se eliminan por el riñón; titular al efecto.",
+  "h": "La depuración cae con la gravedad (74, 64 y 53 % de lo normal en Child-Pugh A, B y C). Considerar reducir la dosis.",
+  "e": "Sin señal de malformaciones en los datos publicados (casi todos después del primer trimestre y en cesárea). Atraviesa la placenta.",
+  "l": "Pasa a la leche en baja cantidad (dosis relativa del lactante 0,02 a 0,1 %); indetectable a las 24 h. Vigilar irritabilidad del lactante.",
+  "g": "Mayores de 65 años: carga de 0,5 mcg/kg en sedación de procedimientos y considerar menor mantenimiento; más hipotensión y bradicardia."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Bloqueo AV avanzado sin marcapasos"
+  "Ninguna en la etiqueta",
+  "Precaución en bloqueo AV avanzado, disfunción ventricular grave, hipovolemia, diabetes, hipertensión crónica y ancianos"
  ],
  "fr": [
-  "Bradicardia",
   "Hipotensión",
-  "Boca seca",
-  "Hipertensión con la carga"
+  "Bradicardia",
+  "Hipertensión transitoria durante la carga",
+  "Náuseas y boca seca",
+  "Agitación o delirium al despertar en niños"
  ],
  "gr": [
-  "Bradicardia grave y paro sinusal",
-  "Hipotensión significativa"
+  "Bradicardia grave, paro sinusal y asistolia (más con bolo rápido o tono vagal alto)",
+  "Hipotensión grave",
+  "Abstinencia al suspender (náuseas, vómito, agitación, hipertensión, taquicardia)",
+  "Tolerancia y taquifilaxia con uso de más de 24 h",
+  "Diabetes insípida",
+  "Hipertermia"
  ],
  "it": [
   [
-   "Betabloqueadores, digoxina y bloqueadores de calcio",
-   "más bradicardia"
+   "Anestésicos, sedantes, hipnóticos y opioides",
+   "Efecto aditivo; puede requerir bajar la dosis de uno u otro"
   ],
   [
-   "Sedantes y opioides",
-   "sumación"
+   "Betabloqueadores, digoxina, verapamilo, diltiazem y otros vasodilatadores o cronotrópicos negativos",
+   "Más bradicardia e hipotensión"
+  ],
+  [
+   "Anfotericina B y diazepam",
+   "Incompatibles en la misma vía"
+  ],
+  [
+   "Sangre y plasma",
+   "No pasar por el mismo catéter"
   ]
  ],
  "pres": [
-  "Vial 200 mcg/2 mL (100 mcg/mL) para diluir"
+  "Vial 200 mcg/2 mL (100 mcg/mL) para diluir",
+  "Frasco o bolsa lista para usar 4 mcg/mL (80 mcg/20 mL, 200 mcg/50 mL, 400 mcg/100 mL, 1.000 mcg/250 mL)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Precedex (dexmedetomidina en SSN 0,9 %) (DailyMed, Hospira, mayo 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4419162d-81d4-49bd-96de-1729440bdb74",
+   "b": "indicaciones en adultos y niños, dosis de carga y mantenimiento, ancianos, hepatopatía, compatibilidad, advertencias, embarazo"
+  },
+  {
+   "t": "Etiqueta de dexmedetomidina inyectable y en DAD 5 % (FDA, WG Critical Care, mayo 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206628s024lbl.pdf",
+   "b": "farmacocinética, falla renal y hepática, lactancia, dilución del concentrado y estabilidad"
+  },
+  {
+   "t": "Dexmedetomidine: What's New for Pediatrics? A Narrative Review (J Clin Med, 2020)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7565844",
+   "b": "dosis fuera de etiqueta en UCI pediátrica, neonatos, vía intranasal y abstinencia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Solo IV en la etiqueta; vía oral con biodisponibilidad baja (cerca de 16 %)",
+  "vm": "Distribución 6 min; eliminación terminal cerca de 2 h. Vd 118 L; unión a proteínas 94 %",
+  "met": "Hepático casi completo: N-glucuronidación directa, hidroxilación por CYP2A6 y N-metilación. La depuración cae al 74, 64 y 53 % en hepatopatía leve, moderada y grave",
+  "el": "Renal 95 % como metabolitos (sin fármaco intacto en orina); 4 % heces. Farmacocinética sin cambios en falla renal grave"
+ },
+ "pre": "Solo en sitios con monitoreo continuo y personal entrenado en UCI o quirófano. La sedación con despertar ante estímulos no significa falta de efecto. Puede producir diabetes insípida (poliuria, sodio mayor de 145) e hipertermia resistente a medidas físicas: suspender si se sospecha.",
+ "mon": [
+  "Frecuencia cardíaca y presión arterial continuas",
+  "Escala de sedación (RASS)",
+  "Oximetría y frecuencia respiratoria",
+  "Diuresis y sodio si hay poliuria",
+  "Temperatura",
+  "Signos de abstinencia al suspender después de uso prolongado"
+ ],
+ "prep": "Presentaciones de 4 mcg/mL listas para usar (en SSN 0,9 % o en DAD 5 %): no requieren dilución. Concentrado de 100 mcg/mL (200 mcg/2 mL): diluir a 4 mcg/mL con SSN 0,9 % (2 mL en 48 mL, o 4 mL en 96 mL). Diluida dura 4 h a temperatura ambiente o 24 h refrigerada. Compatible con SSN 0,9 %, DAD 5 %, lactato de Ringer, manitol 20 %, sulfato de magnesio y cloruro de potasio 0,3 %. Se adsorbe al caucho natural: usar componentes sintéticos.",
+ "pe": [
+  "Se titula, no se da en bolo: la bradicardia y el paro sinusal aparecen sobre todo con administración rápida.",
+  "Útil en el paciente agitado que se quiere extubar: no necesita suspenderse antes de retirar el tubo.",
+  "No da amnesia confiable como las benzodiacepinas; no es buena opción sola si se requiere sedación profunda."
+ ],
+ "ant": "No tiene antídoto. Bradicardia: bajar o suspender la infusión, atropina o glicopirrolato; hipotensión: líquidos, elevar piernas, vasopresores.",
+ "et": "Dexmedetomidina es el enantiómero dextrógiro («dex») de la medetomidina, un sedante veterinario.",
  "co": {
   "q": [
    "N05CM18"

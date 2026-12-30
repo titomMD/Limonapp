@@ -26,50 +26,96 @@
   "ajuste_renal",
   "alto_riesgo"
  ],
- "mech": "Inhibe la fosfodiesterasa III y aumenta el AMPc en el miocardio (inotropismo) y en el músculo liso vascular (vasodilatación). Su efecto no depende de los receptores β, por lo que sirve en pacientes con betabloqueador.",
+ "mech": "Inhibe la fosfodiesterasa III, la enzima que degrada el AMPc. En el miocardio el AMPc alto aumenta el calcio disponible y la contractilidad (inotropismo) y mejora la relajación (lusitropismo); en el músculo liso vascular produce vasodilatación arterial y venosa, incluida la pulmonar (por eso «inodilatador»). Como actúa después del receptor β, funciona aunque el paciente tome betabloqueador.",
  "ind": [
   {
-   "i": "Falla cardíaca aguda con bajo gasto",
-   "a": "Infusión de 0,375 a 0,75 mcg/kg/min; carga opcional de 50 mcg/kg en 10 min (se omite si hay hipotensión).",
-   "p": "Carga 50 a 75 mcg/kg y luego 0,5 a 0,75 mcg/kg/min."
+   "i": "Tratamiento IV de corta duración de la falla cardíaca aguda descompensada (bajo gasto), con monitoreo ECG",
+   "a": "Carga opcional: 50 mcg/kg IV lento en 10 min (muchos la omiten si hay hipotensión; ver perlas). Mantenimiento: 0,375 a 0,75 mcg/kg/min (estándar 0,5 mcg/kg/min). Dosis total máxima 1,13 mg/kg/día. Titula al efecto hemodinámico; la experiencia controlada no pasa de 48 h.\nAjuste renal de la infusión (depuración en mL/min/1,73 m²) | Velocidad\n50 | 0,43 mcg/kg/min\n40 | 0,38 mcg/kg/min\n30 | 0,33 mcg/kg/min\n20 | 0,28 mcg/kg/min\n10 | 0,23 mcg/kg/min\n5 | 0,20 mcg/kg/min",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta). En cirugía cardíaca pediátrica (síndrome de bajo gasto) se usan carga de 50 a 75 mcg/kg y 0,25 a 0,75 mcg/kg/min (sin verificar).",
+   "pr": "Carga: solo con el vial de 1 mg/mL (no con la bolsa premezclada), sin diluir o diluida a 10 a 20 mL, en 10 min. Mantenimiento: diluye a 200 mcg/mL (10 mL de vial + 40 mL, o 20 mL + 80 mL) con solución salina 0,45 % o 0,9 % o dextrosa al 5 %; o usa la bolsa premezclada de 200 mcg/mL. A 200 mcg/mL: 0,5 mcg/kg/min = 7,5 mL/h en 50 kg y 12 mL/h en 80 kg. Bomba calibrada.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Reducir la infusión: con depuración <50 mL/min, 0,2 a 0,43 mcg/kg/min.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Reducir si hay deterioro renal."
+  "r": "Se elimina por riñón y la semivida se alarga: reduce la infusión según la tabla de la indicación (por ejemplo 0,33 mcg/kg/min con depuración de 30 y 0,20 con 5 mL/min/1,73 m²).",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Sin estudios adecuados en humanos; en conejos hubo más resorciones a dosis altas, sin teratogenia. Úsala si el beneficio justifica el riesgo.",
+  "l": "Se desconoce si pasa a la leche; úsala con cautela.",
+  "g": "Sin ajuste específico por edad; ajusta por función renal."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la milrinona"
  ],
  "fr": [
+  "Arritmias ventriculares (≈12 %), incluidas extrasístoles y taquicardia ventricular no sostenida",
+  "Arritmias supraventriculares",
   "Hipotensión",
-  "Arritmias ventriculares",
-  "Cefalea"
+  "Cefalea",
+  "Angina o dolor torácico"
  ],
  "gr": [
-  "Hipotensión",
-  "Arritmias ventriculares y supraventriculares",
-  "Trombocitopenia"
+  "Taquicardia ventricular sostenida y fibrilación ventricular",
+  "Hipotensión importante (baja o suspende la infusión)",
+  "Trombocitopenia",
+  "Hipopotasemia (corrígela)",
+  "Más mortalidad con uso prolongado (estudio oral de largo plazo)"
  ],
  "it": [
   [
+   "Furosemida",
+   "Incompatible físicamente: precipita en la línea; no la pases por la vía de la milrinona"
+  ],
+  [
    "Antihipertensivos y vasodilatadores",
-   "hipotensión"
+   "Hipotensión aditiva"
+  ],
+  [
+   "Diuréticos potentes",
+   "Cautela si hubo diuresis intensa (hipovolemia e hipotensión)"
   ]
  ],
  "pres": [
-  "Ampolla 10 mg/10 mL"
+  "Ampolla o vial 1 mg/mL (10 mg/10 mL, 20 mg/20 mL)",
+  "Bolsa premezclada 200 mcg/mL en dextrosa al 5 % (otra etiqueta)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de milrinona lactato inyectable (DailyMed, Hikma Pharmaceuticals USA, revisada 5/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88f78780-399f-4780-be19-205739db1682",
+   "b": "indicación, carga, mantenimiento, dosis máxima diaria, tabla renal, dilución, incompatibilidad con furosemida, advertencias, embarazo, lactancia, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre genérico con la raíz «-rinona» que comparte con la amrinona (inamrinona), primeros inhibidores de la fosfodiesterasa III; «mil-» es un prefijo de fantasía para distinguirla.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "≈2,3 a 2,4 h en falla cardíaca; se alarga mucho en falla renal",
+  "met": "Mínimo",
+  "el": "Renal, casi todo sin cambios (secreción activa); unión a proteínas ≈70 %"
+ },
+ "prep": "Viales de 1 mg/mL (10, 20 y 50 mL) y bolsas premezcladas de 200 mcg/mL en dextrosa al 5 % (100 y 200 mL). Incompatible con furosemida: forma precipitado si se inyecta por la misma línea. No agregues otros fármacos a la bolsa. Evita congelar.",
+ "mon": [
+  "ECG continuo (arritmias)",
+  "Presión arterial y frecuencia cardíaca",
+  "Creatinina y diuresis (ajuste renal)",
+  "Potasio y electrolitos",
+  "Plaquetas",
+  "Sitio de infusión (extravasación)"
+ ],
+ "pre": "No demostrada segura ni eficaz más allá de 48 h; el uso oral prolongado aumentó la mortalidad. Evítala en valvulopatía obstructiva grave (aórtica o pulmonar) y en la fase aguda del infarto. En FA o flutter puede subir la respuesta ventricular. Corrige la hipopotasemia antes.",
+ "com": [
+  "Primacor"
+ ],
+ "pe": [
+  "Útil cuando el paciente toma betabloqueador o hay hipertensión pulmonar, porque no depende del receptor β y vasodilata la circulación pulmonar.",
+  "Su semivida es larga comparada con la dobutamina: la hipotensión puede durar horas, y más con falla renal.",
+  "Muchos equipos omiten la carga para evitar hipotensión."
+ ],
  "co": {
   "q": [
    "C01CE02"

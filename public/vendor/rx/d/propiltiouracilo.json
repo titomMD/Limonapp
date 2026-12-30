@@ -3,6 +3,7 @@
  "n": "Propiltiouracilo",
  "g": [
   "Propiltiouracilo",
+  "Propylthiouracil",
   "PTU"
  ],
  "atc": [
@@ -16,7 +17,9 @@
  "es": [
   "endo",
   "medint",
-  "gineco"
+  "gineco",
+  "uci",
+  "cirugia"
  ],
  "via": [
   "vo"
@@ -25,43 +28,65 @@
   "hepatotox",
   "teratogeno"
  ],
- "mech": "Bloquea la síntesis de hormona tiroidea y, a diferencia del metimazol, inhibe la conversión periférica de T4 a T3. Se prefiere en el primer trimestre del embarazo y en la tormenta tiroidea; por su riesgo de insuficiencia hepática grave no es primera línea en otros casos.",
+ "mech": "Tionamida que inhibe la peroxidasa tiroidea: bloquea la organificación del yodo y el acoplamiento de yodotirosinas, y baja la síntesis de T4 y T3. A diferencia del metimazol, también inhibe la desyodasa tipo 1 periférica (conversión de T4 a T3), lo que da un descenso de T3 algo más rápido en la tormenta tiroidea. No bloquea la liberación de hormona ya formada.",
  "ind": [
   {
-   "i": "Hipertiroidismo (primer trimestre del embarazo) y tormenta tiroidea",
-   "a": "Habitual: 100 mg VO cada 8 h (hasta 300 a 400 mg al día); en tormenta tiroidea: 500 a 1.000 mg de carga y luego 250 mg cada 4 h."
+   "i": "Enfermedad de Graves con hipertiroidismo o bocio multinodular tóxico en quien no tolera metimazol y no es candidato a cirugía o yodo radiactivo; preparación para tiroidectomía o yodo en esos pacientes",
+   "a": "Inicio 300 mg al día VO repartidos cada 8 h (100 mg cada 8 h). Hipertiroidismo grave o bocio muy grande: 400 mg al día; algunos necesitan 600 a 900 mg al día. Mantenimiento 100 a 150 mg al día.",
+   "p": "En general no recomendado (riesgo hepático). Si no hay alternativa, desde los 6 años: iniciar con 50 mg al día y titular con cuidado (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, nov 2025)"
+  },
+  {
+   "i": "Hipertiroidismo antes o durante el primer trimestre del embarazo",
+   "a": "Puede ser el antitiroideo de elección en el primer trimestre (el metimazol se asocia a malformaciones raras). Misma dosis, la menor que mantenga la T4 libre en el límite alto normal. Después del primer trimestre puede convenir pasar a metimazol por el riesgo hepático materno.",
+   "f": "Etiqueta FDA (DailyMed, nov 2025)"
+  },
+  {
+   "i": "Tormenta tiroidea (uso de guía, ATA 2016), sobre todo si predomina la T3 o en el primer trimestre",
+   "a": "500 a 1.000 mg VO o por sonda de carga y luego 250 mg cada 4 h; yodo (lugol o yoduro de potasio) al menos 1 h después de la tionamida, betabloqueador, hidrocortisona y soporte (sin verificar).",
+   "f": "Guía ATA 2016 (no reabierta en esta revisión)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Evitar si hay enfermedad hepática.",
-  "e": "Preferido en el primer trimestre.",
-  "l": "Compatible.",
+  "r": "Sin ajuste establecido.",
+  "h": "Evitar si hay enfermedad hepática: puede causar insuficiencia hepática fulminante. Las pruebas hepáticas rutinarias no reducen el riesgo; instruir al paciente sobre síntomas, sobre todo en los primeros 6 meses.",
+  "e": "Preferido en el primer trimestre; luego considerar pasar a metimazol.",
+  "l": "Compatible: pasa muy poco a la leche (0,025 % de una dosis de 400 mg en 4 h).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hepatopatía previa",
-  "Hipersensibilidad",
-  "Agranulocitosis previa"
+  "Hipersensibilidad al propiltiouracilo o a sus componentes",
+  "Evitar en hepatopatía previa (advertencia)",
+  "Antecedente de agranulocitosis o vasculitis por tionamidas (no reexponer)"
  ],
  "fr": [
-  "Rash",
-  "Náuseas",
-  "Alteración del gusto"
+  "Rash y prurito",
+  "Náuseas, alteración del gusto",
+  "Artralgias",
+  "Hipotiroidismo por exceso de dosis"
  ],
  "gr": [
-  "Insuficiencia hepática aguda grave (incluso con trasplante)",
-  "Agranulocitosis",
-  "Vasculitis ANCA positiva"
+  "Advertencia en recuadro: lesión hepática grave e insuficiencia hepática aguda, a veces mortal o con trasplante",
+  "Agranulocitosis (0,2 a 0,5 %, sobre todo en los primeros 3 meses): consultar ante fiebre o dolor de garganta",
+  "Vasculitis ANCA positiva, incluso mortal",
+  "Hipotiroidismo"
  ],
  "it": [
   [
    "Warfarina",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Puede aumentar el efecto anticoagulante: más control de INR"
+  ],
+  [
+   "Betabloqueadores",
+   "Puede requerir menos dosis al volver a eutiroidismo"
   ],
   [
    "Digoxina",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Sube su nivel al corregir el hipertiroidismo: reducir dosis"
+  ],
+  [
+   "Teofilina",
+   "Baja su depuración al volver a eutiroidismo: reducir dosis"
   ]
  ],
  "pres": [
@@ -70,10 +95,16 @@
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de propiltiouracilo tabletas (DailyMed, nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a032648a-a6e4-4356-a483-8eee03779030",
+   "b": "advertencia en recuadro, indicaciones, dosis adulto y pediátrica, embarazo, lactancia, advertencias, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H03BA02"
@@ -82,5 +113,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "Oral rápida",
+  "vm": "Corta (cerca de 1 h; por eso se da cada 6 a 8 h) (otras fuentes)",
+  "met": "Hígado, extenso (conjugación)",
+  "el": "Renal; cerca del 35 % en orina en 24 h"
+ },
+ "mon": [
+  "T4 libre y T3 cada 4 a 6 semanas al inicio; TSH tarda meses en normalizarse",
+  "Hemograma con diferencial si hay fiebre o dolor de garganta",
+  "Síntomas de hepatitis (ictericia, coluria, dolor abdominal, anorexia) y pruebas hepáticas si aparecen",
+  "Signos de vasculitis (rash, hematuria, hemoptisis)"
+ ],
+ "pre": "Advertencia en recuadro por hepatotoxicidad grave: reservar para intolerancia al metimazol, el primer trimestre del embarazo o la tormenta tiroidea.",
+ "com": [
+  "PTU"
+ ],
+ "et": "Propil- (cadena de 3 carbonos) + tio- (azufre) + uracilo (base pirimidínica del ARN): es un tiouracilo con grupo propilo."
 }

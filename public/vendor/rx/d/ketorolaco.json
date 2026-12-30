@@ -30,7 +30,7 @@
   "sangrado",
   "ajuste_renal"
  ],
- "et": "El sufijo «-ac» de ketorolac, diclofenac y otros marca derivados de ácidos acéticos o arilacéticos dentro de los AINE.",
+ "et": "Nombre de fantasía con el sufijo «-ac» de los AINE derivados de ácidos acéticos (diclofenac, ketorolac); «keto» por el grupo cetona (benzoílo) de su estructura.",
  "mech": "AINE de gran potencia analgésica por inhibir COX-1 y COX-2 de forma no selectiva. Su efecto analgésico es comparable al de dosis pequeñas de opioide en dolor moderado a intenso, pero la inhibición de COX-1 le da un riesgo alto de sangrado digestivo y de daño renal, y por eso se limita a 5 días como máximo.",
  "pk": {
   "abs": "IM e IV rápidas; la vía oral tiene la misma biodisponibilidad que la IM",
@@ -42,7 +42,15 @@
   {
    "i": "Dolor agudo moderadamente intenso que requiere analgesia de nivel opioide, generalmente posoperatorio. Máximo 5 días en total sumando todas las vías.",
    "a": "Inyectable, dosis única: <65 años, 30 mg IV o 60 mg IM; ≥65 años, con falla renal o <50 kg, 15 mg IV o 30 mg IM. Inyectable, dosis múltiples cada 6 h: <65 años, 30 mg (máximo 120 mg al día); ≥65 años, falla renal o <50 kg, 15 mg (máximo 60 mg al día). Oral solo como continuación: 20 mg una vez y luego 10 mg cada 4 a 6 h (máximo 40 mg al día); en ≥65 años, falla renal o <50 kg: 10 mg una vez y luego 10 mg cada 4 a 6 h (máximo 40 mg al día). La primera dosis nunca es oral. Bolo IV en no menos de 15 segundos; IM profunda y lenta.",
-   "p": "No está indicado en menores de 17 años (etiqueta). Algunos protocolos pediátricos usan 0,5 mg/kg IV (máximo 15 a 30 mg) cada 6 a 8 h por pocos días (otras fuentes; no contrastado aquí)."
+   "p": "No indicado en menores de 17 años: la etiqueta dice que no se ha establecido su seguridad ni eficacia; solo cita un estudio farmacocinético con 0,5 mg/kg IV en dosis única en niños de 4 a 8 años (no es una dosis recomendada). Algunos protocolos pediátricos usan 0,5 mg/kg IV (máximo 15 a 30 mg) cada 6 a 8 h por pocos días (sin verificar).",
+   "pr": "Bolo IV en no menos de 15 segundos; IM profunda y lenta. No mezclar en la misma jeringa con morfina, meperidina, prometazina ni hidroxizina (precipita).",
+   "f": "Etiqueta FDA (DailyMed, Hospira y Sportpharm)"
+  },
+  {
+   "i": "Cólico renal por litiasis (uso fuera de la indicación de la etiqueta, según la guía de urolitiasis de la EAU, que pone a los AINE como primera línea)",
+   "a": "Las mismas dosis de la etiqueta: 30 mg IV o 60 mg IM en dosis única (15 mg IV o 30 mg IM en ≥65 años, <50 kg o falla renal leve); evitar si hay falla renal o hipovolemia. Dosis y lugar en la guía sin verificar.",
+   "pr": "Bolo IV en no menos de 15 segundos.",
+   "f": "Etiqueta FDA (dosis); guía EAU de urolitiasis (sin verificar)"
   }
  ],
  "aj": {
@@ -130,7 +138,7 @@
   "Es un AINE: no es un opioide aunque trate dolor de nivel opioide."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -146,7 +154,7 @@
    "b": "dosis IV e IM, dosis única y múltiple, advertencias"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "M01AB15"
@@ -167,5 +175,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Ampollas listas para usar (30 mg/mL). No se mezclan en jeringa con morfina, meperidina, prometazina ni hidroxizina. El inyectable contiene alcohol: nunca intratecal ni epidural."
 }

@@ -1,0 +1,133 @@
+{
+ "id": "ceftarolina",
+ "n": "Ceftarolina",
+ "g": [
+  "Ceftarolina",
+  "Ceftarolina fosamil",
+  "Ceftaroline",
+  "Teflaro",
+  "Zinforo"
+ ],
+ "atc": [
+  "J01DI02"
+ ],
+ "cl": "Cefalosporina con actividad contra SARM (llamada de quinta generación)",
+ "mc": "betalact",
+ "us": [
+  "piel",
+  "resp"
+ ],
+ "es": [
+  "infecto",
+  "medint",
+  "uci",
+  "pediatria",
+  "cirugia",
+  "plastica"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "ajuste_renal",
+  "cdiff"
+ ],
+ "et": "«Cef-» es la raíz de las cefalosporinas; «fosamil» indica que se da como profármaco fosfonoamino que el plasma convierte en ceftarolina activa.",
+ "mech": "β-lactámico que se une a las PBP e inhibe la síntesis de pared. Su particularidad es la alta afinidad por la PBP2a, la proteína que hace resistente al Staphylococcus aureus a la meticilina (SARM), y por PBP2x de neumococo resistente. No cubre Pseudomonas ni anaerobios gramnegativos, y las enterobacterias productoras de BLEE la inactivan.",
+ "pk": {
+  "abs": "IV (profármaco convertido en plasma)",
+  "vm": "≈1,6 h dosis única; ≈2,7 h en dosis múltiples",
+  "met": "Mínimo; hidrólisis a metabolito inactivo, sin CYP450",
+  "el": "Renal ≈88 %; la hemodiálisis retira ≈22 % en 4 h"
+ },
+ "ind": [
+  {
+   "i": "Infección bacteriana aguda de piel y estructuras de la piel (incluida por SARM)",
+   "a": "600 mg IV cada 12 h en 5 a 60 minutos, por 5 a 14 días. Ajuste renal en la sección de ajustes.",
+   "p": "Desde ≥34 semanas de gestación y ≥12 días de vida hasta <2 meses: 6 mg/kg cada 8 h en 30 a 60 minutos.\n2 meses a <2 años: 8 mg/kg cada 8 h.\n2 a <18 años y ≤33 kg: 12 mg/kg cada 8 h.\n2 a <18 años y >33 kg: 400 mg cada 8 h o 600 mg cada 12 h.\nInfusión de 5 a 60 minutos, por 5 a 14 días.",
+   "k": {
+    "lo": 12,
+    "hi": 12,
+    "int": "cada 8 h (2 a 18 años y ≤33 kg)",
+    "maxd": "400 mg por dosis cada 8 h o 600 mg cada 12 h si >33 kg"
+   },
+   "f": "Etiqueta FDA (AbbVie)"
+  },
+  {
+   "i": "Neumonía bacteriana adquirida en la comunidad",
+   "a": "600 mg IV cada 12 h en 5 a 60 minutos, por 5 a 7 días.",
+   "p": "Desde 2 meses: 2 meses a <2 años 8 mg/kg cada 8 h; 2 a <18 años ≤33 kg 12 mg/kg cada 8 h; >33 kg 400 mg cada 8 h o 600 mg cada 12 h. Por 5 a 14 días. No aprobada para neumonía en menores de 2 meses.",
+   "k": {
+    "lo": 8,
+    "hi": 12,
+    "int": "cada 8 h (8 mg/kg de 2 meses a 2 años; 12 mg/kg de 2 a 18 años ≤33 kg)",
+    "maxd": "400 mg por dosis cada 8 h"
+   },
+   "f": "Etiqueta FDA (AbbVie)"
+  }
+ ],
+ "prep": "Reconstituir cada frasco con 20 mL de agua estéril, salina 0,9 %, dextrosa 5 % o lactato de Ringer (se disuelve en menos de 2 minutos): 400 mg quedan a ≈20 mg/mL y 600 mg a ≈30 mg/mL. Diluir en 50 a 250 mL (con el mismo diluyente, o si se reconstituyó con agua, en salina 0,9 %, dextrosa 5 % o 2,5 %, salina 0,45 % o lactato de Ringer). En niños ≤33 kg la concentración final no debe pasar de 12 mg/mL. Estable 6 h a temperatura ambiente o 24 h refrigerada. No mezclar con otros fármacos. El color amarillo claro a oscuro es normal.",
+ "aj": {
+  "r": "Depuración (mL/min) | Dosis\n>50 | sin ajuste (600 mg cada 12 h)\n>30 a ≤50 | 400 mg cada 12 h\n≥15 a ≤30 | 300 mg cada 12 h\n<15, incluida hemodiálisis | 200 mg cada 12 h; los días de diálisis dar después de la sesión\nEn niños con depuración <50 mL/min/1,73 m² no hay datos suficientes.",
+  "h": "Sin ajuste (no se metaboliza por el hígado).",
+  "e": "Sin datos humanos suficientes; sin daño fetal en animales a dosis estudiadas (otras fuentes). Usar si el beneficio lo justifica.",
+  "l": "Sin datos de excreción en leche (otras fuentes).",
+  "g": "Ajustar por depuración; la encefalopatía y convulsiones se vieron sobre todo en falla renal sin ajuste."
+ },
+ "ci": [
+  "Hipersensibilidad grave conocida a ceftarolina u otras cefalosporinas"
+ ],
+ "fr": [
+  "Diarrea",
+  "Náuseas",
+  "Exantema",
+  "Flebitis",
+  "Prueba de Coombs directa positiva (≈11 % en adultos, ≈18 % en niños)"
+ ],
+ "gr": [
+  "Anafilaxia y reacciones cutáneas graves",
+  "Diarrea por Clostridioides difficile",
+  "Encefalopatía y convulsiones (en falla renal sin ajuste)",
+  "Anemia hemolítica inmune (vigilar si aparece anemia con Coombs positivo)",
+  "Neutropenia con cursos prolongados (otras fuentes)"
+ ],
+ "it": [
+  [
+   "Probenecid",
+   "Podría alargar niveles por menor secreción tubular (otras fuentes)"
+  ]
+ ],
+ "mon": [
+  "Función renal para ajustar dosis",
+  "Hemograma en cursos largos",
+  "Signos de hipersensibilidad",
+  "Diarrea"
+ ],
+ "pre": "Reacciones alérgicas cruzadas con otros β-lactámicos. Ajustar a la función renal para evitar neurotoxicidad. Si aparece anemia en tratamiento, evaluar hemólisis por fármaco.",
+ "pres": [
+  "Polvo para solución inyectable 600 mg (frasco)",
+  "Polvo para solución inyectable 400 mg (frasco)"
+ ],
+ "com": [
+  "Teflaro",
+  "Zinforo"
+ ],
+ "pe": [
+  "Es la única cefalosporina disponible en Colombia con actividad contra SARM: no la gastes donde sirve cefazolina u oxacilina.",
+  "Uso fuera de etiqueta en bacteriemia por SARM como rescate (a veces 600 mg cada 8 h); esa pauta no se contrastó en esta revisión.",
+  "No cubre Pseudomonas, Acinetobacter ni enterobacterias BLEE."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Teflaro (ceftarolina fosamil) información de prescripción (AbbVie, rev. nov 2024)",
+   "u": "https://www.rxabbvie.com/pdf/teflaro_pi.pdf",
+   "b": "indicaciones, dosis adultas y pediátricas por edad, tabla renal, preparación y estabilidad, advertencias, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30"
+}

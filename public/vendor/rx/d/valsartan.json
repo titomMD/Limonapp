@@ -27,63 +27,118 @@
   "ajuste_renal",
   "emb_evitar"
  ],
- "mech": "Bloquea el receptor AT1 de la angiotensina II. No eleva la bradicinina, por lo que casi no produce tos; el angioedema es raro pero posible.",
+ "et": "El sufijo «-sartán» identifica a los antagonistas del receptor de angiotensina II; «val-» alude a la valina, aminoácido que forma parte de su molécula.",
+ "mech": "Bloquea de forma selectiva el receptor AT1 de la angiotensina II, que media la vasoconstricción, la liberación de aldosterona, la retención de sodio y la hipertrofia. No toca la ECA, por eso no acumula bradicinina y casi no da tos. Baja la presión, la poscarga y el remodelado; en falla cardiaca reduce hospitalizaciones.",
+ "pk": {
+  "abs": "Biodisponibilidad ≈25 % (10 a 35 %); pico a las 2 a 4 h; la comida reduce el AUC ≈40 % (se puede dar con o sin comida)",
+  "vm": "≈6 h",
+  "met": "Mínimo",
+  "el": "≈83 % por heces (biliar) y ≈13 % por orina; la hemodiálisis no lo remueve"
+ },
  "ind": [
   {
-   "i": "Hipertensión",
-   "a": "80 a 160 mg VO al día; máximo 320 mg al día."
+   "i": "Hipertensión arterial (adultos y niños de 6 a 16 años)",
+   "a": "Inicio 80 o 160 mg VO una vez al día (si no hay depleción de volumen). Rango 80 a 320 mg una vez al día. Máximo 320 mg o agrega diurético. Efecto casi completo a las 2 semanas y máximo a las 4.",
+   "p": "6 a 16 años: inicio 1,3 mg/kg una vez al día (hasta 40 mg); rango 1,3 a 2,7 mg/kg una vez al día (hasta 160 mg). No recomendado en menores de 6 años ni con filtrado <30 mL/min/1,73 m² (etiqueta; la AAP 2017 da el mismo esquema). La suspensión extemporánea de 4 mg/mL da 1,6 veces más exposición que la tableta: recalcula al cambiar.",
+   "k": {
+    "lo": 1.3,
+    "hi": 2.7,
+    "int": "VO una vez al día (6 a 16 años)",
+    "maxd": "40 mg al inicio; 160 mg al día"
+   },
+   "pr": "Suspensión 4 mg/mL preparada con tabletas de 80 mg según la etiqueta (160 mL); dura 30 días a temperatura ambiente o 75 días refrigerada.",
+   "f": "Etiqueta FDA (DailyMed, AvKARE/Amneal 2026); AAP 2017 vía AAFP 2018"
   },
   {
-   "i": "Insuficiencia cardíaca",
-   "a": "Iniciar con 40 mg cada 12 h; subir hasta 160 mg cada 12 h."
+   "i": "Insuficiencia cardiaca clase II a IV de la NYHA (reduce hospitalizaciones)",
+   "a": "Inicio 40 mg cada 12 h. Sube a 80 mg y luego a 160 mg cada 12 h, o a la mayor dosis tolerada. Meta 160 mg cada 12 h; máximo 320 mg al día divididos. Considera reducir el diurético si hay hipotensión.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Después de infarto con falla o disfunción ventricular izquierda en paciente estable (reduce la mortalidad cardiovascular)",
+   "a": "Desde 12 h tras el infarto: 20 mg cada 12 h. Sube a 40 mg cada 12 h en 7 días y luego titula hasta la meta de 160 mg cada 12 h según tolerancia.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Cautela con depuración <30 mL/min.",
-  "h": "Reducir en hepatopatía leve a moderada.",
-  "e": "Contraindicado.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Sin ajuste en insuficiencia leve (60 a 90 mL/min) ni moderada (30 a 60 mL/min). Con depuración ≤30 mL/min no se ha establecido seguridad ni eficacia: úsalo con cautela. La hemodiálisis no lo remueve.",
+  "h": "Sin ajuste en hepatopatía leve a moderada (se elimina por bilis: cautela en obstrucción biliar). Sin recomendación en hepatopatía grave.",
+  "e": "Advertencia en recuadro: los fármacos del sistema renina-angiotensina usados en el 2.º y 3.er trimestre reducen la función renal fetal y aumentan la morbimortalidad fetal y neonatal (oligohidramnios). Suspéndelo en cuanto se detecte el embarazo.",
+  "l": "No se recomienda amamantar (está en la leche de ratas; sin datos en humanos).",
+  "g": "Sin ajuste por edad; vigila presión y función renal."
  },
  "ci": [
-  "Embarazo",
-  "Angioedema previo (relativa)",
-  "Uso con aliskireno en diabéticos"
+  "Hipersensibilidad a cualquier componente",
+  "Uso con aliskireno en diabéticos",
+  "Embarazo (advertencia en recuadro; suspender al detectarlo)"
  ],
  "fr": [
   "Mareo",
-  "Hiperpotasemia",
-  "Hipotensión"
+  "Hipotensión",
+  "Cefalea",
+  "Aumento de creatinina y de potasio",
+  "Fatiga"
  ],
  "gr": [
-  "Lesión renal aguda",
+  "Toxicidad fetal (advertencia en recuadro)",
+  "Hipotensión sintomática con depleción de volumen o sal",
   "Hiperpotasemia",
-  "Fetotoxicidad"
+  "Deterioro de la función renal o insuficiencia renal aguda (estenosis bilateral de arterias renales, falla cardiaca grave)",
+  "Angioedema (raro)"
  ],
  "it": [
   [
-   "Potasio y ahorradores de potasio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Potasio, ahorradores de potasio, trimetoprima y sustitutos de sal",
+   "Hiperpotasemia: vigila el potasio"
   ],
   [
-   "AINE",
-   "Efecto aditivo o interacción relevante; vigila."
+   "AINE, incluidos los inhibidores de COX-2",
+   "Menor efecto antihipertensivo y riesgo de lesión renal, sobre todo en ancianos o deshidratados"
   ],
   [
    "Litio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Sube el litio y su toxicidad: mide niveles"
+  ],
+  [
+   "IECA o aliskireno (doble bloqueo)",
+   "Más hipotensión, hiperpotasemia y daño renal; aliskireno contraindicado en diabéticos"
   ]
  ],
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio, sobre todo en falla cardiaca",
+  "Prueba de embarazo en mujeres en edad fértil"
+ ],
+ "ant": "No hay.",
+ "pre": "Advertencia en recuadro: toxicidad fetal. Corrige la depleción de volumen antes de iniciar. En falla cardiaca y posinfarto vigila potasio y creatinina.",
  "pres": [
   "Tabletas 40, 80, 160 y 320 mg"
  ],
+ "com": [
+  "Diovan"
+ ],
+ "pe": [
+  "Es el ARA II que forma parte del sacubitrilo/valsartán; no los combines.",
+  "Su absorción es baja y variable, por eso se dosifica dos veces al día en falla cardiaca."
+ ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de valsartán tabletas (DailyMed, AvKARE, fabricado por Amneal, ene 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8c61488-4219-dfcb-e053-2a95a90a98a4",
+   "b": "indicaciones, dosis en adultos y niños, falla cardiaca, posinfarto, ajuste renal y hepático, lactancia, farmacocinética"
+  },
+  {
+   "t": "Riley M y col. High Blood Pressure in Children and Adolescents, eTable A, basada en la guía AAP 2017 (American Family Physician, oct 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html",
+   "b": "dosis pediátrica inicial y máxima"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09CA03"

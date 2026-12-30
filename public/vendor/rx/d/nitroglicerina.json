@@ -30,67 +30,141 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Libera óxido nítrico, que relaja el músculo liso venoso (sobre todo) y arterial: baja la precarga y la demanda de oxígeno del miocardio y dilata las coronarias. La tolerancia aparece con el uso continuo.",
+ "mech": "Profármaco que libera óxido nítrico; este activa la guanilato ciclasa soluble y sube el GMPc, que relaja el músculo liso. A dosis bajas predomina la venodilatación (baja la precarga y la presión de llenado, y con ellas la demanda de oxígeno del miocardio); a dosis más altas dilata también arteriolas y coronarias epicárdicas. Con uso continuo aparece tolerancia, por lo que las formas de mantenimiento necesitan un intervalo libre de nitrato.",
  "ind": [
   {
-   "i": "Angina y síndrome coronario agudo",
-   "a": "Sublingual 0,3 a 0,6 mg cada 5 min hasta 3 dosis. IV: iniciar con 5 a 10 mcg/min y subir 5 a 10 mcg/min cada 3 a 5 min según el dolor y la presión (hasta 200 mcg/min)."
+   "i": "Alivio agudo de la crisis de angina, o profilaxis inmediata antes de una actividad que la desencadena (tabletas sublinguales)",
+   "a": "1 tableta (0,3 a 0,6 mg; la habitual es 0,4 mg) sublingual o en el carrillo al primer síntoma, sentado; repite cada 5 min hasta el alivio, máximo 3 tabletas en 15 min. Si el dolor sigue tras 3 tabletas o es distinto al habitual, consulta de urgencia. Profilaxis: 1 tableta 5 a 10 min antes de la actividad.",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
+   "pr": "No tragar ni masticar: dejar disolver. Con boca seca, un sorbo de agua antes. Guarda las tabletas en su frasco de vidrio original bien cerrado.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Edema agudo de pulmón y crisis hipertensiva",
-   "a": "IV 10 a 20 mcg/min, subir cada 5 min hasta el efecto; en edema agudo pueden usarse bolos de 100 a 400 mcg con vigilancia."
+   "i": "Angina que no responde a nitroglicerina sublingual ni a betabloqueador, incluido el síndrome coronario agudo (IV)",
+   "a": "Infusión IV con equipo no adsorbente: inicio 5 mcg/min; sube 5 mcg/min cada 3 a 5 min; si a 20 mcg/min no hay respuesta, sube de 10 en 10 o de 20 en 20 mcg/min. Cuando aparece respuesta, haz aumentos más pequeños y espaciados. No hay un techo fijo en la etiqueta; algunos pacientes necesitan dosis 10 a 100 veces mayores que la inicial. En la práctica rara vez se pasa de 200 mcg/min (sin verificar).",
+   "p": "No establecida (etiqueta). La literatura publicada usa 0,5 a 5 mcg/kg/min (citado en la etiqueta).",
+   "pr": "Viene premezclada en dextrosa al 5 % (100, 200 o 400 mcg/mL) o en ampolla de 5 mg/mL que se diluye en dextrosa al 5 % o salina 0,9 % (por ejemplo 50 mg en 250 mL = 200 mcg/mL). Usa bomba y equipo que no sea de PVC; evita filtros en línea que la adsorben. Cálculo: mL/h = dosis (mcg/min) x 60 / concentración (mcg/mL). Al cambiar de concentración, purga la línea con la nueva solución. No mezcles con otros fármacos.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hipertensión perioperatoria, falla cardíaca en el infarto agudo e inducción de hipotensión controlada en cirugía (IV)",
+   "a": "Mismo esquema IV: inicio 5 mcg/min con aumentos de 5 mcg/min cada 3 a 5 min y luego de 10 a 20 mcg/min, guiado por presión arterial, frecuencia y, si se tiene, presión en cuña.",
+   "p": "No establecida (etiqueta); 0,5 a 5 mcg/kg/min en publicaciones citadas por la etiqueta.",
+   "pr": "Igual que en la indicación anterior.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Falla cardíaca aguda con congestión y presión sistólica >110 mmHg, y edema agudo de pulmón hipertensivo (uso fuera de etiqueta, según guías ESC/AHA de falla cardíaca)",
+   "a": "IV 10 a 20 mcg/min y sube hasta 200 mcg/min según la presión. En edema pulmonar hipertensivo se han usado bolos de 400 a 1.000 mcg o dosis sublinguales repetidas con vigilancia estrecha (sin verificar).",
+   "f": "Guías de falla cardíaca (sin verificar)"
+  },
+  {
+   "i": "Profilaxis de angina estable (parche transdérmico)",
+   "a": "Parche una vez al día, puesto 12 a 14 h y retirado, para dejar 10 a 12 h libres de nitrato y evitar la tolerancia; cambia de sitio cada día. La dosis inicial habitual es 0,2 a 0,4 mg/h (sin verificar).",
+   "p": "No establecida.",
+   "f": "MedlinePlus (NLM)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Si es necesario.",
-  "l": "Compatible.",
-  "g": "Más hipotensión."
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Datos humanos limitados; estudios en animales sin efectos adversos. Úsala si es claramente necesaria.",
+  "l": "No estudiada; se desconoce si pasa a la leche. Valora beneficio y riesgo.",
+  "g": "Inicia en la parte baja del rango: más hipotensión ortostática."
  },
  "ci": [
-  "Uso de inhibidores de PDE5 (sildenafilo, tadalafilo) en las últimas 24 a 48 h",
-  "Hipotensión grave o hipovolemia",
-  "Infarto de ventrículo derecho",
-  "Estenosis aórtica grave o miocardiopatía hipertrófica obstructiva",
-  "Presión intracraneal elevada"
+  "Uso de inhibidores de PDE5 (sildenafilo, tadalafilo, vardenafilo, avanafilo) o de riociguat",
+  "Hipotensión grave, choque o falla circulatoria aguda",
+  "Anemia grave (sublingual)",
+  "Presión intracraneal elevada",
+  "Taponamiento pericárdico, miocardiopatía restrictiva o pericarditis constrictiva (IV)",
+  "Hipersensibilidad a nitratos",
+  "Precaución en infarto de ventrículo derecho, estenosis aórtica o mitral grave y miocardiopatía hipertrófica obstructiva (más hipotensión o más angina)"
  ],
  "fr": [
-  "Cefalea",
-  "Hipotensión",
-  "Mareo",
+  "Cefalea (dependiente de dosis, cede con el uso)",
+  "Hipotensión y mareo, sobre todo de pie",
+  "Rubor",
   "Taquicardia refleja"
  ],
  "gr": [
-  "Hipotensión grave y síncope",
-  "Metahemoglobinemia con dosis muy altas"
+  "Hipotensión grave, síncope y choque incluso con dosis pequeñas",
+  "Bradicardia paradójica con empeoramiento de la angina",
+  "Tolerancia y tolerancia cruzada con otros nitratos",
+  "Metahemoglobinemia con dosis muy altas (otras fuentes)",
+  "Sobrecarga de volumen con la infusión"
  ],
  "it": [
   [
-   "Sildenafilo, tadalafilo y riociguat",
-   "hipotensión grave"
+   "Inhibidores de PDE5 y riociguat",
+   "Contraindicados: hipotensión grave, síncope, isquemia"
+  ],
+  [
+   "Antihipertensivos, betabloqueadores, calcioantagonistas, antidepresivos tricíclicos, alcohol",
+   "Hipotensión aditiva, ortostatismo marcado con calcioantagonistas"
   ],
   [
    "Heparina",
-   "puede reducir su efecto"
+   "Dosis altas de nitroglicerina IV pueden causar resistencia a la heparina; vigila el TTPa"
   ],
   [
-   "Otros vasodilatadores y alcohol",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Ergotamina",
+   "Evitar: antagoniza el efecto y aumenta la ergotamina"
+  ],
+  [
+   "Aspirina a dosis altas (1.000 mg)",
+   "Aumenta la exposición a nitroglicerina"
   ]
  ],
  "pres": [
-  "Tabletas sublinguales 0,4 mg",
-  "Ampolla 5 mg/mL y 50 mg/10 mL",
-  "Parche transdérmico"
+  "Tabletas sublinguales 0,3; 0,4 y 0,6 mg",
+  "Ampolla 5 mg/mL para diluir",
+  "Premezcla en dextrosa al 5 % 100, 200 y 400 mcg/mL (frasco de vidrio)",
+  "Parche transdérmico (varias potencias en mg/h)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de nitroglicerina en dextrosa al 5 % inyectable (DailyMed, HealthFirst, fabricante Baxter, dic 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b98d1fc-44b2-08a1-e053-2991aa0af3ab",
+   "b": "indicaciones IV, dosis inicial y titulación, PVC, pediatría, contraindicaciones, interacciones, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de nitroglicerina tabletas sublinguales (DailyMed, Golden State Medical Supply/Ingenus, PI 9/2022, act. feb 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df52ab34-e44c-46f3-8c44-2c1bcb93f28e",
+   "b": "dosis sublingual, máximo en 15 min, profilaxis, contraindicaciones, advertencias, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Nitroglicerina transdérmica (MedlinePlus, NLM, rev. jun 2024)",
+   "u": "https://medlineplus.gov/druginfo/meds/a601085.html",
+   "b": "uso del parche 12 a 14 h con intervalo libre"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Nitroglicerina» une «nitro» (grupos nitrato, del griego nitron, salitre) y «glicerina» (del griego glykeros, dulce). Se sintetizó en 1847 y es la base de la dinamita de Nobel; los obreros con cefalea los lunes y angina los fines de semana dieron la primera pista de su efecto vascular.",
+ "pk": {
+  "abs": "Sublingual: inicio en 1 a 3 min, pico a los 5 min, biodisponibilidad ≈40 % variable. IV inmediata. El PVC de los equipos adsorbe 20 a 60 % del fármaco",
+  "vm": "≈2 a 3 min (dinitratos activos ≈32 a 36 min)",
+  "met": "Muy rápido, hepático y extrahepático (glóbulos rojos, pared vascular) a dinitratos y mononitratos",
+  "el": "Metabolismo; metabolitos por orina"
+ },
+ "prep": "IV: frasco de vidrio premezclado; protégelo de la luz hasta usarlo y no lo congeles. El PVC adsorbe nitroglicerina: con equipo no adsorbente las dosis son menores que las de estudios antiguos con PVC. La dextrosa sin electrolitos no debe pasar por el mismo equipo que la sangre.",
+ "mon": [
+  "Presión arterial y frecuencia cardíaca continuas con la infusión",
+  "Dolor torácico y ECG",
+  "Presión en cuña si se tiene",
+  "Cefalea y ortostatismo"
+ ],
+ "pre": "Pregunta siempre por sildenafilo, tadalafilo o vardenafilo antes de darla. Cuidado con hipovolemia, infarto de ventrículo derecho y estenosis aórtica grave. En infusión, el equipo de PVC cambia la dosis real.",
+ "pe": [
+  "Si el dolor no cede con 3 tabletas en 15 min, trátalo como síndrome coronario agudo.",
+  "Venodilatador antes que arteriodilatador: por eso baja la precarga y alivia la congestión pulmonar.",
+  "La tolerancia se evita con un intervalo diario libre de nitrato en los esquemas crónicos."
+ ],
  "co": {
   "q": [
    "C01DA02"

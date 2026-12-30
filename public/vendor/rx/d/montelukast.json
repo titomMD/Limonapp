@@ -23,24 +23,40 @@
  "via": [
   "vo"
  ],
- "al": [],
- "mech": "Bloquea el receptor CysLT1 de los cisteinil-leucotrienos y reduce la broncoconstricción, el edema de la vía aérea y la rinitis alérgica.",
+ "al": [
+  "depresion"
+ ],
+ "mech": "Antagonista selectivo del receptor CysLT1 de los cisteinil-leucotrienos (LTC4, LTD4, LTE4). Estos mediadores, liberados por mastocitos y eosinófilos, producen broncoconstricción, edema, moco y reclutamiento de eosinófilos en la vía aérea y la nariz. Al bloquearlos, el montelukast reduce el broncoespasmo (incluido el inducido por ejercicio) y los síntomas de rinitis, pero es menos eficaz que un corticoide inhalado como control del asma.",
  "ind": [
   {
-   "i": "Asma leve persistente y rinitis alérgica",
-   "a": "10 mg VO por la noche.",
-   "p": "2 a 5 años: 4 mg; 6 a 14 años: 5 mg; ≥15 años: 10 mg, una vez por la noche."
+   "i": "Asma: profilaxis y tratamiento crónico, desde los 12 meses",
+   "a": "15 años o más: 10 mg VO una vez al día por la noche.",
+   "p": "12 a 23 meses: 1 sobre de granulado de 4 mg una vez al día. 2 a 5 años: 4 mg (tableta masticable o granulado). 6 a 14 años: 5 mg tableta masticable. Siempre una vez al día, en la noche. Menores de 12 meses: no establecido.",
+   "pr": "Granulado: úsalo dentro de los 15 min de abrir el sobre.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Prevención de la broncoconstricción inducida por el ejercicio, desde los 6 años",
+   "a": "15 años o más: 10 mg VO en dosis única al menos 2 h antes del ejercicio. No des otra dosis en las 24 h siguientes. Quien ya lo toma a diario por otra indicación no debe tomar una dosis extra.",
+   "p": "6 a 14 años: 5 mg tableta masticable, al menos 2 h antes del ejercicio, sin repetir en 24 h. Menores de 6 años: no establecido.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Rinitis alérgica estacional (desde 2 años) y perenne (desde 6 meses), solo si no hay respuesta o no se toleran otras opciones",
+   "a": "15 años o más: 10 mg VO una vez al día. La FDA pide reservarlo en rinitis para quien no responde a otros tratamientos (antihistamínicos, corticoides nasales) o no los tolera, por el riesgo neuropsiquiátrico.",
+   "p": "Perenne de 6 a 23 meses: 1 sobre de granulado de 4 mg una vez al día. 2 a 5 años: 4 mg. 6 a 14 años: 5 mg. Rinitis estacional en menores de 2 años: no establecido.",
+   "f": "Etiqueta FDA (DailyMed) y comunicado de seguridad FDA 2020"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste (casi no se elimina por orina).",
+  "h": "Sin ajuste en hepatopatía leve a moderada (en cirrosis el AUC sube ≈41 %). Hepatopatía grave o hepatitis: no estudiado (etiqueta).",
+  "e": "La etiqueta consultada lo clasifica B; se han reportado raros defectos de extremidades sin causalidad demostrada. Úsalo solo si es claramente necesario.",
+  "l": "Pasa a la leche en ratas; se desconoce en humanos: precaución (etiqueta).",
+  "g": "Sin ajuste; la vida media es algo más larga."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
   "Cefalea",
@@ -48,25 +64,68 @@
   "Infección respiratoria alta"
  ],
  "gr": [
-  "Efectos neuropsiquiátricos (agitación, pesadillas, depresión, ideación suicida: advertencia)",
-  "Síndrome de Churg-Strauss al reducir corticoides"
+  "Eventos neuropsiquiátricos graves (advertencia en recuadro FDA 2020): agitación, agresividad, depresión, alteraciones del sueño, pesadillas, alucinaciones, ideación y conducta suicida; pueden aparecer con o sin antecedentes y persistir al suspenderlo",
+  "Eosinofilia sistémica con vasculitis tipo Churg-Strauss, a veces al bajar corticoides orales",
+  "Lesión hepática (colestásica, hepatocelular o mixta), rara",
+  "Reacciones de hipersensibilidad (anafilaxia, angioedema)"
  ],
  "it": [
   [
-   "Fenobarbital y rifampicina",
-   "bajan los niveles"
+   "Fenobarbital, rifampicina (inductores potentes)",
+   "Bajan el montelukast (fenobarbital ≈40 %); no se ajusta dosis pero vigila respuesta"
+  ],
+  [
+   "Gemfibrozilo",
+   "Sube la exposición ≈4,4 veces; no requiere ajuste"
+  ],
+  [
+   "Teofilina, prednisona, anticonceptivos, warfarina, digoxina",
+   "Sin ajuste de dosis"
   ]
  ],
  "pres": [
-  "Tabletas 4, 5 y 10 mg"
+  "Tabletas recubiertas 10 mg",
+  "Tabletas masticables 4 y 5 mg",
+  "Granulado 4 mg en sobres"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de montelukast sódico tabletas 10 mg (DailyMed, Ajanta Pharma, reempacado por Proficient Rx, 1/2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=901385e5-7384-4c28-a36a-7dd84c36f5fd",
+   "b": "indicaciones y dosis por edad (asma, broncoconstricción por ejercicio, rinitis estacional y perenne), contraindicaciones, advertencias, interacciones, embarazo, hepatopatía, farmacocinética, presentaciones"
+  },
+  {
+   "t": "FDA requiere advertencia en recuadro sobre efectos neuropsiquiátricos graves del montelukast (FDA Drug Safety Communication, 4/03/2020)",
+   "u": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+   "b": "advertencia en recuadro neuropsiquiátrica; reservar en rinitis alérgica para quien no responde o no tolera otras opciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Montelukast: el sufijo «-lukast» identifica a los antagonistas de receptores de leucotrienos (zafirlukast, pranlukast); «leu-» viene de leucotrieno, de «leukós» (blanco), porque se describieron en los leucocitos.",
+ "pk": {
+  "abs": "Oral; biodisponibilidad de la tableta de 10 mg 64 % (etiqueta)",
+  "vm": "2,7 a 5,5 h en adultos jóvenes; 7,4 h en cirrosis (etiqueta)",
+  "met": "Hepático extenso, sobre todo CYP2C8, con CYP3A4 y CYP2C9 (etiqueta)",
+  "el": "Biliar casi exclusiva (86 % en heces, <0,2 % en orina) (etiqueta)"
+ },
+ "mon": [
+  "Cambios de ánimo, conducta, sueño o ideación suicida (pregunta en cada control; suspende si aparecen)",
+  "Control del asma"
+ ],
+ "pre": "Advertencia en recuadro (FDA 2020): efectos neuropsiquiátricos graves, incluida conducta suicida. Valora riesgo y beneficio antes de recetarlo y explica a la familia qué vigilar. No sirve en la crisis aguda. No reemplaces de golpe un corticoide inhalado u oral. Las tabletas masticables de 4 y 5 mg contienen fenilalanina (cuidado en fenilcetonuria). Quien es sensible a la aspirina debe seguir evitando aspirina y AINE.",
+ "com": [
+  "Singulair"
+ ],
+ "pe": [
+  "Una sola dosis al día en la noche aunque tenga asma y rinitis.",
+  "En rinitis no es de primera línea: primero corticoide nasal o antihistamínico.",
+  "Pregunta por pesadillas, irritabilidad o tristeza en cada control, sobre todo en niños."
+ ],
  "co": {
   "q": [
    "R03DC03"

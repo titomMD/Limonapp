@@ -22,25 +22,37 @@
  "via": [
   "inh"
  ],
- "al": [],
- "mech": "Combina un corticoide inhalado (fluticasona) con un agonista β2 de acción prolongada (salmeterol). No se usa como rescate: el salmeterol tarda en actuar.",
+ "al": [
+  "cyp"
+ ],
+ "mech": "Combina un corticoide inhalado (fluticasona propionato), que reduce la inflamación eosinofílica de la vía aérea al regular la transcripción de genes inflamatorios, con un agonista beta-2 de acción prolongada (salmeterol), que relaja el músculo liso bronquial por 12 h. El salmeterol tiene una cadena lateral larga que lo ancla cerca del receptor, por eso dura tanto pero tarda en empezar (10 a 20 min): no sirve como rescate. El LABA nunca debe usarse sin corticoide en asma, porque solo aumenta el riesgo de eventos graves.",
  "ind": [
   {
-   "i": "Asma persistente y EPOC (según el paso de tratamiento)",
-   "a": "Una inhalación de 250/50 mcg (o 500/50 mcg en EPOC) cada 12 h; enjuagar la boca.",
-   "p": "Mayores de 4 años: 100/50 mcg una inhalación cada 12 h."
+   "i": "Asma persistente no controlada con corticoide inhalado solo, o que amerita corticoide inhalado más LABA, en adultos y adolescentes de 12 años o más",
+   "a": "Diskus (polvo seco): 1 inhalación cada 12 h (mañana y noche). La concentración inicial (100/50, 250/50 o 500/50 mcg) se escoge según la gravedad, la dosis previa de corticoide inhalado y el control. Máximo 500/50 mcg cada 12 h. Si no hay respuesta a las 2 semanas, se puede subir a la siguiente concentración. No pasar de 1 inhalación cada 12 h ni dar dosis extra; para síntomas entre dosis usa un beta-2 de acción corta.",
+   "p": "4 a 11 años (no controlados con corticoide inhalado): 100/50 mcg, 1 inhalación cada 12 h. Menores de 4 años: no aprobado (etiqueta).",
+   "pr": "Enjuaga la boca con agua y escupe después de cada inhalación (reduce candidiasis y disfonía). No se usa con espaciador (es polvo seco).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "EPOC: mantenimiento de la obstrucción al flujo aéreo (bronquitis crónica, enfisema) y reducción de exacerbaciones",
+   "a": "250/50 mcg, 1 inhalación cada 12 h. Es la única dosis aprobada en EPOC; la de 500/50 mcg no mostró más eficacia que 250/50 mcg en EPOC (etiqueta).",
+   "p": "No aplica.",
+   "pr": "Enjuaga la boca después de cada uso.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste; no hay estudios formales en falla renal (etiqueta).",
+  "h": "Ambos se eliminan por el hígado: vigila signos de exceso de corticoide y de efectos beta-2 en hepatopatía (etiqueta).",
+  "e": "Datos humanos insuficientes; en animales solo hubo efectos con exposiciones muy altas. El asma mal controlada tiene riesgos perinatales, así que no se suspende sin reemplazo y se vigila de cerca. Durante el trabajo de parto, solo si el beneficio supera el riesgo (el beta-2 puede frenar las contracciones) (etiqueta).",
+  "l": "Sin datos en leche humana; los niveles plasmáticos tras inhalación son bajos, así que es probable que pase poco a la leche. Valora beneficio y riesgo (etiqueta).",
+  "g": "Sin ajuste de dosis; más riesgo de neumonía en EPOC mayores de 65 años y de efectos cardiovasculares (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Uso como único tratamiento de un ataque agudo"
+  "Tratamiento primario del estado asmático u otras crisis agudas de asma o EPOC que requieren medidas intensivas",
+  "Hipersensibilidad grave a las proteínas de la leche (el polvo lleva lactosa)",
+  "Hipersensibilidad a fluticasona, salmeterol o a cualquier excipiente"
  ],
  "fr": [
   "Candidiasis oral",
@@ -49,31 +61,81 @@
   "Palpitaciones"
  ],
  "gr": [
-  "Neumonía en EPOC",
-  "Supresión suprarrenal con dosis altas",
-  "Taquicardia"
+  "Eventos graves relacionados con el asma (hospitalización, intubación, muerte) con LABA sin corticoide",
+  "Neumonía e infecciones respiratorias bajas (más en EPOC y mayores de 65 años)",
+  "Supresión suprarrenal e hipercorticismo con dosis altas o con inhibidores de CYP3A4; insuficiencia suprarrenal al pasar de corticoide oral a inhalado",
+  "Broncoespasmo paradójico",
+  "Reacciones de hipersensibilidad inmediata",
+  "Efectos cardiovasculares (taquicardia, arritmias, prolongación del QT) y del SNC",
+  "Hipopotasemia e hiperglucemia",
+  "Disminución de la densidad mineral ósea, glaucoma y cataratas",
+  "Retraso del crecimiento en niños",
+  "Eosinofilia y vasculitis tipo Churg-Strauss (raro)"
  ],
  "it": [
   [
-   "Ritonavir y cobicistat",
-   "aumentan mucho la fluticasona sistémica"
+   "Inhibidores potentes de CYP3A4 (ritonavir, cobicistat, ketoconazol, itraconazol, claritromicina)",
+   "No se recomienda combinarlos: suben mucho la fluticasona (síndrome de Cushing, supresión suprarrenal) y el salmeterol (efectos cardiovasculares)"
   ],
   [
-   "Betabloqueadores no selectivos",
-   "antagonizan el efecto"
+   "IMAO y antidepresivos tricíclicos",
+   "Usar con extrema precaución, también hasta 2 semanas después de suspenderlos: potencian el efecto vascular del salmeterol"
+  ],
+  [
+   "Otros LABA (formoterol, otros combinados)",
+   "No usarlos a la vez: sobredosis de beta-2"
+  ],
+  [
+   "Betabloqueadores",
+   "Bloquean la broncodilatación y pueden causar broncoespasmo grave; si son imprescindibles, usa uno cardioselectivo con cuidado"
+  ],
+  [
+   "Diuréticos no ahorradores de potasio",
+   "Empeoran la hipopotasemia y los cambios del EKG"
   ]
  ],
  "pres": [
-  "Inhalador 125/25, 250/25 mcg",
-  "Polvo seco 100/50, 250/50 y 500/50 mcg"
+  "Polvo seco (Diskus) 100/50, 250/50 y 500/50 mcg por inhalación",
+  "Inhalador presurizado 50/25, 125/25 y 250/25 mcg por disparo"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Advair Diskus (fluticasona propionato y salmeterol, polvo para inhalar) (DailyMed, A-S Medication Solutions, revisada 4/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf306656-0d4c-4edd-9d6a-3471f99484e6",
+   "b": "indicaciones, dosis en asma (4 años o más) y EPOC, máximos, contraindicaciones, advertencias, interacciones, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Fluticasona: de «fluor» (lleva átomos de flúor) y el sufijo «-casona» de los corticoides tópicos. Salmeterol: de «sal» (saligenina, el núcleo del salbutamol) y «-terol», sufijo de los agonistas beta-2.",
+ "pk": {
+  "abs": "Inhalada; la biodisponibilidad sistémica de la fluticasona es baja porque casi no se absorbe por vía oral (lo que se traga se pierde por primer paso)",
+  "vm": "Fluticasona ≈8 h tras inhalación; salmeterol ≈5,5 h (otras fuentes)",
+  "met": "Hepático por CYP3A4 (ambos)",
+  "el": "Fecal principalmente"
+ },
+ "mon": [
+  "Control del asma (síntomas, uso de rescate, espirometría)",
+  "Boca: candidiasis y disfonía",
+  "Signos de neumonía en EPOC",
+  "Crecimiento en niños",
+  "Densidad ósea y ojos (glaucoma, cataratas) con uso prolongado"
+ ],
+ "pre": "No es medicamento de rescate. No lo inicies durante una crisis que empeora con rapidez. Si el paciente necesita más rescate de lo habitual, es señal de deterioro y hay que reevaluar. Al pasar de corticoide oral a inhalado puede haber insuficiencia suprarrenal: retira el oral despacio.",
+ "com": [
+  "Seretide",
+  "Advair"
+ ],
+ "pe": [
+  "Siempre con corticoide: un LABA solo en asma aumenta la mortalidad.",
+  "No se da como rescate: el salmeterol tarda en empezar a actuar.",
+  "Enjuagar y escupir después de cada uso previene la candidiasis.",
+  "En EPOC la dosis es 250/50 cada 12 h; más fluticasona solo suma neumonía."
+ ],
  "co": {
   "q": [
    "R03AK06"

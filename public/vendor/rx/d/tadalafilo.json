@@ -4,7 +4,10 @@
  "g": [
   "Tadalafilo",
   "Tadalafil",
-  "Cialis"
+  "Cialis",
+  "Adcirca",
+  "Irtal",
+  "Tadet"
  ],
  "atc": [
   "G04BE08"
@@ -13,11 +16,15 @@
  "mc": "pde5",
  "us": [
   "erectil",
-  "lut"
+  "lut",
+  "htp"
  ],
  "es": [
   "urologia",
-  "medint"
+  "medint",
+  "cardio",
+  "neumo",
+  "pediatria"
  ],
  "via": [
   "vo"
@@ -36,31 +43,41 @@
  "ind": [
   {
    "i": "Disfunción eréctil a demanda",
-   "a": "10 mg VO antes de la actividad sexual; ajustar entre 5 y 20 mg; máximo una vez al día. El efecto puede durar hasta 36 h.",
-   "p": "No indicado en niños."
+   "a": "10 mg VO antes de la actividad sexual; ajustar a 5 o 20 mg; máximo 1 vez al día. El efecto dura hasta 36 h.\nDepuración 30 a 50 mL/min: empezar con 5 mg, máximo 10 mg cada 48 h. <30 o hemodiálisis: máximo 5 mg cada 72 h. Child-Pugh A o B: máximo 10 mg; C: no recomendado. Con inhibidor potente de CYP3A4 (ketoconazol, ritonavir): máximo 10 mg cada 72 h.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (drugs.com, jun 2026)"
   },
   {
    "i": "Disfunción eréctil en toma diaria",
-   "a": "2,5 a 5 mg VO una vez al día.",
-   "p": "No indicado."
+   "a": "2,5 mg VO una vez al día, puede subirse a 5 mg, a la misma hora y sin relación con la actividad sexual. Depuración <30: no recomendado. Con inhibidor potente de CYP3A4: máximo 2,5 mg al día.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (drugs.com, jun 2026)"
   },
   {
-   "i": "Hiperplasia prostática benigna (con o sin disfunción eréctil)",
-   "a": "5 mg VO una vez al día.",
-   "p": "No indicado."
+   "i": "Hiperplasia prostática benigna, sola o con disfunción eréctil",
+   "a": "5 mg VO una vez al día. Al iniciar junto con finasterida: 5 mg al día hasta 26 semanas.\nDepuración 30 a 50: empezar con 2,5 mg y subir a 5 mg según respuesta. <30: no recomendado. No combinar con alfabloqueadores para HBP.",
+   "p": "No aplica.",
+   "f": "Etiqueta FDA (drugs.com, jun 2026)"
+  },
+  {
+   "i": "Hipertensión arterial pulmonar (grupo 1 OMS, clase funcional II y III) (Adcirca)",
+   "a": "40 mg VO una vez al día (2 tabletas de 20 mg juntas).\nFalla renal leve a moderada: empezar con 20 mg y subir a 40 mg; grave: no recomendado. Child-Pugh A o B: considerar inicio con 20 mg; C: no recomendado. No recomendado con ritonavir u otro inhibidor potente de CYP3A4.",
+   "p": "2 a 17 años (ficha técnica europea): ≥40 kg, 40 mg una vez al día; <40 kg, 20 mg una vez al día (tableta o 10 mL de suspensión 2 mg/mL). Falla renal o hepática leve a moderada en <40 kg: iniciar 10 mg y subir a 20 mg. No recomendado en menores de 2 años.",
+   "f": "Ficha técnica EMA Adcirca (emc, ene 2026)"
   }
  ],
  "aj": {
-  "r": "A demanda: depuración 30 a 50, empezar con 5 mg (máximo 10 mg cada 48 h); <30 o hemodiálisis, máximo 5 mg cada 72 h. En toma diaria con depuración <30: no recomendado.",
-  "h": "Child-Pugh B: máximo 10 mg a demanda; C: no recomendado.",
-  "e": "No aplica (uso en hombres).",
-  "l": "No aplica.",
+  "r": "Ver cada indicación. Disfunción eréctil a demanda: depuración 30 a 50, inicio 5 mg y máximo 10 mg cada 48 h; <30 o hemodiálisis, máximo 5 mg cada 72 h. Toma diaria (DE): no recomendada con <30. HBP: 30 a 50, inicio 2,5 mg; <30 no recomendado. HAP: leve a moderada inicio 20 mg; grave no recomendado.",
+  "h": "Child-Pugh A o B: máximo 10 mg a demanda; toma diaria con precaución; HAP considerar 20 mg de inicio. Child-Pugh C: no recomendado.",
+  "e": "En HAP: datos limitados; evitar salvo necesidad (ficha técnica). En las demás indicaciones no aplica (uso en hombres).",
+  "l": "En HAP: no se recomienda durante la lactancia por falta de datos.",
   "g": "Sin ajuste por edad; ajustar por función renal y hepática."
  },
  "ci": [
-  "Nitratos de cualquier forma (incluye nitroglicerina sublingual)",
-  "Riociguat",
-  "Hipersensibilidad a tadalafilo"
+  "Nitratos orgánicos de cualquier forma (incluye nitroglicerina sublingual)",
+  "Estimuladores de la guanilato ciclasa (riociguat)",
+  "Hipersensibilidad grave a tadalafilo",
+  "Ficha técnica europea (Adcirca): infarto en los últimos 90 días, hipotensión grave <90/50 mmHg, pérdida de visión de un ojo por NAION"
  ],
  "fr": [
   "Cefalea",
@@ -78,7 +95,7 @@
  "it": [
   [
    "Nitratos",
-   "Hipotensión grave; contraindicado. Esperar al menos 48 h tras el tadalafilo antes de un nitrato (a demanda). En toma diaria no hay ventana segura mientras dure el tratamiento"
+   "Hipotensión grave; contraindicado. Si se necesita un nitrato en una emergencia vital, esperar al menos 48 h tras la última dosis de tadalafilo"
   ],
   [
    "Riociguat",
@@ -86,15 +103,19 @@
   ],
   [
    "Alfabloqueadores",
-   "No se recomienda en HBP; hipotensión ortostática aditiva"
+   "En DE, empezar con la menor dosis y con el alfabloqueador ya estable; no recomendado para HBP"
   ],
   [
    "Inhibidores potentes de CYP3A4 (ketoconazol, ritonavir)",
-   "Suben el nivel; reducir dosis"
+   "A demanda máximo 10 mg cada 72 h; diaria máximo 2,5 mg; HAP no recomendado con ritonavir"
   ],
   [
-   "Inductores de CYP3A4 (rifampicina)",
-   "Bajan el efecto"
+   "Inductores de CYP3A4 (rifampicina, bosentán)",
+   "Bajan el efecto (el bosentán redujo el AUC un 42 %)"
+  ],
+  [
+   "Alcohol en exceso (5 unidades o más) y antihipertensivos",
+   "Hipotensión y mareo"
   ]
  ],
  "mon": [
@@ -105,10 +126,16 @@
  ],
  "pre": "Nunca con nitratos. Erección de más de 4 horas es urgencia. No combinar con alfabloqueadores en HBP.",
  "pres": [
-  "Tabletas 2,5, 5, 10 y 20 mg"
+  "Tabletas 2,5, 5, 10 y 20 mg",
+  "Tabletas orodispersables y láminas dispersables 5, 10 y 20 mg (Colombia)",
+  "Suspensión oral 2 mg/mL (Europa)"
  ],
  "com": [
-  "Cialis"
+  "Cialis",
+  "Adcirca",
+  "Irtal",
+  "Tadet",
+  "Invictus"
  ],
  "pe": [
   "Su vida media larga da una ventana de hasta 36 h y permite la toma diaria.",
@@ -122,17 +149,22 @@
  },
  "src": [
   {
-   "t": "Etiqueta de tadalafilo (drugs.com)",
+   "t": "Etiqueta de tadalafilo tabletas (drugs.com, rev. jun 2026)",
    "u": "https://www.drugs.com/pro/tadalafil.html",
-   "b": "dosis, farmacología, seguridad"
+   "b": "dosis DE, HBP, ajustes renal y hepático, CYP3A4, alfabloqueadores, nitratos, contraindicaciones"
+  },
+  {
+   "t": "Ficha técnica de Adcirca 20 mg (EMA, emc, rev. 27 ene 2026)",
+   "u": "https://www.medicines.org.uk/emc/product/5745/smpc",
+   "b": "hipertensión pulmonar en adultos y niños de 2 años o más, ajustes, contraindicaciones"
   },
   {
    "t": "MediSearch (consulta compartida, 28 oct 2026)",
    "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
-   "b": "contraste de puntos específicos"
+   "b": "contraste de puntos específicos (fuente previa, no reabierta)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "G04BE08"

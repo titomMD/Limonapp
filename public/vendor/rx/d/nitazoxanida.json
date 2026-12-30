@@ -22,37 +22,40 @@
   "vo"
  ],
  "al": [],
- "mech": "Interfiere con la enzima piruvato-ferredoxina oxidorreductasa de anaerobios y protozoos. Activa contra Giardia, Cryptosporidium y algunos helmintos.",
+ "mech": "Tiazólida antiprotozoaria. Su metabolito activo, la tizoxanida, interfiere con la reacción de transferencia de electrones dependiente de la enzima piruvato-ferredoxina oxidorreductasa (PFOR), esencial para el metabolismo energético anaerobio de Giardia y Cryptosporidium.",
  "ind": [
   {
-   "i": "Diarrea por Giardia o Cryptosporidium",
-   "a": "500 mg VO cada 12 h con comida por 3 días.",
-   "p": "1 a 3 años: 100 mg cada 12 h; 4 a 11 años: 200 mg cada 12 h; ≥12 años: 500 mg cada 12 h; por 3 días."
+   "i": "Diarrea por Giardia lamblia o Cryptosporidium parvum (no demostrada eficaz para Cryptosporidium en VIH o inmunodeficiencia)",
+   "a": "12 años o más: 500 mg VO (1 tableta o 25 mL de suspensión) cada 12 h con comida por 3 días.",
+   "p": "Cada 12 h con comida por 3 días, solo suspensión de 100 mg/5 mL:\n- 1 a 3 años: 5 mL (100 mg)\n- 4 a 11 años: 10 mL (200 mg)\n- 12 años o más: 25 mL (500 mg) o 1 tableta\nNo dar tabletas a menores de 12 años. No estudiada en menores de 1 año.",
+   "pr": "Suspensión: medir 48 mL de agua, agregar la mitad, agitar fuerte, agregar el resto y agitar de nuevo (queda 60 mL). Agitar antes de cada dosis; dura 7 días a temperatura ambiente.",
+   "f": "Etiqueta FDA (Alinia, 2022)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Datos limitados.",
-  "g": "Sin ajuste."
+  "r": "No estudiada.",
+  "h": "No estudiada; usar con cautela.",
+  "e": "Sin datos humanos; sin teratogenicidad en animales.",
+  "l": "Sin información sobre paso a la leche.",
+  "g": "Pocos datos en mayores de 65 años."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a nitazoxanida o a componentes de la fórmula"
  ],
  "fr": [
   "Dolor abdominal",
-  "Diarrea",
   "Cefalea",
-  "Orina amarilla"
+  "Orina de color amarillo intenso (cromaturia)",
+  "Náuseas",
+  "Diarrea"
  ],
  "gr": [
   "Reacciones de hipersensibilidad (raras)"
  ],
  "it": [
   [
-   "Warfarina",
-   "puede subir el INR"
+   "Warfarina y otros fármacos muy unidos a proteínas con margen estrecho",
+   "Competencia por la unión: vigilar efectos adversos; la etiqueta pide evitar warfarina a la vez"
   ]
  ],
  "pres": [
@@ -60,12 +63,33 @@
   "Suspensión 100 mg/5 mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Alinia (nitazoxanida) tabletas y suspensión (FDA, Romark, ene 2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021497s018,021498s019lbl.pdf",
+   "b": "indicación, dosis por edad, reconstitución, contraindicaciones, interacciones, farmacocinética, embarazo, lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral; la comida duplica el AUC de la tableta y sube el pico 50 %. La suspensión tiene cerca de 70 % de la biodisponibilidad de la tableta (no son bioequivalentes)",
+  "vm": "No reportada en la etiqueta",
+  "met": "Se hidroliza rápido a tizoxanida (no se detecta nitazoxanida en plasma), que se glucuroniza. Tizoxanida unida a proteínas más de 99 %; no inhibe CYP450",
+  "el": "Dos tercios en heces y un tercio en orina"
+ },
+ "mon": [
+  "Respuesta clínica de la diarrea"
+ ],
+ "pe": [
+  "Las tabletas no se dan a menores de 12 años porque una tableta supera la dosis pediátrica.",
+  "Siempre con comida: duplica la absorción.",
+  "La orina amarilla intensa es esperable y no es dañina."
+ ],
+ "ant": "No hay antídoto; tratamiento de soporte. La diálisis no la retira de forma significativa.",
  "co": {
   "q": [
    "P01AX11"

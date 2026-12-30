@@ -26,67 +26,119 @@
   "sangrado",
   "cyp"
  ],
- "mech": "Inhibidor directo del factor Xa con menor dependencia renal (alrededor de 27 %) y menos sangrado mayor que la warfarina en FA (estudio ARISTOTLE).",
+ "mech": "Inhibidor directo, selectivo y reversible del factor Xa libre, del unido a la protrombinasa y del unido al coágulo; no necesita antitrombina. Baja la generación de trombina. Depende poco del riñón (≈27 % de la depuración), por eso es el anticoagulante oral directo preferido en falla renal avanzada; en ARISTOTLE dio menos sangrado mayor que la warfarina.",
  "ind": [
   {
-   "i": "Fibrilación auricular no valvular",
-   "a": "5 mg VO cada 12 h; reducir a 2,5 mg cada 12 h si cumple al menos 2 de estos: edad ≥80 años, peso ≤60 kg, creatinina ≥1,5 mg/dL."
+   "i": "Fibrilación auricular no valvular: reducir ACV y embolia sistémica",
+   "a": "5 mg VO cada 12 h. Reduce a 2,5 mg cada 12 h si cumple al menos 2 de 3: edad ≥80 años, peso ≤60 kg, creatinina ≥1,5 mg/dL. En enfermedad renal terminal en diálisis la etiqueta mantiene la dosis usual (con los mismos criterios de reducción), aunque no hay datos de eficacia en esa población.",
+   "p": "No aplica.",
+   "pr": "Se puede triturar (2,5 y 5 mg) y mezclar en agua, DAD 5 %, jugo de manzana o compota, y darla enseguida (estable 4 h); por sonda nasogástrica de 12 French, triturada en 60 mL de agua o DAD 5 % y lavada con 20 mL. Si olvidas una dosis, tómala el mismo día y sigue cada 12 h; no dupliques.",
+   "f": "Etiqueta FDA"
   },
   {
    "i": "Tratamiento de TVP y TEP",
-   "a": "10 mg cada 12 h por 7 días y luego 5 mg cada 12 h."
+   "a": "10 mg VO cada 12 h por 7 días y luego 5 mg cada 12 h. Sin ajuste en diálisis según la etiqueta.",
+   "p": "Ver la indicación pediátrica.",
+   "f": "Etiqueta FDA"
   },
   {
-   "i": "Profilaxis posoperatoria de cadera o rodilla",
-   "a": "2,5 mg VO cada 12 h."
+   "i": "Reducir la recurrencia de TVP y TEP tras al menos 6 meses de tratamiento",
+   "a": "2,5 mg VO cada 12 h.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Profilaxis de TVP tras reemplazo de cadera o de rodilla",
+   "a": "2,5 mg VO cada 12 h; primera dosis 12 a 24 h después de la cirugía. Duración: 35 días en cadera y 12 días en rodilla.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Pediatría: tratamiento de TEV desde el nacimiento, tras al menos 5 días de anticoagulación inicial",
+   "a": "No aplica.",
+   "p": "Cada 12 h según peso:\nPeso (kg) | Días 1 a 7 | Desde el día 8\n2,6 a <4 | 0,3 mg | 0,15 mg\n4 a <6 | 1 mg | 0,5 mg\n6 a <9 | 2 mg | 1 mg\n9 a <12 | 3 mg | 1,5 mg\n12 a <18 | 4 mg | 2 mg\n18 a <25 | 6 mg | 3 mg\n25 a <35 | 8 mg | 4 mg\n≥35 | 10 mg | 5 mg\nNo se recomienda con menos de 2,6 kg.",
+   "pr": "Menores de 35 kg: cápsula de 0,15 mg (abrir y mezclar el contenido en agua o fórmula, usar en 2 h) o tableta para suspensión de 0,5 mg en sobre (en agua, fórmula o jugo de manzana, usar en 2 h; en compota, de inmediato). Desde 35 kg: tabletas de 2,5 y 5 mg.",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Cautela con depuración <25 mL/min; dosis reducida según criterios.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Aplicar los criterios de reducción."
+  "r": "FA: el ajuste depende de los 3 criterios (edad ≥80, peso ≤60 kg, creatinina ≥1,5 mg/dL); con 2 o más, 2,5 mg cada 12 h. Enfermedad renal terminal en diálisis: la etiqueta no ajusta la dosis para TVP/TEP y en FA mantiene la usual, aunque no hubo pacientes en diálisis en los ensayos de eficacia. No se dializa de forma importante.",
+  "h": "Child-Pugh A: sin ajuste. Child-Pugh B: sin recomendación por experiencia limitada. Child-Pugh C: no recomendado.",
+  "e": "No recomendado en el embarazo (riesgo de sangrado obstétrico); en la práctica se usa heparina de bajo peso molecular.",
+  "l": "La etiqueta recomienda no amamantar durante el tratamiento.",
+  "g": "Edad ≥80 años es uno de los criterios de reducción en FA."
  },
  "ci": [
-  "Sangrado activo",
-  "Hepatopatía con coagulopatía",
-  "Prótesis valvular mecánica",
-  "Síndrome antifosfolípido triple positivo"
+  "Sangrado patológico activo",
+  "Hipersensibilidad grave al apixabán"
  ],
  "fr": [
-  "Sangrado",
+  "Sangrado menor (epistaxis, equimosis, hematuria)",
   "Anemia",
-  "Equimosis"
+  "Náuseas"
  ],
  "gr": [
-  "Hemorragia mayor",
-  "Hematoma espinal con anestesia neuroaxial"
+  "Hemorragia mayor y mortal",
+  "Hematoma espinal o epidural",
+  "Trombosis al suspender de forma prematura",
+  "Reacciones de hipersensibilidad"
  ],
  "it": [
   [
-   "Inhibidores potentes de CYP3A4 y P-gp",
-   "reducir la dosis a la mitad o evitar"
+   "Inhibidores combinados potentes de P-gp y CYP3A4 (ketoconazol, itraconazol, ritonavir)",
+   "Si toma 5 o 10 mg cada 12 h, reduce la dosis a la mitad; si toma 2,5 mg cada 12 h, evítalos"
   ],
   [
-   "Inductores",
-   "bajan el efecto"
+   "Claritromicina",
+   "No requiere ajuste"
   ],
   [
-   "AINE y antiagregantes",
-   "más sangrado"
+   "Inductores combinados de P-gp y CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan)",
+   "Evítalos: bajan su efecto"
+  ],
+  [
+   "Antiagregantes, AINE, ISRS e IRSN, otros anticoagulantes",
+   "Más sangrado"
   ]
  ],
  "pres": [
-  "Tabletas 2,5 y 5 mg"
+  "Tabletas recubiertas 2,5 mg y 5 mg",
+  "Tableta para suspensión oral 0,5 mg en sobre (pediátrica)",
+  "Cápsula de 0,15 mg para espolvorear (Eliquis Sprinkle, pediátrica)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Eliquis (apixabán) (FDA, Bristol-Myers Squibb, revisión 06/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202155s042lbl.pdf",
+   "b": "indicaciones adultas y pediátricas, criterios de reducción en FA, tabla pediátrica por peso, enfermedad renal terminal, interacciones con ajuste, trituración, suspensión perioperatoria, cambios de anticoagulante, contraindicaciones, recuadro, hepatopatía, embarazo, lactancia, reversión, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Apixabán»: «-xabán» marca a los inhibidores directos del factor Xa.",
+ "pk": {
+  "abs": "Oral ≈50 %, con o sin comida",
+  "vm": "≈12 h",
+  "met": "Hepático (CYP3A4, sustrato de P-gp); unión a proteínas ≈87 %",
+  "el": "Renal ≈27 % del total; resto biliar e intestinal. La hemodiálisis casi no lo remueve"
+ },
+ "pre": "Advertencias en recuadro: (1) suspenderlo antes de tiempo aumenta el riesgo de trombosis; si se suspende por otra razón que no sea sangrado o fin del tratamiento, considera otro anticoagulante; (2) hematoma espinal o epidural con anestesia neuroaxial o punción lumbar. No se recomienda en prótesis valvular mecánica ni en síndrome antifosfolípido triple positivo (no contrastado en esta lectura).",
+ "mon": [
+  "Función renal, peso y edad (criterios de dosis en FA)",
+  "Hemoglobina y signos de sangrado",
+  "Función hepática basal"
+ ],
+ "ant": "La etiqueta indica que existe un agente que revierte la actividad anti-Xa del apixabán (andexanet alfa; el nombre no figura en el texto leído). Complejo protrombínico puede considerarse (no evaluado). Carbón activado reduce la absorción si la ingesta fue reciente. Protamina, vitamina K y desmopresina no sirven. La hemodiálisis casi no lo remueve.",
+ "com": [
+  "Eliquis"
+ ],
+ "pe": [
+  "En FA, la reducción a 2,5 mg exige 2 de 3 criterios, no uno solo.",
+  "Antes de cirugía: suspende 48 h si el riesgo de sangrado es moderado o alto y 24 h si es bajo; en general no requiere puente.",
+  "Pasar de warfarina a apixabán: inicia cuando el INR sea <2,0."
+ ],
  "co": {
   "q": [
    "B01AF02"

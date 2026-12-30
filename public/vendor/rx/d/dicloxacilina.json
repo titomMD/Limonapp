@@ -24,58 +24,100 @@
   "vo"
  ],
  "al": [
-  "hepatotox"
+  "hepatotox",
+  "cdiff"
  ],
- "mech": "Penicilina resistente a las β-lactamasas estafilocócicas: activa contra Staphylococcus aureus sensible a meticilina y estreptococos. No cubre MRSA.",
+ "mech": "Penicilina isoxazolílica resistente a la penicilinasa estafilocócica: su cadena lateral voluminosa impide que la β-lactamasa del estafilococo alcance el anillo β-lactámico. Inhibe las PBP y la síntesis de pared (bactericida). Activa contra S. aureus sensible a meticilina (MSSA) y estreptococos; no cubre SAMR (que cambia la PBP por PBP2a), enterococo ni gramnegativos.",
  "ind": [
   {
-   "i": "Infecciones de piel y tejidos blandos por estafilococo y estreptococo",
-   "a": "250 a 500 mg VO cada 6 h, 1 hora antes o 2 h después de comer.",
-   "p": "25 a 50 mg/kg al día en 4 tomas; máximo 2 g al día."
+   "i": "Infecciones por estafilococo productor de penicilinasa sensible a meticilina (MSSA): piel y tejidos blandos y otras leves a moderadas",
+   "a": "Etiqueta: leves a moderadas 125 mg VO cada 6 h; graves 250 mg cada 6 h. IDSA 2014 para infección de piel por MSSA: 500 mg VO cada 6 h (la dosis más usada en la práctica).",
+   "p": "Menores de 40 kg. Etiqueta: leves a moderadas 12,5 mg/kg/día en 4 dosis; graves 25 mg/kg/día en 4 dosis. IDSA 2014 (infección de piel por MSSA): 25 a 50 mg/kg/día en 4 dosis. No se recomienda en neonatos (etiqueta).",
+   "k": {
+    "lo": 3.1,
+    "hi": 12.5,
+    "int": "cada 6 h (12,5 a 50 mg/kg/día)",
+    "maxd": "500 mg por dosis (dosis de adulto)"
+   },
+   "pr": "En ayunas: 1 h antes o 2 h después de comer, con al menos 120 mL de agua; no acostarse justo después.",
+   "f": "Etiqueta FDA (DailyMed); IDSA 2014"
+  },
+  {
+   "i": "Impétigo por MSSA",
+   "a": "250 mg VO cada 6 h (IDSA 2014).",
+   "p": "IDSA 2014 no la recomienda en niños para impétigo; usa cefalexina o amoxicilina-clavulánico.",
+   "f": "IDSA 2014"
+  },
+  {
+   "i": "Continuación oral tras tratamiento IV de infecciones graves por MSSA (osteomielitis, artritis séptica)",
+   "a": "No es tratamiento inicial de infecciones graves (etiqueta). Para continuar se usan dosis de infección grave: 250 a 500 mg VO cada 6 h según la etiqueta y la guía de piel. Dosis mayores para hueso son práctica local (sin verificar).",
+   "p": "25 a 50 mg/kg/día en 4 dosis (IDSA 2014, piel); dosis mayores para hueso, sin verificar.",
+   "f": "Etiqueta FDA (DailyMed); IDSA 2014"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela en hepatopatía.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "La etiqueta sugiere considerar una dosis total menor y medir niveles en falla renal, sin tabla. No se elimina por hemodiálisis ni diálisis peritoneal.",
+  "h": "Cautela; puede causar hepatitis colestásica.",
+  "e": "Sin daño en animales y sin estudios adecuados en humanos; usar si es claramente necesaria.",
+  "l": "Pasa a la leche; precaución (etiqueta).",
+  "g": "Empieza en el extremo bajo del rango por la función orgánica reducida."
  },
  "ci": [
-  "Alergia a penicilinas",
-  "Antecedente de ictericia colestásica por dicloxacilina o flucloxacilina"
+  "Hipersensibilidad a cualquier penicilina o a componentes de la fórmula",
+  "Antecedente de ictericia colestásica por dicloxacilina o flucloxacilina (otras fuentes)"
  ],
  "fr": [
-  "Náuseas",
+  "Náuseas y vómito",
   "Diarrea",
-  "Dolor abdominal"
+  "Dolor epigástrico",
+  "Rash"
  ],
  "gr": [
+  "Anafilaxia (reacción cruzada posible con cefalosporinas)",
+  "Colitis por Clostridioides difficile (hasta 2 meses después)",
   "Hepatitis colestásica",
-  "Anafilaxia",
-  "Colitis por C. difficile"
+  "Nefritis intersticial (otras fuentes)"
  ],
  "it": [
   [
-   "Warfarina",
-   "puede bajar el INR"
+   "Warfarina y dicumarol",
+   "Puede bajar el efecto anticoagulante (inducción enzimática): vigila el INR y ajusta"
   ],
   [
-   "Anticonceptivos hormonales",
-   "poco probable"
+   "Tetraciclinas",
+   "Pueden antagonizar el efecto bactericida; evita combinarlas"
+  ],
+  [
+   "Probenecid",
+   "Sube y prolonga los niveles de penicilina"
+  ],
+  [
+   "Aminoglucósidos",
+   "No mezclar in vitro; pueden inactivarse en la muestra y dar niveles falsamente bajos"
   ]
  ],
  "pres": [
   "Cápsulas 250 y 500 mg",
-  "Suspensión oral"
+  "Polvo para suspensión oral 62,5 mg/5 mL (otras fuentes)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de dicloxacilina sódica cápsulas (DailyMed, Teva Pharmaceuticals USA, rev. jun 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8478f242-c715-4984-ac1d-dc79dc28665e",
+   "b": "indicaciones, dosis adulto y pediátrica, administración, contraindicaciones, advertencias, interacciones, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis de impétigo e infección de piel por MSSA en adultos y niños"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CF01"
@@ -84,5 +126,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Dicloxacilina» suma «di-cloro» (dos átomos de cloro en el anillo fenilo) a la «oxacilina», su molécula madre; los cloros mejoran la absorción oral.",
+ "pk": {
+  "abs": "Oral rápida pero incompleta, pico a 1 a 1,5 h; la comida la retrasa y reduce: tomar en ayunas",
+  "vm": "≈0,7 h",
+  "met": "Inactivación hepática parcial",
+  "el": "Renal (filtración y secreción tubular) y biliar. Unión a proteínas ≈98 %. No se elimina por diálisis"
+ },
+ "mon": [
+  "Reacciones alérgicas",
+  "Pruebas hepáticas si el tratamiento es largo",
+  "INR si toma warfarina",
+  "Diarrea"
+ ],
+ "pre": "Tomarla en ayunas. La forma oral no se usa como tratamiento inicial de infecciones graves. Pide cultivo: si el germen es sensible a penicilina G o no es estafilococo, cambia de antibiótico.",
+ "com": [
+  "Dynapen"
+ ],
+ "pe": [
+  "Es la alternativa oral a la cefalexina para MSSA, pero se absorbe peor y debe tomarse en ayunas cada 6 h, lo que dificulta la adherencia.",
+  "La dosis de la etiqueta es más baja que la que usan las guías; la IDSA usa 500 mg cada 6 h en piel.",
+  "No cubre SAMR: si sospechas SAMR de la comunidad, usa trimetoprim-sulfametoxazol, doxiciclina o clindamicina."
+ ]
 }

@@ -23,63 +23,116 @@
  ],
  "al": [
   "nefrotox",
-  "hepatotox"
+  "hepatotox",
+  "ajuste_renal"
  ],
- "mech": "Activa el receptor PPAR-α, aumenta la lipólisis de los triglicéridos y reduce los triglicéridos entre 30 y 50 %. Útil en hipertrigliceridemia grave para prevenir pancreatitis.",
+ "et": "«Feno-» del grupo fenilo de su estructura y «-fibrato», sufijo de los derivados del ácido fíbrico (clofibrato, gemfibrozilo).",
+ "mech": "Profármaco que se convierte en ácido fenofíbrico, agonista del receptor nuclear PPAR-alfa. Activa la lipoproteína lipasa y reduce la apolipoproteína C-III, con lo que aumenta la lipólisis y la eliminación de las partículas ricas en triglicéridos; también aumenta la apo A-I y el HDL. Baja sobre todo los triglicéridos.",
+ "pk": {
+  "abs": "Buena; pico de ácido fenofíbrico a las 6 a 8 h; la comida no cambia de forma importante la exposición (formulación de 48 y 145 mg)",
+  "vm": "≈20 h",
+  "met": "Esterasas lo convierten en ácido fenofíbrico, que se conjuga con ácido glucurónico; sin metabolismo importante por CYP450; ≈99 % unido a proteínas",
+  "el": "≈60 % por orina y ≈25 % por heces; en falla renal grave la exposición sube 2,7 veces"
+ },
  "ind": [
   {
-   "i": "Hipertrigliceridemia grave y dislipidemia mixta",
-   "a": "145 mg VO una vez al día (formulación nanocristalizada) o 160 mg; micronizado 200 mg al día."
+   "i": "Hipertrigliceridemia grave (triglicéridos ≥500 mg/dL), junto con dieta",
+   "a": "Tabletas de 48 o 145 mg: 48 a 145 mg VO una vez al día según la respuesta, a cualquier hora, con o sin comida, tragadas enteras. Revalora los lípidos cada 4 a 8 semanas. Suspéndelo si no hay respuesta adecuada a los 2 meses.\nRenal: filtrado 30 a <60 mL/min, inicia 48 mg al día y sube solo tras evaluar la función renal; <30, enfermedad renal terminal o diálisis: contraindicado.",
+   "f": "Etiqueta FDA (DailyMed, Solco 2026)"
+  },
+  {
+   "i": "Hiperlipidemia primaria cuando no es posible otro tratamiento para bajar el LDL, junto con dieta",
+   "a": "Tabletas: 145 mg VO una vez al día (48 mg al inicio si el filtrado es de 30 a <60 mL/min).",
+   "f": "Etiqueta FDA (DailyMed, Solco 2026)"
   }
  ],
  "aj": {
-  "r": "Con depuración <60 mL/min: reducir la dosis; evitar si es <30.",
-  "h": "Contraindicado en hepatopatía activa.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Ajustar a la función renal."
+  "r": "Filtrado (mL/min) | Dosis\n≥60 | Habitual\n30 a <60 | Inicia 48 mg al día; sube solo tras evaluar función renal y triglicéridos\n<30, terminal o diálisis | Contraindicado",
+  "h": "Contraindicado en enfermedad hepática activa o alteración persistente inexplicada de pruebas hepáticas. Puede causar lesión hepática grave.",
+  "e": "Datos humanos limitados; úsalo solo si el beneficio justifica el riesgo fetal (etiqueta).",
+  "l": "No amamantar durante el tratamiento ni hasta 5 días después de la última dosis (etiqueta).",
+  "g": "Elige la dosis según la función renal."
  },
  "ci": [
-  "Hepatopatía activa",
-  "Insuficiencia renal grave",
-  "Enfermedad de la vesícula biliar",
-  "Pancreatitis crónica o aguda no relacionada con hipertrigliceridemia"
+  "Insuficiencia renal grave, enfermedad renal terminal o diálisis",
+  "Enfermedad hepática activa, incluida alteración persistente inexplicada de pruebas hepáticas",
+  "Enfermedad de la vesícula biliar preexistente",
+  "Hipersensibilidad al fenofibrato o al ácido fenofíbrico"
  ],
  "fr": [
   "Dolor abdominal",
-  "Náuseas",
-  "Aumento de transaminasas y creatinina"
+  "Dolor de espalda",
+  "Cefalea",
+  "Aumento de transaminasas",
+  "Aumento de creatinina"
  ],
  "gr": [
+  "Hepatotoxicidad grave (raros casos de trasplante o muerte)",
+  "Miopatía y rabdomiólisis (más con estatinas, colchicina, edad ≥65, falla renal o hipotiroidismo)",
   "Colelitiasis",
-  "Miopatía (más con estatina)",
-  "Hepatotoxicidad"
+  "Pancreatitis",
+  "Tromboembolia venosa",
+  "Anafilaxia, angioedema y reacciones cutáneas graves",
+  "Cambios hematológicos (hemograma periódico el primer año)",
+  "Descenso paradójico del HDL"
  ],
  "it": [
   [
-   "Warfarina",
-   "sube el INR"
+   "Warfarina y otras cumarinas",
+   "Potencia el anticoagulante: reduce su dosis y vigila el INR de cerca"
   ],
   [
    "Estatinas",
-   "más riesgo de miopatía (menor que con gemfibrozil)"
+   "Más riesgo de miopatía y rabdomiólisis: úsalos juntos solo si el beneficio lo justifica y vigila"
   ],
   [
-   "Ciclosporina",
-   "nefrotoxicidad"
+   "Colchicina",
+   "Miopatía y rabdomiólisis descritas"
+  ],
+  [
+   "Ciclosporina, tacrolimus y otros nefrotóxicos",
+   "Deterioro renal: dosis mínima y vigila la función renal"
+  ],
+  [
+   "Resinas (colestiramina)",
+   "Da el fenofibrato 1 h antes o 4 a 6 h después de la resina"
   ]
  ],
+ "mon": [
+  "Perfil lipídico cada 4 a 8 semanas",
+  "Transaminasas periódicas",
+  "Creatinina",
+  "Hemograma en los primeros 12 meses",
+  "Síntomas musculares"
+ ],
+ "ant": "No hay.",
+ "pre": "Las formulaciones (48/145 mg, 160 mg, micronizado 200 mg) no son intercambiables miligramo a miligramo: usa la dosis del inserto de la presentación que tengas. No reduce eventos coronarios en diabetes tipo 2 (etiqueta). Ajusta a la función renal.",
  "pres": [
-  "Tabletas 145 y 160 mg",
-  "Cápsulas 200 mg"
+  "Tabletas 48 y 145 mg (formulación de la etiqueta FDA)",
+  "Tabletas 160 mg y cápsulas micronizadas 200 mg (formulaciones comunes en Colombia; dosis según su inserto)"
+ ],
+ "com": [
+  "Lipanthyl",
+  "Tricor"
+ ],
+ "pe": [
+  "Antes de iniciar descarta causas secundarias de hipertrigliceridemia: diabetes mal controlada, hipotiroidismo, alcohol y fármacos.",
+  "Si no hay respuesta en 2 meses, suspéndelo.",
+  "Con estatina se prefiere fenofibrato sobre gemfibrozilo por menor riesgo de miopatía."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de fenofibrato tabletas 48 y 145 mg (DailyMed, Solco Healthcare, oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=085109a6-f006-44f0-a170-980d8899a365",
+   "b": "indicaciones, dosis, ajuste renal, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C10AB05"

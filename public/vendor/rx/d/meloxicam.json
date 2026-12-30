@@ -28,64 +28,120 @@
   "sangrado",
   "emb_evitar"
  ],
- "mech": "Inhibe la COX-1 y la COX-2 con cierta preferencia por la COX-2 a dosis bajas. Una toma al día por su vida media larga (unas 20 h).",
+ "mech": "AINE del grupo oxicam que inhibe la COX-1 y la COX-2, con preferencia relativa por la COX-2 a dosis bajas (7,5 mg); esa selectividad se pierde al subir la dosis. Baja las prostaglandinas de la inflamación y el dolor; conserva algo más la protección gástrica que los AINE no selectivos, pero comparte los riesgos renales y cardiovasculares de la clase. Su vida media larga permite una toma al día.",
  "ind": [
   {
-   "i": "Artrosis y artritis reumatoide",
-   "a": "7,5 a 15 mg VO una vez al día; IM 15 mg al día por pocos días.",
-   "p": "Artritis juvenil (≥2 años): 0,125 mg/kg al día, máximo 7,5 mg."
+   "i": "Osteoartrosis y artritis reumatoide",
+   "a": "Inicial 7,5 mg VO una vez al día; algunos pacientes se benefician de 15 mg una vez al día, que es la dosis máxima. Usar la menor dosis eficaz el menor tiempo posible.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Artritis reumatoide juvenil pauciarticular o poliarticular",
+   "p": "Tabletas: 7,5 mg VO una vez al día solo en niños de 60 kg o más (etiqueta); no usar tabletas por debajo de 60 kg. Con suspensión oral, desde 2 años: 0,125 mg/kg una vez al día, máximo 7,5 mg (dato de la etiqueta antigua de la suspensión; sin verificar).",
+   "k": {
+    "lo": 0.125,
+    "hi": 0.125,
+    "int": "una vez al día (suspensión, desde 2 años)",
+    "maxd": "7,5 mg al día"
+   },
+   "f": "Etiqueta FDA (DailyMed); suspensión sin verificar"
+  },
+  {
+   "i": "Dolor agudo e inflamación musculoesquelética de corta duración por vía IM (uso registrado en Europa y Colombia para el inyectable; no en la etiqueta FDA de tabletas)",
+   "a": "15 mg IM profunda una vez al día por 2 a 3 días como máximo y luego pasar a VO (ficha europea del inyectable, no abierta aquí; sin verificar). No dar IV la ampolla IM.",
+   "f": "Ficha técnica europea del inyectable (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <15 mL/min; máximo 7,5 mg en diálisis.",
-  "h": "Evitar si es grave.",
-  "e": "Evitar desde las 20 semanas.",
-  "l": "Evitar o corto plazo.",
-  "g": "Dosis menor."
+  "r": "Leve a moderada: sin ajuste. Grave: no se recomienda. En hemodiálisis: máximo 7,5 mg al día (no se dializa) (etiqueta).",
+  "h": "Sin ajuste en falla leve a moderada; no estudiada en falla grave: usar con precaución (etiqueta).",
+  "e": "Entre las 20 y 30 semanas limitar dosis y duración (vigilar oligohidramnios por ecografía si pasa de 48 h); evitarla desde las 30 semanas (cierre prematuro del ductus) (etiqueta).",
+  "l": "No hay datos en humanos; pasa a la leche de rata. Preferir un AINE de vida media corta (ibuprofeno).",
+  "g": "Usar 7,5 mg y vigilar función renal y sangrado digestivo."
  },
  "ci": [
-  "Hipersensibilidad a AINE",
-  "Úlcera o sangrado digestivo activo",
-  "Insuficiencia renal o hepática grave",
-  "Tercer trimestre"
+  "Hipersensibilidad a meloxicam o sus componentes",
+  "Asma, urticaria o reacciones alérgicas tras aspirina u otros AINE",
+  "Dolor perioperatorio de cirugía de revascularización coronaria",
+  "No recomendado en falla renal grave sin diálisis"
  ],
  "fr": [
-  "Dispepsia",
-  "Dolor abdominal",
+  "Dispepsia, dolor abdominal, diarrea",
   "Cefalea",
-  "Edema"
+  "Edema",
+  "Síntomas tipo gripe"
  ],
  "gr": [
-  "Sangrado digestivo",
-  "Lesión renal",
-  "Eventos cardiovasculares",
-  "Reacciones cutáneas graves"
+  "Eventos cardiovasculares trombóticos (advertencia en recuadro)",
+  "Sangrado, úlcera y perforación digestiva (advertencia en recuadro)",
+  "Lesión renal aguda e hiperpotasemia",
+  "Hepatotoxicidad",
+  "Reacciones cutáneas graves (Stevens-Johnson, DRESS)"
  ],
  "it": [
   [
-   "Anticoagulantes",
-   "sangrado"
+   "Warfarina, aspirina, ISRS, IRSN",
+   "Más sangrado."
   ],
   [
-   "Metotrexato, litio",
-   "aumentan niveles"
+   "IECA, ARA II, betabloqueadores",
+   "Menor control de la presión; con IECA o ARA II, más riesgo renal en pacientes de riesgo."
   ],
   [
-   "IECA, ARA II y diuréticos",
-   "riesgo renal"
+   "Furosemida y tiazidas",
+   "Menor efecto diurético."
+  ],
+  [
+   "Litio",
+   "Sube cerca de 21 %: vigilar niveles."
+  ],
+  [
+   "Metotrexato",
+   "Más toxicidad del metotrexato."
+  ],
+  [
+   "Colestiramina",
+   "Aumenta la eliminación del meloxicam."
   ]
  ],
  "pres": [
   "Tabletas 7,5 y 15 mg",
-  "Ampolla 15 mg/1,5 mL"
+  "Ampolla 15 mg/1,5 mL (IM)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de meloxicam tabletas (DailyMed, Aphena Pharma Solutions, mar 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=432c3937-a4fe-4c92-8452-9ed2dd2cfc9a",
+   "b": "indicaciones, dosis en artrosis, artritis reumatoide y artritis juvenil (≥60 kg), falla renal y hemodiálisis, hepático, contraindicaciones, recuadro, embarazo, lactancia, interacciones, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«-oxicam» es la raíz de la OMS de los AINE del grupo oxicam (piroxicam, tenoxicam, lornoxicam), por su núcleo enólico de benzotiazina; «melo» es un prefijo de fantasía.",
+ "pk": {
+  "abs": "Oral buena; la comida no la cambia de forma importante.",
+  "vm": "15 a 20 h (etiqueta).",
+  "met": "Hepático por CYP2C9 (principal) y CYP3A4 a metabolitos inactivos.",
+  "el": "Orina y heces por partes iguales, como metabolitos. La colestiramina acelera su eliminación (circulación enterohepática)."
+ },
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio en pacientes de riesgo",
+  "Hemograma y signos de sangrado digestivo con uso prolongado"
+ ],
+ "pre": "Advertencia en recuadro de los AINE: riesgo cardiovascular y digestivo. La dosis de 15 mg es el techo: subirla no da más alivio y sí más toxicidad.",
+ "com": [
+  "Mobic"
+ ],
+ "pe": [
+  "Su ventaja práctica es la toma única diaria.",
+  "La preferencia por COX-2 depende de la dosis: a 15 mg se comporta casi como un AINE no selectivo.",
+  "Las tabletas no se usan en niños de menos de 60 kg."
+ ],
  "co": {
   "q": [
    "M01AC06"

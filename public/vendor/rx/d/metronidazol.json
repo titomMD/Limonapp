@@ -45,28 +45,57 @@
     "hi": 7.5,
     "int": "cada 6 a 12 h según la edad posmenstrual (menores de 4 meses); cada 6 h en mayores",
     "maxd": "500 mg por dosis (4 g en 24 h)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, IV y tabletas)",
+   "pr": "IV: solución lista de 500 mg/100 mL (5 mg/mL); infunde cada dosis en 1 h. No la mezcles con otros fármacos en la bolsa."
   },
   {
    "i": "Amebiasis intestinal aguda y absceso hepático amebiano",
    "a": "Intestinal aguda: 750 mg VO cada 8 h por 5 a 10 días. Absceso hepático: 500 o 750 mg VO cada 8 h por 5 a 10 días.",
-   "p": "35 a 50 mg/kg/día VO divididos en 3 dosis por 10 días.",
+   "p": "35 a 50 mg/kg/día VO divididos en 3 dosis por 10 días. (etiqueta)",
    "k": {
     "lo": 11.7,
     "hi": 16.7,
     "int": "cada 8 h (35 a 50 mg/kg/día)",
     "maxd": "750 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, tabletas)"
   },
   {
    "i": "Tricomoniasis",
-   "a": "2 g VO dosis única (o 1 g dos veces el mismo día), o 250 mg cada 8 h por 7 días. Otras guías usan 500 mg cada 12 h por 7 días. Trata a la pareja.",
-   "p": "—"
+   "a": "Etiqueta: 2 g VO dosis única (o 1 g dos veces el mismo día), o 250 mg cada 8 h por 7 días.\nCDC 2021: mujeres, 500 mg VO cada 12 h por 7 días (de elección); hombres, 2 g VO dosis única. Trata a la pareja y evita el alcohol.",
+   "p": "Adolescentes: igual que adultos. Niños prepúberes: según guía pediátrica.",
+   "f": "Etiqueta FDA; CDC 2021"
   },
   {
    "i": "Profilaxis en cirugía colorrectal",
    "a": "15 mg/kg IV en 30 a 60 min, terminando cerca de 1 h antes de la cirugía, y luego 7,5 mg/kg a las 6 y 12 h.",
-   "p": "—"
+   "p": "Sin dosis pediátrica en la etiqueta para profilaxis.",
+   "f": "Etiqueta FDA (DailyMed, IV)"
+  },
+  {
+   "i": "Vaginosis bacteriana (uso según CDC 2021; indicación en etiquetas de otras presentaciones)",
+   "a": "500 mg VO cada 12 h por 7 días, o gel vaginal al 0,75 %, un aplicador de 5 g al día por 5 días.",
+   "p": "Adolescentes: igual que adultos.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Enfermedad pélvica inflamatoria (parte del esquema, cubre anaerobios) (según CDC 2021)",
+   "a": "Ambulatoria: 500 mg VO cada 12 h por 14 días con ceftriaxona 500 mg IM dosis única y doxiciclina 100 mg cada 12 h por 14 días.\nHospitalizada: 500 mg VO o IV cada 12 h con ceftriaxona 1 g IV cada 24 h y doxiciclina 100 mg cada 12 h; completa 14 días.",
+   "p": "Adolescentes: igual que adultos.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Erradicación de Helicobacter pylori: terapia cuádruple con bismuto (de elección empírica; uso fuera de etiqueta del metronidazol solo, según ACG 2024)",
+   "a": "Metronidazol 500 mg VO cada 6 a 8 h más tetraciclina 500 mg cada 6 h más bismuto (subcitrato 120 a 300 mg o subsalicilato 300 mg) cada 6 h más IBP a dosis estándar cada 12 h, todo por 14 días.",
+   "p": "En niños sigue la guía ESPGHAN/NASPGHAN (la tetraciclina no se usa en menores de 8 años).",
+   "f": "ACG 2024"
+  },
+  {
+   "i": "Colitis por Clostridioides difficile (uso según IDSA/SHEA 2021)",
+   "a": "Episodio inicial no grave, solo si no hay fidaxomicina ni vancomicina oral: 500 mg VO cada 8 h por 10 a 14 días.\nFulminante: 500 mg IV cada 8 h junto con vancomicina oral o rectal (sobre todo si hay íleo).",
+   "p": "Ver guía pediátrica IDSA/SHEA.",
+   "f": "IDSA/SHEA 2021"
   }
  ],
  "aj": {
@@ -171,9 +200,24 @@
    "t": "Etiqueta de metronidazol tabletas (DailyMed, Pd-Rx Pharmaceuticals, Inc., Oct 19, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f1de4ca-a005-4ca9-a43a-380429c80d6f",
    "b": "dosis oral: anaerobios, amebiasis, tricomoniasis; ajuste hepático y hemodiálisis"
+  },
+  {
+   "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
+   "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
+   "b": "tricomoniasis, vaginosis bacteriana, EPI ambulatoria y hospitalizada"
+  },
+  {
+   "t": "Resumen de la guía ACG 2024 de H. pylori (UIC Drug Information Group, enero 2025)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2025-2/january-2025-faqs/what-are-the-latest-guideline-recommendations-for-the-treatment-of-helicobacter-pylori-infection-in-the-u-s/",
+   "b": "cuádruple con bismuto: dosis de metronidazol"
+  },
+  {
+   "t": "Clostridioides difficile Infection: A Focused Guideline Update From the IDSA/SHEA 2021 (resumen en Am Fam Physician 2022;105:678)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2022/0600/p678.html",
+   "b": "esquemas de C. difficile: episodio inicial, recurrencias, fulminante"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01XD01"

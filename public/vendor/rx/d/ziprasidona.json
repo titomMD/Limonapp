@@ -1,0 +1,156 @@
+{
+ "id": "ziprasidona",
+ "n": "Ziprasidona",
+ "g": [
+  "Ziprasidona",
+  "Geodon",
+  "Zeldox"
+ ],
+ "atc": [
+  "N05AE04"
+ ],
+ "cl": "Antipsicótico atípico",
+ "mc": "antipsi_atip",
+ "us": [
+  "psicosis",
+  "agitacion"
+ ],
+ "es": [
+  "psiq",
+  "uci",
+  "medint"
+ ],
+ "via": [
+  "vo",
+  "im"
+ ],
+ "al": [
+  "qt",
+  "depresor_snc"
+ ],
+ "et": "El sufijo «-idona» la agrupa con risperidona y lurasidona, antipsicóticos atípicos de estructura relacionada.",
+ "mech": "Antagonista de D2 y 5-HT2A (más 5-HT1D, 5-HT2C, H1 y alfa1), agonista parcial 5-HT1A e inhibidor moderado de la recaptación de serotonina y noradrenalina. Da poco aumento de peso y pocos efectos metabólicos, pero prolonga el QT más que otros atípicos.",
+ "pk": {
+  "abs": "Oral: biodisponibilidad ≈60 % con comida; la comida puede duplicar la absorción, por eso se toma con alimentos",
+  "vm": "La etiqueta consultada no dio la cifra",
+  "met": "≈2/3 por reducción con glutatión y aldehído oxidasa; <1/3 por CYP3A4 (ketoconazol sube la exposición 35 a 40 %, carbamazepina la baja 35 %)",
+  "el": "Como metabolitos; no se elimina por hemodiálisis"
+ },
+ "ind": [
+  {
+   "i": "Esquizofrenia (adultos)",
+   "a": "20 mg VO cada 12 h con comida; ajusta hasta 80 mg cada 12 h, con cambios cada 2 días o más.",
+   "p": "No establecida en niños (etiqueta).",
+   "f": "Etiqueta FDA (Geodon, 2025)"
+  },
+  {
+   "i": "Episodio maníaco o mixto agudo del trastorno bipolar I, en monoterapia (adultos)",
+   "a": "40 mg VO cada 12 h con comida el día 1; sube a 60 u 80 mg cada 12 h el día 2; rango 40 a 80 mg cada 12 h.",
+   "p": "No establecida en niños: un ensayo en 10 a 17 años no definió dosis segura y eficaz.",
+   "f": "Etiqueta FDA (Geodon, 2025)"
+  },
+  {
+   "i": "Mantenimiento del trastorno bipolar I, como coadyuvante de litio o valproato (adultos)",
+   "a": "Sigue con la dosis con que se estabilizó, entre 40 y 80 mg VO cada 12 h con comida.",
+   "p": "No establecida en niños.",
+   "f": "Etiqueta FDA (Geodon, 2025)"
+  },
+  {
+   "i": "Agitación aguda en esquizofrenia (IM)",
+   "a": "10 mg IM cada 2 h o 20 mg IM cada 4 h; máximo 40 mg al día. No estudiado más de 3 días seguidos. Pasa a VO en cuanto se pueda.",
+   "p": "No establecida en niños.",
+   "pr": "Reconstituye el vial con 1,2 mL de agua estéril para inyección (queda a 20 mg/mL): 0,5 mL = 10 mg y 1 mL = 20 mg. Solo IM, nunca IV. Sin conservante: técnica aséptica.",
+   "f": "Etiqueta FDA (Geodon IM)"
+  }
+ ],
+ "aj": {
+  "r": "Oral: sin ajuste (no se dializa). IM: precaución en falla renal, porque el excipiente (ciclodextrina) se elimina por el riñón.",
+  "h": "La exposición sube 13 % en Child-Pugh A y 34 % en B: precaución.",
+  "e": "Exposición en el tercer trimestre: extrapiramidales o abstinencia en el recién nacido. En animales hubo efectos fetales a dosis cercanas a la máxima humana.",
+  "l": "Pasa a la leche (datos limitados): vigila sedación, irritabilidad, mala alimentación y extrapiramidales en el lactante.",
+  "g": "Más mortalidad en ancianos con psicosis por demencia (recuadro)."
+ },
+ "ci": [
+  "QT prolongado conocido (incluido QT largo congénito)",
+  "Infarto agudo de miocardio reciente",
+  "Insuficiencia cardíaca descompensada",
+  "Uso con otros fármacos que prolongan el QT (dofetilida, sotalol, quinidina, tioridazina, pimozida, moxifloxacino, entre otros)",
+  "IMAO actuales o en los 14 días previos",
+  "Hipersensibilidad a la ziprasidona"
+ ],
+ "fr": [
+  "Somnolencia",
+  "Náuseas",
+  "Mareo",
+  "Acatisia y otros extrapiramidales",
+  "Dolor en el sitio de la inyección (IM)"
+ ],
+ "gr": [
+  "Prolongación del QT y muerte súbita",
+  "DRESS y Stevens-Johnson",
+  "Síndrome neuroléptico maligno",
+  "Síndrome serotoninérgico",
+  "Discinesia tardía",
+  "Hiperglucemia",
+  "Hipotensión ortostática",
+  "Leucopenia, neutropenia, agranulocitosis",
+  "Convulsiones",
+  "Más mortalidad en ancianos con demencia (recuadro)"
+ ],
+ "it": [
+  [
+   "Fármacos que prolongan el QT",
+   "Contraindicado"
+  ],
+  [
+   "IMAO",
+   "Espera 14 días tras el IMAO antes de iniciar, y 3 días tras la ziprasidona antes del IMAO"
+  ],
+  [
+   "Carbamazepina",
+   "Baja la exposición 35 %"
+  ],
+  [
+   "Ketoconazol y otros inhibidores de CYP3A4",
+   "Suben la exposición 35 a 40 %"
+  ],
+  [
+   "Antihipertensivos",
+   "Hipotensión aditiva"
+  ]
+ ],
+ "mon": [
+  "ECG basal (QTc) y potasio y magnesio, sobre todo si hay cardiopatía o fármacos que alargan el QT; suspende si el QTc pasa de 500 ms",
+  "Glucosa, lípidos y peso",
+  "Signos extrapiramidales",
+  "Piel (rash con fiebre: DRESS)"
+ ],
+ "ant": "No hay antídoto; soporte con monitoreo del ECG.",
+ "pre": "Recuadro: más mortalidad en ancianos con psicosis por demencia (no aprobada). Tómala con comida o pierde casi la mitad de la absorción. Corrige hipopotasemia e hipomagnesemia antes de iniciar.",
+ "prep": "Vial IM de 20 mg (polvo): 1,2 mL de agua estéril, agita hasta disolver; queda a 20 mg/mL.",
+ "pres": [
+  "Cápsulas 20 mg, 40 mg, 60 mg y 80 mg",
+  "Polvo para inyección IM 20 mg (20 mg/mL reconstituido)"
+ ],
+ "com": [
+  "Geodon",
+  "Zeldox"
+ ],
+ "pe": [
+  "Sin comida la absorción cae a la mitad: es una causa frecuente de «falta de respuesta».",
+  "Buena opción si el problema es metabólico, mala si el problema es el QT."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Geodon (ziprasidona) cápsulas e inyectable IM (FDA, rev. 01/2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020825s065%2C020919s053lbl.pdf",
+   "b": "indicaciones, dosis oral e IM, reconstitución, renal, hepática, contraindicaciones, advertencias, farmacocinética, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30"
+}

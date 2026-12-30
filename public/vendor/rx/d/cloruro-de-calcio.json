@@ -28,56 +28,118 @@
   "extravasacion",
   "alto_riesgo"
  ],
- "mech": "Aporta calcio elemental (el cloruro de calcio al 10 % contiene 27,2 mg/mL o 1,36 mEq/mL de calcio elemental: unas 3 veces más que el gluconato). Estabiliza la membrana del miocito en hiperpotasemia y revierte la toxicidad por bloqueadores de calcio y magnesio.",
+ "mech": "Sal de calcio muy disociable: cada mL del 10 % (100 mg) aporta 27 mg (1,4 mEq) de calcio elemental, unas tres veces más que el gluconato al 10 % (que aporta 9,3 mg/mL). El calcio ionizado eleva el umbral de despolarización de la membrana: en hiperpotasemia restablece la diferencia entre potencial de reposo y umbral y estabiliza el miocardio en minutos, sin bajar el potasio. También aporta el calcio que necesitan el acoplamiento excitación contracción y la coagulación, y compite en la intoxicación por bloqueadores de canales de calcio y por magnesio.",
  "ind": [
   {
-   "i": "Hiperpotasemia con cambios en el ECG, hipocalcemia grave e intoxicación por bloqueadores de calcio",
-   "a": "500 a 1.000 mg (5 a 10 mL de solución al 10 %) IV lento en 2 a 5 min (más lento si hay pulso), preferible por vía central; repetir según el ECG y el calcio.",
-   "p": "20 mg/kg (0,2 mL/kg del 10 %) IV lento."
+   "i": "Hipocalcemia aguda sintomática en adultos y niños (indicación de la etiqueta)",
+   "a": "200 a 1.000 mg IV (2 a 10 mL del 10 %), según calcio iónico, síntomas y gravedad; repetir si hace falta porque se excreta rápido. No se pueden medir dosis menores de 200 mg con el frasco. Falla renal: iniciar con 200 mg y medir calcio cada 4 h.",
+   "p": "2,7 a 5 mg/kg de cloruro de calcio (0,027 a 0,05 mL/kg del 10 %) IV lento. Falla renal: iniciar con 2,7 mg/kg (etiqueta).",
+   "k": {
+    "lo": 2.7,
+    "hi": 5,
+    "int": "dosis única; repetir según calcio iónico",
+    "maxd": "Dosis adulta de 1.000 mg por dosis"
+   },
+   "pr": "Infusión IV lenta por vena central o profunda, a no más de 1 mL/min (100 mg/min). Nunca en bolo rápido, nunca IM ni SC. Entibiar a temperatura corporal si hay tiempo. No mezclar con otros fármacos; nunca con ceftriaxona (ni por líneas separadas en neonatos).",
+   "f": "Etiqueta FDA (DailyMed, PAI Pharma)"
+  },
+  {
+   "i": "Hiperpotasemia grave (potasio de 6,5 mmol/L o más) o con cambios en el ECG (uso fuera de etiqueta, según MHRA 2023)",
+   "a": "10 mL de cloruro de calcio al 10 % IV lento (6,8 mmol de calcio, lo mismo que 30 mL de gluconato al 10 %). El efecto en el ECG aparece en unos 3 minutos y dura 30 a 60 minutos. Si las alteraciones del ECG persisten 5 a 10 minutos después de terminar la dosis, considera repetir. El calcio no baja el potasio: inicia de inmediato las medidas que lo reducen (insulina con dextrosa, salbutamol, etc.).",
+   "p": "La MHRA no da dosis pediátrica. Usa la dosis por kg de la etiqueta (2,7 a 5 mg/kg IV lento) o el protocolo pediátrico local.",
+   "pr": "Vía central o vena grande, a no más de 1 mL/min (etiqueta). Si solo hay vía periférica, el gluconato es más seguro para la vena.",
+   "f": "MHRA 2023; etiqueta FDA para la dosis pediátrica"
+  },
+  {
+   "i": "Intoxicación por bloqueadores de canales de calcio o por magnesio (uso fuera de etiqueta)",
+   "a": "Se usa como antídoto según protocolos de toxicología; esta revisión no contrastó una dosis específica, así que sigue el protocolo local o el del centro de toxicología.",
+   "f": "Sin fuente contrastada en esta revisión"
   }
  ],
  "aj": {
-  "r": "Cautela.",
+  "r": "Iniciar con la dosis más baja (200 mg en adultos, 2,7 mg/kg en niños) y medir calcio cada 4 h. El aluminio del producto se acumula con uso prolongado en falla renal (etiqueta).",
   "h": "Sin ajuste.",
-  "e": "Si es necesario.",
-  "l": "Compatible.",
-  "g": "Cautela con digoxina."
+  "e": "Tratar la hipocalcemia en el embarazo no se espera que cause malformaciones; la hipocalcemia no tratada sí tiene riesgos (etiqueta).",
+  "l": "El calcio está en la leche; a dosis aprobadas no se espera daño al lactante (etiqueta).",
+  "g": "Sin ajuste específico; cautela con digoxina."
  },
  "ci": [
-  "Hipercalcemia",
-  "Fibrilación ventricular durante la digitalización (relativa)",
-  "Hipofosfatemia con precipitado"
+  "Fibrilación ventricular",
+  "Asistolia y actividad eléctrica sin pulso (disociación electromecánica)",
+  "Neonatos de 28 días o menos que reciben o van a recibir ceftriaxona IV"
  ],
  "fr": [
-  "Sensación de calor",
-  "Bradicardia",
-  "Hipotensión con inyección rápida"
+  "Sensación de calor, hormigueo, sabor a tiza",
+  "Irritación venosa"
  ],
  "gr": [
-  "Necrosis tisular grave por extravasación (usar vía central si es posible)",
-  "Bradicardia y arritmias con inyección rápida",
-  "Aumento de toxicidad por digoxina"
+  "Necrosis, ulceración y calcinosis cutánea por extravasación",
+  "Hipotensión, bradicardia, arritmias y síncope con inyección rápida",
+  "Arritmias con digoxina",
+  "Precipitado con ceftriaxona: reacciones mortales pulmonares y renales en neonatos",
+  "Toxicidad por aluminio con uso prolongado en falla renal o prematuros"
  ],
  "it": [
   [
    "Digoxina",
-   "más toxicidad"
+   "Arritmias: evitar o vigilar ECG y calcio de cerca"
   ],
   [
-   "Bicarbonato y fosfato",
-   "precipitan; no mezclar"
+   "Bloqueadores de canales de calcio",
+   "Antagoniza su efecto (útil en intoxicación, indeseable en uso terapéutico)"
+  ],
+  [
+   "Ceftriaxona",
+   "Precipita: no mezclar ni dar simultáneamente; en mayores de 28 días solo secuencial lavando bien la línea"
+  ],
+  [
+   "Tiazidas, vitamina D, litio",
+   "Más riesgo de hipercalcemia: medir calcio con más frecuencia"
+  ],
+  [
+   "Bicarbonato y fosfatos",
+   "Precipitan: no mezclar en la misma línea"
   ]
  ],
  "pres": [
-  "Ampolla al 10 % (1 g/10 mL)"
+  "Frasco o ampolla al 10 % x 10 mL (1 g; 27 mg/mL de calcio elemental)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de cloruro de calcio al 10 % inyectable (DailyMed, PAI Pharma)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5d9c301-599e-47bb-ba9b-c0065c08dfb4",
+   "b": "concentración, indicación, dosis de adulto y pediátrica, velocidad, vía central, falla renal, contraindicaciones, advertencias, interacciones, embarazo y lactancia"
+  },
+  {
+   "t": "Calcium chloride, calcium gluconate: potential risk of underdosing with calcium gluconate in severe hyperkalaemia (MHRA Drug Safety Update, 27 jun 2023)",
+   "u": "https://www.gov.uk/drug-safety-update/calcium-chloride-calcium-gluconate-potential-risk-of-underdosing-with-calcium-gluconate-in-severe-hyperkalaemia",
+   "b": "dosis equivalentes de cloruro y gluconato en hiperpotasemia grave, repetición, duración del efecto"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Calcio, del latín calx (cal, piedra caliza); cloruro, del griego chlōros (verde amarillento), por el color del gas cloro.",
+ "pk": {
+  "abs": "IV, efecto inmediato",
+  "vm": "El efecto en membrana dura 30 a 60 minutos (otras fuentes)",
+  "met": "Se incorpora al pool de calcio; se excreta rápido",
+  "el": "Renal (y heces)"
+ },
+ "prep": "Frasco de 10 mL al 10 % (1.000 mg; 27 mg/mL o 1,4 mEq/mL de calcio elemental), dosis única: descartar lo sobrante. Inspeccionar antes de usar. La etiqueta no da instrucciones de dilución.",
+ "mon": [
+  "Calcio iónico (cada 4 h en falla renal)",
+  "ECG y frecuencia cardiaca durante la infusión",
+  "Sitio de infusión"
+ ],
+ "pre": "Es tres veces más concentrado en calcio elemental que el gluconato: un error de ampolla triplica la dosis. Ve por vena central o grande, a 1 mL/min como máximo. La extravasación produce necrosis.",
+ "pe": [
+  "10 mL de cloruro de calcio al 10 % equivalen en calcio elemental a unos 30 mL de gluconato de calcio al 10 %.",
+  "En paro cardiaco la etiqueta lo contraindica; su uso queda para causas específicas (hiperpotasemia, hipocalcemia, intoxicación por calcioantagonistas) según guía local."
+ ],
  "co": {
   "q": [
    "A12AA07"

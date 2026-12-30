@@ -24,63 +24,120 @@
   "serotoninergico",
   "qt"
  ],
- "mech": "Enantiómero activo del citalopram, inhibidor selectivo de la recaptación de serotonina con pocas interacciones de CYP. Prolonga el QT de forma dependiente de la dosis.",
+ "mech": "Enantiómero S (el activo) del citalopram. Inhibidor muy selectivo de la recaptación de serotonina, con pocas acciones sobre otros receptores. Prolonga el QT de forma dependiente de la dosis (menos que el citalopram).",
  "ind": [
   {
-   "i": "Depresión y ansiedad generalizada",
-   "a": "10 mg VO al día; subir a 20 mg si hace falta tras 1 semana. En mayores de 65 años y hepatopatía: máximo 10 mg al día."
+   "i": "Depresión mayor",
+   "a": "10 mg VO una vez al día (mañana o noche, con o sin comida). Si hace falta, subir a 20 mg después de al menos 1 semana. En adultos 20 mg no mostró más beneficio que 10 mg. Máximo 20 mg.\nMayores de 65 años y hepatopatía: 10 mg al día.",
+   "p": "12 a 17 años: 10 mg una vez al día; subir a 20 mg después de al menos 3 semanas. Máximo 20 mg. No aprobado en menores de 12 años para depresión.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Trastorno de ansiedad generalizada",
+   "a": "10 mg una vez al día; si se sube a 20 mg, hacerlo después de al menos 1 semana. Mayores de 65 años y hepatopatía: 10 mg al día.",
+   "p": "7 a 17 años (aprobado por la FDA en 2023): 10 mg una vez al día; si se requiere, subir a 20 mg no antes de 2 semanas. Máximo 20 mg al día.",
+   "f": "Etiqueta FDA (DailyMed); revisión FDA de Lexapro para TAG pediátrico"
   }
  ],
  "aj": {
-  "r": "Sin ajuste leve a moderado; cautela si es grave.",
-  "h": "Máximo 10 mg al día.",
-  "e": "Si es necesario.",
-  "l": "Poco pasa a la leche; vigilar.",
-  "g": "Máximo 10 mg al día."
+  "r": "Leve o moderada: sin ajuste. Grave: usar con cautela.",
+  "h": "10 mg al día.",
+  "e": "Sin aumento de malformaciones mayores en datos publicados. Al final del embarazo, riesgo de hipertensión pulmonar persistente del recién nacido y mala adaptación neonatal. Valorar riesgo de recaída al suspender.",
+  "l": "Pasa a la leche (el lactante recibe cerca de 3,9 % de la dosis materna ajustada al peso). Vigilar sedación, inquietud, mala alimentación y poco aumento de peso.",
+  "g": "10 mg al día."
  },
  "ci": [
-  "IMAO",
+  "IMAO psiquiátricos a la vez o en los 14 días antes o después",
+  "Iniciar en paciente con linezolid o azul de metileno IV",
   "Pimozida",
-  "Síndrome de QT largo congénito",
-  "Hipersensibilidad"
+  "Hipersensibilidad a escitalopram o citalopram"
  ],
  "fr": [
   "Náuseas",
   "Insomnio o somnolencia",
-  "Disfunción sexual",
-  "Sudoración"
+  "Disfunción sexual (eyaculación retardada, anorgasmia)",
+  "Sudoración",
+  "Fatiga"
  ],
  "gr": [
-  "Prolongación del QT",
+  "Prolongación del QT y torsades de pointes",
   "Síndrome serotoninérgico",
-  "Hiponatremia",
-  "Sangrado",
+  "Hiponatremia por SIADH",
+  "Sangrado (con AINE, aspirina, warfarina)",
+  "Convulsiones",
+  "Viraje a manía",
+  "Glaucoma de ángulo cerrado",
   "Ideación suicida en menores de 25 años"
  ],
  "it": [
   [
+   "IMAO, linezolid, azul de metileno",
+   "Contraindicado: síndrome serotoninérgico"
+  ],
+  [
    "Fármacos que prolongan el QT",
-   "riesgo de arritmia"
+   "Riesgo de arritmia"
   ],
   [
-   "Omeprazol y cimetidina",
-   "aumentan los niveles"
+   "Tramadol, triptanes, fentanilo, otros serotoninérgicos",
+   "Síndrome serotoninérgico"
   ],
   [
-   "AINE y anticoagulantes",
-   "sangrado"
+   "Omeprazol, cimetidina y otros inhibidores de CYP2C19",
+   "Pueden subir los niveles"
+  ],
+  [
+   "AINE, aspirina, warfarina y antiagregantes",
+   "Más sangrado"
+  ],
+  [
+   "Pimozida",
+   "Contraindicado"
   ]
  ],
  "pres": [
-  "Tabletas 10 y 20 mg"
+  "Tabletas 10 mg",
+  "Tabletas 20 mg",
+  "Tabletas 5 mg (otros mercados)",
+  "Solución oral 1 mg/mL (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de escitalopram tabletas (DailyMed, Aurobindo / Vangard Labs, jul 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac9ede0c-7912-4e7d-83b3-964feee61215",
+   "b": "depresión en adultos y adolescentes, ansiedad generalizada en adultos, ancianos, hepatopatía, falla renal, contraindicaciones, QT, metabolismo, embarazo y lactancia"
+  },
+  {
+   "t": "Revisión multidisciplinaria FDA de Lexapro (sNDA 021323 S-055) para TAG pediátrico (FDA, 2022 a 2023)",
+   "u": "https://fda.gov/media/170239/download",
+   "b": "dosis de ansiedad generalizada de 7 a 17 años"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral, con o sin comida",
+  "vm": "Cerca de 27 a 32 h en adultos (sin verificar en la fuente citada)",
+  "met": "Hepático por CYP3A4 y CYP2C19 (vías múltiples: inhibir una sola no cambia mucho la depuración). En metabolizadores lentos de CYP2C19, 20 mg equivalen en exposición a 30 mg",
+  "el": "Renal y hepática"
+ },
+ "pre": "Advertencia en recuadro: más pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes. Descartar trastorno bipolar antes de iniciar. Precaución si hay QT largo, bradicardia, hipopotasemia o hipomagnesemia: corregir electrolitos.",
+ "mon": [
+  "Ideación suicida al inicio",
+  "EKG si hay factores de riesgo de QT",
+  "Sodio en ancianos",
+  "Potasio y magnesio si hay riesgo de QT"
+ ],
+ "pe": [
+  "A diferencia del citalopram, la etiqueta FDA de escitalopram no fija tope de 20 mg por QT en mayores, sino 10 mg en ancianos y hepatopatía.",
+  "En adultos con depresión, 20 mg no fue mejor que 10 mg en los estudios.",
+  "En adolescentes se espera al menos 3 semanas antes de subir a 20 mg."
+ ],
+ "et": "«Es-» viene de la S del enantiómero S (sinistro) del citalopram.",
  "co": {
   "q": [
    "N06AB10"

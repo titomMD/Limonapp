@@ -30,59 +30,162 @@
   "teratogeno",
   "cardiotox"
  ],
- "mech": "Profármaco que el hígado convierte en mostaza de fosforamida, que entrecruza el ADN. A dosis altas es antineoplásica; a dosis menores se usa como inmunosupresor en vasculitis y nefritis lúpica. Su metabolito acroleína causa cistitis hemorrágica (mesna e hidratación).",
+ "mech": "Profármaco: el CYP2B6 (y 2C19, 3A4) del hígado lo hidroxila a 4-hidroxiciclofosfamida, que se descompone en mostaza de fosforamida (el alquilante activo) y acroleína. La mostaza forma enlaces cruzados entre las cadenas de ADN (en la guanina N7) y bloquea la replicación y la transcripción, matando sobre todo células que se dividen rápido, incluidos linfocitos B y T. Por eso sirve como antineoplásico a dosis altas y como inmunosupresor a dosis menores. La acroleína se concentra en la vejiga y causa cistitis hemorrágica (se previene con hidratación y mesna). Las células madre hematopoyéticas tienen mucha aldehído deshidrogenasa y lo toleran mejor, lo que explica su uso tras el trasplante haploidéntico.",
  "ind": [
   {
-   "i": "Cáncer, vasculitis y nefritis lúpica",
-   "a": "Según el protocolo: por ejemplo, 500 a 1.000 mg/m² IV mensual (nefritis lúpica) o 2 mg/kg VO al día en vasculitis; con hidratación y mesna cuando corresponda."
+   "i": "Enfermedades malignas (etiqueta): linfoma de Hodgkin y no Hodgkin, linfoma de Burkitt, mieloma múltiple, leucemias (linfoide crónica, mieloide crónica, linfoblástica aguda en niños), micosis fungoide, neuroblastoma, adenocarcinoma de ovario, retinoblastoma y cáncer de mama. Casi siempre en combinación según protocolo.",
+   "a": "Monoterapia, curso inicial, sin déficit hematológico (etiqueta):\n- IV: 40 a 50 mg/kg en total, dividido en 2 a 5 días.\n- Otros esquemas IV: 10 a 15 mg/kg cada 7 a 10 días, o 3 a 5 mg/kg 2 veces por semana.\n- VO: 1 a 5 mg/kg al día, inicial y de mantenimiento.\nDar en la mañana con abundantes líquidos. Ajustar según respuesta y leucocitos; reducir la dosis en combinaciones. No dar si neutrófilos ≤1.500/mm³ o plaquetas <50.000/mm³.\nEn combinación la dosis la fija el protocolo (por ejemplo AC de mama 600 mg/m² IV cada 21 días; CHOP 750 mg/m² IV el día 1 cada 21 días) (dosis de protocolo sin verificar).",
+   "p": "Las mismas pautas por kg de la etiqueta; en pediatría la dosis la fija el protocolo oncológico.",
+   "pr": "Bolo IV directo solo si se reconstituyó con SSN (20 mg/mL); con agua estéril es hipotónica y debe diluirse para infusión (mínimo 2 mg/mL en dextrosa al 5 %, dextrosa con SSN o SSN al 0,45 %). Inyectar o infundir lento para evitar reacciones por velocidad (edema facial, cefalea, ardor en el cuero cabelludo). Hidratación abundante; mesna con dosis altas según protocolo.",
+   "f": "Etiqueta FDA; protocolos de combinación (sin verificar)"
+  },
+  {
+   "i": "Síndrome nefrótico de cambios mínimos comprobado por biopsia en niños que no respondieron o no toleran los corticoides",
+   "p": "2 mg/kg VO al día por 8 a 12 semanas (dosis acumulada máxima 168 mg/kg, etiqueta). No se recomienda pasar de 90 días por el riesgo de infertilidad en varones.",
+   "k": {
+    "lo": 2,
+    "hi": 2,
+    "int": "una vez al día",
+    "maxd": "168 mg/kg acumulados"
+   },
+   "f": "Etiqueta FDA (Baxter, 2013)"
+  },
+  {
+   "i": "Nefritis lúpica proliferativa (clases III y IV ± V), inducción (uso fuera de etiqueta, según KDIGO y EULAR)",
+   "a": "Esquema Euro-Lupus (dosis baja, preferido): 500 mg IV cada 2 semanas por 6 dosis (3 meses), seguido de micofenolato o azatioprina.\nEsquema NIH (dosis alta): 0,5 a 1 g/m² IV una vez al mes por 6 meses.\nSiempre con corticoide. Ajustar a la función renal y al nadir de leucocitos (sin verificar en la guía original).",
+   "pr": "Infusión IV en 1 h en 250 a 500 mL de SSN, con hidratación; mesna opcional con dosis bajas (sin verificar).",
+   "f": "KDIGO 2024 y EULAR (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Vasculitis asociada a ANCA (granulomatosis con poliangeítis, poliangeítis microscópica) grave, inducción (uso fuera de etiqueta, según ACR y EULAR)",
+   "a": "IV en pulsos: 15 mg/kg (máximo 1,2 g) en las semanas 0, 2 y 4, luego cada 3 semanas por 3 a 6 meses; reducir por edad y función renal.\nVO: 2 mg/kg al día (máximo 200 mg) por 3 a 6 meses.\nCon corticoide; luego mantenimiento con rituximab o azatioprina (sin verificar en la guía original).",
+   "f": "Ensayo CYCLOPS y guías ACR/EULAR (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Ciclofosfamida postrasplante (profilaxis de enfermedad injerto contra huésped en trasplante haploidéntico) (uso fuera de etiqueta, según protocolos de trasplante)",
+   "a": "50 mg/kg IV los días +3 y +4 después del trasplante, con mesna e hiperhidratación (sin verificar).",
+   "f": "Protocolos de trasplante (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Reducir con depuración <30 mL/min.",
-  "h": "Reducir en hepatopatía.",
-  "e": "Contraindicada.",
-  "l": "Contraindicada.",
-  "g": "Reducir la dosis."
+  "r": "La exposición sube al bajar la función renal: el área bajo la curva corregida aumenta 38 % con depuración 25 a 50 mL/min y 64 % con 10 a 24 mL/min (etiqueta). La etiqueta no da una dosis reducida: vigilar de cerca la toxicidad con depuración 10 a 24 mL/min. Es dializable (una sesión retira cerca de 37 %): dar después de la hemodiálisis. Muchos protocolos reducen 25 % con depuración 10 a 50 mL/min y 50 % con <10 mL/min (sin verificar).",
+  "h": "En falla hepática grave baja la conversión al metabolito activo (puede reducir la eficacia); la depuración cae 40 % y la vida media sube 64 % (etiqueta). Sin dosis de ajuste definida.",
+  "e": "Contraindicada en el embarazo: causa daño fetal. Mujeres en edad fértil: anticoncepción muy eficaz durante el tratamiento y hasta 1 año después. Hombres con pareja que pueda embarazarse: preservativo durante y al menos 4 meses después (etiqueta).",
+  "l": "Suspender la lactancia o el fármaco: pasa a la leche y se han descrito neutropenia, trombocitopenia, hemoglobina baja y diarrea en lactantes (etiqueta).",
+  "g": "Más mielosupresión y cardiotoxicidad; ajustar a la función renal."
  },
  "ci": [
-  "Embarazo",
-  "Cistitis hemorrágica activa",
-  "Obstrucción urinaria",
-  "Mielosupresión grave"
+  "Hipersensibilidad grave a la ciclofosfamida, sus metabolitos o componentes (posible reacción cruzada con otros alquilantes)",
+  "Obstrucción del flujo urinario",
+  "No dar si neutrófilos ≤1.500/mm³ o plaquetas <50.000/mm³ (salvo indicación oncológica precisa)",
+  "Embarazo (daño fetal; no figura como contraindicación formal en la etiqueta pero se evita)"
  ],
  "fr": [
-  "Náuseas",
+  "Náuseas y vómito (emetógeno moderado a alto según la dosis)",
   "Alopecia",
-  "Leucopenia"
+  "Leucopenia (nadir hacia los días 8 a 14)",
+  "Amenorrea y azoospermia",
+  "Mucositis"
  ],
  "gr": [
-  "Mielosupresión",
-  "Cistitis hemorrágica",
-  "Infertilidad",
-  "Cardiotoxicidad a dosis altas",
-  "Cáncer vesical y mielodisplasia a largo plazo"
+  "Mielosupresión e infecciones graves",
+  "Cistitis hemorrágica, pielitis y fibrosis vesical (urotoxicidad)",
+  "Cardiotoxicidad: miocarditis, derrame pericárdico, falla cardiaca (puede ser mortal) y arritmias, más con dosis altas, edad avanzada, radioterapia cardiaca previa u otros cardiotóxicos",
+  "Neumonitis y fibrosis pulmonar (la neumonitis tardía, después de 6 meses, tiene más mortalidad)",
+  "Segundas neoplasias (cáncer de vejiga, síndrome mielodisplásico, leucemia aguda)",
+  "Enfermedad venooclusiva hepática, sobre todo con acondicionamiento para trasplante (irradiación corporal total, busulfán)",
+  "Hiponatremia, intoxicación hídrica y síndrome tipo secreción inadecuada de ADH (puede ser mortal)",
+  "Infertilidad permanente"
  ],
  "it": [
   [
-   "Alopurinol",
-   "más mielosupresión"
+   "Inhibidores de proteasa del VIH",
+   "Más metabolitos citotóxicos: más infecciones, neutropenia y mucositis."
   ],
   [
-   "Inhibidores e inductores de CYP",
-   "cambian la activación"
+   "IECA, tiazidas, zidovudina, natalizumab, paclitaxel dado antes",
+   "Más hematotoxicidad."
+  ],
+  [
+   "Antraciclinas, citarabina, pentostatina, trastuzumab, radioterapia cardiaca",
+   "Más cardiotoxicidad."
+  ],
+  [
+   "Amiodarona, filgrastim o sargramostim",
+   "Más toxicidad pulmonar."
+  ],
+  [
+   "Anfotericina B; indometacina",
+   "Más nefrotoxicidad; con indometacina, intoxicación hídrica."
+  ],
+  [
+   "Azatioprina y busulfán",
+   "Más hepatotoxicidad y enfermedad venooclusiva."
+  ],
+  [
+   "Ciclosporina",
+   "Bajan los niveles de ciclosporina."
+  ],
+  [
+   "Warfarina",
+   "Cambia su efecto en cualquier sentido: vigilar INR."
+  ],
+  [
+   "Succinilcolina",
+   "Apnea prolongada; avisar al anestesiólogo si recibió ciclofosfamida en los 10 días previos."
+  ],
+  [
+   "Inhibidores e inductores de CYP2B6 y CYP3A4",
+   "Cambian la activación y la toxicidad."
+  ],
+  [
+   "Vacunas de virus vivos",
+   "Evitar durante la inmunosupresión."
   ]
  ],
  "pres": [
-  "Tabletas 50 mg",
-  "Vial 200, 500 y 1.000 mg"
+  "Tabletas 25 y 50 mg",
+  "Vial (polvo liofilizado) 500 mg, 1 g y 2 g; en Colombia también 200 mg"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Cyclophosphamide for injection y tabletas, información de prescripción (FDA, Baxter, revisada 05/2013)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/012141s090%2C012142s112lbl.pdf",
+   "b": "indicaciones, dosis en cáncer y síndrome nefrótico, preparación y estabilidad, falla renal y hepática, contraindicaciones, advertencias, interacciones, farmacocinética, lactancia, anticoncepción, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Ciclo» por su anillo oxazafosforínico, «fosf» por el fósforo y «amida» por la mostaza de fosforamida que libera. Es una mostaza nitrogenada (pariente de los gases mostaza de la Primera Guerra Mundial) diseñada como profármaco para activarse dentro del cuerpo.",
+ "pk": {
+  "abs": "Oral casi completa: la relación de área bajo la curva oral/IV es 0,87 a 0,96; pico en 1 h (etiqueta).",
+  "vm": "3 a 12 h IV (etiqueta); se alarga 64 % en falla hepática grave.",
+  "met": "Hepático (CYP2B6, 2C19, 3A4) a 4-hidroxiciclofosfamida y luego a mostaza de fosforamida (activa) y acroleína (tóxica).",
+  "el": "Renal, sobre todo como metabolitos; 10 a 20 % sin cambios en orina y 4 % por bilis. Una sesión de hemodiálisis retira cerca de 37 % (etiqueta)."
+ },
+ "mon": [
+  "Hemograma antes de cada dosis (no dar si neutrófilos ≤1.500/mm³ o plaquetas <50.000/mm³) y en el nadir",
+  "Uroanálisis buscando hematuria; diuresis",
+  "Creatinina y sodio",
+  "Función cardiaca con dosis altas o con antraciclinas",
+  "Prueba de embarazo"
+ ],
+ "ant": "No tiene antídoto. Mesna previene la cistitis hemorrágica por acroleína (no revierte la mielotoxicidad).",
+ "pre": "Medicamento citotóxico de alto riesgo: doble verificación de la dosis y manipulación según normas de citotóxicos. Hidratación abundante y vaciado frecuente de la vejiga. Considerar preservación de la fertilidad antes de iniciar.",
+ "prep": "Polvo liofilizado (viales de 500 mg, 1 g y 2 g). Reconstituir a 20 mg/mL: 500 mg en 25 mL, 1 g en 50 mL, 2 g en 100 mL. Para bolo IV directo usar solo SSN; con agua estéril es hipotónica y debe diluirse. Para infusión diluir a mínimo 2 mg/mL en dextrosa al 5 %, dextrosa con SSN o SSN al 0,45 %.\nEstabilidad: reconstituida en SSN, 24 h a temperatura ambiente o 6 días en nevera; reconstituida en agua estéril, usar de inmediato; diluida en SSN 0,45 %, 24 h ambiente o 6 días en nevera; diluida en dextrosa al 5 % o dextrosa con SSN, 24 h ambiente o 36 h en nevera. Solución oral preparada con el polvo en elixir aromático: nevera, en vidrio, usar en 14 días (etiqueta).",
+ "com": [
+  "Endoxan"
+ ],
+ "pe": [
+  "La mesna se une a la acroleína en la orina y la neutraliza; se usa con dosis altas.",
+  "El esquema Euro-Lupus logra resultados parecidos al NIH con mucha menos toxicidad, por eso es el preferido en nefritis lúpica.",
+  "Dar la dosis en la mañana y orinar a menudo reduce el tiempo de contacto de la acroleína con la vejiga.",
+  "La dosis acumulada importa: a mayor dosis total, más riesgo de cáncer vesical y mielodisplasia; por eso en enfermedades autoinmunes se prefieren esquemas cortos."
+ ],
  "co": {
   "q": [
    "L01AA01"

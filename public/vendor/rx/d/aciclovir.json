@@ -30,61 +30,185 @@
   "ajuste_renal",
   "nefrotox"
  ],
- "mech": "Análogo de la guanosina activado por la timidina quinasa viral y luego por quinasas celulares; el trifosfato inhibe la ADN polimerasa viral. Activo contra virus herpes simple y varicela-zóster.",
+ "mech": "Análogo acíclico de la guanosina. La timidina quinasa del virus herpes lo fosforila a monofosfato (por eso casi no actúa en células no infectadas) y las quinasas celulares lo llevan a trifosfato, que inhibe la ADN polimerasa viral y termina la cadena de ADN. Activo contra herpes simple 1 y 2 y varicela-zóster (este último necesita concentraciones más altas, de ahí dosis mayores en zóster). Poca actividad contra citomegalovirus. La resistencia aparece sobre todo en inmunosuprimidos por mutaciones de la timidina quinasa.",
  "ind": [
   {
-   "i": "Herpes genital, labial y zóster",
-   "a": "VO: herpes simple 400 mg cada 8 h por 7 a 10 días; zóster 800 mg cinco veces al día por 7 días.",
-   "p": "Varicela: 20 mg/kg cada 6 h (máximo 800 mg) por 5 días."
+   "i": "Encefalitis por herpes simple",
+   "a": "10 mg/kg IV cada 8 h. Etiqueta: 10 días; en la práctica y según IDSA, 14 a 21 días. Usar peso ideal en obesos.",
+   "p": "3 meses a 12 años: 20 mg/kg IV cada 8 h por 10 días (etiqueta), 14 a 21 días en la práctica. Desde 12 años, dosis de adulto. No superar 20 mg/kg cada 8 h.",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 8 h IV",
+    "maxd": "20 mg/kg por dosis"
+   },
+   "pr": "Infusión IV en 1 hora como mínimo, nunca en bolo, IM ni SC. Diluir a 7 mg/mL o menos en SSN o dextrosa al 5 %. Hidratar bien.",
+   "f": "Etiqueta FDA (DailyMed); CDC (duración en SNC)"
   },
   {
-   "i": "Encefalitis herpética, herpes grave e inmunosuprimidos",
-   "a": "IV: 10 mg/kg cada 8 h por 14 a 21 días, con hidratación abundante.",
-   "p": "IV: 10 a 20 mg/kg cada 8 h según la edad."
+   "i": "Herpes neonatal (del nacimiento a 3 meses)",
+   "p": "Etiqueta: 10 mg/kg IV cada 8 h por 10 días (dice que se han usado 15 o 20 mg/kg sin seguridad establecida).\nCDC 2021 y práctica actual: 20 mg/kg IV cada 8 h por 14 días si la enfermedad se limita a piel, ojos y boca, y 21 días si es diseminada o del SNC.\nDespués suele darse supresión oral por 6 meses (300 mg/m² cada 8 h, sin verificar).",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 8 h IV (CDC)",
+    "maxd": "20 mg/kg por dosis"
+   },
+   "pr": "Infusión en 1 hora, concentración ≤7 mg/mL. En neonatos el intervalo se alarga si hay falla renal.",
+   "f": "Etiqueta FDA (DailyMed); CDC STI 2021"
+  },
+  {
+   "i": "Herpes simple mucocutáneo en inmunosuprimidos",
+   "a": "IV: 5 mg/kg cada 8 h por 7 días (etiqueta).\nVO (CDC, VIH): episodio 400 mg 3 veces al día por 5 a 10 días; supresión 400 a 800 mg 2 o 3 veces al día.",
+   "p": "Menores de 12 años: 10 mg/kg IV cada 8 h por 7 días (etiqueta).",
+   "k": {
+    "lo": 10,
+    "hi": 10,
+    "int": "cada 8 h IV",
+    "maxd": "20 mg/kg por dosis"
+   },
+   "pr": "Infusión en 1 hora, ≤7 mg/mL.",
+   "f": "Etiqueta FDA (DailyMed); CDC STI 2021"
+  },
+  {
+   "i": "Herpes genital, primer episodio",
+   "a": "VO: 400 mg 3 veces al día por 7 a 10 días (CDC 2021); la etiqueta da 200 mg cada 4 h, 5 veces al día, por 10 días. Prolongar si no ha cicatrizado a los 10 días.\nPrimer episodio grave en inmunocompetente: 5 mg/kg IV cada 8 h por 5 días (etiqueta); CDC: 5 a 10 mg/kg IV cada 8 h y luego VO hasta completar más de 10 días.",
+   "p": "Adolescentes: dosis de adulto. En niños menores la etiqueta no da dosis para herpes genital.",
+   "f": "CDC STI 2021; etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Herpes genital recurrente: tratamiento episódico",
+   "a": "VO: 800 mg 2 veces al día por 5 días, o 800 mg 3 veces al día por 2 días (CDC 2021). Etiqueta: 200 mg cada 4 h, 5 veces al día, por 5 días. Empezar en el pródromo o al primer signo.",
+   "f": "CDC STI 2021; etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Herpes genital recurrente: supresión crónica (y en embarazo desde las 36 semanas)",
+   "a": "VO: 400 mg 2 veces al día hasta 12 meses y reevaluar (etiqueta y CDC). Alternativa de etiqueta: 200 mg 3 a 5 veces al día.\nEmbarazo con antecedente de herpes genital: 400 mg 3 veces al día desde las 36 semanas hasta el parto (CDC 2021).\nCon VIH: 400 a 800 mg 2 o 3 veces al día.",
+   "f": "CDC STI 2021; etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Herpes zóster agudo en inmunocompetente",
+   "a": "VO: 800 mg cada 4 h, 5 veces al día, por 7 a 10 días (etiqueta). Empezar idealmente en las primeras 72 h del rash.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Varicela-zóster en inmunosuprimidos (zóster diseminado o varicela grave) y zóster oftálmico complicado",
+   "a": "10 mg/kg IV cada 8 h por 7 días (etiqueta), más tiempo si siguen apareciendo lesiones.",
+   "p": "Menores de 12 años: 20 mg/kg IV cada 8 h por 7 días (etiqueta). Algunas guías pediátricas usan 10 mg/kg o 500 mg/m² cada 8 h (sin verificar).",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 8 h IV",
+    "maxd": "20 mg/kg por dosis"
+   },
+   "pr": "Infusión en 1 hora, ≤7 mg/mL, con hidratación.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Varicela en inmunocompetente (iniciar en las primeras 24 h del exantema)",
+   "a": "Adultos y niños de más de 40 kg: 800 mg VO 4 veces al día por 5 días (etiqueta).",
+   "p": "Desde 2 años y hasta 40 kg: 20 mg/kg por dosis VO 4 veces al día (80 mg/kg/día) por 5 días; máximo 800 mg por dosis (etiqueta).",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "4 veces al día VO",
+    "maxd": "800 mg por dosis (3.200 mg/día)"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Herpes labial recurrente",
+   "a": "Crema al 5 %: 5 veces al día por 4 días, desde el pródromo (etiqueta de la crema, sin abrir aquí). VO es uso fuera de etiqueta (400 mg 5 veces al día por 5 días, sin verificar); el valaciclovir oral es la opción aprobada.",
+   "f": "Sin fuente abierta (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Ajustar con depuración <50 mL/min.",
+  "r": "IV (etiqueta):\nDepuración (mL/min/1,73 m²) | Dosis IV\n>50 | 100 % cada 8 h\n25 a 50 | 100 % cada 12 h\n10 a 25 | 100 % cada 24 h\n0 a 10 | 50 % cada 24 h\nVO (etiqueta):\nEsquema habitual | Depuración 10 a 25 | Depuración 0 a 10\n800 mg cada 4 h (zóster) | 800 mg cada 8 h | 800 mg cada 12 h\n400 mg cada 12 h (supresión) | sin cambio | 200 mg cada 12 h\n200 mg cada 4 h (genital) | sin cambio | 200 mg cada 12 h\nHemodiálisis: dar una dosis adicional después de cada sesión (retira cerca de 60 %). Diálisis peritoneal: sin dosis extra.",
   "h": "Sin ajuste.",
-  "e": "Se puede usar si es necesario.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "e": "Se usa cuando está indicado (tratamiento del herpes genital y la varicela grave en el embarazo, y supresión desde las 36 semanas según CDC). Los registros de embarazo no mostraron más malformaciones.",
+  "l": "Pasa a la leche, con exposición baja del lactante; se considera compatible.",
+  "g": "Más riesgo de neurotoxicidad y falla renal: ajustar a la depuración y vigilar."
  },
  "ci": [
   "Hipersensibilidad a aciclovir o valaciclovir"
  ],
  "fr": [
-  "Náuseas",
-  "Cefalea",
-  "Flebitis (IV)"
+  "Náuseas, vómito, diarrea",
+  "Cefalea, malestar",
+  "Flebitis e inflamación en el sitio de infusión",
+  "Elevación transitoria de creatinina y BUN con la vía IV"
  ],
  "gr": [
-  "Nefropatía por cristales con IV rápida o deshidratación",
-  "Neurotoxicidad (confusión, alucinaciones)",
-  "Microangiopatía trombótica en inmunosuprimidos"
+  "Falla renal aguda por cristales en el túbulo, a veces mortal; más con infusión rápida, dosis altas, deshidratación o nefrotóxicos",
+  "Neurotoxicidad (cerca de 1 % con IV): letargia, confusión, temblor, alucinaciones, convulsiones, coma; más en ancianos y falla renal",
+  "Púrpura trombocitopénica trombótica y síndrome hemolítico urémico en inmunosuprimidos",
+  "Necrosis tisular si se extravasa (solución alcalina)"
  ],
  "it": [
   [
-   "Probenecid y micofenolato",
-   "suben los niveles"
+   "Probenecid",
+   "Aumenta la vida media y el área bajo la curva del aciclovir al reducir su depuración renal."
   ],
   [
-   "Fármacos nefrotóxicos",
-   "más riesgo renal"
+   "Fármacos nefrotóxicos (aminoglucósidos, vancomicina, AINE, ciclosporina, tacrolimus, medio de contraste)",
+   "Más riesgo de falla renal; hidratar y vigilar creatinina."
+  ],
+  [
+   "Micofenolato",
+   "Compiten por la secreción tubular y pueden subir ambos niveles, sobre todo en falla renal."
   ]
  ],
  "pres": [
   "Tabletas 200, 400 y 800 mg",
-  "Vial IV 250 mg",
-  "Crema 5 %"
+  "Suspensión oral 200 mg/5 mL",
+  "Vial IV 250 mg y 500 mg (polvo) o solución 50 mg/mL",
+  "Crema 5 %",
+  "Ungüento oftálmico 3 %"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de aciclovir sódico inyectable 50 mg/mL (DailyMed, ProPharma Distribution, jul 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23a7cf9e-f21b-06c2-e063-6394a90aa623",
+   "b": "indicaciones y dosis IV de adulto y pediátricas, neonatos, obesos, ajuste renal IV, hemodiálisis, preparación, advertencias, interacciones, vida media"
+  },
+  {
+   "t": "Etiqueta de aciclovir tabletas 400 y 800 mg (DailyMed, AvPAK, ene 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e203fa9-ee97-1e08-8d6a-fb57cfa13e19",
+   "b": "dosis orales de zóster, herpes genital, supresión y varicela; ajuste renal oral; biodisponibilidad"
+  },
+  {
+   "t": "Sexually Transmitted Infections Treatment Guidelines 2021: Genital Herpes (CDC)",
+   "u": "https://www.cdc.gov/STD/treatment-guidelines/herpes.htm",
+   "b": "primer episodio, episódico, supresión, VIH, enfermedad grave IV, embarazo desde 36 semanas, herpes neonatal 20 mg/kg"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«A-» (sin) y «ciclo»: es un análogo de la guanosina al que le falta el anillo de azúcar cerrado (la desoxirribosa); tiene en su lugar una cadena acíclica. «-vir» es la raíz de los antivirales.",
+ "pk": {
+  "abs": "Oral baja, 10 a 20 %, y disminuye al subir la dosis; por eso se da muchas veces al día (o se prefiere valaciclovir).",
+  "vm": "2,5 a 3,3 h en adultos con función renal normal; 19,5 h en anuria; 3,8 h en neonatos (etiqueta).",
+  "met": "Mínimo; casi no se metaboliza.",
+  "el": "Renal por filtración glomerular y secreción tubular, casi todo sin cambios. La hemodiálisis retira cerca de 60 % en 6 h (etiqueta). Buena penetración en LCR (sin verificar la proporción)."
+ },
+ "mon": [
+  "Creatinina basal y cada 2 a 3 días durante el tratamiento IV",
+  "Diuresis e hidratación",
+  "Estado mental (confusión, temblor)",
+  "Sitio de infusión"
+ ],
+ "pre": "Infundir en no menos de 1 hora y mantener buena hidratación para evitar la cristaluria. Dosificar por peso ideal en obesos. Usar con cuidado en falla renal, alteraciones neurológicas previas o hipoxia.",
+ "prep": "Viales de polvo liofilizado (250 o 500 mg) que se reconstituyen con agua estéril, sin agua bacteriostática con alcohol bencílico en neonatos (reconstitución del polvo sin verificar en la etiqueta abierta), o solución ya preparada de 50 mg/mL. Diluir la dosis en SSN o dextrosa al 5 % hasta 7 mg/mL o menos (por ejemplo, 700 mg en al menos 100 mL). Concentraciones de 10 mg/mL o más causan flebitis. No mezclar con hemoderivados ni soluciones de proteínas. Usar la dilución en las primeras 24 h (etiqueta); no refrigerar porque puede precipitar (sin verificar).",
+ "pe": [
+  "Ante sospecha de encefalitis (fiebre, alteración de conciencia, convulsión focal) se inicia aciclovir IV empírico sin esperar la PCR del LCR.",
+  "El aciclovir oral tiene biodisponibilidad baja; el valaciclovir es su profármaco y da niveles 3 a 5 veces mayores con menos tomas.",
+  "La nefropatía por cristales suele ser reversible; se previene con infusión lenta e hidratación.",
+  "Para zóster se necesita el doble o más de la dosis que para herpes simple porque el virus varicela-zóster es menos sensible."
+ ],
  "co": {
   "q": [
    "J05AB01"

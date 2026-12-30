@@ -1,3 +1,21 @@
+LA RONDA v75 - Recetario revisado: todas las indicaciones con su dosis y 117 farmacos nuevos
+
+QUE CAMBIA EN LA v75 (sobre la v74, que queda incluida)
+  - Las 318 fichas del Recetario se revisaron contra su etiqueta oficial (DailyMed/FDA), la ficha tecnica europea (CIMA/AEMPS, EMA, MHRA)
+    o la guia correspondiente (OMS, CDC, IDSA, AHA, ACOG/FIGO, GINA, INS y MinSalud de Colombia, entre otras). MediSearch no se pudo
+    usar desde la nube (pide cuenta y suscripcion); las fuentes MediSearch que ya estaban se conservan marcadas.
+  - Cada ficha trae ahora TODAS las indicaciones aprobadas y las de guia mas usadas (las de guia dicen "uso fuera de etiqueta").
+    Pasamos de 549 a 1.565 indicaciones, cada una con dosis de adulto, pediatrica cuando aplica y su fuente corta.
+  - Campos nuevos que la app ya muestra: "pr" (preparacion y administracion de cada indicacion: dilucion, velocidad),
+    "f" (fuente de cada indicacion) y "prep" (preparacion, dilucion y estabilidad de la ficha).
+  - 117 fichas nuevas: anestesia y analgesia, antiarritmicos y cardiovasculares, antibioticos y antifungicos, antiparasitarios,
+    neuro y psiquiatria, endocrino, gastro, respiratorio, hemostasia y reversores, antidotos (incluido suero antiofidico segun INS),
+    obstetricia, neonatologia, vacuna e inmunoglobulina antirrabica, Td e inmunoglobulina antitetanica. El Recetario queda con 435 fichas.
+  - Nivel de dosis: 319 fichas en "Contrastado" (todas sus dosis con fuente citada) y 116 en "Borrador" porque al menos una dosis
+    quedo marcada "(sin verificar)" dentro del texto. Ninguna esta en "Confirmado": eso solo lo marca Esteban.
+  - tax.json: claves nuevas de mecanismo, uso, via (regional, intracavernosa, intratraqueal), alertas y ATC.
+  - El Recetario sigue apagado por defecto (Cuenta > Recetario). Service worker: cache limonapp-v75.
+
 LA RONDA v74 - Escalas de geriatria
 
 QUE CAMBIA EN LA v74 (sobre la v73)

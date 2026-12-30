@@ -3,8 +3,10 @@
  "n": "Ácido zoledrónico",
  "g": [
   "Ácido zoledrónico",
+  "Zoledronato",
   "Zometa",
-  "Aclasta"
+  "Aclasta",
+  "Reclast"
  ],
  "atc": [
   "M05BA08"
@@ -29,60 +31,132 @@
   "nefrotox",
   "ajuste_renal"
  ],
- "mech": "Bisfosfonato muy potente que inhibe la resorción ósea mediada por osteoclastos; se usa en hipercalcemia maligna, metástasis óseas y osteoporosis.",
+ "mech": "Bisfosfonato nitrogenado de alta potencia: se fija a la hidroxiapatita y, dentro del osteoclasto, inhibe la farnesil pirofosfato sintasa; el osteoclasto pierde función y entra en apoptosis. Baja la resorción ósea, la liberación de calcio del hueso (hipercalcemia maligna) y los eventos óseos por metástasis, y aumenta la densidad mineral en osteoporosis.",
  "ind": [
   {
-   "i": "Hipercalcemia maligna y metástasis óseas",
-   "a": "4 mg IV en infusión de al menos 15 min (repetir cada 3 a 4 semanas en metástasis); hidratar antes."
+   "i": "Hipercalcemia maligna (calcio corregido por albúmina ≥12 mg/dL o 3,0 mmol/L)",
+   "a": "4 mg IV en dosis única, en infusión de no menos de 15 min (dosis máxima 4 mg). Hidratar bien antes. Si el calcio no se normaliza o recae, se puede repetir 4 mg con al menos 7 días de intervalo. Sin ajuste si la creatinina sérica es <4,5 mg/dL; medir creatinina antes de cada dosis.",
+   "p": "No indicado en niños.",
+   "pr": "Vial de 4 mg/5 mL: diluir en 100 mL de SSN 0,9 % o DAD 5 %; frasco de 4 mg/100 mL listo para usar. Infusión de al menos 15 min por línea separada; nunca con soluciones con calcio (Lactato de Ringer).",
+   "f": "Etiqueta FDA (Zometa)"
   },
   {
-   "i": "Osteoporosis",
-   "a": "5 mg IV una vez al año, con calcio y vitamina D."
+   "i": "Mieloma múltiple y metástasis óseas de tumores sólidos (en cáncer de próstata, tras progresión con al menos una terapia hormonal)",
+   "a": "4 mg IV en no menos de 15 min cada 3 a 4 semanas, junto con 500 mg/día de calcio oral y un multivitamínico con 400 UI de vitamina D. Duración óptima no conocida.\nDepuración (mL/min) | Dosis\n>60 | 4 mg\n50 a 60 | 3,5 mg\n40 a 49 | 3,3 mg\n30 a 39 | 3 mg\n<30 | No recomendado (no estudiado)\nMedir creatinina antes de cada dosis: suspender si sube 0,5 mg/dL (basal normal) o 1,0 mg/dL (basal anormal) y reanudar a la misma dosis solo cuando vuelva a ±10 % del basal.",
+   "p": "No indicado en niños.",
+   "pr": "Igual que en hipercalcemia: diluir el vial en 100 mL de SSN o DAD 5 %, infundir en ≥15 min, sin soluciones con calcio.",
+   "f": "Etiqueta FDA (Zometa)"
+  },
+  {
+   "i": "Tratamiento de la osteoporosis posmenopáusica, osteoporosis en hombres y tratamiento o prevención de la osteoporosis por glucocorticoides (prednisona ≥7,5 mg/día por ≥12 meses)",
+   "a": "5 mg IV una vez al año, en infusión de no menos de 15 min. Hidratar antes; lavar con 10 mL de SSN al terminar. Calcio ≥1.200 mg/día y vitamina D 800 a 1.000 UI/día si la dieta no alcanza. Acetaminofén después de la infusión reduce la reacción de fase aguda. Contraindicado con depuración <35 mL/min o lesión renal aguda (calcular depuración antes de cada dosis).",
+   "p": "No indicado en niños.",
+   "pr": "Frasco de 5 mg/100 mL listo para usar; infusión de al menos 15 min a velocidad constante, por línea separada.",
+   "f": "Etiqueta FDA (Reclast, 2026)"
+  },
+  {
+   "i": "Prevención de la osteoporosis posmenopáusica",
+   "a": "5 mg IV una vez cada 2 años, en no menos de 15 min. Mismas condiciones renales, de hidratación y de calcio y vitamina D.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (Reclast, 2026)"
+  },
+  {
+   "i": "Enfermedad de Paget ósea",
+   "a": "5 mg IV en dosis única, en no menos de 15 min. Se puede repetir si recae o no normaliza la fosfatasa alcalina. Dar 1.500 mg/día de calcio elemental en tomas divididas y 800 UI/día de vitamina D, sobre todo en las 2 semanas siguientes.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (Reclast, 2026)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <35 mL/min en osteoporosis; ajustar la dosis en cáncer según la depuración.",
-  "h": "Sin ajuste.",
-  "e": "Contraindicado.",
-  "l": "Contraindicado.",
-  "g": "Hidratar y vigilar la función renal."
+  "r": "Oncología (4 mg, mieloma y metástasis):\nDepuración (mL/min) | Dosis\n>60 | 4 mg\n50 a 60 | 3,5 mg\n40 a 49 | 3,3 mg\n30 a 39 | 3 mg\n<30 | No recomendado\nHipercalcemia maligna: sin ajuste con creatinina <4,5 mg/dL.\nOsteoporosis y Paget (5 mg): contraindicado con depuración <35 mL/min o lesión renal aguda; sin ajuste con ≥35 mL/min.",
+  "h": "Datos limitados en hepatopatía grave (advertencia de la etiqueta de Zometa); no se metaboliza.",
+  "e": "Puede causar daño fetal (en animales malformaciones y letalidad); suspender al reconocer el embarazo; el riesgo puede persistir después por el depósito óseo. Anticoncepción eficaz en mujeres en edad fértil (Zometa).",
+  "l": "Zometa: no amamantar durante el tratamiento ni después. Reclast: sin datos; valorar beneficio y riesgo.",
+  "g": "Hidratar y medir depuración antes de cada dosis; más riesgo renal."
  },
  "ci": [
-  "Hipocalcemia",
-  "Depuración <35 mL/min (osteoporosis)",
-  "Embarazo"
+  "Hipersensibilidad al ácido zoledrónico",
+  "Hipocalcemia (Reclast)",
+  "Depuración <35 mL/min o lesión renal aguda (Reclast, 5 mg)"
  ],
  "fr": [
-  "Fiebre y mialgias tras la primera dosis",
-  "Náuseas",
-  "Dolor óseo"
+  "Reacción de fase aguda en los 3 días siguientes a la primera dosis: fiebre, mialgias, síntomas gripales, cefalea",
+  "Náuseas, vómito, fatiga",
+  "Dolor óseo, artralgia",
+  "Hipofosfatemia"
  ],
  "gr": [
-  "Osteonecrosis de la mandíbula",
-  "Lesión renal",
+  "Deterioro renal e insuficiencia renal (dosis y velocidad de infusión dependientes)",
+  "Osteonecrosis de la mandíbula (más en oncología)",
   "Hipocalcemia",
-  "Fractura atípica de fémur"
+  "Fractura atípica de fémur",
+  "Dolor musculoesquelético intenso",
+  "Broncoespasmo en asmáticos sensibles a la aspirina"
  ],
  "it": [
   [
-   "Aminoglucósidos y diuréticos de asa",
-   "más hipocalcemia"
+   "Aminoglucósidos y calcitonina",
+   "Efecto aditivo sobre el calcio: hipocalcemia prolongada"
   ],
   [
-   "AINE y fármacos nefrotóxicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Diuréticos de asa",
+   "Más hipocalcemia; hidratar antes"
+  ],
+  [
+   "AINE y otros nefrotóxicos",
+   "Más riesgo renal; vigilar creatinina"
+  ],
+  [
+   "Talidomida (mieloma)",
+   "Más riesgo de deterioro renal"
+  ],
+  [
+   "Otros bisfosfonatos o el otro producto de ácido zoledrónico",
+   "No combinar"
   ]
  ],
  "pres": [
-  "Vial 4 mg/5 mL y 5 mg/100 mL"
+  "Vial 4 mg/5 mL (concentrado para diluir) y frasco 4 mg/100 mL (Zometa)",
+  "Frasco 5 mg/100 mL (Aclasta o Reclast)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Zometa (ácido zoledrónico 4 mg) (FDA, Novartis, revisión 12/2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/021223s041lbl.pdf",
+   "b": "hipercalcemia maligna, mieloma y metástasis óseas, tabla de ajuste renal, regla de suspensión por creatinina, preparación y compatibilidad, advertencias, embarazo, lactancia, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Etiqueta de Reclast (ácido zoledrónico 5 mg/100 mL) (FDA, revisión 02/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021817s032lbl.pdf",
+   "b": "indicaciones de osteoporosis y Paget, dosis e intervalos, infusión, calcio y vitamina D, contraindicación por depuración <35 mL/min, embarazo, lactancia, pediatría"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Zoledrónico» combina «zol» (por su anillo imidazol) y «-dronato/-drónico», raíz de los bisfosfonatos (difosfonatos).",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "Trifásica: 0,24 h, 1,87 h y terminal ≈146 h; persiste años en el hueso",
+  "met": "No se metaboliza",
+  "el": "Renal sin cambios (≈39 % en 24 h); el resto se une al hueso. La depuración depende de la depuración de creatinina"
+ },
+ "prep": "Hay dos productos distintos con el mismo principio: 4 mg (Zometa, oncología) y 5 mg/100 mL (Aclasta o Reclast, osteoporosis y Paget). No se intercambian ni se dan juntos. Diluido: si no se usa enseguida, refrigerar a 2 a 8 °C y dejar llegar a temperatura ambiente; el tiempo total desde la dilución hasta el fin de la infusión no debe pasar de 24 h. Incompatible con soluciones con calcio u otros cationes divalentes (Lactato de Ringer).",
+ "mon": [
+  "Creatinina y depuración antes de cada dosis",
+  "Calcio, fósforo y magnesio",
+  "Revisión dental antes de iniciar en oncología",
+  "Dolor de muslo o ingle"
+ ],
+ "pre": "Infusión de al menos 15 min: más rápido aumenta el riesgo de daño renal. Hidrata antes y corrige hipocalcemia. Revisión odontológica previa en pacientes oncológicos.",
+ "pe": [
+  "En hipercalcemia maligna el efecto tarda 2 a 4 días: mientras tanto hidratación con SSN y, si hace falta, calcitonina.",
+  "La reacción de fase aguda (fiebre, mialgias) es frecuente solo con la primera dosis; el acetaminofén ayuda.",
+  "Buena opción en osteoporosis cuando el paciente no puede cumplir las condiciones del alendronato oral."
+ ],
  "co": {
   "q": [
    "M05BA08"

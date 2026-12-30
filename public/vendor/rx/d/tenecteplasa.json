@@ -27,57 +27,118 @@
   "sangrado",
   "alto_riesgo"
  ],
- "mech": "Variante modificada de la alteplasa con mayor especificidad por fibrina y vida media más larga: se administra en un solo bolo.",
+ "mech": "Variante de la alteplasa con tres modificaciones (sitios T, N y K) que le dan mayor especificidad por la fibrina, más resistencia al inhibidor del activador del plasminógeno 1 (PAI-1) y una depuración más lenta. Por eso se puede dar en un solo bolo de 5 segundos.",
  "ind": [
   {
-   "i": "Infarto agudo con elevación del ST (si la angioplastia no es posible a tiempo)",
-   "a": "Bolo IV único según el peso: <60 kg: 30 mg; 60 a 69: 35 mg; 70 a 79: 40 mg; 80 a 89: 45 mg; ≥90 kg: 50 mg. En ≥75 años se usa la mitad de la dosis."
+   "i": "ACV isquémico agudo en adultos (aprobado por la FDA en 2025; ventana de 4,5 h según guías)",
+   "a": "0,25 mg/kg de peso real IV en bolo único de 5 segundos, máximo 25 mg (5 mL).\nTabla por peso (SUNY Downstate):\nPeso (kg) | Dosis (mg) | Volumen (mL)\n40 a <42 | 10 | 2\n42 a <46 | 11 | 2,2\n46 a <50 | 12 | 2,4\n50 a <54 | 13 | 2,6\n54 a <57 | 14 | 2,8\n57 a <62 | 15 | 3\n62 a <66 | 16 | 3,2\n66 a <70 | 17 | 3,4\n70 a <74 | 18 | 3,6\n74 a <78 | 19 | 3,8\n78 a <82 | 20 | 4\n82 a <86 | 21 | 4,2\n86 a <90 | 22 | 4,4\n90 a <94 | 23 | 4,6\n94 a <98 | 24 | 4,8\n≥98 | 25 | 5\nLa dosis de 0,4 mg/kg no mostró ventaja y se asoció con peores resultados en algunos estudios.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Vial de 25 mg reconstituido a 5 mg/mL; saca los mL calculados (dosis en mg dividida por 5). Bolo IV en 5 segundos; lava la línea con SSN antes y después.",
+   "f": "Etiqueta FDA 2025 (Guideline Central); tabla de bandas: SUNY Downstate"
   },
   {
-   "i": "ACV isquémico agudo (dentro de 4,5 h)",
-   "a": "0,25 mg/kg IV en bolo (máximo 25 mg), según el protocolo."
+   "i": "Infarto agudo con elevación del ST: reducir la mortalidad cuando no hay angioplastia en menos de 120 min",
+   "a": "Bolo IV único en 5 segundos según peso (máximo 50 mg):\nPeso (kg) | Dosis (mg) | Volumen (mL a 5 mg/mL)\n<60 | 30 | 6\n60 a <70 | 35 | 7\n70 a <80 | 40 | 8\n80 a <90 | 45 | 9\n≥90 | 50 | 10\nEn ≥75 años la etiqueta no da ajuste, pero el ensayo STREAM y algunos protocolos usan la mitad de la dosis porque así bajó el exceso de hemorragia intracraneal. Con ASA, antagonista P2Y12 y anticoagulante según protocolo.",
+   "p": "Seguridad y eficacia no establecidas en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (monografía AHFS, Drugs.com)"
+  },
+  {
+   "i": "Tromboembolismo pulmonar de alto riesgo con hipotensión (uso fuera de etiqueta, según ACCP y ESC)",
+   "a": "Se usa la misma tabla por peso que en IAMCEST (30 a 50 mg en bolo), como en el ensayo PEITHO (sin verificar en guía).",
+   "p": "Sin datos de etiqueta en niños.",
+   "f": "Monografía AHFS (indicación); dosis sin verificar"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Compatible.",
-  "g": "Mitad de la dosis en IAMCEST si es ≥75 años."
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin ajuste definido.",
+  "e": "Sin datos sobre riesgo asociado al fármaco; reportes con otros trombolíticos no mostraron más malformaciones. La etiqueta indica no negar una terapia que salva la vida.",
+  "l": "Se desconoce si pasa a la leche.",
+  "g": "En ≥65 años hubo más hemorragia intracraneal, ACV, sangrado mayor y mortalidad a 30 días. En IAMCEST con ≥75 años se usa media dosis en varios protocolos."
  },
  "ci": [
-  "Hemorragia intracraneal actual o previa",
-  "ACV isquémico reciente",
-  "Cirugía mayor o traumatismo reciente",
-  "Hipertensión grave no controlada",
   "Sangrado interno activo",
-  "Disección aórtica"
+  "Cirugía o trauma intracraneal o intraespinal en los últimos 2 meses",
+  "Diátesis hemorrágica",
+  "Hipertensión grave no controlada",
+  "Condiciones intracraneales con riesgo de sangrado (neoplasia, malformación arteriovenosa, aneurisma)",
+  "ACV: hemorragia intracraneal activa",
+  "IAMCEST: antecedente de hemorragia intracraneal o ACV isquémico en los últimos 3 meses"
  ],
  "fr": [
-  "Sangrado",
-  "Hematomas"
+  "Sangrado en sitios de punción",
+  "Equimosis",
+  "Hematuria"
  ],
  "gr": [
   "Hemorragia intracraneal",
-  "Hemorragia sistémica",
-  "Arritmias de reperfusión"
+  "Sangrado mayor sistémico",
+  "Arritmias de reperfusión",
+  "Reacciones de hipersensibilidad y anafilaxia",
+  "Embolización de colesterol"
  ],
  "it": [
   [
    "Anticoagulantes y antiagregantes",
-   "más sangrado"
+   "Más sangrado"
+  ],
+  [
+   "Soluciones con dextrosa",
+   "Precipita: lava la línea con SSN"
   ]
  ],
  "pres": [
-  "Vial 40 mg y 50 mg (polvo)"
+  "Vial 50 mg (polvo) con 10 mL de agua estéril (IAMCEST)",
+  "Vial 25 mg (polvo) con 5,2 mL de agua estéril (ACV)",
+  "Metalyse 40 mg y 50 mg (otros mercados)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Información de prescripción de TNKase (tenecteplasa), Genentech 2025, reproducida en Guideline Central",
+   "u": "https://www.guidelinecentral.com/drug/e647640d-c395-4b4b-a0be-1162f9c21d84/tnkase",
+   "b": "indicaciones aprobadas (ACV isquémico agudo y IAMCEST), dosis máximas, preparación del vial de 25 mg, línea con dextrosa, contraindicaciones por indicación, pediatría"
+  },
+  {
+   "t": "Tenecteplasa, monografía AHFS (Drugs.com, revisión 2024)",
+   "u": "https://www.drugs.com/monograph/Tenecteplase.html",
+   "b": "tabla por peso en IAMCEST, reconstitución del vial de 50 mg, adultos mayores, embarazo, lactancia, vida media, uso en TEP"
+  },
+  {
+   "t": "Dosificación de tenecteplasa en ACV por peso (Farmacia SUNY Downstate, abr 2026)",
+   "u": "https://www.downstate.edu/education-training/fellowship-residency-programs/pharmacy/tnk-dosing-and-preparation-apr-2026.pdf",
+   "b": "tabla de 0,25 mg/kg por bandas de peso (mg y mL)"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Tenecteplasa»: TNK alude a los tres sitios mutados de la alteplasa (T, N y K: treonina, asparagina y lisina) y «-plase» al grupo de activadores del plasminógeno.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "Inicial 20 a 24 min; terminal 90 a 130 min",
+  "met": "Hepático",
+  "el": "Depuración hepática"
+ },
+ "prep": "Usa solo el agua estéril que trae el kit. Vial de 50 mg: 10 mL de agua estéril, queda 5 mg/mL. Vial de 25 mg: 5,2 mL de agua estéril, queda 5 mg/mL (25 mg son 5 mL). Gira suavemente, NO agites; si hace espuma, deja reposar unos minutos. Sin conservantes: úsala de inmediato o refrigerada (2 a 8 °C) dentro de 8 h. Precipita con dextrosa: lava la línea con SSN 0,9 % antes y después del bolo.",
+ "mon": [
+  "Examen neurológico y presión arterial frecuentes (protocolo de ACV)",
+  "Signos de sangrado",
+  "Hipersensibilidad durante varias horas",
+  "Ten antiarrítmicos disponibles (IAM)"
+ ],
+ "ant": "No hay antídoto específico; en sangrado grave crioprecipitado y antifibrinolítico según protocolo.",
+ "com": [
+  "TNKase",
+  "Metalyse"
+ ],
+ "pe": [
+  "En ACV el tope es 25 mg y en IAM 50 mg: dos tablas distintas, cuidado.",
+  "Es un bolo de 5 segundos, sin infusión: más práctico que la alteplasa en el traslado.",
+  "No la pases por una línea con dextrosa sin lavarla."
+ ],
  "co": {
   "q": [
    "B01AD11"

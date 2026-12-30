@@ -9,11 +9,13 @@
   "J01DH02"
  ],
  "cl": "Carbapenémico",
- "mc": "betalact",
+ "mc": "carbapenem",
  "us": [
   "sepsis",
   "abdominal",
-  "resp"
+  "resp",
+  "snc_inf",
+  "piel"
  ],
  "es": [
   "uci",
@@ -46,40 +48,45 @@
     "hi": 20,
     "int": "cada 8 h",
     "maxd": "500 mg por dosis (1 g si Pseudomonas)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care)"
   },
   {
-   "i": "Infección intraabdominal complicada",
-   "a": "1 g IV cada 8 h.",
-   "p": "Desde 3 meses: 20 mg/kg cada 8 h (máximo 1 g). Menores de 3 meses según edad gestacional (ver nota).",
+   "i": "Infección intraabdominal complicada; infección mixta o necrosante de piel y tejidos blandos (IDSA 2014)",
+   "a": "1 g IV cada 8 h (etiqueta e IDSA 2014).",
+   "p": "Desde 3 meses: 20 mg/kg cada 8 h (máximo 1 g), igual en IDSA 2014. Menores de 3 meses según edad gestacional y posnatal (ver perlas).",
    "k": {
     "lo": 20,
     "hi": 20,
     "int": "cada 8 h",
     "maxd": "1 g por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care); IDSA 2014",
+   "pr": "Infusión de 15 a 30 min o bolo IV de 3 a 5 min (etiqueta)."
   },
   {
    "i": "Meningitis bacteriana (la etiqueta la aprueba solo en niños desde 3 meses)",
-   "a": "Etiqueta FDA: no aprobada en adultos. En guías se usan 2 g IV cada 8 h (no contrastado aquí).",
+   "a": "La etiqueta FDA no la aprueba en adultos. Las guías usan 2 g IV cada 8 h (sin verificar en esta revisión).",
    "p": "40 mg/kg cada 8 h (máximo 2 g por dosis).",
    "k": {
     "lo": 40,
     "hi": 40,
     "int": "cada 8 h",
     "maxd": "2 g por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care)"
   },
   {
-   "i": "Sepsis grave, neutropenia febril y gramnegativos multirresistentes (uso clínico habitual)",
-   "a": "1 g IV cada 8 h (no figura como indicación en la etiqueta FDA).",
-   "p": "20 mg/kg cada 8 h, máximo 1 g (según guías; no contrastado aquí).",
+   "i": "Neutropenia febril (monoterapia empírica de primera línea según IDSA 2010), sepsis grave y gramnegativos productores de BLEE o AmpC",
+   "a": "IDSA 2010 la recomienda como monoterapia empírica sin dar la dosis en el texto revisado. Dosis habitual: 1 g IV cada 8 h (dosis intraabdominal de la etiqueta); algunos protocolos usan 2 g cada 8 h o infusión extendida en paciente crítico (sin verificar).",
+   "p": "20 mg/kg cada 8 h, máximo 1 g (dosis intraabdominal de la etiqueta); 40 mg/kg cada 8 h en meningitis (sin verificar para neutropenia).",
    "k": {
     "lo": 20,
     "hi": 20,
     "int": "cada 8 h",
     "maxd": "1 g por dosis"
-   }
+   },
+   "f": "IDSA 2010 (sin dosis); etiqueta FDA"
   }
  ],
  "aj": {
@@ -138,7 +145,7 @@
   "No cubre SAMR ni enterococo faecium; cubre Pseudomonas y la mayoría de anaerobios."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -147,9 +154,19 @@
    "t": "Etiqueta de meropenem para inyección (DailyMed, Wg Critical Care, Llc, Sep 24, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ff19b5-6156-4a27-affb-744b0ce1aeec",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo y lactancia"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "meropenem 1 g c/8 h y 20 mg/kg c/8 h en infecciones mixtas"
+  },
+  {
+   "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
+   "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
+   "b": "carbapenémico como monoterapia empírica de primera línea (sin dosis en el texto)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DH02"
@@ -183,5 +200,7 @@
   ],
   "mas": 7,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Meropenem»: «-penem» marca a los carbapenémicos (penicilina con doble enlace en el anillo y carbono en lugar de azufre); el prefijo es comercial.",
+ "prep": "Reconstituir el vial de 500 mg con 10 mL o el de 1 g con 20 mL de agua estéril (50 mg/mL) para bolo; para infusión diluir en SSN 0,9 % (más estable que en dextrosa). Usar pronto tras preparar; la estabilidad a temperatura ambiente es limitada (inserto del fabricante; sin verificar en esta revisión)."
 }

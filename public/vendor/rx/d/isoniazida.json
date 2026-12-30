@@ -20,66 +20,169 @@
   "pediatria"
  ],
  "via": [
-  "vo",
-  "iv"
+  "vo"
  ],
  "al": [
   "hepatotox"
  ],
- "mech": "Profármaco activado por la catalasa-peroxidasa KatG que inhibe la síntesis de ácidos micólicos de la pared micobacteriana. Se metaboliza por acetilación; los acetiladores lentos tienen más toxicidad.",
+ "mech": "Profármaco: la catalasa-peroxidasa micobacteriana KatG lo activa y el radical resultante se une al NAD formando un aducto que inhibe la enoil-ACP reductasa InhA, con lo que se bloquea la síntesis de ácidos micólicos de la pared. Es bactericida sobre bacilos en multiplicación activa. Las mutaciones de katG dan resistencia de alto nivel y las de inhA resistencia de bajo nivel (cruzada con etionamida). Tiene actividad inhibidora de la monoaminooxidasa y antagoniza la piridoxina (vitamina B6), de ahí la neuropatía.",
  "ind": [
   {
-   "i": "Tuberculosis activa y latente",
-   "a": "5 mg/kg (300 mg) VO al día. Dar piridoxina (vitamina B6) 25 a 50 mg al día para prevenir la neuropatía.",
-   "p": "10 a 15 mg/kg al día (máximo 300 mg)."
+   "i": "Tuberculosis activa (todas las formas), siempre en combinación con otros antituberculosos. Esquema estándar: 2 meses de HRZE y 4 meses de HR.",
+   "a": "Diaria: 5 mg/kg VO una vez al día (rango 4 a 6 mg/kg), máximo 300 mg.\nIntermitente (solo con tratamiento directamente observado): 15 mg/kg 2 o 3 veces por semana, máximo 900 mg.\nTomar en ayunas (1 h antes o 2 h después de comer).\nAgregar piridoxina 25 a 50 mg al día en personas con riesgo de neuropatía (diabetes, alcohol, desnutrición, VIH, falla renal, embarazo y lactancia); 100 mg al día si ya hay neuropatía.\nDuración: 6 meses en TB pulmonar sensible; 6 a 9 meses en extrapulmonar; 12 meses en TB miliar, osteoarticular y meníngea en niños (etiqueta).",
+   "p": "Diaria: 10 mg/kg (rango 7 a 15 mg/kg; el extremo alto en niños pequeños) una vez al día, máximo 300 mg (OMS). La etiqueta y ATS/CDC/IDSA 2016 dan 10 a 15 mg/kg al día, máximo 300 mg.\nIntermitente (con tratamiento observado): 20 a 30 mg/kg 2 veces por semana (ATS/CDC/IDSA); la etiqueta da 20 a 40 mg/kg, máximo 900 mg.\nEn Colombia y la OMS los niños reciben tabletas dispersables combinadas (HRZ 50/75/150 mg) por bandas de peso.",
+   "k": {
+    "lo": 7,
+    "hi": 15,
+    "int": "una vez al día",
+    "maxd": "300 mg al día"
+   },
+   "f": "Etiqueta FDA (DailyMed); ATS/CDC/IDSA 2016; OMS"
+  },
+  {
+   "i": "Infección tuberculosa latente (tratamiento preventivo): convivientes de casos bacilíferos, personas con VIH, convertidores recientes, lesiones fibróticas antiguas, inmunosupresión (corticoides, anti-TNF), silicosis, diabetes, falla renal crónica.",
+   "a": "Monoterapia: 5 mg/kg (300 mg) VO al día por 6 meses (6H) o 9 meses (9H). Alternativa con tratamiento observado: 15 mg/kg (máximo 900 mg) 2 veces por semana por 6 o 9 meses.\nCon rifampicina (3HR): isoniazida 5 mg/kg (máximo 300 mg) más rifampicina 10 mg/kg (máximo 600 mg) al día por 3 meses.\nCon rifapentina (3HP): isoniazida 15 mg/kg redondeado al múltiplo de 50 o 100 mg (máximo 900 mg) una vez por semana por 12 dosis, más rifapentina según peso (máximo 900 mg).\nCon piridoxina en personas con riesgo de neuropatía.",
+   "p": "6H o 9H: 10 a 20 mg/kg al día, máximo 300 mg (CDC); la etiqueta da 10 mg/kg al día. 2 veces por semana: 20 a 40 mg/kg, máximo 900 mg.\n3HR: isoniazida 10 a 20 mg/kg (máximo 300 mg) más rifampicina 15 a 20 mg/kg (máximo 600 mg) al día por 3 meses.\n3HP: de 2 a 11 años, isoniazida 25 mg/kg semanal (máximo 900 mg); desde 12 años, como el adulto (15 mg/kg).",
+   "k": {
+    "lo": 10,
+    "hi": 20,
+    "int": "una vez al día (6 o 9 meses)",
+    "maxd": "300 mg al día"
+   },
+   "f": "CDC (tratamiento de infección latente); etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Meningitis tuberculosa (parte del esquema de 12 meses, o del esquema intensivo corto de 6 meses en niños según OMS 2022)",
+   "a": "Esquema clásico: misma dosis diaria (5 mg/kg, máximo 300 mg) con rifampicina, pirazinamida y etambutol o etionamida, más corticoide. Algunas guías usan dosis más altas de rifampicina; la isoniazida se mantiene a dosis estándar en adultos (sin verificar).",
+   "p": "Esquema intensivo corto de la OMS (6 meses, HRZ-Eto): isoniazida 15 a 20 mg/kg al día, con rifampicina 22,5 a 30 mg/kg, pirazinamida 35 a 45 mg/kg y etionamida 17,5 a 22,5 mg/kg (OMS, módulo 5 de TB pediátrica; los valores de pirazinamida y etionamida sin verificar en la fuente abierta).",
+   "f": "OMS, manual operativo de TB en niños y adolescentes (tbksp.who.int)"
+  },
+  {
+   "i": "Intoxicación por isoniazida (para saber reconocerla): convulsiones refractarias, acidosis metabólica con anión gap alto y coma",
+   "a": "Antídoto: piridoxina IV en dosis de gramo por gramo de isoniazida ingerida (etiqueta). Si la cantidad es desconocida, la práctica toxicológica usa 5 g IV en adultos (sin verificar en la etiqueta). Las benzodiacepinas ayudan a controlar las convulsiones.",
+   "p": "Piridoxina gramo por gramo de isoniazida ingerida; si la cantidad es desconocida, 70 mg/kg IV (máximo 5 g) según toxicología (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed), sección de sobredosis"
   }
  ],
  "aj": {
-  "r": "Sin ajuste habitual.",
-  "h": "Evitar si la enfermedad hepática es aguda.",
-  "e": "Se usa con piridoxina.",
-  "l": "Compatible; dar piridoxina al lactante.",
-  "g": "Más riesgo de hepatitis."
+  "r": "Sin ajuste de dosis, incluida la falla renal con depuración <30 mL/min (ATS/CDC/IDSA 2016). En hemodiálisis, dar la dosis después de la diálisis los días de sesión. Vigilar neurotoxicidad y dar piridoxina.",
+  "h": "Contraindicada en hepatopatía aguda de cualquier causa. En hepatopatía crónica activa vigilar de cerca (transaminasas y clínica). Suspender si las transaminasas superan 3 veces el límite con síntomas o 5 veces sin síntomas.",
+  "e": "Se usa en TB activa durante el embarazo porque el beneficio supera el riesgo; dar piridoxina. En la infección latente el tratamiento preventivo suele diferirse hasta después del parto, salvo alto riesgo (por ejemplo VIH o contacto reciente). El posparto aumenta el riesgo de hepatitis.",
+  "l": "Compatible: pasa a la leche en concentraciones bajas, sin toxicidad para el lactante, pero insuficientes para tratarlo o protegerlo. Dar piridoxina a la madre y vigilar al lactante.",
+  "g": "El riesgo de hepatitis aumenta con la edad (máximo entre 50 y 64 años). Desde los 35 años medir AST y ALT al inicio y de forma periódica."
  },
  "ci": [
-  "Hepatopatía aguda",
-  "Antecedente de hepatitis por isoniazida",
-  "Hipersensibilidad"
+  "Antecedente de hepatitis u otra lesión hepática por isoniazida",
+  "Reacción grave previa a isoniazida (fiebre por fármaco, escalofríos, artritis)",
+  "Hepatopatía aguda de cualquier causa",
+  "Hipersensibilidad grave a isoniazida"
  ],
  "fr": [
-  "Náuseas",
-  "Neuropatía periférica",
-  "Elevación leve de transaminasas"
+  "Náuseas, vómito, molestia epigástrica",
+  "Elevación leve y transitoria de transaminasas (10 a 20 %)",
+  "Neuropatía periférica (parestesias en manos y pies), prevenible con piridoxina",
+  "Rash"
  ],
  "gr": [
-  "Hepatitis grave (más en mayores de 35 años y con alcohol)",
-  "Neuropatía periférica",
-  "Reacciones tipo lupus"
+  "Hepatitis grave y a veces mortal (advertencia en recuadro), con más frecuencia en los primeros 3 meses",
+  "Neuropatía periférica y neuritis óptica",
+  "Convulsiones y psicosis en sobredosis",
+  "Síndrome tipo lupus (anticuerpos antinucleares)",
+  "Reacciones cutáneas graves (Stevens-Johnson, DRESS)",
+  "Anemia (sideroblástica, hemolítica), agranulocitosis"
  ],
  "it": [
   [
-   "Fenitoína y carbamazepina",
-   "suben los niveles"
+   "Fenitoína, carbamazepina, ácido valproico, teofilina",
+   "La isoniazida sube sus niveles; medir niveles y ajustar. La carbamazepina a su vez aumenta la hepatotoxicidad de la isoniazida."
+  ],
+  [
+   "Rifampicina",
+   "Más hepatotoxicidad, aunque la combinación es la base del tratamiento; vigilar transaminasas."
+  ],
+  [
+   "Acetaminofén",
+   "Se ha descrito toxicidad grave; la isoniazida puede aumentar su hepatotoxicidad."
   ],
   [
    "Alcohol",
-   "más hepatotoxicidad"
+   "Más hepatitis y más neuropatía; evitar el consumo diario."
+  ],
+  [
+   "Alimentos con tiramina o histamina (quesos maduros, vino, pescados como atún)",
+   "Por su efecto inhibidor de la MAO puede dar cefalea, palpitaciones, rubor o crisis hipertensiva."
   ],
   [
    "Antiácidos con aluminio",
-   "bajan la absorción"
+   "Bajan la absorción; separar al menos 1 h."
+  ],
+  [
+   "Ketoconazol",
+   "Con isoniazida y rifampicina bajan mucho sus niveles."
   ]
  ],
  "pres": [
-  "Tabletas 100 y 300 mg"
+  "Tabletas 100 mg y 300 mg",
+  "Combinaciones a dosis fijas usadas por el programa de TB de Colombia y la OMS: HRZE (isoniazida 75 mg, rifampicina 150 mg, pirazinamida 400 mg, etambutol 275 mg), HR (75/150 mg) y pediátrica dispersable HRZ (50/75/150 mg) y HR (50/75 mg)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de isoniazida tabletas (DailyMed, A-S Medication Solutions, versión de jun 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a309582-1bb7-4b21-af43-c38710ac83d5",
+   "b": "indicaciones, dosis de tratamiento y prevención en adultos y niños, recuadro de hepatitis, contraindicaciones, interacciones, embarazo, lactancia, farmacocinética, sobredosis"
+  },
+  {
+   "t": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis, tabla 3 (Clin Infect Dis, 2016)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366011/table/CIW566TB3",
+   "b": "dosis diarias e intermitentes en adultos y niños"
+  },
+  {
+   "t": "Tuberculosis treatment guidelines, ajuste renal (Texas DSHS, basado en ATS/CDC/IDSA 2016)",
+   "u": "https://www.dshs.texas.gov/sites/default/files/RLHO-Region2%263/tuberculosis-treatment-guidelines.pdf",
+   "b": "sin ajuste renal, dosis tras hemodiálisis, piridoxina 25 a 50 mg y 100 mg en neuropatía"
+  },
+  {
+   "t": "Treatment for Latent Tuberculosis Infection (CDC)",
+   "u": "https://cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html",
+   "b": "esquemas 3HP, 3HR, 6H y 9H con dosis de adulto y pediátricas"
+  },
+  {
+   "t": "Recommended dosages for first-line TB medicines in children (OMS, TB Knowledge Sharing Platform)",
+   "u": "https://tbksp.who.int/en/node/2144",
+   "b": "rango pediátrico de isoniazida (extremo alto en niños pequeños), esquema intensivo corto de meningitis"
+  },
+  {
+   "t": "Dosing of Oral First-Line Anti-TB Drugs (Manual MSD, versión profesional)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/dosing-of-oral-first-line-anti-tb-drugs",
+   "b": "dosis diarias e intermitentes y máximos"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del nombre químico hidrazida del ácido isonicotínico: «iso» (isómero), «niazida» de niacina (ácido nicotínico) e hidrazida. De ahí la sigla INH (isonicotinic acid hydrazide).",
+ "pk": {
+  "abs": "Oral rápida; pico en 1 a 2 h. La comida reduce mucho la absorción: tomar en ayunas.",
+  "vm": "Depende del acetilador: más corta en acetiladores rápidos (alrededor de 1 h) y más larga en lentos (2 a 5 h) (sin verificar; la etiqueta solo dice que el nivel cae a la mitad o menos en 6 h).",
+  "met": "Hepático por acetilación (N-acetiltransferasa 2, determinada genéticamente) y deshidrazinación. Cerca de la mitad de las personas de raza negra y blanca son acetiladores lentos.",
+  "el": "Renal: 50 a 70 % de la dosis en orina en 24 h, sobre todo como metabolitos. Atraviesa placenta y pasa a la leche; buena penetración en LCR."
+ },
+ "mon": [
+  "AST, ALT y bilirrubina basales en mayores de 35 años, embarazo y posparto, alcohol, hepatopatía o VIH, y luego mensual o según síntomas",
+  "Preguntar cada mes por anorexia, náuseas, vómito, orina oscura, ictericia y parestesias",
+  "Adherencia (tratamiento directamente observado en esquemas intermitentes)"
+ ],
+ "ant": "Sobredosis: piridoxina IV, en dosis de gramo por gramo de isoniazida ingerida (etiqueta). Benzodiacepinas para las convulsiones; corregir la acidosis.",
+ "pre": "Advertencia en recuadro: hepatitis grave y a veces mortal, que puede aparecer incluso tras muchos meses. Más riesgo con la edad, el consumo diario de alcohol, hepatopatía crónica, uso de drogas inyectables y en el posparto. Educar al paciente para suspender y consultar si aparecen síntomas de hepatitis.",
+ "pe": [
+  "La piridoxina no reduce el efecto antituberculoso: se da para prevenir la neuropatía, porque la isoniazida forma complejos con ella y la elimina por la orina.",
+  "En el programa de TB de Colombia la dosis se da por bandas de peso con tabletas combinadas; la ficha en mg/kg sirve para entender y para casos especiales.",
+  "Ante convulsiones refractarias en un paciente con TB, piensa en intoxicación por isoniazida: la piridoxina es el tratamiento.",
+  "Los acetiladores lentos tienen niveles más altos y más toxicidad; los rápidos pueden responder peor a esquemas intermitentes."
+ ],
  "co": {
   "q": [
    "J04AC01"

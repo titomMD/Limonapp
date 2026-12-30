@@ -3,7 +3,10 @@
  "n": "Colchicina",
  "g": [
   "Colchicina",
-  "Colchicine"
+  "Colchicine",
+  "Colcrys",
+  "Lodoco",
+  "Mitigare"
  ],
  "atc": [
   "M04AC01"
@@ -27,63 +30,130 @@
   "cyp",
   "diarrea"
  ],
- "mech": "Se une a la tubulina e impide la polimerización de los microtúbulos: reduce la migración y degranulación de neutrófilos. Margen terapéutico estrecho y muchas interacciones.",
+ "mech": "Se une a la tubulina e impide que se formen los microtúbulos. Sin microtúbulos el neutrófilo no migra bien, no se activa el inflamasoma NLRP3 ni se libera IL-1β, y disminuye la respuesta inflamatoria al cristal de urato. No baja el ácido úrico y no es analgésico. Tiene margen terapéutico estrecho: depende de CYP3A4 y de la glicoproteína P para eliminarse, por eso los inhibidores de ambas pueden volverla tóxica.",
  "ind": [
   {
-   "i": "Gota aguda",
-   "a": "1,2 mg VO al inicio del ataque y 0,6 mg una hora después; luego 0,6 mg una a dos veces al día hasta que ceda."
+   "i": "Tratamiento de la crisis aguda de gota (al primer signo)",
+   "a": "1,2 mg VO al primer signo de la crisis y 0,6 mg 1 h después (máximo 1,8 mg en 1 h; dosis mayores no son más eficaces). Con tabletas colombianas de 0,5 mg el esquema equivalente se adapta a la presentación (la etiqueta FDA usa tabletas de 0,6 mg).\nFalla renal grave (depuración <30 mL/min): no se ajusta la dosis, pero no repetir el curso antes de 2 semanas. Diálisis: dosis única de 0,6 mg, no más de una vez cada 2 semanas.\nHepatopatía grave: no repetir antes de 2 semanas.\nCon inhibidores (si no hay alternativa):\nInhibidor | Dosis\nCYP3A4 potente (claritromicina, ketoconazol, itraconazol, ritonavir) | 0,6 mg una vez y 0,3 mg 1 h después; no repetir antes de 3 días\nCYP3A4 moderado (diltiazem, verapamilo, eritromicina, fluconazol, jugo de toronja) | 1,2 mg una vez; no repetir antes de 3 días\nGlicoproteína P (ciclosporina, ranolazina) | 0,6 mg una vez; no repetir antes de 3 días",
+   "p": "No establecido en gota en niños (etiqueta).",
+   "f": "Etiqueta FDA (Colcrys) y tabla 1 de Takeda"
   },
   {
-   "i": "Profilaxis de gota y pericarditis",
-   "a": "0,5 a 0,6 mg VO una a dos veces al día; pericarditis 0,5 mg cada 12 h por 3 meses."
+   "i": "Profilaxis de crisis de gota (por ejemplo al iniciar alopurinol o febuxostat)",
+   "a": "Mayores de 16 años: 0,6 mg VO una o dos veces al día; máximo 1,2 mg/día.\nFalla renal grave (<30 mL/min): iniciar 0,3 mg/día y subir con vigilancia. Diálisis: 0,3 mg dos veces por semana.\nHepatopatía grave: considerar reducir la dosis.\nCon inhibidores (si no hay alternativa):\nInhibidor | Si iba 0,6 mg cada 12 h | Si iba 0,6 mg al día\nCYP3A4 potente | 0,3 mg una vez al día | 0,3 mg cada 2 días\nCYP3A4 moderado | 0,3 mg cada 12 h o 0,6 mg al día | 0,3 mg al día\nGlicoproteína P | 0,3 mg una vez al día | 0,3 mg cada 2 días",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (Colcrys) y tabla 1 de Takeda"
+  },
+  {
+   "i": "Fiebre mediterránea familiar",
+   "a": "1,2 a 2,4 mg/día VO en 1 o 2 tomas; ajustar de 0,3 mg/día en 0,3 mg/día según respuesta o efectos adversos, sin pasar el máximo. Falla renal moderada: puede requerir menos dosis. Falla renal grave o diálisis: iniciar 0,3 mg/día y subir con cuidado. Con inhibidores: máximo 0,6 mg/día con CYP3A4 potente o glicoproteína P; máximo 1,2 mg/día con CYP3A4 moderado.",
+   "p": "4 a 6 años: 0,3 a 1,8 mg/día.\n6 a 12 años: 0,9 a 1,8 mg/día.\nMayores de 12 años: 1,2 a 2,4 mg/día.\nEn 1 o 2 tomas.",
+   "f": "Etiqueta FDA (Colcrys)"
+  },
+  {
+   "i": "Reducción del riesgo de infarto, ACV, revascularización y muerte cardiovascular en adultos con enfermedad aterosclerótica establecida o varios factores de riesgo (Lodoco)",
+   "a": "0,5 mg VO una vez al día. Contraindicado con depuración <15 mL/min, hepatopatía grave, discrasias sanguíneas previas o con inhibidores potentes de CYP3A4 o de glicoproteína P. Evitar con inhibidores moderados de CYP3A4 si hay falla renal o hepática.",
+   "f": "Etiqueta FDA (Lodoco, 2024)"
+  },
+  {
+   "i": "Pericarditis aguda y recurrente (uso fuera de etiqueta, según guía ESC 2015 de enfermedades pericárdicas), junto a aspirina o ibuprofeno",
+   "a": "<70 kg: 0,5 mg VO una vez al día. ≥70 kg: 0,5 mg cada 12 h. Sin dosis de carga. Duración: 3 meses en el primer episodio y al menos 6 meses en la recurrencia. Retiro opcional; en las últimas semanas se puede dar 0,5 mg cada 2 días (<70 kg) o 0,5 mg al día (≥70 kg).",
+   "p": "La fuente consultada no da dosis pediátrica.",
+   "f": "ESC 2015 (resumen en ESC E-Journal 2017)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: reducir la dosis a la mitad; con <10, evitar o dar dosis única.",
-  "h": "Reducir la dosis.",
-  "e": "Compatible en dosis baja.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "r": "Depende de la indicación (ver cada una). Resumen:\nIndicación | Depuración <30 mL/min | Diálisis\nCrisis de gota | Sin ajuste de dosis, no repetir antes de 2 semanas | 0,6 mg única, cada 2 semanas como mínimo\nProfilaxis de gota | Iniciar 0,3 mg/día | 0,3 mg dos veces por semana\nFMF | Iniciar 0,3 mg/día | Iniciar 0,3 mg/día\nLodoco | Contraindicado si <15 mL/min | Contraindicado\nNo usar con inhibidores de CYP3A4 potentes o de glicoproteína P si hay falla renal. No se dializa.",
+  "h": "Leve a moderada: sin ajuste en gota, vigilar en FMF. Grave: considerar reducir la dosis en profilaxis y FMF, y no repetir el curso de crisis antes de 2 semanas. Contraindicada la combinación con inhibidores de CYP3A4 potentes o glicoproteína P en cualquier hepatopatía.",
+  "e": "Cruza la placenta (categoría C en la etiqueta de 2015): usar solo si el beneficio justifica el riesgo. Se usa en embarazo con FMF.",
+  "l": "Pasa a la leche materna; usar con precaución y vigilar efectos en el lactante (diarrea).",
+  "g": "Elegir dosis con cautela según la función renal."
  },
  "ci": [
-  "Insuficiencia renal o hepática grave con inhibidores de CYP3A4 o P-gp",
-  "Discrasias sanguíneas"
+  "Falla renal o hepática junto con inhibidores de glicoproteína P o inhibidores potentes de CYP3A4 (incluye todos los inhibidores de proteasa excepto fosamprenavir): toxicidad fatal",
+  "Lodoco: depuración <15 mL/min, hepatopatía grave, discrasias sanguíneas previas, uso con inhibidores potentes de CYP3A4 o de glicoproteína P",
+  "Hipersensibilidad a la colchicina"
  ],
  "fr": [
-  "Diarrea",
-  "Náuseas",
-  "Cólico",
-  "Vómito"
+  "Diarrea (a menudo el primer signo de toxicidad)",
+  "Náuseas, vómito, cólico abdominal",
+  "Dolor faríngeo y laríngeo"
  ],
  "gr": [
-  "Toxicidad grave por sobredosis (mielosupresión, falla multiorgánica)",
-  "Miopatía",
-  "Pancitopenia"
+  "Sobredosis fatal (dosis tóxicas pueden ser bajas; falla multiorgánica)",
+  "Discrasias sanguíneas: mielosupresión, leucopenia, granulocitopenia, trombocitopenia, pancitopenia, anemia aplásica",
+  "Toxicidad neuromuscular: miopatía, rabdomiólisis, neuromiopatía"
  ],
  "it": [
   [
-   "Claritromicina, azoles y ritonavir",
-   "contraindicados en falla renal o hepática"
+   "Claritromicina, ketoconazol, itraconazol, ritonavir y otros inhibidores potentes de CYP3A4",
+   "Reducir la dosis según la tabla; contraindicados si hay falla renal o hepática"
   ],
   [
-   "Verapamilo y diltiazem",
-   "suben los niveles"
+   "Diltiazem, verapamilo, eritromicina, fluconazol, aprepitant, jugo de toronja (CYP3A4 moderados)",
+   "Reducir la dosis según la tabla"
   ],
   [
-   "Estatinas",
-   "miopatía"
+   "Ciclosporina, ranolazina (inhibidores de glicoproteína P)",
+   "Reducir la dosis; contraindicados con falla renal o hepática"
+  ],
+  [
+   "Estatinas, fibratos, gemfibrozilo, digoxina",
+   "Miopatía y rabdomiólisis; vigilar"
   ]
  ],
  "pres": [
-  "Tabletas 0,5 y 1 mg"
+  "Tabletas 0,5 mg y 1 mg (Colombia)",
+  "Tabletas 0,6 mg (Colcrys, Estados Unidos); tabletas 0,5 mg (Lodoco)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Colcrys (colchicina 0,6 mg) (FDA, revisión 12/2015)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022352s022lbl.pdf",
+   "b": "indicaciones, dosis de gota y FMF por edad, ajuste renal y hepático, contraindicaciones, advertencias, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Información de prescripción de Colcrys (Takeda, revisión 05/2020)",
+   "u": "https://assets-dam.takeda.com/image/upload/v1691691183/legacy-dotcom/siteassets/en-us/home/product-portfolio/Colcrys_Prescribing_Information.pdf",
+   "b": "tabla 1: dosis ajustadas con inhibidores de CYP3A4 y de glicoproteína P"
+  },
+  {
+   "t": "Lodoco (colchicina 0,5 mg) información de prescripción (Drugs.com, revisión 8/2024)",
+   "u": "https://drugs.com/pro/lodoco.html",
+   "b": "indicación de reducción de riesgo cardiovascular, dosis, contraindicaciones (depuración <15, hepatopatía grave, discrasias), interacciones"
+  },
+  {
+   "t": "Management of acute pericarditis: treatment and follow-up (ESC E-Journal of Cardiology Practice, vol. 15, sep 2017; adaptado de la guía ESC 2015 de enfermedades pericárdicas)",
+   "u": "https://www.escardio.org/Journals/E-Journal-of-Cardiology-Practice/Volume-15/management-of-acute-pericarditis-treatment-and-follow-up",
+   "b": "dosis de colchicina por peso en pericarditis aguda y recurrente, duración"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del latín «colchicum», el cólquico o azafrán de otoño (Colchicum autumnale), planta de la que se extrae; a su vez de la Cólquida, región del mar Negro donde abundaba y tierra de Medea, famosa por sus venenos.",
+ "pk": {
+  "abs": "Oral, biodisponibilidad ≈45 %; la comida no cambia la velocidad de absorción",
+  "vm": "≈27 a 31 h con dosis repetidas",
+  "met": "Hepático (desmetilación por CYP3A4); sustrato de glicoproteína P",
+  "el": "Renal 40 a 65 % sin cambios, más biliar y circulación enterohepática; no se elimina por hemodiálisis"
+ },
+ "mon": [
+  "Síntomas digestivos (primer signo de toxicidad)",
+  "Hemograma si hay uso prolongado o síntomas",
+  "CK y fuerza muscular con estatinas o falla renal",
+  "Depuración de creatinina y lista de medicamentos (inhibidores de CYP3A4 y glicoproteína P)"
+ ],
+ "pre": "No es analgésico: no se usa para dolor de otro origen. Margen terapéutico estrecho; revisa siempre interacciones con inhibidores de CYP3A4 y glicoproteína P y la función renal.",
+ "ant": "No hay antídoto; tratamiento de soporte. No se elimina por hemodiálisis.",
+ "pe": [
+  "Mientras antes se tome en la crisis, mejor: ideal en las primeras 12 a 24 h.",
+  "El esquema de dosis bajas (1,8 mg en 1 h) es tan eficaz como los antiguos esquemas cada hora hasta diarrea, con mucha menos toxicidad.",
+  "En pericarditis reduce a la mitad las recurrencias; la dosis es por peso y sin carga."
+ ],
  "co": {
   "q": [
    "M04AC01"

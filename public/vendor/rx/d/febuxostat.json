@@ -3,12 +3,13 @@
  "n": "Febuxostat",
  "g": [
   "Febuxostat",
-  "Uloric"
+  "Uloric",
+  "Adenuric"
  ],
  "atc": [
   "M04AA03"
  ],
- "cl": "Inhibidor de la xantina oxidasa",
+ "cl": "Antigotoso hipouricemiante: inhibidor no purínico de la xantina oxidasa",
  "mc": "xantina_ox",
  "us": [
   "gota"
@@ -25,50 +26,85 @@
   "cardiotox",
   "hepatotox"
  ],
- "mech": "Inhibe de forma selectiva la xantina oxidasa y reduce la producción de ácido úrico; no se elimina por el riñón, por lo que sirve cuando falla el alopurinol.",
+ "mech": "Inhibe de forma selectiva la xantina oxidasa, la enzima que convierte hipoxantina en xantina y xantina en ácido úrico, y así baja la producción de urato. A diferencia del alopurinol no es un análogo de purina, por eso no interfiere con otras enzimas del metabolismo de purinas, y se elimina por vía hepática y renal, lo que permite usarlo en falla renal leve a moderada sin ajuste.",
  "ind": [
   {
-   "i": "Hiperuricemia crónica en gota",
-   "a": "40 a 80 mg VO una vez al día; empezar con 40 mg y subir según el ácido úrico. Con profilaxis de colchicina los primeros meses."
+   "i": "Hiperuricemia crónica en gota, en adultos que no responden a alopurinol a dosis máxima, no lo toleran o en quienes no es aconsejable",
+   "a": "Iniciar 40 mg VO una vez al día. Si a las 2 semanas el ácido úrico sigue ≥6 mg/dL, subir a 80 mg una vez al día. Mantenimiento 40 u 80 mg/día (máximo 80 mg/día). Meta: ácido úrico sérico <6 mg/dL (se puede medir desde las 2 semanas). Se toma con o sin comida y con antiácidos.\nProfilaxis de crisis al iniciar: AINE o colchicina, hasta por 6 meses.\nFalla renal grave (depuración 15 a 29 mL/min): máximo 40 mg una vez al día.\nNo recomendado en hiperuricemia asintomática ni en hiperuricemia secundaria (lisis tumoral, trasplante; no estudiado).",
+   "p": "No establecido en niños: la etiqueta no da dosis pediátrica.",
+   "f": "Etiqueta FDA (Uloric, 2023)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste en insuficiencia leve a moderada.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Depuración (mL/min) | Dosis\n30 a 89 | Sin ajuste\n15 a 29 | Máximo 40 mg una vez al día\n<15 o diálisis | No estudiado",
+  "h": "Child-Pugh A o B: sin ajuste. Child-Pugh C: no estudiado, usar con precaución. Pedir pruebas hepáticas basales.",
+  "e": "Datos humanos limitados; en animales sin efectos sobre el desarrollo a exposiciones altas.",
+  "l": "Sin datos en leche humana; pasa a la leche de rata. Valorar riesgo y beneficio.",
+  "g": "Sin ajuste de dosis; no se descarta mayor sensibilidad."
  },
  "ci": [
-  "Uso concomitante con azatioprina o mercaptopurina",
-  "Cardiopatía isquémica o falla cardíaca (relativa)"
+  "Uso concomitante con azatioprina o mercaptopurina"
  ],
  "fr": [
-  "Crisis de gota al inicio",
+  "Crisis de gota al inicio (por movilización de urato)",
+  "Alteración de pruebas hepáticas",
   "Náuseas",
-  "Aumento de transaminasas"
+  "Artralgia",
+  "Erupción"
  ],
  "gr": [
-  "Mayor mortalidad cardiovascular (advertencia en recuadro)",
-  "Hepatotoxicidad",
-  "Reacciones cutáneas graves"
+  "Muerte cardiovascular: mayor que con alopurinol en pacientes con enfermedad cardiovascular establecida (advertencia en recuadro), sobre todo muerte súbita",
+  "Falla hepática fatal y no fatal",
+  "Reacciones cutáneas graves (Stevens-Johnson, DRESS, necrólisis epidérmica tóxica)"
  ],
  "it": [
   [
    "Azatioprina y mercaptopurina",
-   "contraindicados"
+   "Contraindicado: la xantina oxidasa las metaboliza y sube su toxicidad (mielosupresión)"
+  ],
+  [
+   "Teofilina",
+   "Usar con precaución (sube la exposición a metabolitos de teofilina)"
+  ],
+  [
+   "Colchicina, naproxeno, indometacina, hidroclorotiazida, warfarina, desipramina",
+   "Sin interacción clínicamente importante en estudios"
   ]
  ],
  "pres": [
-  "Tabletas 40 y 80 mg"
+  "Tabletas 40 mg y 80 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Uloric (febuxostat) (FDA, Takeda, revisión abr 2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021856s015lbl.pdf",
+   "b": "indicación y advertencia en recuadro, dosis inicial y titulación, meta de ácido úrico, profilaxis de crisis, ajuste renal y hepático, contraindicaciones, advertencias, interacciones, poblaciones especiales, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre genérico sin raíz clásica evidente; el sufijo «-stat» se usa para inhibidores enzimáticos (aquí, de la xantina oxidasa), como en «-statina».",
+ "pk": {
+  "abs": "Oral, al menos 49 % absorbido; pico en 1 a 1,5 h; la comida grasa baja el pico sin cambiar el efecto sobre el ácido úrico",
+  "vm": "≈5 a 8 h",
+  "met": "Hepático, por glucuronidación (UGT) y oxidación (CYP)",
+  "el": "Renal ≈49 % y heces ≈45 %"
+ },
+ "mon": [
+  "Ácido úrico desde las 2 semanas, meta <6 mg/dL",
+  "Pruebas hepáticas basales y si hay síntomas; suspender si ALT o AST >3 veces el límite normal; suspender definitivamente si se confirma lesión hepática sin otra causa",
+  "Signos de evento cardiovascular; considerar aspirina a dosis baja si hay antecedente cardiovascular"
+ ],
+ "pre": "Advertencia en recuadro: mayor mortalidad cardiovascular que el alopurinol en gota con enfermedad cardiovascular establecida. Resérvalo para quien no responde al alopurinol a dosis máxima o no lo tolera. No se usa en hiperuricemia asintomática.",
+ "pe": [
+  "No es de primera línea: la etiqueta lo reserva para falla o intolerancia al alopurinol, por el exceso de muerte cardiovascular.",
+  "Las crisis de gota aumentan al iniciarlo; no lo suspendas por una crisis, trátala y da profilaxis.",
+  "Útil en falla renal leve a moderada sin ajuste; con depuración 15 a 29 mL/min máximo 40 mg."
+ ],
  "co": {
   "q": [
    "M04AA03"

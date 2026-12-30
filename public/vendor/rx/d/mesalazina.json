@@ -25,57 +25,130 @@
  "al": [
   "nefrotox"
  ],
- "mech": "Ácido 5-aminosalicílico que actúa de forma local en la mucosa del colon: inhibe la ciclooxigenasa y la lipooxigenasa y atrapa radicales libres. Base del tratamiento de la colitis ulcerosa leve a moderada.",
+ "mech": "Es el 5-ASA, la parte activa de la sulfasalazina sin la sulfapiridina. Actúa de forma tópica en la mucosa del colon: inhibe la ciclooxigenasa y la lipooxigenasa (menos prostaglandinas y leucotrienos), capta radicales libres, inhibe NF-kB y activa PPAR-gamma, receptor que frena la inflamación del epitelio. Como se absorbe en el intestino delgado proximal, las formulaciones orales usan cubiertas dependientes del pH o liberación prolongada para llevarla al íleon y al colon; por vía rectal llega directo al recto y colon izquierdo.",
  "ind": [
   {
-   "i": "Colitis ulcerosa (inducción y mantenimiento)",
-   "a": "Oral: 2,4 a 4,8 g al día repartidos o en una toma (mantenimiento 1,6 a 2,4 g). Rectal: supositorio 1 g al día o enema 1 a 4 g al día."
+   "i": "Colitis ulcerosa leve a moderada: inducción de la remisión (tabletas de liberación retardada 1,2 g, Lialda)",
+   "a": "2,4 a 4,8 g VO una vez al día con comida, tabletas enteras (no partir ni triturar), por 8 semanas. Evalúa la función renal antes y durante el tratamiento.",
+   "p": "Peso ≥24 kg, una vez al día por 8 semanas: 24 a 35 kg, 2,4 g; más de 35 a 50 kg, 3,6 g; más de 50 kg, 4,8 g. No establecido con menos de 24 kg.",
+   "f": "Etiqueta FDA Lialda (rev. 10/2023)"
+  },
+  {
+   "i": "Colitis ulcerosa: mantenimiento de la remisión",
+   "a": "2,4 g VO una vez al día (Lialda).",
+   "p": "Después de la semana 8, una vez al día: 24 a 35 kg, 1,2 g; más de 35 a 50 kg, 2,4 g; más de 50 kg, 2,4 g.",
+   "f": "Etiqueta FDA Lialda (rev. 10/2023)"
+  },
+  {
+   "i": "Proctitis ulcerosa leve a moderada (supositorio 1 g)",
+   "a": "1 supositorio de 1 g por vía rectal una vez al día al acostarse, por 3 a 6 semanas según síntomas y sigmoidoscopia (sin datos más allá de 6 semanas). No lo partas; retenlo 1 a 3 h o más.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA Canasa (rev. 10/2026)"
+  },
+  {
+   "i": "Colitis ulcerosa distal, proctosigmoiditis o proctitis leve a moderada (enema 4 g/60 mL)",
+   "a": "1 enema de 4 g/60 mL una vez al día, de preferencia al acostarse, por 3 a 6 semanas según síntomas y sigmoidoscopia.",
+   "p": "No establecido en niños (etiqueta).",
+   "pr": "Acostado sobre el lado izquierdo con la pierna de abajo extendida y la de arriba flexionada (o posición rodilla pecho); introduce la cánula hacia el ombligo y aprieta de forma continua. Quédate en posición al menos 30 min y trata de retenerlo ≈8 h (toda la noche). Contiene metabisulfito: contraindicado en alergia a sulfitos.",
+   "f": "Etiqueta FDA Rowasa (rev. 10/2026)"
   }
  ],
  "aj": {
-  "r": "Vigilar la función renal.",
-  "h": "Cautela.",
-  "e": "Compatible.",
-  "l": "Compatible con vigilancia.",
-  "g": "Vigilar la función renal."
+  "r": "Puede causar nefritis intersticial y, rara vez, falla renal: mide la función renal antes y de forma periódica; suspende si empeora. Evítala o úsala con cuidado si ya hay daño renal.",
+  "h": "Se ha descrito falla hepática en pacientes con hepatopatía previa: precaución.",
+  "e": "Los datos en humanas no muestran asociación fiable con malformaciones ni abortos; en animales sin daño fetal.",
+  "l": "Pasa poco a la leche; vigila diarrea en el lactante.",
+  "g": "Mayor exposición sistémica y más discrasias sanguíneas: vigila el hemograma y usa el extremo bajo de la inducción."
  },
  "ci": [
-  "Hipersensibilidad a salicilatos",
-  "Insuficiencia renal grave"
+  "Hipersensibilidad conocida o sospechada a salicilatos, aminosalicilatos o a la formulación",
+  "Alergia a sulfitos (enema con metabisulfito)"
  ],
  "fr": [
   "Cefalea",
-  "Náuseas",
-  "Dolor abdominal",
-  "Diarrea"
+  "Dolor abdominal, flatulencia, náuseas",
+  "Diarrea",
+  "Elevación de transaminasas"
  ],
  "gr": [
-  "Nefritis intersticial (controlar creatinina)",
-  "Pancreatitis",
-  "Empeoramiento paradójico de la colitis"
+  "Síndrome de intolerancia aguda (cólico, diarrea con sangre, fiebre, parecido a un brote): suspende",
+  "Miocarditis y pericarditis por hipersensibilidad",
+  "Nefritis intersticial y falla renal",
+  "Falla hepática con hepatopatía previa",
+  "Stevens-Johnson, necrólisis epidérmica tóxica, DRESS, PEGA",
+  "Discrasias sanguíneas (más en ancianos)",
+  "Nefrolitiasis radiolúcida (no se ve en rayos X ni TAC)",
+  "Fotosensibilidad"
  ],
  "it": [
   [
-   "Azatioprina",
-   "más mielosupresión"
+   "AINE y otros nefrotóxicos",
+   "Más riesgo de daño renal"
   ],
   [
-   "Fármacos nefrotóxicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Azatioprina y 6-mercaptopurina",
+   "Más riesgo de discrasias sanguíneas: vigila el hemograma"
+  ],
+  [
+   "Normetanefrina urinaria (laboratorio)",
+   "Falso aumento en algunos métodos"
   ]
  ],
  "pres": [
-  "Tabletas 400, 500 y 800 mg",
+  "Tabletas de liberación retardada 400, 500, 800 mg y 1,2 g",
+  "Gránulos de liberación prolongada (verificar en INVIMA)",
   "Supositorios 500 mg y 1 g",
-  "Enema 4 g"
+  "Enema 4 g/60 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Lialda (mesalazina) tabletas de liberación retardada 1,2 g, etiqueta FDA (accessdata.fda.gov, rev. 10/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/022000s027lbl.pdf",
+   "b": "dosis de inducción y mantenimiento en adultos y niños por peso, advertencias, interacciones, embarazo, lactancia, ancianos"
+  },
+  {
+   "t": "Canasa (mesalazina) supositorio 1.000 mg, etiqueta FDA (Drugs.com, rev. 10/2026)",
+   "u": "https://Drugs.com/pro/canasa.html",
+   "b": "dosis y duración en proctitis ulcerosa, administración, pediatría"
+  },
+  {
+   "t": "Rowasa (mesalazina) suspensión rectal 4 g/60 mL, etiqueta FDA (accessdata.fda.gov, rev. 10/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019618Orig1s035correctedlbl.pdf",
+   "b": "dosis y duración en colitis distal, técnica de administración, sulfitos"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Mesalazina (o mesalamina en EE. UU.) viene de «meta-amino-salicílico»: es el ácido 5-aminosalicílico (5-ASA), con un grupo amino en la posición meta del ácido salicílico.",
+ "pk": {
+  "abs": "Oral 20 a 30 % según la formulación (liberación en íleon terminal y colon); rectal 10 a 30 %",
+  "vm": "5-ASA ≈0,5 a 1,5 h; su metabolito acetilado 5 a 10 h (otras fuentes)",
+  "met": "Acetilación en mucosa intestinal e hígado (N-acetil-5-ASA)",
+  "el": "Orina como metabolito acetilado; el resto en heces"
+ },
+ "mon": [
+  "Creatinina antes de iniciar y periódicamente",
+  "Hemograma en ancianos o con tiopurinas",
+  "Fiebre, dolor torácico o diarrea con sangre al inicio (intolerancia aguda o miocarditis)"
+ ],
+ "pre": "Si el paciente empeora poco después de iniciarla, piensa en síndrome de intolerancia aguda y no solo en un brote. Las formulaciones orales no son intercambiables mg por mg: respeta la marca y presentación. Hidrátalo bien.",
+ "com": [
+  "Lialda",
+  "Asacol",
+  "Pentasa",
+  "Salofalk",
+  "Canasa",
+  "Rowasa"
+ ],
+ "pe": [
+  "Para proctitis, la vía rectal es más eficaz que la oral porque llega directo a la mucosa.",
+  "Las dosis de inducción altas (4,8 g) sirven más en colitis moderada.",
+  "Es la sulfasalazina sin sulfa: menos efectos adversos, misma acción en el colon."
+ ],
  "co": {
   "q": [
    "A07EC02"

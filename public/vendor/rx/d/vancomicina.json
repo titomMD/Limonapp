@@ -43,20 +43,23 @@
  "ind": [
   {
    "i": "Infecciones graves por estafilococos resistentes a β-lactámicos (SAMR): endocarditis, bacteriemia, huesos y articulaciones, piel, vías respiratorias bajas; alérgicos a penicilinas",
-   "a": "Etiqueta: 2 g al día, como 500 mg cada 6 h o 1 g cada 12 h, a no más de 10 mg/min y en al menos 60 min; dosis inicial no menor de 15 mg/kg. Las guías actuales (ASHP/IDSA 2020) usan 15 a 20 mg/kg cada 8 a 12 h guiados por AUC/valle (otras fuentes).",
-   "p": "10 mg/kg por dosis cada 6 h, en al menos 60 min. Neonatos: dosis inicial de 15 mg/kg y luego 10 mg/kg cada 12 h en la primera semana de vida y cada 8 h hasta el mes de edad. Guías: 40 a 60 mg/kg/día (otras fuentes). Mide niveles en niños.",
+   "a": "Etiqueta: 2 g al día, como 500 mg cada 6 h o 1 g cada 12 h; dosis inicial no menor de 15 mg/kg.\nGuía ASHP/IDSA 2020 (infección grave por SAMR):\n- Carga: 20 a 35 mg/kg (obesos 20 a 25 mg/kg, máximo 3 g).\n- Mantenimiento: ajusta para un AUC24 de 400 a 600 mg·h/L, idealmente con dos niveles (pico y valle) y programa bayesiano; empieza el monitoreo en 24 a 48 h. El valle aislado se correlaciona mal con el AUC.\nIDSA piel 2014: 30 mg/kg/día IV en 2 dosis.",
+   "p": "Etiqueta: 10 mg/kg por dosis cada 6 h, en al menos 60 min. Neonatos: 15 mg/kg de inicio y luego 10 mg/kg cada 12 h en la primera semana de vida y cada 8 h hasta el mes.\nGuía ASHP/IDSA 2020 (meta AUC24 400, máximo 600):\n- 3 meses a <12 años: 60 a 80 mg/kg/día divididos cada 6 h.\n- ≥12 años: 60 a 70 mg/kg/día cada 6 a 8 h.\n- Máximo empírico 3.000 a 3.600 mg al día.\nIDSA piel 2014: 40 mg/kg/día en 4 dosis.",
    "k": {
     "lo": 10,
-    "hi": 15,
-    "int": "cada 6 h (dosis de la etiqueta: 10 mg/kg)",
-    "maxd": "1 g por dosis; velocidad máxima 10 mg/min"
-   }
+    "hi": 20,
+    "int": "cada 6 h (10 mg/kg etiqueta; 15 a 20 mg/kg según guía 2020)",
+    "maxd": "3.000 a 3.600 mg al día (guía); velocidad máxima 10 mg/min"
+   },
+   "pr": "Diluye a 5 mg/mL (hasta 10 mg/mL si hay restricción de líquidos) en SSN 0,9 % o DAD 5 % e infunde a no más de 10 mg/min o en al menos 60 min, lo que resulte más largo (1 g en 100 min o más). Nunca en bolo.",
+   "f": "Etiqueta FDA (DailyMed); guía ASHP/IDSA 2020; IDSA 2014"
   },
   {
-   "i": "Colitis por Clostridioides difficile",
-   "a": "125 mg VO cada 6 h por 10 días (esquema de guías; no figura en la etiqueta IV).",
-   "p": "Según guías.",
-   "k": null
+   "i": "Colitis por Clostridioides difficile (vía oral)",
+   "a": "IDSA/SHEA 2021:\n- Episodio inicial: 125 mg VO cada 6 h por 10 días (alternativa a fidaxomicina 200 mg cada 12 h, que es la preferida).\n- Recurrencia: 125 mg cada 6 h por 10 días, o esquema decreciente y en pulsos: 125 mg cada 6 h por 10 a 14 días, luego cada 12 h por 7 días, cada 24 h por 7 días y luego cada 2 a 3 días por 2 a 8 semanas. Segunda recurrencia: también 10 días seguidos de rifaximina 400 mg cada 8 h por 20 días.\n- Fulminante (hipotensión, choque, íleo o megacolon): 500 mg VO o por sonda cada 6 h, más metronidazol 500 mg IV cada 8 h; si hay íleo, añade vancomicina rectal.\nLa forma IV no sirve para esta indicación.",
+   "p": "La guía 2021 es de adultos; en niños usa la guía pediátrica IDSA/SHEA (sin dosis en esta revisión).",
+   "pr": "Se puede usar el polvo del vial IV reconstituido por vía oral o sonda (otras fuentes).",
+   "f": "IDSA/SHEA 2021"
   }
  ],
  "aj": {
@@ -106,7 +109,7 @@
   "Hemograma si el tratamiento es largo"
  ],
  "ant": "No hay; hemodiálisis de alto flujo la retira en parte.",
- "pre": "Infunde despacio: concentración máxima 5 mg/mL (hasta 10 mg/mL si hay restricción de líquidos) y no más de 10 mg/min; 1 g en al menos 60 min. La infusión rápida produce el síndrome del hombre rojo. Ajusta por función renal. Vigila el extravasado: irrita el tejido.",
+ "pre": "Infunde despacio: concentración máxima 5 mg/mL (hasta 10 mg/mL si hay restricción de líquidos); velocidad no mayor de 10 mg/min o en al menos 60 min, lo que sea más largo. La infusión rápida produce el síndrome del hombre rojo. Ajusta por función renal. Vigila el extravasado: irrita el tejido.",
  "pres": [
   "Vial 500 mg y 1 g",
   "Vial 5 g y 10 g (paquete a granel)",
@@ -130,9 +133,44 @@
    "t": "Etiqueta de vancomicina para inyección (DailyMed, Sagent Pharmaceuticals, Oct 20, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=06dcfd36-942f-4752-86ad-4c5a6fc3e48f",
    "b": "dosis adulto, pediátrica y neonatal, ajuste renal, velocidad de infusión, interacciones, lactancia"
+  },
+  {
+   "t": "Resumen de la guía ASHP/IDSA/PIDS/SIDP 2020 de monitoreo de vancomicina (UConn School of Pharmacy, marzo 2021)",
+   "u": "https://pharmacy.uconn.edu/wp-content/uploads/sites/2740/2021/03/Vancomycin-MAR2021-FINAL-3.pdf",
+   "b": "meta de AUC, dosis de carga en adultos y obesos, dosis pediátricas por edad, monitoreo"
+  },
+  {
+   "t": "Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline (ASHP/IDSA/PIDS/SIDP, Am J Health Syst Pharm 2020)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32658968/",
+   "b": "guía original de monitoreo por AUC"
+  },
+  {
+   "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis de vancomicina en piel por SAMR"
+  },
+  {
+   "t": "Resumen de la guía ASHP/IDSA/PIDS/SIDP 2020 de monitoreo de vancomicina (UConn School of Pharmacy, marzo 2021)",
+   "u": "https://pharmacy.uconn.edu/wp-content/uploads/sites/2740/2021/03/Vancomycin-MAR2021-FINAL-3.pdf",
+   "b": "meta de AUC, dosis de carga en adultos y obesos, dosis pediátricas por edad, monitoreo"
+  },
+  {
+   "t": "Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline (ASHP/IDSA/PIDS/SIDP, Am J Health Syst Pharm 2020)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32658968/",
+   "b": "guía original de monitoreo por AUC"
+  },
+  {
+   "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis de vancomicina en piel por SAMR"
+  },
+  {
+   "t": "Clostridioides difficile Infection: A Focused Guideline Update From the IDSA/SHEA 2021 (resumen en Am Fam Physician 2022;105:678)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2022/0600/p678.html",
+   "b": "esquemas de C. difficile: episodio inicial, recurrencias, fulminante"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01XA01"

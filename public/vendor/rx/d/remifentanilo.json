@@ -1,0 +1,164 @@
+{
+ "id": "remifentanilo",
+ "n": "Remifentanilo",
+ "g": [
+  "Remifentanilo",
+  "remifentanil",
+  "Ultiva",
+  "Remifentanil"
+ ],
+ "atc": [
+  "N01AH06"
+ ],
+ "cl": "Opioide agonista μ puro de acción ultracorta, metabolizado por esterasas",
+ "mc": "opioide_mu",
+ "us": [
+  "anestesia",
+  "dolor",
+  "sedacion"
+ ],
+ "es": [
+  "anest",
+  "uci",
+  "cirugia",
+  "neurocx",
+  "cxtorax",
+  "pediatria"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "depresor_snc",
+  "alto_riesgo",
+  "bradicardia"
+ ],
+ "et": "El nombre une «remi-» (sin origen claro; se asocia a la idea de «remitir», el efecto que se va rápido) con «-fentanilo», el sufijo de los opioides anilidopiperidínicos derivados del fentanilo (fentanilo, sufentanilo, alfentanilo).",
+ "mech": "Agonista puro del receptor opioide μ, de potencia parecida a la del fentanilo. Lo que lo hace único es un enlace éster que las esterasas inespecíficas de la sangre y los tejidos rompen en minutos: su semivida sensible al contexto es de 3 a 4 min y no cambia aunque la infusión dure horas. Por eso se usa en infusión continua y el efecto desaparece 5 a 10 min después de suspenderlo; obliga a planear la analgesia posoperatoria antes de cerrar la infusión.",
+ "pk": {
+  "abs": "Solo IV; inicio en 1 min, efecto pico 1 a 3 min",
+  "vm": "Semivida efectiva de 3 a 10 min; terminal 10 a 20 min; semivida sensible al contexto ≈3 a 4 min",
+  "met": "Hidrólisis por esterasas inespecíficas de sangre y tejidos (más del 95 %) a un ácido carboxílico casi inactivo; no depende del hígado ni de la colinesterasa plasmática",
+  "el": "Metabolito renal (semivida ≈90 min; ≈30 h en anéfricos, sin efecto clínico relevante)"
+ },
+ "ind": [
+  {
+   "i": "Inducción de anestesia general (hasta la intubación), con un hipnótico o un halogenado",
+   "a": "Infusión de 0,5 a 1 mcg/kg/min. Si se va a intubar antes de 8 min de iniciada la infusión, puede darse un bolo inicial de 1 mcg/kg en 30 a 60 s. Reduce hasta 75 % las dosis de propofol, tiopental, isoflurano o midazolam cuando se combinan. No se recomienda como agente único de anestesia general. Mayores de 65 años: empieza con la mitad. Obesos (>30 % sobre el peso ideal): calcula con el peso ideal.",
+   "p": "La inducción con remifentanilo no está estudiada en niños (etiqueta).",
+   "pr": "Siempre por bomba de infusión, por una vía dedicada o lo más cerca posible del catéter. Bolos en 30 a 60 s (más rápido produce rigidez torácica y bradicardia).",
+   "f": "Etiqueta FDA (Ultiva)"
+  },
+  {
+   "i": "Mantenimiento de anestesia general en adultos",
+   "a": "Según el anestésico acompañante (infusión inicial; rango; bolo suplementario):\nCon óxido nitroso 66 % | 0,4 mcg/kg/min | 0,1 a 2 | 1 mcg/kg\nCon isoflurano 0,4 a 1,5 CAM | 0,25 mcg/kg/min | 0,05 a 2 | 1 mcg/kg\nCon propofol 100 a 200 mcg/kg/min | 0,25 mcg/kg/min | 0,05 a 2 | 1 mcg/kg",
+   "p": "Niños de 1 a 12 años con halotano, sevoflurano o isoflurano: 0,25 mcg/kg/min (rango 0,05 a 1,3), bolo de 1 mcg/kg. Recién nacidos y lactantes hasta 2 meses con óxido nitroso 70 %: 0,4 mcg/kg/min (rango 0,4 a 1), bolo de 1 mcg/kg (puede requerirse menor en algunos neonatos). La depuración neonatal es muy variable; la atropina puede atenuar la bradicardia.",
+   "pr": "Reconstituye con 1 mL de diluyente por cada mg y diluye a 20, 25 o 50 mcg/mL (250 mcg/mL solo en el frasco de 5 mg). Ejemplo: 2 mg en 100 mL = 20 mcg/mL; 2 mg en 40 mL = 50 mcg/mL.",
+   "f": "Etiqueta FDA (Ultiva)"
+  },
+  {
+   "i": "Cirugía cardíaca (revascularización coronaria)",
+   "a": "Inducción: 1 mcg/kg/min. Mantenimiento: 1 mcg/kg/min (rango 0,125 a 4), con bolos de 0,5 a 1 mcg/kg. Continuación en la UCI: 1 mcg/kg/min (rango 0,05 a 1). Planea la analgesia de reemplazo antes de suspenderlo.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA (Ultiva, vía Drugs.com)"
+  },
+  {
+   "i": "Continuación como analgésico en el posoperatorio inmediato (UCPA o UCI) bajo supervisión de anestesia",
+   "a": "Infusión de 0,1 mcg/kg/min (rango 0,025 a 0,2), ajustando cada 5 min en pasos de 0,025 mcg/kg/min. No se recomiendan bolos en este momento. Velocidades por encima de 0,2 mcg/kg/min se asocian a depresión respiratoria.",
+   "p": "No estudiado en niños (etiqueta).",
+   "f": "Etiqueta FDA (Ultiva)"
+  },
+  {
+   "i": "Componente analgésico de la sedación consciente o cuidado anestésico monitorizado (MAC) en adultos",
+   "a": "Dosis única: 1 mcg/kg en 30 a 60 s, 90 s antes del anestésico local; con midazolam 2 mg: 0,5 mcg/kg.\nInfusión: empieza con 0,1 mcg/kg/min 5 min antes del bloqueo y bájala a 0,05 mcg/kg/min después (rango 0,025 a 0,2); con midazolam 2 mg: 0,05 mcg/kg/min antes y 0,025 mcg/kg/min después.\nOxígeno suplementario siempre. Por encima de 0,2 mcg/kg/min hay depresión respiratoria.",
+   "p": "No estudiado en niños (etiqueta).",
+   "f": "Etiqueta FDA (Ultiva)"
+  }
+ ],
+ "prep": "Polvo liofilizado (frascos de 1, 2 y 5 mg). Reconstituye con 1 mL de diluyente por mg (≈1 mg/mL) y agita; luego diluye a 20, 25, 50 o 250 mcg/mL. Diluyentes: agua estéril, DAD 5 %, DAD 5 % en SSN 0,9 %, SSN 0,9 %, SSN 0,45 %, Ringer lactato con DAD 5 % (estables 24 h a temperatura ambiente); Ringer lactato solo, 4 h. Compatible con propofol en una línea en marcha. No lo pases por la misma vía que la sangre (las esterasas lo degradan). Sin conservante: desecha lo sobrante. Lava la vía al terminar para no dejar un bolo residual.",
+ "aj": {
+  "r": "Sin ajuste (farmacocinética igual en enfermedad renal terminal).",
+  "h": "Sin ajuste (farmacocinética igual en falla hepática grave), aunque estos pacientes pueden ser más sensibles a la depresión respiratoria.",
+  "e": "Atraviesa la placenta; puede causar depresión respiratoria neonatal si se usa en el parto. Úsalo solo si el beneficio justifica el riesgo.",
+  "l": "Se desconoce si pasa a la leche; por su semivida ultracorta el riesgo es bajo tras una anestesia.",
+  "g": "Mayores de 65 años: empieza con el 50 % de la dosis y titula con cuidado (depuración ≈25 % menor)."
+ },
+ "ci": [
+  "Administración epidural o intratecal (contiene glicina)",
+  "Hipersensibilidad al remifentanilo o a análogos del fentanilo"
+ ],
+ "fr": [
+  "Náuseas y vómito",
+  "Hipotensión",
+  "Bradicardia",
+  "Rigidez muscular (sobre todo con bolos rápidos o dosis altas)",
+  "Prurito",
+  "Escalofríos posoperatorios"
+ ],
+ "gr": [
+  "Depresión respiratoria y apnea",
+  "Rigidez de la pared torácica que impide ventilar",
+  "Bradicardia grave y asistolia",
+  "Hipotensión grave",
+  "Hiperalgesia inducida por opioides al suspender infusiones prolongadas",
+  "Dolor intenso al despertar si no se planea analgesia de reemplazo"
+ ],
+ "it": [
+  [
+   "Hipnóticos y halogenados (propofol, tiopental, isoflurano, midazolam)",
+   "Sinergia: reduce hasta 75 % sus dosis"
+  ],
+  [
+   "Benzodiacepinas y otros depresores",
+   "Depresión respiratoria profunda"
+  ],
+  [
+   "IMAO",
+   "No se recomienda con IMAO ni en los 14 días siguientes"
+  ],
+  [
+   "Serotoninérgicos",
+   "Riesgo de síndrome serotoninérgico"
+  ],
+  [
+   "Agonistas parciales o mixtos (buprenorfina, nalbufina)",
+   "Reducen el efecto o precipitan abstinencia"
+  ]
+ ],
+ "mon": [
+  "Monitoreo continuo de ventilación, capnografía y saturación",
+  "Frecuencia cardíaca y presión arterial (bradicardia, hipotensión)",
+  "Analgesia de reemplazo iniciada antes de suspender la infusión"
+ ],
+ "ant": "Naloxona IV titulada (dosis en la ficha de naloxona). Como el efecto del remifentanilo desaparece en minutos al suspenderlo, casi siempre basta con detener la infusión y ventilar.",
+ "pre": "Advertencia en recuadro: adicción, abuso y uso indebido. Úsalo solo con personal entrenado en vía aérea, monitoreo continuo y equipo de reanimación. No es para uso en bolos repetidos fuera de quirófano o UCI. La rigidez torácica se trata con un relajante neuromuscular o reduciendo la velocidad. Planea la analgesia posoperatoria (otro opioide de acción larga, analgésicos y bloqueos) antes de terminar la infusión: el efecto se pierde en 5 a 10 min.",
+ "pres": [
+  "Polvo liofilizado para solución inyectable, frascos de 1 mg, 2 mg y 5 mg"
+ ],
+ "com": [
+  "Ultiva"
+ ],
+ "pe": [
+  "Su ventaja es la semivida sensible al contexto de 3 a 4 min, que no cambia con la duración de la infusión.",
+  "No sirve para analgesia posoperatoria duradera: el paciente despierta con dolor intenso si no se planeó la transición.",
+  "Infusiones altas y prolongadas pueden producir hiperalgesia y tolerancia aguda al despertar."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Ultiva (remifentanilo) (Mylan Institutional / Viatris, revisión 6/2021; texto en DrugCentral)",
+   "u": "https://drugcentral.org/label/4dbcb8f9-1987-4b66-bd2f-d251fda0be10/view",
+   "b": "indicaciones, tablas de dosis en anestesia general, MAC y pediatría, dilución, contraindicaciones, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Ultiva: dosage (Drugs.com, texto de la etiqueta FDA)",
+   "u": "https://drugs.com/dosage/ultiva.html",
+   "b": "dosis de inducción e intubación, tabla de cirugía cardíaca, MAC, UCPA, reconstitución 1 mL por mg, estabilidad en Ringer lactato"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -37,22 +37,28 @@
   {
    "i": "Esofagitis erosiva asociada a reflujo (tratamiento y mantenimiento)",
    "a": "40 mg VO una vez al día hasta 8 semanas; si no cicatriza, otras 8 semanas. Mantenimiento: 40 mg una vez al día (estudios hasta 12 meses). IV (si no tolera la vía oral, hasta 10 días): 40 mg una vez al día en inyección IV de al menos 2 min o infusión de 15 min.",
-   "p": "5 años o más: 15 a menos de 40 kg, 20 mg VO una vez al día; 40 kg o más, 40 mg VO una vez al día (hasta 8 semanas). IV desde los 3 meses, infusión de 15 min una vez al día por hasta 7 días: menos de 1 año y menos de 12,5 kg, 0,8 mg/kg; 12,5 kg o más, 10 mg; 1 a 17 años: hasta 15 kg, 10 mg; más de 15 y hasta 40 kg, 20 mg; más de 40 kg, 40 mg."
+   "p": "5 años o más: 15 a menos de 40 kg, 20 mg VO una vez al día; 40 kg o más, 40 mg VO una vez al día (hasta 8 semanas). IV desde los 3 meses, infusión de 15 min una vez al día por hasta 7 días: menos de 1 año y menos de 12,5 kg, 0,8 mg/kg; 12,5 kg o más, 10 mg; 1 a 17 años: hasta 15 kg, 10 mg; más de 15 y hasta 40 kg, 20 mg; más de 40 kg, 40 mg. IV no establecido en menores de 3 meses.",
+   "f": "Etiqueta FDA tabletas e inyectable (DailyMed; Protonix I.V. rev. 8/2024)",
+   "pr": "Tabletas enteras, sin partir ni masticar. IV en adultos: bolo de 40 mg (vial reconstituido con 10 mL de SSN, 4 mg/mL) en al menos 2 min, o infusión de 15 min (reconstituido y diluido en 100 mL de DAD 5 % o SSN, ≈0,4 mg/mL). Niños de 3 meses a <1 año: reconstituye con 10 mL y agrega 21 mL de SSN (≈1,3 mg/mL), solo en infusión de 15 min. Pasa a la vía oral en cuanto la tolere (máximo 10 días IV en adultos y 7 días en niños)."
   },
   {
    "i": "Hipersecreción patológica, incluido Zollinger-Ellison",
    "a": "40 mg VO dos veces al día (se han usado hasta 240 mg al día). IV: 80 mg cada 12 h en inyección de al menos 2 min o infusión de 15 min.",
-   "p": "—"
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA tabletas e inyectable (DailyMed)",
+   "pr": "IV 80 mg en bolo de al menos 2 min o infusión de 15 min; ajusta la frecuencia según el débito ácido."
   },
   {
-   "i": "Hemorragia digestiva alta por úlcera, después de la hemostasia endoscópica (ACG 2021; la etiqueta de la FDA dice que su eficacia no está establecida)",
+   "i": "Hemorragia digestiva alta por úlcera, después de la hemostasia endoscópica (uso fuera de etiqueta, según ACG 2021; la etiqueta FDA dice que su eficacia no está establecida)",
    "a": "ACG 2021, rec. 13 (fuerte): IBP en dosis altas por 3 días tras hemostasia endoscópica exitosa. Continuo: 80 mg IV en bolo y luego 8 mg/h. Intermitente: 80 mg en bolo y luego 40 mg dos a cuatro veces al día (oral o IV); 40 mg IV cada 12 h es la forma más baja de ese rango. Rec. 14 (débil): en alto riesgo, IBP dos veces al día hasta 2 semanas después de la endoscopia. Sin recomendación para IBP antes de la endoscopia (rec. 4). Los ensayos de la guía usaron sobre todo omeprazol, esomeprazol y pantoprazol como clase de IBP.",
-   "p": "—"
+   "p": "La guía ACG es para adultos y no da dosis pediátrica.",
+   "f": "ACG 2021"
   },
   {
-   "i": "Gastroprotección en paciente hospitalizado (uso habitual)",
-   "a": "40 mg VO o IV una vez al día (otras fuentes; no contrastado aquí).",
-   "p": "1 mg/kg una vez al día según edad (otras fuentes; no contrastado aquí)."
+   "i": "Profilaxis de sangrado digestivo por estrés en paciente crítico con factores de riesgo (uso fuera de etiqueta, según SCCM y ASHP 2024)",
+   "a": "40 mg IV o VO una vez al día (protocolo UAB 2025; SCCM y ASHP 2024 sugieren dosis bajas, hasta 40 mg al día). Sin ajuste renal. SCCM y ASHP 2024: dar profilaxis solo con factores de riesgo (coagulopatía, choque, hepatopatía crónica; en neurocríticos se sugiere), con IBP o antagonista H2 a dosis bajas, enteral o IV, y suspender cuando el riesgo desaparece o antes del traslado fuera de UCI. Con nutrición enteral, solo si hay un factor de riesgo. No es indicación de gastroprotección rutinaria en todo hospitalizado.",
+   "p": "La guía es para adultos.",
+   "f": "SCCM y ASHP 2024; protocolo UAB 2025"
   }
  ],
  "aj": {
@@ -150,9 +156,25 @@
    "t": "ACG: guía de hemorragia digestiva alta y úlcera, Am J Gastroenterol 2021;116:899 (PDF aportado por Esteban)",
    "u": "https://doi.org/10.14309/ajg.0000000000001245",
    "b": "IBP en dosis altas tras hemostasia endoscópica (rec. 4, 13 y 14; pp.911 a 912)"
+  },
+  {
+   "t": "Protonix I.V. (pantoprazol inyectable), etiqueta FDA (accessdata.fda.gov, rev. 8/2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020988Orig1s027s070lbl.pdf",
+   "b": "dosis IV en adultos y niños, preparación, estabilidad, compatibilidad en Y"
+  },
+  {
+   "t": "SCCM y ASHP: guía de prevención de sangrado digestivo por estrés en adultos críticos (Crit Care Med 2024;52(8):e421)",
+   "u": "https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib",
+   "b": "a quién dar profilaxis, IBP o antagonista H2, dosis bajas recomendadas, cuándo suspender"
+  },
+  {
+   "t": "Protocolo de profilaxis de úlcera de estrés (UAB Trauma and Acute Care Surgery, actualización 19 may 2025)",
+   "u": "https://www.uab.edu/medicine/surgery/images/Trauma_and_Acute_Care_Surgery/Protocols/Stress_Ulcer_Prophylaxis_Guidelines.2025_Update_5-19-25.pdf",
+   "b": "dosis concretas de profilaxis (pantoprazol 40 mg al día, esomeprazol 40 mg al día, famotidina 20 mg cada 12 h con ajuste renal) y factores de riesgo"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
+ "prep": "Vial 40 mg de polvo. Reconstituir con 10 mL de SSN 0,9 %. Para bolo (solo adultos): 4 mg/mL, estable 24 h a temperatura ambiente. Para infusión: el reconstituido aguanta 6 h antes de diluir; diluido debe usarse en 24 h desde la reconstitución. No congelar. Lava la vía antes y después con DAD 5 % o SSN. En Y solo compatible con DAD 5 % y SSN; incompatible con midazolam.",
  "co": {
   "q": [
    "A02BC02"

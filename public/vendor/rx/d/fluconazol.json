@@ -40,31 +40,34 @@
  },
  "ind": [
   {
-   "i": "Candidiasis vaginal",
-   "a": "150 mg VO en dosis única.",
-   "p": "—"
+   "i": "Candidiasis vulvovaginal",
+   "a": "No complicada: 150 mg VO dosis única (etiqueta).\nIDSA 2016: grave aguda, 150 mg cada 72 h por 2 o 3 dosis; recurrente, tras 10 a 14 días de inducción, 150 mg una vez por semana por 6 meses.",
+   "p": "Adolescentes: igual que adultos.",
+   "f": "Etiqueta FDA; IDSA 2016"
   },
   {
    "i": "Candidiasis orofaríngea y esofágica",
-   "a": "Orofaríngea: 200 mg el día 1 y luego 100 mg al día por al menos 2 semanas. Esofágica: 200 mg el día 1 y luego 100 mg al día (hasta 400 mg), mínimo 3 semanas y 2 semanas después de resolver los síntomas.",
+   "a": "Orofaríngea: 200 mg el día 1 y luego 100 mg al día por al menos 2 semanas. Esofágica: 200 mg el día 1 y luego 100 mg al día (hasta 400 mg), mínimo 3 semanas y 2 semanas después de resolver los síntomas.\nIDSA 2016: orofaríngea moderada a grave 100 a 200 mg al día por 7 a 14 días; esofágica 200 a 400 mg (3 a 6 mg/kg) al día VO por 14 a 21 días, o 400 mg (6 mg/kg) IV si no tolera la VO. Supresión de recurrencias: 100 mg (orofaríngea) o 100 a 200 mg (esofágica) 3 veces por semana.",
    "p": "Desde 6 meses: 6 mg/kg el día 1 y luego 3 mg/kg una vez al día (hasta 12 mg/kg/día en esofágica). Mínimo 2 semanas (orofaríngea) o 3 semanas (esofágica).",
    "k": {
     "lo": 3,
     "hi": 12,
     "int": "una vez al día (carga de 6 mg/kg el día 1)",
     "maxd": "400 mg al día"
-   }
+   },
+   "f": "Etiqueta FDA; IDSA 2016"
   },
   {
    "i": "Candidiasis sistémica (candidemia, diseminada, neumonía) e infecciones urinarias o peritoneales por Candida",
-   "a": "Etiqueta: hasta 400 mg al día; no se estableció la dosis óptima. Las guías IDSA usan 800 mg de carga y luego 400 mg al día (otras fuentes). Urinaria o peritoneal: 50 a 200 mg al día.",
-   "p": "Desde 3 meses: 25 mg/kg el día 1 (máximo 800 mg) y luego 12 mg/kg una vez al día (máximo 400 mg). Recién nacidos de 30 semanas o más: 25 mg/kg y luego 12 mg/kg; de menos de 30 semanas: 25 mg/kg y luego 9 mg/kg. Mínimo 3 semanas y 2 semanas tras resolver los síntomas.",
+   "a": "Etiqueta: hasta 400 mg al día; la dosis óptima no se estableció. Urinaria o peritoneal: 50 a 200 mg al día.\nIDSA 2016 (candidemia en no neutropénico, como tratamiento inicial alternativo o descenso tras 5 a 7 días de equinocandina): carga de 800 mg (12 mg/kg) y luego 400 mg (6 mg/kg) al día; igual en candidiasis intraabdominal y como tratamiento empírico en UCI. Neutropénico estable sin azol previo: misma pauta.\n- Cistitis sintomática: 200 mg (3 mg/kg) al día por 2 semanas.\n- Pielonefritis: 200 a 400 mg (3 a 6 mg/kg) al día por 2 semanas.\n- Candidiasis hepatoesplénica: 400 mg al día VO tras la terapia inicial.\n- SNC (descenso): 400 a 800 mg (6 a 12 mg/kg) al día. Coriorretinitis sin vitritis: carga de 800 mg y luego 400 a 800 mg al día por 4 a 6 semanas o más.\n- Endocarditis o dispositivos (descenso y supresión): 400 a 800 mg al día. Osteomielitis: 400 mg al día por 6 a 12 meses. Artritis séptica: 400 mg al día por 6 semanas.",
+   "p": "Desde 3 meses: 25 mg/kg el día 1 (máximo 800 mg) y luego 12 mg/kg una vez al día (máximo 400 mg). Recién nacidos de 30 semanas o más: 25 mg/kg y luego 12 mg/kg; de menos de 30 semanas: 25 mg/kg y luego 9 mg/kg. Mínimo 3 semanas y 2 semanas tras resolver los síntomas.\nIDSA 2016: neonatos con candidiasis diseminada, 12 mg/kg al día IV o VO; niños en general requieren 12 mg/kg al día por su depuración rápida.",
    "k": {
     "lo": 12,
     "hi": 12,
     "int": "una vez al día (carga de 25 mg/kg el día 1)",
     "maxd": "400 mg al día"
-   }
+   },
+   "f": "Etiqueta FDA; IDSA 2016"
   },
   {
    "i": "Meningitis criptocócica y prevención de recaídas",
@@ -75,12 +78,26 @@
     "hi": 12,
     "int": "una vez al día (carga de 12 mg/kg el día 1)",
     "maxd": "400 mg al día"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Profilaxis en trasplante de médula ósea",
    "a": "400 mg una vez al día; si se espera neutropenia grave (<500/mm³), empieza varios días antes y sigue 7 días tras superar 1.000/mm³.",
-   "p": "—"
+   "p": "No especificada en la etiqueta para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de candidiasis invasiva en UCI (adultos de alto riesgo, unidades con >5 % de candidiasis invasiva) y en prematuros (uso según IDSA 2016)",
+   "a": "Carga de 800 mg (12 mg/kg) y luego 400 mg (6 mg/kg) al día.",
+   "p": "Prematuros <1.000 g en unidades con >10 % de candidiasis invasiva: 3 a 6 mg/kg 2 veces por semana por 6 semanas.",
+   "f": "IDSA 2016"
+  },
+  {
+   "i": "Profilaxis primaria de coccidioidomicosis en VIH (serología nueva positiva, sin enfermedad activa, CD4 <250) (según guía NIH/CDC/IDSA)",
+   "a": "400 mg VO al día. Talaromicosis en zonas hiperendémicas: 400 mg VO una vez por semana (alternativa a itraconazol).",
+   "p": "Ver guía pediátrica.",
+   "f": "Guía NIH/CDC/IDSA de infecciones oportunistas"
   }
  ],
  "aj": {
@@ -181,9 +198,19 @@
    "t": "Etiqueta de fluconazol tabletas (DailyMed, Sportpharm Llc, Oct 12, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ac5455-d26c-4780-a5a3-bf8d85917626",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo y lactancia"
+  },
+  {
+   "t": "Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the IDSA (Pappas y cols., Clin Infect Dis 2016;62:e1)",
+   "u": "https://academic.oup.com/cid/article/62/4/e1/2462830",
+   "b": "dosis de fluconazol por forma de candidiasis en adultos, neonatos y niños"
+  },
+  {
+   "t": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: primary prophylaxis (NIH/CDC/IDSA, clinicalinfo.hiv.gov)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/primary-prophylaxis-adult-adolescent-oi.pdf",
+   "b": "profilaxis primaria de coccidioidomicosis y talaromicosis con fluconazol"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J02AC01"

@@ -38,23 +38,39 @@
  "ind": [
   {
    "i": "Hipertensión",
-   "a": "Inicio 100 mg al día en una o varias dosis, con o inmediatamente después de las comidas. Ajusta a intervalos de una semana o más. Rango eficaz: 100 a 450 mg al día; no se han estudiado dosis mayores. Las dosis bajas pueden perder efecto al final de las 24 h: puede requerirse repartir la dosis.",
-   "p": "La seguridad y eficacia en pediatría no se han establecido (etiqueta)."
+   "a": "Inicio 100 mg al día en una o varias dosis, con o inmediatamente después de las comidas. Ajusta a intervalos de una semana o más. Rango eficaz: 100 a 450 mg al día; no se han estudiado dosis mayores. Las dosis bajas pueden perder efecto al final de las 24 h: puede requerirse repartir la dosis. Succinato de liberación prolongada: inicio 25 a 100 mg una vez al día, ajustes semanales; no estudiado por encima de 400 mg al día. Al cambiar de tartrato a succinato, usa la misma dosis total diaria.",
+   "p": "Tartrato: no establecida (etiqueta). Succinato de liberación prolongada, 6 años o más: inicio 1 mg/kg una vez al día (máximo inicial 50 mg); no se han estudiado más de 2 mg/kg ni más de 200 mg al día; no estudiado en menores de 6 años (etiqueta de Toprol-XL).",
+   "f": "Etiqueta FDA (DailyMed)",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "una vez al día (succinato, 6 años o más; dosis inicial)",
+    "maxd": "50 mg como dosis inicial; no estudiado >2 mg/kg ni >200 mg al día"
+   }
   },
   {
    "i": "Angina de pecho",
-   "a": "Inicio 100 mg al día en dos dosis; sube cada semana hasta lograr respuesta o bradicardia marcada. Rango eficaz: 100 a 400 mg al día. Si hay que suspenderlo, baja la dosis de forma gradual durante 1 a 2 semanas.",
-   "p": "—"
+   "a": "Inicio 100 mg al día en dos dosis; sube cada semana hasta lograr respuesta o bradicardia marcada. Rango eficaz: 100 a 400 mg al día. Si hay que suspenderlo, baja la dosis de forma gradual durante 1 a 2 semanas. Succinato: inicio 100 mg una vez al día con ajuste semanal; no estudiado por encima de 400 mg al día.",
+   "p": "No establecida (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Infarto agudo de miocardio (hemodinámicamente estable)",
    "a": "IV: tres bolos de 5 mg, separados unos 2 min, en unidad coronaria o similar, con control de presión, frecuencia y ECG. Si tolera toda la dosis IV, 15 min después de la última da 50 mg VO cada 6 h durante 48 h (si no tolera, 25 mg); luego mantenimiento de 100 mg dos veces al día durante al menos 3 meses.",
-   "p": "—"
+   "p": "No establecida (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Falla cardíaca con FEVI reducida (clase II a III estable), para reducir la mortalidad cardiovascular y la hospitalización (solo succinato de liberación prolongada)",
+   "a": "Succinato: inicio 25 mg VO una vez al día por 2 semanas en clase II, o 12,5 mg en falla más grave. Duplica cada 2 semanas hasta la dosis más alta tolerada o 200 mg una vez al día. Si empeora la congestión, sube el diurético; si hay bradicardia sintomática, baja la dosis. El tartrato de liberación inmediata no tiene esta indicación.",
+   "p": "No establecida.",
+   "f": "Etiqueta FDA (Toprol-XL)"
   },
   {
    "i": "Control de frecuencia en fibrilación auricular (uso habitual, no figura en esta etiqueta)",
-   "a": "2,5 a 5 mg IV lento en 2 min, repetible cada 5 min hasta 15 mg (otras fuentes; no contrastado aquí). VO: tartrato 25 a 100 mg cada 12 h.",
-   "p": "—"
+   "a": "2,5 a 5 mg IV lento en 2 min, repetible cada 5 min hasta 15 mg (guías AHA/ACC de fibrilación auricular; sin verificar). VO: tartrato 25 a 100 mg cada 12 h. (sin verificar)",
+   "p": "No establecida.",
+   "f": "AHA/ACC (sin verificar)"
   }
  ],
  "aj": {
@@ -125,7 +141,7 @@
  "pres": [
   "Tabletas 50 y 100 mg (tartrato)",
   "Ampolla IV 5 mg/5 mL",
-  "Tabletas de liberación prolongada (succinato; otra etiqueta)"
+  "Tabletas de liberación prolongada (succinato) 25, 50, 100 y 200 mg"
  ],
  "com": [
   "Lopressor"
@@ -136,7 +152,7 @@
   "El tartrato (liberación inmediata) y el succinato (prolongada) no son intercambiables mg por mg en el horario."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -150,9 +166,14 @@
    "t": "Etiqueta de metoprolol tartrato inyectable (DailyMed, Oneosource Specialty Pharma Limited, Mar 17, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05946833-9d66-4832-a0d8-b91b1ff01b8b",
    "b": "dosis IV en infarto agudo"
+  },
+  {
+   "t": "Toprol-XL (metoprolol succinato) información para prescribir (FDA, rev. 3/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019962s050s052lbl.pdf",
+   "b": "dosis de succinato en hipertensión adulta y pediátrica, angina y falla cardíaca, cambio desde tartrato, hepático, contraindicaciones"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C07AB02"

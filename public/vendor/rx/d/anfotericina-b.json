@@ -31,20 +31,63 @@
  "mech": "Se une al ergosterol de la membrana fúngica y forma poros que causan fuga de iones y muerte celular. Fungicida de espectro muy amplio. La formulación liposomal es menos nefrotóxica que el desoxicolato.",
  "ind": [
   {
-   "i": "Micosis sistémicas graves (candidiasis invasiva, criptococosis, mucormicosis, histoplasmosis)",
-   "a": "Desoxicolato: 0,5 a 1 mg/kg IV al día en infusión de 2 a 6 h. Liposomal: 3 a 5 mg/kg IV al día (hasta 10 mg/kg en mucormicosis). Dosis de prueba y premedicación según protocolo.",
-   "p": "Desoxicolato 0,5 a 1 mg/kg; liposomal 3 a 5 mg/kg al día."
+   "i": "Fiebre en el paciente neutropénico, tratamiento empírico de presunta infección fúngica",
+   "a": "Liposomal: 3 mg/kg/día IV.",
+   "p": "Igual por kg que el adulto (liposomal 3 mg/kg/día). Seguridad no establecida en menores de 1 mes (etiqueta).",
+   "pr": "Liposomal: infunde en unos 120 min (puede bajarse a 60 min si se tolera). Lava la vía con DAD 5 % antes o usa vía aparte.",
+   "f": "Etiqueta AmBisome (EE. UU.)"
+  },
+  {
+   "i": "Infecciones sistémicas por Aspergillus, Candida o Cryptococcus (liposomal si hay refractariedad, falla renal o toxicidad por el desoxicolato)",
+   "a": "Liposomal: 3 a 5 mg/kg/día IV.\nDesoxicolato (monografía): aspergilosis invasiva 0,5 a 0,7 mg/kg/día como dosis final. En general 0,3 a 1 mg/kg/día; MÁXIMO 1,5 mg/kg/día (sobredosis = paro cardíaco).",
+   "p": "Liposomal 3 a 5 mg/kg/día. Desoxicolato: candidemia 1 mg/kg/día en 3 a 6 h, hasta 2 semanas después de negativizar hemocultivos; micosis sistémicas 0,25 a 1 mg/kg/día.",
+   "pr": "Liposomal: infunde en unos 120 min (puede bajarse a 60 min si se tolera). Lava la vía con DAD 5 % antes o usa vía aparte. Desoxicolato: concentración 0,1 mg/mL en DAD 5 %, infusión en 2 a 6 h; nunca con SSN.",
+   "f": "Etiqueta AmBisome; monografía Drugs.com"
+  },
+  {
+   "i": "Meningitis criptocócica",
+   "a": "Liposomal en VIH (etiqueta): 6 mg/kg/día IV.\nDesoxicolato (monografía, inmunocompetente): inducción 0,7 a 1 mg/kg/día con flucitosina al menos 4 semanas y luego consolidación con fluconazol.\nOMS 2022 (VIH, esquema preferido de inducción): dosis única alta de anfotericina liposomal (10 mg/kg) junto con flucitosina y fluconazol (dosis de esta pauta sin verificar en esta revisión).",
+   "p": "Liposomal 6 mg/kg/día (misma dosis por kg). Desoxicolato en inmunosuprimidos: 0,7 a 1 mg/kg/día con fluconazol o flucitosina por 5 a 7 días (monografía).",
+   "pr": "Liposomal: infunde en unos 120 min (puede bajarse a 60 min si se tolera). Lava la vía con DAD 5 % antes o usa vía aparte.",
+   "f": "Etiqueta AmBisome; monografía Drugs.com; OMS 2022"
+  },
+  {
+   "i": "Leishmaniasis visceral",
+   "a": "Liposomal:\n- Inmunocompetente: 3 mg/kg/día los días 1 a 5, 14 y 21.\n- Inmunosuprimido: 4 mg/kg/día los días 1 a 5, 10, 17, 24, 31 y 38.\nDesoxicolato (monografía): 0,7 a 1 mg/kg diario o interdiario por 20 a 45 dosis según la forma.",
+   "p": "Misma dosis por kg (liposomal).",
+   "pr": "Liposomal: infunde en unos 120 min (puede bajarse a 60 min si se tolera). Lava la vía con DAD 5 % antes o usa vía aparte.",
+   "f": "Etiqueta AmBisome; monografía Drugs.com"
+  },
+  {
+   "i": "Histoplasmosis, blastomicosis y coccidioidomicosis graves",
+   "a": "Desoxicolato (monografía): 0,7 a 1 mg/kg/día; histoplasmosis pulmonar 1 a 2 semanas y luego itraconazol; histoplasmosis del SNC o diseminada progresiva 1 mg/kg/día por 4 a 6 semanas; coccidioidomicosis hasta mejorar y luego un triazol. Liposomal 3 a 5 mg/kg/día (rango de la etiqueta para infecciones sistémicas).",
+   "p": "Blastomicosis grave: 0,7 a 1 mg/kg/día de desoxicolato y luego fluconazol (monografía).",
+   "pr": "Desoxicolato: concentración 0,1 mg/mL en DAD 5 %, infusión en 2 a 6 h; nunca con SSN.",
+   "f": "Monografía Drugs.com"
+  },
+  {
+   "i": "Mucormicosis",
+   "a": "Desoxicolato (monografía): 0,5 a 0,7 mg/kg/día con dosis acumulada de al menos 3 g; corrige la diabetes y desbrida. Las guías actuales prefieren liposomal 5 a 10 mg/kg/día (ECMM 2019; sin verificar en esta revisión).",
+   "p": "Misma dosis por kg (sin verificar).",
+   "f": "Monografía Drugs.com"
+  },
+  {
+   "i": "Candidiasis orofaríngea o esofágica refractaria, candiduria por C. glabrata resistente a fluconazol",
+   "a": "Desoxicolato: orofaríngea refractaria 0,3 mg/kg/día; esofágica 0,3 a 0,7 mg/kg/día solo si no tolera la vía oral; candiduria 0,3 a 0,6 mg/kg/día por 1 a 7 días.",
+   "p": "No especificada.",
+   "pr": "Desoxicolato: concentración 0,1 mg/mL en DAD 5 %, infusión en 2 a 6 h; nunca con SSN.",
+   "f": "Monografía Drugs.com"
   }
  ],
  "aj": {
-  "r": "Nefrotoxicidad: hidratar con suero antes y vigilar creatinina y electrolitos; el liposomal es menos nefrotóxico.",
-  "h": "Sin ajuste fijo.",
-  "e": "Se usa si es necesario.",
-  "l": "Evitar.",
-  "g": "Mayor nefrotoxicidad."
+  "r": "No hay ajuste por cifra: es nefrotóxica. Vigila creatinina con frecuencia, hidrata con SSN 0,9 % antes de la dosis (otras fuentes) y si la creatinina sube mucho espacia o cambia a liposomal. No se elimina por hemodiálisis.",
+  "h": "Sin datos para ajuste.",
+  "e": "Se usa en micosis diseminadas o del SNC en el embarazo (monografía); es el antifúngico sistémico preferido en el embarazo (otras fuentes).",
+  "l": "Se desconoce si pasa a la leche; se suele evitar la lactancia (otras fuentes).",
+  "g": "Más riesgo renal; vigila electrolitos."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la anfotericina B o a los componentes, salvo que el beneficio supere el riesgo (etiqueta AmBisome)"
  ],
  "fr": [
   "Fiebre y escalofríos con la infusión",
@@ -53,10 +96,12 @@
   "Hipopotasemia e hipomagnesemia"
  ],
  "gr": [
-  "Nefrotoxicidad",
+  "Paro cardíaco o cardiorrespiratorio por sobredosis del desoxicolato (más de 1,5 mg/kg/día; confusión con la forma liposomal)",
+  "Nefrotoxicidad (acidosis tubular, falla renal)",
   "Hipopotasemia e hipomagnesemia graves",
+  "Anafilaxia",
+  "Reacciones a la infusión (fiebre, escalofríos, rigidez)",
   "Anemia",
-  "Reacciones a la infusión",
   "Arritmias con infusión rápida"
  ],
  "it": [
@@ -70,16 +115,32 @@
   ]
  ],
  "pres": [
-  "Vial 50 mg (desoxicolato)",
-  "Vial liposomal 50 mg"
+  "Vial 50 mg desoxicolato (Fungizone)",
+  "Vial 50 mg liposomal (AmBisome)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "AmBisome (anfotericina B liposomal) Prescribing Information (Gilead/Astellas, revisada 7/2020)",
+   "u": "https://www.gilead.com/-/media/files/pdfs/medicines/other/ambisome/ambisome_pi.pdf",
+   "b": "indicaciones y dosis de la forma liposomal, pediatría, infusión, reconstitución, filtro, dilución, estabilidad, contraindicación"
+  },
+  {
+   "t": "Amphotericin B dosage (Drugs.com, monografía de dosificación del desoxicolato)",
+   "u": "https://www.drugs.com/dosage/amphotericin-b.html",
+   "b": "desoxicolato: dosis de prueba, titulación, máximo 1,5 mg/kg/día, dosis por micosis en adultos y niños, recuadro de advertencia"
+  },
+  {
+   "t": "OMS, nota de prensa: nuevas guías para el tratamiento de la criptococosis en personas con VIH (20 abril 2022)",
+   "u": "https://www.who.int/news/item/20-04-2022-rapid-advice-new-guidelines-for-simpler-safer-treatment-for-cryptococcal-disease-in-plhiv",
+   "b": "esquema preferido de inducción: dosis única alta de anfotericina liposomal con flucitosina y fluconazol"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J02AA01"
@@ -88,5 +149,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Las formulaciones NO son intercambiables mg por mg: confirma el producto antes de cada orden.\nLiposomal (vial 50 mg): reconstituye con 12 mL de agua estéril sin conservante (4 mg/mL) y agita fuerte 30 s; pasa por el filtro de 5 micras a DAD 5 % hasta 1 a 2 mg/mL (0,2 a 0,5 mg/mL en lactantes y niños pequeños). Nunca SSN ni otros fármacos (precipita). Inicia en 6 h tras diluir; el concentrado reconstituido dura 24 h refrigerado. Filtro en línea solo si el poro es ≥1 micra.\nDesoxicolato (vial 50 mg): dosis de prueba de 1 mg en 20 mL de DAD 5 % en 20 a 30 min; inicia 0,25 mg/kg (0,3 mg/kg si la infección es grave y rápida) y sube 5 a 10 mg al día hasta la meta; 0,1 mg/mL en DAD 5 %, infusión de 2 a 6 h. Si se suspende 7 días o más, reinicia desde la dosis baja. Protege de la luz (otras fuentes).",
+ "mon": [
+  "Creatinina, BUN, potasio y magnesio diarios al inicio y luego al menos 2 a 3 veces por semana",
+  "Hemograma y pruebas hepáticas",
+  "Signos vitales durante la infusión y tras la dosis de prueba"
+ ],
+ "pre": "Recuadro (desoxicolato): úsala para infecciones progresivas que amenazan la vida, no para candidiasis oral en pacientes no neutropénicos. Nunca pases de 1,5 mg/kg/día de desoxicolato; verifica el nombre del producto: liposomal y desoxicolato no son intercambiables.",
+ "com": [
+  "Fungizone",
+  "AmBisome"
+ ],
+ "et": "«Anfotericina» viene de anfótero (del griego amphóteros, «ambos»): la molécula es anfotérica, tiene grupos ácidos y básicos. Se aisló de Streptomyces nodosus en un suelo del río Orinoco, Venezuela.",
+ "pe": [
+  "La sobredosis por confundir liposomal (3 a 5 mg/kg) con desoxicolato (máximo 1,5 mg/kg) mata: verifica la presentación.",
+  "Premedica con acetaminofén y antihistamínico si hubo reacción a la infusión; la meperidina sirve para los escalofríos (otras fuentes).",
+  "Repón potasio y magnesio de forma anticipada."
+ ]
 }

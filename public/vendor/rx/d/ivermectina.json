@@ -25,57 +25,112 @@
   "topica"
  ],
  "al": [],
- "mech": "Se une a los canales de cloro dependientes de glutamato de invertebrados y causa parálisis del parásito. Activa contra Strongyloides, sarna, pediculosis y oncocercosis.",
+ "mech": "Lactona macrocíclica (avermectina) que se une a los canales de cloro dependientes de glutamato de nervios y músculos de invertebrados: aumenta la entrada de cloro, hiperpolariza y paraliza al parásito. En mamíferos esos canales no existen y la barrera hematoencefálica (glucoproteína P) la mantiene fuera del SNC, salvo si la barrera está alterada. No mata los gusanos adultos de Onchocerca, solo las microfilarias.",
  "ind": [
   {
-   "i": "Estrongiloidiasis",
-   "a": "200 mcg/kg VO al día por 2 días, con el estómago vacío o con agua.",
-   "p": "Niños >15 kg: 200 mcg/kg al día por 2 días."
+   "i": "Estrongiloidiasis intestinal (no diseminada) por Strongyloides stercoralis",
+   "a": "200 mcg/kg VO en dosis única, en ayunas con agua. Por peso (tabletas de 3 mg): 15 a 24 kg, 1; 25 a 35 kg, 2; 36 a 50 kg, 3; 51 a 65 kg, 4; 66 a 79 kg, 5; 80 kg o más, 200 mcg/kg.\nNo suelen requerirse más dosis, pero sí control de heces. En inmunosuprimidos (incluido VIH) pueden necesitarse cursos repetidos.",
+   "p": "15 kg o más: igual que en adultos (200 mcg/kg). Menos de 15 kg: no establecido (etiqueta).",
+   "pr": "En ayunas con agua.",
+   "f": "Etiqueta FDA (DailyMed, Stromectol)"
   },
   {
-   "i": "Escabiosis (sarna)",
-   "a": "200 mcg/kg VO en una dosis y repetir a los 7 a 14 días.",
-   "p": "Niños >15 kg: igual."
+   "i": "Oncocercosis por Onchocerca volvulus",
+   "a": "150 mcg/kg VO en dosis única, en ayunas con agua. Por peso: 15 a 25 kg, 1 tableta de 3 mg; 26 a 44 kg, 2; 45 a 64 kg, 3; 65 a 84 kg, 4; 85 kg o más, 150 mcg/kg. Repetir cada 12 meses (en tratamiento individual, desde los 3 meses). Antes, descartar coinfección intensa por Loa loa si estuvo en África occidental o central.",
+   "p": "15 kg o más: igual. Menos de 15 kg: no establecido.",
+   "f": "Etiqueta FDA (DailyMed, Stromectol)"
+  },
+  {
+   "i": "Escabiosis (sarna) (uso fuera de etiqueta, según CDC 2021)",
+   "a": "200 mcg/kg VO y repetir a los 14 días. Tratar a la vez a los contactos cercanos.",
+   "p": "No establecida en menores de 15 kg: usar permetrina.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Escabiosis costrosa (noruega), combinada con un escabicida tópico (uso fuera de etiqueta, según CDC 2021)",
+   "a": "200 mcg/kg VO los días 1, 2, 8, 9 y 15; en casos graves también los días 22 y 29. Más permetrina 5 % en todo el cuerpo a diario por 7 días y luego 2 veces por semana hasta la curación.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Pediculosis púbica (alternativa, uso fuera de etiqueta según CDC 2021)",
+   "a": "250 mcg/kg VO y repetir a los 7 a 14 días.",
+   "f": "CDC 2021"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Evitar si es posible.",
-  "l": "Evitar los primeros días.",
+  "r": "Sin ajuste (eliminación casi toda fecal).",
+  "h": "Metabolismo hepático; usar con cautela.",
+  "e": "Teratógena en animales; la etiqueta pide no usarla en embarazo. El CDC la considera probablemente de bajo riesgo, pero prefiere permetrina.",
+  "l": "Pasa a la leche en baja concentración. La etiqueta la reserva para cuando retrasar el tratamiento es más riesgoso; el CDC la considera probablemente compatible.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Peso <15 kg (relativa)"
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
-  "Prurito",
+  "Prurito y rash",
   "Mareo",
-  "Náuseas",
-  "Fiebre (por muerte de parásitos)"
+  "Náuseas y diarrea",
+  "Edema"
  ],
  "gr": [
   "Reacción de Mazzotti en oncocercosis",
-  "Encefalopatía en coinfección con Loa loa"
+  "Encefalopatía en coinfección con Loa loa",
+  "Neurotoxicidad (confusión, coma)",
+  "Hipotensión ortostática"
  ],
  "it": [
   [
    "Warfarina",
-   "puede alterar el INR"
+   "Raros reportes de aumento del INR; vigilar"
+  ],
+  [
+   "Inhibidores fuertes de CYP3A4 o de glucoproteína P",
+   "Pueden subir los niveles (sin verificar en esta etiqueta)"
   ]
  ],
  "pres": [
-  "Tabletas 3 y 6 mg",
-  "Loción 1 %"
+  "Tabletas 6 mg",
+  "Tabletas 3 mg",
+  "Gotas orales 6 mg/mL (otros mercados)",
+  "Loción 1 % (uso tópico, dosis no reseñadas en esta ficha)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Stromectol (ivermectina) 3 mg (DailyMed, Merck Sharp & Dohme, sep 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd",
+   "b": "estrongiloidiasis y oncocercosis con tabla por peso, advertencias, farmacocinética, embarazo, lactancia, interacciones"
+  },
+  {
+   "t": "Ectoparasitic Infections, Sexually Transmitted Infections Treatment Guidelines (CDC, 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/ectoparasitic.htm",
+   "b": "escabiosis, escabiosis costrosa y pediculosis púbica con dosis; niños, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral; una comida grasa aumenta la biodisponibilidad cerca de 2,5 veces",
+  "vm": "Cerca de 18 h",
+  "met": "Hepático, principalmente por CYP3A4",
+  "el": "Heces casi todo; menos de 1 % en orina"
+ },
+ "pre": "Reacción de Mazzotti en oncocercosis (fiebre, prurito, adenopatías, hipotensión, reacciones oculares). Encefalopatía grave en coinfección intensa por Loa loa. Neurotoxicidad (confusión, alteración de conciencia) reportada.",
+ "mon": [
+  "Examen de heces de control en estrongiloidiasis",
+  "Signos neurológicos",
+  "Reacciones de Mazzotti en oncocercosis"
+ ],
+ "pe": [
+  "Antes de iniciar corticoides o inmunosupresión en paciente de zona endémica, descarta o trata Strongyloides: el síndrome de hiperinfección es mortal.",
+  "En ayunas para parásitos intestinales; la comida grasa aumenta la absorción pero también la exposición sistémica.",
+  "La loción tópica de ivermectina para piojos no se reseña aquí."
+ ],
+ "et": "De las avermectinas, aisladas de la bacteria Streptomyces avermitilis; «avermectina» alude a su acción contra gusanos (del latín vermis).",
  "co": {
   "q": [
    "P02CF01"

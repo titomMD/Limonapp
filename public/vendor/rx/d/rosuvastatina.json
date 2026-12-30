@@ -23,62 +23,117 @@
  ],
  "al": [
   "ajuste_renal",
-  "emb_evitar"
+  "emb_evitar",
+  "hepatotox"
  ],
- "mech": "Inhibe la HMG-CoA reductasa en el hígado: baja el colesterol intracelular y aumenta los receptores de LDL. De las estatinas de mayor potencia por miligramo; poco metabolismo por CYP.",
+ "et": "El sufijo «-statina» identifica a los inhibidores de la HMG-CoA reductasa.",
+ "mech": "Inhibe la HMG-CoA reductasa en el hígado: baja el colesterol intracelular, el hepatocito aumenta sus receptores de LDL y retira más LDL de la sangre. Es de las estatinas más potentes por miligramo y casi no se metaboliza por CYP3A4 (solo un poco por CYP2C9), lo que reduce sus interacciones. Es hidrofílica y entra al hepatocito por el transportador OATP1B1.",
+ "pk": {
+  "abs": "Biodisponibilidad ≈20 %; pico a las 3 a 5 h",
+  "vm": "≈19 h",
+  "met": "Limitado (≈10 %), sobre todo por CYP2C9 a N-desmetil rosuvastatina",
+  "el": "≈90 % por heces"
+ },
  "ind": [
   {
-   "i": "Dislipidemia y prevención cardiovascular",
-   "a": "Iniciar con 5 a 10 mg VO al día; mantenimiento 10 a 20 mg (40 mg máximo; 5 mg de inicio en descendientes de asiáticos)."
+   "i": "Reducción del riesgo de eventos cardiovasculares mayores en adultos con riesgo aumentado; hipercolesterolemia (bajar LDL) y frenar la progresión de la aterosclerosis; disbetalipoproteinemia e hipertrigliceridemia",
+   "a": "5 a 40 mg VO una vez al día, a cualquier hora, con o sin comida. En pacientes asiáticos inicia con 5 mg y pondera riesgos antes de pasar de 20 mg. Mide el LDL a las 4 semanas o más y ajusta.\nDepuración <30 mL/min/1,73 m² sin hemodiálisis: inicia 5 mg, máximo 10 mg al día.",
+   "f": "Etiqueta FDA (Crestor, abr 2026)"
+  },
+  {
+   "i": "Hipercolesterolemia familiar heterocigota (niños desde 8 años) y homocigota (desde 7 años)",
+   "a": "Igual que en hipercolesterolemia del adulto.",
+   "p": "Heterocigota: 8 a <10 años, 5 a 10 mg una vez al día; 10 años o más, 5 a 20 mg una vez al día.\nHomocigota: desde 7 años, 20 mg una vez al día.",
+   "f": "Etiqueta FDA (Crestor, abr 2026)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: iniciar con 5 mg, máximo 10 mg.",
-  "h": "Contraindicada con enfermedad hepática activa.",
-  "e": "Evitar (se discute).",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Depuración (mL/min/1,73 m²) | Dosis\n≥30 | Sin ajuste\n<30 sin hemodiálisis | Inicio 5 mg, máximo 10 mg al día",
+  "h": "Contraindicada en falla hepática aguda o cirrosis descompensada.",
+  "e": "Suspéndela al reconocer el embarazo (puede causar daño fetal; los datos de cohortes en humanos no mostraron teratogenicidad significativa).",
+  "l": "No se recomienda amamantar: pasa a la leche humana.",
+  "g": "La edad es factor de riesgo de miopatía; sin ajuste fijo."
  },
  "ci": [
-  "Enfermedad hepática activa o transaminasas elevadas persistentes",
-  "Embarazo y lactancia",
-  "Hipersensibilidad"
+  "Falla hepática aguda o cirrosis descompensada",
+  "Hipersensibilidad a la rosuvastatina o a sus excipientes"
  ],
  "fr": [
   "Mialgias",
   "Cefalea",
-  "Dolor abdominal",
+  "Náuseas y dolor abdominal",
+  "Artralgias",
   "Aumento de transaminasas"
  ],
  "gr": [
-  "Miopatía y rabdomiólisis",
+  "Miopatía y rabdomiólisis con insuficiencia renal aguda",
+  "Miopatía necrosante inmunomediada",
   "Hepatotoxicidad",
-  "Aumento leve de la glucemia"
+  "Proteinuria y hematuria con dosis altas",
+  "Aumento de HbA1c y glucemia"
  ],
  "it": [
   [
-   "Ciclosporina y gemfibrozil",
-   "más miopatía"
+   "Ciclosporina, darolutamida, belumosudil",
+   "No pasar de 5 mg al día"
   ],
   [
-   "Antiácidos con aluminio",
-   "bajan la absorción"
+   "Gemfibrozilo",
+   "Evítalo; si es inevitable, inicia 5 mg y máximo 10 mg"
+  ],
+  [
+   "Atazanavir/ritonavir, lopinavir/ritonavir y varios antivirales de hepatitis C",
+   "Inicia 5 mg, máximo 10 mg (sofosbuvir/velpatasvir/voxilaprevir y ledipasvir/sofosbuvir: evitar)"
+  ],
+  [
+   "Ticagrelor, febuxostat",
+   "No pasar de 20 mg"
+  ],
+  [
+   "Antiácidos con aluminio y magnesio",
+   "Toma la rosuvastatina al menos 2 h antes"
   ],
   [
    "Warfarina",
-   "sube el INR"
+   "Puede subir el INR: mídelo al iniciar o cambiar la dosis"
+  ],
+  [
+   "Colchicina, niacina, fenofibrato",
+   "Más riesgo de miopatía"
   ]
  ],
+ "mon": [
+  "Perfil lipídico a las 4 semanas o más",
+  "CK si hay síntomas musculares",
+  "Transaminasas si hay síntomas hepáticos",
+  "Función renal y uroanálisis con dosis altas"
+ ],
+ "ant": "No hay; suspender y manejar la rabdomiólisis con hidratación.",
+ "pre": "Inicia con 5 mg en asiáticos y en insuficiencia renal grave. Revisa la tabla de interacciones de la etiqueta. Investiga todo dolor muscular inexplicado.",
  "pres": [
   "Tabletas 5, 10, 20 y 40 mg"
  ],
+ "com": [
+  "Crestor"
+ ],
+ "pe": [
+  "La etiqueta actual (2026) da un rango de 5 a 40 mg al día.",
+  "En falla renal grave el tope es 10 mg.",
+  "Separa 2 h los antiácidos de aluminio y magnesio."
+ ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Crestor, rosuvastatina (FDA, AstraZeneca, abr 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021366s047lbl.pdf",
+   "b": "indicaciones, dosis en adultos, asiáticos, falla renal y niños, límites por interacciones, contraindicaciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C10AA07"

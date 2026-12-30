@@ -22,51 +22,80 @@
   "nasal"
  ],
  "al": [],
- "mech": "Agonista α adrenérgico tópico que contrae los vasos de la mucosa nasal. Más de 3 a 5 días produce congestión de rebote (rinitis medicamentosa).",
+ "mech": "Agonista α1 y α2 adrenérgico de aplicación tópica. Contrae las arteriolas y los sinusoides venosos de la mucosa nasal y reduce el edema, lo que abre la vía aérea nasal por 10 a 12 h. Con uso de más de 3 días los receptores se desensibilizan y aparece congestión de rebote (rinitis medicamentosa). Absorbida en exceso (niños pequeños, ingestión) puede dar hipertensión, bradicardia refleja y depresión del SNC.",
  "ind": [
   {
-   "i": "Congestión nasal aguda y epistaxis anterior (adyuvante)",
-   "a": "2 a 3 gotas o puffs en cada fosa cada 12 h, máximo 3 días.",
-   "p": "Mayores de 6 años (según etiqueta)."
+   "i": "Alivio temporal de la congestión nasal por resfriado, rinitis alérgica o sinusitis",
+   "a": "Spray al 0,05 %: 2 o 3 disparos en cada fosa nasal no más seguido que cada 10 a 12 h. Máximo 2 dosis en 24 h. No usar más de 3 días seguidos.",
+   "p": "6 a menos de 12 años: igual, con supervisión de un adulto. Menores de 6 años: solo por indicación médica (etiqueta).",
+   "pr": "No inclinar la cabeza hacia atrás al aplicar. Limpiar la punta después de cada uso; no compartir el frasco.",
+   "f": "Etiqueta de venta libre (DailyMed, Afrin)"
+  },
+  {
+   "i": "Epistaxis anterior, como adyuvante de la compresión (uso fuera de etiqueta)",
+   "a": "2 o 3 disparos en la fosa que sangra (o algodón empapado) y compresión digital sostenida de 10 a 15 min (sin verificar).",
+   "f": "Sin fuente verificada en esta revisión"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Cautela."
+  "e": "Consultar antes de usar en embarazo (etiqueta); usar el menor tiempo posible.",
+  "l": "Consultar antes de usar en lactancia (etiqueta).",
+  "g": "Cautela en cardiopatía, hipertensión e hipertrofia prostática."
  },
  "ci": [
-  "Glaucoma de ángulo cerrado",
-  "Uso con IMAO",
-  "Menores de 6 años (según etiqueta)"
+  "Uso con IMAO o en las 2 semanas siguientes (sin verificar en esta etiqueta)",
+  "Menores de 6 años sin indicación médica"
  ],
  "fr": [
-  "Ardor nasal",
+  "Ardor o picor nasal",
   "Estornudos",
-  "Sequedad"
+  "Sequedad nasal",
+  "Congestión de rebote"
  ],
  "gr": [
-  "Rinitis medicamentosa",
-  "Hipertensión y taquicardia con absorción excesiva"
+  "Rinitis medicamentosa con uso prolongado",
+  "Hipertensión, taquicardia o bradicardia refleja con absorción excesiva",
+  "Depresión del SNC y bradicardia en niños pequeños por ingestión o sobredosis"
  ],
  "it": [
   [
    "IMAO y antidepresivos tricíclicos",
-   "riesgo de hipertensión"
+   "Riesgo de crisis hipertensiva (sin verificar en esta etiqueta)"
+  ],
+  [
+   "Otros simpaticomiméticos",
+   "Efecto aditivo"
   ]
  ],
  "pres": [
-  "Spray nasal 0,05 %"
+  "Spray nasal 0,05 %",
+  "Gotas nasales pediátricas 0,025 % (otros mercados)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Afrin Original (oximetazolina 0,05 %) (DailyMed, Bayer HealthCare, dic 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89c165ba-3ad5-49b5-a5bb-423dc8e15bad",
+   "b": "usos, dosis por edad, límite de 3 días, advertencias, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pre": "Consultar antes de usar si hay enfermedad cardíaca, hipertensión, diabetes, enfermedad tiroidea o dificultad para orinar por próstata. No más de 3 días: congestión de rebote. Mantener fuera del alcance de los niños; si lo ingieren, buscar ayuda médica de inmediato.",
+ "mon": [
+  "Días de uso (máximo 3)",
+  "Presión arterial en hipertensos"
+ ],
+ "pe": [
+  "La regla de los 3 días evita la rinitis medicamentosa.",
+  "No es tratamiento de la rinitis alérgica crónica: para eso, corticoide nasal.",
+  "Un frasco en la boca de un niño pequeño es una intoxicación: puede dar bradicardia y depresión del SNC."
+ ],
  "co": {
   "q": [
    "R01AA05"

@@ -12,7 +12,8 @@
  "cl": "Uterotónico",
  "mc": "oxitocina",
  "us": [
-  "obstetricia"
+  "obstetricia",
+  "hemorragia_obst"
  ],
  "es": [
   "gineco",
@@ -24,38 +25,50 @@
  ],
  "al": [
   "alto_riesgo",
-  "hiperk"
+  "hiponatremia"
  ],
  "et": "«Oxitocina» viene del griego okytokos («parto rápido»): ōkys («rápido») + tokos («parto»).",
  "mech": "Agonista del receptor de oxitocina del miometrio, acoplado a proteína Gq: aumenta el calcio intracelular y produce contracciones uterinas rítmicas. A dosis bajas induce o aumenta el trabajo de parto; a dosis mayores, tras el alumbramiento, produce contracción sostenida que comprime los vasos y controla la hemorragia posparto. También tiene un efecto antidiurético débil.",
  "pk": {
-  "abs": "IV: inmediata; IM: 3 a 5 min (otras fuentes)",
-  "vm": "1 a 6 min (otras fuentes)",
-  "met": "Hepático y renal (oxitocinasa) (otras fuentes)",
-  "el": "Renal"
+  "abs": "IV: efecto inmediato; IM: en 3 a 5 min",
+  "vm": "1 a 6 min",
+  "met": "Hígado, riñón y oxitocinasa placentaria",
+  "el": "Renal (mínima sin cambio)"
  },
  "ind": [
   {
-   "i": "Inducción o estimulación del trabajo de parto (indicación médica)",
-   "a": "Solo por infusión IV con bomba, en hospital y con vigilancia: 10 unidades en 1.000 mL de diluyente sin efecto hidratante (10 mU/mL). Inicial de 1 a 2 mU/min; sube de a 1 a 2 mU/min hasta lograr un patrón similar al trabajo de parto normal. Suspende de inmediato si hay hiperactividad uterina o sufrimiento fetal y da oxígeno a la madre.",
-   "p": "—"
+   "i": "Inducción o estimulación (conducción) del trabajo de parto por indicación médica",
+   "a": "Solo infusión IV con bomba, en hospital y con vigilancia continua. Inicio 1 a 2 mU/min; subir 1 a 2 mU/min en intervalos (habitualmente cada 30 a 60 min según protocolo) hasta un patrón de contracciones similar al trabajo de parto normal. Suspender de inmediato si hay hiperactividad uterina o sufrimiento fetal y dar oxígeno a la madre.",
+   "pr": "10 U en 1.000 mL de solución isotónica (SSN o lactato de Ringer) = 10 mU/mL; por línea secundaria conectada cerca de la vena para poder cerrarla sin cortar la línea principal.",
+   "f": "Etiqueta FDA (DailyMed, oct 2026)"
   },
   {
-   "i": "Control de hemorragia posparto",
-   "a": "IV: 10 a 40 unidades en 1.000 mL de diluyente sin efecto hidratante, a la velocidad necesaria para controlar la atonía. IM: 10 unidades (1 mL) después del alumbramiento de la placenta.",
-   "p": "—"
+   "i": "Prevención de la hemorragia posparto tras parto vaginal (manejo activo del tercer periodo)",
+   "a": "10 U IM, o si ya tiene vía IV, 10 U IV diluidas y lentas en 1 a 2 min (preferida a la IM cuando hay acceso venoso), después del nacimiento (OMS 2025). Etiqueta FDA: 10 U IM tras el alumbramiento.",
+   "pr": "IV: nunca en bolo rápido sin diluir (hipotensión, taquicardia, arritmias).",
+   "f": "OMS 2025 (guía consolidada de hemorragia posparto); etiqueta FDA"
   },
   {
-   "i": "Aborto incompleto o inevitable (adyuvante)",
-   "a": "10 unidades en 500 mL de solución salina fisiológica o dextrosa al 5 % en solución salina, a 20 a 40 gotas/min.",
-   "p": "—"
+   "i": "Tratamiento de la hemorragia posparto por atonía uterina",
+   "a": "IV: 10 a 40 U en 1.000 mL de solución isotónica a la velocidad necesaria para controlar la atonía. IM: 10 U. Sumar masaje uterino, ácido tranexámico y otros uterotónicos según protocolo.",
+   "f": "Etiqueta FDA (DailyMed, oct 2026)"
+  },
+  {
+   "i": "Aborto incompleto, inevitable o diferido (adyuvante)",
+   "a": "10 U en 500 mL de SSN o DAD 5 % en SSN, IV a 10 a 20 mU/min (20 a 40 gotas/min con macrogotero).",
+   "f": "Etiqueta FDA (DailyMed, oct 2026)"
+  },
+  {
+   "i": "Cesárea: contracción uterina tras la extracción del feto (uso según consenso anestésico)",
+   "a": "Bolo IV lento de pocas unidades seguido de infusión, según protocolo institucional (dosis de consenso no contrastada aquí) (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
   }
  ],
  "aj": {
   "r": "Sin ajuste en la etiqueta.",
   "h": "Sin ajuste en la etiqueta.",
-  "e": "No tiene indicación fuera del trabajo de parto, el puerperio y la relación con el aborto. Con el uso indicado no se espera riesgo de malformaciones.",
-  "l": "Sin datos en la etiqueta; la oxitocina se usa en el puerperio (otras fuentes).",
+  "e": "Solo indicada en el trabajo de parto, el puerperio y el aborto; con ese uso no se espera riesgo de malformaciones.",
+  "l": "Compatible: es una hormona endógena que participa en la eyección de la leche.",
   "g": "No aplica."
  },
  "ci": [
@@ -101,7 +114,7 @@
   "Sodio y balance de líquidos en infusiones largas"
  ],
  "ant": "No aplica; suspender infusión.",
- "pre": "Para inducir o estimular el parto solo vía IV con bomba de infusión y vigilancia estrecha en hospital. Detén la infusión ante hiperactividad uterina o sufrimiento fetal. Evita el bolo IV rápido sin diluir (hipotensión, arritmias). El riesgo de intoxicación hídrica sube con infusiones largas.",
+ "pre": "Para inducir o conducir el parto solo IV con bomba y vigilancia estrecha en hospital. Detén la infusión ante hiperactividad uterina o sufrimiento fetal. Nunca bolo IV rápido sin diluir. El riesgo de intoxicación hídrica sube con infusiones largas y soluciones hipotónicas.",
  "pres": [
   "Ampolla 10 UI/mL"
  ],
@@ -110,13 +123,13 @@
   "Pitocin"
  ],
  "pe": [
-  "En posparto: 10 UI IM o infusión diluida lenta; el bolo IV rápido sin diluir es de los errores más peligrosos en obstetricia (otras fuentes).",
-  "Suspender la infusión hace que el efecto uterino ceda pronto.",
-  "Elige un diluyente isotónico; la sobrecarga de líquido puede dar hiponatremia."
+  "En la prevención de hemorragia posparto: 10 U IM o, si ya hay vena, 10 U IV diluidas en 1 a 2 min (OMS 2025).",
+  "Suspender la infusión hace que el efecto uterino ceda en minutos por su vida media corta.",
+  "Usa diluyente isotónico: tiene efecto antidiurético y la sobrecarga de agua libre da hiponatremia y convulsiones."
  ],
  "v": {
-  "d": 1,
-  "f": 1,
+  "d": 0,
+  "f": 0,
   "s": 1
  },
  "src": [
@@ -124,9 +137,19 @@
    "t": "Etiqueta de oxitocina inyectable (sintética) (DailyMed, Cardinal Health 107, Llc, Oct 19, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=18fe8365-86e3-414e-84dc-c98e097a2f36",
    "b": "indicaciones, inducción del trabajo de parto, hemorragia posparto, aborto, contraindicaciones, efectos adversos"
+  },
+  {
+   "t": "OMS, Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage (2025), recomendación de vía IV o IM (BIGG/BVS)",
+   "u": "https://bigg-rec.bvsalud.org/en/recommendations/9d965ff47821decc5d59b1c6ece3cd758a02d7cb",
+   "b": "10 U IV diluidas en 1 a 2 min preferida a IM si hay acceso venoso"
+  },
+  {
+   "t": "OMS, WHO recommendation on routes of oxytocin administration for the prevention of PPH after vaginal birth (2020)",
+   "u": "https://www.who.int/publications/i/item/9789240013926",
+   "b": "ficha de la recomendación (reemplaza la guía de 2012)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H01BB02"
@@ -149,5 +172,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Ampollas de 10 U/mL (también 5 U/mL en Colombia). Guardar en nevera según el fabricante. Diluir siempre en solución isotónica para infusión; evitar soluciones sin sodio (dextrosa sola) en infusiones largas por intoxicación hídrica."
 }

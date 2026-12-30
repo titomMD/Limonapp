@@ -45,12 +45,27 @@
   {
    "i": "Osteoartrosis, artritis reumatoide y espondilitis anquilosante",
    "a": "Osteoartrosis: 100 a 150 mg al día en dosis divididas (50 mg cada 8 a 12 h o 75 mg cada 12 h). Artritis reumatoide: 150 a 200 mg al día (50 mg tres o cuatro veces al día o 75 mg cada 12 h). Espondilitis: 100 a 125 mg al día (25 mg cuatro veces al día, y 25 mg extra al acostarse si hace falta). Usa la dosis más baja el menor tiempo.",
-   "p": "La etiqueta de tabletas no da dosis pediátrica. Se usan 1 a 3 mg/kg/día en 2 o 3 dosis (otras fuentes; no contrastado aquí)."
+   "p": "La etiqueta de tabletas no da dosis pediátrica. Algunas fuentes usan 1 a 3 mg/kg/día en 2 o 3 dosis (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed, liberación retardada)"
   },
   {
-   "i": "Dolor agudo e inflamación (uso habitual en Colombia)",
-   "a": "50 mg VO cada 8 h; IM 75 mg cada 12 h; máximo 150 mg al día, por pocos días (otras fuentes; la etiqueta de tabletas retardadas no incluye dolor agudo ni vía IM).",
-   "p": "—"
+   "i": "Dolor agudo intenso por vía IM: crisis de artritis reumatoide, espondilitis o artrosis, reumatismo de partes blandas, cólico renal, ataque agudo de gota, lumbalgia, dolor musculoesquelético, posoperatorio y postraumático",
+   "a": "75 mg IM profunda una vez al día; en casos graves, de forma excepcional, 2 inyecciones al día separadas varias horas (máximo 150 mg al día). No más de 2 días por vía IM; luego pasar a tabletas o supositorios. Sumando todas las vías, máximo 150 mg al día. Con factores de riesgo cardiovascular, máximo 100 mg al día en tratamientos de más de 4 semanas.",
+   "p": "Las ampollas no son adecuadas para niños ni adolescentes; contraindicadas en prematuros, neonatos y menores de 3 años por el alcohol bencílico (ficha técnica española).",
+   "pr": "IM profunda en el cuadrante superior externo del glúteo, siguiendo estrictamente la técnica para evitar debilidad muscular, parálisis, hipoestesia o necrosis en el sitio. No dar la ampolla IM por vía IV.",
+   "f": "Ficha técnica AEMPS (diclofenaco 75 mg inyectable, oct 2019)"
+  },
+  {
+   "i": "Dolor leve a moderado, o moderado a intenso solo o con opioides, por vía IV en adultos (formulación IV específica, Dyloject)",
+   "a": "37,5 mg IV en bolo de 15 segundos cada 6 h si hace falta; máximo 150 mg al día. El paciente debe estar bien hidratado. No se recomienda en falla renal moderada a grave.",
+   "p": "No establecido en niños (etiqueta).",
+   "pr": "Solo con la presentación IV aprobada para bolo; la ampolla IM de 75 mg no se pone en bolo IV.",
+   "f": "Etiqueta FDA (Dyloject, 12/2014)"
+  },
+  {
+   "i": "Dolor e inflamación local por artrosis de rodillas y manos (gel tópico al 1 %)",
+   "a": "Gel al 1 %: 4 g 4 veces al día en rodillas (máximo 16 g al día por articulación) o 2 g 4 veces al día en manos (máximo 8 g al día); máximo 32 g al día en total (etiqueta del gel, no abierta aquí; sin verificar).",
+   "f": "Etiqueta del gel tópico (sin verificar)"
   }
  ],
  "aj": {
@@ -63,7 +78,11 @@
  "ci": [
   "Hipersensibilidad al diclofenaco o a sus componentes (anafilaxia, reacciones cutáneas graves)",
   "Asma, urticaria o reacción alérgica tras aspirina u otros AINE",
-  "Cirugía de revascularización coronaria (CABG)"
+  "Cirugía de revascularización coronaria (CABG)",
+  "Insuficiencia cardiaca establecida (NYHA II a IV), cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular (ficha técnica española)",
+  "Enfermedad de Crohn o colitis ulcerativa activas; trastornos de la coagulación; 2 o más episodios previos de úlcera o sangrado por AINE (ficha técnica española)",
+  "Falla renal o hepática grave",
+  "Ampollas con alcohol bencílico: prematuros, neonatos y menores de 3 años"
  ],
  "fr": [
   "Náuseas, dolor abdominal, dispepsia",
@@ -128,7 +147,7 @@
   "No lo combines con otros AINE."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -137,9 +156,19 @@
    "t": "Etiqueta de diclofenaco sódico (liberación retardada) (DailyMed, Umedica Laboratories Usa Inc., Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e5c6669-390f-4c32-b9b8-13ed3c517462",
    "b": "dosis adulto, contraindicaciones, advertencias, interacciones, embarazo, lactancia, insuficiencia hepática y renal"
+  },
+  {
+   "t": "Ficha técnica de diclofenaco 75 mg solución inyectable (AEMPS, CIMA, revisada oct 2019; ese producto español está revocado, se usa como referencia de la vía IM)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/57589/FT_57589.html",
+   "b": "indicaciones y dosis IM, máximo de 2 días y 150 mg al día, uso pediátrico, contraindicaciones, técnica IM"
+  },
+  {
+   "t": "Dyloject (diclofenaco sódico IV), información de prescripción (FDA, revisada 12/2014)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/022396lbl.pdf",
+   "b": "dosis IV 37,5 mg cada 6 h, máximo 150 mg, hidratación, falla renal, contraindicaciones, uso pediátrico"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "M01AB05"

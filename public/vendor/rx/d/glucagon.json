@@ -19,68 +19,117 @@
   "medint",
   "endo",
   "uci",
-  "medint",
-  "pediatria"
+  "pediatria",
+  "cirugia"
  ],
  "via": [
   "im",
   "sc",
   "iv"
  ],
- "al": [],
- "mech": "Activa el receptor de glucagón hepático: estimula la glucogenólisis y la gluconeogénesis y sube la glucemia en 10 a 15 min; sirve cuando no hay vía IV. También tiene acción inotrópica y cronotrópica independiente de los receptores β.",
+ "al": [
+  "hipoglucemia"
+ ],
+ "mech": "Activa el receptor de glucagón hepático (acoplado a proteína Gs), sube el AMPc y estimula la glucogenólisis y la gluconeogénesis: la glucemia sube en unos 10 min. Por eso necesita glucógeno hepático; en ayuno prolongado, desnutrición, insuficiencia suprarrenal o hipoglucemia crónica casi no funciona. El mismo AMPc, al no depender del receptor β, explica su efecto inotrópico y cronotrópico en la intoxicación por betabloqueadores. Además relaja el músculo liso digestivo, de ahí su uso en radiología.",
  "ind": [
   {
-   "i": "Hipoglucemia grave sin acceso IV",
-   "a": "1 mg IM, SC o IV; repetir a los 15 min si no responde.",
-   "p": "Menores de 25 kg: 0,5 mg (o 0,02 a 0,03 mg/kg); ≥25 kg: 1 mg."
+   "i": "Hipoglucemia grave en pacientes con diabetes (no puede comer, convulsiona o está inconsciente), sobre todo sin acceso IV",
+   "a": "1 mg SC o IM (brazo, muslo o glúteo); el personal de salud puede darlo IV. Si no responde en 15 min, una segunda dosis de 1 mg mientras llega ayuda. Cuando pueda tragar, dar carbohidratos orales. Si hay vía IV, la primera opción sigue siendo la dextrosa IV.",
+   "p": "Desde 20 kg: 1 mg SC, IM o IV. Menores de 20 kg: 0,5 mg o 20 a 30 mcg/kg SC, IM o IV; puede repetirse 0,5 mg a los 15 min si no responde.",
+   "pr": "Inyecta todo el diluyente de la jeringa (1 mL) en el frasco, gira suave hasta disolver (líquido claro, sin partículas) y usa de inmediato: queda a 1 mg/mL.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Intoxicación por betabloqueadores o bloqueadores de calcio (especialista)",
-   "a": "3 a 10 mg IV en bolo lento y luego infusión de 3 a 5 mg/h."
+   "i": "Ayuda diagnóstica en radiología: relajar estómago, duodeno, intestino delgado o colon (solo adultos)",
+   "a": "Estómago, duodeno e intestino delgado: 0,25 a 0,5 mg IV o 1 mg IM; hasta 2 mg IV o IM si hace falta (más náuseas y vómito). Estómago: 0,5 mg IV o 2 mg IM. Colon: 2 mg IM unos 10 min antes del procedimiento.\nDosis y vía | Inicio | Duración\n0,25 a 0,5 mg IV | 1 min | 9 a 17 min\n1 mg IM | 8 a 10 min | 12 a 27 min\n2 mg IV | 1 min | 22 a 25 min\n2 mg IM | 4 a 7 min | 21 a 32 min",
+   "p": "No aprobado como ayuda diagnóstica en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Intoxicación por betabloqueadores con bradicardia o hipotensión (uso fuera de etiqueta, según la Guía Canadiense de Antídotos); también se usa en intoxicación por calcioantagonistas, con menos evidencia",
+   "a": "Carga: 5 mg IV en 3 a 5 min (1 mg/min); repetir cada 5 a 10 min hasta respuesta, máximo 2 dosis (10 mg). Mantenimiento: infusión continua de 5 a 10 mg/h según la dosis de carga que funcionó. Consultar al centro de toxicología.",
+   "p": "Carga: 0,05 a 0,15 mg/kg IV (máximo 5 mg), repetir cada 5 a 10 min hasta respuesta, máximo 10 mg en total. Mantenimiento: 0,05 a 0,1 mg/kg/h (máximo 5 a 10 mg/h).",
+   "k": {
+    "lo": 0.05,
+    "hi": 0.15,
+    "int": "cada 5 a 10 min hasta respuesta (carga)",
+    "maxd": "5 mg por dosis; 10 mg en total de carga"
+   },
+   "pr": "Bolo a 1 mg/mL, a 1 mg/min. Infusión: 10 mg (10 mL) en 90 mL de DAD 5 % (0,1 mg/mL), en bomba; prepara solo para 1 a 2 h. Da protección de vía aérea: el vómito es frecuente y dependiente de la dosis.",
+   "f": "Guía Canadiense de Antídotos (Santé Québec, 2026)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Menos eficaz en hepatopatía y desnutrición (sin reservas de glucógeno).",
-  "e": "Compatible.",
-  "l": "Compatible.",
+  "r": "Sin ajuste (la etiqueta no da ajuste renal).",
+  "h": "La etiqueta no da ajuste. Pierde eficacia si el glucógeno hepático está agotado (ayuno, desnutrición, hepatopatía avanzada, insuficiencia suprarrenal, hipoglucemia crónica): ahí usa glucosa.",
+  "e": "Reportes de casos y estudios pequeños no muestran riesgo de malformaciones ni abortos; poco paso placentario temprano.",
+  "l": "No hay datos de paso a la leche; al ser un péptido se digiere en el intestino del lactante y es poco probable que le haga daño.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Feocromocitoma",
-  "Insulinoma (relativa)",
-  "Hipersensibilidad"
+  "Feocromocitoma (crisis hipertensiva)",
+  "Insulinoma (puede causar hipoglucemia de rebote)",
+  "Hipersensibilidad al glucagón o a sus excipientes",
+  "Glucagonoma, cuando se usa como ayuda diagnóstica"
  ],
  "fr": [
-  "Náuseas",
-  "Vómito",
-  "Taquicardia"
+  "Náuseas y vómito (más con 2 mg)",
+  "Cefalea",
+  "Taquicardia transitoria",
+  "Hipotensión o hipertensión transitoria"
  ],
  "gr": [
-  "Hipoglucemia de rebote si no hay reservas de glucógeno",
-  "Hipertensión en feocromocitoma"
+  "Crisis hipertensiva en feocromocitoma",
+  "Hipoglucemia de rebote en insulinoma o glucagonoma",
+  "Hipersensibilidad y anafilaxia",
+  "Eritema necrolítico migratorio con infusión continua",
+  "Hiperglucemia en diabéticos cuando se usa como ayuda diagnóstica",
+  "Aumento de presión y frecuencia cardíaca en cardiopatía (ayuda diagnóstica)"
  ],
  "it": [
   [
-   "Warfarina",
-   "puede aumentar el efecto anticoagulante"
+   "Betabloqueadores",
+   "Puede subir transitoriamente el pulso y la presión; en enfermedad coronaria puede necesitar tratamiento"
   ],
   [
-   "Betabloqueadores",
-   "pueden dar hipertensión y taquicardia"
+   "Indometacina",
+   "Puede quitarle el efecto hiperglucemiante o incluso causar hipoglucemia; vigila la glucosa"
+  ],
+  [
+   "Anticolinérgicos",
+   "No combinar cuando se usa como ayuda diagnóstica (más efectos digestivos)"
+  ],
+  [
+   "Warfarina",
+   "Aumenta el efecto anticoagulante; vigila sangrado"
+  ],
+  [
+   "Insulina",
+   "Vigila la glucemia cuando se usa como ayuda diagnóstica"
   ]
  ],
  "pres": [
-  "Kit 1 mg"
+  "Kit: frasco de 1 mg de polvo liofilizado + jeringa con 1 mL de diluyente (GlucaGen y genéricos)",
+  "Otras formulaciones fuera de Colombia: glucagón nasal 3 mg (Baqsimi) y solución lista para usar (Gvoke) (otras fuentes)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Glucagon kit (glucagón para inyección 1 mg) (DailyMed, Sportpharm Llc, abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0fbe4e-6120-4f69-b06d-c939eaeb7708",
+   "b": "indicaciones, dosis adulto y pediátrica en hipoglucemia, ayuda diagnóstica, reconstitución, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Guía Canadiense de Antídotos: glucagón (Santé Québec Capitale-Nationale, actualizada 25 ago 2026)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/glucagon",
+   "b": "dosis de carga e infusión en intoxicación por betabloqueadores (adulto y pediatría), preparación de la infusión"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H04AA01"
@@ -89,5 +138,31 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Glucagón» viene del griego glykys (dulce) y agon (que conduce o impulsa): la hormona que «impulsa la glucosa» hacia la sangre.",
+ "pk": {
+  "abs": "IM o SC: la glucemia sube a los 10 min y llega al pico a los 26 a 30 min. IV: efecto en 1 min",
+  "vm": "8 a 18 min",
+  "met": "Degradación en hígado, riñón y plasma",
+  "el": "Depuración ≈13,5 mL/min/kg; volumen de distribución ≈0,25 L/kg"
+ },
+ "prep": "Frasco de 1 mg de polvo liofilizado con jeringa de 1 mL de diluyente. Reconstituido queda a 1 mg/mL; úsalo de inmediato y desecha el sobrante. No uses la solución turbia, con color o con partículas. Para infusiones grandes la guía canadiense acepta reconstituir con DAD 5 % (1,1 mL por frasco).",
+ "mon": [
+  "Glucemia a los 15 min y luego seriada hasta que coma",
+  "Estado de conciencia y vía aérea (vómito)",
+  "Frecuencia cardíaca y presión (intoxicación por betabloqueadores)",
+  "Potasio y glucosa durante la infusión"
+ ],
+ "pre": "La respuesta depende del glucógeno hepático: si no responde, da dextrosa IV. Al despertar el paciente, dale carbohidratos orales porque el efecto dura poco. Pon al paciente de lado: el vómito es frecuente.",
+ "com": [
+  "GlucaGen HypoKit",
+  "Glucagon Emergency Kit"
+ ],
+ "pe": [
+  "En la hipoglucemia grave con vía IV, la dextrosa es primero; el glucagón es para cuando no hay vía.",
+  "Un paciente desnutrido o alcohólico casi no responde: no tiene glucógeno.",
+  "En intoxicación por betabloqueador, el vómito es casi la regla: protege la vía aérea y considera un antiemético.",
+  "El corte de peso de la etiqueta es 20 kg (no 25 kg)."
+ ],
+ "ant": "No aplica (es antídoto). Si causa hiperglucemia, se corrige sola o con insulina según el caso."
 }

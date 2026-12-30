@@ -28,49 +28,108 @@
  "al": [
   "hiperk"
  ],
- "mech": "Cristaloide con sodio 130, potasio 4, calcio 3, cloruro 109 y lactato 28 mEq/L (osmolaridad 273 mOsm/L): menos cloruro que la solución salina y menos acidosis hiperclorémica. El hígado convierte el lactato en bicarbonato.",
+ "mech": "Cristaloide «balanceado»: por litro trae sodio 130, potasio 4, calcio 3, cloruro 110 y lactato 28 mEq (osmolaridad ≈275 mOsm/L, pH ≈6,2). Tiene menos cloruro que la SSN 0,9 % (110 frente a 154 mEq/L), por eso causa menos acidosis hiperclorémica. El hígado metaboliza el lactato a bicarbonato, así que tiene un efecto alcalinizante; en falla hepática grave ese paso se altera. Como todo cristaloide isotónico, se distribuye en el extracelular: solo una cuarta parte queda en el intravascular.",
  "ind": [
   {
-   "i": "Reposición de volumen, cirugía y quemaduras",
-   "a": "Bolo de 500 a 1.000 mL IV (o 30 mL/kg en choque séptico); en quemaduras, fórmula de Parkland: 4 mL × kg × % de superficie quemada en 24 h (la mitad en las primeras 8 h).",
-   "p": "Bolo de 10 a 20 mL/kg."
+   "i": "Fuente de agua y electrolitos o agente alcalinizante en adultos y niños: reposición de volumen en hipovolemia, cirugía, trauma y sepsis",
+   "a": "Etiqueta: volumen y duración según edad, peso, estado clínico y necesidades de mantenimiento o reposición. Choque séptico o hipoperfusión por sepsis: al menos 30 mL/kg en las primeras 3 h, prefiriendo cristaloide balanceado (lactato de Ringer) sobre la SSN; luego guía el volumen con medidas dinámicas de respuesta (Surviving Sepsis 2021). Hipovolemia en general: bolos de 500 a 1.000 mL según respuesta (práctica habitual, sin verificar).",
+   "p": "Seguridad y eficacia establecidas en todas las edades, incluidos neonatos (etiqueta), con vigilancia estrecha de electrolitos en lactantes pequeños. Bolos usuales de 10 a 20 mL/kg en 15 a 30 min (sin verificar).",
+   "pr": "Solo IV. Usa equipo sin ventilación (o cierra la ventilación) y línea dedicada; no infundas a presión sin sacar el aire de la bolsa (embolia aérea). Úsala apenas se abre y descarta el sobrante.",
+   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021"
+  },
+  {
+   "i": "Reanimación inicial del gran quemado (≥20 % de superficie corporal quemada)",
+   "a": "Fórmula de Parkland: 4 mL × kg × % de superficie quemada en 24 h, la mitad en las primeras 8 h desde la quemadura y el resto en 16 h; muchas guías actuales empiezan con 2 mL × kg × % y titulan por diuresis de 0,5 mL/kg/h en adultos (sin verificar).",
+   "p": "Fórmula por peso igual más líquido de mantenimiento con dextrosa; meta de diuresis ≈1 mL/kg/h (sin verificar).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
-  "r": "Usar con cautela con hiperpotasemia grave.",
-  "h": "Cuidar el lactato en falla hepática grave.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Cuidar la sobrecarga."
+  "r": "Aporta potasio (4 mEq/L): evita o vigila el potasio en falla renal grave, deshidratación aguda, quemaduras o fármacos que suben el potasio. En la práctica, un litro aporta poco potasio y no sube el potasio más que la SSN.",
+  "h": "En hepatopatía grave el lactato se metaboliza menos y puede empeorar la acidosis: evítalo o vigila el bicarbonato.",
+  "e": "Usado por décadas en trabajo de parto y parto; sin estudios en animales.",
+  "l": "No se espera daño al lactante.",
+  "g": "Vigila la sobrecarga de volumen."
  },
  "ci": [
-  "Sobrecarga de volumen",
-  "Alcalosis metabólica grave (relativa)",
-  "Mezcla con hemoderivados por la misma vía (por el calcio)"
+  "Neonatos (28 días o menos) que reciben ceftriaxona, aun por líneas separadas (precipitado de calcio y ceftriaxona mortal)",
+  "Hipersensibilidad al lactato de sodio u otro componente"
  ],
  "fr": [
-  "Edema con grandes volúmenes"
+  "Edema con grandes volúmenes",
+  "Flebitis o reacción en el sitio de infusión"
  ],
  "gr": [
-  "Hiponatremia relativa por menor sodio",
-  "Sobrecarga de volumen"
+  "Precipitación mortal con ceftriaxona en neonatos",
+  "Hiperpotasemia en pacientes de riesgo",
+  "Hiponatremia y encefalopatía hiponatrémica",
+  "Sobrecarga de volumen y edema pulmonar",
+  "Alcalosis metabólica",
+  "Embolia aérea con infusión a presión",
+  "Hipersensibilidad"
  ],
  "it": [
   [
    "Ceftriaxona",
-   "no mezclar en la misma vía en neonatos (precipita calcio)"
+   "Contraindicado en neonatos; en mayores lava la línea entre ambos"
+  ],
+  [
+   "Sangre citratada y hemoderivados",
+   "No por el mismo equipo (el calcio coagula)"
+  ],
+  [
+   "Fármacos que suben el potasio (espironolactona, IECA, ARA II, tacrolimus)",
+   "Vigila el potasio"
+  ],
+  [
+   "Fármacos que causan hiponatremia",
+   "Vigila el sodio"
   ]
  ],
  "pres": [
-  "Bolsa 500 y 1.000 mL"
+  "Bolsa de 250, 500 y 1.000 mL"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Lactato de Ringer inyectable USP (DailyMed, B. Braun, nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3d29c8f-c326-4097-814a-7f4e08c67068",
+   "b": "composición, indicaciones, dosis según balance, uso pediátrico incluido neonatos, contraindicaciones (ceftriaxona en neonatos), advertencias (hiperpotasemia, hiponatremia, hepatopatía, sangre citratada), embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Surviving Sepsis Campaign 2021, resumen de recomendaciones (American Family Physician, nov 2022)",
+   "u": "https://www.aafp.org/afp/2022/1100/practice-guidelines-sepsis",
+   "b": "30 mL/kg de cristaloide en 3 h, cristaloides balanceados sobre SSN, albúmina tras grandes volúmenes, PAM 65, noradrenalina primera línea, vasopresina 0,03 U/min con noradrenalina 0,25 a 0,5 mcg/kg/min, vasopresores periféricos, hidrocortisona 200 mg/día, bicarbonato con pH ≤7,2 y LRA estadio 2 a 3"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Por Sydney Ringer, fisiólogo inglés que en la década de 1880 diseñó una solución salina con potasio y calcio para mantener latiendo corazones de rana; Alexis Hartmann le añadió lactato en la década de 1930 (solución de Hartmann).",
+ "pk": {
+  "abs": "IV",
+  "vm": "No aplica",
+  "met": "El lactato se convierte en bicarbonato en el hígado (1 a 2 h)",
+  "el": "Renal (agua y electrolitos)"
+ },
+ "pre": "En mayores de 28 días se puede dar después de ceftriaxona si se lava bien la línea. No lo pases con sangre citratada por el mismo equipo: el calcio la coagula. Hiponatremia posible (sodio 130): vigila el sodio; corregir rápido arriesga desmielinización osmótica. En acidosis metabólica grave las cifras de lactato pueden no ser confiables. Riesgo de hipercalcemia, alcalosis metabólica, sobrecarga y embolia aérea.",
+ "mon": [
+  "Balance hídrico y signos de sobrecarga",
+  "Sodio, potasio, cloro y bicarbonato",
+  "Lactato con precaución en hepatopatía",
+  "Diuresis (en quemados, guía de la reanimación)"
+ ],
+ "ant": "No aplica.",
+ "com": [
+  "Solución de Hartmann"
+ ],
+ "pe": [
+  "El lactato del Ringer no causa acidosis láctica ni sube el lactato de forma importante en el paciente con hígado sano.",
+  "Menos cloruro que la SSN: preferido en reanimación de volumen grande.",
+  "No es compatible con transfusión por la misma vía (calcio)."
+ ],
  "co": {
   "q": [
    "B05BB01"

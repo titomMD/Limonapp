@@ -28,19 +28,22 @@
  "mech": "Agonista del receptor GABA-B en la médula espinal: reduce los reflejos de estiramiento y el tono muscular en la espasticidad de origen medular o cerebral.",
  "ind": [
   {
-   "i": "Espasticidad",
-   "a": "5 mg VO cada 8 h; subir 5 mg por dosis cada 3 días hasta 40 a 80 mg al día en 3 a 4 tomas (máximo 80 mg)."
+   "i": "Espasticidad por esclerosis múltiple (espasmos flexores, dolor, clono, rigidez); también puede servir en lesión y otras enfermedades de la médula espinal",
+   "a": "Titulación: 5 mg VO cada 8 h por 3 días, luego 10 mg cada 8 h por 3 días, 15 mg cada 8 h por 3 días y 20 mg cada 8 h por 3 días. Efecto óptimo habitual con 40 a 80 mg al día. Máximo 80 mg al día (20 mg cada 6 h). Usa la menor dosis eficaz. Para suspender, baja de forma gradual (salvo reacción grave).",
+   "p": "Seguridad y eficacia no establecidas en menores de 12 años (etiqueta).",
+   "pr": "VO; con insuficiencia renal empieza más bajo y sube más despacio.",
+   "f": "Etiqueta FDA (DailyMed, baclofeno tabletas)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis: se elimina por el riñón; hay encefalopatía por acumulación.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Pasa en poca cantidad.",
-  "g": "Iniciar bajo."
+  "r": "Se elimina sobre todo sin cambios por el riñón: úsalo con precaución y reduce la dosis; la etiqueta de tabletas no da cortes de depuración. En falla renal se acumula y causa encefalopatía, somnolencia y depresión respiratoria (puede requerir hemodiálisis).",
+  "h": "La etiqueta no da ajuste hepático.",
+  "e": "Sin estudios en embarazadas; usar solo si el beneficio lo justifica. Si se usa hasta el parto, reduce gradualmente antes del parto o avisa del riesgo de abstinencia neonatal.",
+  "l": "Se desconoce si pasa a la leche; la etiqueta aconseja en general no amamantar.",
+  "g": "Inicia con la dosis baja; más sedación y confusión."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al baclofeno"
  ],
  "fr": [
   "Somnolencia",
@@ -50,8 +53,11 @@
   "Hipotonía"
  ],
  "gr": [
-  "Síndrome de abstinencia (convulsiones, alucinaciones, hipertermia) al suspender de golpe, sobre todo por vía intratecal",
-  "Encefalopatía y depresión respiratoria en insuficiencia renal"
+  "Abstinencia por suspensión brusca: alucinaciones, convulsiones (y con la vía intratecal, hipertermia, rigidez y rabdomiólisis)",
+  "Abstinencia neonatal si la madre lo usó todo el embarazo",
+  "Encefalopatía y depresión respiratoria por acumulación en falla renal",
+  "Empeoramiento del control de convulsiones en epilepsia",
+  "Sedación intensa con alcohol u otros depresores"
  ],
  "it": [
   [
@@ -64,15 +70,33 @@
   ]
  ],
  "pres": [
-  "Tabletas 10 mg"
+  "Tabletas 10 y 20 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de baclofeno tabletas (DailyMed, Bryant Ranch, reempaque de Par Health, nov 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32525b4e-6384-49e1-a66d-abe45484ab86",
+   "b": "indicaciones, titulación, dosis máxima, pediatría, suspensión, advertencias, embarazo, lactancia, eliminación renal"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral rápida y extensa (puede bajar con dosis altas)",
+  "vm": "≈3 a 4 h (la etiqueta de tabletas no lo da; dato de otras fuentes, sin verificar)",
+  "met": "Mínimo",
+  "el": "Renal, casi todo sin cambios"
+ },
+ "pre": "No suspender de golpe: la abstinencia puede dar alucinaciones y convulsiones. No está indicado para el espasmo muscular de origen reumático (para eso hay otros relajantes) ni se recomienda en ACV, parálisis cerebral o Parkinson (eficacia no establecida, mala tolerancia en ACV).",
+ "pe": [
+  "Es para espasticidad de origen medular (esclerosis múltiple, lesión medular), no para una contractura lumbar.",
+  "Si un paciente con bomba de baclofeno intratecal llega con fiebre, rigidez y agitación, piensa en abstinencia por falla de la bomba."
+ ],
+ "et": "Baclofeno: contracción de «beta-(4-clorofenil)-GABA», un derivado del GABA con un anillo clorofenilo.",
  "co": {
   "q": [
    "M03BX01"

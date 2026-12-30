@@ -43,7 +43,7 @@
  },
  "ind": [
   {
-   "i": "Infecciones de piel y tejidos blandos, intraabdominales y ginecológicas por gérmenes productores de β-lactamasa",
+   "i": "Infecciones de piel y tejidos blandos, intraabdominales y ginecológicas por gérmenes productores de β-lactamasa (indicaciones de la etiqueta)",
    "a": "1,5 a 3 g (ampicilina 1 a 2 g + sulbactam 0,5 a 1 g) IV o IM cada 6 h. Sulbactam máximo 4 g al día.",
    "p": "Desde 1 año (solo infecciones de piel y tejidos blandos, IV): 300 mg/kg/día de la combinación (200 mg de ampicilina + 100 mg de sulbactam) cada 6 h. Desde 40 kg, dosis de adulto. No pases de 14 días IV de forma rutinaria.",
    "k": {
@@ -51,7 +51,31 @@
     "hi": 75,
     "int": "cada 6 h (combinación ampicilina + sulbactam)",
     "maxd": "3 g por dosis (sulbactam máx. 4 g/día)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Sagent)",
+   "pr": "IV lenta en 10 a 15 min o en infusión de 15 a 30 min diluida en 50 a 100 mL; IM profunda solo en adultos. No mezclar con aminoglucósidos en el mismo frasco."
+  },
+  {
+   "i": "Infección de sitio quirúrgico tras cirugía intestinal o genitourinaria (uso según IDSA 2014)",
+   "a": "3 g IV cada 6 h, en combinación con gentamicina o tobramicina 5 mg/kg IV cada 24 h si se requiere cubrir gramnegativos resistentes.",
+   "f": "IDSA 2014"
+  },
+  {
+   "i": "Mordeduras de animales o humanas infectadas con necesidad de vía IV; infecciones polimicrobianas por anaerobios de la comunidad (uso clínico habitual)",
+   "a": "1,5 a 3 g IV cada 6 h (dosis de la etiqueta para piel y tejidos blandos).",
+   "p": "Desde 1 año: 300 mg/kg/día de la combinación cada 6 h (dosis de piel de la etiqueta).",
+   "k": {
+    "lo": 75,
+    "hi": 75,
+    "int": "cada 6 h (combinación)",
+    "maxd": "3 g por dosis"
+   },
+   "f": "Etiqueta FDA (DailyMed, Sagent)"
+  },
+  {
+   "i": "Infección por Acinetobacter baumannii resistente a carbapenémicos, sensible a sulbactam (uso fuera de etiqueta, según IDSA, con infectología)",
+   "a": "Dosis alta: 6 a 9 g al día de sulbactam (equivale a 18 a 27 g al día de la combinación), siempre combinado con otro antibiótico activo al menos hasta la mejoría clínica. El esquema exacto de intervalos e infusión extendida de la guía IDSA no se contrastó aquí (sin verificar).",
+   "f": "IDSA (vía tabla 10 de Rev Esp Quimioter 2024)"
   }
  ],
  "aj": {
@@ -114,11 +138,11 @@
  ],
  "pe": [
   "Cubre anaerobios (incluido Bacteroides) y muchos gramnegativos productores de β-lactamasa; no cubre Pseudomonas.",
-  "Las dosis altas de sulbactam para Acinetobacter resistente son decisión de infectología y exceden la etiqueta.",
-  "La etiqueta limita el sulbactam a 4 g al día."
+  "La etiqueta limita el sulbactam a 4 g al día.",
+  "En Acinetobacter resistente a carbapenémicos, lo activo es el sulbactam, por eso se dosifica por sulbactam (6 a 9 g al día) y supera el tope de 4 g de la etiqueta."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -127,9 +151,19 @@
    "t": "Etiqueta de ampicilina-sulbactam para inyección (DailyMed, Sagent Pharmaceuticals, Oct 08, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a67ae347-487d-4751-a841-b321e81db26f",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "infección de sitio quirúrgico intestinal o genitourinario"
+  },
+  {
+   "t": "Tabla 10, recomendaciones IDSA y ESCMID para Acinetobacter baumannii resistente a carbapenémicos (Rev Esp Quimioter 2024;37:221-251)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11094633/table/T10",
+   "b": "dosis alta de sulbactam (6 a 9 g al día) en combinación"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CR01"
@@ -161,5 +195,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Reconstituir el vial de 1,5 g con 3,2 mL o el de 3 g con 6,4 mL de agua estéril (375 mg/mL de la combinación) y diluir para IV (inserto del fabricante; sin verificar el volumen exacto en esta revisión). Úsala pronto tras diluir; la estabilidad depende del diluyente y la temperatura."
 }

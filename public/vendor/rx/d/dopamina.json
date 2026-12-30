@@ -24,60 +24,120 @@
   "extravasacion",
   "alto_riesgo"
  ],
- "mech": "Precursor de la noradrenalina con efecto dependiente de la dosis: dopaminérgico a dosis bajas, β1 a dosis medias y α1 (vasoconstricción) a dosis altas. Más arritmogénica que la noradrenalina; ya no es primera línea en choque séptico.",
+ "mech": "Catecolamina endógena, precursora de la noradrenalina, con efectos que dependen de la dosis. A dosis bajas estimula receptores dopaminérgicos D1 renales y mesentéricos (vasodilatación; el supuesto efecto renoprotector no mejora desenlaces). A dosis intermedias estimula β1 (más contractilidad y frecuencia) y libera noradrenalina. A dosis altas predomina α1 (vasoconstricción). Los cortes de dosis varían entre pacientes. Es más arritmogénica que la noradrenalina y en choque séptico se asoció a más arritmias; ya no es de primera línea.",
  "ind": [
   {
-   "i": "Choque con hipotensión",
-   "a": "2 a 20 mcg/kg/min en infusión: 2 a 5 (efecto dopaminérgico), 5 a 10 (inotrópico) y 10 a 20 (vasopresor). Preferir vía central.",
-   "p": "2 a 20 mcg/kg/min."
+   "i": "Choque con hipotensión que persiste tras reponer volumen (cardiogénico, séptico, posoperatorio, trauma), bajo gasto cardíaco",
+   "a": "Etiqueta: inicio 2 a 5 mcg/kg/min en infusión IV continua; titula en incrementos de 5 a 10 mcg/kg/min según la respuesta hemodinámica y la tolerancia, hasta un máximo de 50 mcg/kg/min. En reanimación se titula usualmente hasta 20 mcg/kg/min (Manual MSD). Corrige hipovolemia, acidosis e hipoxia antes de iniciar; si no responde, sospecha hipovolemia oculta. En choque séptico, Surviving Sepsis 2021 prefiere la noradrenalina. Retírala de forma gradual mientras expandes volumen.",
+   "p": "Etiqueta: mismo inicio que en adultos, 2 a 5 mcg/kg/min, sin máximo pediátrico separado. Manual MSD: 2 a 5 mcg/kg/min titulado hasta 20 mcg/kg/min.",
+   "pr": "Premezcla en DAD 5 % (1.600 o 3.200 mcg/mL; la de mayor concentración si hay restricción de líquidos): no se diluye ni se le agregan fármacos. Velocidad (mL/h) = dosis (mcg/kg/min) × peso (kg) × 60 ÷ concentración (mcg/mL); por ejemplo, 5 mcg/kg/min en 70 kg a 3.200 mcg/mL ≈ 6,6 mL/h. Vena grande y bomba de infusión, idealmente en UCI. No la pases con bicarbonato u otras soluciones alcalinas, sangre ni sales de hierro.",
+   "f": "Etiqueta (Pfizer); Manual MSD; Surviving Sepsis 2021"
+  },
+  {
+   "i": "Bradicardia sintomática que no responde a atropina, como alternativa al marcapasos transcutáneo (uso según guías de reanimación)",
+   "a": "5 a 20 mcg/kg/min titulado según respuesta (sin verificar en esta revisión).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Se usa si es necesario.",
-  "l": "Evitar mientras sea posible.",
-  "g": "Sin ajuste."
+  "e": "Úsala si es necesaria en choque materno.",
+  "l": "Sin datos claros; vida media muy corta.",
+  "g": "Sin ajuste; más arritmias."
  },
  "ci": [
   "Feocromocitoma",
-  "Taquiarritmias ventriculares no corregidas"
+  "Taquiarritmias no corregidas o fibrilación ventricular",
+  "Hipersensibilidad a sulfitos (algunas presentaciones)"
  ],
  "fr": [
-  "Taquicardia",
-  "Náuseas",
+  "Taquicardia y palpitaciones",
+  "Náuseas y vómito",
   "Cefalea",
-  "Arritmias"
+  "Disnea",
+  "Extrasístoles"
  ],
  "gr": [
-  "Taquiarritmias",
-  "Necrosis tisular por extravasación (fentolamina local)",
-  "Isquemia periférica"
+  "Taquiarritmias y fibrilación auricular",
+  "Isquemia miocárdica",
+  "Necrosis tisular por extravasación",
+  "Isquemia y gangrena periférica con dosis altas",
+  "Hipertensión"
  ],
  "it": [
   [
    "IMAO",
-   "crisis hipertensiva"
+   "Respuesta muy aumentada: reduce mucho la dosis inicial"
+  ],
+  [
+   "Antidepresivos tricíclicos",
+   "Más respuesta presora"
   ],
   [
    "Betabloqueadores",
-   "contrarrestan el efecto"
+   "Antagonizan el efecto β"
   ],
   [
-   "Anestésicos halogenados",
-   "arritmias"
+   "Anestésicos halogenados (halotano)",
+   "Arritmias ventriculares"
+  ],
+  [
+   "Fenitoína IV",
+   "Hipotensión y bradicardia (otras fuentes)"
+  ],
+  [
+   "Bicarbonato y soluciones alcalinas",
+   "La inactivan en la misma línea"
   ]
  ],
  "pres": [
-  "Ampolla 200 mg/5 mL (40 mg/mL)"
+  "Ampolla 200 mg/5 mL (40 mg/mL)",
+  "Premezcla en DAD 5 % (otros mercados)"
  ],
  "v": {
   "d": 0,
   "f": 0,
   "s": 0
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Dopamina HCl en dextrosa al 5 %, dosis y administración (etiqueta de Pfizer/Hospira, secciones 2.1 a 2.3)",
+   "u": "https://www.pfizermedical.com/dopamine-0/dosage-admin",
+   "b": "dosis inicial en adultos y niños, incrementos, máximo, fórmula de velocidad, concentraciones de la premezcla, hipovolemia, administración, retiro, incompatibilidades"
+  },
+  {
+   "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
+   "b": "dosis de infusión en adultos y niños"
+  },
+  {
+   "t": "Surviving Sepsis Campaign 2021, resumen de recomendaciones (American Family Physician, nov 2022)",
+   "u": "https://www.aafp.org/afp/2022/1100/practice-guidelines-sepsis",
+   "b": "noradrenalina de primera línea sobre otros vasopresores"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Contracción de 3,4-dihidroxifenetilamina; «dopa» viene de dihidroxifenilalanina, su precursor.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "≈2 min (otras fuentes)",
+  "met": "MAO y COMT en hígado, riñón y plasma; una parte se convierte en noradrenalina",
+  "el": "Renal (metabolitos)"
+ },
+ "pre": "Corrige la hipovolemia, la acidosis (reduce su efecto) y la hipoxia antes de iniciar. Con IMAO la dosis inicial debe ser mucho menor (otras fuentes). La extravasación causa necrosis: infiltra fentolamina pronto. Retírala de forma gradual.",
+ "mon": [
+  "Presión arterial (idealmente invasiva) y frecuencia cardíaca",
+  "Ritmo cardíaco continuo",
+  "Diuresis y perfusión periférica",
+  "Sitio de infusión"
+ ],
+ "ant": "Extravasación: fentolamina infiltrada en la zona (dosis no contrastada aquí).",
+ "pe": [
+  "La «dosis renal» de dopamina no protege el riñón.",
+  "En choque séptico causa más arritmias que la noradrenalina.",
+  "Igual dosis por kilo en niños y adultos."
+ ],
  "co": {
   "q": [
    "C01CA04"

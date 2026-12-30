@@ -1,0 +1,175 @@
+{
+ "id": "deflazacort",
+ "n": "Deflazacort",
+ "g": [
+  "Deflazacort",
+  "Calcort",
+  "Emflaza",
+  "Zamene",
+  "Dezacor",
+  "Flantadin"
+ ],
+ "atc": [
+  "H02AB13"
+ ],
+ "cl": "Glucocorticoide sistémico oral (derivado oxazolínico de la prednisolona)",
+ "mc": "corticoide",
+ "us": [
+  "inflam",
+  "asma",
+  "alergia"
+ ],
+ "es": [
+  "reuma",
+  "pediatria",
+  "neuro",
+  "derma",
+  "nefro",
+  "neumo",
+  "medint"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "inmunosup",
+  "cyp"
+ ],
+ "et": "De «de-» (desoxi), «-fla-» (de inflamación, por el sufijo -flazona de los corticoides) y «-cort» (de corticoide). Es un profármaco con un anillo oxazolínico.",
+ "mech": "Profármaco: las esterasas lo convierten en 21-desacetil-deflazacort (21-desDFZ), que se une al receptor de glucocorticoides y cambia la transcripción de genes: baja citocinas proinflamatorias, prostaglandinas y leucotrienos, y la migración de leucocitos. En Duchenne enlentece la pérdida de fuerza. Se dice que tiene menos efecto sobre hueso, glucosa y peso que la prednisona a dosis equivalente, aunque esto es tema de debate.",
+ "pk": {
+  "abs": "Oral rápida; pico en 1 h en ayunas; la comida grasa baja el pico 30 % sin cambiar la exposición total",
+  "vm": "Del metabolito activo, corta (pocas horas); efecto biológico mayor",
+  "met": "Esterasas a 21-desDFZ (activo), luego CYP3A4 a metabolitos inactivos",
+  "el": "Renal ≈68 %, la mayor parte en 24 h"
+ },
+ "ind": [
+  {
+   "i": "Distrofia muscular de Duchenne, desde los 2 años (indicación FDA)",
+   "a": "Aproximadamente 0,9 mg/kg/día VO una vez al día, redondeando hacia arriba a la dosis posible con las tabletas disponibles. 1,2 mg/kg/día no da más beneficio y causa más efectos adversos. Con inhibidores moderados o fuertes de CYP3A4 (claritromicina, fluconazol, diltiazem, verapamilo): un tercio de la dosis (por ejemplo, 36 mg/día pasa a 12 mg/día). Evitar inductores de CYP3A4.",
+   "p": "Desde 2 años: 0,9 mg/kg/día una vez al día (etiqueta). No establecido en menores de 2 años.",
+   "k": {
+    "lo": 0.9,
+    "hi": 0.9,
+    "int": "una vez al día",
+    "maxd": "dosis diaria redondeada hacia arriba; 1,2 mg/kg/día no recomendado"
+   },
+   "pr": "Con o sin comida. Tableta entera o triturada y mezclada de inmediato con compota de manzana. No con jugo de toronja.",
+   "f": "Etiqueta FDA (DailyMed, Hikma, rev. 3/2026)"
+  },
+  {
+   "i": "Enfermedades que responden a corticoides (reumáticas y del tejido conectivo, dermatológicas, asma refractaria, sarcoidosis y otras neumopatías, uveítis, hematológicas como trombocitopenia inmune y anemia hemolítica, colitis ulcerosa, Crohn, hepatitis crónica activa, síndrome nefrótico) (indicaciones de la ficha española, no aprobadas por la FDA)",
+   "a": "Dosis inicial de 6 a 90 mg/día VO según la gravedad; luego la menor dosis que controle los síntomas y bajar en forma gradual. Equivalencia: 6 mg de deflazacort son aproximadamente 5 mg de prednisona. La ficha no da dosis por indicación.",
+   "p": "Dosis inicial 0,25 a 1,5 mg/kg/día VO según la gravedad. Las gotas son prácticas en lactantes (1 gota = 1 mg). Sin datos de eficacia en menores de 2 meses.",
+   "k": {
+    "lo": 0.25,
+    "hi": 1.5,
+    "int": "una vez al día (dosis diaria)",
+    "maxd": "según gravedad; la ficha no da tope"
+   },
+   "pr": "Las gotas (22,75 mg/mL, 1 gota = 1 mg) se agitan antes de usar y se pueden diluir en agua azucarada o bebidas sin gas.",
+   "f": "Ficha técnica AEMPS de Zamene (Menarini, rev. 3/2023)"
+  }
+ ],
+ "prep": "Al suspender tras más de unos días, bajar la dosis de forma gradual: la supresión del eje hipotálamo-hipófisis-suprarrenal puede durar meses y el estrés en ese tiempo puede requerir corticoide.",
+ "aj": {
+  "r": "No se ajusta (falla renal leve a grave).",
+  "h": "No se ajusta en falla hepática leve a moderada; sin experiencia en falla grave.",
+  "e": "Usar solo si el beneficio justifica el riesgo. Los corticoides cruzan la placenta; se asocian a paladar hendido (de 1 por 1.000 a 3 a 5 por 1.000 en algunos estudios), restricción del crecimiento y bajo peso. Vigilar hipoadrenalismo en el recién nacido expuesto.",
+  "l": "Los corticoides sistémicos pasan a la leche; pesar beneficio y riesgo.",
+  "g": "Más riesgo de osteoporosis, hiperglucemia, hipertensión e infecciones."
+ },
+ "ci": [
+  "Hipersensibilidad al deflazacort o a sus excipientes (contiene lactosa)",
+  "Uso no urgente con úlcera péptica, infección bacteriana o viral activa (tuberculosis activa, herpes simple ocular, herpes zóster en fase virémica, varicela), micosis sistémica y periodo antes y después de vacunación (ficha española)"
+ ],
+ "fr": [
+  "Aspecto cushingoide y aumento de peso",
+  "Aumento del apetito",
+  "Hirsutismo, acné",
+  "Irritabilidad y cambios del ánimo",
+  "Infecciones respiratorias altas",
+  "Polaquiuria"
+ ],
+ "gr": [
+  "Supresión suprarrenal e insuficiencia suprarrenal al suspender (puede ser fatal)",
+  "Infecciones graves, reactivación de tuberculosis, hepatitis B, estrongiloidiasis",
+  "Necrólisis epidérmica tóxica, sobre todo en las primeras 8 semanas: suspender ante el primer exantema",
+  "Perforación digestiva",
+  "Osteoporosis, fracturas y necrosis avascular",
+  "Cataratas y glaucoma",
+  "Hiperglucemia",
+  "Alteraciones psiquiátricas",
+  "Retraso del crecimiento en niños",
+  "Tromboembolismo"
+ ],
+ "it": [
+  [
+   "Inhibidores moderados o fuertes de CYP3A4 (claritromicina, fluconazol, diltiazem, verapamilo, jugo de toronja)",
+   "Suben 2 a 3 veces el metabolito activo: dar un tercio de la dosis"
+  ],
+  [
+   "Inductores de CYP3A4 (rifampicina, efavirenz, carbamazepina, fenitoína)",
+   "Bajan hasta 95 % el metabolito activo: evitar"
+  ],
+  [
+   "Vacunas vivas",
+   "Aplicarlas al menos 4 a 6 semanas antes de iniciar; las inactivadas se pueden dar"
+  ],
+  [
+   "Bloqueantes neuromusculares",
+   "Más riesgo de miopatía"
+  ],
+  [
+   "Antidiabéticos",
+   "Sube la glucosa; ajustar"
+  ],
+  [
+   "AINE",
+   "Más riesgo de úlcera y sangrado digestivo"
+  ]
+ ],
+ "mon": [
+  "Peso, talla y crecimiento en niños",
+  "Presión arterial, glucosa, sodio y potasio",
+  "Densidad ósea si el uso es prolongado",
+  "Presión intraocular si dura más de 6 semanas",
+  "Piel en las primeras 8 semanas"
+ ],
+ "pre": "No suspender de golpe tras uso prolongado. Antes de iniciar: esquema de vacunas y descarte de tuberculosis latente y de estrongiloidiasis en zona endémica. Las dosis no son intercambiables uno a uno con prednisona: usa la equivalencia 6 mg de deflazacort por 5 mg de prednisona.",
+ "pres": [
+  "Tabletas 6 mg",
+  "Tabletas 30 mg",
+  "Gotas orales 22,75 mg/mL (1 gota = 1 mg)",
+  "Tabletas 18 mg y 36 mg (Estados Unidos)"
+ ],
+ "com": [
+  "Calcort",
+  "Emflaza",
+  "Zamene"
+ ],
+ "ant": "No hay antídoto. En crisis suprarrenal por suspensión: hidrocortisona IV.",
+ "pe": [
+  "Calcula el equivalente: 6 mg de deflazacort igualan unos 5 mg de prednisona.",
+  "En Duchenne la dosis es 0,9 mg/kg/día, no se sube a 1,2.",
+  "La ficha española lo aprueba para casi todo lo que trata la prednisona; la FDA solo para Duchenne."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de deflazacort tabletas (DailyMed, Hikma, rev. 3/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00df3169-b8e3-4584-823b-91b71807d1a6",
+   "b": "indicación en Duchenne, dosis 0,9 mg/kg/día, ajuste con inhibidores e inductores de CYP3A4, retiro, contraindicaciones, advertencias, embarazo, lactancia, falla renal y hepática, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Ficha técnica de Zamene (deflazacort) (AEMPS CIMA, Menarini, rev. 3/2023)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/58655/FichaTecnica_58655.html",
+   "b": "indicaciones amplias, dosis adulto 6 a 90 mg/día, pediátrica 0,25 a 1,5 mg/kg/día, equivalencia con prednisona, gotas, contraindicaciones"
+  }
+ ],
+ "rev": "2026-12-30"
+}

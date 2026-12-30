@@ -3,7 +3,9 @@
  "n": "Alendronato",
  "g": [
   "Alendronato",
-  "Fosamax"
+  "Alendronato sódico",
+  "Fosamax",
+  "Fosamax Plus"
  ],
  "atc": [
   "M05BA04"
@@ -23,57 +25,111 @@
   "vo"
  ],
  "al": [],
- "mech": "Análogo del pirofosfato que se une a la hidroxiapatita y es captado por los osteoclastos, que mueren por apoptosis; reduce la resorción y el riesgo de fractura.",
+ "mech": "Análogo del pirofosfato (con un enlace P-C-P que no se hidroliza) que se une a la hidroxiapatita en las superficies de resorción. El osteoclasto lo ingiere al reabsorber hueso; dentro inhibe la farnesil pirofosfato sintasa de la vía del mevalonato, el osteoclasto pierde función y entra en apoptosis. Así baja el recambio óseo, sube la densidad mineral y disminuyen las fracturas de columna y cadera.",
  "ind": [
   {
-   "i": "Osteoporosis posmenopáusica o por corticoides",
-   "a": "70 mg VO una vez por semana (o 10 mg al día), en ayunas con un vaso lleno de agua, y permanecer erguido y sin comer por 30 a 60 min. Garantizar calcio y vitamina D."
+   "i": "Tratamiento de la osteoporosis posmenopáusica y de la osteoporosis en hombres",
+   "a": "70 mg VO una vez por semana o 10 mg VO una vez al día. Tomar al levantarse, con un vaso lleno (180 a 240 mL) de agua pura, al menos 30 min antes de la primera comida, bebida o medicamento del día; permanecer sentado o de pie al menos 30 min y hasta después de comer. No tomarlo al acostarse ni antes de levantarse. No masticar ni chupar la tableta. Dosis semanal olvidada: tomarla la mañana siguiente a recordarla y volver al día habitual; nunca dos tabletas el mismo día. Duración óptima no establecida: considerar suspender a los 3 a 5 años si el riesgo de fractura es bajo.",
+   "p": "No indicado en niños (etiqueta; en osteogénesis imperfecta no redujo fracturas).",
+   "pr": "Tomar al levantarse, con un vaso lleno (180 a 240 mL) de agua pura, al menos 30 min antes de la primera comida, bebida o medicamento del día; permanecer sentado o de pie al menos 30 min y hasta después de comer. No tomarlo al acostarse ni antes de levantarse. No masticar ni chupar la tableta.",
+   "f": "Etiqueta FDA (DailyMed, 2025)"
+  },
+  {
+   "i": "Prevención de la osteoporosis posmenopáusica",
+   "a": "35 mg VO una vez por semana o 5 mg VO una vez al día. Tomar al levantarse, con un vaso lleno (180 a 240 mL) de agua pura, al menos 30 min antes de la primera comida, bebida o medicamento del día; permanecer sentado o de pie al menos 30 min y hasta después de comer. No tomarlo al acostarse ni antes de levantarse. No masticar ni chupar la tableta.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (DailyMed, 2025)"
+  },
+  {
+   "i": "Osteoporosis inducida por glucocorticoides (prednisona ≥7,5 mg/día o equivalente, con densidad mineral baja)",
+   "a": "5 mg VO una vez al día. Mujeres posmenopáusicas que no reciben estrógenos: 10 mg una vez al día. Tomar al levantarse, con un vaso lleno (180 a 240 mL) de agua pura, al menos 30 min antes de la primera comida, bebida o medicamento del día; permanecer sentado o de pie al menos 30 min y hasta después de comer. No tomarlo al acostarse ni antes de levantarse. No masticar ni chupar la tableta. Asegurar calcio y vitamina D.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (DailyMed, 2025)"
+  },
+  {
+   "i": "Enfermedad de Paget ósea (fosfatasa alcalina ≥2 veces el límite normal, síntomas o riesgo de complicaciones)",
+   "a": "40 mg VO una vez al día por 6 meses. Se puede repetir el curso si recae. Tomar al levantarse, con un vaso lleno (180 a 240 mL) de agua pura, al menos 30 min antes de la primera comida, bebida o medicamento del día; permanecer sentado o de pie al menos 30 min y hasta después de comer. No tomarlo al acostarse ni antes de levantarse. No masticar ni chupar la tableta.",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (DailyMed, 2025)"
   }
  ],
  "aj": {
-  "r": "No usar con depuración <35 mL/min.",
-  "h": "Sin ajuste.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Depuración (mL/min) | Dosis\n35 a 60 | Sin ajuste\n<35 | No recomendado",
+  "h": "Sin ajuste (no se metaboliza).",
+  "e": "Suspender al confirmar el embarazo; el fármaco guardado en el hueso podría afectar al feto aun después de suspenderlo.",
+  "l": "No se sabe si pasa a la leche humana.",
+  "g": "Sin ajuste; valorar función renal y capacidad de permanecer erguido."
  },
  "ci": [
-  "Hipocalcemia",
-  "Anomalías del esófago que retrasan el vaciamiento (estenosis, acalasia)",
-  "Incapacidad para permanecer erguido 30 min",
-  "Depuración <35 mL/min"
+  "Anomalías del esófago que retrasan su vaciamiento (estenosis, acalasia)",
+  "Incapacidad para permanecer de pie o sentado al menos 30 min",
+  "Hipocalcemia (corregirla antes de iniciar)",
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
-  "Dolor abdominal",
-  "Pirosis",
+  "Dolor abdominal, dispepsia, pirosis",
+  "Náuseas, estreñimiento o diarrea",
   "Dolor musculoesquelético"
  ],
  "gr": [
-  "Esofagitis y úlcera esofágica",
+  "Esofagitis, úlcera y erosión esofágica (más si no se toma como se indica)",
   "Osteonecrosis de la mandíbula",
-  "Fractura atípica de fémur",
-  "Hipocalcemia"
+  "Fractura atípica subtrocantérica o diafisaria de fémur",
+  "Hipocalcemia",
+  "Dolor óseo, articular o muscular intenso e incapacitante"
  ],
  "it": [
   [
-   "Calcio y antiácidos",
-   "separar al menos 30 min"
+   "Calcio, antiácidos y otros productos con cationes multivalentes",
+   "Reducen la absorción: esperar al menos 30 min tras el alendronato para tomar cualquier otro medicamento"
   ],
   [
-   "AINE",
-   "más irritación gástrica"
+   "Aspirina y AINE",
+   "Más irritación digestiva alta"
+  ],
+  [
+   "Ranitidina IV",
+   "Duplicó la biodisponibilidad oral (relevancia clínica incierta)"
   ]
  ],
  "pres": [
-  "Tabletas 70 mg"
+  "Tabletas 70 mg (semanal)",
+  "Tabletas 5, 10, 35 y 40 mg (etiqueta FDA)",
+  "Alendronato 70 mg con colecalciferol (Fosamax Plus)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de alendronato sódico tabletas (DailyMed, NuCare/Cipla, revisión ene 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2baf8516-4148-9007-e063-6394a90a8094",
+   "b": "indicaciones, dosis por indicación, forma de tomarlo, calcio y vitamina D, ajuste renal, contraindicaciones, advertencias, embarazo, lactancia, pediatría, farmacocinética, interacciones, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «ácido alendrónico»: la terminación «-dronato» (de difosfonato) marca a los bisfosfonatos; el prefijo «alen-» es de fantasía.",
+ "pk": {
+  "abs": "Oral muy baja: ≈0,64 % en ayunas; la comida, el café, el jugo de naranja y el calcio la reducen mucho",
+  "vm": "Terminal >10 años (liberación lenta desde el hueso)",
+  "met": "No se metaboliza",
+  "el": "Renal sin cambios (≈50 % de una dosis IV en 72 h); el resto queda en el hueso"
+ },
+ "mon": [
+  "Calcio y vitamina D antes de iniciar",
+  "Densitometría ósea periódica",
+  "Revisión odontológica antes de iniciar en pacientes con riesgo",
+  "Dolor de muslo o ingle (fractura atípica)",
+  "Síntomas esofágicos (disfagia, odinofagia, dolor retroesternal)"
+ ],
+ "pre": "Tómalo exactamente como se indica (en ayunas, agua pura, erguido 30 min): la mayoría de las esofagitis vienen de no hacerlo. Corrige hipocalcemia y déficit de vitamina D antes de empezar. Considera pausas tras 3 a 5 años si el riesgo de fractura es bajo.",
+ "pe": [
+  "La biodisponibilidad es menor de 1 %: con café o jugo prácticamente no se absorbe.",
+  "Si el paciente no puede quedarse erguido 30 min (encamado, posoperatorio) no se da; considerar ácido zoledrónico IV.",
+  "Su vida media en el hueso es de más de 10 años, por eso tiene sentido hablar de vacaciones terapéuticas."
+ ],
  "co": {
   "q": [
    "M05BA04"

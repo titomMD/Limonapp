@@ -1,0 +1,115 @@
+{
+ "id": "idarucizumab",
+ "n": "Idarucizumab",
+ "g": [
+  "Idarucizumab",
+  "Praxbind",
+  "antídoto del dabigatrán"
+ ],
+ "atc": [
+  "V03AB37"
+ ],
+ "cl": "Reversor específico del dabigatrán (fragmento Fab de anticuerpo monoclonal humanizado)",
+ "mc": "anticuerpo_reversor",
+ "us": [
+  "reversion",
+  "sangrado",
+  "antidoto"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "cirugia",
+  "cardio",
+  "neuro",
+  "neurocx",
+  "hemato",
+  "geria",
+  "ortopedia"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "trombosis",
+  "anafilaxia"
+ ],
+ "et": "El sufijo «-zumab» marca un anticuerpo monoclonal (-mab) humanizado (-zu-); «-ci-» señalaba en la nomenclatura antigua un blanco cardiovascular o circulatorio, e «idaru-» es un prefijo de fantasía que lo distingue.",
+ "mech": "Fragmento Fab humanizado que se une al dabigatrán y a sus metabolitos con una afinidad unas 300 veces mayor que la que tiene el dabigatrán por la trombina. Atrapa el fármaco libre y el unido a la trombina, y así neutraliza su efecto anticoagulante de inmediato; el efecto se mantiene al menos 24 h en la mayoría. No revierte ningún otro anticoagulante.",
+ "pk": {
+  "abs": "IV; la prolongación de los tiempos de coagulación se corrige apenas termina la infusión",
+  "vm": "Inicial ≈47 min; terminal ≈10,3 h",
+  "met": "Catabolismo como proteína, sobre todo en el riñón",
+  "el": "≈32 % en orina en 6 h; la exposición sube con la falla renal sin cambiar el efecto"
+ },
+ "ind": [
+  {
+   "i": "Reversión urgente del dabigatrán: cirugía o procedimiento urgente, o sangrado que amenaza la vida o no se controla",
+   "a": "5 g IV (2 frascos de 2,5 g/50 mL) en dos infusiones consecutivas de 5 a 10 min cada una, o en bolo. Puede considerarse una segunda dosis de 5 g si hay resangrado clínicamente relevante con tiempos de coagulación prolongados, resangrado que amenaza la vida, o un segundo procedimiento urgente con tiempos prolongados (TTPa, tiempo de trombina diluido o tiempo de ecarina). No se ha estudiado una dosis máxima diaria. Sin ajuste por función renal, hepática ni edad.\nReinicio de la anticoagulación:\n- Dabigatrán: 24 h después, si está estable y con hemostasia adecuada.\n- Otros antitrombóticos (p. ej. HBPM): en cualquier momento, con las mismas condiciones.",
+   "p": "No establecido en menores de 18 años (ficha técnica).",
+   "pr": "Dos infusiones seguidas de 5 a 10 min cada una, o bolo directo con jeringa. Frascos de un solo uso, sin conservantes: una vez abiertos, úsalos de inmediato (estables 6 h a 30 °C o menos).",
+   "f": "Ficha técnica Praxbind (MHRA/EMA); ACC 2020"
+  }
+ ],
+ "prep": "Conservar en nevera (2 a 8 °C), sin congelar y en su caja para protegerlo de la luz. Sin abrir puede estar hasta 48 h a 30 °C o menos; la exposición total a la luz no debe pasar de 6 h.",
+ "aj": {
+  "r": "Sin ajuste. La exposición sube con la falla renal (≈38 % leve, 90 % moderada, 146 % grave) sin cambiar el efecto reversor.",
+  "h": "Sin ajuste.",
+  "e": "Sin datos en humanos; puede usarse si el beneficio esperado supera el riesgo.",
+  "l": "Se desconoce si pasa a la leche.",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "La ficha técnica no lista contraindicaciones"
+ ],
+ "fr": [
+  "En los ensayos no se identificaron reacciones adversas atribuibles al fármaco",
+  "Proteinuria transitoria (pico ≈4 h, resuelve en 12 a 24 h), esperable y sin daño renal"
+ ],
+ "gr": [
+  "Trombosis por la enfermedad de base al quedar sin anticoagulación",
+  "Hipersensibilidad y anafilaxia (suspender de inmediato)",
+  "En intolerancia hereditaria a la fructosa: hipoglucemia y falla hepática por el sorbitol (4 g por dosis)"
+ ],
+ "it": [
+  [
+   "Heparinas, anti-Xa, warfarina",
+   "No los revierte: es específico del dabigatrán"
+  ]
+ ],
+ "mon": [
+  "TTPa, tiempo de trombina diluido o tiempo de ecarina antes y después",
+  "Resangrado en las primeras 24 h",
+  "Signos de trombosis; reinicia la anticoagulación en cuanto sea seguro"
+ ],
+ "pre": "Revierte solo el dabigatrán. Al quitar la anticoagulación el paciente queda expuesto al riesgo trombótico de su enfermedad: reinicia la anticoagulación en cuanto sea seguro. Contiene 4 g de sorbitol (en intolerancia hereditaria a la fructosa, sopesa el riesgo y vigila 24 h) y 50 mg de sodio por dosis. Registra nombre y lote.",
+ "pres": [
+  "Solución inyectable 2,5 g/50 mL (50 mg/mL), caja con 2 frascos"
+ ],
+ "com": [
+  "Praxbind (Boehringer Ingelheim)"
+ ],
+ "pe": [
+  "Dosis fija de 5 g: no se calcula por peso ni por nivel de dabigatrán.",
+  "Si no hay idarucizumab, la ACC 2020 propone CCP o CCP activado 50 U/kg IV.",
+  "La proteinuria de las horas siguientes es esperable: no la interpretes como lesión renal."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Praxbind 2,5 g/50 mL, ficha técnica (SmPC) (Boehringer Ingelheim, emc/MHRA, consultada dic 2026)",
+   "u": "https://www.medicines.org.uk/emc/product/5073/smpc",
+   "b": "indicación, dosis, reinicio de anticoagulación, poblaciones especiales, advertencias, farmacocinética, mecanismo, conservación"
+  },
+  {
+   "t": "ACC Reversal Agent Fact Sheet, basada en la 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants (Tomaselli et al., JACC 2020; actualizada oct 2020)",
+   "u": "https://pharmacy.media.uconn.edu/wp-content/uploads/sites/2740/2025/07/ACC-Reversal-Agent-Fact-Sheet-1-of-3-articles-to-include-for-scavenger-hunt.pdf",
+   "b": "dosis de idarucizumab, CCP por INR y dosis fija, CCP 50 U/kg para anti-Xa y dabigatrán, vitamina K, plasma"
+  }
+ ],
+ "rev": "2026-12-30"
+}

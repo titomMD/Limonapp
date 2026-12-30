@@ -36,20 +36,41 @@
   {
    "i": "Diabetes mellitus tipo 2 (adyuvante de dieta y ejercicio)",
    "a": "Inicio: 500 mg dos veces al día u 850 mg una vez al día, con las comidas. Sube 500 mg por semana o 850 mg cada 2 semanas hasta un máximo de 2.550 mg al día repartidos; más de 2.000 mg se toleran mejor en tres tomas. Liberación prolongada: 500 mg una vez al día con la cena, subiendo 500 mg por semana hasta un máximo de 2.000 mg al día. Cambio de liberación inmediata a prolongada: misma dosis diaria hasta 2.000 mg.",
-   "p": "10 años o más (solo la forma de liberación inmediata): inicio de 500 mg dos veces al día con las comidas; sube 500 mg por semana hasta un máximo de 2.000 mg al día en dos tomas. Menores de 10 años: no establecido."
+   "p": "10 años o más (solo la forma de liberación inmediata): inicio de 500 mg dos veces al día con las comidas; sube 500 mg por semana hasta un máximo de 2.000 mg al día en dos tomas. Menores de 10 años: no establecido.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Síndrome de ovario poliquístico o diabetes gestacional (uso habitual, no figura en la etiqueta)",
-   "a": "Según protocolo local (otras fuentes; no contrastado aquí).",
-   "p": "—"
+   "i": "Prevención de diabetes tipo 2 en prediabetes (uso fuera de etiqueta, según ADA y StatPearls)",
+   "a": "Liberación inmediata: 850 mg VO una vez al día por 1 mes; si hace falta, 850 mg dos veces al día. Es el único antidiabético que ADA recomienda en prediabetes.",
+   "f": "StatPearls (Metformin)"
+  },
+  {
+   "i": "Diabetes gestacional (uso fuera de etiqueta, según ACOG citado en StatPearls)",
+   "a": "Inicio 500 mg VO una o dos veces al día; subir de forma gradual hasta 2.000 a 2.500 mg al día en 2 a 3 tomas. Se puede añadir insulina para llegar a las metas. ACOG prefiere la insulina; la metformina es alternativa cuando la insulina no es posible o no se acepta. Cruza la placenta.",
+   "f": "StatPearls (Metformin)"
+  },
+  {
+   "i": "Aumento de peso por antipsicóticos (uso fuera de etiqueta, según StatPearls)",
+   "a": "Liberación prolongada: inicio 500 mg una vez al día; subir 500 mg cada 2 a 6 semanas según tolerancia hasta 1.000 a 2.000 mg al día.",
+   "f": "StatPearls (Metformin)"
+  },
+  {
+   "i": "Síndrome de ovario poliquístico (uso fuera de etiqueta)",
+   "a": "StatPearls la lista como uso fuera de etiqueta (oligomenorrea, prevención y tratamiento) pero no da una dosis; consulta la guía específica de SOP antes de indicarla.",
+   "f": "StatPearls (Metformin)"
+  },
+  {
+   "i": "Suspensión perioperatoria y en hospitalización (según ADA 2025 y etiqueta)",
+   "a": "Etiqueta: suspender al momento de un estudio con contraste yodado o antes en TFG de 30 a 60, hepatopatía, alcoholismo, insuficiencia cardíaca o contraste intraarterial, y reiniciar a las 48 h si la TFG está estable; suspender en cirugías con restricción de líquidos y alimentos. ADA: en el hospital se prefiere insulina para la mayoría de pacientes.",
+   "f": "Etiqueta FDA (DailyMed); ADA 2025"
   }
  ],
  "aj": {
-  "r": "Evalúa la TFG antes de empezar. TFG menor de 30: no usar (contraindicada). TFG de 30 a 45: no se recomienda iniciarla; si baja de 45 durante el tratamiento, evalúa riesgo y beneficio. Otras fuentes: muchos protocolos limitan a 1.000 mg al día en TFG 30 a 45.",
+  "r": "Evalúa la TFG antes de empezar y luego al menos cada año.\nTFG (mL/min/1,73 m²) | Conducta\nMás de 60 | Sin ajuste; control anual (StatPearls)\n45 a 60 | Sin ajuste; control cada 3 a 6 meses (StatPearls)\n30 a 45 | No iniciar (etiqueta); si ya la recibe, evalúa riesgo y beneficio; algunos autores usan 500 mg al día con la cena (StatPearls)\nMenos de 30 | Contraindicada (etiqueta)",
   "h": "Evítala en hepatopatía: el hígado deteriorado reduce la depuración del lactato y aumenta el riesgo de acidosis láctica.",
   "e": "Sin asociación clara con malformaciones mayores ni abortos en los estudios publicados. El mal control de la diabetes sí es riesgoso para madre y feto.",
-  "l": "Pasa a la leche; revisa riesgo y beneficio (otras fuentes: se considera compatible).",
-  "g": "Comienza con la dosis más baja y evalúa la función renal con más frecuencia."
+  "l": "Pasa a la leche; StatPearls la considera aceptable si la dosis relativa del lactante es baja. La etiqueta pide sopesar riesgo y beneficio.",
+  "g": "Comienza con la dosis más baja, no titules hasta la dosis máxima en adultos mayores, desnutridos o debilitados (StatPearls) y evalúa la función renal con más frecuencia."
  },
  "ci": [
   "TFG menor de 30 mL/min/1,73 m²",
@@ -118,12 +139,22 @@
  },
  "src": [
   {
+   "t": "Metformin (StatPearls, NCBI Bookshelf, 2026)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK518983/",
+   "b": "usos fuera de etiqueta (prevención de diabetes, diabetes gestacional, antipsicóticos), tramos renales, embarazo y lactancia"
+  },
+  {
+   "t": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes 2025 (ADA, Diabetes Care, dic 2024)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/11635037",
+   "b": "preferencia de insulina en el hospital"
+  },
+  {
    "t": "Etiqueta de metformina clorhidrato tabletas (DailyMed, Remedyrepack Inc., Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bfd6ec0f-8264-4877-aa6d-f347f53bc426",
    "b": "indicación, dosis en adultos y niños, ajuste renal, contraindicaciones, acidosis láctica, interacciones, embarazo"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "A10BA02"

@@ -12,7 +12,9 @@
  "mc": "betalact",
  "us": [
   "piel",
-  "profilaxis"
+  "profilaxis",
+  "ets",
+  "resp"
  ],
  "es": [
   "pediatria",
@@ -23,7 +25,9 @@
  "via": [
   "im"
  ],
- "al": [],
+ "al": [
+  "extravasacion"
+ ],
  "et": "«Benzatínica» viene de dibenziletilendiamina (benzatina): sal poco soluble de la penicilina G que forma un depósito en el músculo y se libera durante semanas.",
  "mech": "Penicilina G unida a benzatina. Es la misma molécula que la penicilina G y actúa igual (inhibe las PBP y la pared bacteriana), pero por ser poco soluble queda en el músculo y libera la droga lentamente, con niveles bajos pero sostenidos durante 2 a 4 semanas. Por eso es de elección en sífilis y en la profilaxis de fiebre reumática, infecciones por estreptococo del grupo A que se tratan con una sola inyección.",
  "pk": {
@@ -34,24 +38,38 @@
  },
  "ind": [
   {
-   "i": "Faringitis por estreptococo del grupo A (infección de vías respiratorias altas)",
+   "i": "Faringitis por estreptococo del grupo A (prevención primaria de fiebre reumática)",
+   "a": "1.200.000 UI IM profunda en dosis única.",
+   "p": "Etiqueta: niños mayores 900.000 UI; lactantes y niños de menos de 27 kg (60 lb) 300.000 a 600.000 UI, dosis única. AHA 2009 e IDSA 2012: ≤27 kg 600.000 UI; >27 kg 1.200.000 UI, dosis única.",
+   "f": "Etiqueta FDA; AHA 2009; IDSA 2012"
+  },
+  {
+   "i": "Sífilis primaria, secundaria y latente temprana (menos de 1 año)",
+   "a": "2.400.000 UI IM en dosis única (1.200.000 UI en cada glúteo). Igual en embarazo; la embarazada alérgica se desensibiliza (CDC).",
+   "p": "CDC 2021, desde 1 mes (sífilis adquirida): 50.000 UI/kg IM dosis única, máximo 2.400.000 UI, manejada con infectología pediátrica.",
+   "f": "Etiqueta FDA; CDC 2021"
+  },
+  {
+   "i": "Sífilis latente tardía, de duración desconocida y terciaria",
+   "a": "2.400.000 UI IM cada 7 días por 3 dosis (7.200.000 UI en total). Si el intervalo pasa de 14 días (de 9 días en embarazo), se reinicia el esquema (CDC). Neurosífilis: no basta; requiere penicilina G cristalina IV (CDC).",
+   "p": "Etiqueta: de 2 a 12 años ajustar según el esquema de adultos. Las guías usan 50.000 UI/kg semanal por 3 dosis, máximo 2.400.000 UI por dosis (sin verificar).",
+   "f": "Etiqueta FDA; CDC 2021"
+  },
+  {
+   "i": "Sífilis congénita",
+   "p": "Etiqueta: menores de 2 años, 50.000 UI/kg IM. CDC 2021: dosis única de 50.000 UI/kg IM en el neonato con sífilis congénita poco probable, o en la posible solo si la evaluación es normal y el seguimiento seguro; si es probada o muy probable, usar penicilina G cristalina IV 10 días.",
+   "f": "Etiqueta FDA; CDC 2021"
+  },
+  {
+   "i": "Frambesia (pian), bejel y pinta",
    "a": "1.200.000 UI IM en dosis única.",
-   "p": "Niños mayores: 900.000 UI IM dosis única (etiqueta). Lactantes y niños de menos de 27 kg (60 lb): 300.000 a 600.000 UI. Muchas guías usan 600.000 UI si pesa <27 kg y 1.200.000 UI si pesa 27 kg o más (otras fuentes)."
+   "f": "Etiqueta FDA (DailyMed, Bicillin L-A)"
   },
   {
-   "i": "Sífilis",
-   "a": "Primaria, secundaria y latente temprana: 2.400.000 UI IM en una dosis. Tardía (terciaria) y neurosífilis: 2.400.000 UI cada 7 días por 3 dosis (la neurosífilis requiere penicilina G cristalina IV en las guías actuales: otras fuentes).",
-   "p": "Congénita en menores de 2 años: 50.000 UI/kg IM. De 2 a 12 años: ajustar según el esquema de adultos."
-  },
-  {
-   "i": "Frambesia, bejel y pinta",
-   "a": "1.200.000 UI IM en una dosis.",
-   "p": "—"
-  },
-  {
-   "i": "Profilaxis de fiebre reumática y glomerulonefritis tras un ataque agudo",
-   "a": "1.200.000 UI IM una vez al mes, o 600.000 UI cada 2 semanas.",
-   "p": "Igual que adultos (según peso en guías)."
+   "i": "Profilaxis secundaria de fiebre reumática y glomerulonefritis posestreptocócica",
+   "a": "Etiqueta: 1.200.000 UI IM una vez al mes o 600.000 UI cada 2 semanas. AHA 2009: >27 kg 1.200.000 UI cada 4 semanas; cada 3 semanas si recae a pesar de buena adherencia. Duración (AHA): sin carditis, 5 años o hasta los 21 años (lo que sea más largo); carditis sin secuela, 10 años o hasta los 21; carditis con valvulopatía residual, 10 años o hasta los 40, a veces de por vida.",
+   "p": "AHA 2009: ≤27 kg 600.000 UI IM cada 4 semanas; >27 kg 1.200.000 UI cada 4 semanas.",
+   "f": "Etiqueta FDA; AHA 2009 (resumen AAFP 2010)"
   }
  ],
  "aj": {
@@ -99,10 +117,10 @@
   "En sífilis: seguimiento serológico (monitoreo mensual 4 meses si sospecha de sífilis con gonorrea)"
  ],
  "ant": "Adrenalina IM en anafilaxia.",
- "pre": "Solo por vía intramuscular profunda. No uses la región anterolateral del muslo (etiqueta); usa el glúteo dorsal superior externo o el ventroglúteo. En neonatos, lactantes y niños pequeños puede preferirse el tercio medio lateral del muslo. Aspira antes de inyectar. Inyecta lento: la suspensión es espesa y puede tapar la aguja. Alterna el sitio si repites. No mezclar con otros fármacos.",
+ "pre": "Advertencia en recuadro: NO es para uso intravenoso; la inyección IV accidental se asoció a paro cardiorrespiratorio y muerte. Solo IM profunda en el cuadrante superior externo del glúteo o en la región ventroglútea; en lactantes y niños pequeños puede preferirse la cara lateral media del muslo; no uses la región anterolateral del muslo (fibrosis y atrofia del cuádriceps). Aspira antes de inyectar, inyecta lento y continuo (la suspensión espesa tapa la aguja) y alterna sitios.",
  "pres": [
-  "Jeringa 600.000 UI/1 mL (etiqueta FDA); 1.200.000 UI/2 mL y 2.400.000 UI/4 mL",
-  "Polvo para suspensión 1.200.000 UI y 2.400.000 UI (presentación habitual en Colombia, otras fuentes)"
+  "Jeringa prellenada 600.000 UI/1 mL, 1.200.000 UI/2 mL y 2.400.000 UI/4 mL (600.000 UI/mL, etiqueta FDA)",
+  "Polvo para suspensión inyectable 1.200.000 UI y 2.400.000 UI (registros INVIMA vigentes)"
  ],
  "com": [
   "Benzetacil"
@@ -114,18 +132,43 @@
   "La profilaxis de fiebre reumática se mantiene años según el compromiso cardíaco (guías)."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
  "src": [
   {
-   "t": "Etiqueta de Bicillin L-A (penicilina G benzatínica) (DailyMed, Pfizer Laboratories Div Pfizer Inc, Jul 24, 2026)",
+   "t": "Etiqueta de Bicillin L-A (penicilina G benzatínica) (DailyMed, Pfizer, rev. jun 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=012d46f1-d0a0-4676-a879-cd320297ab16",
-   "b": "dosis adulto y pediátrica, vía de administración, contraindicaciones, interacciones, embarazo"
+   "b": "dosis por indicación adulto y pediátrica, sitio de inyección, advertencia en recuadro, presentaciones, contraindicaciones, interacciones, embarazo"
+  },
+  {
+   "t": "Guías de ITS 2021: sífilis primaria y secundaria (CDC, jul 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm",
+   "b": "dosis adulto y pediátrica de sífilis temprana"
+  },
+  {
+   "t": "Guías de ITS 2021: sífilis latente (CDC, jul 2021)",
+   "u": "https://cdc.gov/std/treatment-guidelines/latent-syphilis.htm",
+   "b": "esquema de latente tardía, dosis atrasadas, embarazo"
+  },
+  {
+   "t": "Guías de ITS 2021: sífilis congénita (CDC, 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm",
+   "b": "dosis única neonatal de 50.000 UI/kg y cuándo usarla"
+  },
+  {
+   "t": "Guías AHA de prevención de fiebre reumática (American Family Physician 2010, resumen de AHA 2009)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2010/0201/p346.html",
+   "b": "dosis por peso en prevención primaria y secundaria, intervalo y duración de la profilaxis"
+  },
+  {
+   "t": "IDSA actualiza la guía de faringitis por estreptococo del grupo A (American Family Physician, 2013)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2013/0901/p338.html",
+   "b": "dosis por peso en faringitis"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CE08"
@@ -152,5 +195,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Solo IM profunda. La jeringa de Bicillin L-A trae 600.000 UI/mL lista para usar (refrigerada a 2 a 8 °C, no congelar). En Colombia es más común el polvo para suspensión de 1.200.000 y 2.400.000 UI que se reconstituye con agua estéril según el inserto del fabricante; agita bien y aplica de inmediato. Nunca IV ni mezclada con soluciones IV."
 }

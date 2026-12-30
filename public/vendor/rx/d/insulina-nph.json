@@ -28,60 +28,127 @@
   "hipoglucemia",
   "alto_riesgo"
  ],
- "mech": "Insulina humana con protamina que retrasa su absorción. Inicio en 1 a 2 h, pico a las 4 a 8 h y duración de 12 a 18 h; el pico puede causar hipoglucemia nocturna. Se mezcla con la insulina regular en la misma jeringa.",
+ "mech": "Insulina humana cristalizada con protamina (una proteína básica de esperma de pescado) y zinc. La protamina forma cristales que se disuelven lento en el tejido SC, de modo que la insulina se libera durante horas: acción intermedia con un pico. En el receptor actúa igual que la insulina humana: entrada de glucosa y potasio a las células, freno de la producción hepática de glucosa, de la lipólisis y de la cetogénesis.",
  "ind": [
   {
-   "i": "Diabetes mellitus (basal)",
-   "a": "DM2 sin insulina previa: 0,1 a 0,2 U/kg al día (unas 10 U) en una o dos tomas. DM1: dosis total 0,5 a 1 U/kg al día, con NPH cada 12 h (un tercio a la mitad del total). Con prednisona en la mañana, dar la NPH junto con ella.",
-   "p": "Dosis total 0,5 a 1 U/kg al día repartida; ajustar por glucemias."
+   "i": "Diabetes mellitus tipo 2: inicio de insulina basal",
+   "a": "10 U al día o 0,1 a 0,2 U/kg al día SC, como NPH al acostarse (o un análogo basal). Titula con una meta de glucemia en ayunas (por ejemplo, subir 2 U cada 3 días) sin causar hipoglucemia. Si hay hipoglucemia sin causa clara, baja 10 a 20 %. Vigila la sobrebasalización (gran diferencia entre la glucemia al acostarse y la de la mañana, hipoglucemias, mucha variabilidad).",
+   "p": "Indicada en niños; dosis individualizada (etiqueta).",
+   "pr": "Solo SC. Resuspende antes de cada dosis: rueda el frasco entre las manos al menos 10 veces e inviértelo 10 veces, sin agitar, hasta que se vea blanco y turbio uniforme.",
+   "f": "ADA Standards 2025 (figura 9.4); etiqueta FDA Humulin N"
+  },
+  {
+   "i": "Paso de NPH nocturna a NPH dos veces al día",
+   "a": "Dosis total = 80 % de la dosis actual de NPH: dos tercios en la mañana y un tercio al acostarse. Si además se pasa a esquema mixto con insulina rápida: dos tercios antes del desayuno y un tercio antes de la cena, sumando 4 U de insulina rápida o regular por inyección o 10 % de la dosis reducida de NPH.",
+   "f": "ADA Standards 2025 (figura 9.4)"
+  },
+  {
+   "i": "Mezcla con insulina regular o lispro en la misma jeringa",
+   "a": "Carga primero la insulina regular (transparente) y luego la NPH (turbia); aplica de inmediato tras mezclar.",
+   "f": "Etiqueta FDA Humulin N"
+  },
+  {
+   "i": "Diabetes tipo 1 y tipo 2 en general (control glucémico en adultos y niños)",
+   "a": "Dosis individualizada según metas y glucometrías; la etiqueta no da dosis típica. Como insulina humana en general, la dosis total diaria de mantenimiento suele ser 0,5 a 1 U/kg (etiqueta de insulina regular humana).",
+   "p": "Indicada en niños con dosis individualizada.",
+   "f": "Etiqueta FDA Humulin N y Humulin R"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis (la insulina se elimina por el riñón).",
-  "h": "Reducir la dosis.",
-  "e": "Es segura; los requerimientos cambian según el trimestre.",
+  "r": "No estudiado; más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
+  "h": "No estudiado; más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
+  "e": "La insulina humana es la de elección en el embarazo; los requerimientos cambian por trimestre (otras fuentes).",
   "l": "Compatible.",
-  "g": "Reducir y evitar hipoglucemia."
+  "g": "Prefiere metas menos estrictas; el pico nocturno favorece hipoglucemias."
  },
  "ci": [
-  "Hipoglucemia",
-  "Hipersensibilidad a la insulina o a la protamina"
+  "Episodios de hipoglucemia",
+  "Hipersensibilidad a la insulina NPH o a los excipientes (incluida la protamina)",
+  "Vía IV, IM o bomba de infusión (solo SC)"
  ],
  "fr": [
-  "Hipoglucemia",
+  "Hipoglucemia (sobre todo nocturna por el pico)",
+  "Lipodistrofia y reacciones locales",
   "Aumento de peso",
-  "Lipodistrofia en el sitio de inyección"
+  "Edema"
  ],
  "gr": [
   "Hipoglucemia grave",
-  "Hipopotasemia con dosis altas",
-  "Error de dosis por confundir unidades"
+  "Hipopotasemia",
+  "Anafilaxia",
+  "Insuficiencia cardiaca con tiazolidinedionas",
+  "Error de dosis por confundir unidades o insulinas"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "enmascaran la hipoglucemia"
+   "Enmascaran la hipoglucemia"
   ],
   [
    "Corticoides",
-   "suben la glucemia"
+   "Suben la glucemia de la tarde: la NPH en la mañana cubre bien la hiperglucemia por prednisona (otras fuentes)"
   ],
   [
-   "Sulfonilureas",
-   "más hipoglucemia"
+   "Sulfonilureas, alcohol",
+   "Más hipoglucemia"
+  ],
+  [
+   "Tiazolidinedionas",
+   "Retención de líquidos e insuficiencia cardiaca"
   ]
  ],
  "pres": [
   "Frasco 100 U/mL (10 mL)",
-  "Pluma prellenada"
+  "Pluma prellenada 100 U/mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Humulin N (insulina isófana humana), etiqueta FDA (accessdata.fda.gov, 2015)",
+   "u": "https://www.accessdata.fda.gov/Drugsatfda_Docs/Label/2015/018781s154lbl.Pdf",
+   "b": "indicación, vía, resuspensión, mezcla, contraindicaciones, advertencias, farmacodinamia, almacenamiento"
+  },
+  {
+   "t": "ADA Standards of Care 2025, figura 9.4: intensificación a terapia inyectable en DM2 (resumen de diabetesed.net, dic 2024)",
+   "u": "https://diabetesed.net/wp-content/uploads/2024/12/ADA-2025-Instensifying-Injectable-Therapy_v2.pdf",
+   "b": "inicio y titulación de basal, NPH en la noche o dos veces al día (80 %, dos tercios y un tercio), añadir prandial"
+  },
+  {
+   "t": "Humulin R U-100, etiqueta FDA (accessdata.fda.gov, feb 2015)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/018780s150lbl.pdf",
+   "b": "dosis total diaria habitual de insulina humana 0,5 a 1 U/kg"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "NPH significa Neutral Protamine Hagedorn: insulina a pH neutro con protamina, desarrollada por Hans Christian Hagedorn en el laboratorio Nordisk (1946). «Isófana» (del griego isos, igual, y phainein, aparecer) porque insulina y protamina están en proporciones equivalentes, sin exceso de ninguna.",
+ "pk": {
+  "abs": "SC lenta; pico sérico mediano ≈4 h (1 a 12) y efecto máximo mediano 6,5 h (2,8 a 13) con 0,4 U/kg",
+  "vm": "No aplica (absorción lenta determina la duración; efecto de 12 a 18 h, otras fuentes)",
+  "met": "Hepática y renal, como la insulina humana",
+  "el": "Renal"
+ },
+ "mon": [
+  "Glucemia en ayunas para titular",
+  "Glucemia a las 3 a. m. si hay sospecha de hipoglucemia nocturna",
+  "Técnica de resuspensión"
+ ],
+ "ant": "Hipoglucemia: glucosa oral, dextrosa IV o glucagón.",
+ "pre": "Solo SC: nunca IV. No compartas plumas. Resuspende siempre; si queda con grumos o se pega al vidrio, no la uses.",
+ "prep": "Frasco abierto o sin abrir fuera de nevera: desechar a los 31 días. Plumas abiertas: 14 días a temperatura ambiente (hasta 30 °C), sin refrigerar.",
+ "com": [
+  "Humulin N",
+  "Novolin N",
+  "Insulatard"
+ ],
+ "pe": [
+  "Es turbia: si una insulina turbia no se resuspende, la dosis varía de un pinchazo a otro.",
+  "Al mezclar con regular: primero la transparente y después la turbia.",
+  "Su pico (mediana del efecto máximo 6,5 h) explica las hipoglucemias de madrugada cuando se aplica en la cena: por eso la ADA la sugiere al acostarse."
+ ],
  "co": {
   "q": [
    "A10AC01"

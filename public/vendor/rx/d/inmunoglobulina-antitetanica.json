@@ -1,0 +1,117 @@
+{
+ "id": "inmunoglobulina-antitetanica",
+ "n": "Inmunoglobulina antitetánica humana",
+ "g": [
+  "Inmunoglobulina antitetánica",
+  "TIG",
+  "gammaglobulina antitetánica",
+  "HyperTET"
+ ],
+ "atc": [
+  "J06BB02"
+ ],
+ "cl": "Inmunoglobulina humana específica antitetánica (inmunización pasiva)",
+ "mc": "inmunizacion_pasiva",
+ "us": [
+  "inmunizacion",
+  "profilaxis"
+ ],
+ "es": [
+  "cirugia",
+  "ortopedia",
+  "plastica",
+  "medint",
+  "uci",
+  "pediatria",
+  "famil",
+  "neurocx"
+ ],
+ "via": [
+  "im"
+ ],
+ "al": [
+  "hemoderivado"
+ ],
+ "et": "«Inmunoglobulina» une el latín immunis (exento, libre de cargas) con globulina (proteína globular): anticuerpos ya formados contra la toxina del tétanos.",
+ "mech": "Anticuerpos humanos que neutralizan la tetanospasmina que aún circula, antes de que se fije a las neuronas. No actúa sobre la toxina ya fijada, por eso en el tétanos establecido se suma al desbridamiento y al soporte. Da protección inmediata mientras la vacuna genera anticuerpos propios.",
+ "pk": {
+  "abs": "IM; pico de IgG ≈2 días",
+  "vm": "≈23 días"
+ },
+ "ind": [
+  {
+   "i": "Profilaxis posexposición en heridas sucias o mayores con esquema desconocido, sin vacunar o incompleto, o con VIH o inmunodeficiencia grave",
+   "a": "250 UI IM profunda, junto con vacuna Td en otra extremidad y con otra jeringa. Nunca en herida limpia y menor.",
+   "p": "7 años o más: 250 UI IM. Menores de 7 años: la etiqueta permite calcular 4 UI/kg, pero aconseja dar la jeringa completa de 250 UI sin importar el tamaño.",
+   "pr": "Solo IM, en deltoides o cara lateral del muslo; nunca IV ni en glúteo (nervio ciático). Aspira antes de inyectar. No hagas prueba cutánea.",
+   "f": "Etiqueta FDA HyperTET (ago 2022); CDC 2026"
+  },
+  {
+   "i": "Tétanos establecido (coadyuvante)",
+   "a": "CDC: 500 UI IM en dosis única, infiltrando parte alrededor de la herida si se identifica. Si no hay, IGIV. La etiqueta no fija una dosis: las dosis más altas (3.000 a 6.000 UI) vienen de estudios antiguos y un análisis posterior no encontró más supervivencia con 8.000 UI que con 500 UI.",
+   "p": "CDC: 500 UI IM (misma dosis en niños).",
+   "f": "CDC Pink Book, cap. 21; etiqueta HyperTET"
+  }
+ ],
+ "prep": "Nevera (2 a 8 °C); no usar si se congeló. Descartar lo que sobre.",
+ "aj": {
+  "e": "Solo si es claramente necesaria.",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "La etiqueta no conoce contraindicaciones (precaución con reacción alérgica sistémica previa a inmunoglobulinas humanas)"
+ ],
+ "fr": [
+  "Dolor local y febrícula"
+ ],
+ "gr": [
+  "Angioedema, síndrome nefrótico y choque anafiláctico (raros)",
+  "Transmisión teórica de agentes infecciosos (derivado de plasma)"
+ ],
+ "it": [
+  [
+   "Vacunas de virus vivos (triple viral, varicela, polio)",
+   "Diferirlas unos 3 meses"
+  ],
+  [
+   "Vacuna Td",
+   "Darla al mismo tiempo, pero en otra extremidad y con otra jeringa"
+  ]
+ ],
+ "mon": [
+  "Signos tempranos de tétanos en los días siguientes (trismo, rigidez, espasmos)"
+ ],
+ "pre": "Solo si los beneficios superan los riesgos en trombocitopenia grave o coagulopatía que contraindiquen la vía IM. Ten adrenalina disponible.",
+ "pres": [
+  "Jeringa prellenada 250 UI"
+ ],
+ "com": [
+  "HyperTET (Grifols)"
+ ],
+ "pe": [
+  "Td e inmunoglobulina el mismo día y en brazos distintos: una protege ya (pasiva) y la otra a futuro (activa)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "HyperTET (Tetanus Immune Globulin, Human) 250 units, prescribing information (Grifols, FDA, rev. ago 2022)",
+   "u": "https://www.fda.gov/media/191526/download",
+   "b": "indicaciones, dosis de profilaxis en adultos y niños, tratamiento, administración, advertencias, farmacología, presentación"
+  },
+  {
+   "t": "Clinical Guidance for Wound Management to Prevent Tetanus (CDC, revisada sep 2026)",
+   "u": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/",
+   "b": "tabla de manejo de heridas, cuándo vacunar y cuándo dar inmunoglobulina 250 UI, antibióticos"
+  },
+  {
+   "t": "Pink Book, capítulo 21: Tetanus (CDC, actualizado abr 2024)",
+   "u": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-21-tetanus.html",
+   "b": "dosis de inmunoglobulina en tétanos establecido (500 UI), serie primaria en adultos, refuerzos, contraindicaciones y precauciones"
+  }
+ ],
+ "rev": "2026-12-30"
+}

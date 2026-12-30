@@ -26,54 +26,123 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Complejo de hidróxido de hierro (III) con sacarosa: aporta hierro directo al sistema reticuloendotelial. Útil cuando falla o no se tolera el hierro oral, hay intolerancia, pérdidas crónicas o enfermedad renal crónica.",
+ "mech": "Complejo polinuclear de hidróxido de hierro (III) rodeado de sacarosa. Tras la infusión, el sistema reticuloendotelial (macrófagos de hígado, bazo y médula) capta el complejo, separa el hierro y lo entrega a la transferrina y a la ferritina; desde ahí llega a los eritroblastos para formar hemoglobina. Al no pasar por el intestino evita la intolerancia digestiva y el bloqueo de absorción por hepcidina (inflamación, enfermedad renal).",
  "ind": [
   {
-   "i": "Anemia ferropénica y anemia de la enfermedad renal",
-   "a": "100 a 200 mg IV por dosis, en infusión lenta o en bolo lento, hasta una dosis total acumulada de unos 1.000 mg (según el déficit calculado).",
-   "p": "Según el peso y el déficit, por especialista."
+   "i": "Anemia ferropénica en enfermedad renal crónica en hemodiálisis",
+   "a": "100 mg de hierro elemental IV por sesión, temprano en la diálisis, en sesiones consecutivas hasta 1.000 mg en total (curso usual); repetir si reaparece el déficit.",
+   "p": "2 años o más, solo mantenimiento: 0,5 mg/kg por dosis (máximo 100 mg) cada 2 semanas por 12 semanas. La reposición en niños no está establecida.",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "cada 2 semanas por 12 semanas (hemodiálisis)",
+    "maxd": "100 mg por dosis"
+   },
+   "pr": "Inyección lenta en 2 a 5 min o infusión en hasta 100 mL de SSN en ≥15 min. Niños: sin diluir en 5 min o diluido a 1 a 2 mg/mL en 5 a 60 min.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Anemia ferropénica en enfermedad renal crónica sin diálisis",
+   "a": "200 mg IV en 5 ocasiones distintas en 14 días (total 1.000 mg). Experiencia limitada con 500 mg en infusión los días 1 y 14.",
+   "p": "2 años o más, mantenimiento con eritropoyetina: 0,5 mg/kg por dosis (máximo 100 mg) cada 4 semanas por 12 semanas.",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "cada 4 semanas por 12 semanas",
+    "maxd": "100 mg por dosis"
+   },
+   "pr": "200 mg en inyección lenta de 2 a 5 min o en hasta 100 mL de SSN en 15 min. 500 mg en hasta 250 mL de SSN en 3,5 a 4 h.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Anemia ferropénica en enfermedad renal crónica en diálisis peritoneal",
+   "a": "300 mg IV en 1,5 h, otra dosis de 300 mg 14 días después y luego 400 mg en 2,5 h a los 14 días (total 1.000 mg).",
+   "p": "2 años o más, mantenimiento con eritropoyetina: 0,5 mg/kg (máximo 100 mg) cada 4 semanas por 12 semanas.",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "cada 4 semanas por 12 semanas",
+    "maxd": "100 mg por dosis"
+   },
+   "pr": "Diluye en hasta 250 mL de SSN 0,9 %.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Anemia ferropénica sin enfermedad renal cuando el hierro oral falla, no se tolera o se necesita reponer rápido (embarazo de 2.º o 3.er trimestre, posparto, preoperatorio, enfermedad inflamatoria intestinal) (uso fuera de etiqueta FDA)",
+   "a": "Se usan 100 a 200 mg IV por sesión, 1 a 3 veces por semana, hasta completar el déficit calculado (fórmula de Ganzoni: déficit en mg = peso en kg × [Hb meta menos Hb actual en g/dL] × 2,4 + 500 mg de depósito) (sin verificar).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Se usa en el segundo y tercer trimestre.",
-  "l": "Compatible.",
+  "r": "Es la indicación aprobada; sin ajuste de dosis por función renal.",
+  "h": "Sin datos de ajuste; evita la sobrecarga de hierro.",
+  "e": "Datos publicados tras el primer trimestre sin efectos adversos maternos ni fetales; la anemia ferropénica sin tratar y una reacción de hipersensibilidad grave materna sí tienen riesgo fetal. Se prefiere desde el segundo trimestre.",
+  "l": "Pasa a la leche; no se han descrito efectos adversos en lactantes. Vigila estreñimiento o diarrea en el bebé.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Anemia no ferropénica",
-  "Sobrecarga de hierro",
-  "Hipersensibilidad",
-  "Infección activa (relativa)"
+  "Hipersensibilidad conocida al hierro sacarosa",
+  "Sobrecarga de hierro (advertencia de la etiqueta)",
+  "Anemia no ferropénica (no está indicado)"
  ],
  "fr": [
-  "Sabor metálico",
   "Hipotensión transitoria",
+  "Calambres musculares",
+  "Náuseas, vómito",
   "Cefalea",
-  "Náuseas"
+  "Disgeusia (sabor metálico)",
+  "Reacción en el sitio de inyección"
  ],
  "gr": [
-  "Reacciones anafilactoides (poco frecuentes)",
-  "Hipofosfatemia (menos que con otros hierros IV)",
-  "Extravasación con tinción cutánea"
+  "Reacciones de hipersensibilidad tipo anafilaxia, a veces mortales",
+  "Hipotensión clínicamente importante",
+  "Sobrecarga de hierro con dosis repetidas sin control",
+  "Extravasación con dolor y tinción de la piel"
  ],
  "it": [
   [
    "Hierro oral",
-   "no combinar"
+   "No lo des a la vez: absorción reducida y sin beneficio adicional"
   ]
  ],
  "pres": [
-  "Ampolla 100 mg/5 mL"
+  "Ampolla o vial 100 mg/5 mL (20 mg/mL de hierro elemental)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Venofer (hierro sacarosa) inyectable (DailyMed, American Regent, revisión 3/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b998ef36-81fa-40a1-9cd1-6d6156f91564",
+   "b": "indicación, dosis por tipo de ERC en adultos y niños, administración, dilución, contraindicación, advertencias, embarazo, lactancia, vida media, presentación"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Sacarosa» (del latín «saccharum», azúcar): el hierro férrico va recubierto por un complejo de sacarosa que lo libera despacio.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "≈6 h del componente de hierro en adultos sanos (8 h en adolescentes con ERC)",
+  "met": "Captación por el sistema reticuloendotelial",
+  "el": "Renal mínima del complejo (≈5 % en 24 h, otras fuentes); el hierro se incorpora a depósitos"
+ },
+ "prep": "Vial de 100 mg/5 mL (20 mg/mL de hierro elemental), dosis única. Solo IV. Inyección lenta sin diluir en 2 a 5 min, o infusión diluida en SSN 0,9 % (100 mg en hasta 100 mL en ≥15 min; 300 a 500 mg en hasta 250 mL). En niños no diluyas por debajo de 1 mg/mL. Ten listo el manejo de anafilaxia y vigila al menos 30 min.",
+ "mon": [
+  "Signos vitales y síntomas de hipersensibilidad durante y al menos 30 min después",
+  "Presión arterial tras cada dosis",
+  "Hemoglobina, hematocrito, ferritina y saturación de transferrina periódicos (no midas hierro sérico en las 48 h siguientes)"
+ ],
+ "ant": "No hay antídoto; en anafilaxia, manejo estándar (adrenalina). Sobrecarga: deferoxamina.",
+ "com": [
+  "Venofer"
+ ],
+ "pe": [
+  "Dosis máxima habitual por sesión: 200 mg en inyección; dosis mayores van en infusión más lenta.",
+  "La respuesta de la hemoglobina se ve en 1 a 2 semanas.",
+  "Menos hipofosfatemia que la carboximaltosa férrica (otras fuentes)."
+ ],
  "co": {
   "q": [
    "B03AC02"

@@ -24,51 +24,82 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Nitrato oral que se convierte en óxido nítrico y relaja el músculo liso vascular. Para prevenir la angina; no sirve para el alivio agudo. Necesita un intervalo libre de nitrato de al menos 10 a 14 h al día para evitar la tolerancia.",
+ "mech": "Nitrato orgánico que libera óxido nítrico, activa la guanilato ciclasa y relaja el músculo liso vascular, sobre todo venoso: baja la precarga y la demanda de oxígeno del miocardio. Su inicio es lento, por eso previene la angina pero no la corta. Para evitar la tolerancia, el esquema debe dejar un periodo diario con niveles bajos de nitrato.",
  "ind": [
   {
-   "i": "Prevención de angina estable",
-   "a": "Liberación inmediata: 20 mg VO cada 12 h (con 7 h entre dosis). Liberación prolongada: 30 a 60 mg al día en la mañana, hasta 120 mg."
+   "i": "Prevención de la angina de pecho por enfermedad coronaria (no sirve para la crisis aguda)",
+   "a": "Liberación prolongada: 30 mg (media tableta de 60 mg) o 60 mg VO una vez al día al levantarse; tras varios días se puede subir a 120 mg una vez al día; rara vez se necesitan 240 mg. Liberación inmediata: 20 mg VO dos veces al día con 7 h entre dosis (por ejemplo 8 a. m. y 3 p. m.), para dejar un intervalo libre de nitrato (sin verificar).",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
+   "pr": "No masticar ni triturar la tableta de liberación prolongada; puede partirse por la ranura. Tragar con medio vaso de agua.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Si es necesario.",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "Sin ajuste: la semivida no se alarga y no se acumula en falla renal crónica (etiqueta).",
+  "h": "Sin ajuste: disposición similar en cirrosis (etiqueta).",
+  "e": "Categoría B: sin teratogenia en animales y sin estudios humanos adecuados; úsalo si es claramente necesario.",
+  "l": "Se desconoce si pasa a la leche; precaución.",
+  "g": "Inicia en la dosis baja: más riesgo de hipotensión ortostática grave."
  },
  "ci": [
-  "Uso de inhibidores de PDE5",
-  "Hipotensión grave",
-  "Infarto de ventrículo derecho"
+  "Hipersensibilidad o idiosincrasia a nitratos o nitritos",
+  "Uso de inhibidores de PDE5 (sildenafilo, tadalafilo, vardenafilo) o riociguat (hipotensión grave)"
  ],
  "fr": [
   "Cefalea",
   "Mareo",
+  "Náuseas",
   "Hipotensión"
  ],
  "gr": [
-  "Hipotensión y síncope",
-  "Tolerancia al nitrato"
+  "Hipotensión grave y síncope, con bradicardia paradójica y más angina",
+  "Empeoramiento de la angina en miocardiopatía hipertrófica",
+  "Tolerancia a nitratos"
  ],
  "it": [
   [
-   "Inhibidores de PDE5 y riociguat",
-   "contraindicados"
+   "Inhibidores de PDE5 (sildenafilo y similares) y riociguat",
+   "Hipotensión grave: no combinar"
+  ],
+  [
+   "Alcohol y calcioantagonistas",
+   "Hipotensión aditiva"
   ]
  ],
  "pres": [
-  "Tabletas 20 y 40 mg",
+  "Tabletas de liberación inmediata 20 y 40 mg",
   "Tabletas de liberación prolongada 30, 60 y 120 mg"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de isosorbida mononitrato tabletas de liberación prolongada (DailyMed, Major/Torrent, rev. abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8cbb364a-bafe-454b-a53f-bd7cd69a5593",
+   "b": "indicación, dosis de liberación prolongada, contraindicaciones, advertencias, poblaciones especiales, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Isosorbida» viene de isosorbide, el isómero del sorbitol (alcohol del fruto del serbal, Sorbus) deshidratado; «mononitrato» porque conserva un solo grupo nitrato, el 5-mononitrato, que es el metabolito activo del dinitrato.",
+ "pk": {
+  "abs": "Biodisponibilidad ≈100 % (sin primer paso). Liberación prolongada: pico a las 3 a 4,5 h",
+  "vm": "≈5 a 6,6 h",
+  "met": "Hepático",
+  "el": "Renal ≈96 % (metabolitos); no se acumula en falla renal ni en cirrosis"
+ },
+ "mon": [
+  "Presión arterial y ortostatismo",
+  "Frecuencia de las crisis de angina",
+  "Cefalea"
+ ],
+ "pre": "No es para la crisis aguda: el paciente debe tener nitroglicerina sublingual. No se ha demostrado beneficio en el infarto agudo ni en la falla cardíaca congestiva. Pregunta por sildenafilo o tadalafilo.",
+ "pe": [
+  "La dosis de la mañana y el periodo nocturno sin nitrato evitan la tolerancia.",
+  "Con la tableta de liberación inmediata, las dos dosis van con 7 h de separación, no cada 12 h."
+ ],
  "co": {
   "q": [
    "C01DA14"

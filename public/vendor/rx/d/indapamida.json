@@ -25,61 +25,115 @@
   "hiponatremia",
   "qt"
  ],
- "mech": "Diurético similar a las tiazidas con efecto vasodilatador directo. Reduce el riesgo de ACV recurrente (estudio PROGRESS).",
+ "mech": "Diurético tipo tiazida (sulfonamida con anillo indolina) que inhibe el cotransportador Na⁺-Cl⁻ del túbulo contorneado distal. Además tiene un efecto vasodilatador directo (modula el calcio del músculo liso vascular), por lo que a dosis bajas baja la presión con poca diuresis. Es muy liposoluble y tiene semivida larga. En el estudio PROGRESS, combinada con perindopril, redujo el ACV recurrente.",
  "ind": [
   {
-   "i": "Hipertensión",
-   "a": "1,25 a 2,5 mg VO al día en la mañana."
+   "i": "Hipertensión arterial, sola o con otros antihipertensivos",
+   "a": "1,25 mg VO una vez al día en la mañana; si a las 4 semanas no basta, 2,5 mg al día; si sigue sin bastar tras otras 4 semanas, máximo 5 mg al día, aunque es mejor agregar otro antihipertensivo. Mantén la menor dosis eficaz. Liberación prolongada (presentación europea): 1,5 mg una vez al día en la mañana (sin verificar).",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Retención de sodio y edema por falla cardíaca congestiva",
+   "a": "2,5 mg VO una vez al día en la mañana; si a la semana no basta, 5 mg una vez al día. Hay poca experiencia con más de 5 mg.",
+   "f": "Etiqueta FDA (DailyMed)",
+   "p": "No establecida (etiqueta)."
+  },
+  {
+   "i": "Prevención secundaria de ACV en combinación con perindopril (uso según estudio PROGRESS y guías de ACV)",
+   "a": "Indapamida 2,5 mg (o 1,5 mg de liberación prolongada) VO al día junto con perindopril 4 mg (sin verificar).",
+   "f": "Estudio PROGRESS (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <30 mL/min.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Precaución en enfermedad renal grave (puede empeorar la azoemia); el efecto diurético cae al bajar la función renal. Vigila la creatinina. La etiqueta FDA no da ajuste de dosis; la ficha europea la contraindica en falla renal grave (sin verificar).",
+  "h": "Precaución: los cambios de líquidos y electrolitos pueden precipitar coma hepático.",
+  "e": "Úsala solo si es claramente necesaria: los diuréticos cruzan la placenta.",
+  "l": "Se desconoce si pasa a la leche; si el fármaco es esencial, suspende la lactancia (etiqueta).",
+  "g": "Hiponatremia grave con hipopotasemia, sobre todo en mujeres ancianas y dependiente de dosis: inicia con 1,25 mg."
  },
  "ci": [
-  "Hipopotasemia",
-  "Encefalopatía hepática",
-  "Insuficiencia renal grave",
-  "Hipersensibilidad a sulfonamidas"
+  "Anuria",
+  "Hipersensibilidad a la indapamida u otros derivados de sulfonamidas",
+  "Ficha europea: también falla renal grave, encefalopatía o falla hepática grave e hipopotasemia (sin verificar)"
  ],
  "fr": [
   "Hipopotasemia",
   "Hiponatremia",
-  "Mareo",
-  "Hiperuricemia"
+  "Mareo y cefalea",
+  "Hiperuricemia",
+  "Calambres"
  ],
  "gr": [
-  "Hiponatremia",
-  "Hipopotasemia con QT largo",
-  "Gota"
+  "Hiponatremia grave con hipopotasemia (sobre todo mujeres ancianas; más con 2,5 y 5 mg)",
+  "Hipopotasemia con QT largo y arritmias",
+  "Gota",
+  "Reacciones cutáneas por sulfonamida"
  ],
  "it": [
   [
-   "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Fármacos que prolongan el QT y antiarrítmicos",
+   "La hipopotasemia favorece torsade de pointes: corrige el potasio"
   ],
   [
    "Litio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Evita combinarlos de rutina: toxicidad por litio"
   ],
   [
    "Digoxina",
-   "Efecto aditivo o interacción relevante; vigila."
+   "La hipopotasemia aumenta su toxicidad"
+  ],
+  [
+   "AINE",
+   "Menor efecto y más riesgo renal"
+  ],
+  [
+   "Corticoides y laxantes estimulantes",
+   "Más hipopotasemia"
+  ],
+  [
+   "Noradrenalina",
+   "Puede reducir la respuesta arterial, sin impedir su uso"
   ]
  ],
  "pres": [
-  "Tabletas 1,5 y 2,5 mg"
+  "Tabletas 2,5 mg",
+  "Tabletas de liberación prolongada 1,5 mg (Natrilix SR)",
+  "Tabletas 1,25 mg (otras marcas)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de indapamida tabletas (DailyMed, Bryant Ranch Prepack, feb 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a16fc49-7a36-4873-9652-194ebb0bac68",
+   "b": "indicaciones, dosis en hipertensión y edema, renal, hepático, contraindicaciones, hiponatremia, embarazo, lactancia, adulto mayor, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Indapamida» viene de su estructura: un anillo de indolina («ind-») unido a una benzamida con sulfonamida («-amida»).",
+ "pk": {
+  "abs": "Oral; pico a las 2 h",
+  "vm": "≈14 h (sangre total)",
+  "met": "Hepático extenso (solo ≈7 % sale sin cambios)",
+  "el": "Renal ≥70 % y digestiva ≈23 %"
+ },
+ "mon": [
+  "Sodio y potasio al inicio, a las 2 a 4 semanas y periódicamente",
+  "Ácido úrico y glucemia",
+  "Presión arterial"
+ ],
+ "com": [
+  "Natrilix",
+  "Lozol"
+ ],
+ "pe": [
+  "Dosis por encima de 2,5 mg suben poco la presión que baja y mucho el riesgo de hipopotasemia.",
+  "Por su semivida larga, una toma en la mañana basta."
+ ],
  "co": {
   "q": [
    "C03BA11"

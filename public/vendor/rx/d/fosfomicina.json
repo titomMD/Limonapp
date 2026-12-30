@@ -15,19 +15,27 @@
  "mc": "fosfomicina",
  "us": [
   "itu",
-  "profilaxis"
+  "profilaxis",
+  "sepsis",
+  "osea",
+  "endocarditis",
+  "snc_inf",
+  "resp"
  ],
  "es": [
   "urologia",
   "medint",
   "gineco",
-  "infecto"
+  "infecto",
+  "uci"
  ],
  "via": [
-  "vo"
+  "vo",
+  "iv"
  ],
  "al": [
-  "cdiff"
+  "cdiff",
+  "hipopotasemia"
  ],
  "et": "«Fosfo-» por el grupo fosfonato de su molécula. El sufijo «-micina» alude a su origen en microorganismos del suelo del grupo Streptomyces (mykes, griego «hongo»).",
  "mech": "Inactiva la enzima enolpiruvil transferasa (MurA), que cataliza el primer paso de la síntesis del peptidoglicano de la pared bacteriana. Actúa antes que los β-lactámicos y por eso tiene poca resistencia cruzada. Se concentra en la orina; en tejido sus niveles son bajos.",
@@ -39,25 +47,40 @@
  },
  "ind": [
   {
-   "i": "Cistitis aguda no complicada en mujeres",
-   "a": "3 g VO en dosis única, disuelta en unos ½ vaso de agua (no caliente). Suele indicarse al acostarse tras vaciar la vejiga.",
-   "p": "Seguridad y eficacia no establecidas en menores de 12 años."
+   "i": "Cistitis aguda no complicada en mujeres (fosfomicina trometamol oral)",
+   "a": "3 g VO en dosis única, disuelta en unos ½ vaso de agua (no caliente). Suele indicarse al acostarse tras vaciar la vejiga. Primera línea en la guía IDSA/ESCMID 2010, algo menos eficaz que nitrofurantoína o TMP-SMX.",
+   "p": "Seguridad y eficacia no establecidas en menores de 12 años.",
+   "f": "Etiqueta FDA de Monurol (Drugs.com); IDSA/ESCMID 2010"
+  },
+  {
+   "i": "Infecciones graves cuando los antibióticos de primera línea no son apropiados (fosfomicina sódica IV): IVU complicada, endocarditis, osteoarticular, neumonía nosocomial y asociada al ventilador, piel y tejidos blandos complicada, intraabdominal complicada, bacteriemia asociada; meningitis bacteriana",
+   "a": "≥12 años y ≥40 kg, depuración >80 mL/min:\n- La mayoría de indicaciones: 12 a 24 g al día en 2 a 3 dosis.\n- Meningitis: 16 a 24 g al día en 3 a 4 dosis.\nMáximo 8 g por dosis; datos limitados por encima de 16 g al día. La dosis alta en 3 tomas es para gérmenes menos sensibles. Se usa combinada con otro antibiótico en infección grave (otras fuentes). Con depuración <40 mL/min ver ajuste renal.",
+   "p": "- Prematuros (edad gestacional + posnatal <40 semanas): 100 mg/kg/día en 2 dosis.\n- Neonatos de término (40 a 44 semanas): 200 mg/kg/día en 3 dosis.\n- 1 a 12 meses (hasta 10 kg): 200 a 300 mg/kg/día en 3 dosis.\n- 1 a 12 años (10 a 40 kg): 200 a 400 mg/kg/día en 3 a 4 dosis (la alta en meningitis).\nSin recomendaciones en niños con falla renal.",
+   "k": {
+    "lo": 66,
+    "hi": 133,
+    "int": "cada 8 h (200 a 400 mg/kg/día, 1 a 12 años)",
+    "maxd": "8 g por dosis; 24 g al día"
+   },
+   "pr": "Tiempo mínimo de infusión: 2 g en 15 min; 3 a 5 g en 30 min; 8 g en 60 min. Vial de 4 g: disuelve en 20 mL de agua para inyección o glucosa y pásalo a 200 mL del mismo diluyente; infunde en 1 h. Evita la vía intraarterial.",
+   "f": "Ficha AEMPS (CIMA)"
   },
   {
    "i": "Profilaxis antes de biopsia prostática (fuera de etiqueta)",
-   "a": "3 g VO en dosis única, 1 hora antes de la biopsia. Una segunda dosis a las 48 h no mejoró los resultados en un ensayo de 204 pacientes. Según protocolo local; verificar con tu servicio.",
-   "p": "No aplica."
+   "a": "3 g VO en dosis única, 1 hora antes de la biopsia. Una segunda dosis a las 48 h no mejoró los resultados en un ensayo de 204 pacientes. Según protocolo local; verificar con tu servicio. (sin verificar: la fuente previa fue MediSearch y la ficha de Monurol no se pudo abrir en esta revisión)",
+   "p": "No aplica.",
+   "f": "Sin fuente verificada"
   }
  ],
  "aj": {
-  "r": "Dosis única: sin ajuste habitual; con depuración muy baja los niveles urinarios bajan y es menos fiable.",
+  "r": "Oral (dosis única de 3 g): sin ajuste habitual; con depuración muy baja baja la concentración urinaria.\nIV (ficha europea; depuración por Cockcroft-Gault). 40 a 80 mL/min sin ajuste, con precaución en dosis altas. La primera dosis (carga) se aumenta 100 %, sin pasar de 8 g:\nDepuración (mL/min) | Dosis diaria (% de la normal)\n40 | 70 % en 2 a 3 dosis\n30 | 60 % en 2 a 3 dosis\n20 | 40 % en 2 a 3 dosis\n10 | 20 % en 1 a 2 dosis\nHemodiálisis intermitente prolongada (cada 48 h): 2 g al final de cada sesión. Hemodiafiltración venovenosa continua posdilución: sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Estudios en animales sin riesgo; usar si es necesaria.",
-  "l": "Pasa a la leche en poca cantidad; precaución.",
-  "g": "Sin ajuste."
+  "e": "Cruza la placenta; sin toxicidad reproductiva en animales. IV: no la prescribas en embarazo salvo que el beneficio sea claro (ficha europea). Oral: se usa en cistitis del embarazo si es necesaria (otras fuentes).",
+  "l": "Pasa a la leche en poca cantidad; no es de primera elección en lactancia, sobre todo con prematuros o recién nacidos (ficha europea).",
+  "g": "Misma dosis; precaución con la dosis alta IV y con la carga de sodio."
  },
  "ci": [
-  "Hipersensibilidad a fosfomicina"
+  "Hipersensibilidad a la fosfomicina o a los excipientes (ácido succínico en la forma IV)"
  ],
  "fr": [
   "Diarrea",
@@ -82,7 +105,9 @@
  ],
  "pre": "Solo cistitis no complicada en mujeres. No sirve en pielonefritis ni en infección urinaria complicada (niveles tisulares bajos).",
  "pres": [
-  "Sobre de 3 g (granulado para solución oral)"
+  "Sobre de 3 g (granulado de fosfomicina trometamol)",
+  "Vial IV 4 g y 1 g (fosfomicina sódica)",
+  "Cápsulas 500 mg (fosfomicina cálcica; registro INVIMA)"
  ],
  "com": [
   "Monurol",
@@ -94,7 +119,7 @@
   "El granulado se disuelve en agua; no mezclar con agua caliente."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -108,9 +133,24 @@
    "t": "MediSearch (consulta compartida, 28 oct 2026)",
    "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
    "b": "contraste de puntos específicos"
+  },
+  {
+   "t": "Ficha técnica Fosfomicina Level 1 g y 4 g polvo para solución para perfusión (AEMPS CIMA, enero 2023)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/54165/FT_54165.html",
+   "b": "indicaciones IV, dosis por indicación, ajuste renal, diálisis, pediatría por edad, preparación, tiempos de infusión, sodio, embarazo y lactancia"
+  },
+  {
+   "t": "Ficha técnica Fosfocina 1 g y 4 g IV (AEMPS CIMA, febrero 2023)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/50878/FT_50878.html",
+   "b": "confirma las dosis IV; adultos mayores"
+  },
+  {
+   "t": "Diagnosis and Treatment of Acute Uncomplicated Cystitis (Am Fam Physician 2011;84:771), resumen de la guía IDSA/ESCMID 2010",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/1001/p771.html",
+   "b": "esquemas de cistitis no complicada en mujeres: nitrofurantoína 5 días, TMP-SMX 3 días, fosfomicina 3 g, quinolonas de segunda línea"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01XX01"
@@ -136,5 +176,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "IV (fosfomicina sódica): vial de 1 g con ampolla de 10 mL de disolvente (diluir luego 4 mL por cada mL en agua para inyección o glucosa) o vial de 4 g (disolver en 20 mL y pasar a 200 mL). La disolución calienta el vial (reacción exotérmica). Cada 4 g aportan 1.333 mg de sodio (67 % del máximo diario recomendado por la OMS): vigila sodio, potasio y volemia.\nOral (fosfomicina trometamol): sobre de 3 g disuelto en medio vaso de agua fría, con el estómago vacío, mejor al acostarse tras orinar."
 }

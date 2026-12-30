@@ -21,40 +21,63 @@
   "vo"
  ],
  "al": [],
- "mech": "Inhibe la aromatasa y bloquea la conversión de andrógenos en estrógenos en el tejido periférico; en mujeres posmenopáusicas baja los estrógenos más del 80 %.",
+ "mech": "Inhibidor no esteroideo, reversible y selectivo de la aromatasa (CYP19), la enzima que convierte andrógenos (androstenediona, testosterona) en estrógenos (estrona, estradiol) en el tejido adiposo, el músculo y el propio tumor. En la posmenopausia esa es la fuente principal de estrógenos, por eso baja el estradiol más de 80 % y frena los tumores con receptores hormonales positivos. En la premenopausia no sirve solo: la caída de estrógenos estimula la FSH y el ovario compensa.",
  "ind": [
   {
-   "i": "Cáncer de mama con receptores hormonales positivos (posmenopáusicas)",
-   "a": "1 mg VO una vez al día, por 5 años o más."
+   "i": "Tratamiento adyuvante del cáncer de mama temprano con receptores hormonales positivos en mujeres posmenopáusicas",
+   "a": "1 mg VO una vez al día, con o sin comida. La duración óptima no se conoce; el estudio ATAC usó 5 años (etiqueta). Las guías permiten 5 a 10 años de hormonoterapia total (sin verificar en la guía original).",
+   "f": "Etiqueta FDA (DailyMed, 10/2025)"
+  },
+  {
+   "i": "Cáncer de mama localmente avanzado o metastásico con receptores positivos o desconocidos (primera línea), y cáncer avanzado que progresó tras tamoxifeno (segunda línea), en posmenopáusicas",
+   "a": "1 mg VO una vez al día hasta progresión.",
+   "f": "Etiqueta FDA (DailyMed, 10/2025)"
+  },
+  {
+   "i": "Premenopáusicas con cáncer de mama de alto riesgo con receptores positivos, junto con supresión ovárica (análogo de GnRH u ooforectomía) (uso fuera de etiqueta, según ASCO y NCCN)",
+   "a": "1 mg VO al día con supresión ovárica (sin verificar en la guía original).",
+   "f": "ASCO y NCCN (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Prevención primaria del cáncer de mama en posmenopáusicas de alto riesgo (uso fuera de etiqueta, según ensayo IBIS-II y ASCO)",
+   "a": "1 mg VO al día por 5 años (sin verificar).",
+   "f": "IBIS-II y ASCO (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Contraindicado.",
-  "l": "Contraindicado.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste en ninguna depuración: solo 10 % se elimina sin cambios por orina (etiqueta).",
+  "h": "Sin ajuste en falla hepática leve a moderada ni en cirrosis estable; no estudiado en falla hepática grave (etiqueta).",
+  "e": "Puede causar daño fetal. Anticoncepción eficaz durante el tratamiento y al menos 3 semanas después de la última dosis (etiqueta). No indicado en premenopáusicas sin supresión ovárica.",
+  "l": "No amamantar durante el tratamiento ni por 2 semanas después de la última dosis (etiqueta).",
+  "g": "Sin ajuste; vigilar densidad ósea y lípidos."
  },
  "ci": [
-  "Embarazo",
-  "Mujer premenopáusica sin supresión ovárica",
-  "Hipersensibilidad"
+  "Hipersensibilidad al anastrozol o sus excipientes (anafilaxia, angioedema, urticaria)",
+  "Embarazo (daño fetal) y premenopáusicas sin supresión ovárica (no indicado)"
  ],
  "fr": [
   "Sofocos",
-  "Artralgias",
-  "Fatiga",
+  "Artralgias, artritis, dolor óseo y de espalda",
+  "Astenia, cefalea, insomnio, depresión",
+  "Hipertensión, edema periférico",
+  "Náuseas y vómito",
+  "Rash",
   "Sequedad vaginal"
  ],
  "gr": [
-  "Osteoporosis y fracturas",
-  "Eventos cardiovasculares",
-  "Hipercolesterolemia"
+  "Pérdida de densidad mineral ósea (columna y cadera), osteoporosis y fracturas",
+  "Eventos cardiovasculares isquémicos: 17 % frente a 10 % con tamoxifeno en mujeres con cardiopatía isquémica previa",
+  "Hipercolesterolemia (9 % frente a 3,5 % con tamoxifeno)",
+  "Reacciones cutáneas graves, angioedema y daño hepático (raros)"
  ],
  "it": [
   [
-   "Tamoxifeno y estrógenos",
-   "reducen el efecto"
+   "Tamoxifeno",
+   "No combinarlos: el tamoxifeno baja 27 % los niveles de anastrozol y la combinación no mejora la eficacia."
+  ],
+  [
+   "Estrógenos (terapia hormonal, anticonceptivos)",
+   "Anulan el efecto: no usarlos."
   ]
  ],
  "pres": [
@@ -62,11 +85,40 @@
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de anastrozol tabletas 1 mg (DailyMed, Direct_Rx, revisada 10/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58390d1f-7390-a21f-e063-6294a90a0479",
+   "b": "indicaciones, dosis, falla renal y hepática, contraindicaciones, advertencias, interacciones, anticoncepción 3 semanas, lactancia 2 semanas, vida media, eliminación, efectos adversos"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«-trozol» es la raíz de la OMS para los inhibidores no esteroideos de la aromatasa con anillo triazol (anastrozol, letrozol); «anas» es un prefijo de fantasía.",
+ "pk": {
+  "abs": "Oral, con o sin comida.",
+  "vm": "Unas 50 h (etiqueta); estado estable en unos 7 días (sin verificar).",
+  "met": "Hepático: cerca de 85 % de la eliminación (N-desalquilación, hidroxilación y glucuronidación).",
+  "el": "Renal cerca de 10 % sin cambios; en falla renal grave la depuración total baja solo 10 % (etiqueta)."
+ },
+ "mon": [
+  "Densitometría ósea al inicio y periódica; calcio y vitamina D",
+  "Perfil lipídico",
+  "Estado menopáusico (FSH y estradiol) si hay duda, sobre todo tras quimioterapia",
+  "Dolor articular"
+ ],
+ "pre": "Solo en posmenopáusicas (o premenopáusicas con supresión ovárica). Considerar bisfosfonato o denosumab si la densitometría muestra osteopenia u osteoporosis.",
+ "com": [
+  "Arimidex"
+ ],
+ "pe": [
+  "En la mujer premenopáusica no sirve solo: el ovario compensa y los estrógenos no bajan.",
+  "Tras quimioterapia la amenorrea no confirma menopausia: verifica con FSH y estradiol antes de pasar de tamoxifeno a un inhibidor de la aromatasa.",
+  "Las artralgias son la causa principal de abandono; el ejercicio y cambiar a otro inhibidor de la aromatasa pueden ayudar.",
+  "Frente al tamoxifeno: menos cáncer de endometrio y trombosis, pero más osteoporosis y fracturas."
+ ],
  "co": {
   "q": [
    "L02BG03"

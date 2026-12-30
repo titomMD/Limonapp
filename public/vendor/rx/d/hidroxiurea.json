@@ -26,58 +26,127 @@
   "inmunosup",
   "teratogeno"
  ],
- "mech": "Inhibe la ribonucleótido reductasa y frena la síntesis de ADN (fase S). En anemia falciforme aumenta la hemoglobina fetal y reduce las crisis, el síndrome torácico agudo y las transfusiones.",
+ "mech": "Inhibe la ribonucleótido reductasa (atrapa su radical tirosilo), la enzima que convierte ribonucleótidos en desoxirribonucleótidos, y frena la síntesis de ADN en fase S: es citostático. En anemia de células falciformes, además, aumenta la hemoglobina fetal (HbF), que no se polimeriza con la HbS; baja los neutrófilos y reticulocitos que favorecen la adhesión vascular, libera óxido nítrico y aumenta el volumen corpuscular. Así reduce las crisis de dolor, el síndrome torácico agudo, las transfusiones y la mortalidad.",
  "ind": [
   {
-   "i": "Anemia falciforme",
-   "a": "15 a 20 mg/kg VO al día; subir 5 mg/kg cada 8 semanas según el recuento hasta 35 mg/kg o la toxicidad medular (con hemograma frecuente).",
-   "p": "Desde los 9 meses: 15 a 20 mg/kg al día."
+   "i": "Anemia de células falciformes con crisis de dolor recurrentes moderadas a graves (reduce crisis y necesidad de transfusiones)",
+   "a": "Inicial: 15 mg/kg VO una vez al día, por el peso real o el ideal, el que sea menor.\nSubir 5 mg/kg al día cada 12 semanas (Droxia) u 8 semanas (Siklos) si los recuentos son aceptables, o antes tras una crisis (Siklos); máximo 35 mg/kg al día o la dosis máxima tolerada.\nRecuentos aceptables para subir: neutrófilos ≥2.500/mm³ (Droxia; Siklos ≥2.000), plaquetas ≥95.000/mm³ (Siklos ≥80.000), hemoglobina >5,3 g/dL.\nToxicidad (suspender hasta recuperar): neutrófilos <2.000/mm³, plaquetas <80.000/mm³, hemoglobina <4,5 g/dL o reticulocitos <80.000/mm³ con hemoglobina <9 g/dL. Reiniciar con 2,5 mg/kg al día menos (Droxia) o 5 mg/kg al día menos (Siklos). Suspender de forma definitiva si la toxicidad hematológica ocurre 2 veces.\nÁcido fólico profiláctico.",
+   "p": "Siklos, desde 2 años: 20 mg/kg VO una vez al día; subir 5 mg/kg al día cada 8 semanas hasta 35 mg/kg al día o la dosis máxima tolerada, con los mismos umbrales (en niños pequeños con recuentos basales bajos se toleran neutrófilos hasta 1.250/mm³).\nGuía del NHLBI 2014 (uso fuera de etiqueta por edad): ofrecerla desde los 9 meses aunque no haya síntomas, con 20 mg/kg al día (sin verificar en la guía original).",
+   "k": {
+    "lo": 20,
+    "hi": 35,
+    "int": "una vez al día (iniciar con 20 mg/kg y titular)",
+    "maxd": "35 mg/kg al día"
+   },
+   "pr": "Tomar a la misma hora cada día con agua. Las cápsulas de Droxia se tragan enteras, sin abrir. Las tabletas de Siklos pueden dispersarse en un poco de agua si el niño no las traga. Manipular con guantes.",
+   "f": "Etiquetas FDA de Droxia (2023) y Siklos (2023)"
+  },
+  {
+   "i": "Leucemia mieloide crónica resistente y carcinoma escamocelular de cabeza y cuello localmente avanzado (con quimiorradiación) (indicaciones de Hydrea)",
+   "a": "LMC resistente: 15 mg/kg VO una vez al día. Cabeza y cuello con radioterapia: 80 mg/kg VO cada 3 días, empezando al menos 7 días antes de la radioterapia (etiqueta de Hydrea, no abierta aquí; sin verificar).",
+   "f": "Etiqueta de Hydrea (sin verificar)"
+  },
+  {
+   "i": "Citorreducción en neoplasias mieloproliferativas de alto riesgo: policitemia vera, trombocitemia esencial; leucocitosis extrema (hiperleucocitosis) en leucemias agudas mientras se inicia la quimioterapia (uso fuera de etiqueta, según guías de hematología)",
+   "a": "Policitemia vera y trombocitemia esencial: 15 a 20 mg/kg al día (o 500 a 1.000 mg al día) ajustado al hemograma. Hiperleucocitosis: 50 a 100 mg/kg al día divididos, por pocos días (sin verificar).",
+   "f": "Guías de hematología (sin abrir aquí; sin verificar)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis a la mitad con depuración <60 mL/min.",
-  "h": "Cautela.",
-  "e": "Contraindicada.",
-  "l": "Evitar.",
-  "g": "Reducir la dosis."
+  "r": "Depuración (mL/min) | Dosis inicial\n≥60 | Adulto 15 mg/kg al día; niño 20 mg/kg al día\n<60 o enfermedad renal terminal | Adulto 7,5 mg/kg al día; niño 10 mg/kg al día (50 % menos)\nEn hemodiálisis, darla después de la sesión los días de diálisis y vigilar de cerca el hemograma. La depuración idealmente medida en orina de 24 h (Siklos).",
+  "h": "Sin datos para un ajuste; vigilar el hemograma de cerca.",
+  "e": "Puede causar daño fetal: verificar que no haya embarazo antes de iniciar. Anticoncepción eficaz durante el tratamiento y al menos 6 meses después, en mujeres y en hombres con pareja que pueda embarazarse (etiqueta de Siklos).",
+  "l": "No amamantar durante el tratamiento.",
+  "g": "Iniciar en el extremo bajo y ajustar a la función renal."
  },
  "ci": [
-  "Embarazo",
-  "Mielosupresión grave",
-  "Hipersensibilidad"
+  "Hipersensibilidad previa a hidroxiurea o a sus componentes",
+  "No iniciar o suspender con mielosupresión en rango tóxico (neutrófilos <2.000/mm³, plaquetas <80.000/mm³, hemoglobina <4,5 g/dL)"
  ],
  "fr": [
-  "Citopenias",
-  "Hiperpigmentación",
-  "Náuseas",
-  "Úlceras cutáneas"
+  "Neutropenia e infecciones (sobre todo en niños)",
+  "Macrocitosis (esperada; puede ocultar una deficiencia de B12)",
+  "Cefalea, piel seca, hiperpigmentación de piel y uñas",
+  "Náuseas"
  ],
  "gr": [
-  "Mielosupresión",
-  "Teratogenicidad",
-  "Carcinogénesis (leucemia, cáncer de piel) a largo plazo",
-  "Úlceras en las piernas"
+  "Mielosupresión grave (advertencia en recuadro)",
+  "Neoplasias: leucemia y cáncer de piel (advertencia en recuadro); protegerse del sol",
+  "Toxicidad fetal",
+  "Úlceras vasculíticas en piernas y gangrena (más en neoplasias mieloproliferativas y con interferón previo)",
+  "Pancreatitis, hepatotoxicidad y neuropatía con didanosina o estavudina en VIH",
+  "Anemia hemolítica"
  ],
  "it": [
   [
-   "Otros mielosupresores",
-   "más citopenias"
+   "Didanosina y estavudina",
+   "Pancreatitis, hepatotoxicidad y neuropatía, a veces mortales: evitar la combinación."
+  ],
+  [
+   "Otros mielosupresores o radioterapia",
+   "Más citopenias."
   ],
   [
    "Vacunas de virus vivos",
-   "evitar"
+   "Evitar: infección grave y menor respuesta."
+  ],
+  [
+   "Monitores continuos de glucosa",
+   "Lecturas falsamente altas: riesgo de dar insulina de más."
+  ],
+  [
+   "Pruebas de laboratorio",
+   "Ácido úrico, urea y lactato falsamente elevados."
   ]
  ],
  "pres": [
-  "Cápsulas 500 mg"
+  "Cápsulas 500 mg (Hydrea); en otros mercados 200, 300 y 400 mg (Droxia)",
+  "Tabletas 100 mg y 1.000 mg ranuradas (Siklos)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Siklos (hidroxiurea) tabletas, información de prescripción (FDA, revisada 11/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/208843s004lbl.pdf",
+   "b": "dosis de adulto y pediátrica desde 2 años, titulación, umbrales de toxicidad, ajuste renal, vigilancia, recuadro, advertencias, anticoncepción, lactancia, farmacocinética"
+  },
+  {
+   "t": "Droxia (hidroxiurea) cápsulas, información de prescripción (FDA, revisada 06/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/016295Orig1s057Lbl.pdf",
+   "b": "dosis inicial 15 mg/kg, escalada cada 12 semanas, umbrales, ajuste renal 7,5 mg/kg, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del nombre químico: urea con un grupo hidroxilo (OH) en uno de sus nitrógenos. En Europa se llama hidroxicarbamida.",
+ "pk": {
+  "abs": "Oral 85 a 100 %; pico en 1 a 4 h (etiqueta de Siklos).",
+  "vm": "2 a 4 h; no se acumula con dosis diaria.",
+  "met": "Hepático parcial.",
+  "el": "Renal en buena parte (por eso se reduce la dosis con depuración <60 mL/min)."
+ },
+ "mon": [
+  "Hemograma con reticulocitos cada 2 semanas durante la titulación",
+  "Hemoglobina fetal cada 3 a 4 meses (meta: al menos el doble de la basal)",
+  "Creatinina para ajustar la dosis",
+  "Prueba de embarazo antes de iniciar",
+  "Piel (úlceras, lesiones sospechosas)"
+ ],
+ "pre": "Advertencia en recuadro: mielosupresión grave y carcinogénesis (leucemia y cáncer de piel). Dosis por el peso real o el ideal, el menor. Manipular con guantes (citotóxico).",
+ "com": [
+  "Hydrea",
+  "Droxia",
+  "Siklos"
+ ],
+ "pe": [
+  "El efecto sobre la hemoglobina fetal tarda meses: la eficacia se juzga a los 6 meses con la dosis máxima tolerada.",
+  "La macrocitosis es casi un marcador de adherencia.",
+  "Las cápsulas de distintas marcas no son intercambiables mg por mg sin revisar la dosis.",
+  "En falciformes la meta no es una dosis fija sino la dosis máxima tolerada sin citopenias."
+ ],
  "co": {
   "q": [
    "L01XX05"

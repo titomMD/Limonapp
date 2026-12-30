@@ -42,12 +42,22 @@
   {
    "i": "Prevención de eclampsia en preeclampsia y tratamiento y prevención de convulsiones recurrentes en eclampsia",
    "a": "Carga de 4 a 6 g IV en 15 min con bomba de infusión; mantenimiento de 1 a 2 g cada hora. Dosis máxima de 30 a 40 g en 24 h. Ajusta con el magnesio sérico y la clínica. No pases de 5 a 7 días. Insuficiencia renal grave o diuresis menor de 0,5 mL/kg/h: carga de 4 g y mantenimiento de 1 g/h, máximo 20 g en 48 h. El antídoto es calcio inyectable, que debe estar a mano.",
-   "p": "Adolescentes embarazadas: igual que la adulta."
+   "p": "Adolescentes embarazadas: igual que la adulta.",
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care)",
+   "pr": "Carga IV en 15 a 20 minutos con bomba de infusión; mantenimiento en infusión continua. Ten gluconato de calcio a mano. Vigila reflejos osteotendinosos, frecuencia respiratoria y diuresis antes de cada hora de mantenimiento."
   },
   {
-   "i": "Hipomagnesemia (uso habitual; no figura en la etiqueta contrastada)",
-   "a": "StatPearls 2023 vía MediSearch (no contrastado con el texto original): urgencia hemodinámica, 1 a 2 g IV en unos 15 min; hipomagnesemia grave sintomática estable, 1 a 2 g IV en 1 h; reposición no urgente, 4 a 8 g IV en 12 a 24 h. En asintomáticos se prefiere la vía oral de liberación sostenida. En UCI, 1 g IV sube el magnesio sérico una mediana de 0,15 mg/dL (0,25 mg/dL si es grave); tras 2 g el nivel puede volver a menos de 2,0 mg/dL en menos de 24 h (PubMed, 2024 y 2026). Corrige primero el magnesio: ayuda a reponer potasio y calcio resistentes.",
-   "p": "StatPearls 2023 vía MediSearch (no contrastado): 25 a 50 mg/kg IV, máximo 2 g por dosis, en 20 a 60 min (otras fuentes). En tetania aguda del síndrome de Gitelman: MgCl2 al 20%, 0,1 mmol/kg por dosis, repetible cada 6 h. Un ensayo aleatorizado en cirugía cardiaca pediátrica (25 o 50 mg/kg durante el recalentamiento) redujo la taquicardia ectópica de la unión de forma dependiente de la dosis (J Thorac Cardiovasc Surg 2009). En asma, una serie de 100 niños toleró una infusión prolongada de hasta 30 mg/kg/h (mediana 74 h) sin eventos graves (J Pediatr Intensive Care 2022). No se obtuvieron el BNFc ni el Harriet Lane: faltan la concentración máxima por vía periférica o central y la dosis pediátrica del antídoto."
+   "i": "Hipomagnesemia (uso habitual, no figura en la etiqueta contrastada; según StatPearls)",
+   "a": "Hemodinámicamente inestable (por ejemplo, arritmia): 1 a 2 g IV en unos 15 minutos.\nGrave sintomática y estable: 1 a 2 g IV en 1 h.\nReposición no urgente: 4 a 8 g IV lentos en 12 a 24 h.\nAsintomático ambulatorio que tolera la vía oral: preparaciones orales de liberación sostenida (cloruro de magnesio 64 a 71,5 mg o L-lactato de magnesio 84 mg de magnesio elemental); con función renal normal, seguir unos 2 días después de normalizar el nivel.\nDepuración menor de 30 mL/min/1,73 m²: reducir la dosis 50 % y medir niveles de cerca.\nStatPearls indica reponer el calcio antes de iniciar el magnesio si hay hipocalcemia concomitante; recuerda que la hipocalcemia y la hipopotasemia por déficit de magnesio no corrigen del todo hasta reponer el magnesio. En UCI, 1 g IV sube el magnesio sérico una mediana de 0,15 mg/dL (0,25 mg/dL si es grave) (PubMed, 2024 y 2026).",
+   "p": "25 a 50 mg/kg IV, máximo 2 g por dosis (StatPearls). Otros datos: en tetania aguda del síndrome de Gitelman, MgCl2 al 20 %, 0,1 mmol/kg por dosis repetible cada 6 h; en cirugía cardiaca pediátrica, 25 o 50 mg/kg durante el recalentamiento redujo la taquicardia ectópica de la unión (J Thorac Cardiovasc Surg 2009).",
+   "k": {
+    "lo": 25,
+    "hi": 50,
+    "int": "IV en 20 a 60 minutos según urgencia",
+    "maxd": "2 g (2.000 mg) por dosis"
+   },
+   "pr": "Diluir en solución salina o dextrosa; las ampollas al 50 % deben diluirse antes de pasar por vena periférica (concentración final usual de 20 % o menos) (otras fuentes).",
+   "f": "StatPearls (Hypomagnesemia)"
   },
   {
    "i": "Crisis asmática grave que no responde (GINA 2026; no figura en la etiqueta)",
@@ -58,7 +68,8 @@
     "hi": 50,
     "int": "IV en 10 a 20 min (crisis asmática grave, 2 años o más; GINA 2026)",
     "maxd": "2 g (2.000 mg)"
-   }
+   },
+   "f": "GINA 2026"
   }
  ],
  "aj": {
@@ -131,6 +142,11 @@
  },
  "src": [
   {
+   "t": "Hypomagnesemia (StatPearls, NCBI Bookshelf, 2026)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK500003/",
+   "b": "dosis IV de reposición según gravedad, dosis pediátrica, vía oral, ajuste renal"
+  },
+  {
    "t": "Etiqueta de sulfato de magnesio en dextrosa al 5 % (DailyMed, Wg Critical Care, Llc, Oct 22, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8da9c33f-e3cd-4026-b034-2b964401b346",
    "b": "indicación obstétrica, dosis de carga y mantenimiento, ajuste renal, toxicidad, interacciones, embarazo"
@@ -151,7 +167,7 @@
    "b": "dosis de reposición en adultos y niños, orden de corrección"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "B05XA05",

@@ -25,49 +25,112 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Inhibe la arabinosil transferasa y bloquea la síntesis de arabinogalactano de la pared micobacteriana; bacteriostático. Su efecto adverso principal es la neuritis óptica, dependiente de la dosis.",
+ "mech": "Inhibe las arabinosil transferasas (genes embCAB) y bloquea la síntesis de arabinogalactano y lipoarabinomanano de la pared micobacteriana. Es bacteriostático a dosis estándar. En el esquema HRZE su función principal es proteger a los otros fármacos de la selección de resistencia mientras se conoce la sensibilidad. Su toxicidad característica es la neuritis óptica retrobulbar, dependiente de la dosis.",
  "ind": [
   {
-   "i": "Tuberculosis (primeros 2 meses, con los demás fármacos)",
-   "a": "15 a 20 mg/kg VO al día (unos 800 a 1.200 mg).",
-   "p": "15 a 25 mg/kg al día."
+   "i": "Tuberculosis pulmonar y extrapulmonar, fase intensiva (2 meses de HRZE), hasta confirmar sensibilidad a isoniazida y rifampicina. Nunca sola.",
+   "a": "Diaria por peso magro (ATS/CDC/IDSA 2016):\nPeso | Dosis diaria\n40 a 55 kg | 800 mg\n56 a 75 kg | 1.200 mg\n76 a 90 kg | 1.600 mg (máximo)\nEquivale a 15 a 20 mg/kg al día.\nIntermitente con tratamiento observado: 3 veces por semana 1.200, 2.000 y 2.400 mg según las mismas bandas; 2 veces por semana 2.000, 2.800 y 4.000 mg.\nEtiqueta: tratamiento inicial 15 mg/kg una vez al día.\nSe puede suspender cuando se confirma sensibilidad a isoniazida y rifampicina.",
+   "p": "Diaria: 20 mg/kg (rango 15 a 25 mg/kg) una vez al día (OMS y ATS/CDC/IDSA 2016), máximo 1 g según el Manual MSD. 2 veces por semana: 50 mg/kg (máximo 2,5 g). La etiqueta no lo recomienda en menores de 13 años, pero la OMS lo usa en niños de todas las edades a estas dosis porque el riesgo ocular es bajo.",
+   "k": {
+    "lo": 15,
+    "hi": 25,
+    "int": "una vez al día",
+    "maxd": "1 g al día"
+   },
+   "f": "ATS/CDC/IDSA 2016; Manual MSD; OMS; etiqueta FDA"
+  },
+  {
+   "i": "Retratamiento (pacientes ya tratados antes)",
+   "a": "25 mg/kg una vez al día con al menos otro fármaco al que el bacilo sea sensible; a los 60 días bajar a 15 mg/kg al día (etiqueta). Con dosis de 25 mg/kg, examen visual mensual.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Infección por Mycobacterium avium complex (MAC) pulmonar o diseminada (uso fuera de etiqueta, según ATS/ERS/ESCMID/IDSA y guías de VIH)",
+   "a": "15 mg/kg VO al día con un macrólido y una rifamicina; en esquemas de 3 veces por semana para enfermedad nodular, 25 mg/kg 3 veces por semana (sin verificar en la fuente original).",
+   "f": "Guías de micobacterias no tuberculosas ATS/ERS/ESCMID/IDSA 2020 (sin abrir aquí)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: dar 3 veces por semana.",
-  "h": "Sin ajuste.",
-  "e": "Se usa.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "r": "Depuración (mL/min) | Dosis\n≥30 | Dosis habitual diaria\n<30 o hemodiálisis | 20 a 25 mg/kg 3 veces por semana, no a diario\nEn hemodiálisis darla después de la sesión (ATS/CDC/IDSA 2016). La etiqueta pide reducir la dosis según niveles séricos, porque se acumula en falla renal y aumenta el riesgo de neuritis óptica.",
+  "h": "Sin ajuste; se usa en esquemas para pacientes con hepatopatía porque es poco hepatotóxico. La etiqueta reporta casos raros de toxicidad hepática: medir función hepática basal y periódica.",
+  "e": "Se usa en el embarazo como parte del esquema estándar (OMS y CDC). Etiqueta: dar si el beneficio justifica el riesgo; se han descrito alteraciones oftálmicas en recién nacidos de madres tratadas con esquemas que lo incluían.",
+  "l": "Pasa a la leche; se considera compatible con la lactancia en el contexto del tratamiento de TB.",
+  "g": "Ajustar a la depuración de creatinina y vigilar la visión con más cuidado."
  },
  "ci": [
-  "Neuritis óptica previa",
-  "Niños que no pueden reportar alteraciones visuales (relativa)"
+  "Hipersensibilidad a etambutol",
+  "Neuritis óptica conocida, salvo que el juicio clínico justifique su uso",
+  "Personas que no pueden reportar cambios visuales (niños pequeños o pacientes inconscientes), según la etiqueta; la OMS sí lo usa en niños"
  ],
  "fr": [
-  "Náuseas",
-  "Rash"
+  "Náuseas, anorexia, dolor abdominal",
+  "Hiperuricemia",
+  "Rash, prurito",
+  "Cefalea, mareo"
  ],
  "gr": [
-  "Neuritis óptica (visión borrosa, escotomas, alteración de colores rojo-verde)",
-  "Hiperuricemia"
+  "Neuritis óptica retrobulbar: baja de agudeza visual, escotoma central y alteración de la visión de colores rojo y verde; casi siempre reversible si se suspende a tiempo, pero se ha descrito ceguera irreversible",
+  "Neuropatía periférica",
+  "Hepatotoxicidad (rara, con casos mortales)",
+  "Reacciones de hipersensibilidad graves y trombocitopenia (raras)"
  ],
  "it": [
   [
-   "Antiácidos con aluminio",
-   "bajan la absorción"
+   "Antiácidos con hidróxido de aluminio",
+   "Bajan la absorción; separar al menos 4 h."
   ]
  ],
  "pres": [
-  "Tabletas 400 mg"
+  "Tabletas 400 mg (también 100 mg en otros mercados)",
+  "Combinación a dosis fijas HRZE (etambutol 275 mg) del programa de TB"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de etambutol clorhidrato tabletas (DailyMed, RemedyRepack, jul 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c12b3482-55f0-4324-bdcd-b129ca2dae73",
+   "b": "indicaciones, dosis inicial y de retratamiento, uso pediátrico, ajuste renal, contraindicaciones, neuritis óptica, pruebas visuales, embarazo, lactancia, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis, tabla 3 (Clin Infect Dis, 2016)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366011/table/CIW566TB3",
+   "b": "dosis pediátricas diaria y 2 veces por semana"
+  },
+  {
+   "t": "Dosing of Oral First-Line Anti-TB Drugs (Manual MSD, versión profesional)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/dosing-of-oral-first-line-anti-tb-drugs",
+   "b": "bandas de peso de adulto y máximos pediátricos"
+  },
+  {
+   "t": "Tuberculosis treatment guidelines, ajuste renal (Texas DSHS, basado en ATS/CDC/IDSA 2016)",
+   "u": "https://www.dshs.texas.gov/sites/default/files/RLHO-Region2%263/tuberculosis-treatment-guidelines.pdf",
+   "b": "20 a 25 mg/kg 3 veces por semana con depuración <30 mL/min y hemodiálisis"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del nombre químico (etilendiimino)-di-1-butanol: «etam» de etilendiamina y «butol» de butanol.",
+ "pk": {
+  "abs": "Oral buena (alrededor de 75 a 80 %, sin verificar); pico en 2 a 4 h (etiqueta). La comida no la afecta de forma importante.",
+  "vm": "Unas 3 a 4 h; se alarga mucho en falla renal (sin verificar el número; la etiqueta dice que se acumula en insuficiencia renal).",
+  "met": "Hepático parcial a metabolitos inactivos (aldehído y ácido dicarboxílico).",
+  "el": "Renal: cerca de 50 % sin cambios en orina en 24 h y 8 a 15 % como metabolitos; 20 a 22 % sin cambios en heces (etiqueta)."
+ },
+ "mon": [
+  "Agudeza visual (Snellen) y visión de colores (Ishihara) basal, cada ojo por separado y juntos",
+  "Examen visual mensual si la dosis supera 15 mg/kg al día o hay falla renal",
+  "Preguntar en cada control por visión borrosa o cambios en los colores",
+  "Creatinina (acumulación en falla renal) y función hepática"
+ ],
+ "pre": "Suspender de inmediato si aparece cualquier alteración visual y remitir a oftalmología. Explicar al paciente que debe avisar cualquier cambio en la visión.",
+ "pe": [
+  "El primer signo de la neuritis óptica suele ser la dificultad para distinguir rojo y verde; por eso se usa la prueba de Ishihara además de la agudeza visual.",
+  "En el esquema estándar el etambutol es el «guardaespaldas»: se retira cuando el antibiograma confirma sensibilidad a isoniazida y rifampicina.",
+  "En falla renal se espacia la dosis (3 veces por semana) en lugar de reducir los mg/kg."
+ ],
  "co": {
   "q": [
    "J04AK02"

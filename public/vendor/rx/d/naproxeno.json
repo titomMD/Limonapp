@@ -34,24 +34,50 @@
  "mech": "Inhibe de forma no selectiva la COX-1 y la COX-2 y por eso reduce las prostaglandinas; baja el dolor, la fiebre y la inflamación, pero también la protección gástrica y la agregación plaquetaria. Vida media larga (12 a 17 h).",
  "ind": [
   {
-   "i": "Dolor, artritis, dismenorrea y gota",
-   "a": "250 a 500 mg VO cada 12 h; máximo 1.250 mg al día (1.500 mg el primer día). Dismenorrea: 500 mg al inicio y luego 250 mg cada 6 a 8 h.",
-   "p": "Mayores de 2 años: 5 a 7 mg/kg cada 8 a 12 h; artritis idiopática juvenil hasta 10 mg/kg al día repartidos en 2 tomas."
+   "i": "Artritis reumatoide, osteoartrosis y espondilitis anquilosante",
+   "a": "Naproxeno base: 250 o 500 mg VO cada 12 h. Naproxeno sódico: 275 o 550 mg cada 12 h. Liberación retardada (entérica): 375 o 500 mg cada 12 h. Si se tolera, hasta 1.500 mg al día de naproxeno por periodos limitados (hasta 6 meses).",
+   "f": "Etiqueta FDA (Naprosyn y Anaprox DS, 04/2021)"
+  },
+  {
+   "i": "Artritis idiopática juvenil poliarticular",
+   "p": "Unos 10 mg/kg al día VO divididos en 2 tomas (5 mg/kg cada 12 h). Las tabletas no son adecuadas en menores de 50 kg: usar suspensión.",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "cada 12 h",
+    "maxd": "10 mg/kg al día (1.000 mg al día en tabletas)"
+   },
+   "f": "Etiqueta FDA (Naprosyn, 04/2021)"
+  },
+  {
+   "i": "Dolor leve a moderado, dismenorrea primaria, tendinitis y bursitis agudas",
+   "a": "Naproxeno base: 500 mg al inicio y luego 250 mg cada 6 a 8 h si hace falta; máximo 1.250 mg al día.\nNaproxeno sódico: 550 mg al inicio y luego 550 mg cada 12 h o 275 mg cada 6 a 8 h; máximo 1.375 mg el primer día y luego 1.100 mg al día.\nLa forma de liberación retardada no sirve para el dolor agudo.",
+   "p": "Dolor y fiebre en niños: la etiqueta de prescripción no da dosis; algunas guías usan 5 a 7 mg/kg cada 8 a 12 h desde los 2 años (sin verificar).",
+   "f": "Etiqueta FDA (Naprosyn y Anaprox DS, 04/2021)"
+  },
+  {
+   "i": "Gota aguda",
+   "a": "Naproxeno base: 750 mg al inicio y luego 250 mg cada 8 h hasta que ceda la crisis. Naproxeno sódico: 825 mg al inicio y luego 275 mg cada 8 h. La forma de liberación retardada no se recomienda.",
+   "f": "Etiqueta FDA (Naprosyn y Anaprox DS, 04/2021)"
+  },
+  {
+   "i": "Migraña aguda (uso fuera de etiqueta como monoterapia; aprobado en combinación con sumatriptán)",
+   "a": "500 a 550 mg VO al inicio de la crisis (sin verificar).",
+   "f": "Sin fuente abierta (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <30 mL/min.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "Evitar a partir de las 20 semanas y en el tercer trimestre.",
-  "l": "Compatible a dosis habituales, de preferencia a corto plazo.",
-  "g": "Usar la dosis menor y el menor tiempo posible."
+  "r": "No recomendado con depuración <30 mL/min (falla moderada a grave o terminal) (etiqueta).",
+  "h": "Precaución; con dosis altas puede necesitar ajuste; usar la menor dosis eficaz (etiqueta).",
+  "e": "Limitar dosis y duración entre las 20 y 30 semanas (oligohidramnios, daño renal fetal) y evitar desde las 30 semanas (cierre prematuro del ductus) (etiqueta).",
+  "l": "Pasa a la leche en cerca de 1 % de la concentración plasmática materna; sopesar el riesgo para el lactante (etiqueta). Por su vida media larga se prefiere ibuprofeno.",
+  "g": "Iniciar en el extremo bajo: la fracción libre es mayor en ancianos y tienen más riesgo cardiovascular, digestivo y renal."
  },
  "ci": [
-  "Hipersensibilidad a AINE o asma inducida por AINE",
-  "Úlcera o hemorragia digestiva activa",
-  "Dolor perioperatorio de cirugía de bypass coronario",
-  "Insuficiencia renal grave",
-  "Tercer trimestre"
+  "Hipersensibilidad a naproxeno o componentes",
+  "Asma, urticaria o reacciones alérgicas tras aspirina u otros AINE",
+  "Dolor perioperatorio de cirugía de revascularización coronaria",
+  "No recomendado con depuración <30 mL/min"
  ],
  "fr": [
   "Dispepsia",
@@ -86,16 +112,36 @@
   ]
  ],
  "pres": [
-  "Tabletas 250, 275 y 550 mg",
+  "Tabletas 250 y 500 mg (naproxeno base)",
+  "Tabletas 275 y 550 mg (naproxeno sódico; 550 mg equivalen a 500 mg de naproxeno)",
+  "Tabletas de liberación retardada 375 y 500 mg",
   "Suspensión oral 125 mg/5 mL"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Naprosyn, EC-Naprosyn y Anaprox DS, información de prescripción (FDA, revisada 04/2021)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/017581s115,018164s065,020067s064lbl.pdf",
+   "b": "dosis por indicación de naproxeno base y sódico, artritis juvenil, gota, falla renal y hepática, ancianos, contraindicaciones, embarazo, lactancia, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De su estructura: derivado del ácido propiónico con un anillo de naftaleno («napro», de naftil y propiónico). Pertenece a los «profenos» (ibuprofeno, ketoprofeno), aunque su nombre no lleva ese sufijo.",
+ "pk": {
+  "abs": "Oral completa; el naproxeno sódico se absorbe más rápido (pico en 1 a 2 h frente a 2 a 4 h) pero la cantidad total es la misma (etiqueta).",
+  "vm": "12 a 17 h; estado estable en 4 a 5 días (etiqueta).",
+  "met": "Hepático (CYP2C9 y CYP1A2) a 6-desmetilnaproxeno, luego conjugado.",
+  "el": "Renal sobre todo, como conjugados."
+ },
+ "pe": [
+  "El naproxeno sódico 550 mg equivale a 500 mg de naproxeno base: no son intercambiables mg por mg.",
+  "Su vida media larga permite 2 tomas al día; entre los AINE no selectivos es de los de menor riesgo cardiovascular en estudios observacionales (sin verificar).",
+  "No combinar dos productos con naproxeno (muchos de venta libre lo traen)."
+ ],
  "co": {
   "q": [
    "M01AE02"

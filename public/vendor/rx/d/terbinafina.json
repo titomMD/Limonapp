@@ -25,58 +25,124 @@
   "hepatotox",
   "cyp"
  ],
- "mech": "Inhibe la escualeno epoxidasa y bloquea la síntesis de ergosterol (con acumulación tóxica de escualeno). Fungicida contra dermatofitos; se concentra en piel, uñas y cabello.",
+ "et": "Nombre de origen químico; la terminación «-fina» (-fine) la comparte con la naftifina, otra alilamina antifúngica.",
+ "mech": "Alilamina que inhibe la escualeno epoxidasa del hongo: bloquea la síntesis de ergosterol (efecto fungistático) y acumula escualeno dentro de la célula, que es tóxico (efecto fungicida). Muy activa contra dermatofitos. Es lipofílica y queda depositada en la queratina de uñas, piel y cabello, por eso su efecto sigue después de suspenderla.",
+ "pk": {
+  "abs": "Oral buena; se concentra en piel, uñas y tejido graso",
+  "vm": "≈36 h efectiva en estado estable; vida media terminal en tejidos 200 a 400 h; en niños con gránulos 27 a 31 h",
+  "met": "Hepático extenso; inhibe CYP2D6",
+  "el": "Renal como metabolitos; la depuración baja ≈50 % en insuficiencia renal o cirrosis"
+ },
  "ind": [
   {
-   "i": "Onicomicosis y tiña del cuerpo, pies o cuero cabelludo",
-   "a": "250 mg VO al día: uñas de manos 6 semanas, uñas de pies 12 semanas, tiña corporal o pies 2 a 4 semanas.",
-   "p": "Según el peso: <20 kg 62,5 mg; 20 a 40 kg 125 mg; >40 kg 250 mg al día."
+   "i": "Onicomicosis de uñas de manos o pies por dermatofitos (tabletas)",
+   "a": "250 mg VO una vez al día: uñas de las manos por 6 semanas; uñas de los pies por 12 semanas. Haz pruebas hepáticas antes de iniciar. El aspecto normal de la uña tarda meses en verse (crecimiento de la uña).",
+   "p": "Las tabletas no están aprobadas en niños (etiqueta).",
+   "f": "Etiqueta FDA (Lamisil tabletas y gránulos, ene 2017)"
+  },
+  {
+   "i": "Tiña de la cabeza (tinea capitis) desde 4 años (gránulos orales)",
+   "p": "Una vez al día por 6 semanas, según el peso:\nPeso | Dosis diaria\n<25 kg | 125 mg\n25 a 35 kg | 187,5 mg\n>35 kg | 250 mg",
+   "pr": "Espolvorea el sobre de gránulos en una cucharada de comida blanda no ácida (pudín, puré de papa) y trágalo sin masticar, con comida. No uses compota de manzana ni comidas a base de fruta.",
+   "f": "Etiqueta FDA (Lamisil tabletas y gránulos, ene 2017)"
+  },
+  {
+   "i": "Tiña de los pies, tiña inguinal y tiña del cuerpo (crema al 1 %, venta libre)",
+   "a": "Lava y seca bien la piel antes de aplicar. Tiña de los pies entre los dedos: cada 12 h por 1 semana. Tiña de los pies en planta o bordes: cada 12 h por 2 semanas. Tiña inguinal y del cuerpo: una vez al día por 1 semana. No sirve en uñas, cuero cabelludo ni candidiasis vaginal.",
+   "p": "Menores de 12 años: según el médico (etiqueta de venta libre).",
+   "f": "Etiqueta OTC (DailyMed, Scholl 2026)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <50 mL/min.",
-  "h": "Evitar en hepatopatía crónica o activa.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Sin ajuste fijo."
+  "r": "Con depuración ≤50 mL/min no se ha estudiado bien; la depuración del fármaco baja ≈50 %. Evítala o úsala con mucha cautela.",
+  "h": "Contraindicada en enfermedad hepática crónica o activa. Ha causado falla hepática (con trasplante o muerte) incluso sin hepatopatía previa.",
+  "e": "No se recomienda iniciarla en el embarazo: el tratamiento de la onicomicosis puede esperar al posparto (etiqueta).",
+  "l": "Pasa a la leche (relación leche/plasma 7:1): no se recomienda durante la lactancia.",
+  "g": "Sin ajuste por edad; vigila función renal y hepática."
  },
  "ci": [
-  "Hepatopatía activa o crónica",
-  "Hipersensibilidad"
+  "Alergia previa a la terbinafina oral",
+  "Enfermedad hepática crónica o activa"
  ],
  "fr": [
   "Cefalea",
-  "Diarrea",
-  "Rash",
-  "Alteración del gusto"
+  "Diarrea y dispepsia",
+  "Rash y prurito",
+  "Alteración del gusto",
+  "Aumento de transaminasas"
  ],
  "gr": [
-  "Hepatotoxicidad (rara pero grave)",
-  "Alteración del gusto o del olfato prolongada",
-  "Reacciones cutáneas graves",
-  "Neutropenia"
+  "Hepatotoxicidad grave y falla hepática",
+  "Pérdida del gusto o del olfato prolongada (más de 1 año) o permanente",
+  "Síntomas depresivos",
+  "Neutropenia grave (suspender si los neutrófilos son ≤1.000/mm³)",
+  "Stevens-Johnson, necrólisis epidérmica tóxica y DRESS",
+  "Lupus cutáneo o sistémico inducido o agravado",
+  "Microangiopatía trombótica"
  ],
  "it": [
   [
-   "Inhibe CYP2D6",
-   "sube los niveles de tricíclicos, betabloqueadores e ISRS"
+   "Sustratos de CYP2D6 (tricíclicos, ISRS, betabloqueadores, antiarrítmicos IC, IMAO-B)",
+   "La terbinafina inhibe CYP2D6 y sube sus niveles (desipramina 5 veces el AUC): vigila o reduce la dosis"
   ],
   [
    "Rifampicina",
-   "baja los niveles"
+   "Duplica la depuración de la terbinafina"
+  ],
+  [
+   "Cimetidina",
+   "Reduce la depuración ≈33 %"
+  ],
+  [
+   "Fluconazol",
+   "Sube la terbinafina 52 a 69 %"
+  ],
+  [
+   "Cafeína",
+   "Reduce su depuración ≈19 %"
+  ],
+  [
+   "Warfarina",
+   "Se han descrito cambios del tiempo de protrombina"
   ]
  ],
+ "mon": [
+  "Pruebas hepáticas antes de iniciar y periódicas",
+  "Síntomas de daño hepático (náuseas, anorexia, orina oscura, ictericia)",
+  "Hemograma si hay infección o tratamiento largo",
+  "Ánimo, gusto y olfato"
+ ],
+ "ant": "No hay.",
+ "pre": "Pruebas hepáticas antes de iniciar. Suspéndela si hay evidencia clínica o de laboratorio de daño hepático, neutropenia, rash progresivo o signos de lupus. Advierte que el gusto y el olfato pueden alterarse por largo tiempo.",
  "pres": [
   "Tabletas 250 mg",
   "Crema 1 %"
  ],
+ "com": [
+  "Lamisil"
+ ],
+ "pe": [
+  "Antes de tratar una onicomicosis confírmala con KOH o cultivo: la oral es larga y tiene riesgo hepático.",
+  "La uña sana tarda meses en reemplazar a la enferma aunque el hongo ya esté erradicado."
+ ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Lamisil tabletas y gránulos orales (FDA, Novartis, ene 2017)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/020539s029%2C022071s013lbl.pdf",
+   "b": "indicaciones, dosis en onicomicosis y tiña de la cabeza, contraindicaciones, advertencias, renal, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Terbinafina clorhidrato crema 1 %, información de venta libre (DailyMed, Scholl's Wellness, abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31f59302-eaee-211b-e063-6294a90a08b0",
+   "b": "usos y aplicación de la crema por tipo de tiña"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "D01BA02"

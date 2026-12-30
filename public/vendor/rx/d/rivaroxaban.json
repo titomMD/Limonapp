@@ -27,69 +27,134 @@
   "ajuste_renal",
   "cyp"
  ],
- "mech": "Inhibe de forma directa y reversible el factor Xa libre y el unido al coágulo. No requiere monitoreo de rutina. Se absorbe mejor con comida y se elimina en parte por el riñón.",
+ "mech": "Inhibe de forma directa, selectiva y reversible el factor Xa, libre, unido al complejo protrombinasa y al coágulo, sin necesitar antitrombina. Al frenar el Xa reduce la generación de trombina. Las dosis de 15 y 20 mg se absorben bien solo con comida. Se elimina por el riñón (un tercio sin cambios) y por metabolismo hepático (CYP3A4 y P-gp).",
  "ind": [
   {
-   "i": "Fibrilación auricular no valvular",
-   "a": "20 mg VO al día con la cena (15 mg si la depuración es 15 a 50 mL/min)."
+   "i": "Fibrilación auricular no valvular: reducir ACV y embolia sistémica",
+   "a": "Depuración >50 mL/min: 20 mg VO una vez al día con la cena. Depuración ≤50: 15 mg una vez al día con la cena. Datos limitados con depuración 15 a <30 y sin datos con <15 o diálisis.",
+   "p": "No aplica.",
+   "pr": "Las dosis de 15 y 20 mg van con comida (si no, se absorben mal). Se puede triturar en compota justo antes de darla y comer de inmediato; por sonda nasogástrica, triturada en 50 mL de agua y seguida de alimentación enteral. Estable triturada hasta 4 h.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Tratamiento de TVP y TEP",
-   "a": "15 mg cada 12 h por 21 días con comida y luego 20 mg al día."
+   "a": "15 mg VO cada 12 h con comida por 21 días y luego 20 mg una vez al día con comida. Evítalo con depuración <15 mL/min.",
+   "p": "Ver la indicación pediátrica de TEV.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Profilaxis posoperatoria de cadera o rodilla",
-   "a": "10 mg VO al día."
+   "i": "Reducir la recurrencia de TVP y TEP tras al menos 6 meses de tratamiento",
+   "a": "10 mg VO una vez al día, con o sin comida. Evítalo con depuración <15.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de TVP tras reemplazo de cadera o de rodilla",
+   "a": "10 mg VO una vez al día, con o sin comida, iniciando 6 a 10 h después de la cirugía ya con hemostasia: 35 días en cadera y 12 días en rodilla. Evítalo con depuración <15.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de TEV en pacientes médicos agudos con riesgo, sin alto riesgo de sangrado",
+   "a": "10 mg VO una vez al día en el hospital y tras el alta, para un total de 31 a 39 días. Evítalo con depuración <15.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Enfermedad coronaria crónica o enfermedad arterial periférica (incluida tras revascularización de miembros inferiores): reducir eventos cardiovasculares y trombóticos mayores",
+   "a": "2,5 mg VO cada 12 h más ASA 75 a 100 mg al día, con o sin comida. Sin ajuste por depuración. En EAP tras revascularización, inicia cuando haya hemostasia.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Pediatría: tratamiento de TEV y reducción de su recurrencia, desde el nacimiento hasta menos de 18 años (tras al menos 5 días de anticoagulante parenteral)",
+   "a": "No aplica.",
+   "p": "Suspensión 1 mg/mL (o tabletas desde 30 kg), con comida:\nPeso (kg) | Dosis | Total al día\n2,6 a 2,9 | 0,8 mg cada 8 h | 2,4 mg\n3 a 3,9 | 0,9 mg cada 8 h | 2,7 mg\n4 a 4,9 | 1,4 mg cada 8 h | 4,2 mg\n5 a 6,9 | 1,6 mg cada 8 h | 4,8 mg\n7 a 7,9 | 1,8 mg cada 8 h | 5,4 mg\n8 a 8,9 | 2,4 mg cada 8 h | 7,2 mg\n9 a 9,9 | 2,8 mg cada 8 h | 8,4 mg\n10 a 11,9 | 3 mg cada 8 h | 9 mg\n12 a 29,9 | 5 mg cada 12 h | 10 mg\n30 a 49,9 | 15 mg una vez al día | 15 mg\n≥50 | 20 mg una vez al día | 20 mg\nMenores de 6 meses: solo si nacieron con ≥37 semanas, llevan 10 días de alimentación oral y pesan ≥2,6 kg. Duración: al menos 3 meses (hasta 12), o al menos 1 mes en trombosis por catéter en menores de 2 años (hasta 3). Si vomita en los primeros 30 min, repite la dosis. Mayores de 1 año: evítalo con TFGe <50 mL/min/1,73 m²; menores de 1 año: evítalo si la creatinina supera el percentil 97,5 para la edad.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Pediatría: tromboprofilaxis tras procedimiento de Fontan, desde 2 años",
+   "a": "No aplica.",
+   "p": "Suspensión 1 mg/mL, con o sin comida:\nPeso (kg) | Dosis\n7 a 7,9 | 1,1 mg cada 12 h\n8 a 9,9 | 1,6 mg cada 12 h\n10 a 11,9 | 1,7 mg cada 12 h\n12 a 19,9 | 2 mg cada 12 h\n20 a 29,9 | 2,5 mg cada 12 h\n30 a 49,9 | 7,5 mg una vez al día\n≥50 | 10 mg una vez al día",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Con depuración <15 mL/min evitar; 15 a 50: reducir la dosis en FA.",
-  "h": "Evitar en hepatopatía moderada a grave (Child-Pugh B o C).",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Vigilar la función renal."
+  "r": "Calcula la depuración con el peso real.\nDepuración (mL/min) | Dosis\nFA, >50 | 20 mg al día con la cena\nFA, ≤50 | 15 mg al día con la cena\nOtras indicaciones, ≥15 | Sin ajuste\nOtras indicaciones, <15 | Evítalo\nEAC o EAP (2,5 mg cada 12 h) | Sin ajuste\nDatos limitados con 15 a <30 y ninguno en diálisis.",
+  "h": "Evítalo en Child-Pugh B y C y en hepatopatía con coagulopatía.",
+  "e": "Úsalo solo si el beneficio justifica el riesgo; no se estudió la dosis en el embarazo y hay riesgo de sangrado obstétrico. En la práctica se prefiere heparina de bajo peso molecular (no contrastado aquí).",
+  "l": "Pasa a la leche en animales; en la práctica se evita (sección de lactancia no contrastada aquí).",
+  "g": "Vida media más larga (11 a 13 h); vigila la función renal."
  },
  "ci": [
-  "Sangrado activo",
-  "Hepatopatía con coagulopatía",
-  "Embarazo y lactancia",
-  "Prótesis valvular mecánica",
-  "Síndrome antifosfolípido triple positivo"
+  "Sangrado patológico activo",
+  "Hipersensibilidad grave al rivaroxabán (por ejemplo, anafilaxia)"
  ],
  "fr": [
-  "Sangrado",
+  "Sangrado menor",
   "Anemia",
-  "Equimosis",
-  "Náuseas"
+  "Dolor de espalda o de extremidades",
+  "Prurito"
  ],
  "gr": [
-  "Hemorragia mayor",
-  "Hematoma espinal con anestesia neuroaxial"
+  "Hemorragia mayor y mortal",
+  "Hematoma espinal o epidural",
+  "Trombosis al suspender de forma prematura",
+  "Reacciones de hipersensibilidad graves"
  ],
  "it": [
   [
-   "Inhibidores potentes de CYP3A4 y P-gp (ketoconazol, ritonavir)",
-   "evitar"
+   "Inhibidores combinados de P-gp y CYP3A potentes (ketoconazol, ritonavir)",
+   "Evítalos"
   ],
   [
-   "Inductores (rifampicina, carbamazepina, fenitoína)",
-   "bajan el efecto"
+   "Inductores combinados de P-gp y CYP3A (rifampicina, carbamazepina, fenitoína, hierba de San Juan)",
+   "Evítalos: bajan su efecto"
   ],
   [
-   "AINE, antiagregantes y ISRS",
-   "más sangrado"
+   "Otros anticoagulantes",
+   "Evita combinarlos"
+  ],
+  [
+   "AINE, ASA, inhibidores P2Y12, ISRS e IRSN",
+   "Más sangrado"
   ]
  ],
  "pres": [
-  "Tabletas 10, 15 y 20 mg"
+  "Tabletas recubiertas 2,5 mg, 10 mg, 15 mg y 20 mg",
+  "Suspensión oral 1 mg/mL (granulado para reconstituir)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Xarelto (rivaroxabán) tabletas y suspensión (DailyMed, Janssen, revisión 3/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610",
+   "b": "todas las indicaciones adultas y pediátricas, dosis por depuración, tablas pediátricas por peso (TEV y Fontan), comida, tabletas trituradas, cambios de anticoagulante, cirugía, contraindicaciones, advertencias en recuadro, hepatopatía, interacciones, reversión, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Rivaroxabán»: el sufijo «-xabán» marca a los inhibidores directos del factor Xa (rivaroxabán, apixabán, edoxabán).",
+ "pk": {
+  "abs": "10 mg: casi 100 % con o sin comida; 15 y 20 mg: deben tomarse con comida",
+  "vm": "5 a 9 h en jóvenes; 11 a 13 h en ancianos",
+  "met": "Hepático (CYP3A4/5 y CYP2J2); sustrato de P-gp",
+  "el": "Renal ≈66 % (un tercio sin cambios) y heces"
+ },
+ "pre": "Advertencias en recuadro: (1) suspenderlo antes de tiempo aumenta el riesgo de trombosis; (2) hematoma espinal o epidural con anestesia neuroaxial o punción lumbar. Para retirar un catéter epidural espera al menos 2 vidas medias (18 h en jóvenes, 26 h en ancianos). No se recomienda en prótesis valvular mecánica ni en síndrome antifosfolípido triple positivo (más trombosis; no contrastado en esta lectura).",
+ "mon": [
+  "Función renal antes de iniciar y periódicamente",
+  "Hemoglobina y signos de sangrado",
+  "Función hepática basal"
+ ],
+ "ant": "La etiqueta de Xarelto no nombra un antídoto específico; existe andexanet alfa para inhibidores del Xa (no contrastado aquí). Complejo protrombínico, CCP activado o factor VIIa pueden considerarse (no evaluados). Protamina y vitamina K no sirven. No se dializa.",
+ "com": [
+  "Xarelto"
+ ],
+ "pe": [
+  "15 y 20 mg van con comida; 2,5 y 10 mg no la necesitan.",
+  "Pasar de warfarina a rivaroxabán: inicia cuando el INR sea <3,0 en adultos (<2,5 en niños).",
+  "Suspéndelo al menos 24 h antes de un procedimiento con riesgo de sangrado."
+ ],
  "co": {
   "q": [
    "B01AF01"

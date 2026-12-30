@@ -26,56 +26,107 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Proteína básica (de origen del esperma de salmón) que se une a la heparina, ácida, y forma un complejo inactivo. Neutraliza por completo a la heparina no fraccionada y de forma parcial (cerca de 60 %) a las de bajo peso molecular.",
+ "mech": "Proteína pequeña muy básica (rica en arginina, con carga positiva) que se une por atracción iónica a la heparina, muy ácida, y forma un complejo estable sin actividad anticoagulante. Neutraliza por completo la heparina no fraccionada, pero solo en parte las heparinas de bajo peso molecular, porque las cadenas cortas que inhiben el factor Xa casi no se unen a ella. En exceso, la propia protamina tiene efecto anticoagulante. La inyección rápida libera histamina y tromboxano y puede dar hipotensión e hipertensión pulmonar.",
  "ind": [
   {
-   "i": "Reversión de heparina no fraccionada",
-   "a": "1 mg de protamina por cada 100 U de heparina administradas en las últimas 2 a 3 h (máximo 50 mg); infusión lenta (máximo 5 mg/min).",
-   "p": "Igual por unidades de heparina."
+   "i": "Sobredosis o reversión de heparina no fraccionada (incluida la reversión tras circulación extracorpórea)",
+   "a": "1 mg de protamina neutraliza al menos 100 U de heparina. Calcula según la heparina dada recientemente (en menos de 2,5 h, 1 mg por cada 100 U; guía Hopkins). La necesidad baja con el tiempo: a los 30 min de la heparina IV puede bastar la mitad de la dosis. Máximo 50 mg por dosis. Guía la dosis con pruebas de coagulación (TTPa o ACT). Tras cirugía cardíaca puede haber rebote de heparina de 30 min a 18 h después: vigila y repite pruebas.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta); en la práctica se calcula igual por unidades de heparina.",
+   "pr": "IV muy lenta en 10 min (máximo 50 mg). Se puede diluir en dextrosa al 5 % o solución salina 0,9 %, pero no guardes la dilución. Incompatible con algunas cefalosporinas y penicilinas: no la mezcles con otros fármacos. Ten vasopresores y equipo de reanimación listos.",
+   "f": "Etiqueta FDA (texto en Drugs.com); guía Johns Hopkins"
   },
   {
-   "i": "Reversión de enoxaparina",
-   "a": "1 mg por cada 1 mg de enoxaparina si pasaron <8 h (0,5 mg por cada 1 mg si pasaron 8 a 12 h), con efecto parcial."
+   "i": "Reversión de enoxaparina en sangrado (neutralización parcial; uso fuera de etiqueta, según guías institucionales)",
+   "a": "Según el tiempo desde la última dosis de enoxaparina:\nTiempo | Protamina\nMenos de 8 h | 1 mg por cada 1 mg de enoxaparina\n8 a 12 h | 0,5 mg por cada 1 mg\n12 h o más | Puede no ser necesaria\nSi el TTPa sigue prolongado 2 a 4 h después, segunda dosis de 0,5 mg por cada 1 mg. Máximo 50 mg por dosis en 10 min. Neutraliza solo en parte el efecto anti-Xa (cerca de 60 %, otras fuentes).",
+   "p": "No establecido en niños.",
+   "pr": "IV lenta, como arriba.",
+   "f": "UC San Diego Health; guía Johns Hopkins"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Si es necesario.",
-  "l": "No aplica.",
+  "e": "Categoría C; sin estudios en animales: úsala solo si es claramente necesaria (etiqueta).",
+  "l": "Se desconoce si pasa a la leche: precaución (etiqueta).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad conocida a protamina",
-  "Antecedente de anafilaxia a pescado o vasectomía (más riesgo, no contraindicación absoluta)"
+  "Intolerancia previa a la protamina",
+  "No usarla en sangrado sin uso previo de heparina"
  ],
  "fr": [
   "Hipotensión",
   "Bradicardia",
-  "Rubor",
-  "Disnea"
+  "Rubor y sensación de calor",
+  "Disnea",
+  "Náuseas y vómito"
  ],
  "gr": [
-  "Anafilaxia",
-  "Hipertensión pulmonar y colapso circulatorio con inyección rápida",
-  "Anticoagulación paradójica con dosis excesivas"
+  "Advertencia en recuadro: hipotensión grave, colapso cardiovascular, edema pulmonar no cardiogénico, vasoconstricción e hipertensión pulmonar",
+  "Anafilaxia o reacción anafilactoide, potencialmente mortal (más con exposición previa a protamina o insulina NPH)",
+  "Rebote de heparina con sangrado de 30 min a 18 h tras cirugía cardíaca",
+  "Efecto anticoagulante propio si se da en exceso"
  ],
  "it": [
   [
-   "Insulina NPH",
-   "mayor riesgo de reacción (contiene protamina)"
+   "Insulina NPH o protamina zinc, y algunos betabloqueadores con protamina",
+   "Sensibilización previa: más riesgo de anafilaxia"
+  ],
+  [
+   "Cefalosporinas y penicilinas",
+   "Incompatibilidad física: no mezclarlas"
   ]
  ],
  "pres": [
-  "Ampolla 50 mg/5 mL"
+  "Vial o ampolla 50 mg/5 mL (10 mg/mL)",
+  "Vial 250 mg/25 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de protamina sulfato inyectable USP 10 mg/mL (Drugs.com, texto de la etiqueta FDA, Fresenius Kabi, revisada 11/2024)",
+   "u": "https://drugs.com/pro/protamine-sulfate-injection.html",
+   "b": "advertencia en recuadro, indicación, dosis por unidades de heparina, máximo y velocidad, dilución, contraindicación, rebote de heparina, factores de riesgo, pediatría, embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Anticoagulation reversal guide (Johns Hopkins, Suburban Hospital, sin fecha)",
+   "u": "https://www.hopkinsmedicine.org/-/media/suburban-hospital/documents/for_physicians/anticoagulation_reversal_guide.pdf",
+   "b": "protamina 1 mg por 100 U de heparina dada en menos de 2,5 h; enoxaparina; máximo 50 mg en 10 min"
+  },
+  {
+   "t": "Enoxaparin Reversal (UC San Diego Health, Anticoagulation Guidelines, consultado 2026)",
+   "u": "https://health.ucsd.edu/for-health-care-professionals/anticoagulation-guidelines/lmwh/reversal/",
+   "b": "protamina para enoxaparina según horas desde la dosis y segunda dosis"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Protamina: del griego «prôtos» (primero) y «amina»: se creyó una de las proteínas más simples. Se extrae del esperma (milt) de salmón y otros peces.",
+ "pk": {
+  "abs": "IV; neutraliza la heparina en ≈5 min (guía Hopkins)",
+  "vm": "Más corta que la de la heparina: puede haber rebote de heparina (otras fuentes)",
+  "met": "No bien descrito",
+  "el": "No bien descrito"
+ },
+ "mon": [
+  "Presión arterial y oxigenación durante y después de la infusión",
+  "TTPa o ACT después de la dosis y luego según el riesgo de rebote",
+  "Sangrado"
+ ],
+ "pre": "Advertencia en recuadro. Factores de riesgo de reacción grave: dosis altas o repetidas, inyección rápida, exposición previa a protamina o a fármacos con protamina (insulina NPH), alergia al pescado, vasectomía o infertilidad masculina (anticuerpos antiprotamina), disfunción grave del ventrículo izquierdo e hipertensión pulmonar previa. Siempre IV lenta.",
+ "prep": "Viales de un solo uso a 10 mg/mL: 50 mg/5 mL y 250 mg/25 mL (este último solo para dosis grandes en cirugía). Guarda a 20 a 25 °C; no congelar.",
+ "com": [
+  "Protamina genérica"
+ ],
+ "pe": [
+  "1 mg por cada 100 U de heparina dada en las últimas horas; nunca más de 50 mg por dosis.",
+  "Con enoxaparina la reversión es parcial.",
+  "Lenta en 10 min: rápida da hipotensión y crisis pulmonar.",
+  "Pregunta por insulina NPH y alergia al pescado."
+ ],
  "co": {
   "q": [
    "V03AB14"

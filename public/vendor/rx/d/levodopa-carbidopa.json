@@ -4,7 +4,8 @@
  "g": [
   "Levodopa",
   "carbidopa",
-  "Sinemet"
+  "Sinemet",
+  "Carbidopa/levodopa"
  ],
  "atc": [
   "N04BA02"
@@ -25,62 +26,125 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "La levodopa cruza la barrera hematoencefálica y se convierte en dopamina; la carbidopa inhibe la descarboxilasa periférica y evita la dopamina fuera del cerebro (náuseas e hipotensión), con lo que se reduce la dosis necesaria.",
+ "mech": "La levodopa es el precursor inmediato de la dopamina: a diferencia de la dopamina, cruza la barrera hematoencefálica, y en las neuronas dopaminérgicas que quedan en el estriado la descarboxilasa de L-aminoácidos aromáticos la convierte en dopamina, reponiendo lo que falta en el Parkinson. La carbidopa inhibe esa descarboxilasa solo fuera del cerebro (no cruza la barrera), así menos levodopa se gasta en la periferia: se necesita menos dosis y hay menos náuseas, vómito e hipotensión. Se satura la descarboxilasa periférica con unos 70 a 100 mg/día de carbidopa.",
  "ind": [
   {
-   "i": "Enfermedad de Parkinson",
-   "a": "Iniciar con 100/25 mg VO (1 tableta) cada 8 h; subir cada 1 a 2 días según respuesta hasta lo mínimo eficaz. Dosis habituales 300 a 1.000 mg de levodopa al día."
+   "i": "Enfermedad de Parkinson, parkinsonismo posencefalítico y parkinsonismo sintomático tras intoxicación por monóxido de carbono o manganeso",
+   "a": "Dosis inicial habitual con tabletas 25/100 mg (carbidopa/levodopa): 1 tableta cada 8 h (75 mg/día de carbidopa). Subir 1 tableta cada día o cada 2 días según respuesta, hasta 8 tabletas al día.\nCon 10/100 mg: 1 tableta 3 o 4 veces al día (a menudo da poca carbidopa); subir hasta 8 tabletas al día (2 cada 6 h).\nMantenimiento: dar al menos 70 a 100 mg/día de carbidopa. Si hace falta más levodopa, pasar a 25/250 mg, subiendo media o una tableta cada día o cada 2 días, máximo 8 tabletas al día (2.000 mg de levodopa y 200 mg de carbidopa). Experiencia limitada con más de 200 mg/día de carbidopa.\nConversión desde levodopa sola: suspender la levodopa al menos 12 h antes y dar una dosis diaria que aporte ≈25 % de la levodopa previa: si tomaba <1.500 mg/día, 1 tableta 25/100 3 o 4 veces al día; si >1.500 mg/día, 1 tableta 25/250 3 o 4 veces al día.\nDiscinesias: reducir la dosis; el blefaroespasmo puede ser signo temprano de exceso.",
+   "p": "No establecido en niños; no recomendado en menores de 18 años (etiqueta).",
+   "pr": "Medir vitamina B6 antes de iniciar y en el seguimiento; suplementar si está baja. No suspender de golpe: en anestesia general se puede mantener mientras tolere la vía oral; si se interrumpe, vigilar síntomas tipo síndrome neuroléptico maligno y reanudar la dosis habitual apenas tolere la vía oral.",
+   "f": "Etiqueta FDA (Sinemet, DailyMed 2026)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Puede inhibir la lactancia.",
-  "g": "Iniciar bajo."
+  "r": "Sin ajuste específico en la etiqueta; precaución en enfermedad renal grave.",
+  "h": "Sin ajuste específico en la etiqueta; precaución en enfermedad hepática grave.",
+  "e": "Sin estudios adecuados; la levodopa cruza la placenta y en conejos causó malformaciones. Usar solo si el beneficio justifica el riesgo.",
+  "l": "La levodopa pasa a la leche humana; usar con precaución. Puede disminuir la producción de leche al bajar la prolactina.",
+  "g": "Iniciar bajo y titular despacio; más riesgo de alucinaciones, hipotensión ortostática y somnolencia."
  },
  "ci": [
-  "IMAO no selectivos (esperar 2 semanas)",
-  "Glaucoma de ángulo cerrado",
-  "Melanoma o lesiones cutáneas sospechosas"
+  "IMAO no selectivos (suspenderlos al menos 2 semanas antes); los IMAO-B selectivos (selegilina) sí se pueden usar a la dosis recomendada",
+  "Glaucoma de ángulo estrecho",
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
-  "Náuseas",
+  "Náuseas y vómito",
   "Hipotensión ortostática",
   "Discinesias",
-  "Alucinaciones",
-  "Somnolencia"
+  "Alucinaciones y confusión",
+  "Somnolencia",
+  "Orina, saliva o sudor oscuros"
  ],
  "gr": [
-  "Discinesias y fluctuaciones motoras con el tiempo",
-  "Psicosis",
-  "Ataques de sueño",
-  "Síndrome de abstinencia (hiperpirexia) si se suspende de golpe"
+  "Discinesias y fluctuaciones motoras con el uso prolongado",
+  "Psicosis y alucinaciones",
+  "Depresión con ideación suicida",
+  "Quedarse dormido durante actividades diarias (sin aviso)",
+  "Hiperpirexia y confusión tipo síndrome neuroléptico maligno al reducir o suspender de golpe",
+  "Sangrado digestivo alto en pacientes con antecedente de úlcera",
+  "Convulsiones por déficit de vitamina B6"
  ],
  "it": [
   [
-   "Antipsicóticos y metoclopramida",
-   "antagonizan el efecto"
+   "IMAO no selectivos",
+   "Contraindicados: crisis hipertensiva"
   ],
   [
-   "Hierro",
-   "baja la absorción"
+   "Selegilina",
+   "Hipotensión ortostática grave"
+  ],
+  [
+   "Antipsicóticos D2 (fenotiazinas, butirofenonas, risperidona) e isoniazida",
+   "Reducen el efecto de la levodopa"
+  ],
+  [
+   "Metoclopramida",
+   "Aumenta la biodisponibilidad pero empeora el control por bloqueo D2; evitar"
+  ],
+  [
+   "Fenitoína y papaverina",
+   "Pueden revertir el beneficio"
+  ],
+  [
+   "Reserpina y tetrabenazina (depletores de dopamina)",
+   "No recomendados"
+  ],
+  [
+   "Hierro y multivitamínicos con hierro",
+   "Reducen la absorción; separar"
+  ],
+  [
+   "Antihipertensivos",
+   "Hipotensión postural; ajustar"
+  ],
+  [
+   "Antidepresivos tricíclicos",
+   "Rara vez hipertensión y discinesia"
   ],
   [
    "Dieta alta en proteínas",
-   "compite por la absorción"
+   "Retrasa y reduce la absorción"
   ]
  ],
  "pres": [
-  "Tabletas 100/25 mg y 250/25 mg"
+  "Tabletas 25/100 mg (carbidopa/levodopa)",
+  "Tabletas 25/250 mg (en Estados Unidos ya no se comercializa la marca Sinemet de esta concentración)",
+  "Tabletas 10/100 mg (etiqueta FDA)",
+  "Tabletas de liberación prolongada (otras marcas)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Sinemet (carbidopa y levodopa) (DailyMed, Organon, revisión 7/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b17b028-964a-473c-823d-81423535bd66",
+   "b": "indicaciones, dosis inicial, titulación, máximos, conversión desde levodopa, vitamina B6, suspensión, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Levodopa» es la L-dopa (L, levógira, que desvía la luz polarizada a la izquierda, del latín «laevus», izquierdo) más «dopa», de dihidroxifenilalanina. «Carbidopa» une «carbi» (por su grupo hidrazina carboxílico, carbi-) y «dopa».",
+ "pk": {
+  "abs": "Oral; la comida rica en proteínas retrasa y reduce la absorción (los aminoácidos compiten por el transportador); la acidez gástrica alta retrasa el vaciamiento",
+  "vm": "Levodopa ≈50 min sola y ≈1,5 h con carbidopa",
+  "met": "Descarboxilación a dopamina (frenada en la periferia por la carbidopa) y O-metilación por COMT",
+  "el": "Renal, como metabolitos"
+ },
+ "mon": [
+  "Respuesta motora y discinesias",
+  "Presión arterial de pie y acostado",
+  "Somnolencia diurna y síntomas psiquiátricos",
+  "Vitamina B6 al inicio y periódicamente"
+ ],
+ "pre": "No suspendas ni reduzcas bruscamente (hiperpirexia y confusión tipo síndrome neuroléptico maligno), sobre todo si recibe antipsicóticos. En el hospitalizado en ayuno, busca la manera de mantener la dosis (por sonda si es posible). Evita metoclopramida, haloperidol y otros antipsicóticos típicos como antieméticos o para el delirium.",
+ "pe": [
+  "La dosis se expresa como carbidopa/levodopa: 25/100 es 25 mg de carbidopa y 100 mg de levodopa.",
+  "Menos de 70 a 100 mg/día de carbidopa deja náuseas; si las hay, a veces basta con subir la carbidopa.",
+  "Se toma lejos de comidas ricas en proteínas si hay fluctuaciones."
+ ],
  "co": {
   "q": [
    "N04BA02"

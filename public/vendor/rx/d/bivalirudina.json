@@ -1,0 +1,115 @@
+{
+ "id": "bivalirudina",
+ "n": "Bivalirudina",
+ "g": [
+  "Bivalirudina",
+  "bivalirudin",
+  "Angiomax",
+  "Angiox"
+ ],
+ "atc": [
+  "B01AE06"
+ ],
+ "cl": "Anticoagulante parenteral, inhibidor directo y reversible de la trombina (análogo sintético de la hirudina)",
+ "mc": "dti",
+ "us": [
+  "anticoag"
+ ],
+ "es": [
+  "cardio",
+  "uci",
+  "hemato",
+  "cxvasc"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "sangrado",
+  "alto_riesgo",
+  "ajuste_renal"
+ ],
+ "et": "«Bivalirudina» viene de «bivalente» (se une a dos sitios de la trombina) e «hirudina», el anticoagulante de la sanguijuela medicinal (Hirudo medicinalis), del que es un análogo sintético de 20 aminoácidos.",
+ "mech": "Se une directamente a la trombina en dos sitios: el sitio activo y el exositio 1 (donde la trombina reconoce la fibrina). Así inhibe tanto la trombina libre como la que está atrapada en el coágulo, sin necesitar antitrombina (a diferencia de la heparina). La propia trombina va rompiendo lentamente la molécula, por lo que la unión es reversible y la semivida corta (≈25 min). No causa ni empeora la trombocitopenia inducida por heparina, por eso es la opción en ICP de pacientes con TIH.",
+ "pk": {
+  "abs": "IV; efecto inmediato",
+  "vm": "≈25 min con función renal normal; más largo en falla renal",
+  "met": "Proteólisis (incluida la trombina) y eliminación renal",
+  "el": "Renal; depuración ≈21 % menor en falla renal moderada a grave y ≈70 % menor en diálisis; la hemodiálisis remueve ≈25 %"
+ },
+ "ind": [
+  {
+   "i": "Anticoagulación durante la intervención coronaria percutánea (ICP), incluidos pacientes con trombocitopenia inducida por heparina con o sin trombosis",
+   "a": "Bolo de 0,75 mg/kg IV, luego infusión de 1,75 mg/kg/h durante el procedimiento. Mide el ACT 5 min después del bolo; si hace falta, da un bolo adicional de 0,3 mg/kg. En IAM con elevación del ST considera continuar 1,75 mg/kg/h hasta 4 h después del procedimiento (reduce la trombosis aguda del stent).\nFalla renal: el bolo no cambia. Depuración <30 mL/min: infusión de 1 mg/kg/h. Hemodiálisis: 0,25 mg/kg/h.",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "pr": "Reconstituye cada frasco de 250 mg con 5 mL de agua estéril y gira suave hasta disolver. Retira 5 mL de una bolsa de 50 mL de DAD 5 % o SSN 0,9 % y agrega el contenido del frasco: 250 mg en 50 mL = 5 mg/mL. Ejemplo en 70 kg: bolo 52,5 mg = 10,5 mL; infusión 122,5 mg/h = 24,5 mL/h. Reconstituida, hasta 24 h refrigerada; diluida (0,5 a 5 mg/mL), 24 h a temperatura ambiente. No congelar.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Bolo igual en cualquier grado de falla renal. Depuración <30 mL/min: infusión de 1 mg/kg/h. Hemodiálisis: 0,25 mg/kg/h. Vigila el ACT.",
+  "h": "Sin ajuste (eliminación renal y proteolítica).",
+  "e": "Sin datos suficientes; úsala solo si el beneficio lo justifica.",
+  "l": "Se desconoce si pasa a la leche; es un péptido de semivida corta.",
+  "g": "Más riesgo de sangrado; ajusta por depuración."
+ },
+ "ci": [
+  "Sangrado mayor activo",
+  "Hipersensibilidad a la bivalirudina o a sus componentes"
+ ],
+ "fr": [
+  "Sangrado menor en el sitio de punción",
+  "Dolor de espalda",
+  "Náuseas",
+  "Hipotensión",
+  "Cefalea"
+ ],
+ "gr": [
+  "Sangrado mayor",
+  "Trombosis aguda del stent en ICP primaria del IAMCEST (1,2 % frente a 0,2 % con heparina); reducida al extender la infusión 4 h",
+  "Trombosis con braquiterapia γ intracoronaria",
+  "Anafilaxia (rara)"
+ ],
+ "it": [
+  [
+   "Heparina, HBPM, warfarina, trombolíticos e inhibidores IIb/IIIa",
+   "Más sangrado"
+  ],
+  [
+   "Warfarina (al pasar a ella)",
+   "La bivalirudina sube el INR: el INR no sirve para dosificar warfarina mientras se recibe"
+  ]
+ ],
+ "mon": [
+  "ACT 5 min después del bolo y según protocolo",
+  "Signos de sangrado y hemoglobina",
+  "Creatinina para ajustar la infusión"
+ ],
+ "ant": "No hay antídoto. Suspende la infusión: la coagulación vuelve a lo normal en ≈1 h con función renal normal, más en falla renal (otras fuentes). La hemodiálisis remueve ≈25 %.",
+ "pre": "No hay antídoto, pero la semivida es corta. En ICP primaria del IAMCEST hay más trombosis aguda del stent que con heparina: extiende la infusión hasta 4 h. Alarga el INR (falso aumento).",
+ "pres": [
+  "Polvo liofilizado para solución inyectable, frasco de 250 mg"
+ ],
+ "com": [
+  "Angiomax",
+  "Angiox"
+ ],
+ "pe": [
+  "Ventaja frente a la heparina en TIH: no interactúa con el factor plaquetario 4 ni con los anticuerpos de la TIH.",
+  "Las guías la usan también fuera de la ICP para tratar la TIH (dosis con TTPa; no contrastada aquí).",
+  "La heparina sí tiene antídoto (protamina); la bivalirudina no, pero dura poco."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de bivalirudina para inyección (DailyMed, Fresenius Kabi USA, actualización 8/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50975be1-6d1f-497c-b989-1825a0fae1a7",
+   "b": "indicación en ICP (incluida TIH), bolo, infusión, ACT, extensión en IAMCEST, ajuste renal y diálisis, reconstitución y estabilidad, contraindicaciones, advertencias, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30"
+}

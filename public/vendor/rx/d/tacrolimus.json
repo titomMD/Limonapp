@@ -30,62 +30,176 @@
   "cyp",
   "inmunosup"
  ],
- "mech": "Se une a la FKBP12 y el complejo inhibe la calcineurina, con lo que bloquea la activación de linfocitos T (IL-2). Margen terapéutico estrecho: se mide el nivel valle y se ajusta con frecuencia.",
+ "mech": "Inhibidor de la calcineurina. Entra al linfocito T y se une a la proteína FKBP12; el complejo bloquea la calcineurina (una fosfatasa dependiente de calcio), que ya no puede desfosforilar al factor NFAT. Sin NFAT en el núcleo no se transcriben IL-2 ni otras citocinas y el linfocito T no se activa ni prolifera. Es unas 10 a 100 veces más potente que la ciclosporina por mg. Su margen terapéutico es estrecho y su absorción muy variable, por eso se dosifica por nivel valle.",
  "ind": [
   {
-   "i": "Prevención del rechazo en trasplante",
-   "a": "Dosis inicial y niveles objetivo según el órgano y la fase (por ejemplo, 0,1 a 0,2 mg/kg al día VO en 2 tomas); controlar el nivel valle."
+   "i": "Profilaxis del rechazo en trasplante renal",
+   "a": "VO, dividido cada 12 h:\n- Con azatioprina: 0,2 mg/kg al día; nivel valle 7 a 20 ng/mL en meses 1 a 3 y 5 a 15 ng/mL en meses 4 a 12.\n- Con micofenolato e inducción con antagonista del receptor de IL-2: 0,1 mg/kg al día; nivel valle 4 a 11 ng/mL en meses 1 a 12.\nIV (solo si no tolera la VO): 0,03 a 0,05 mg/kg al día en infusión continua.",
+   "p": "0,3 mg/kg al día VO dividido cada 12 h (cápsulas o suspensión); nivel valle 5 a 20 ng/mL en meses 1 a 12.",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.15,
+    "int": "cada 12 h (0,3 mg/kg/día), luego por nivel valle",
+    "maxd": "según nivel valle"
+   },
+   "pr": "IV solo en infusión continua; pasar a VO en cuanto se tolere y dar la primera cápsula 8 a 12 h después de suspender la infusión.",
+   "f": "Etiqueta FDA (Prograf, 08/2023)"
+  },
+  {
+   "i": "Profilaxis del rechazo en trasplante hepático",
+   "a": "0,10 a 0,15 mg/kg al día VO dividido cada 12 h (con corticoides); nivel valle 5 a 20 ng/mL en meses 1 a 12.\nIV: 0,03 a 0,05 mg/kg al día en infusión continua (en adultos, el extremo bajo).",
+   "p": "0,15 a 0,2 mg/kg al día en cápsulas o 0,2 mg/kg al día en suspensión, dividido cada 12 h; nivel valle 5 a 20 ng/mL. IV: 0,03 a 0,05 mg/kg al día.",
+   "k": {
+    "lo": 0.075,
+    "hi": 0.1,
+    "int": "cada 12 h (0,15 a 0,2 mg/kg/día), luego por nivel",
+    "maxd": "según nivel valle"
+   },
+   "pr": "Infusión IV continua; primera dosis oral 8 a 12 h después de suspenderla.",
+   "f": "Etiqueta FDA (Prograf, 08/2023)"
+  },
+  {
+   "i": "Profilaxis del rechazo en trasplante cardiaco",
+   "a": "0,075 mg/kg al día VO dividido cada 12 h (con azatioprina o micofenolato); nivel valle 10 a 20 ng/mL en meses 1 a 3 y 5 a 15 ng/mL desde el mes 4.\nIV: 0,01 mg/kg al día en infusión continua.",
+   "p": "0,3 mg/kg al día VO dividido cada 12 h (0,1 mg/kg al día si recibió inducción con anticuerpos); nivel valle 5 a 20 ng/mL.",
+   "f": "Etiqueta FDA (Prograf, 08/2023)"
+  },
+  {
+   "i": "Profilaxis del rechazo en trasplante pulmonar",
+   "a": "0,075 mg/kg al día VO dividido cada 12 h (pueden necesitarse dosis mayores en fibrosis quística); nivel valle 10 a 15 ng/mL en meses 1 a 3 y 8 a 12 ng/mL en meses 4 a 12.\nIV: 0,01 a 0,03 mg/kg al día en infusión continua.",
+   "p": "0,3 mg/kg al día VO dividido cada 12 h (0,1 mg/kg al día con inducción con anticuerpos); nivel valle 10 a 20 ng/mL en semanas 1 a 2 y luego 10 a 15 ng/mL hasta el mes 12.",
+   "f": "Etiqueta FDA (Prograf, 08/2023)"
+  },
+  {
+   "i": "Dermatitis atópica moderada a grave que no responde o no tolera otros tratamientos (ungüento)",
+   "a": "Ungüento 0,03 % o 0,1 %: capa fina 2 veces al día en las zonas afectadas; suspender cuando se resuelva (etiqueta de Protopic, no abierta aquí; sin verificar).",
+   "p": "De 2 a 15 años: solo ungüento 0,03 % 2 veces al día. No usar en menores de 2 años (etiqueta de Protopic, no abierta aquí; sin verificar).",
+   "f": "Etiqueta de Protopic (sin verificar)"
+  },
+  {
+   "i": "Nefritis lúpica (esquema multiobjetivo con micofenolato), síndrome nefrótico resistente a corticoides, miastenia gravis y otras enfermedades autoinmunes (uso fuera de etiqueta, según KDIGO)",
+   "a": "Habitualmente 0,05 a 0,1 mg/kg al día VO dividido cada 12 h con nivel valle de 4 a 8 ng/mL (sin verificar).",
+   "f": "KDIGO (sin abrir aquí; sin verificar)"
   }
  ],
  "aj": {
-  "r": "Nefrotóxico: ajustar por niveles y creatinina.",
-  "h": "Reducir la dosis.",
-  "e": "Usar si es necesario.",
-  "l": "Evitar.",
-  "g": "Cautela."
+  "r": "No se dializa. En trasplante hepático, cardiaco o pulmonar con falla renal previa, iniciar en el extremo bajo del rango y reducir más si hace falta. Ajustar por nivel valle y creatinina; la nefrotoxicidad aguda depende del nivel (etiqueta).",
+  "h": "Falla hepática grave (Child-Pugh ≥10): puede necesitar dosis más bajas y vigilancia estrecha de niveles (etiqueta).",
+  "e": "Puede causar daño fetal (aborto, prematurez, bajo peso, malformaciones, hiperpotasemia y disfunción renal neonatal); se usa en trasplantadas cuando el beneficio lo justifica, con niveles estrechos (etiqueta).",
+  "l": "Pasa a la leche. Sopesar el beneficio de la lactancia frente a la necesidad materna (etiqueta).",
+  "g": "Ajustar por niveles; más riesgo de nefrotoxicidad y neurotoxicidad."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al tacrolimus",
+  "Hipersensibilidad al aceite de ricino polioxil 60 hidrogenado (HCO-60), que contiene la forma IV"
  ],
  "fr": [
-  "Temblor",
-  "Cefalea",
+  "Temblor, cefalea, parestesias, insomnio",
   "Hipertensión",
-  "Hiperpotasemia",
-  "Hiperglucemia"
+  "Hiperpotasemia, hipomagnesemia",
+  "Hiperglucemia",
+  "Diarrea, náuseas",
+  "Aumento de creatinina"
  ],
  "gr": [
-  "Nefrotoxicidad",
-  "Neurotoxicidad",
-  "Diabetes de novo",
-  "Infecciones y neoplasias",
-  "Prolongación del QT"
+  "Infecciones graves y neoplasias, incluido el trastorno linfoproliferativo postrasplante (advertencia en recuadro); más en receptores con serología negativa para Epstein-Barr",
+  "Nefrotoxicidad aguda y crónica",
+  "Neurotoxicidad: convulsiones, síndrome de encefalopatía posterior reversible (PRES)",
+  "Diabetes de novo postrasplante (más en afrodescendientes e hispanos)",
+  "Prolongación del QT y torsade de pointes; hipertrofia miocárdica",
+  "Microangiopatía trombótica y aplasia pura de células rojas",
+  "Anafilaxia con la forma IV"
  ],
  "it": [
   [
-   "Inhibidores de CYP3A4 (azoles, macrólidos, diltiazem, jugo de toronja)",
-   "suben los niveles"
+   "Inhibidores potentes de CYP3A (ketoconazol, claritromicina, ritonavir; también fluconazol, diltiazem, verapamilo, eritromicina)",
+   "Suben mucho los niveles: reducir la dosis y medir nivel. Con voriconazol o posaconazol, dar un tercio de la dosis al iniciar."
   ],
   [
-   "Inductores (rifampicina, carbamazepina, fenitoína, hierba de San Juan)",
-   "bajan los niveles"
+   "Inductores (rifampicina, fenitoína, carbamazepina, fenobarbital, hierba de San Juan)",
+   "Bajan los niveles: aumentar la dosis y medir nivel."
   ],
   [
-   "Fármacos nefrotóxicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Toronja (jugo o fruta)",
+   "Evitar: sube los niveles."
+  ],
+  [
+   "Ciclosporina",
+   "No usar juntas; suspender una al menos 24 h antes de iniciar la otra."
+  ],
+  [
+   "Micofenolato",
+   "Con tacrolimus la exposición al ácido micofenólico es mayor que con ciclosporina: ajustar."
+  ],
+  [
+   "Fármacos que prolongan el QT",
+   "Más riesgo de arritmia."
+  ],
+  [
+   "Diuréticos ahorradores de potasio, IECA, ARA II",
+   "Más hiperpotasemia."
+  ],
+  [
+   "Nefrotóxicos (aminoglucósidos, anfotericina, AINE, vancomicina)",
+   "Suman nefrotoxicidad."
+  ],
+  [
+   "Vacunas vivas",
+   "Evitar."
+  ],
+  [
+   "Cannabidiol",
+   "Puede subir los niveles: considerar reducir la dosis."
   ]
  ],
  "pres": [
-  "Cápsulas 0,5, 1 y 5 mg",
+  "Cápsulas 0,5, 1 y 5 mg (liberación inmediata)",
+  "Cápsulas de liberación prolongada (una vez al día; no intercambiables)",
+  "Ampolla 5 mg/mL",
+  "Gránulos para suspensión 0,2 y 1 mg",
   "Ungüento 0,03 % y 0,1 %"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Prograf (tacrolimus), información de prescripción (FDA, Astellas, revisada 08/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/050708s055,210115s007lbl.pdf",
+   "b": "indicaciones, dosis de adulto y pediátricas por órgano y niveles valle, dosis IV, preparación, falla renal y hepática, contraindicaciones, recuadro, advertencias, interacciones, vacunas, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «Tsukuba macrolide immunosuppressant»: se aisló de Streptomyces tsukubaensis, hallado en suelo de Tsukuba (Japón). La «t» de Tsukuba, «acrol» de macrólido e «imus» de inmunosupresor.",
+ "pk": {
+  "abs": "Oral variable y baja (media cercana a 20 a 25 %, sin verificar); la comida grasa la reduce: tomarlo siempre igual respecto a las comidas.",
+  "vm": "Larga y variable (unas 12 a 35 h según la población, sin verificar en la etiqueta abierta).",
+  "met": "Hepático e intestinal por CYP3A4 y CYP3A5 (los portadores de CYP3A5 funcional, más frecuentes en población afrodescendiente, necesitan más dosis); sustrato de glucoproteína P.",
+  "el": "Biliar y heces, sobre todo como metabolitos; muy poco renal. No se dializa."
+ },
+ "mon": [
+  "Nivel valle (justo antes de la dosis): 2 a 3 veces por semana al inicio y tras cada cambio de dosis o interacción",
+  "Creatinina, potasio, magnesio",
+  "Glucemia",
+  "Presión arterial",
+  "Electrocardiograma (QT) si hay riesgo",
+  "Serología y carga viral de Epstein-Barr y citomegalovirus según protocolo"
+ ],
+ "pre": "Advertencia en recuadro: infecciones graves y neoplasias; solo debe prescribirlo personal con experiencia en trasplante. Las presentaciones de liberación inmediata (Prograf) y prolongada (Advagraf, Envarsus) no son intercambiables mg por mg: un cambio por error puede causar rechazo o toxicidad. Tomarlo siempre a la misma hora y en la misma relación con las comidas.",
+ "prep": "Ampolla 5 mg/mL: diluir en SSN o dextrosa al 5 % a 0,004 a 0,02 mg/mL; usar envases de vidrio o polietileno y equipos sin PVC; desechar a las 24 h. No mezclar ni infundir junto con soluciones de pH ≥9 (aciclovir, ganciclovir). Solo en infusión continua. Gránulos: no espolvorear sobre comida; al convertir entre gránulos y cápsulas la dosis total diaria es la misma (etiqueta).",
+ "com": [
+  "Prograf",
+  "Advagraf",
+  "Protopic"
+ ],
+ "pe": [
+  "El nivel valle guía la dosis: un mismo mg/kg da niveles muy distintos entre pacientes.",
+  "Ante temblor nuevo, cefalea, hiperpotasemia o subida de creatinina, mide el nivel.",
+  "Al iniciar un azol, un macrólido o diltiazem, o al suspenderlos, el nivel cambia en pocos días.",
+  "Los pacientes afrodescendientes suelen necesitar dosis mayores (por CYP3A5) y tienen más diabetes postrasplante."
+ ],
  "co": {
   "q": [
    "L04AD02"

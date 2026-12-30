@@ -13,13 +13,20 @@
  "us": [
   "sepsis",
   "resp",
-  "snc_inf"
+  "snc_inf",
+  "itu",
+  "piel",
+  "abdominal",
+  "osea"
  ],
  "es": [
   "infecto",
   "uci",
   "medint",
-  "pediatria"
+  "pediatria",
+  "neonato",
+  "onco",
+  "hemato"
  ],
  "via": [
   "iv",
@@ -27,25 +34,58 @@
  ],
  "al": [
   "ajuste_renal",
-  "convulsiones"
+  "convulsiones",
+  "cdiff"
  ],
- "mech": "Cefalosporina con actividad frente a Pseudomonas aeruginosa y gramnegativos; poca actividad frente a grampositivos y anaerobios.",
+ "mech": "Cefalosporina de tercera generación que inhibe las PBP (sobre todo PBP3) y la síntesis de pared bacteriana (bactericida dependiente del tiempo). Su cadena lateral le da gran actividad contra Pseudomonas aeruginosa y otros gramnegativos, a costa de poca actividad contra grampositivos (estafilococo, neumococo) y nula contra anaerobios y enterococo. Las BLEE y AmpC la hidrolizan. Comparte cadena lateral con el aztreonam (alergia cruzada posible).",
  "ind": [
   {
-   "i": "Infecciones por Pseudomonas y gramnegativos (neumonía, sepsis, neutropenia febril)",
-   "a": "1 a 2 g IV cada 8 h; máximo 6 g al día.",
-   "p": "100 a 150 mg/kg al día cada 8 h; máximo 6 g al día."
+   "i": "Infecciones por gramnegativos sensibles, incluida Pseudomonas: respiratorias bajas (neumonía), piel, urinarias, septicemia, hueso y articulaciones, ginecológicas, intraabdominales y del sistema nervioso central (incluida meningitis)",
+   "a": "Usual: 1 g IV o IM cada 8 a 12 h. Neumonía no complicada o piel leve: 500 mg a 1 g cada 8 h. Infección urinaria no complicada: 250 mg cada 12 h; complicada: 500 mg cada 8 a 12 h. Hueso y articulación: 2 g IV cada 12 h. Ginecológicas o intraabdominales graves: 2 g IV cada 8 h. Meningitis o infecciones muy graves, también en inmunosuprimidos: 2 g IV cada 8 h. Ajuste renal según la tabla.",
+   "p": "Neonatos (0 a 4 semanas): 30 mg/kg IV cada 12 h. De 1 mes a 12 años: 30 a 50 mg/kg IV cada 8 h, máximo 6 g/día; la dosis alta en inmunosuprimidos, fibrosis quística o meningitis.",
+   "k": {
+    "lo": 30,
+    "hi": 50,
+    "int": "cada 8 h (desde 1 mes)",
+    "maxd": "2 g por dosis; 6 g al día"
+   },
+   "pr": "No mezclar con aminoglucósidos ni con vancomicina en la misma solución (incompatibles): dar por separado y lavar la línea. Estable 12 h a temperatura ambiente o 3 días refrigerada (1 a 40 mg/mL). No usar bicarbonato como diluyente.",
+   "f": "Etiqueta FDA (DailyMed, Fortaz)"
+  },
+  {
+   "i": "Neutropenia febril e infecciones graves en inmunosuprimidos",
+   "a": "Etiqueta: 2 g IV cada 8 h (infección muy grave o inmunosuprimido). IDSA 2010 advierte que ya no es confiable como monoterapia empírica por su poca actividad contra grampositivos y la resistencia creciente: se prefieren cefepima, piperacilina-tazobactam o carbapenémico.",
+   "p": "50 mg/kg IV cada 8 h, máximo 6 g/día (etiqueta, inmunosuprimidos).",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "cada 8 h",
+    "maxd": "2 g por dosis; 6 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed, Fortaz); IDSA 2010"
+  },
+  {
+   "i": "Infección pulmonar por Pseudomonas en fibrosis quística",
+   "a": "30 a 50 mg/kg IV cada 8 h, máximo 6 g/día (con función renal normal).",
+   "p": "30 a 50 mg/kg IV cada 8 h, máximo 6 g/día.",
+   "k": {
+    "lo": 30,
+    "hi": 50,
+    "int": "cada 8 h",
+    "maxd": "6 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed, Fortaz)"
   }
  ],
  "aj": {
-  "r": "Con depuración 31 a 50 mL/min: 1 g cada 12 h; 16 a 30: 1 g cada 24 h; 6 a 15: 500 mg cada 24 h.",
+  "r": "Etiqueta (se puede dar una carga de 1 g):\nDepuración (mL/min) | Mantenimiento\n31 a 50 | 1 g cada 12 h\n16 a 30 | 1 g cada 24 h\n6 a 15 | 500 mg cada 24 h\nMenos de 5 | 500 mg cada 48 h\nHemodiálisis | Carga de 1 g y luego 1 g después de cada sesión\nDiálisis peritoneal | Carga de 1 g y luego 500 mg cada 24 h (o 250 mg por cada 2 L de dializado)\nEn infecciones graves puede subirse 50 % la dosis o acortar el intervalo.",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "e": "Categoría B: sin daño en animales a dosis 40 veces la humana; sin estudios adecuados en humanos. Usar si es claramente necesaria.",
+  "l": "Pasa a la leche en concentraciones bajas; precaución.",
+  "g": "Ajustar por función renal."
  },
  "ci": [
-  "Alergia grave a cefalosporinas"
+  "Hipersensibilidad a ceftazidima u otras cefalosporinas"
  ],
  "fr": [
   "Flebitis",
@@ -53,30 +93,51 @@
   "Rash"
  ],
  "gr": [
-  "Encefalopatía y convulsiones en insuficiencia renal sin ajuste",
-  "Colitis por C. difficile",
-  "Anafilaxia"
+  "Neurotoxicidad en falla renal sin ajuste: convulsiones, estado epiléptico no convulsivo, encefalopatía, coma, asterixis, mioclonías",
+  "Anafilaxia (reacción cruzada con penicilinas hasta en 10 % de los alérgicos, según la etiqueta)",
+  "Colitis por Clostridioides difficile",
+  "Selección de gramnegativos resistentes (AmpC, BLEE)"
  ],
  "it": [
   [
    "Aminoglucósidos",
-   "nefrotoxicidad aditiva"
+   "No mezclar en la misma solución; nefrotoxicidad aditiva"
+  ],
+  [
+   "Vancomicina",
+   "Incompatibles en la misma línea: dar por separado y lavar"
   ],
   [
    "Cloranfenicol",
-   "antagonismo"
+   "Antagonismo in vitro; evitar la combinación"
+  ],
+  [
+   "Diuréticos de asa potentes",
+   "Pueden aumentar la nefrotoxicidad (otras fuentes)"
   ]
  ],
  "pres": [
-  "Vial 1 g y 2 g"
+  "Vial 1 g y 2 g (polvo para inyección)",
+  "Frasco de farmacia de 6 g (etiqueta FDA)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Fortaz (ceftazidima para inyección) (DailyMed, rev. ago 2018)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b55504e-38c5-fa0c-7766-ee68d38c041b",
+   "b": "indicaciones, dosis adulto, pediátrica y neonatal, ajuste renal y diálisis, preparación, estabilidad, contraindicaciones, advertencias, embarazo, farmacocinética"
+  },
+  {
+   "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
+   "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
+   "b": "ceftazidima ya no es confiable como monoterapia empírica"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DD02"
@@ -85,5 +146,29 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Ceftazidima» viene de cefalosporina (del hongo Cephalosporium) y de los grupos de su cadena lateral (aminotiazol y carboxipropilo, «-tazid-»).",
+ "pk": {
+  "abs": "IV o IM",
+  "vm": "≈1,9 h (IV) y 2 h (IM); se prolonga mucho en falla renal",
+  "met": "No se metaboliza",
+  "el": "Renal por filtración: 80 a 90 % sin cambios en 24 h. Unión a proteínas <10 %"
+ },
+ "prep": "Reconstituir con agua estéril para inyección (el frasco de farmacia de 6 g con 26 mL da 200 mg/mL; los viales de 1 y 2 g según el inserto). Al disolverse libera CO2: deja escapar el gas antes de cargar. Reconstituida dura 12 h a temperatura ambiente o 3 días refrigerada; puede oscurecerse sin perder potencia. No congelar. Fotoproteger el polvo.",
+ "mon": [
+  "Creatinina para ajustar la dosis",
+  "Estado neurológico en falla renal",
+  "Diarrea",
+  "Cultivos (resistencia emergente)"
+ ],
+ "pre": "Ajusta siempre por función renal: la acumulación da neurotoxicidad. No cubre bien grampositivos ni anaerobios. Las enterobacterias con AmpC pueden volverse resistentes durante el tratamiento.",
+ "com": [
+  "Fortaz",
+  "Tazicef"
+ ],
+ "pe": [
+  "Es la cefalosporina con más actividad antipseudomonas, pero la más débil contra estafilococo y neumococo: no la uses sola si sospechas grampositivos.",
+  "La alergia cruzada con aztreonam se debe a la cadena lateral idéntica.",
+  "En neutropenia febril la IDSA prefiere cefepima, piperacilina-tazobactam o un carbapenémico."
+ ]
 }

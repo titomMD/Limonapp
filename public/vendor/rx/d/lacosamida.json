@@ -25,22 +25,37 @@
   "convulsiones",
   "ajuste_renal"
  ],
- "mech": "Potencia la inactivación lenta de los canales de sodio. Disponible IV con la misma dosis que la oral, útil cuando no se puede dar la vía oral.",
+ "mech": "Potencia la inactivación lenta de los canales de sodio dependientes de voltaje (a diferencia de fenitoína y carbamazepina, que actúan sobre la inactivación rápida). Así estabiliza las membranas hiperexcitables sin bloquear la actividad normal. Ese mismo efecto sobre el sodio cardíaco explica la prolongación del PR.",
  "ind": [
   {
-   "i": "Epilepsia focal (monoterapia o adyuvante)",
-   "a": "Iniciar con 50 mg cada 12 h (IV o VO); subir 100 mg por semana hasta 100 a 200 mg cada 12 h. Carga IV opcional de 200 mg."
+   "i": "Crisis de inicio focal (1 mes de edad o más) en monoterapia o adyuvante; crisis tonicoclónicas generalizadas primarias como adyuvante (4 años o más)",
+   "a": "17 años o más:\nEsquema | Inicio | Aumento semanal | Mantenimiento\nMonoterapia (solo focales) | 100 mg cada 12 h | 50 mg cada 12 h | 150 a 200 mg cada 12 h\nAdyuvante | 50 mg cada 12 h | 50 mg cada 12 h | 100 a 200 mg cada 12 h\nOpción: carga única de 200 mg bajo supervisión médica y 12 h después la dosis de inicio. Máximo recomendado 200 mg cada 12 h.",
+   "p": "1 mes a menos de 17 años (VO o IV, misma dosis salvo que se indique):\nPeso | Inicio | Mantenimiento\n50 kg o más | 50 mg cada 12 h | 100 a 200 mg cada 12 h (como adulto)\n30 a menos de 50 kg | 1 mg/kg cada 12 h | 2 a 4 mg/kg cada 12 h\n11 a menos de 30 kg | 1 mg/kg cada 12 h | 3 a 6 mg/kg cada 12 h\n6 a menos de 11 kg (solo focales) | 1 mg/kg cada 12 h | 3 a 6 mg/kg cada 12 h\nMenos de 6 kg (solo focales) | VO 3,75 mg/kg cada 12 h, o IV 2,5 mg/kg cada 8 h | VO 3,75 a 7,5 mg/kg cada 12 h; IV 2,5 a 5 mg/kg cada 8 h\nSubir 1 mg/kg cada 12 h cada semana si hace falta. Carga opcional (alternativa): 30 a menos de 50 kg 4 mg/kg; 11 a menos de 30 kg 4,5 mg/kg; menos de 6 kg sin carga.",
+   "k": {
+    "lo": 1,
+    "hi": 6,
+    "int": "cada 12 h (inicio 1 mg/kg; mantenimiento según peso)",
+    "maxd": "200 mg por dosis"
+   },
+   "pr": "IV solo cuando la vía oral no es posible por un tiempo. Infundir en 30 a 60 min (en adultos se permite en 15 min si hace falta; en niños no se recomienda menos de 30 min). Se puede dar sin diluir o diluida en SSN 0,9 %, DAD 5 % o lactato de Ringer; usar la dilución en 4 h a temperatura ambiente. ECG antes de iniciar si hay enfermedad proarrítmica o fármacos que prolonguen el PR.",
+   "f": "Etiqueta FDA de Vimpat (accessdata.fda.gov, abr 2023)"
+  },
+  {
+   "i": "Estado epiléptico establecido, segunda o tercera línea (uso fuera de etiqueta, según revisión de Curr Opin Crit Care 2019)",
+   "a": "Carga 200 a 400 mg IV; mantenimiento 200 a 300 mg IV cada 12 h. La revisión no da velocidad de infusión; la etiqueta permite 15 min en adultos.",
+   "f": "Curr Opin Crit Care 2019;25:638 (tabla 1)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: máximo 300 mg al día.",
-  "h": "Máximo 300 mg al día en hepatopatía leve o moderada.",
-  "e": "Datos limitados.",
-  "l": "Evitar o vigilar.",
-  "g": "Iniciar bajo."
+  "r": "Leve a moderada: sin ajuste. Grave (depuración menor de 30 mL/min) o enfermedad renal terminal: bajar la dosis máxima 25 % (≈300 mg al día). Hemodiálisis: considerar suplemento de hasta 50 % tras una sesión de 4 h (etiqueta).",
+  "h": "Leve o moderada: bajar la dosis máxima 25 % (≈300 mg al día). Grave: no se recomienda (etiqueta).",
+  "e": "Datos humanos insuficientes; toxicidad en el desarrollo en animales a exposiciones clínicas. Existe registro de embarazo.",
+  "l": "Pasa a la leche: vigilar sedación excesiva en el lactante.",
+  "g": "Ajustar por función renal y hepática; vigilar mareo y PR."
  },
  "ci": [
-  "Bloqueo AV de segundo o tercer grado sin marcapasos"
+  "La etiqueta FDA no tiene contraindicaciones",
+  "Bloqueo AV de segundo o tercer grado conocido sin marcapasos (ficha europea, otras fuentes)"
  ],
  "fr": [
   "Mareo",
@@ -49,27 +64,65 @@
   "Náuseas"
  ],
  "gr": [
-  "Prolongación del PR y bloqueo AV",
-  "Fibrilación auricular",
-  "Reacciones cutáneas graves"
+  "Prolongación del PR dependiente de la dosis, bloqueo AV, bradicardia y taquiarritmia ventricular",
+  "Fibrilación o aleteo auricular (sobre todo en neuropatía diabética o enfermedad cardiovascular)",
+  "Síncope (sobre todo con más de 400 mg al día)",
+  "Mareo y ataxia (más con más de 400 mg al día)",
+  "Ideación suicida",
+  "DRESS",
+  "Crisis por retiro brusco"
  ],
  "it": [
   [
-   "Otros fármacos que prolongan el PR (betabloqueadores, verapamilo, amiodarona)",
-   "más riesgo de bloqueo"
+   "Fármacos que prolongan el PR o bloquean el nodo AV (betabloqueadores, verapamilo, diltiazem, digoxina, amiodarona, otros bloqueadores de sodio)",
+   "Más riesgo de bloqueo AV: ECG antes y después de titular"
+  ],
+  [
+   "Inhibidores potentes de CYP3A4 o CYP2C9 en insuficiencia renal o hepática",
+   "Pueden subir mucho la exposición; considerar bajar la dosis"
   ]
  ],
  "pres": [
   "Tabletas 50, 100, 150 y 200 mg",
-  "Ampolla 200 mg/20 mL"
+  "Solución IV 200 mg/20 mL (10 mg/mL)",
+  "Solución oral 10 mg/mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Vimpat (lacosamida) tabletas, inyectable y solución oral (FDA, accessdata.fda.gov, rev. abr 2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/022253s050%2C022254s040%2C022255s032lbl.pdf",
+   "b": "indicaciones, dosis de adulto y pediátricas por peso, carga, administración IV, renal, hepática, advertencias, farmacocinética"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "lacosamida en estado epiléptico: carga 200 a 400 mg IV, mantenimiento 200 a 300 mg cada 12 h"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Termina en «-amida» porque la molécula es una amida derivada del aminoácido D-serina (un «aminoácido funcionalizado»); el origen de la primera parte del nombre no está documentado en las fuentes consultadas.",
+ "pk": {
+  "abs": "Oral ≈100 %, sin efecto de la comida; IV con la misma dosis",
+  "vm": "≈13 h; estado estable en ≈3 días",
+  "met": "O-desmetilación por CYP3A4, CYP2C9 y CYP2C19 a un metabolito inactivo",
+  "el": "Renal ≈95 % (sin cambios y como metabolito); unión a proteínas menor de 15 %"
+ },
+ "mon": [
+  "ECG basal y tras titular si hay cardiopatía o fármacos que prolongan el PR",
+  "Mareo, ataxia y síncope",
+  "Estado de ánimo",
+  "Función renal y hepática para la dosis máxima"
+ ],
+ "pe": [
+  "La IV y la VO se dan a la misma dosis: el paso de una a otra es directo.",
+  "Casi sin interacciones farmacocinéticas: útil en pacientes polimedicados.",
+  "La solución oral contiene aspartamo (cuidado en fenilcetonuria)."
+ ],
  "co": {
   "q": [
    "N03AX18"

@@ -43,29 +43,83 @@
  },
  "ind": [
   {
-   "i": "Infección urinaria complicada y pielonefritis",
-   "a": "750 mg VO o IV una vez al día por 5 días, o 250 mg al día por 10 días.",
-   "p": "La etiqueta de EE. UU. no autoriza levofloxacino en menores de 18 años para infección urinaria. En niños de 6 meses o más solo lo indica para profilaxis posexposición de ántrax por inhalación y para plaga (porque en animales jóvenes dañó el cartílago): menos de 50 kg, 8 mg/kg cada 12 h (máximo 250 mg por dosis); 50 kg o más, 500 mg una vez al día. Duración: 60 días en ántrax y 10 a 14 días en plaga.",
+   "i": "Neumonía nosocomial (incluida la asociada al ventilador)",
+   "a": "750 mg VO o IV cada 24 h por 7 a 14 días.",
+   "p": "No aprobado en menores de 18 años salvo ántrax y peste (etiqueta).",
+   "pr": "IV: 250 a 500 mg en 60 min y 750 mg en 90 min; nunca en bolo ni en infusión rápida (hipotensión).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Neumonía adquirida en la comunidad",
+   "a": "500 mg cada 24 h por 7 a 14 días, o 750 mg cada 24 h por 5 días (VO o IV).",
+   "p": "No aprobado en menores de 18 años salvo ántrax y peste (etiqueta).",
+   "pr": "IV: 250 a 500 mg en 60 min y 750 mg en 90 min; nunca en bolo ni en infusión rápida (hipotensión).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección complicada de piel y tejidos blandos",
+   "a": "750 mg cada 24 h por 7 a 14 días.",
+   "p": "No aprobado en menores de 18 años salvo ántrax y peste (etiqueta).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección no complicada de piel y tejidos blandos",
+   "a": "500 mg cada 24 h por 7 a 10 días.",
+   "p": "No aprobado en menores de 18 años salvo ántrax y peste (etiqueta).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección urinaria complicada y pielonefritis aguda",
+   "a": "750 mg VO o IV cada 24 h por 5 días, o 250 mg cada 24 h por 10 días.",
+   "p": "No aprobado en menores de 18 años salvo ántrax y peste (etiqueta).",
+   "f": "Etiqueta FDA",
+   "pr": "IV: 250 a 500 mg en 60 min y 750 mg en 90 min; nunca en bolo ni en infusión rápida (hipotensión)."
+  },
+  {
+   "i": "Infección urinaria no complicada",
+   "a": "250 mg VO una vez al día por 3 días. Reservar para quien no tenga alternativa.",
+   "p": "No indicado en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Prostatitis bacteriana crónica",
+   "a": "500 mg VO una vez al día por 28 días.",
+   "p": "No indicado en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Exacerbación bacteriana aguda de bronquitis crónica y sinusitis bacteriana aguda (solo si no hay otra opción)",
+   "a": "Bronquitis: 500 mg cada 24 h por 7 días. Sinusitis: 750 mg cada 24 h por 5 días, o 500 mg cada 24 h por 10 a 14 días.",
+   "p": "No aprobado en menores de 18 años salvo ántrax y peste (etiqueta).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Ántrax por inhalación (posexposición) y peste",
+   "a": "500 mg cada 24 h: ántrax 60 días; peste 10 a 14 días. Inicia lo antes posible tras la exposición.",
+   "p": "Desde 6 meses: <50 kg, 8 mg/kg cada 12 h (máximo 250 mg por dosis); ≥50 kg, 500 mg cada 24 h. Ántrax 60 días; peste 10 a 14 días. Con tabletas solo desde 30 kg (30 a <50 kg: 250 mg cada 12 h). No estudiado más allá de 14 días en niños salvo ántrax.",
    "k": {
     "lo": 8,
     "hi": 8,
     "int": "VO o IV cada 12 h, solo ántrax posexposición o plaga en menores de 50 kg (etiqueta FDA)",
     "maxd": "250 mg"
-   }
+   },
+   "f": "Etiqueta FDA"
   },
   {
-   "i": "Infección urinaria no complicada",
-   "a": "250 mg VO una vez al día por 3 días. Reservar para quien no tenga alternativa.",
-   "p": "No indicado en menores de 18 años (etiqueta)."
+   "i": "Erradicación de H. pylori de rescate con sensibilidad confirmada a levofloxacino (uso fuera de etiqueta, según ACG 2024)",
+   "a": "Levofloxacino 500 mg VO cada 24 h más amoxicilina 1 g cada 12 h (o metronidazol 500 mg cada 12 h) más IBP a dosis estándar cada 12 h, cuando ya se usaron la cuádruple con bismuto o la triple con rifabutina.",
+   "p": "No aplica.",
+   "f": "ACG 2024"
   },
   {
-   "i": "Prostatitis bacteriana crónica",
-   "a": "500 mg VO una vez al día por 28 días.",
-   "p": "No indicado en menores de 18 años (etiqueta)."
+   "i": "Clamidia urogenital (alternativa) (uso fuera de etiqueta, según CDC 2021)",
+   "a": "500 mg VO cada 24 h por 7 días.",
+   "p": "No aplica.",
+   "f": "CDC 2021"
   }
  ],
  "aj": {
-  "r": "Ajuste según la depuración de creatinina (mL/min):\nDepuración | Si usas 750 mg | Si usas 500 mg\n20 a 49 | 750 mg cada 48 h | 500 mg de carga y luego 250 mg al día\n10 a 19 | 750 mg y luego 500 mg cada 48 h | 500 mg de carga y luego 250 mg cada 48 h\nVerifica la tabla completa en la etiqueta.",
+  "r": "Ajuste por depuración (mL/min); hemodiálisis y diálisis peritoneal no lo retiran, no hace falta dosis extra tras diálisis:\nEsquema | 20 a 49 | 10 a 19 | Hemodiálisis o DPCA\n750 mg cada 24 h | 750 mg cada 48 h | 750 mg y luego 500 mg cada 48 h | 750 mg y luego 500 mg cada 48 h\n500 mg cada 24 h | 500 mg y luego 250 mg cada 24 h | 500 mg y luego 250 mg cada 48 h | 500 mg y luego 250 mg cada 48 h\n250 mg cada 24 h | Sin ajuste | 250 mg cada 48 h (sin ajuste en cistitis no complicada) | Sin datos",
   "h": "Sin ajuste.",
   "e": "Evitar salvo que no haya alternativa; la etiqueta resume que no fue teratogénico en ratas a dosis altas, pero no hay estudios adecuados en embarazadas.",
   "l": "Etiqueta: no se recomienda amamantar durante el tratamiento; la madre puede extraerse la leche y desecharla durante el tratamiento y 2 días después de la última dosis.",
@@ -159,9 +213,24 @@
    "t": "Etiqueta de Levaquin (drugs.com), consultada antes de la etiqueta oficial",
    "u": "https://www.drugs.com/pro/levaquin.html",
    "b": "dosis, seguridad"
+  },
+  {
+   "t": "Etiqueta de Levaquin (levofloxacino tabletas) (FDA accessdata, revisada 10/2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020634s070lbl.pdf",
+   "b": "tabla de dosis y duración por indicación, dosis pediátricas de ántrax y peste por peso, tabla renal completa, diálisis, contraindicación, recuadro"
+  },
+  {
+   "t": "Resumen de la guía ACG 2024 de H. pylori (UIC Drug Information Group, enero 2025)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2025-2/january-2025-faqs/what-are-the-latest-guideline-recommendations-for-the-treatment-of-helicobacter-pylori-infection-in-the-u-s/",
+   "b": "terapia triple con levofloxacino de rescate"
+  },
+  {
+   "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
+   "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
+   "b": "levofloxacino como alternativa en clamidia"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01MA12"
@@ -196,5 +265,6 @@
   ],
   "mas": 18,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Solución IV 5 mg/mL lista para infundir (bolsa de 500 mg/100 mL o 750 mg/150 mL). No mezclar con otros fármacos en la misma vía; no dar con soluciones que contengan magnesio por la misma línea (otras fuentes)."
 }

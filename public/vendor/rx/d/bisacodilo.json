@@ -24,52 +24,106 @@
   "rectal"
  ],
  "al": [],
- "mech": "Se convierte por las bacterias del colon en un metabolito que estimula el plexo mientérico y aumenta el peristaltismo y la secreción de agua y electrolitos. Efecto a las 6 a 12 h (VO) y a los 15 a 60 min (rectal).",
+ "mech": "Laxante estimulante del grupo difenilmetano. Es un profármaco: en el intestino lo hidrolizan esterasas y bacterias del colon a su forma activa (BHPM), que estimula directamente los plexos nerviosos de la mucosa del colon, aumenta el peristaltismo propulsivo y favorece la secreción de agua y electrolitos a la luz. Por eso actúa sobre todo en el colon y tarda 6 a 12 h por vía oral; por vía rectal actúa en 15 a 60 min.",
  "ind": [
   {
-   "i": "Estreñimiento y preparación intestinal",
-   "a": "5 a 10 mg VO por la noche; supositorio de 10 mg en la mañana.",
-   "p": "6 a 11 años: 5 mg VO o supositorio de 5 a 10 mg; mayores de 12 años: dosis de adulto."
+   "i": "Estreñimiento ocasional",
+   "a": "VO: 5 a 15 mg (1 a 3 tabletas) una vez al día, de preferencia en la noche (efecto en 6 a 12 h). No más de 1 semana sin indicación médica. No mastiques ni tritures la tableta y no la tomes 1 h antes o después de antiácidos o leche (se disuelve la cubierta y da cólicos).",
+   "p": "12 años o más: igual que el adulto. 6 a <12 años: 5 mg (1 tableta) una vez al día. Menores de 6 años: solo por indicación médica (etiqueta OTC).",
+   "f": "Etiqueta FDA de venta libre tabletas (DailyMed)"
+  },
+  {
+   "i": "Estreñimiento ocasional: vía rectal (supositorio 10 mg)",
+   "a": "1 supositorio de 10 mg al día; introdúcelo por la punta y retenlo 15 a 20 min. Efecto en 15 min a 1 h.",
+   "p": "12 años o más: 1 supositorio (10 mg). 6 a <12 años: medio supositorio (5 mg) al día. Menores de 6 años: la etiqueta no da dosis (menores de 2 años, consultar al médico).",
+   "f": "Etiqueta de venta libre Dulcolax supositorio (Drugs.com)"
+  },
+  {
+   "i": "Estreñimiento funcional en niños, mantenimiento por tiempo limitado (ESPGHAN y NASPGHAN 2014)",
+   "a": "Ver estreñimiento ocasional.",
+   "p": "3 a 9 años: 5 mg al día; 10 a 11 años: 5 a 10 mg al día; 12 años o más: 5 a 15 mg al día, VO, por tiempo limitado como segunda línea después del polietilenglicol.",
+   "f": "Manual MSD (datos ESPGHAN y NASPGHAN 2014)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
+  "r": "Sin ajuste (absorción mínima).",
   "h": "Sin ajuste.",
-  "e": "Se usa si es necesario.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "e": "Pregunta al médico antes de usarlo (etiqueta OTC); absorción mínima, se usa por periodos cortos.",
+  "l": "Pregunta al médico antes de usarlo (etiqueta OTC); la forma activa casi no pasa a la leche.",
+  "g": "Riesgo de deshidratación e hipopotasemia con uso repetido."
  },
  "ci": [
-  "Obstrucción intestinal",
-  "Abdomen agudo",
+  "Dolor abdominal, náuseas o vómito sin diagnóstico (consulta antes; sospecha de obstrucción o abdomen agudo)",
+  "Obstrucción intestinal, íleo o abdomen agudo",
   "Deshidratación grave"
  ],
  "fr": [
   "Cólico abdominal",
   "Diarrea",
-  "Náuseas"
+  "Sensación de desmayo",
+  "Irritación rectal con el supositorio"
  ],
  "gr": [
-  "Desequilibrio electrolítico con uso prolongado",
-  "Dependencia del colon (controvertida)"
+  "Deshidratación e hipopotasemia con abuso",
+  "Sangrado rectal (suspende y consulta)"
  ],
  "it": [
   [
-   "Antiácidos y leche",
-   "alteran la cubierta entérica; separar 1 h"
+   "Antiácidos, leche, IBP",
+   "Disuelven la cubierta entérica antes de tiempo: cólico e irritación gástrica; sepáralos 1 h"
+  ],
+  [
+   "Diuréticos y corticoides",
+   "Más riesgo de hipopotasemia con uso prolongado"
   ]
  ],
  "pres": [
-  "Tabletas 5 mg",
+  "Tabletas de liberación retardada 5 mg",
   "Supositorio 10 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 0
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de bisacodilo 5 mg tabletas de liberación retardada, Drug Facts (DailyMed, Cardinal Health 107, actualizada 14 abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49cb9a34-4c76-48c5-92c0-39e0ffc805c3",
+   "b": "dosis oral en adultos y niños, advertencias, interacción con antiácidos y leche"
+  },
+  {
+   "t": "Manual MSD para profesionales: tabla de tratamiento del estreñimiento en niños (datos de Tabbers et al., ESPGHAN y NASPGHAN, J Pediatr Gastroenterol Nutr 2014)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/treatment-of-constipation-in-children",
+   "b": "dosis pediátricas de desimpactación y mantenimiento: PEG, lactulosa, bisacodilo oral, sen, aceite mineral, glicerina, enemas"
+  },
+  {
+   "t": "Dulcolax supositorio (bisacodilo 10 mg), Drug Facts (Drugs.com, actualizada 24 mar 2026)",
+   "u": "https://www.drugs.com:443/pro/dulcolax-suppository.html",
+   "b": "dosis rectal por edad, inicio de acción, advertencias"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre químico abreviado: bis-acetoxifenil-(2-piridil)metano, «bis» por los dos grupos acetoxifenilo y «-codilo» de acetil.",
+ "pk": {
+  "abs": "Mínima; la tableta tiene cubierta entérica para liberarse en el colon",
+  "vm": "BHPM ≈16 h (otras fuentes)",
+  "met": "Hidrólisis intestinal a BHPM y glucuronidación",
+  "el": "Heces; poca cantidad en orina como glucurónido"
+ },
+ "mon": [
+  "Potasio si el uso es repetido",
+  "Suspende si no hay deposición o hay sangrado rectal"
+ ],
+ "pre": "Suspende y consulta si hay sangrado rectal, si no hay deposición tras usarlo o si necesitas laxante más de 1 semana.",
+ "com": [
+  "Dulcolax"
+ ],
+ "pe": [
+  "Dalo en la noche: el efecto llega en la mañana (6 a 12 h).",
+  "El supositorio actúa en minutos, útil cuando el problema es la ampolla rectal llena.",
+  "Es la base de muchos esquemas de preparación intestinal junto con polietilenglicol."
+ ],
  "co": {
   "q": [
    "A06AB02"

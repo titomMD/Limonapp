@@ -22,63 +22,126 @@
   "vo"
  ],
  "al": [],
- "mech": "Aumenta la permeabilidad de la membrana del parásito al calcio y causa contracción y parálisis del tegumento. Activo contra trematodos (esquistosomiasis) y cestodos (teniasis, neurocisticercosis).",
+ "mech": "Aumenta de forma rápida la permeabilidad de la membrana del parásito al calcio (actúa sobre canales TRP del helminto): el gusano se contrae, se paraliza y su tegumento se vacuoliza, lo que lo expone al sistema inmune del huésped. Activo contra trematodos (Schistosoma, Clonorchis, Opisthorchis) y cestodos (Taenia, cisticercos).",
  "ind": [
   {
-   "i": "Teniasis",
-   "a": "5 a 10 mg/kg VO en una dosis.",
-   "p": "Igual por kg."
+   "i": "Esquistosomiasis (todas las especies de Schistosoma)",
+   "a": "20 mg/kg VO tres veces en un solo día, con 4 a 6 h entre dosis.",
+   "p": "Desde 1 año de edad: igual, 20 mg/kg por dosis, 3 dosis en un día.",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "3 dosis en un solo día, cada 4 a 6 h",
+    "maxd": "60 mg/kg en el día"
+   },
+   "pr": "Tragar con agua durante las comidas; no masticar ni dejar en la boca (sabor amargo). La tableta de 600 mg se parte en cuartos de 150 mg. En menores de 6 años se puede triturar o dispersar en comida semisólida o líquido y dar en la hora siguiente.",
+   "f": "Etiqueta FDA (DailyMed, Biltricide)"
   },
   {
-   "i": "Esquistosomiasis",
-   "a": "40 mg/kg en una a dos dosis (hasta 60 mg/kg en 2 a 3 dosis según la especie).",
-   "p": "Igual por kg."
+   "i": "Clonorquiasis y opistorquiasis (duelas hepáticas)",
+   "a": "25 mg/kg VO tres veces en un solo día, con 4 a 6 h entre dosis.",
+   "p": "Desde 1 año: 25 mg/kg por dosis, 3 dosis en un día.",
+   "k": {
+    "lo": 25,
+    "hi": 25,
+    "int": "3 dosis en un solo día, cada 4 a 6 h",
+    "maxd": "75 mg/kg en el día"
+   },
+   "pr": "Igual que en esquistosomiasis.",
+   "f": "Etiqueta FDA (DailyMed, Biltricide)"
   },
   {
-   "i": "Neurocisticercosis (especialista)",
-   "a": "50 mg/kg al día en 3 tomas por 15 días, con corticoide."
+   "i": "Neurocisticercosis parenquimatosa viable con más de 2 quistes, combinado con albendazol (uso fuera de etiqueta, según IDSA y ASTMH 2017)",
+   "a": "50 mg/kg al día VO (en estudios, en 3 tomas) más albendazol 15 mg/kg al día, por 10 a 14 días. Corticoide antes de iniciar. Fondo de ojo antes. No dar si hay hidrocefalia no tratada o encefalitis cisticercosa.\nLos antiepilépticos inductores y los corticoides bajan sus niveles; la cimetidina los sube.",
+   "p": "Mismas dosis por kg que en adultos.",
+   "k": {
+    "lo": 16.7,
+    "hi": 16.7,
+    "int": "cada 8 h (50 mg/kg al día) por 10 a 14 días",
+    "maxd": "50 mg/kg al día"
+   },
+   "f": "IDSA y ASTMH 2017"
+  },
+  {
+   "i": "Teniasis intestinal (uso fuera de etiqueta)",
+   "a": "5 a 10 mg/kg VO en dosis única (sin verificar).",
+   "p": "Igual por kg (sin verificar).",
+   "f": "Sin fuente verificada en esta revisión"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Reducir en hepatopatía grave.",
-  "e": "Se puede usar tras evaluación.",
-  "l": "Evitar el día del tratamiento y 72 h después.",
+  "h": "Child-Pugh B o C: exposición mucho mayor y más prolongada; vigilar efectos adversos.",
+  "e": "Dos ensayos aleatorizados y otros datos no muestran aumento de malformaciones, aborto ni malos desenlaces. En neurocisticercosis, la guía IDSA sugiere diferir el antiparasitario hasta después del parto.",
+  "l": "Pasa a la leche en niveles bajos; datos limitados, valorar riesgo y beneficio. La etiqueta actual no exige suspender 72 h.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Cisticercosis ocular",
-  "Hipersensibilidad"
+  "Hipersensibilidad",
+  "Cisticercosis ocular (la muerte del parásito daña el ojo)",
+  "Uso con inductores fuertes de CYP3A (rifampicina)"
  ],
  "fr": [
-  "Mareo",
+  "Malestar general, cefalea, mareo",
+  "Dolor abdominal y náuseas",
   "Somnolencia",
-  "Dolor abdominal",
-  "Cefalea"
+  "Fiebre y urticaria"
  ],
  "gr": [
-  "Reacción inflamatoria por muerte de parásitos (edema cerebral en neurocisticercosis)"
+  "Reacción inflamatoria por muerte de parásitos (convulsiones, edema cerebral en neurocisticercosis)",
+  "Daño ocular en cisticercosis ocular",
+  "Arritmias"
  ],
  "it": [
   [
-   "Rifampicina y carbamazepina",
-   "bajan mucho los niveles"
+   "Rifampicina e inductores fuertes de CYP3A",
+   "Contraindicado: niveles muy bajos"
   ],
   [
-   "Dexametasona",
-   "baja los niveles"
+   "Inductores moderados (efavirenz), carbamazepina, fenitoína, dexametasona",
+   "Bajan los niveles"
+  ],
+  [
+   "Ketoconazol, cimetidina, jugo de toronja",
+   "Suben los niveles"
   ]
  ],
  "pres": [
-  "Tabletas 600 mg"
+  "Tabletas 600 mg ranuradas en cuartos"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Biltricide (praziquantel) 600 mg (DailyMed, Bayer, dic 2023, actualizada mar 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34ce1cdd-648e-4f1e-8512-bf3d4cc22eb9",
+   "b": "esquistosomiasis y duelas hepáticas, administración, contraindicaciones, advertencias, interacciones, farmacocinética, hepatopatía, embarazo, lactancia"
+  },
+  {
+   "t": "Diagnosis and Treatment of Neurocysticercosis: 2017 Clinical Practice Guidelines (IDSA y ASTMH, Am J Trop Med Hyg 2018)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928844",
+   "b": "dosis de albendazol y praziquantel en neurocisticercosis, corticoide, cuándo no dar antiparasitario, fondo de ojo, monitoreo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Cerca de 80 %; pico en 1 a 3 h; gran primer paso hepático",
+  "vm": "0,8 a 1,5 h (más larga en hepatopatía moderada o grave)",
+  "met": "Hepático extenso por CYP450 (CYP3A)",
+  "el": "Renal 80 %, casi todo como metabolitos"
+ },
+ "pre": "Puede empeorar enfermedad del SNC por esquistosomiasis o cisticercosis: valorar en epilepsia y hospitalizar si hay cisticercosis cerebral. Puede ser menos eficaz en esquistosomiasis aguda y empeorarla. Vigilar arritmias.",
+ "mon": [
+  "Signos neurológicos en neurocisticercosis",
+  "Fondo de ojo antes de tratar cisticercosis"
+ ],
+ "pe": [
+  "Antes de tratar neurocisticercosis: fondo de ojo y descartar hidrocefalia o edema difuso.",
+  "El corticoide se inicia antes del antiparasitario para frenar la inflamación por muerte del quiste."
+ ],
  "co": {
   "q": [
    "P02BA01"

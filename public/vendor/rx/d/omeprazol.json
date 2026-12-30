@@ -40,32 +40,45 @@
   {
    "i": "Úlcera duodenal activa",
    "a": "20 mg una vez al día durante 4 semanas; algunos requieren 4 semanas más. Tómalo antes de las comidas, con la cápsula entera.",
-   "p": "No hay indicación pediátrica en úlcera."
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Erradicación de Helicobacter pylori (úlcera duodenal)",
    "a": "Triple: omeprazol 20 mg, amoxicilina 1.000 mg y claritromicina 500 mg, los tres cada 12 h durante 10 días; si hay úlcera al iniciar, sigue omeprazol 20 mg al día otros 18 días. Doble: omeprazol 40 mg una vez al día más claritromicina 500 mg cada 8 h durante 14 días, y luego omeprazol 20 mg al día 14 días más si hay úlcera.",
-   "p": "—"
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Úlcera gástrica benigna activa",
    "a": "40 mg una vez al día durante 4 a 8 semanas.",
-   "p": "—"
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Reflujo gastroesofágico sintomático, esofagitis erosiva y su mantenimiento",
    "a": "Reflujo sintomático: 20 mg una vez al día hasta 4 semanas. Esofagitis erosiva: 20 mg una vez al día durante 4 a 8 semanas. Mantenimiento: 20 mg una vez al día (estudios hasta 12 meses).",
-   "p": "2 a 16 años: 10 mg una vez al día si pesa de 10 a menos de 20 kg y 20 mg una vez al día si pesa 20 kg o más (reflujo hasta 4 semanas; esofagitis 4 a 8 semanas; mantenimiento sin tope de estudios mayor de 12 meses)."
+   "p": "1 mes a <1 año (esofagitis erosiva, suspensión): 3 a <5 kg, 2,5 mg; 5 a <10 kg, 5 mg; ≥10 kg, 10 mg, una vez al día hasta 6 semanas. 1 a 16 años (reflujo sintomático hasta 4 semanas; esofagitis 4 a 8 semanas; mantenimiento, estudios hasta 12 meses): 5 a <10 kg, 5 mg; 10 a <20 kg, 10 mg; ≥20 kg, 20 mg, una vez al día. En menores de 1 año no está establecido para reflujo sintomático ni mantenimiento.",
+   "f": "Etiqueta FDA cápsulas (DailyMed) y Prilosec suspensión (rev. 3/2024)",
+   "pr": "Cápsula entera antes de comer. Si no puede tragarla: abre la cápsula sobre 1 cucharada de compota de manzana fría, mezcla y trágala enseguida con agua, sin masticar los gránulos. Suspensión por sonda nasogástrica (calibre 6 o más): sobre de 2,5 mg en 5 mL de agua (o de 10 mg en 15 mL) en jeringa de punta de catéter, agita, deja espesar 2 a 3 min, agita y pasa en menos de 30 min; lava con la misma cantidad de agua."
   },
   {
    "i": "Condiciones hipersecretoras (Zollinger-Ellison)",
    "a": "Inicio 60 mg una vez al día; ajusta según el paciente. Dosis mayores de 80 mg al día se dividen. Se han usado hasta 120 mg tres veces al día.",
-   "p": "—"
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Hemorragia digestiva alta por úlcera, después de la hemostasia endoscópica (ACG 2021; no figura en la etiqueta)",
+   "i": "Hemorragia digestiva alta por úlcera, después de la hemostasia endoscópica (uso fuera de etiqueta, según ACG 2021)",
    "a": "ACG 2021, rec. 13 (fuerte, evidencia moderada a alta): IBP en dosis altas (80 mg al día o más) durante 3 días después de una hemostasia endoscópica exitosa. Continuo: 80 mg IV en bolo y luego 8 mg/h (la mejor evidencia). Intermitente: 80 mg en bolo y luego 40 mg dos a cuatro veces al día, oral o IV (la dosis óptima no es segura; en Occidente se prefieren las dosis totales mayores). Rec. 14 (débil): en pacientes de alto riesgo, sigue con IBP dos veces al día hasta 2 semanas después de la endoscopia. Rec. 4: no hay recomendación a favor ni en contra del IBP antes de la endoscopia. El esquema de 40 mg IV una o dos veces al día que se usa como profilaxis de úlcera de estrés no es el de la guía.",
-   "p": "La guía ACG es para adultos. En niños: 0,7 a 1 mg/kg IV al día, máximo 40 mg (otras fuentes; no contrastado aquí)."
+   "p": "La guía ACG es para adultos y no da dosis pediátrica.",
+   "f": "ACG 2021"
+  },
+  {
+   "i": "Profilaxis de sangrado digestivo por estrés en paciente crítico con factores de riesgo (uso fuera de etiqueta, según SCCM y ASHP 2024)",
+   "a": "Dosis baja: hasta 40 mg al día, enteral o IV (vial IV disponible en Colombia). SCCM y ASHP 2024: dar profilaxis solo con factores de riesgo (coagulopatía, choque, hepatopatía crónica; en neurocríticos se sugiere), con IBP o antagonista H2 a dosis bajas, enteral o IV, y suspender cuando el riesgo desaparece o antes del traslado fuera de UCI. Con nutrición enteral, solo si hay un factor de riesgo.",
+   "p": "La guía es para adultos.",
+   "f": "SCCM y ASHP 2024"
   }
  ],
  "aj": {
@@ -164,9 +177,24 @@
    "t": "ACG: guía de hemorragia digestiva alta y úlcera, Am J Gastroenterol 2021;116:899 (PDF aportado por Esteban)",
    "u": "https://doi.org/10.14309/ajg.0000000000001245",
    "b": "IBP en dosis altas tras hemostasia endoscópica (rec. 4, 13 y 14; pp.911 a 912)"
+  },
+  {
+   "t": "SCCM y ASHP: guía de prevención de sangrado digestivo por estrés en adultos críticos (Crit Care Med 2024;52(8):e421)",
+   "u": "https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib",
+   "b": "a quién dar profilaxis, IBP o antagonista H2, dosis bajas recomendadas, cuándo suspender"
+  },
+  {
+   "t": "Prilosec (omeprazol) etiqueta FDA, suspensión de liberación retardada (Drugs.com, rev. 3/2024)",
+   "u": "https://www.drugs.com/pro/Prilosec.html",
+   "b": "dosis de 1 mes a <1 año y de 1 a 16 años por peso; administración por sonda"
+  },
+  {
+   "t": "StatPearls: Omeprazole (NCBI Bookshelf, 2024)",
+   "u": "https://ncbi.nlm.nih.gov/books/NBK539786",
+   "b": "dosis pediátrica por peso; sin dosis fuera de etiqueta"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "A02BC01"

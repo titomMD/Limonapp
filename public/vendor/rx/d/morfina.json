@@ -29,36 +29,77 @@
  "al": [
   "depresor_snc",
   "alto_riesgo",
-  "ajuste_renal"
+  "ajuste_renal",
+  "abuso",
+  "hipotension"
  ],
  "et": "«Morfina» se llama así por Morfeo, el dios griego de los sueños (Friedrich Sertürner, 1804, la nombró «morphium»).",
  "mech": "Agonista puro del receptor opioide μ. Al activar el receptor cierra canales de calcio presinápticos, abre canales de potasio postsinápticos e hiperpolariza la neurona, lo que reduce la transmisión del dolor en la médula y su percepción en el cerebro. El mismo mecanismo explica la depresión respiratoria, el estreñimiento, la miosis y las náuseas.",
  "pk": {
-  "abs": "IV: biodisponibilidad total. Oral con gran primer paso hepático (≈25 %, otras fuentes)",
+  "abs": "IV: biodisponibilidad total. Oral con gran primer paso hepático: se necesitan 3 a 6 mg orales para igualar 1 mg parenteral (etiqueta)",
   "vm": "2 a 3 h",
   "met": "Hepático: glucuronidación a M3G (inactivo) y M6G (activo)",
   "el": "Renal; los metabolitos se acumulan en falla renal"
  },
  "ind": [
   {
-   "i": "Dolor lo bastante intenso como para requerir un opioide y en el que otras opciones no bastan",
-   "a": "IV directa lenta: 0,1 a 0,2 mg/kg cada 4 h según necesidad, usando la dosis mínima eficaz (etiqueta). Titula según respuesta y reevalúa el dolor, la sedación y la frecuencia respiratoria. Otras vías y dosis habituales (otras fuentes; no contrastado aquí): IV 2 a 5 mg cada 4 h titulando; SC o IM 5 a 10 mg cada 4 h; VO liberación inmediata 5 a 10 mg cada 4 h.",
-   "p": "La etiqueta indica que la seguridad y eficacia en menores de 18 años no están establecidas. En práctica pediátrica se usan 0,05 a 0,1 mg/kg IV por dosis cada 4 h titulando (otras fuentes; no contrastado aquí)."
+   "i": "Dolor agudo intenso, incluido el posoperatorio inmediato, que requiere opioide (bolos IV, SC o IM)",
+   "a": "IV: etiqueta FDA (sulfato), 0,1 a 0,2 mg/kg cada 4 h según necesidad, con la dosis mínima eficaz. Ficha AEMPS (hidrocloruro): IV 2,5 a 15 mg inyectados lentamente en 4 a 5 min; SC o IM 5 a 20 mg cada 4 h, en general 10 mg al inicio. Titula según dolor, sedación y frecuencia respiratoria; el paciente debe permanecer acostado.",
+   "p": "Etiqueta FDA: seguridad y eficacia no establecidas en menores de 18 años para la forma IV. Ficha AEMPS: SC o IM 0,1 a 0,2 mg/kg cada 4 h; IV 0,05 a 0,1 mg/kg muy lentamente; en ambos casos sin superar 15 mg en 24 h.",
+   "k": {
+    "lo": 0.05,
+    "hi": 0.1,
+    "int": "IV muy lenta, cada 4 h",
+    "maxd": "Máximo 15 mg en 24 h (ficha AEMPS)"
+   },
+   "pr": "IV directa lenta en 4 a 5 min; si hace falta, diluir con agua estéril o NaCl 0,9 %. Usar en cuanto se abre la ampolla.",
+   "f": "Etiqueta FDA (DailyMed, Hospira, oct 2026); Ficha técnica AEMPS (B. Braun, oct 2024)"
+  },
+  {
+   "i": "Infusión IV continua (dolor posoperatorio, dolor crónico intenso o dolor oncológico)",
+   "a": "Ritmo inicial de 0,8 a 10 mg/h; puede darse una dosis de carga de 15 mg o más. Mantenimiento de 0,8 a 80 mg/h (ocasionalmente hasta 150 mg/h en pacientes tolerantes; en crisis de dolor oncológico se han usado 275 a 440 mg/h). Solo con monitoreo y naloxona disponible.",
+   "p": "Dolor crónico intenso: 0,04 a 0,07 mg/kg/h; mantenimiento 0,025 a 1,79 mg/kg/h. Analgesia posoperatoria: mantenimiento de 0,01 a 0,04 mg/kg/h. Neonatos: no exceder 0,015 a 0,02 mg/kg/h (eliminación más lenta y mayor sensibilidad del SNC).",
+   "pr": "Diluir en NaCl 0,9 % o agua estéril para inyección; bomba de infusión.",
+   "f": "Ficha técnica AEMPS"
+  },
+  {
+   "i": "Dolor del infarto agudo de miocardio y disnea por insuficiencia ventricular izquierda con edema pulmonar",
+   "a": "Infarto: 2 a 15 mg IV lentos, con dosis adicionales de 1 a 3 mg hasta cada 5 min según respuesta. En el edema pulmonar usar las dosis IV bajas y vigilar la presión. Evitar si hay hipotensión o choque.",
+   "f": "Ficha técnica AEMPS"
+  },
+  {
+   "i": "Analgesia durante el trabajo de parto y ansiedad ligada a procedimientos quirúrgicos (premedicación)",
+   "a": "Parto: 10 mg SC o IM. Premedicación: dosis SC o IM habituales (5 a 20 mg; en general 10 mg). Tener naloxona para el recién nacido (depresión respiratoria neonatal).",
+   "f": "Ficha técnica AEMPS"
+  },
+  {
+   "i": "Analgesia neuroaxial: epidural e intratecal (solo especialistas, con soluciones sin conservante)",
+   "a": "Epidural lumbar: 5 mg; si hace falta, 1 a 2 mg adicionales a la hora; máximo 10 mg en 24 h. Intratecal lumbar: 0,2 a 1 mg en 24 h. Vigilar al menos 24 h tras la dosis (depresión respiratoria tardía).",
+   "p": "No usar por vía epidural ni intratecal en niños (ficha AEMPS).",
+   "pr": "Comprobar la posición de la aguja o el catéter antes de la dosis epidural. Contraindicado con infección en el sitio o coagulopatía grave.",
+   "f": "Ficha técnica AEMPS"
+  },
+  {
+   "i": "Dolor agudo o crónico por vía oral (tabletas de liberación inmediata)",
+   "a": "Pacientes sin tolerancia a opioides: 15 a 30 mg VO cada 4 h según necesidad, titulando con la menor dosis eficaz. Desde morfina parenteral: se necesitan 3 a 6 mg orales por cada 1 mg parenteral. Para suspender tras uso prolongado: bajar no más de 10 a 25 % de la dosis diaria cada 2 a 4 semanas.",
+   "p": "Solo en pacientes de 50 kg o más con dolor agudo: 15 mg cada 4 h según necesidad, sin pasar de 30 mg como dosis inicial. No recomendadas por debajo de 50 kg; no establecidas para dolor crónico en niños.",
+   "f": "Etiqueta FDA (morfina tabletas, Hikma, rev 12/2025)"
   }
  ],
  "aj": {
-  "r": "La etiqueta advierte que M3G y M6G pueden acumularse a niveles mucho más altos en falla renal. Reduce la dosis y espacia el intervalo, o prefiere fentanilo o hidromorfona (otras fuentes para la elección).",
-  "h": "En cirrosis baja la depuración y sube la semivida; no hay estudios en hepatopatía grave. Reduce la dosis (otras fuentes).",
-  "e": "El uso prolongado en el embarazo puede causar síndrome de abstinencia neonatal. En el trabajo de parto puede causar depresión respiratoria neonatal: ten naloxona disponible.",
-  "l": "La morfina pasa a la leche (relación leche/plasma del área bajo la curva 2,5:1 en un estudio). Vigila sedación y problemas de respiración o de alimentación del lactante; usa la dosis más baja y por poco tiempo.",
+  "r": "La etiqueta advierte que M3G y M6G pueden acumularse a niveles mucho más altos en falla renal. Empezar con dosis menores de lo habitual y titular despacio vigilando sedación, respiración y presión (etiqueta oral). La ficha AEMPS solo pide precaución, sin cifras. Muchos clínicos prefieren fentanilo o hidromorfona en falla renal avanzada (sin cifra en las fuentes revisadas).",
+  "h": "En cirrosis baja la depuración y sube la semivida: empezar con dosis menores y titular despacio (etiqueta, sin cifras).",
+  "e": "Atraviesa la placenta. El uso prolongado causa síndrome de abstinencia neonatal; en el parto puede causar depresión respiratoria neonatal: ten naloxona disponible.",
+  "l": "Pasa a la leche (relación leche/plasma 2,5:1 en un estudio). Vigila sedación y problemas para respirar o alimentarse en el lactante; usa la dosis más baja y por poco tiempo.",
   "g": "Mayor sensibilidad: empieza por el extremo bajo del rango. La depresión respiratoria es el riesgo principal."
  },
  "ci": [
-  "Depresión respiratoria significativa",
+  "Depresión respiratoria significativa o enfermedad respiratoria obstructiva grave",
   "Asma aguda o grave en un entorno sin monitoreo ni equipo de reanimación",
   "Obstrucción digestiva conocida o sospechada, incluido el íleo paralítico",
   "Uso de IMAO o dentro de los 14 días previos",
-  "Hipersensibilidad a la morfina"
+  "Hipersensibilidad a la morfina u otros opioides",
+  "Vía epidural o intratecal: infección en el sitio de punción o alteración grave de la coagulación"
  ],
  "fr": [
   "Náuseas y vómito",
@@ -130,9 +171,19 @@
    "t": "Etiqueta de morfina sulfato inyectable (IV) (DailyMed, Hospira, Inc., Oct 16, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be420e8b-bcb0-49b5-bb4d-1df8b9959809",
    "b": "dosis IV inicial, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría"
+  },
+  {
+   "t": "Ficha técnica Morfina B. Braun 10 mg/mL y 20 mg/mL solución inyectable (hidrocloruro de morfina; AEMPS CIMA, revisión oct 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/42221/FichaTecnica_42221.html",
+   "b": "dosis SC, IM, IV, infusión, epidural e intratecal en adultos y niños, neonatos, dilución, contraindicaciones, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de morfina sulfato tabletas de liberación inmediata (DailyMed, Hikma, rev 12/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699",
+   "b": "dosis oral inicial, conversión parenteral a oral, retiro, pediatría de 50 kg o más"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N02AA01"
@@ -151,5 +202,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Ampollas de hidrocloruro de morfina 10 mg/mL (en Colombia, del Fondo Nacional de Estupefacientes). Ojo: 10 mg de hidrocloruro equivalen a 7,6 mg de morfina base; las dosis de la ficha AEMPS están en mg de hidrocloruro y las de la etiqueta FDA en mg de sulfato. Diluir si hace falta con agua estéril o NaCl 0,9 %; administrar en cuanto se abre y desechar el sobrante."
 }

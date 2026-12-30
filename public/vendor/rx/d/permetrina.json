@@ -23,45 +23,94 @@
   "topica"
  ],
  "al": [],
- "mech": "Piretroide sintético que prolonga la apertura de los canales de sodio del parásito y causa parálisis y muerte; trata escabiosis y pediculosis. Repetir a los 7 días.",
+ "mech": "Piretroide sintético que se une a los canales de sodio dependientes de voltaje de la membrana nerviosa del ácaro o el piojo y retrasa su cierre: la despolarización prolongada causa parálisis y muerte. Se absorbe muy poco por la piel humana (2 % o menos) y se hidroliza rápido a metabolitos inactivos.",
  "ind": [
   {
-   "i": "Escabiosis",
-   "a": "Crema al 5 % en todo el cuerpo desde el cuello (cuero cabelludo incluido en niños pequeños y ancianos); dejar 8 a 14 h y lavar; repetir a los 7 días."
+   "i": "Escabiosis (Sarcoptes scabiei), desde los 2 meses de edad",
+   "a": "Crema al 5 %: masajear en toda la piel de la cabeza a las plantas (el CDC indica desde el cuello hacia abajo en adultos). Usualmente 30 g bastan para un adulto. Lavar con baño o ducha a las 8 a 14 h. Una aplicación suele ser curativa (etiqueta); el CDC sugiere repetir a las 2 semanas si persisten síntomas o se ven ácaros vivos. Tratar a la vez a los contactos y lavar ropa y sábanas.",
+   "p": "2 meses o más: igual, incluyendo cuero cabelludo, sienes y frente en lactantes. Menores de 2 meses: no establecido.",
+   "pr": "Aplicar en piel limpia y seca, con énfasis entre los dedos, muñecas, axilas, genitales y bajo las uñas.",
+   "f": "Etiqueta FDA (DailyMed); CDC 2021"
   },
   {
-   "i": "Pediculosis",
-   "a": "Loción al 1 % en cabello húmedo por 10 min; repetir en 7 a 10 días."
+   "i": "Escabiosis costrosa (noruega), junto con ivermectina oral (según CDC 2021)",
+   "a": "Permetrina 5 % en todo el cuerpo a diario por 7 días y luego 2 veces por semana hasta la curación, más ivermectina 200 mcg/kg los días 1, 2, 8, 9 y 15 (y 22 y 29 si es grave).",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Pediculosis púbica (ladillas)",
+   "a": "Permetrina al 1 % en crema de enjuague sobre las zonas afectadas; lavar a los 10 minutos. Revisar a la semana y repetir si hay piojos o liendres en la unión del pelo con la piel.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Pediculosis de la cabeza",
+   "a": "Permetrina al 1 % en el cabello lavado y húmedo por 10 minutos y enjuagar; repetir a los 7 a 10 días (sin verificar).",
+   "p": "Desde los 2 meses (sin verificar).",
+   "f": "Sin fuente verificada en esta revisión"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Preferido en embarazo.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "e": "Sin daño fetal en animales; usar si es claramente necesaria. El CDC la prefiere en embarazo para escabiosis.",
+  "l": "No se sabe si pasa a la leche; la etiqueta sugiere considerar suspender la lactancia temporalmente. El CDC la prefiere en lactancia.",
+  "g": "Sin ajuste; en ancianos incluir cuero cabelludo si hay lesiones (sin verificar)."
  },
  "ci": [
-  "Hipersensibilidad a piretroides o crisantemos"
+  "Hipersensibilidad a permetrina, otros piretroides o piretrinas"
  ],
  "fr": [
-  "Prurito transitorio",
-  "Eritema"
+  "Ardor o picor transitorio (10 %)",
+  "Prurito (7 %)",
+  "Eritema, adormecimiento, hormigueo"
  ],
  "gr": [
-  "Persistencia del prurito por semanas (no es falla)"
+  "Persistencia del prurito por 2 a 4 semanas tras curar (reacción al ácaro muerto, no es falla)",
+  "Hipersensibilidad",
+  "Convulsiones (reportes raros, no confirmados)"
  ],
  "pres": [
   "Crema 5 %",
-  "Loción 1 %"
+  "Loción o crema de enjuague 1 %"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de permetrina crema 5 % (DailyMed, Perrigo / Bryant Ranch Prepack, sep 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4af5093-2e4a-43c6-b585-4bb14f73f370",
+   "b": "escabiosis, edad mínima, aplicación, contraindicaciones, efectos adversos, absorción, embarazo, lactancia"
+  },
+  {
+   "t": "Ectoparasitic Infections, STI Treatment Guidelines (CDC, 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/ectoparasitic.htm",
+   "b": "escabiosis, escabiosis costrosa, pediculosis púbica, retratamiento, embarazo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Tópica; absorción sistémica de 2 % o menos",
+  "vm": "Corta (hidrólisis rápida)",
+  "met": "Hidrólisis de ésteres a metabolitos inactivos",
+  "el": "Renal"
+ },
+ "it": [
+  [
+   "Sin interacciones relevantes",
+   "Absorción mínima"
+  ]
+ ],
+ "mon": [
+  "Revisar a las 2 semanas (escabiosis) o a la semana (pediculosis)"
+ ],
+ "pe": [
+  "El prurito puede durar semanas después de curar: no es fracaso ni motivo de repetir antes de 2 semanas.",
+  "Todos los convivientes se tratan el mismo día, aunque no tengan síntomas.",
+  "En menores de 2 meses no está establecida."
+ ],
  "co": {
   "q": [
    "P03AC04"

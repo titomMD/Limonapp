@@ -27,65 +27,125 @@
   "qt",
   "depresor_snc"
  ],
- "mech": "Antagoniza receptores 5-HT2A, H1 y α1 y, a dosis altas, inhibe la recaptación de serotonina. A dosis bajas se usa como hipnótico.",
+ "mech": "Antidepresivo SARI (antagonista e inhibidor de la recaptación de serotonina). A dosis bajas bloquea sobre todo receptores 5-HT2A, H1 y α1, lo que da sedación (por eso se usa como hipnótico) e hipotensión ortostática. A dosis altas (150 mg o más) inhibe además la recaptación de serotonina y tiene efecto antidepresivo. Su metabolito mCPP es activo. El bloqueo α1 explica el priapismo.",
  "ind": [
   {
-   "i": "Depresión",
-   "a": "Iniciar con 150 mg al día en 2 a 3 tomas; hasta 300 a 400 mg al día."
+   "i": "Depresión mayor en adultos",
+   "a": "Iniciar 150 mg al día VO en dosis divididas; subir 50 mg al día cada 3 a 4 días. Máximo ambulatorio usual 400 mg al día dividido; hospitalizados hasta 600 mg al día. Tomar poco después de una comida o refrigerio. Desmontar de forma gradual.",
+   "p": "No aprobado en niños (etiqueta).",
+   "pr": "Tragar entera o partir por la ranura; no masticar ni triturar.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Insomnio (fuera de etiqueta)",
-   "a": "25 a 100 mg por la noche."
+   "i": "Insomnio (uso fuera de etiqueta, según revisión sistemática Innov Clin Neurosci 2017)",
+   "a": "25 a 100 mg VO en la noche; la dosis más estudiada es 50 mg. Cuidado con la hipotensión ortostática y las caídas al levantarse de noche en ancianos. No está aprobada por la FDA para insomnio.",
+   "p": "No establecido en niños.",
+   "f": "Revisión sistemática, Innov Clin Neurosci 2017 (PMC)"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Reducir.",
-  "e": "Si es necesario.",
-  "l": "Pasa en poca cantidad.",
-  "g": "Iniciar con 25 a 50 mg."
+  "r": "No estudiada; usar con cautela.",
+  "h": "No estudiada; usar con cautela.",
+  "e": "Los datos en humanos no muestran asociación con malformaciones mayores ni aborto.",
+  "l": "Pasa a la leche; valorar beneficio de la lactancia frente a la necesidad materna.",
+  "g": "Cautela por hiponatremia, hipotensión ortostática y caídas; empezar con dosis bajas."
  },
  "ci": [
-  "IMAO",
-  "Infarto reciente",
-  "Hipersensibilidad"
+  "IMAO a la vez o en los 14 días previos (incluye linezolid y azul de metileno IV)"
  ],
  "fr": [
   "Somnolencia",
   "Mareo",
   "Boca seca",
-  "Hipotensión ortostática"
+  "Hipotensión ortostática",
+  "Cefalea",
+  "Visión borrosa"
  ],
  "gr": [
   "Priapismo",
-  "Prolongación del QT",
+  "Prolongación del QT y torsades",
+  "Hipotensión ortostática y síncope",
   "Síndrome serotoninérgico",
-  "Hipotensión ortostática"
+  "Sangrado con AINE o anticoagulantes",
+  "Hiponatremia",
+  "Viraje a manía",
+  "Glaucoma de ángulo cerrado"
  ],
  "it": [
   [
-   "IMAO, tramadol, triptanes",
-   "síndrome serotoninérgico"
+   "IMAO, linezolid, azul de metileno",
+   "Contraindicado: síndrome serotoninérgico"
+  ],
+  [
+   "Tramadol, triptanes, ISRS, IRSN",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Inhibidores de CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir)",
+   "Suben los niveles; considerar dosis menor"
+  ],
+  [
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Bajan los niveles; puede requerir dosis mayor"
+  ],
+  [
+   "Digoxina y fenitoína",
+   "Sube su nivel; medir"
+  ],
+  [
+   "Warfarina",
+   "Vigilar INR"
   ],
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Riesgo de arritmia"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "suben los niveles"
+   "Alcohol, barbitúricos y otros depresores",
+   "Sedación aditiva"
   ]
  ],
  "pres": [
-  "Tabletas 50 y 100 mg"
+  "Tabletas 50 mg",
+  "Tabletas 100 mg",
+  "Tabletas 150 y 300 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de trazodona clorhidrato tabletas (DailyMed, Zydus / Aphena, oct 2022, actualizada feb 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d3f1d0b-3686-f4d7-e063-6394a90a1a76",
+   "b": "indicación, dosis, contraindicaciones, advertencias, interacciones, farmacocinética, embarazo y lactancia"
+  },
+  {
+   "t": "Trazodone for Insomnia: A Systematic Review (Innov Clin Neurosci, Jaffer y col., 2017)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5842888",
+   "b": "dosis fuera de etiqueta en insomnio y efectos adversos a dosis bajas"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Pico en 1 h en ayunas y 2 h con comida",
+  "vm": "Sin dato en la fuente citada; puede acumularse en algunos pacientes",
+  "met": "Hepático por CYP3A4 a m-clorofenilpiperazina (mCPP, activa). Unión a proteínas 89 a 95 %",
+  "el": "Renal como metabolitos; menos de 1 % sin cambios"
+ },
+ "pre": "Advertencia en recuadro: más pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes. Priapismo: consultar de inmediato si la erección dura más de 4 h. Precaución en cardiopatía, QT largo e infarto reciente.",
+ "mon": [
+  "Presión arterial ortostática",
+  "EKG si hay cardiopatía o QT largo",
+  "Sodio en ancianos",
+  "Ideación suicida al inicio"
+ ],
+ "pe": [
+  "La dosis hipnótica (25 a 100 mg) es mucho menor que la antidepresiva (150 a 400 mg).",
+  "El priapismo es raro pero es una urgencia urológica.",
+  "Como hipnótico tiene la ventaja de no generar dependencia como las benzodiacepinas, pero la evidencia de beneficio es limitada."
+ ],
  "co": {
   "q": [
    "N06AX05"

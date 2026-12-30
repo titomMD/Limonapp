@@ -34,22 +34,117 @@
  "mech": "Se une a la subunidad 50S y bloquea la síntesis de proteínas. Inhibe CYP3A4 con muchas interacciones y prolonga el QT.",
  "ind": [
   {
-   "i": "Infecciones respiratorias y de piel; erradicación de H. pylori",
-   "a": "250 a 500 mg VO cada 12 h; en H. pylori 500 mg cada 12 h por 14 días con IBP y otro antibiótico.",
-   "p": "7,5 mg/kg cada 12 h; máximo 500 mg por dosis."
+   "i": "Exacerbación bacteriana aguda de bronquitis crónica",
+   "a": "250 a 500 mg VO cada 12 h por 7 a 14 días (250 mg para M. catarrhalis y neumococo; 500 mg para H. influenzae y H. parainfluenzae, por 7 días esta última).",
+   "p": "No aplica.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Sinusitis maxilar aguda",
+   "a": "500 mg VO cada 12 h por 14 días.",
+   "p": "15 mg/kg/día VO divididos cada 12 h por 10 días; máximo la dosis de adulto.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h",
+    "maxd": "500 mg por dosis; 1 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Neumonía adquirida en la comunidad (incluye atípicos: Mycoplasma, Chlamydophila)",
+   "a": "250 mg VO cada 12 h por 7 a 14 días (7 días si es H. influenzae). Ficha europea IV: 500 mg IV cada 12 h.",
+   "p": "15 mg/kg/día VO divididos cada 12 h por 10 días; máximo la dosis de adulto. IV no recomendada en menores de 12 años (sin datos).",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h",
+    "maxd": "500 mg por dosis; 1 g al día"
+   },
+   "pr": "IV (frasco de 500 mg): reconstituye con 10 mL de agua estéril (solo agua), diluye en 250 mL de SSN 0,9 %, DAD 5 % o lactato de Ringer (unos 2 mg/mL) e infunde en 60 min por vena grande. Nunca en bolo ni IM.",
+   "f": "Etiqueta FDA (DailyMed); ficha AEMPS para la forma IV"
+  },
+  {
+   "i": "Faringoamigdalitis estreptocócica (alternativa si no puede recibir penicilina)",
+   "a": "250 mg VO cada 12 h por 10 días.",
+   "p": "15 mg/kg/día VO divididos cada 12 h por 10 días; máximo la dosis de adulto.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h",
+    "maxd": "500 mg por dosis; 1 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Infecciones no complicadas de piel y tejidos blandos (S. aureus, S. pyogenes)",
+   "a": "250 mg VO cada 12 h por 7 a 14 días.",
+   "p": "15 mg/kg/día VO divididos cada 12 h por 10 días.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h",
+    "maxd": "500 mg por dosis; 1 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Otitis media aguda (niños)",
+   "a": "No aplica.",
+   "p": "15 mg/kg/día VO divididos cada 12 h por 10 días.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h",
+    "maxd": "500 mg por dosis; 1 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Complejo Mycobacterium avium (MAC) diseminado en VIH avanzado: tratamiento y profilaxis",
+   "a": "500 mg VO cada 12 h, en tratamiento siempre combinado con otros antimicobacterianos (p. ej. etambutol); se mantiene mientras haya respuesta y hasta que el riesgo de diseminación sea bajo.",
+   "p": "7,5 mg/kg VO cada 12 h, máximo 500 mg cada 12 h.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h",
+    "maxd": "500 mg por dosis"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Erradicación de Helicobacter pylori (úlcera duodenal)",
+   "a": "Etiqueta: 500 mg VO cada 12 h con amoxicilina 1 g cada 12 h y omeprazol 20 mg o lansoprazol 30 mg cada 12 h por 10 a 14 días.\nGuía ACG 2024: la triple terapia con claritromicina ya no es la primera opción por la resistencia; úsala solo si la cepa es sensible a claritromicina. De elección empírica: cuádruple con bismuto por 14 días. Alternativa con sensibilidad confirmada: vonoprazan 20 mg + claritromicina 500 mg + amoxicilina 1 g, todo cada 12 h.",
+   "p": "La etiqueta no da dosis pediátrica para H. pylori; en niños sigue la guía ESPGHAN/NASPGHAN y, si se usa, solo con sensibilidad confirmada.",
+   "f": "Etiqueta FDA (DailyMed); guía ACG 2024"
+  },
+  {
+   "i": "Tos ferina: tratamiento y profilaxis posexposición (uso fuera de etiqueta, según CDC)",
+   "a": "500 mg VO cada 12 h por 7 días (1 g al día).",
+   "p": "- <1 mes: no recomendada (sin datos de seguridad); usa azitromicina.\n- ≥1 mes: 15 mg/kg/día divididos cada 12 h por 7 días; máximo 1 g al día.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h por 7 días",
+    "maxd": "500 mg por dosis; 1 g al día"
+   },
+   "f": "CDC (MMWR 2005)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: reducir la dosis a la mitad.",
-  "h": "Cautela.",
-  "e": "Evitar si es posible.",
-  "l": "Compatible.",
-  "g": "Cautela por QT."
+  "r": "Depuración <30 mL/min: reduce la dosis a la mitad (o duplica el intervalo).\nCon atazanavir o ritonavir: depuración 30 a 60 mL/min, reduce 50 %; <30 mL/min, reduce 75 %.\nLa ficha europea de la forma IV la contraindica con depuración <30 mL/min porque no se puede bajar de 500 mg al día.",
+  "h": "Sin ajuste si la función renal es normal. Contraindicada con insuficiencia hepática grave más insuficiencia renal (ficha europea) y con antecedente de ictericia colestásica o disfunción hepática por claritromicina.",
+  "e": "Evítala, sobre todo en el primer trimestre: toxicidad embriofetal en animales y algunos estudios observacionales con más abortos (etiqueta y ficha europea). Úsala solo si no hay alternativa.",
+  "l": "Pasa a la leche en pequeña cantidad (el lactante recibe ≈1,7 % de la dosis materna); la ficha europea aconseja suspender la lactancia, otras fuentes la consideran aceptable vigilando diarrea en el lactante.",
+  "g": "Sin ajuste por edad; ajusta por función renal y vigila QT e interacciones (polifarmacia)."
  },
  "ci": [
-  "Uso con ergotamínicos, simvastatina, lovastatina, pimozida, colchicina (en renal o hepático)",
-  "Antecedente de QT largo",
-  "Hipersensibilidad a macrólidos"
+  "Hipersensibilidad a claritromicina, eritromicina u otro macrólido",
+  "Uso con cisaprida, pimozida, astemizol, terfenadina, ergotamina o dihidroergotamina, lomitapida, lovastatina, simvastatina",
+  "Colchicina en pacientes con insuficiencia renal o hepática",
+  "Antecedente de ictericia colestásica o disfunción hepática con claritromicina",
+  "Antecedente de QT largo, arritmias ventriculares o torsades; hipopotasemia o hipomagnesemia no corregidas (ficha europea)",
+  "Ficha europea además: ticagrelor, ivabradina, ranolazina, domperidona, midazolam oral; insuficiencia hepática grave con insuficiencia renal"
  ],
  "fr": [
   "Náuseas",
@@ -58,44 +153,107 @@
   "Dolor abdominal"
  ],
  "gr": [
-  "Prolongación del QT",
-  "Hepatotoxicidad",
+  "Prolongación del QT y torsades de pointes",
+  "Hepatotoxicidad (de colestasis a falla hepática)",
+  "Reacciones de hipersensibilidad graves (anafilaxia, Stevens-Johnson, necrólisis epidérmica, DRESS)",
+  "Toxicidad grave por interacciones vía CYP3A (colchicina, estatinas, bloqueantes de calcio)",
+  "Más mortalidad a largo plazo en pacientes con enfermedad coronaria (estudios observacionales)",
   "Colitis por C. difficile",
-  "Interacciones graves por CYP3A4"
+  "Exacerbación de miastenia gravis"
  ],
  "it": [
   [
-   "Estatinas (simvastatina, atorvastatina)",
-   "rabdomiólisis"
+   "Colchicina",
+   "Toxicidad potencialmente mortal; contraindicada si hay falla renal o hepática; en los demás baja la dosis de colchicina"
+  ],
+  [
+   "Simvastatina, lovastatina",
+   "Contraindicadas (rabdomiólisis); atorvastatina máximo 20 mg y pravastatina 40 mg al día"
+  ],
+  [
+   "Sustratos de CYP3A de margen estrecho (carbamazepina, tacrolimus, ciclosporina, midazolam, bloqueantes de calcio)",
+   "Suben sus niveles; vigila o evita"
   ],
   [
    "Warfarina",
-   "sube el INR"
+   "Sube el INR; vigila"
   ],
   [
    "Digoxina",
-   "sube los niveles"
+   "Sube los niveles (inhibición de glicoproteína P); vigila"
   ],
   [
-   "Colchicina",
-   "toxicidad grave"
+   "Hipoglucemiantes orales e insulina",
+   "Hipoglucemia; vigila glucemia"
   ],
   [
-   "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Antiarrítmicos IA y III y otros que prolongan el QT",
+   "Efecto aditivo; evita"
   ]
  ],
  "pres": [
   "Tabletas 250 y 500 mg",
-  "Suspensión oral"
+  "Suspensión oral 125 mg/5 mL y 250 mg/5 mL",
+  "Polvo para perfusión IV 500 mg (Klacid IV)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de claritromicina tabletas (DailyMed, Sandoz/Bryant Ranch, revisada 1/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27e02b77-4332-49e0-8d0c-a072cf5dff92",
+   "b": "indicaciones, dosis de adulto y pediátricas, esquemas de H. pylori, MAC, ajuste renal, contraindicaciones, advertencias, interacciones"
+  },
+  {
+   "t": "Ficha técnica Klacid 500 mg polvo para solución para perfusión (AEMPS CIMA, junio 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/60202/FT_60202.html",
+   "b": "dosis IV, dilución, tiempo de infusión, contraindicaciones de la forma IV, embarazo y lactancia"
+  },
+  {
+   "t": "Recommended Antimicrobial Agents for the Treatment and Postexposure Prophylaxis of Pertussis (CDC, MMWR 2005;54 RR-14)",
+   "u": "https://Www.cdc.gov/mmwr/PDF/rr/rr5414.pdf",
+   "b": "dosis de tos ferina por edad"
+  },
+  {
+   "t": "Resumen de la guía ACG 2024 de H. pylori (UIC Drug Information Group, enero 2025)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2025-2/january-2025-faqs/what-are-the-latest-guideline-recommendations-for-the-treatment-of-helicobacter-pylori-infection-in-the-u-s/",
+   "b": "lugar de la claritromicina en H. pylori; esquema con vonoprazan"
+  },
+  {
+   "t": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (Chey y cols., Am J Gastroenterol 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/39626064/",
+   "b": "guía original de H. pylori"
+  },
+  {
+   "t": "Etiqueta de claritromicina tabletas (DailyMed, Sandoz/Bryant Ranch, revisada 1/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=27e02b77-4332-49e0-8d0c-a072cf5dff92",
+   "b": "indicaciones, dosis de adulto y pediátricas, esquemas de H. pylori, MAC, ajuste renal, contraindicaciones, advertencias, interacciones"
+  },
+  {
+   "t": "Ficha técnica Klacid 500 mg polvo para solución para perfusión (AEMPS CIMA, junio 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/60202/FT_60202.html",
+   "b": "dosis IV, dilución, tiempo de infusión, contraindicaciones de la forma IV, embarazo y lactancia"
+  },
+  {
+   "t": "Recommended Antimicrobial Agents for the Treatment and Postexposure Prophylaxis of Pertussis (CDC, MMWR 2005;54 RR-14)",
+   "u": "https://Www.cdc.gov/mmwr/PDF/rr/rr5414.pdf",
+   "b": "dosis de tos ferina por edad"
+  },
+  {
+   "t": "Resumen de la guía ACG 2024 de H. pylori (UIC Drug Information Group, enero 2025)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2025-2/january-2025-faqs/what-are-the-latest-guideline-recommendations-for-the-treatment-of-helicobacter-pylori-infection-in-the-u-s/",
+   "b": "lugar de la claritromicina en H. pylori; esquema con vonoprazan"
+  },
+  {
+   "t": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (Chey y cols., Am J Gastroenterol 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/39626064/",
+   "b": "guía original de H. pylori"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01FA09"
@@ -104,5 +262,13 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pre": "Inhibidor potente de CYP3A4: revisa siempre la lista de medicamentos antes de formularla. Evítala con QT largo, bradicardia o hipopotasemia.",
+ "prep": "Frasco IV de 500 mg (lactobionato): reconstituir solo con 10 mL de agua estéril para inyección y luego diluir en 250 mL (unos 2 mg/mL); infusión en 60 min. No en bolo ni IM.",
+ "et": "«Claritromicina» deriva de eritromicina (del griego erythrós, rojo, por Streptomyces erythreus, hoy Saccharopolyspora erythraea) y -micina (de mykes, hongo, sufijo de los antibióticos de actinomicetos); es la 6-O-metil eritromicina, más estable en el ácido gástrico.",
+ "pe": [
+  "En H. pylori ya no es primera línea empírica: la resistencia a claritromicina va en aumento (guía ACG 2024); prefiere cuádruple con bismuto.",
+  "Antes de formularla revisa estatinas, colchicina, anticoagulantes y QT.",
+  "En niños, la dosis de 15 mg/kg/día cada 12 h es la misma para casi todas las infecciones respiratorias."
+ ]
 }

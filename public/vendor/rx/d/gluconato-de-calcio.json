@@ -45,12 +45,15 @@
     "hi": 60,
     "int": "bolo IV lento (más de 1 mes a menos de 17 años; mg de gluconato de calcio)",
     "maxd": "2.000 mg por dosis (tope del adulto)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care)"
   },
   {
-   "i": "Hiperpotasemia con cambios electrocardiográficos (uso habitual, no figura en la etiqueta)",
-   "a": "1 a 2 g IV en 2 a 10 min; repite si no hay respuesta (otras fuentes; no contrastado aquí).",
-   "p": "50 a 100 mg/kg por dosis IV lenta, máximo 2 g (otras fuentes; no contrastado aquí)."
+   "i": "Hiperpotasemia grave (potasio de 6,5 mmol/L o más) o con cambios en el ECG (uso fuera de etiqueta, según MHRA 2023)",
+   "a": "30 mL de gluconato de calcio al 10 % (3 ampollas de 10 mL; 6,8 mmol de calcio) IV lento, toda la dosis en 10 minutos. Equivale a 10 mL de cloruro de calcio al 10 %. Antes se usaban 10 mL de gluconato, que la MHRA advierte que es una dosis insuficiente. El efecto en el ECG aparece en unos 3 minutos y dura 30 a 60 minutos; si las alteraciones persisten 5 a 10 minutos después, considera repetir. No baja el potasio: inicia de inmediato las medidas que lo reducen. En paro cardiaco no se recomienda salvo hiperpotasemia grave, y entonces en bolo.",
+   "p": "La MHRA no da dosis pediátrica. Usa la dosis por kg de la etiqueta (29 a 60 mg/kg en bolo lento a no más de 100 mg/min) o el protocolo pediátrico local.",
+   "pr": "Se puede dar por vía periférica; bolo lento. No mezclar con bicarbonato ni con ceftriaxona.",
+   "f": "MHRA 2023; etiqueta FDA para la dosis pediátrica"
   }
  ],
  "aj": {
@@ -112,7 +115,8 @@
  "pe": [
   "El gluconato es menos irritante que el cloruro de calcio y se puede dar por vía periférica.",
   "Hiperpotasemia con cambios en el ECG: dosis rápida en 2 a 10 min y repetir si no responde (otras fuentes).",
-  "Un gramo de gluconato de calcio contiene unos 93 mg (4,65 mEq) de calcio elemental."
+  "Un gramo de gluconato de calcio contiene unos 93 mg (4,65 mEq) de calcio elemental.",
+  "En hiperpotasemia grave la dosis es 30 mL de gluconato al 10 %, no 10 mL (MHRA 2023)."
  ],
  "v": {
   "d": 1,
@@ -124,9 +128,14 @@
    "t": "Etiqueta de gluconato de calcio en cloruro de sodio inyectable (DailyMed, Wg Critical Care, Llc, Oct 05, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0deed071-d89d-420e-b4b4-797dce0ad8f0",
    "b": "indicación, dosis por edad, velocidad de infusión, contraindicaciones, interacciones con ceftriaxona y digoxina, embarazo"
+  },
+  {
+   "t": "Calcium chloride, calcium gluconate: potential risk of underdosing with calcium gluconate in severe hyperkalaemia (MHRA Drug Safety Update, 27 jun 2023)",
+   "u": "https://www.gov.uk/drug-safety-update/calcium-chloride-calcium-gluconate-potential-risk-of-underdosing-with-calcium-gluconate-in-severe-hyperkalaemia",
+   "b": "dosis equivalentes de cloruro y gluconato en hiperpotasemia grave, repetición, duración del efecto"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "A12AA03"

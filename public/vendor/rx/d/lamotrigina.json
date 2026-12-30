@@ -26,28 +26,36 @@
   "convulsiones",
   "emb_evitar"
  ],
- "mech": "Bloquea los canales de sodio y reduce la liberación de glutamato. Útil en epilepsia focal y generalizada y en la fase depresiva del trastorno bipolar. El riesgo de erupción grave depende de una titulación lenta.",
+ "mech": "Bloquea los canales de sodio dependientes de voltaje (efecto de clase IB in vitro) y estabiliza la membrana presináptica, con lo que baja la liberación de glutamato. Sirve en crisis focales y generalizadas y, en el trastorno bipolar, sobre todo para prevenir la fase depresiva. El gran riesgo es la erupción grave, que depende de la velocidad de titulación y del valproato (que inhibe su glucuronidación y duplica sus niveles).",
  "ind": [
   {
-   "i": "Epilepsia",
-   "a": "Sin valproato ni inductores: 25 mg al día por 2 semanas, 50 mg al día por 2 semanas y luego subir 50 mg cada 1 a 2 semanas hasta 100 a 200 mg al día. Con valproato: la mitad de esas dosis. Con inductores (carbamazepina, fenitoína): el doble.",
-   "p": "Titulación lenta según el peso; con valproato, dosis más bajas."
+   "i": "Epilepsia, tratamiento adyuvante (2 años o más): crisis focales, tonicoclónicas generalizadas primarias y crisis del síndrome de Lennox-Gastaut",
+   "a": "Mayores de 12 años. Titulación según los otros fármacos:\nEsquema | Semanas 1 y 2 | Semanas 3 y 4 | Desde la semana 5 | Mantenimiento\nCon valproato | 25 mg en días alternos | 25 mg al día | subir 25 a 50 mg al día cada 1 a 2 semanas | 100 a 200 mg al día (100 a 400 mg si además hay inductores)\nSin valproato ni inductores | 25 mg al día | 50 mg al día | subir 50 mg al día cada 1 a 2 semanas | 225 a 375 mg al día en 2 tomas\nCon inductores (carbamazepina, fenitoína, fenobarbital, primidona) sin valproato | 50 mg al día | 100 mg al día en 2 tomas | subir 100 mg al día cada 1 a 2 semanas | 300 a 500 mg al día en 2 tomas",
+   "p": "2 a 12 años (mg/kg/día; redondear hacia abajo a tabletas enteras):\nEsquema | Semanas 1 y 2 | Semanas 3 y 4 | Desde la semana 5 | Mantenimiento\nCon valproato | 0,15 | 0,3 | sumar 0,3 cada 1 a 2 semanas | 1 a 3 mg/kg/día, máximo 200 mg al día\nSin valproato ni inductores | 0,3 | 0,6 | sumar 0,6 cada 1 a 2 semanas | 4,5 a 7,5 mg/kg/día, máximo 300 mg al día, en 2 tomas\nCon inductores sin valproato | 0,6 en 2 tomas | 1,2 en 2 tomas | sumar 1,2 cada 1 a 2 semanas | 5 a 15 mg/kg/día, máximo 400 mg al día, en 2 tomas\nCon menos de 30 kg el mantenimiento puede requerir hasta 50 % más.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Trastorno bipolar (mantenimiento)",
-   "a": "Misma titulación lenta; objetivo 200 mg al día."
+   "i": "Epilepsia focal: conversión a monoterapia (16 años o más) desde carbamazepina, fenitoína, fenobarbital, primidona o valproato",
+   "a": "Mantenimiento en monoterapia 500 mg al día en 2 tomas.\nDesde carbamazepina, fenitoína, fenobarbital o primidona: llegar a 500 mg al día con el esquema de inductores y luego retirar el inductor 20 % por semana durante 4 semanas.\nDesde valproato: paso 1, llegar a 200 mg al día con el esquema de valproato sin cambiar el valproato; paso 2, mantener 200 mg y bajar el valproato no más de 500 mg al día por semana hasta 500 mg al día, y sostener 1 semana; paso 3, subir a 300 mg al día por 1 semana mientras el valproato baja a 250 mg al día; paso 4, subir 100 mg al día cada semana hasta 500 mg al día y suspender el valproato.\nDesde otros antiepilépticos: la etiqueta no da pautas.",
+   "p": "No aprobada como monoterapia en menores de 16 años (etiqueta FDA).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Trastorno bipolar I: mantenimiento para retrasar nuevos episodios (adultos). No trata la manía aguda.",
+   "a": "Meta 200 mg al día (100 mg con valproato; hasta 400 mg con inductores sin valproato). Más de 200 mg al día en general no se recomienda.\nSemana | Con valproato | Sin valproato ni inductores | Con inductores\n1 y 2 | 25 mg días alternos | 25 mg al día | 50 mg al día\n3 y 4 | 25 mg al día | 50 mg al día | 100 mg al día\n5 | 50 mg al día | 100 mg al día | 200 mg al día\n6 | 100 mg al día | 200 mg al día | 300 mg al día\n7 | 100 mg al día | 200 mg al día | hasta 400 mg al día",
+   "p": "No establecida en menores de 18 años para bipolaridad.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Reducir con insuficiencia renal grave.",
-  "h": "Reducir 25 % (moderada) a 50 % (grave).",
-  "e": "Se usa; los niveles bajan en el embarazo.",
-  "l": "Se excreta en la leche; vigilar al lactante.",
+  "r": "En insuficiencia renal significativa pueden bastar dosis de mantenimiento menores; cautela en la grave por poca experiencia (etiqueta).",
+  "h": "Leve: sin ajuste. Moderada o grave sin ascitis: bajar inicio, escalones y mantenimiento ≈25 %. Grave con ascitis: ≈50 % (etiqueta).",
+  "e": "Se usa en el embarazo; los niveles bajan de forma marcada y suben de nuevo tras el parto: medir y ajustar (otras fuentes). Datos animales sugieren posible daño fetal (etiqueta).",
+  "l": "Pasa a la leche; vigilar en el lactante apnea, somnolencia, mala succión y erupción (otras fuentes; la etiqueta remite a LactMed).",
   "g": "Iniciar bajo."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Si se suspende más de 5 vidas medias, reiniciar con la titulación completa"
+  "Hipersensibilidad a la lamotrigina o a sus componentes"
  ],
  "fr": [
   "Cefalea",
@@ -57,31 +65,65 @@
   "Náuseas"
  ],
  "gr": [
-  "Síndrome de Stevens-Johnson y NET (más riesgo con titulación rápida y con valproato)",
-  "Meningitis aséptica",
-  "Linfohistiocitosis hemofagocítica"
+  "Erupción grave: Stevens-Johnson, NET y muertes (recuadro). Riesgo mayor con valproato, con dosis iniciales o titulación más rápidas de lo indicado y con HLA-B*1502. Suspender ante la primera erupción salvo que sea claramente ajena al fármaco",
+  "DRESS e hipersensibilidad multiorgánica",
+  "Linfohistiocitosis hemofagocítica",
+  "Meningitis aséptica (más grave al reexponer)",
+  "Arritmias en cardiopatía estructural o funcional importante (efecto de clase IB)",
+  "Discrasias sanguíneas",
+  "Ideación suicida",
+  "Errores por confusión de nombre (lamotrigina con otros fármacos)"
  ],
  "it": [
   [
    "Valproato",
-   "duplica los niveles de lamotrigina"
+   "Duplica los niveles: usar la mitad de la dosis y titular más lento"
   ],
   [
-   "Carbamazepina, fenitoína, fenobarbital, rifampicina y anticonceptivos con estrógenos",
-   "bajan los niveles"
+   "Carbamazepina, fenitoína, fenobarbital, primidona, rifampicina",
+   "Bajan los niveles: dosis doble"
+  ],
+  [
+   "Anticonceptivos con estrógenos",
+   "Bajan la lamotrigina: al iniciar puede requerir hasta el doble de mantenimiento (subir 50 a 100 mg al día por semana); al suspenderlos, bajar hasta 50 % (no más de 25 % por semana). Los de solo progestágeno no la afectan"
   ]
  ],
  "pres": [
   "Tabletas 25, 50, 100 y 200 mg",
-  "Tabletas dispersables"
+  "Tabletas dispersables (5, 25 y 100 mg según el producto)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de lamotrigina tabletas (DailyMed, Zydus, reempacado por Cardinal Health, rev. nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20e156df-a2b6-4710-b526-0419cd17dd33",
+   "b": "tablas de titulación adulta, pediátrica y bipolar, conversión a monoterapia, anticonceptivos, hepática, renal, reinicio, recuadro, advertencias"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Lamotrigina» viene de su estructura química: un anillo de triazina con grupos amino («-trigina» por triazina) y el diclorofenilo; no tiene una raíz clásica.",
+ "pk": {
+  "abs": "Oral casi completa",
+  "vm": "≈25 a 33 h sola; ≈60 h o más con valproato; ≈13 a 15 h con inductores (otras fuentes)",
+  "met": "Glucuronidación hepática (UGT); los estrógenos la aceleran",
+  "el": "Renal como glucurónido"
+ },
+ "mon": [
+  "Piel, sobre todo en las primeras 8 semanas",
+  "Niveles en embarazo y al iniciar o suspender anticonceptivos con estrógenos",
+  "Signos de inflamación sistémica (HLH)",
+  "ECG si hay cardiopatía estructural"
+ ],
+ "pre": "Advertencia en recuadro: erupción grave potencialmente mortal. Respeta la titulación exacta. Si se suspendió por erupción, no reiniciar salvo beneficio claro. Si estuvo sin tomarla más de 5 vidas medias, reiniciar con la titulación completa.",
+ "pe": [
+  "La titulación lenta es la medida de seguridad más importante: no la aceleres.",
+  "Con valproato todo va a la mitad; con inductores, al doble.",
+  "Es de los antiepilépticos preferidos en el embarazo, pero sus niveles caen mucho: mide."
+ ],
  "co": {
   "q": [
    "N03AX09"

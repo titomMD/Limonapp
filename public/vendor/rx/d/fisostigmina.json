@@ -1,0 +1,133 @@
+{
+ "id": "fisostigmina",
+ "n": "Fisostigmina",
+ "g": [
+  "Fisostigmina",
+  "salicilato de fisostigmina",
+  "eserina",
+  "Anticholium",
+  "Antilirium"
+ ],
+ "atc": [
+  "V03AB19"
+ ],
+ "cl": "Anticolinesterásico reversible de amina terciaria (cruza al sistema nervioso central)",
+ "mc": "anticolinesterasico",
+ "us": [
+  "antidoto",
+  "reversion"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "anest",
+  "pediatria",
+  "psiq",
+  "geria"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "bradicardia",
+  "convulsiones",
+  "broncoespasmo"
+ ],
+ "et": "Del griego physa (vejiga, fuelle) y stigma (marca): viene de Physostigma venenosum, el haba de Calabar, cuya flor tiene un estigma en forma de capucha. «Eserina» viene de esere, nombre local del haba en África occidental.",
+ "mech": "Inhibe de forma reversible la acetilcolinesterasa, con lo que aumenta la acetilcolina en la sinapsis y vence el bloqueo competitivo de los anticolinérgicos. Al ser amina terciaria cruza la barrera hematoencefálica y revierte tanto el delirio y la agitación (efecto central) como la taquicardia, la retención urinaria y el íleo (efecto periférico).",
+ "pk": {
+  "abs": "IV o IM",
+  "vm": "La etiqueta no da semivida; la acción dura ≈45 a 60 min",
+  "met": "No descrito en la etiqueta",
+  "el": "No descrito en la etiqueta"
+ },
+ "ind": [
+  {
+   "i": "Síndrome anticolinérgico (efectos centrales) por dosis clínicas o tóxicas de fármacos anticolinérgicos",
+   "a": "2 mg IM o IV lento, a no más de 1 mg/min. Repetir si reaparecen signos que amenazan la vida (arritmia, convulsiones, coma).",
+   "p": "0,02 mg/kg IM o IV lento, a no más de 0,5 mg/min. Si persisten los efectos tóxicos sin signos colinérgicos, repetir cada 5 a 10 min hasta un máximo de 2 mg en total.",
+   "k": {
+    "lo": 0.02,
+    "hi": 0.02,
+    "int": "cada 5 a 10 min si persiste",
+    "maxd": "2 mg en total"
+   },
+   "pr": "IV lento con monitor: adulto ≤1 mg/min, niño ≤0,5 mg/min. La inyección rápida causa bradicardia, hipersalivación con dificultad respiratoria y convulsiones.",
+   "f": "Etiqueta (Akorn, DailyMed, oct 2022; producto no aprobado por la FDA)"
+  },
+  {
+   "i": "Efectos anticolinérgicos en la recuperación posanestésica",
+   "a": "0,5 a 1 mg IM o IV; repetir cada 10 a 30 min si no hay respuesta.",
+   "p": "Ver la dosis pediátrica de la indicación anterior.",
+   "f": "Etiqueta (Akorn, DailyMed, oct 2022)"
+  }
+ ],
+ "aj": {
+  "r": "Sin datos en la etiqueta.",
+  "h": "Sin datos en la etiqueta.",
+  "e": "Seguridad no establecida; sopesa beneficio y riesgo.",
+  "l": "Seguridad no establecida.",
+  "g": "Sin datos específicos."
+ },
+ "ci": [
+  "Asma",
+  "Gangrena",
+  "Diabetes",
+  "Enfermedad cardiovascular",
+  "Obstrucción mecánica intestinal o urogenital",
+  "Cualquier estado vagotónico",
+  "Uso con ésteres de colina o bloqueantes despolarizantes (succinilcolina, decametonio)"
+ ],
+ "fr": [
+  "Náuseas, vómito y salivación (bajan al reducir la dosis)",
+  "Sudoración"
+ ],
+ "gr": [
+  "Bradicardia, sobre todo con inyección rápida",
+  "Convulsiones",
+  "Hipersalivación con dificultad respiratoria",
+  "Crisis colinérgica: salivación, vómito, micción y defecación excesivas (suspender)"
+ ],
+ "it": [
+  [
+   "Atropina",
+   "Es su antagonista y antídoto: tenla siempre preparada"
+  ],
+  [
+   "Succinilcolina y ésteres de colina",
+   "Contraindicado: prolonga el bloqueo y los efectos colinérgicos"
+  ]
+ ],
+ "mon": [
+  "Monitor cardíaco continuo y ECG antes de darla",
+  "Estado mental, pupilas, ruidos intestinales y secreciones",
+  "Reaparición del delirio a los 45 a 60 min (dura poco)"
+ ],
+ "ant": "Atropina",
+ "pre": "Ten atropina a la mano. Contiene bisulfito de sodio (reacciones alérgicas en sensibles a sulfitos, más en asmáticos) y alcohol bencílico. Muchas guías de toxicología la evitan en la intoxicación por tricíclicos con QRS ancho por reportes de asistolia (otras fuentes; la etiqueta incluye a los tricíclicos entre las causas del síndrome).",
+ "pres": [
+  "Solución inyectable 1 mg/mL, ampolla de 2 mL"
+ ],
+ "com": [
+  "Anticholium",
+  "Antilirium"
+ ],
+ "pe": [
+  "Sirve también como prueba: si el delirio mejora con fisostigmina, se confirma el síndrome anticolinérgico.",
+  "La neostigmina no sirve para el delirio porque es amina cuaternaria y no cruza al cerebro; la fisostigmina sí, por ser terciaria."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Physostigmine Salicylate Injection, USP 1 mg/mL, etiqueta (Akorn, DailyMed, rev. oct 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7d04b2c-fe34-480d-8f7c-7cbcf447a70b",
+   "b": "indicación, dosis adulto, pediátrica y posanestésica, velocidad, contraindicaciones, advertencias, mecanismo, duración, presentación"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -23,63 +23,125 @@
  "al": [
   "qt"
  ],
- "mech": "Inhibe la corriente If del nodo sinusal y reduce la frecuencia cardíaca sin afectar la contractilidad ni la presión. Se añade en IC con FEVI reducida y ritmo sinusal con frecuencia ≥70 lpm pese a la dosis máxima tolerada de betabloqueador.",
+ "mech": "Bloquea los canales HCN del nodo sinusal que conducen la corriente «funny» (If), la responsable de la despolarización diastólica espontánea. Al aplanar esa pendiente, baja la frecuencia cardíaca sin cambiar la contractilidad, la conducción AV ni la presión. Con menos frecuencia hay más tiempo de diástole, mejor llenado coronario y menos consumo de oxígeno. Solo funciona en ritmo sinusal.",
  "ind": [
   {
-   "i": "Insuficiencia cardíaca con FEVI reducida en ritmo sinusal",
-   "a": "Iniciar con 5 mg VO cada 12 h (2,5 mg si es mayor de 75 años); subir a 7,5 mg cada 12 h según la frecuencia (meta 50 a 60 lpm)."
+   "i": "Adultos con falla cardíaca crónica estable sintomática, FEVI ≤35 %, ritmo sinusal y frecuencia en reposo ≥70 lpm, con betabloqueador a dosis máxima tolerada o contraindicado (para reducir hospitalización por falla cardíaca)",
+   "a": "Inicio 5 mg VO cada 12 h con comida (2,5 mg cada 12 h si hay defectos de conducción o la bradicardia sería peligrosa). A las 2 semanas ajusta con la frecuencia en reposo:\nFrecuencia en reposo | Acción\n>60 lpm | Subir 2,5 mg por dosis (máximo 7,5 mg cada 12 h)\n50 a 60 lpm | Mantener\n<50 lpm o síntomas de bradicardia | Bajar 2,5 mg por dosis; si ya toma 2,5 mg cada 12 h, suspender",
+   "p": "Ver la indicación pediátrica.",
+   "f": "Etiqueta FDA (Corlanor, Amgen)"
+  },
+  {
+   "i": "Niños de 6 meses o más con falla cardíaca estable sintomática por miocardiopatía dilatada, en ritmo sinusal y con frecuencia elevada",
+   "a": "No aplica.",
+   "p": "Menos de 40 kg (solución oral): inicio 0,05 mg/kg cada 12 h con comida; sube 0,05 mg/kg cada 2 semanas hasta lograr al menos 20 % de reducción de la frecuencia. Máximo 0,2 mg/kg cada 12 h (6 meses a <1 año) o 0,3 mg/kg cada 12 h (≥1 año), sin pasar de 7,5 mg cada 12 h. 40 kg o más (tabletas): inicio 2,5 mg cada 12 h, sube 2,5 mg cada 2 semanas, máximo 7,5 mg cada 12 h. Si hay bradicardia, vuelve al escalón previo; si ocurre con la dosis inicial, considera 0,02 mg/kg cada 12 h. No repongas dosis vomitadas u olvidadas.",
+   "k": {
+    "lo": 0.05,
+    "hi": 0.05,
+    "int": "cada 12 h con comida (dosis inicial; titular cada 2 semanas)",
+    "maxd": "0,2 mg/kg (6 a 12 meses) o 0,3 mg/kg (≥1 año) por dosis, máximo 7,5 mg por dosis"
+   },
+   "f": "Etiqueta FDA (Corlanor, Amgen)"
+  },
+  {
+   "i": "Angina estable crónica en ritmo sinusal con frecuencia ≥70 lpm que no tolera o no se controla con betabloqueador (indicación aprobada por la EMA; fuera de etiqueta en Estados Unidos)",
+   "a": "Habitual 5 mg cada 12 h, hasta 7,5 mg cada 12 h; 2,5 mg cada 12 h en ≥75 años (sin verificar).",
+   "f": "EMA (sin verificar)"
+  },
+  {
+   "i": "Taquicardia sinusal inapropiada y síndrome de taquicardia postural ortostática (uso fuera de etiqueta, según consensos de arritmias)",
+   "a": "2,5 a 7,5 mg cada 12 h (sin verificar).",
+   "f": "Consensos de arritmias (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Cautela si es <15 mL/min.",
-  "h": "Contraindicada en hepatopatía grave.",
-  "e": "Contraindicada.",
-  "l": "Evitar.",
-  "g": "Iniciar con 2,5 mg si es ≥75 años."
+  "r": "Sin ajuste con depuración de 15 a 60 mL/min; sin datos con <15 mL/min.",
+  "h": "Sin ajuste en Child-Pugh A o B; contraindicada en Child-Pugh C.",
+  "e": "Toxicidad embriofetal y cardíaca en animales a exposiciones clínicas. Las mujeres en edad fértil deben usar anticoncepción eficaz; si queda embarazada, valora suspender.",
+  "l": "No se recomienda amamantar (pasa a la leche en ratas).",
+  "g": "Sin diferencias farmacocinéticas; datos limitados en ≥75 años."
  },
  "ci": [
-  "Frecuencia cardíaca <60 lpm en reposo",
-  "Fibrilación auricular persistente",
-  "Bloqueo AV de 3.º grado",
-  "Hepatopatía grave",
-  "Embarazo",
+  "Falla cardíaca aguda descompensada",
+  "Hipotensión o bradicardia clínicamente importantes",
+  "Síndrome del seno enfermo, bloqueo sinoauricular o bloqueo AV de tercer grado, salvo con marcapasos de demanda",
+  "Dependencia de marcapasos",
+  "Insuficiencia hepática grave (Child-Pugh C)",
   "Uso con inhibidores potentes de CYP3A4"
  ],
  "fr": [
-  "Bradicardia",
-  "Fosfenos (fenómenos luminosos)",
+  "Bradicardia (≈10 %)",
+  "Fosfenos o brillos luminosos transitorios (≈3 %), sobre todo los primeros 2 meses",
+  "Hipertensión",
   "Fibrilación auricular",
   "Visión borrosa"
  ],
  "gr": [
-  "Fibrilación auricular",
-  "Bradicardia grave",
-  "Efectos fetales"
+  "Fibrilación auricular (suspender si aparece)",
+  "Bradicardia sintomática y trastornos de conducción",
+  "Toxicidad fetal"
  ],
  "it": [
   [
-   "Verapamilo y diltiazem",
-   "más bradicardia"
+   "Inhibidores potentes de CYP3A4 (claritromicina, itraconazol, ketoconazol, ritonavir, nefazodona)",
+   "Contraindicados: suben mucho los niveles"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "contraindicados"
+   "Inhibidores moderados (diltiazem, verapamilo, jugo de toronja)",
+   "Evitar: más niveles y más bradicardia"
+  ],
+  [
+   "Inductores de CYP3A4 (rifampicina, fenitoína, barbitúricos, hipérico)",
+   "Evitar: menos efecto"
+  ],
+  [
+   "Betabloqueadores, digoxina, amiodarona",
+   "Más bradicardia; vigila la frecuencia"
   ],
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "La bradicardia favorece el QT largo; vigila"
   ]
  ],
  "pres": [
-  "Tabletas 5 y 7,5 mg"
+  "Tabletas 5 y 7,5 mg",
+  "Solución oral 5 mg/5 mL (1 mg/mL) (otra presentación)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Corlanor (ivabradina), información para prescribir (Amgen, etiqueta FDA vigente)",
+   "u": "https://www.pi.amgen.com/~/media/amgen/repositorysites/pi-amgen-com/corlanor/corlanor_pi_hcp.pdf",
+   "b": "indicaciones adulto y pediátrica, titulación por frecuencia, contraindicaciones, advertencias, interacciones, renal, hepático, embarazo, lactancia, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Ivabradina»: el sufijo «-bradina» alude a bradi- (del griego bradys, lento), porque su único efecto buscado es bajar la frecuencia cardíaca.",
+ "pk": {
+  "abs": "Biodisponibilidad ≈40 %; pico en ≈1 h en ayunas; la comida aumenta la exposición 20 a 40 % (tomar con comida)",
+  "vm": "≈6 h (efectiva)",
+  "met": "Hepático extenso por CYP3A4; metabolito activo S 18982",
+  "el": "Metabolitos por heces y orina; unión a proteínas ≈70 %"
+ },
+ "mon": [
+  "Frecuencia cardíaca en reposo a las 2 semanas y en cada control",
+  "Ritmo (FA)",
+  "Presión arterial",
+  "Prueba de embarazo o anticoncepción en mujeres fértiles"
+ ],
+ "pre": "Solo en ritmo sinusal. No sustituye al betabloqueador: se agrega cuando ya está en dosis máxima tolerada. Los fosfenos pueden afectar la conducción nocturna.",
+ "com": [
+  "Corlanor",
+  "Procoralan"
+ ],
+ "pe": [
+  "Baja la frecuencia sin bajar la presión: útil cuando el betabloqueador no se puede subir por hipotensión.",
+  "Exige frecuencia ≥70 lpm para indicarla en falla cardíaca."
+ ],
  "co": {
   "q": [
    "C01EB17"

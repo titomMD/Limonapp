@@ -24,24 +24,31 @@
   "broncoespasmo",
   "bradicardia"
  ],
- "mech": "Betabloqueador no selectivo que reduce la producción de humor acuoso en el cuerpo ciliar y baja la presión intraocular. Hay absorción sistémica: puede causar broncoespasmo y bradicardia.",
+ "mech": "Betabloqueador no selectivo (beta-1 y beta-2) sin actividad simpaticomimética intrínseca. En el ojo bloquea los receptores beta del epitelio del cuerpo ciliar y reduce la producción de humor acuoso, con lo que baja la presión intraocular sin cambiar la pupila ni la acomodación. Parte de la gota pasa por el conducto nasolagrimal a la mucosa nasal y llega a la circulación sin primer paso hepático: por eso puede dar broncoespasmo, bradicardia y falla cardíaca como un betabloqueador oral.",
  "ind": [
   {
-   "i": "Glaucoma de ángulo abierto e hipertensión ocular",
-   "a": "Una gota de 0,25 % o 0,5 % cada 12 h en el ojo afectado; comprimir el punto lagrimal 1 min tras instilar."
+   "i": "Presión intraocular elevada en hipertensión ocular o glaucoma de ángulo abierto",
+   "a": "Empieza con 1 gota de 0,25 % en el ojo afectado cada 12 h. Si no basta, pasa a 1 gota de 0,5 % cada 12 h. Mide la presión a las 4 semanas: si está controlada, se puede pasar a 1 gota al día. Más de 1 gota de 0,5 % cada 12 h no suele bajar más la presión.",
+   "p": "2 años o más: misma pauta (eficacia y seguridad establecidas). Menores de 2 años: no establecido (etiqueta).",
+   "pr": "Tras instilar, cierra el ojo y presiona el ángulo interno (punto lagrimal) 1 a 2 min para reducir la absorción sistémica (otras fuentes). Si usa otras gotas, sepáralas al menos 5 min (otras fuentes).",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Usar si es necesario.",
-  "l": "Pasa a la leche; vigilar.",
-  "g": "Cautela cardiopulmonar."
+  "e": "Sin estudios adecuados en embarazadas: úsalo solo si el beneficio justifica el riesgo fetal (etiqueta).",
+  "l": "Pasa a la leche humana: decide entre suspender la lactancia o el fármaco (etiqueta).",
+  "g": "Sin ajuste de dosis; vigila bradicardia, falla cardíaca y broncoespasmo."
  },
  "ci": [
-  "Asma y EPOC grave",
-  "Bradicardia sinusal y bloqueo AV de 2.º o 3.º grado",
-  "Insuficiencia cardíaca descompensada"
+  "Asma bronquial actual o previa",
+  "EPOC grave",
+  "Bradicardia sinusal",
+  "Bloqueo AV de segundo o tercer grado",
+  "Falla cardíaca manifiesta",
+  "Choque cardiogénico",
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
   "Ardor ocular",
@@ -49,26 +56,67 @@
   "Sequedad"
  ],
  "gr": [
-  "Broncoespasmo",
-  "Bradicardia e hipotensión",
-  "Enmascara la hipoglucemia"
+  "Broncoespasmo (incluso mortal en asmáticos)",
+  "Bradicardia, bloqueo AV, hipotensión y falla cardíaca",
+  "Enmascara la hipoglucemia y los signos de tirotoxicosis",
+  "Más debilidad en miastenia gravis",
+  "Respuesta menor a la adrenalina en anafilaxia"
  ],
  "it": [
   [
-   "Betabloqueadores orales y verapamilo",
-   "más bradicardia"
+   "Betabloqueadores orales",
+   "Efecto aditivo; no uses dos betabloqueadores tópicos a la vez"
+  ],
+  [
+   "Calcioantagonistas (verapamilo, diltiazem) y digital",
+   "Más bradicardia y bloqueo AV; evita los calcioantagonistas si hay disfunción cardíaca"
+  ],
+  [
+   "Reserpina y otros depletores de catecolaminas",
+   "Hipotensión o bradicardia marcada"
+  ],
+  [
+   "Inhibidores de CYP2D6 (quinidina, ISRS)",
+   "Potencian el betabloqueo sistémico"
+  ],
+  [
+   "Adrenalina tópica",
+   "Se ha reportado midriasis"
   ]
  ],
  "pres": [
-  "Gotas 0,25 % y 0,5 %"
+  "Gotas oftálmicas 0,25 % y 0,5 %",
+  "Combinaciones fijas con dorzolamida, brimonidina o latanoprost"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Timoptic (timolol maleato solución oftálmica 0,25 % y 0,5 %) (FDA accessdata, NDA 018086 s080, revisada 11/2021)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018086s080lbl.pdf",
+   "b": "indicación, dosis y escalones, pediatría, contraindicaciones, advertencias, interacciones, embarazo, lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Timolol: el sufijo «-olol» marca a los betabloqueadores (propranolol, atenolol).",
+ "mon": [
+  "Presión intraocular a las 4 semanas y luego periódicamente",
+  "Frecuencia cardíaca",
+  "Síntomas respiratorios"
+ ],
+ "pre": "Pregunta por asma, EPOC, bradicardia y falla cardíaca antes de formularlo. No se usa solo en glaucoma de ángulo cerrado. Antes de una cirugía mayor considera que el betabloqueo aumenta el riesgo anestésico. Suspéndelo ante el primer signo de falla cardíaca.",
+ "com": [
+  "Timoptic",
+  "Timoptol"
+ ],
+ "pe": [
+  "Una gota en el ojo puede dar broncoespasmo: el fármaco pasa por la nariz a la sangre sin primer paso.",
+  "Presionar el lagrimal reduce la absorción sistémica.",
+  "Pregunta por asma antes de formular cualquier gota para glaucoma."
+ ],
  "co": {
   "q": [
    "S01ED01"

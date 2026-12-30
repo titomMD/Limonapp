@@ -26,56 +26,121 @@
   "sangrado",
   "ajuste_renal"
  ],
- "mech": "Pentasacárido sintético que se une a la antitrombina y potencia la inhibición del factor Xa. No causa trombocitopenia inducida por heparina; se elimina por el riñón y no tiene antídoto específico.",
+ "mech": "Pentasacárido sintético idéntico a la secuencia de la heparina que se une a la antitrombina. Al unirse cambia la forma de la antitrombina y potencia mucho su capacidad de neutralizar el factor Xa. No inhibe la trombina directamente ni se une a las plaquetas, por eso casi no causa trombocitopenia inducida por heparina. Se elimina sin cambios por el riñón y no tiene antídoto (la protamina no lo revierte).",
  "ind": [
   {
-   "i": "Profilaxis de trombosis venosa",
-   "a": "2,5 mg SC una vez al día, iniciando 6 a 8 h después de la cirugía."
+   "i": "Profilaxis de TVP en cirugía de fractura de cadera (incluida la profilaxis extendida), reemplazo de cadera, reemplazo de rodilla y cirugía abdominal de riesgo",
+   "a": "2,5 mg SC una vez al día, ya con hemostasia; primera dosis 6 a 8 h después de la cirugía (antes aumenta el sangrado mayor). Duración usual 5 a 9 días; en fractura de cadera, extendida hasta 24 días más. Contraindicado si pesa <50 kg o la depuración es <30 mL/min (etiqueta FDA). Ficha europea: con depuración 20 a 50, 1,5 mg al día.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta FDA).",
+   "pr": "Solo SC, nunca IM; no lo mezcles con otros fármacos. No expulses la burbuja de aire de la jeringa antes de inyectar. Rota los sitios en el abdomen.",
+   "f": "Etiqueta FDA (DailyMed); ajuste renal europeo: EMA"
   },
   {
-   "i": "Tratamiento de TVP y TEP",
-   "a": "5 mg SC al día si pesa <50 kg; 7,5 mg si pesa 50 a 100 kg; 10 mg si pesa >100 kg."
+   "i": "Tratamiento de TVP aguda y TEP agudo (junto con warfarina; en TEP, con inicio hospitalario)",
+   "a": "SC una vez al día según peso: <50 kg, 5 mg; 50 a 100 kg, 7,5 mg; >100 kg, 10 mg. Inicia la warfarina lo antes posible (en general en 72 h) y mantén el fondaparinux al menos 5 días y hasta INR de 2 a 3 en dos días. Contraindicado con depuración <30. Ficha europea: con >100 kg y depuración 30 a 50, tras una dosis inicial de 10 mg se puede bajar a 7,5 mg al día.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta FDA).",
+   "f": "Etiqueta FDA (DailyMed); EMA"
+  },
+  {
+   "i": "Profilaxis de TEV en pacientes médicos agudos de alto riesgo e inmovilizados (indicación europea; fuera de etiqueta FDA)",
+   "a": "2,5 mg SC una vez al día; se estudiaron 6 a 14 días. Depuración 20 a 50: 1,5 mg al día; <20: contraindicado (ficha europea).",
+   "f": "Ficha técnica EMA"
+  },
+  {
+   "i": "Trombosis venosa superficial sintomática aguda de miembros inferiores sin TVP (indicación europea; fuera de etiqueta FDA)",
+   "a": "2,5 mg SC una vez al día por al menos 30 días, hasta 45 días si el riesgo tromboembólico es alto. Depuración 20 a 50: 1,5 mg al día.",
+   "f": "Ficha técnica EMA"
+  },
+  {
+   "i": "Síndrome coronario agudo: angina inestable o IAM sin elevación del ST sin angiografía urgente (menos de 120 min), e IAM con elevación del ST tratado con trombolítico o sin reperfusión (indicación europea; fuera de etiqueta FDA)",
+   "a": "2,5 mg una vez al día, lo antes posible tras el diagnóstico, hasta 8 días o hasta el alta (lo que ocurra primero). En IAMCEST la primera dosis es IV y las siguientes SC. Sin reducción por depuración en SCA, pero hay pocos datos con depuración 20 a 30; contraindicado con <20.",
+   "f": "Ficha técnica EMA"
   }
  ],
  "aj": {
-  "r": "Contraindicado con depuración <30 mL/min; precaución con 30 a 50.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Vigilar función renal."
+  "r": "Etiqueta FDA: contraindicado con depuración <30 mL/min (profilaxis y tratamiento); con 30 a 50 el efecto puede prolongarse, vigila.\nFicha europea:\nDepuración (mL/min) | Dosis\n>50 | 2,5 mg al día (profilaxis, TVS y SCA)\n20 a 50 | 1,5 mg al día en profilaxis y TVS; SCA sin cambio\n<20 | Contraindicado",
+  "h": "Sin ajuste en hepatopatía leve a moderada; la grave no se estudió (vigila el sangrado).",
+  "e": "Los datos publicados no muestran relación clara con malformaciones; cruza la placenta: vigila sangrado en el recién nacido. Alternativa en embarazadas con alergia o trombocitopenia inducida por heparina.",
+  "l": "Sin datos en leche humana; pondera los beneficios de amamantar.",
+  "g": "Mayor riesgo de sangrado; calcula la depuración (la función renal cae con la edad)."
  },
  "ci": [
-  "Depuración <30 mL/min",
-  "Sangrado activo",
-  "Endocarditis bacteriana aguda",
-  "Peso <50 kg para profilaxis"
+  "Depuración de creatinina <30 mL/min (FDA; <20 en la ficha europea)",
+  "Peso <50 kg para profilaxis (no aplica a la dosis de tratamiento de 5 mg)",
+  "Sangrado mayor activo",
+  "Endocarditis bacteriana",
+  "Trombocitopenia con anticuerpos antiplaquetarios positivos en presencia de fondaparinux",
+  "Hipersensibilidad grave al fondaparinux"
  ],
  "fr": [
-  "Sangrado",
+  "Sangrado menor y hematoma en el sitio de inyección",
   "Anemia",
-  "Equimosis",
-  "Náuseas"
+  "Fiebre, náuseas",
+  "Elevación de transaminasas"
  ],
  "gr": [
   "Hemorragia mayor",
-  "Hematoma espinal con anestesia neuroaxial"
+  "Hematoma espinal o epidural",
+  "Trombocitopenia (rara)",
+  "Hipersensibilidad"
  ],
  "it": [
   [
-   "Otros anticoagulantes, antiagregantes y AINE",
-   "más sangrado"
+   "Otros anticoagulantes, antiagregantes, AINE",
+   "Más sangrado; suspéndelos antes si se puede"
   ]
  ],
  "pres": [
-  "Jeringa prellenada 2,5, 5, 7,5 y 10 mg"
+  "Jeringa prellenada 2,5 mg/0,5 mL",
+  "Jeringa prellenada 5 mg/0,4 mL, 7,5 mg/0,6 mL y 10 mg/0,8 mL",
+  "Jeringa 1,5 mg/0,3 mL (Europa)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de fondaparinux sódico inyectable (DailyMed, Eugia US, revisión 7/2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ea61d0d-4403-4d9f-a946-85a459cc0aa0",
+   "b": "indicaciones FDA, dosis de profilaxis y tratamiento por peso, administración, contraindicaciones renal y por peso, recuadro, pediatría, embarazo, lactancia, eliminación, presentaciones"
+  },
+  {
+   "t": "Arixtra, información del producto (EMA, EPAR)",
+   "u": "https://www.ema.europa.eu/en/documents/product-information/arixtra-epar-product-information_it.pdf",
+   "b": "indicaciones europeas (SCA sin y con elevación del ST, trombosis venosa superficial, pacientes médicos), dosis de 1,5 mg con depuración 20 a 50, vida media"
+  },
+  {
+   "t": "Arixtra, resumen del EPAR (EMA, actualizado 04/06/2021)",
+   "u": "https://www.ema.europa.eu/en/medicines/human/EPAR/arixtra",
+   "b": "listado de indicaciones europeas por concentración"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre derivado de la familia de la heparina («-parinux», como en idraparinux); es un pentasacárido sintético.",
+ "pk": {
+  "abs": "SC ≈100 %",
+  "vm": "≈17 h en jóvenes y ≈21 h en ancianos; 29 h en falla renal moderada y 72 h en grave",
+  "met": "No se metaboliza de forma importante",
+  "el": "Renal sin cambios; el efecto dura 2 a 4 días con función renal normal; la hemodiálisis aumenta la depuración ≈20 %"
+ },
+ "pre": "Advertencia en recuadro: hematoma epidural o espinal con anestesia neuroaxial o punción lumbar, con riesgo de parálisis; más riesgo con catéter permanente, AINE, antiagregantes u otros anticoagulantes, punciones traumáticas o repetidas y cirugía de columna.",
+ "mon": [
+  "Función renal periódica",
+  "Hemograma con plaquetas",
+  "Signos de sangrado",
+  "Anti-Xa calibrado para fondaparinux si hay duda (no el TTPa)"
+ ],
+ "ant": "No hay antídoto. La protamina no lo revierte. En sangrado grave, factor VIIa recombinante se ha usado (no contrastado aquí).",
+ "com": [
+  "Arixtra"
+ ],
+ "pe": [
+  "Alternativa en trombocitopenia inducida por heparina (fuera de etiqueta) porque casi no reacciona con esos anticuerpos.",
+  "Vida media de 17 a 21 h: una sola dosis al día, pero el efecto dura días si hay falla renal.",
+  "No expulses la burbuja de aire de la jeringa."
+ ],
  "co": {
   "q": [
    "B01AX05"

@@ -27,64 +27,134 @@
  "al": [
   "alto_riesgo",
   "depresor_snc",
-  "cyp"
+  "cyp",
+  "abuso",
+  "serotoninergico"
  ],
- "mech": "Agonista puro del receptor opioide μ, unas 50 a 100 veces más potente que la morfina. Inicio muy rápido (1 a 2 min IV) y efecto corto por redistribución; con dosis repetidas o infusiones largas se acumula en el tejido graso y el efecto se prolonga.",
+ "mech": "Agonista puro del receptor opioide μ, muy liposoluble. 100 mcg equivalen en analgesia a unos 10 mg de morfina. Inicio casi inmediato IV, con pico de depresión respiratoria a los 5 a 15 min; una dosis de hasta 100 mcg dura 30 a 60 min por redistribución. Con dosis repetidas o infusiones se acumula en grasa y músculo y el efecto se prolonga (semivida sensible al contexto de 200 min tras 6 h de infusión y 300 min tras 12 h). Libera poca histamina, por eso causa menos hipotensión que la morfina. Los bolos rápidos y grandes producen rigidez de la pared torácica.",
  "ind": [
   {
-   "i": "Analgesia aguda o intraoperatoria",
-   "a": "25 a 100 mcg IV (0,5 a 1 mcg/kg), repetible cada 30 a 60 min según respuesta. Anestesia: 2 a 10 mcg/kg según técnica. Sedoanalgesia en UCI: infusión de 25 a 200 mcg/h (0,5 a 3 mcg/kg/h).",
-   "p": "0,5 a 1 mcg/kg IV por dosis, titulada, con monitoreo."
+   "i": "Premedicación",
+   "a": "50 a 100 mcg (1 a 2 mL) IM, 30 a 60 min antes de la cirugía.",
+   "p": "Niños de 2 a 12 años: dosis reducidas, hasta 2 a 3 mcg/kg. Menores de 2 años: seguridad y eficacia no establecidas (etiqueta).",
+   "f": "Etiqueta FDA (Hospira, rev 12/2023)"
+  },
+  {
+   "i": "Coadyuvante de anestesia general",
+   "a": "Dosis total según técnica. Baja: 2 mcg/kg, para procedimientos menores dolorosos; rara vez hacen falta dosis adicionales. Moderada: 2 a 20 mcg/kg, para cirugía mayor; adicionales de 25 a 100 mcg IV o IM según necesidad; espera depresión respiratoria que requiere ventilación. Alta: 20 a 50 mcg/kg, para cirugía cardíaca abierta, neurocirugía u ortopedia compleja; adicionales de 25 mcg hasta la mitad de la dosis inicial; requiere ventilación posoperatoria.",
+   "p": "2 a 12 años, inducción y mantenimiento: dosis reducidas, hasta 2 a 3 mcg/kg.",
+   "k": {
+    "lo": 2,
+    "hi": 3,
+    "int": "inducción IV lenta (2 a 12 años)",
+    "maxd": "Titular; vigilar rigidez y apnea"
+   },
+   "pr": "Bolo IV lento (1 a 2 min): la rigidez muscular depende de la dosis y de la velocidad.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Anestésico general con oxígeno y relajante muscular en pacientes de alto riesgo (cirugía cardíaca, neuroquirúrgica u ortopédica compleja)",
+   "a": "50 a 100 mcg/kg IV (1 a 2 mL/kg); hasta 150 mcg/kg en algunos casos. Requiere ventilación mecánica posoperatoria.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Coadyuvante de anestesia regional",
+   "a": "50 a 100 mcg (1 a 2 mL) IM o IV lenta en 1 a 2 min.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Dolor posoperatorio inmediato (sala de recuperación), taquipnea o delirio de emergencia",
+   "a": "50 a 100 mcg (1 a 2 mL) IM; puede repetirse a las 1 a 2 h.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Analgesia en secuencia de intubación rápida (atenuar la respuesta a la laringoscopia; uso habitual en urgencias)",
+   "a": "Manual MSD (jun 2026): texto, hasta 5 mcg/kg de peso ideal IV; tabla, 0,5 a 2 mcg/kg, inicial de 50 a 100 mcg en adultos, máximo total 5 mcg/kg (unos 250 mcg). Reducir si se combina con sedante hipnótico. Dosis altas causan rigidez torácica e hipotensión.",
+   "p": "2 a 5 mcg/kg IV en niños (Manual MSD).",
+   "f": "Manual MSD (jun 2026)"
+  },
+  {
+   "i": "Analgesia y sedoanalgesia en UCI del adulto (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Bolos de 0,35 a 0,5 mcg/kg IV cada 30 a 60 min, o infusión de 0,7 a 10 mcg/kg/h, titulada por escala de dolor (CPOT o BPS). Inicio en 1 a 2 min; tras 6 a 12 h de infusión el efecto tarda en desaparecer (semivida sensible al contexto de 200 a 300 min).",
+   "pr": "Se infunde puro (50 mcg/mL) o diluido en NaCl 0,9 % o DAD 5 % según protocolo local.",
+   "f": "Guía SCCM de dolor, agitación y delirio (Crit Care Med 2013)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo; usar dosis menores y titular en insuficiencia renal grave.",
-  "h": "Metabolismo hepático (CYP3A4): reducir dosis y titular.",
-  "l": "Pasa a la leche; evitar dosis repetidas.",
-  "g": "Más sensible: reducir dosis."
+  "r": "Usar con cautela: reducir la dosis según necesidad y vigilar depresión respiratoria, sedación e hipotensión (etiqueta, sin cortes de depuración).",
+  "h": "Metabolismo hepático extenso: reducir la dosis según necesidad y vigilar de cerca.",
+  "e": "Puede causar daño fetal; el uso prolongado produce síndrome de abstinencia neonatal. No recomendado durante el parto o justo antes cuando hay técnicas más apropiadas; ten naloxona para el recién nacido.",
+  "l": "Pasa a la leche: vigilar sedación excesiva y depresión respiratoria del lactante.",
+  "g": "Mayor sensibilidad: empezar por el extremo bajo, titular despacio y vigilar de cerca."
  },
  "ci": [
-  "Hipersensibilidad a opioides",
-  "Depresión respiratoria significativa sin vía aérea asegurada",
-  "Uso de IMAO en los últimos 14 días"
+  "Hipersensibilidad al fentanilo, incluida la anafilaxia"
  ],
  "fr": [
   "Náuseas y vómito",
-  "Prurito",
-  "Bradicardia",
   "Sedación",
-  "Rigidez muscular (con bolos rápidos)"
+  "Bradicardia",
+  "Prurito",
+  "Rigidez muscular (bolos rápidos)",
+  "Hipotensión"
  ],
  "gr": [
-  "Depresión respiratoria y apnea",
-  "Rigidez torácica con bolos rápidos",
-  "Hipotensión",
-  "Dependencia y tolerancia"
+  "Depresión respiratoria potencialmente mortal (advertencia en recuadro)",
+  "Rigidez de la pared torácica: puede impedir ventilar; prevenir con bolo lento o hasta un cuarto de la dosis paralizante de un relajante no despolarizante",
+  "Bradicardia grave, hipotensión y síncope, sobre todo con hipovolemia",
+  "Síndrome serotoninérgico con fármacos serotoninérgicos",
+  "Aumento de la presión intracraneal por retención de CO2 en trauma craneal",
+  "Adicción, abuso y mal uso (recuadro)",
+  "Metahemoglobinemia en prematuros (raro, con pancuronio y atropina)"
  ],
  "it": [
   [
-   "Inhibidores de CYP3A4 (ritonavir, claritromicina, azoles)",
-   "aumentan el efecto y el riesgo de depresión respiratoria"
+   "Inhibidores de CYP3A4 (eritromicina, claritromicina, ketoconazol, ritonavir)",
+   "Aumentan el fentanilo: depresión respiratoria potencialmente mortal (recuadro). Al suspender un inductor también suben los niveles"
   ],
   [
-   "Benzodiacepinas y otros depresores del SNC",
-   "sumación; riesgo de depresión respiratoria"
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Bajan el efecto; al retirarlos el nivel sube"
   ],
   [
-   "IMAO y serotoninérgicos",
-   "riesgo de síndrome serotoninérgico"
+   "Benzodiacepinas, alcohol y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria, coma y muerte (recuadro)"
+  ],
+  [
+   "IMAO y otros serotoninérgicos (ISRS, IRSN, triptanes, linezolid)",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Relajantes musculares",
+   "Más depresión respiratoria"
   ]
  ],
  "pres": [
-  "Solución inyectable 50 mcg/mL (ampolla 2 mL y 10 mL)"
+  "Solución inyectable 50 mcg/mL: ampollas de 2 mL (100 mcg), 5 mL (250 mcg), 10 mL (500 mcg) y 20 mL (1.000 mcg)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de fentanilo citrato inyectable (FDA, Hospira, rev 12/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019115s042lbl.pdf",
+   "b": "indicaciones, dosis por indicación y en niños de 2 a 12 años, advertencias en recuadro, poblaciones especiales, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Manual MSD versión para profesionales: Medicamentos para facilitar la intubación (revisión jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation",
+   "b": "dosis en secuencia rápida en adultos y niños"
+  },
+  {
+   "t": "Barr J y col. Guías de dolor, agitación y delirio en UCI (Crit Care Med 2013)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "bolos e infusión en UCI, semivida sensible al contexto"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01AH01"
@@ -93,5 +163,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Nombre acuñado por Paul Janssen (1960) a partir de su estructura: derivado de la fenil-piperidina con un grupo anilino (fen-tan-il); el sufijo «-fentanilo» quedó para toda la familia (sufentanilo, remifentanilo, alfentanilo).",
+ "pk": {
+  "abs": "IV: inicio inmediato; IM: inicio en 7 a 8 min y duración de 1 a 2 h",
+  "vm": "Distribución 1,7 min; redistribución 13 min; eliminación terminal 219 min (2 a 4 h)",
+  "met": "Hepático (CYP3A4) a norfentanilo inactivo; volumen de distribución 4 L/kg",
+  "el": "Renal alrededor de 75 % (menos de 10 % sin cambios) y heces 9 %"
+ },
+ "prep": "Solución 50 mcg/mL (1 mL = 50 mcg). Ampollas y frascos de dosis única de 2, 5, 10 y 20 mL (y frasco de 50 mL). Conservar a 20 a 25 °C y protegido de la luz. Desechar el sobrante.",
+ "mon": [
+  "Frecuencia respiratoria, SpO2 y capnografía",
+  "Nivel de sedación (RASS) y dolor (CPOT o BPS en UCI)",
+  "Presión arterial y frecuencia cardíaca",
+  "Naloxona y equipo de vía aérea disponibles"
+ ],
+ "ant": "Naloxona IV; puede requerirse repetir o infundir porque el efecto del fentanilo acumulado dura más.",
+ "pre": "Advertencia en recuadro: adicción y mal uso, depresión respiratoria potencialmente mortal, riesgo con benzodiacepinas y otros depresores, e interacción con inhibidores de CYP3A4. Solo por personal entrenado en vía aérea y con monitoreo. En trauma craneal o coma, evitarlo si no hay ventilación controlada.",
+ "pe": [
+  "Unas 100 veces más potente que la morfina por peso: confirma siempre mcg y mL.",
+  "Poca liberación de histamina: mejor tolerado hemodinámicamente que la morfina.",
+  "La rigidez torácica responde a relajante neuromuscular o naloxona."
+ ]
 }

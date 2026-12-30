@@ -28,63 +28,116 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Inhibe la acetilcolinesterasa y aumenta la acetilcolina en la unión neuromuscular y en el músculo liso. Revierte el bloqueo no despolarizante. Se acompaña de atropina o glicopirrolato por sus efectos muscarínicos (bradicardia y secreciones).",
+ "mech": "Inhibidor reversible de la acetilcolinesterasa (carbamato cuaternario, no cruza la barrera hematoencefálica). Aumenta la acetilcolina en la unión neuromuscular y compite con el relajante no despolarizante, por eso revierte el bloqueo. También estimula receptores muscarínicos (bradicardia, secreciones, broncoconstricción, peristalsis): por eso se da con atropina o glicopirrolato. Tiene techo: si el bloqueo es profundo no lo revierte.",
  "ind": [
   {
-   "i": "Reversión de bloqueo neuromuscular no despolarizante",
-   "a": "0,03 a 0,07 mg/kg IV (máximo 5 mg) con atropina 0,015 a 0,03 mg/kg o glicopirrolato, cuando ya hay recuperación espontánea (tren de cuatro con T2 o más).",
-   "p": "0,03 a 0,07 mg/kg IV con atropina."
+   "i": "Reversión del bloqueo neuromuscular no despolarizante después de cirugía (adultos y niños de todas las edades)",
+   "a": "Solo con monitoreo de tren de cuatro (TOF) y cuando la primera respuesta es al menos 10 % de la basal.\n- 0,03 mg/kg IV: relajantes de acción corta o intermedia (rocuronio), o primera respuesta muy por encima del 10 % o segunda respuesta presente.\n- 0,07 mg/kg IV: relajantes de acción larga (vecuronio, pancuronio), primera respuesta débil o necesidad de recuperación más rápida.\nMáximo 0,07 mg/kg o 5 mg, lo que sea menor.\nDar atropina o glicopirrolato antes o junto con la neostigmina (antes, si hay bradicardia).\nNo basta el TOF para extubar: vigilar ventilación y vía aérea.",
+   "p": "Igual que en adultos: 0,03 a 0,07 mg/kg IV (máximo 0,07 mg/kg o 5 mg). En lactantes y neonatos, ver primero el efecto del anticolinérgico sobre la frecuencia cardíaca antes de dar la neostigmina.",
+   "k": {
+    "lo": 0.03,
+    "hi": 0.07,
+    "int": "dosis única",
+    "maxd": "0,07 mg/kg o 5 mg en total, lo que sea menor"
+   },
+   "pr": "Solo IV, lenta en al menos 1 minuto. El anticolinérgico en otra jeringa. Si la recuperación ya es casi completa, usar la dosis baja (dosis altas con bloqueo mínimo pueden causar debilidad).",
+   "f": "Etiqueta FDA (Bloxiverz, 2023)"
   },
   {
-   "i": "Miastenia gravis (diagnóstico o tratamiento sintomático)",
-   "a": "0,5 a 2,5 mg IM o SC cada 1 a 3 h según respuesta; por especialista."
+   "i": "Pseudoobstrucción colónica aguda (síndrome de Ogilvie) (uso fuera de etiqueta, según ASGE 2020)",
+   "a": "2 mg IV en dosis única con monitoreo cardíaco continuo y atropina a la mano (la fuente consultada cita 2 a 5 mg). Si no hay respuesta a las 24 h, una segunda dosis. Alternativa si fallan los bolos: infusión SC continua de 0,4 mg/h.\nAntes, descartar obstrucción mecánica. Contraindicaciones relativas: bradicardia, asma, infarto reciente, úlcera péptica, acidosis.",
+   "pr": "Paciente acostado, con monitor y atropina lista por el riesgo de bradicardia.",
+   "f": "ASGE 2020 (resumen de manejo)"
   },
   {
-   "i": "Íleo o retención urinaria posoperatoria",
-   "a": "0,5 a 1 mg IM o SC; contraindicado si se sospecha obstrucción mecánica."
+   "i": "Miastenia gravis y retención urinaria o íleo posoperatorio no obstructivo (indicaciones clásicas)",
+   "a": "Miastenia: 0,5 a 2,5 mg IM o SC según respuesta, por especialista (sin verificar).\nRetención urinaria o íleo posoperatorio: 0,5 a 1 mg IM o SC; contraindicado si se sospecha obstrucción mecánica (sin verificar).\nOjo: la crisis miasténica y la colinérgica se parecen y se tratan al revés.",
+   "f": "Sin fuente verificada en esta revisión"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis.",
-  "l": "Dato limitado.",
-  "g": "Sin ajuste fijo."
+  "r": "No parece requerir ajuste, pero la vida media se alarga (cerca de 181 min en anéfricos): vigilar de cerca.",
+  "e": "Sin señal de malformaciones; casi todos los datos son de exposición en cesárea o parto.",
+  "l": "Datos insuficientes; valorar beneficio de la lactancia frente a la necesidad materna.",
+  "g": "Más sensibilidad a la bradicardia; dar el anticolinérgico antes."
  },
  "ci": [
-  "Obstrucción mecánica intestinal o urinaria",
+  "Hipersensibilidad a la neostigmina",
   "Peritonitis",
-  "Hipersensibilidad a bromuros"
+  "Obstrucción mecánica intestinal o urinaria"
  ],
  "fr": [
-  "Salivación",
+  "Bradicardia",
+  "Salivación y secreciones bronquiales",
+  "Náuseas y vómito",
   "Cólico abdominal",
-  "Náuseas",
-  "Bradicardia"
+  "Lagrimeo y miosis"
  ],
  "gr": [
-  "Bradicardia grave y asistolia sin anticolinérgico",
-  "Broncoespasmo y aumento de secreciones",
-  "Crisis colinérgica"
+  "Bradicardia grave, bloqueo AV y asistolia (sin anticolinérgico)",
+  "Broncoespasmo",
+  "Debilidad neuromuscular paradójica con dosis altas y bloqueo mínimo",
+  "Crisis colinérgica",
+  "Anafilaxia"
  ],
  "it": [
   [
-   "Betabloqueadores y digoxina",
-   "más bradicardia"
+   "Betabloqueadores, digoxina, dexmedetomidina",
+   "Más bradicardia"
   ],
   [
-   "Aminoglucósidos y magnesio",
-   "antagonizan su efecto"
+   "Succinilcolina",
+   "Prolonga el bloqueo despolarizante (fase I)"
+  ],
+  [
+   "Aminoglucósidos, magnesio, anestésicos inhalados",
+   "Potencian el bloqueo y dificultan la reversión"
+  ],
+  [
+   "Atropina o glicopirrolato",
+   "Se dan juntos para evitar los efectos muscarínicos"
   ]
  ],
  "pres": [
-  "Ampolla 0,5 mg/mL"
+  "Ampolla 0,5 mg/mL",
+  "Vial 1 mg/mL (otros mercados)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Bloxiverz, neostigmina metilsulfato inyectable (FDA, Exela, oct 2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/204078Orig1s014lbl.pdf",
+   "b": "reversión del bloqueo en adultos y niños, dosis por TOF, anticolinérgico, contraindicaciones, advertencias, farmacocinética, falla renal, embarazo, presentaciones"
+  },
+  {
+   "t": "ASGE guideline: role of endoscopy in acute colonic pseudo-obstruction and colonic volvulus (ASGE, 2020; documento de Emory)",
+   "u": "https://med.emory.edu/departments/medicine/_documents/abraham-asge-colonic-pseudoobstruction-and-volvulus-20202534.pdf",
+   "b": "dosis de neostigmina en pseudoobstrucción colónica aguda"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "IV; con la dosis recomendada se logra TOF de 90 % en 10 a 20 min",
+  "vm": "24 a 113 min (adultos cerca de 67 min, niños 48 min, lactantes 39 min); 181 min en pacientes anéfricos",
+  "met": "Esterasas plasmáticas y microsomas hepáticos. Vd 0,12 a 1,4 L/kg; unión a proteínas 15 a 25 %",
+  "el": "Renal"
+ },
+ "pre": "Precaución en enfermedad coronaria, arritmias, síndrome coronario reciente, asma y miastenia. Tener atropina y tratamiento de anafilaxia disponibles.",
+ "mon": [
+  "Tren de cuatro antes y después (meta TOF 0,9 o más)",
+  "Frecuencia cardíaca y ritmo",
+  "Ventilación y vía aérea antes de extubar",
+  "En Ogilvie: monitor cardíaco continuo y diámetro del colon"
+ ],
+ "pe": [
+  "No revierte un bloqueo profundo: si no hay respuestas al TOF, espera o usa sugammadex (para rocuronio o vecuronio).",
+  "El glicopirrolato tiene un inicio parecido al de la neostigmina y no cruza al SNC, por eso se prefiere en muchos centros.",
+  "La neostigmina es amonio cuaternario: no causa efectos centrales, a diferencia de la fisostigmina."
+ ],
  "co": {
   "q": [
    "N07AA01"

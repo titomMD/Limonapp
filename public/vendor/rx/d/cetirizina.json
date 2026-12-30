@@ -25,23 +25,30 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Antagonista selectivo del receptor H1 periférico con baja penetración al SNC, aunque causa somnolencia en algunas personas.",
+ "mech": "Antagonista (agonista inverso) H1 periférico de segunda generación; es el metabolito ácido de la hidroxizina. Bloquea la histamina en nariz, ojos y piel (estornudos, rinorrea, prurito, habones). Atraviesa poco la barrera hematoencefálica, pero es de los de segunda generación que más somnolencia da.",
  "ind": [
   {
-   "i": "Rinitis alérgica y urticaria",
-   "a": "10 mg VO una vez al día.",
-   "p": "2 a 5 años: 2,5 a 5 mg al día; 6 a 11 años: 5 a 10 mg al día; ≥12 años: 10 mg."
+   "i": "Rinitis alérgica estacional (desde 2 años) y perenne (desde 6 meses)",
+   "a": "5 o 10 mg VO una vez al día, según la gravedad.",
+   "p": "12 años o más: 5 o 10 mg una vez al día. 6 a 11 años: 5 o 10 mg una vez al día. 2 a 5 años: 2,5 mg una vez al día, hasta 5 mg al día (5 mg una vez o 2,5 mg cada 12 h). 12 a 23 meses: 2,5 mg una vez al día, hasta 2,5 mg cada 12 h. 6 a 11 meses: 2,5 mg una vez al día. Con falla renal o hepática: en 6 a 11 años usa la dosis baja; en menores de 6 años no se recomienda.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Urticaria crónica idiopática (desde 6 meses)",
+   "a": "5 o 10 mg VO una vez al día.",
+   "p": "12 años o más: 5 o 10 mg una vez al día. 6 a 11 años: 5 o 10 mg una vez al día. 2 a 5 años: 2,5 mg una vez al día, hasta 5 mg al día (5 mg una vez o 2,5 mg cada 12 h). 12 a 23 meses: 2,5 mg una vez al día, hasta 2,5 mg cada 12 h. 6 a 11 meses: 2,5 mg una vez al día. Con falla renal o hepática: en 6 a 11 años usa la dosis baja; en menores de 6 años no se recomienda.",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: 5 mg al día.",
-  "h": "Reducir la dosis.",
-  "e": "Compatible.",
-  "l": "Compatible a dosis única.",
-  "g": "Considerar 5 mg."
+  "r": "Depuración 11 a 31 mL/min, hemodiálisis (depuración <7 mL/min): 5 mg una vez al día. En niños de 6 a 11 años con falla renal, dosis baja; en menores de 6 años no se recomienda (etiqueta).",
+  "h": "Hepatopatía: 5 mg una vez al día (etiqueta).",
+  "e": "Categoría B: úsala solo si es claramente necesaria (etiqueta).",
+  "l": "No se recomienda: pasa a la leche (etiqueta).",
+  "g": "Vida media 50 % más larga y depuración 40 % menor en ancianos (edad media 77 años): dosifica con cautela, considera 5 mg (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad a cetirizina o hidroxizina"
+  "Hipersensibilidad a la cetirizina o a la hidroxizina"
  ],
  "fr": [
   "Somnolencia",
@@ -50,25 +57,53 @@
   "Fatiga"
  ],
  "gr": [
-  "Somnolencia con alcohol o depresores"
+  "Somnolencia, más con alcohol u otros depresores del SNC",
+  "Reacciones de hipersensibilidad (raras)"
  ],
  "it": [
   [
    "Alcohol y depresores del SNC",
-   "sumación"
+   "Más somnolencia y deterioro psicomotor: evítalos"
   ]
  ],
  "pres": [
   "Tabletas 10 mg",
-  "Jarabe 5 mg/5 mL"
+  "Tabletas 5 mg",
+  "Jarabe 1 mg/mL (5 mg/5 mL)",
+  "Gotas orales 10 mg/mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Zyrtec (cetirizina tabletas y jarabe) y Zyrtec-D (FDA accessdata, revisada 8/2003)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2004/19835slr016%2C21150slr005%2C30346slr011_zyrtec_lbl.pdf",
+   "b": "indicaciones, dosis por edad desde 6 meses, ajuste renal y hepático, ancianos, contraindicaciones, embarazo, lactancia, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Cetirizina: el sufijo «-tirizina» la agrupa con la hidroxizina (de la que es metabolito) y la levocetirizina, antihistamínicos derivados de la piperazina.",
+ "pk": {
+  "abs": "Oral rápida",
+  "vm": "8,3 h en adultos sanos; ≈50 % más larga en ancianos (etiqueta)",
+  "met": "Mínimo",
+  "el": "Renal, mayoritariamente sin cambios (etiqueta)"
+ },
+ "mon": [
+  "Somnolencia al conducir"
+ ],
+ "pre": "Puede dar somnolencia: cuidado al conducir. La combinación con pseudoefedrina (cetirizina-D) tiene contraindicaciones propias: glaucoma de ángulo estrecho, retención urinaria, IMAO, hipertensión grave y enfermedad coronaria grave, y no se usa en menores de 12 años.",
+ "com": [
+  "Zyrtec"
+ ],
+ "pe": [
+  "Es el metabolito de la hidroxizina: quien es alérgico a una lo es a la otra.",
+  "Se elimina por el riñón: baja a 5 mg en falla renal.",
+  "No sirve en anafilaxia ni sustituye la adrenalina."
+ ],
  "co": {
   "q": [
    "R06AE07"

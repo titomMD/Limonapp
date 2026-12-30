@@ -29,26 +29,51 @@
   "ajuste_renal",
   "depresor_snc"
  ],
- "mech": "Se une a la subunidad α2δ de los canales de calcio dependientes de voltaje y reduce la liberación de neurotransmisores excitadores. No actúa sobre el GABA pese a su nombre. Se elimina sin cambios por el riñón.",
+ "mech": "Se une a la subunidad α2δ-1 de los canales de calcio dependientes de voltaje en las terminales presinápticas y reduce la entrada de calcio y la liberación de glutamato, noradrenalina y sustancia P. Pese a su nombre (se diseñó como análogo del GABA) no actúa sobre los receptores GABA. No se metaboliza y se elimina sin cambios por el riñón: por eso la dosis depende de la depuración.",
  "ind": [
   {
-   "i": "Dolor neuropático (neuralgia posherpética, neuropatía diabética)",
-   "a": "Día 1: 300 mg; día 2: 300 mg cada 12 h; día 3: 300 mg cada 8 h; luego subir según respuesta hasta 1.800 a 3.600 mg al día repartidos en 3 tomas."
+   "i": "Neuralgia posherpética (adultos)",
+   "a": "Día 1: 300 mg VO dosis única. Día 2: 300 mg cada 12 h. Día 3: 300 mg cada 8 h. Luego subir según necesidad hasta 1.800 mg al día (600 mg cada 8 h). Se estudiaron 1.800 a 3.600 mg al día con efecto parecido: no se demostró beneficio por encima de 1.800 mg al día. Ajustar por función renal (ver tabla).",
+   "p": "No aprobada en menores de 18 años para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Convulsiones focales (coadyuvante)",
-   "a": "900 a 3.600 mg al día repartidos en 3 tomas.",
-   "p": "3 a 12 años: 10 a 15 mg/kg al día en 3 tomas al inicio; mantenimiento 25 a 35 mg/kg al día."
+   "i": "Crisis focales con o sin generalización secundaria, tratamiento adyuvante (3 años o más)",
+   "a": "12 años o más: 300 mg cada 8 h; mantenimiento 300 a 600 mg cada 8 h (900 a 1.800 mg al día). Se han usado hasta 2.400 mg al día a largo plazo y 3.600 mg al día por poco tiempo. No dejar más de 12 h entre dosis.",
+   "p": "3 a 11 años: inicio 10 a 15 mg/kg/día en 3 tomas, titular en unos 3 días hasta: 3 y 4 años, 40 mg/kg/día en 3 tomas; 5 a 11 años, 25 a 35 mg/kg/día en 3 tomas. Se han usado hasta 50 mg/kg/día. No dejar más de 12 h entre dosis. No estudiada en menores de 12 años con insuficiencia renal.",
+   "k": {
+    "lo": 3.3,
+    "hi": 13.3,
+    "int": "cada 8 h (inicio 10 a 15 mg/kg/día; mantenimiento 25 a 40 mg/kg/día)",
+    "maxd": "50 mg/kg/día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Dolor neuropático de otras causas, incluida la neuropatía diabética dolorosa (uso fuera de etiqueta, según StatPearls)",
+   "a": "300 a 1.200 mg VO cada 8 h, titulando desde 300 mg al día como en la neuralgia posherpética; en estudios de neuropatía diabética se llegó hasta 3.600 mg al día. Ajustar por función renal.",
+   "f": "StatPearls (NCBI)"
+  },
+  {
+   "i": "Fibromialgia (uso fuera de etiqueta, según StatPearls)",
+   "a": "400 a 800 mg VO cada 8 h; máximo 2.400 mg al día.",
+   "f": "StatPearls (NCBI)"
+  },
+  {
+   "i": "Trastorno por consumo de alcohol, mantenimiento de la abstinencia (uso fuera de etiqueta, según StatPearls)",
+   "a": "Hasta 1.200 mg al día en 3 tomas; 1.800 mg al día mostró más efecto en mantener la abstinencia.",
+   "f": "StatPearls (NCBI)"
   }
  ],
  "aj": {
-  "r": "Ajustar por depuración: 30 a 59 mL/min: 400 a 1.400 mg al día en 2 tomas; 15 a 29: 200 a 700 mg al día en una toma; <15: 100 a 300 mg al día.",
-  "e": "Usar solo si es necesario.",
-  "l": "Pasa a la leche en poca cantidad.",
-  "g": "Iniciar bajo y ajustar a la función renal."
+  "r": "12 años o más, por depuración de creatinina:\nDepuración (mL/min) | Dosis total diaria | Esquema\n60 o más | 900 a 3.600 mg | 300, 400, 600, 800 o 1.200 mg cada 8 h\n30 a 59 | 400 a 1.400 mg | 200, 300, 400, 500 o 700 mg cada 12 h\n15 a 29 | 200 a 700 mg | 200, 300, 400, 500 o 700 mg cada 24 h\nMenos de 15 | 100 a 300 mg | 100, 125, 150, 200 o 300 mg cada 24 h\nCon menos de 15 mL/min, reducir en proporción a la depuración. Hemodiálisis: dosis suplementaria tras cada 4 h de diálisis (125, 150, 200, 250 o 350 mg según el esquema de mantenimiento).",
+  "e": "Estudios observacionales no muestran más malformaciones mayores en conjunto; hay abstinencia neonatal si se combina con opioides cerca del parto.",
+  "l": "Se excreta en la leche; efectos en el lactante desconocidos.",
+  "g": "Elegir la dosis según la depuración de creatinina.",
+  "h": "No se metaboliza en el hígado; sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la gabapentina o a sus componentes"
  ],
  "fr": [
   "Somnolencia",
@@ -58,18 +83,25 @@
   "Aumento de peso"
  ],
  "gr": [
-  "Depresión respiratoria con opioides o en enfermedad pulmonar",
-  "Ideación suicida",
-  "Reacción de hipersensibilidad (DRESS)"
+  "Depresión respiratoria con opioides u otros depresores del SNC, o con enfermedad respiratoria de base",
+  "DRESS (puede ser mortal)",
+  "Anafilaxia y angioedema",
+  "Ideación suicida (≈1 caso adicional por cada 530 tratados)",
+  "Convulsiones y abstinencia al suspender de golpe",
+  "Efectos neuropsiquiátricos en niños de 3 a 12 años (labilidad, hostilidad, hipercinesia)"
  ],
  "it": [
   [
-   "Opioides y otros depresores del SNC",
-   "sumación y riesgo de depresión respiratoria"
+   "Opioides",
+   "Depresión respiratoria y sedación; la morfina sube el AUC de gabapentina 44 %; la gabapentina baja la hidrocodona"
   ],
   [
    "Antiácidos con aluminio o magnesio",
-   "bajan la absorción; separar 2 h"
+   "Bajan la absorción ≈20 %: tomar la gabapentina al menos 2 h después"
+  ],
+  [
+   "Otros antiepilépticos",
+   "Sin interacciones farmacocinéticas relevantes"
   ]
  ],
  "pres": [
@@ -77,12 +109,41 @@
   "Tabletas 600 y 800 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de gabapentina cápsulas (DailyMed, Rising Pharma, reempacado por RemedyRepack, rev. sep 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a975ebe-ae0a-446a-8a3d-2ca325e28f93",
+   "b": "indicaciones, dosis de adulto y pediátricas, tabla renal y hemodiálisis, advertencias, embarazo, lactancia, farmacocinética, interacciones"
+  },
+  {
+   "t": "Gabapentin, StatPearls (NCBI Bookshelf NBK493228)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK493228/",
+   "b": "usos fuera de etiqueta: dolor neuropático, neuropatía diabética, fibromialgia, alcohol"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Gabapentina» viene de GABA (ácido gamma-aminobutírico), del que es un análogo estructural, más «-pentina» por el anillo de ciclohexano unido a una cadena de cinco carbonos (pent-).",
+ "pk": {
+  "abs": "Oral saturable: biodisponibilidad ≈60 % con 900 mg al día y ≈27 % con 4.800 mg al día",
+  "vm": "5 a 7 h",
+  "met": "No se metaboliza",
+  "el": "Renal sin cambios; la hemodiálisis la retira"
+ },
+ "mon": [
+  "Función renal",
+  "Sedación y frecuencia respiratoria si se combina con opioides",
+  "Estado de ánimo",
+  "Signos de abuso o mal uso"
+ ],
+ "pe": [
+  "La absorción es saturable: más dosis no da proporcionalmente más nivel, por eso se reparte en 3 tomas.",
+  "Retirar en al menos 1 semana.",
+  "Siempre ajusta a la depuración: es la causa más común de somnolencia y caídas en ancianos con gabapentina."
+ ],
  "co": {
   "q": [
    "N03AX12"

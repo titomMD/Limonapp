@@ -25,60 +25,115 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "Agonista de receptores α2 y de imidazolina en el tronco encefálico: reduce la salida simpática. Suspender de golpe provoca hipertensión de rebote.",
+ "mech": "Agonista de los receptores α2 adrenérgicos (y de imidazolina I1) del tronco encefálico, en el núcleo del tracto solitario y la médula ventrolateral rostral. Al estimularlos reduce la salida simpática hacia el corazón, los vasos y el riñón: bajan la presión, la frecuencia y la renina. Sus efectos α2 explican también la sedación, la analgesia (médula espinal) y su uso en abstinencia. Al suspenderla de golpe se libera la descarga simpática y aparece hipertensión de rebote.",
  "ind": [
   {
-   "i": "Hipertensión",
-   "a": "0,1 mg VO cada 12 h; subir 0,1 a 0,2 mg al día hasta 0,2 a 0,6 mg al día en 2 a 3 tomas."
+   "i": "Hipertensión arterial, sola o con otros antihipertensivos",
+   "a": "Inicio 0,1 mg VO dos veces al día (mañana y noche). Sube 0,1 mg al día a intervalos semanales si hace falta. Rango habitual 0,2 a 0,6 mg al día en tomas divididas; 2,4 mg al día es la máxima dosis eficaz estudiada, rara vez usada. Dar la porción mayor en la noche reduce la boca seca y la somnolencia. Para suspender, baja de forma gradual en 2 a 4 días.",
+   "p": "Seguridad y eficacia no establecidas en estudios controlados (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Urgencia hipertensiva sin daño de órgano (uso fuera de etiqueta en la práctica)",
+   "a": "0,1 a 0,2 mg VO y luego 0,1 mg cada hora hasta un total de 0,6 a 0,8 mg (sin verificar). La reducción debe ser gradual en horas a días.",
+   "f": "Práctica clínica (sin verificar)"
+  },
+  {
+   "i": "Trastorno por déficit de atención e hiperactividad en niños de 6 a 17 años (tableta de liberación prolongada, otra etiqueta)",
+   "p": "Liberación prolongada: 0,1 mg a la hora de dormir; sube 0,1 mg por semana, con dosis repartidas dos veces al día, hasta 0,4 mg al día (sin verificar).",
+   "a": "No aplica.",
+   "f": "Etiqueta de clonidina de liberación prolongada (sin verificar)"
+  },
+  {
+   "i": "Coadyuvante en abstinencia de opioides o alcohol, sedación en UCI y analgesia epidural del dolor oncológico (usos fuera de etiqueta o de otras presentaciones)",
+   "a": "Abstinencia: 0,1 a 0,2 mg VO cada 6 a 8 h según presión (sin verificar). Epidural (presentación sin preservante): 30 mcg/h en infusión (sin verificar).",
+   "f": "Otras fuentes (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Iniciar bajo.",
-  "h": "Cautela.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Dosis inicial más baja y vigilancia estrecha; no requiere dosis adicional tras la hemodiálisis.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Categoría C: sin estudios adecuados; úsala si es claramente necesaria.",
+  "l": "Pasa a la leche; precaución.",
+  "g": "Dosis inicial más baja: más sedación, bradicardia y ortostatismo."
  },
  "ci": [
-  "Bradicardia grave",
-  "Bloqueo AV de alto grado"
+  "Hipersensibilidad a la clonidina",
+  "Cautela en disfunción del nodo sinusal y bloqueo AV (puede empeorarlos)"
  ],
  "fr": [
   "Boca seca",
-  "Somnolencia",
+  "Somnolencia y sedación",
   "Mareo",
-  "Estreñimiento"
+  "Estreñimiento",
+  "Fatiga, cefalea"
  ],
  "gr": [
-  "Hipertensión de rebote al suspender de golpe (más con betabloqueador)",
-  "Bradicardia",
-  "Depresión del SNC"
+  "Hipertensión de rebote al suspender de golpe (rara vez encefalopatía, ACV o muerte); se revierte con clonidina oral o fentolamina IV",
+  "Bradicardia sinusal y bloqueo AV, sobre todo con diltiazem o verapamilo",
+  "Depresión del SNC aditiva"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "aumentan el riesgo de rebote; retirar el betabloqueador antes"
+   "Si se van a suspender ambos, retira primero el betabloqueador varios días antes; más riesgo de rebote y bradicardia"
   ],
   [
-   "Depresores del SNC",
-   "sumación"
+   "Diltiazem, verapamilo, digitálicos",
+   "Bradicardia sinusal grave (casos con marcapasos)"
+  ],
+  [
+   "Alcohol, barbitúricos, sedantes",
+   "Depresión del SNC aditiva"
   ],
   [
    "Antidepresivos tricíclicos",
-   "pierde efecto"
+   "Reducen el efecto antihipertensivo"
+  ],
+  [
+   "Neurolépticos",
+   "Más hipotensión ortostática"
   ]
  ],
  "pres": [
-  "Tabletas 0,1 y 0,15 mg",
-  "Ampolla 0,15 mg/mL"
+  "Tabletas 0,1; 0,15; 0,2 y 0,3 mg",
+  "Ampolla 0,15 mg/mL (Catapresan, otra presentación)",
+  "Tableta de liberación prolongada 0,1 mg (otra etiqueta)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de clonidina clorhidrato tabletas (DailyMed, A-S Medication Solutions, ene 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22fbd302-46b5-4bdc-87e2-fda94cb22530",
+   "b": "dosis en hipertensión, retiro, perioperatorio, renal, contraindicaciones, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Clonidina» deriva de su estructura química: un anillo de imidazolina unido a una anilina diclorada (2-[(2,6-diclorofenil)imino]imidazolidina); el nombre se acuñó en los años sesenta cuando se probaba como descongestionante nasal.",
+ "pk": {
+  "abs": "Oral 70 a 80 %; pico a las 1 a 3 h",
+  "vm": "12 a 16 h (hasta 41 h en falla renal grave)",
+  "met": "Hepático ≈50 %",
+  "el": "Renal 40 a 60 % sin cambios; poco se remueve por hemodiálisis"
+ },
+ "mon": [
+  "Presión arterial y frecuencia cardíaca",
+  "Sedación",
+  "Adherencia (el olvido de dosis produce rebote)"
+ ],
+ "pre": "Nunca la suspendas de golpe: retírala en 2 a 4 días. En cirugía, da la dosis hasta 4 h antes y reiníciala apenas se pueda. Los niños con vómito que no pueden tomarla tienen más riesgo de crisis de rebote. No controla la hipertensión por feocromocitoma.",
+ "com": [
+  "Catapresan",
+  "Catapres"
+ ],
+ "pe": [
+  "Si el paciente llega con crisis hipertensiva y toma clonidina, pregunta si la suspendió.",
+  "Su sedación y analgesia la hacen útil en anestesia y UCI, pero el efecto antihipertensivo exige retirarla despacio."
+ ],
  "co": {
   "q": [
    "C02AC01"

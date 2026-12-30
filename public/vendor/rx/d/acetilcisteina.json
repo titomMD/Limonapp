@@ -30,27 +30,53 @@
   "inh"
  ],
  "al": [],
- "mech": "Repone el glutatión hepático, que neutraliza el NAPQI tóxico del acetaminofén; también rompe puentes disulfuro del moco y reduce su viscosidad.",
+ "mech": "Precursor de la cisteína, que el hígado usa para reponer el glutatión. En la intoxicación por acetaminofén, el exceso del fármaco se desvía a CYP2E1 y produce NAPQI, un metabolito que destruye hepatocitos cuando se agota el glutatión; la NAC repone el glutatión, aporta sulfato para la vía de conjugación segura y, ya instalada la lesión, mejora la perfusión y la oxigenación hepática. Como mucolítico, su grupo sulfhidrilo libre rompe los puentes disulfuro de las mucoproteínas y baja la viscosidad del moco.",
  "ind": [
   {
-   "i": "Intoxicación por acetaminofén",
-   "a": "IV (régimen de 21 h): 150 mg/kg en 1 h, luego 50 mg/kg en 4 h y 100 mg/kg en 16 h. Oral: 140 mg/kg de carga y 70 mg/kg cada 4 h por 17 dosis. Se decide con el nomograma de Rumack-Matthew a partir de las 4 h.",
-   "p": "Misma dosis por kg; ajustar el volumen del diluyente."
+   "i": "Intoxicación por acetaminofén (prevenir o reducir la lesión hepática): régimen IV de 21 h",
+   "a": "Total 300 mg/kg en 21 h, en 3 bolsas: 150 mg/kg en 1 h, luego 50 mg/kg en 4 h, luego 100 mg/kg en 16 h. Peso de cálculo máximo 100 kg; en más de 100 kg la etiqueta sugiere 15.000 mg, 5.000 mg y 10.000 mg. Mejor protección si se inicia en las primeras 8 h; si se desconoce la hora o no hay nivel disponible, iníciala de inmediato si pasaron 24 h o menos. En ingesta aguda se decide con el nomograma de Rumack-Matthew (línea de 150 mcg/mL a las 4 h hasta 37,5 mcg/mL a las 12 h), con nivel tomado desde las 4 h; el nomograma no sirve en ingestas repetidas supraterapéuticas. Antes de terminar las 21 h mide acetaminofén, ALT/AST e INR: continúa si el acetaminofén sigue detectable, las transaminasas suben o el INR sigue alto.",
+   "p": "Mismas dosis por kg. El volumen de diluyente cambia por peso (ver preparación). Reduce el volumen en menores de 40 kg o con restricción hídrica para evitar hiponatremia, convulsiones y muerte por sobrecarga.",
+   "pr": "Diluyentes: dextrosa al 5 %, cloruro de sodio 0,45 % o agua estéril. Volumen por bolsa (1.ª, 2.ª y 3.ª):\nPeso | Bolsa 1 | Bolsa 2 | Bolsa 3\n5 a 20 kg | 3 mL/kg | 7 mL/kg | 14 mL/kg\n21 a 40 kg | 100 mL | 250 mL | 500 mL\n41 a 100 kg | 200 mL | 500 mL | 1.000 mL\nLa solución diluida es estable 24 h a temperatura ambiente. Sin diluir es hiperosmolar (≈2.600 mOsm/L).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Mucolítico",
-   "a": "200 mg VO cada 8 h o 600 mg al día."
+   "i": "Intoxicación por acetaminofén: régimen oral de 72 h",
+   "a": "Carga 140 mg/kg VO; luego 70 mg/kg cada 4 h, empezando 4 h después de la carga, hasta completar 17 dosis. Se puede suspender si el nivel de acetaminofén es claramente no tóxico y la ingesta fue hace al menos 4 h. Si vomita en la hora siguiente a una dosis, repítela. Iniciar dentro de las 24 h de la ingesta.",
+   "p": "Mismas dosis por kg.",
+   "pr": "Diluye la solución al 20 % hasta 5 % con gaseosa dietética u otra bebida dietética (agua si va por sonda) y dala dentro de la hora. La solución al 20 % no es para inyección.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Mucolítico oral: bronquitis aguda y crónica, EPOC, enfisema, atelectasia por moco espeso",
+   "a": "Mayores de 7 años y adultos: 600 mg al día VO en una toma, o 200 mg cada 8 h.",
+   "p": "2 a 7 años: 100 mg cada 8 h (300 mg al día). Contraindicado en menores de 2 años (riesgo de obstrucción respiratoria).",
+   "f": "Ficha técnica AEMPS (CIMA)"
+  },
+  {
+   "i": "Complicaciones pulmonares de la fibrosis quística (mucolítico oral)",
+   "a": "Mayores de 7 años y adultos: 200 a 400 mg VO cada 8 h.",
+   "p": "2 a 7 años: 200 mg cada 8 h.",
+   "f": "Ficha técnica AEMPS (CIMA)"
+  },
+  {
+   "i": "Mucolítico inhalado o instilado: moco espeso en enfermedad broncopulmonar aguda o crónica, fibrosis quística, traqueostomía, periodo perioperatorio y anestesia, atelectasia por tapón de moco, estudios bronquiales",
+   "a": "Nebulizado (mascarilla, boquilla o traqueostomía): 3 a 5 mL al 20 % o 6 a 10 mL al 10 %, tres o cuatro veces al día (rango 1 a 10 mL al 20 % o 2 a 20 mL al 10 % cada 2 a 6 h). Instilación directa: 1 a 2 mL al 10 o 20 %, hasta cada hora; en traqueostomía, cada 1 a 4 h. Por catéter intratraqueal: 1 a 2 mL al 20 % o 2 a 4 mL al 10 % cada 1 a 4 h.",
+   "p": "La etiqueta no da dosis distintas por edad.",
+   "pr": "La de 20 % se puede diluir con solución salina o agua estéril; la de 10 % se usa sin diluir. Ten a mano un broncodilatador: puede dar broncoespasmo. Una vez abierto el frasco, refrigéralo y deséchalo a las 96 h.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Se usa en intoxicación.",
-  "l": "Compatible.",
+  "r": "Sin datos de ajuste en falla renal (etiqueta).",
+  "h": "En cirrosis los niveles se triplican, pero no se conoce que haga falta ajustar en la intoxicación (etiqueta).",
+  "e": "Cruza la placenta; sin efectos adversos en los reportes disponibles. En intoxicación por acetaminofén se da sin dudar (etiqueta IV). Como mucolítico, la ficha española aconseja evitarla salvo necesidad.",
+  "l": "Se desconoce si pasa a la leche; tras el régimen IV se puede reanudar la lactancia unas 30 h después (etiqueta IV).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad (raras reacciones graves en IV)"
+  "Reacción anafilactoide previa a la acetilcisteína (forma IV)",
+  "Hipersensibilidad a la acetilcisteína",
+  "Menores de 2 años como mucolítico oral (ficha técnica española)"
  ],
  "fr": [
   "Náuseas",
@@ -59,26 +85,76 @@
   "Flebitis"
  ],
  "gr": [
-  "Reacción anafilactoide con la carga IV rápida",
-  "Sobrecarga de líquido y hiponatremia en niños pequeños si no se ajusta el volumen"
+  "Reacciones anafilactoides con la carga IV (rubor y eritema frecuentes; urticaria, broncoespasmo, hipotensión menos frecuentes)",
+  "Sobrecarga de líquido, hiponatremia y convulsiones en niños pequeños o con restricción hídrica si no se reduce el volumen",
+  "Broncoespasmo con la vía inhalada, sobre todo en asmáticos",
+  "Obstrucción respiratoria por moco en menores de 2 años (mucolítico)",
+  "Vómito con el régimen oral"
  ],
  "it": [
   [
    "Carbón activado",
-   "puede absorber la NAC oral (no suele ser clínicamente relevante)"
+   "Puede adsorber la NAC oral; en la práctica no suele ser relevante (otras fuentes)"
+  ],
+  [
+   "Antitusígenos",
+   "No combinar con el mucolítico: el moco fluidificado se acumula si se suprime la tos (otras fuentes)"
   ]
  ],
  "pres": [
-  "Sobres 200 y 600 mg",
-  "Ampolla IV 6 g/30 mL"
+  "Frasco IV 6 g/30 mL (200 mg/mL)",
+  "Solución para inhalar u oral al 10 % y 20 %",
+  "Sobres 100, 200 y 600 mg",
+  "Tabletas efervescentes 600 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de acetilcisteína inyectable 20 % (200 mg/mL) (DailyMed, Fresenius Kabi, revisada 12/2018)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d990ef51-ced2-4359-b99b-092334d2dc9b",
+   "b": "régimen IV de 21 h, volúmenes de diluyente por peso, diluyentes, momento de inicio, nomograma, continuación más allá de 21 h, reacciones anafilactoides, sobrecarga de líquidos, embarazo, lactancia, vida media, presentación"
+  },
+  {
+   "t": "Etiqueta de acetilcisteína solución USP 20 % para inhalación y uso oral (DailyMed, Fresenius Kabi, 10/2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d81039e-20ef-5144-e053-2a95a90a89fd",
+   "b": "dosis inhalada e instilada como mucolítico, régimen oral de 72 h en intoxicación por acetaminofén, dilución, advertencias, presentaciones"
+  },
+  {
+   "t": "Ficha técnica de Acetilcisteína Cinfa 100, 200 y 600 mg polvo oral (CIMA AEMPS, revisada 4/2021)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/66460/FichaTecnica_66460.html",
+   "b": "dosis oral como mucolítico en adultos y niños, fibrosis quística, contraindicación en menores de 2 años, advertencias, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Acetilcisteína: es la cisteína (aminoácido con azufre, del griego «kystis», vejiga, porque se aisló de cálculos vesicales) con un grupo acetilo unido al nitrógeno, de ahí «N-acetil».",
+ "pk": {
+  "abs": "Oral con primer paso alto; IV inmediata",
+  "vm": "≈5,6 h en adultos y ≈11 h en recién nacidos (etiqueta IV)",
+  "met": "Hepático (desacetilación a cisteína)",
+  "el": "Renal; en cirrosis los niveles plasmáticos se triplican (etiqueta IV)"
+ },
+ "mon": [
+  "Nivel de acetaminofén, ALT/AST, INR, creatinina, glucosa y electrolitos",
+  "Reacción anafilactoide durante la primera bolsa",
+  "Sodio y balance de líquidos en niños",
+  "Broncoespasmo con la vía inhalada"
+ ],
+ "ant": "No aplica (es antídoto).",
+ "pre": "Si aparece una reacción más allá del rubor, detén la infusión y trátala (antihistamínico; adrenalina si es grave); al ceder se suele reanudar. Suspende si la reacción reaparece o empeora. No retrases el tratamiento por dudas sobre la hora de la ingesta.",
+ "prep": "Frasco IV de 6 g/30 mL (200 mg/mL), sin conservantes, de un solo uso: diluye siempre antes de infundir. La solución al 20 % para inhalación u oral no es para inyección.",
+ "com": [
+  "Acetadote",
+  "Fluimucil"
+ ],
+ "pe": [
+  "La NAC funciona mejor en las primeras 8 h: no esperes el nivel si ya pasaron 8 h y la ingesta fue tóxica.",
+  "El rubor con la primera bolsa no obliga a suspender.",
+  "En niños pequeños, el problema puede ser el agua y no la NAC: ajusta el volumen."
+ ],
  "co": {
   "q": [
    "R05CB01"

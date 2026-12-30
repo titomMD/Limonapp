@@ -25,66 +25,128 @@
  "al": [
   "hipoglucemia"
  ],
- "mech": "Bloqueador β1 cardioselectivo con vida media de 10 a 12 h. Reduce la mortalidad en insuficiencia cardíaca con fracción de eyección reducida.",
+ "mech": "Betabloqueador muy selectivo β1 (cardioselectivo), sin actividad simpaticomimética intrínseca ni efecto estabilizador de membrana. Baja la frecuencia, la contractilidad y la renina; a largo plazo frena la activación simpática que remodela el ventrículo y reduce la mortalidad en falla cardíaca con FEVI reducida (estudio CIBIS II). Su selectividad β1 se pierde en parte con dosis altas.",
  "ind": [
   {
-   "i": "Insuficiencia cardíaca con FEVI reducida",
-   "a": "Iniciar con 1,25 mg VO al día; subir cada 1 a 2 semanas hasta 10 mg al día."
+   "i": "Hipertensión arterial, sola o con otros antihipertensivos",
+   "a": "Inicio 5 mg VO una vez al día (algunos, como los que tienen broncoespasmo, inician con 2,5 mg). Si no basta, sube a 10 mg y luego a 20 mg una vez al día (máximo). Con depuración <40 mL/min o hepatopatía, inicia con 2,5 mg y titula con cuidado.",
+   "p": "Seguridad y eficacia no establecidas; sin experiencia pediátrica (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Hipertensión y angina",
-   "a": "2,5 a 10 mg al día."
+   "i": "Falla cardíaca crónica estable con FEVI reducida, sumado a IECA o ARA II, diurético y antagonista de mineralocorticoides (indicación aprobada por la EMA; fuera de etiqueta en Estados Unidos, según guías ESC y AHA/ACC)",
+   "a": "Titulación lenta: 1,25 mg una vez al día por 1 semana; 2,5 mg por 1 semana; 3,75 mg por 1 semana; 5 mg por 4 semanas; 7,5 mg por 4 semanas; luego 10 mg una vez al día como dosis de mantenimiento máxima. Si empeora la falla, la frecuencia o la presión, regresa al escalón previo (sin verificar).",
+   "f": "Ficha técnica EMA y guías ESC (sin verificar)"
+  },
+  {
+   "i": "Angina estable crónica (uso aprobado en Europa)",
+   "a": "5 a 10 mg una vez al día; máximo 20 mg al día (sin verificar).",
+   "f": "Ficha técnica EMA (sin verificar)"
+  },
+  {
+   "i": "Control de frecuencia en fibrilación auricular (uso según guías ESC y AHA/ACC de fibrilación auricular)",
+   "a": "1,25 a 20 mg una vez al día VO según frecuencia y presión (sin verificar).",
+   "f": "Guías de FA (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Con depuración <20 mL/min: máximo 10 mg al día.",
-  "h": "Con cirrosis: máximo 10 mg al día.",
-  "e": "Evitar si es posible.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Depuración <40 mL/min: inicia con 2,5 mg al día y titula con cuidado (la semivida se triplica). No es dializable: no requiere dosis extra (etiqueta FDA). Ficha europea: con depuración <20 mL/min, máximo 10 mg al día (sin verificar).",
+  "h": "Hepatitis o cirrosis: inicia con 2,5 mg al día y titula con cuidado (semivida 8,3 a 21,7 h en cirrosis) (etiqueta FDA). Ficha europea: en disfunción grave, máximo 10 mg al día (sin verificar).",
+  "e": "Categoría C: fetotoxicidad en animales a dosis altas, sin estudios humanos adecuados. Úsalo si el beneficio justifica el riesgo. Los betabloqueadores se asocian a restricción del crecimiento y a bradicardia e hipoglucemia neonatal (otras fuentes).",
+  "l": "Se desconoce si pasa a la leche humana (sí en ratas); precaución.",
+  "g": "Sin ajuste salvo disfunción renal o hepática importante; baja algo más la frecuencia."
  },
  "ci": [
-  "Asma grave",
-  "Bloqueo AV de 2.º o 3.º grado",
-  "Bradicardia o hipotensión significativas",
-  "Choque cardiogénico"
+  "Choque cardiogénico",
+  "Falla cardíaca manifiesta (descompensada)",
+  "Bloqueo AV de segundo o tercer grado",
+  "Bradicardia sinusal marcada",
+  "Ficha europea: también asma grave, síndrome del seno enfermo, bloqueo sinoauricular, hipotensión sintomática, enfermedad arterial periférica grave, feocromocitoma no tratado y acidosis metabólica (sin verificar)"
  ],
  "fr": [
   "Fatiga",
   "Bradicardia",
   "Mareo",
-  "Extremidades frías"
+  "Extremidades frías",
+  "Cefalea",
+  "Diarrea"
  ],
  "gr": [
   "Bradicardia y bloqueo AV",
-  "Descompensación de la IC",
-  "Broncoespasmo",
-  "Síndrome de retiro"
+  "Descompensación de la falla cardíaca al iniciar o subir",
+  "Broncoespasmo (menos que con no selectivos)",
+  "Angina, infarto o arritmias al suspender de golpe",
+  "Enmascara la hipoglucemia y la tirotoxicosis",
+  "Anafilaxia más grave y resistente a dosis usuales de adrenalina en alérgicos",
+  "Tormenta tiroidea al suspender de golpe en tirotoxicosis"
  ],
  "it": [
   [
-   "Verapamilo y diltiazem",
-   "bradicardia y bloqueo"
+   "Otros betabloqueadores",
+   "No combinar"
+  ],
+  [
+   "Verapamilo, diltiazem, disopiramida",
+   "Bradicardia, bloqueo AV y depresión de la contractilidad: usar con cuidado"
+  ],
+  [
+   "Digoxina",
+   "Más bradicardia"
   ],
   [
    "Clonidina",
-   "rebote al suspender"
+   "Si se suspenden, retira primero el bisoprolol varios días antes"
   ],
   [
-   "Insulina",
-   "enmascara la hipoglucemia"
+   "Reserpina y guanetidina",
+   "Más bradicardia e hipotensión: vigila"
+  ],
+  [
+   "Insulina e hipoglucemiantes",
+   "Enmascara la hipoglucemia (taquicardia)"
+  ],
+  [
+   "Rifampicina",
+   "Acorta la semivida; por lo general sin cambiar la dosis"
   ]
  ],
  "pres": [
-  "Tabletas 1,25, 2,5, 5 y 10 mg"
+  "Tabletas 1,25; 2,5; 5 y 10 mg"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de bisoprolol fumarato tabletas (DailyMed, Bryant Ranch Prepack/Unichem, sep 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f11e64c-732e-419a-bc29-9cd2ff86d0b9",
+   "b": "dosis en hipertensión, renal, hepático, diálisis, pediatría, adulto mayor, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Bisoprolol»: el sufijo «-olol» marca a los betabloqueadores (de propranolol); «biso-» es una sílaba de fantasía del fabricante.",
+ "pk": {
+  "abs": "Oral ≈80 %; pico a las 2 a 4 h; la comida no la afecta",
+  "vm": "9 a 12 h (≈3 veces más en falla renal)",
+  "met": "Hepático ≈50 %, no por CYP2D6",
+  "el": "Renal ≈50 % sin cambios; unión a proteínas ≈30 %; no dializable"
+ },
+ "mon": [
+  "Frecuencia cardíaca y presión en cada ajuste",
+  "Peso y congestión en falla cardíaca",
+  "Glucemia en diabéticos",
+  "Creatinina"
+ ],
+ "pre": "No lo suspendas de golpe: baja en cerca de 1 semana. No lo retires de rutina antes de cirugía mayor. En broncoespasmo, si no hay alternativa, usa la dosis más baja (2,5 mg) con broncodilatador a mano. Suspende ante el primer signo de empeoramiento de falla cardíaca.",
+ "com": [
+  "Concor"
+ ],
+ "pe": [
+  "Es el más β1 selectivo de uso común: buena opción en EPOC estable o asma leve controlada si se necesita un betabloqueador.",
+  "Una sola toma al día y poca interacción con CYP."
+ ],
  "co": {
   "q": [
    "C07AB07"

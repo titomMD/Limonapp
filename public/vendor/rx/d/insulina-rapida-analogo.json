@@ -30,54 +30,128 @@
   "hipoglucemia",
   "alto_riesgo"
  ],
- "mech": "Análogos con inicio a los 10 a 15 min, pico a las 1 a 2 h y duración de 3 a 5 h; se dan justo antes de comer (0 a 15 min). Permiten una cobertura prandial y de corrección más fisiológica que la regular.",
+ "mech": "Análogos de la insulina humana con uno o dos aminoácidos cambiados en la cadena B que impiden que formen hexámeros estables en el tejido SC. Al absorberse como monómeros llegan antes a la sangre: inicio en 10 a 15 min, pico en ≈1 h y duración de 3 a 5 h, más parecido al pico de insulina que da el páncreas con una comida. En el receptor actúan igual que la insulina humana: entrada de glucosa y potasio a la célula, freno de la producción hepática de glucosa, de la lipólisis y de la cetogénesis.",
  "ind": [
   {
-   "i": "Cobertura de las comidas y corrección de la hiperglucemia",
-   "a": "Dosis prandial: ~0,1 U/kg por comida (o la mitad de la dosis total diaria repartida en 3 comidas) más un factor de corrección (por ejemplo, 1 U por cada 30 a 50 mg/dL sobre la meta). No dar si no come.",
-   "p": "Dosis individualizada por relación insulina:carbohidratos y factor de corrección."
+   "i": "Diabetes mellitus tipo 1 y 2: insulina prandial (bolo de comidas) y corrección",
+   "a": "SC dentro de los 15 min antes de comer o inmediatamente después de la comida (lispro). Dosis individualizada según metas, glucometrías, ingesta y actividad. En DM2 con basal ya titulada, se añade usualmente una dosis con la comida más grande o con la mayor excursión posprandial (ADA 2025); la dosis inicial de 4 U o 10 % de la basal que suele citarse no se contrastó aquí (sin verificar). En el hospital no la des si el paciente no come; los esquemas de corrección dependen del protocolo local.",
+   "p": "Lispro: uso establecido en DM1 desde los 3 años; dosis individualizada (relación insulina carbohidratos y factor de corrección).",
+   "pr": "Rota los sitios dentro de la misma región (abdomen, muslo, brazo, glúteo). En bomba usa solo U-100 y cambia el reservorio al menos cada 7 días. No pases U-200 de la pluma a una jeringa (sobredosis).",
+   "f": "Etiqueta FDA Humalog; ADA Standards 2025 (figura 9.4)"
+  },
+  {
+   "i": "Cetoacidosis diabética leve o moderada no complicada en adultos",
+   "a": "Análogo rápido SC cada 1 a 2 h con vigilancia estrecha de enfermería (ADA 2024). La revisión consultada no da la dosis exacta (sin verificar la cifra). Mismas reglas de potasio (aplazar si K <3,5 mmol/L) y de dextrosa cuando la glucosa baja de 250 mg/dL que con la infusión.",
+   "f": "Consenso ADA 2024 (vía CCJM 2025)"
+  },
+  {
+   "i": "Transición de la infusión IV a insulina SC tras resolver la crisis hiperglucémica",
+   "a": "Dosis total diaria estimada 0,3 a 0,6 U/kg (o según las dosis previas o las del hospital) en esquema basal bolo; el análogo rápido cubre las comidas. Aplica la basal al menos 1 a 2 h antes de apagar la infusión.",
+   "f": "Consenso ADA 2024 (vía CCJM 2025)"
+  },
+  {
+   "i": "Infusión IV (alternativa a la insulina regular, solo U-100 y bajo supervisión)",
+   "a": "Diluida a 0,1 a 1 U/mL en SSN 0,9 %, con monitoreo estrecho de glucosa y potasio; misma dosificación por kg que la insulina regular en el protocolo que se use.",
+   "pr": "La bolsa preparada dura 48 h refrigerada y luego hasta 48 h a temperatura ambiente.",
+   "f": "Etiqueta FDA Humalog"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis.",
-  "h": "Reducir la dosis.",
-  "e": "Segura.",
+  "r": "Más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
+  "h": "Más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
+  "e": "Lispro y aspart se usan en el embarazo; los requerimientos suben en el segundo y tercer trimestre (otras fuentes).",
   "l": "Compatible.",
-  "g": "Reducir y evitar hipoglucemia."
+  "g": "Metas individualizadas; evita la hipoglucemia."
  },
  "ci": [
-  "Hipoglucemia"
+  "Episodios de hipoglucemia",
+  "Hipersensibilidad al análogo o a los excipientes"
  ],
  "fr": [
   "Hipoglucemia",
+  "Lipodistrofia y reacciones en el sitio de inyección",
   "Aumento de peso",
-  "Reacción en el sitio de inyección"
+  "Edema"
  ],
  "gr": [
   "Hipoglucemia grave",
-  "Acumulación de dosis (apilar correcciones antes de 3 a 4 h)"
+  "Hipopotasemia",
+  "Anafilaxia",
+  "Hiperglucemia y cetoacidosis por falla de la bomba",
+  "Errores de dosis (U-200 en jeringa, confundir con basal)",
+  "Insuficiencia cardiaca con tiazolidinedionas"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "enmascaran la hipoglucemia"
+   "Enmascaran la hipoglucemia"
   ],
   [
-   "Corticoides",
-   "suben la glucemia"
+   "Corticoides, tiazidas, simpaticomiméticos",
+   "Suben la glucemia"
+  ],
+  [
+   "Sulfonilureas, alcohol",
+   "Más hipoglucemia"
+  ],
+  [
+   "Tiazolidinedionas",
+   "Retención de líquidos e insuficiencia cardiaca"
   ]
  ],
  "pres": [
   "Pluma 100 U/mL",
-  "Frasco 100 U/mL"
+  "Frasco 100 U/mL",
+  "Cartucho 100 U/mL"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Humalog (insulina lispro), etiqueta FDA (accessdata.fda.gov, rev. 5/2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/020563s214,205747s038lbl.pdf",
+   "b": "indicación, momento de la inyección, bomba, vía IV y dilución, contraindicaciones, advertencias, farmacocinética, almacenamiento"
+  },
+  {
+   "t": "Rodríguez Álvarez P, et al. Hyperglycemic crises in adults: a look at the 2024 consensus report. Cleve Clin J Med 2025;92(3):152",
+   "u": "https://www.ccjm.org/content/92/3/152",
+   "b": "análogo rápido SC cada 1 a 2 h en CAD leve o moderada; transición a esquema basal bolo 0,3 a 0,6 U/kg al día"
+  },
+  {
+   "t": "ADA Standards of Care 2025, figura 9.4: intensificación a terapia inyectable en DM2 (resumen de diabetesed.net, dic 2024)",
+   "u": "https://diabetesed.net/wp-content/uploads/2024/12/ADA-2025-Instensifying-Injectable-Therapy_v2.pdf",
+   "b": "inicio y titulación de basal, NPH en la noche o dos veces al día (80 %, dos tercios y un tercio), añadir prandial"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del latín insula (isla, por los islotes de Langerhans). «Lispro» por la inversión de lisina (Lys) y prolina (Pro) en las posiciones B28 y B29; «aspart» por el ácido aspártico que reemplaza a la prolina en B28; «glulisina» por glutamato y lisina.",
+ "pk": {
+  "abs": "SC: pico sérico a los 30 a 90 min (mediana ≈1 h) con lispro; inicio más rápido y duración más corta que la regular",
+  "vm": "≈1 h tras la dosis SC (lispro)",
+  "met": "Hepática y renal, como la insulina humana",
+  "el": "Renal; la falla renal prolonga su efecto"
+ },
+ "mon": [
+  "Glucometría antes de comidas y al acostarse",
+  "Potasio en pacientes en riesgo",
+  "Técnica de inyección y sitios (lipodistrofia)"
+ ],
+ "ant": "Hipoglucemia: glucosa oral si está consciente; dextrosa IV o glucagón si no.",
+ "pre": "Medicamento de alto riesgo. No compartas plumas ni cartuchos aunque cambies la aguja. No apiles correcciones: su efecto dura 3 a 5 h. Las plumas en uso se guardan a temperatura ambiente y se desechan a los 28 días.",
+ "prep": "Viales, plumas y cartuchos abiertos: 28 días (plumas a temperatura ambiente, sin refrigerar; viales refrigerados o hasta 30 °C). Dilución SC solo bajo supervisión: U-10 (1 parte en 9 de diluyente) o U-50; dura 28 días refrigerada o 14 a temperatura ambiente.",
+ "com": [
+  "Humalog",
+  "NovoRapid",
+  "Apidra"
+ ],
+ "pe": [
+  "Se aplica justo antes de comer; la regular, 30 min antes.",
+  "La dosis prandial depende de lo que se coma: si el paciente no come, no la des.",
+  "Lispro es «Lys-Pro» al revés: así se recuerda qué se cambió."
+ ],
  "co": {
   "q": [
    "A10AB04"

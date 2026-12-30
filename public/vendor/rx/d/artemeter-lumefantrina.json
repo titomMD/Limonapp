@@ -1,0 +1,152 @@
+{
+ "id": "artemeter-lumefantrina",
+ "n": "Arteméter-lumefantrina",
+ "g": [
+  "Arteméter lumefantrina",
+  "Artemether-lumefantrine",
+  "Coartem",
+  "Riamet",
+  "ACT"
+ ],
+ "atc": [
+  "P01BF01"
+ ],
+ "cl": "Terapia combinada con derivado de artemisinina (TCA) antimalárica",
+ "mc": "artemisinina",
+ "us": [
+  "parasitos"
+ ],
+ "es": [
+  "infecto",
+  "medint",
+  "pediatria",
+  "gineco",
+  "famil"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "qt",
+  "cyp"
+ ],
+ "et": "La artemisinina viene de Artemisia annua (qinghao, ajenjo dulce), planta de la medicina china; arteméter es su éter metílico. Lumefantrina comparte raíz con la halofantrina (aminoalcoholes antimaláricos).",
+ "mech": "El arteméter (y su metabolito dihidroartemisinina) tiene un puente endoperóxido que, al reaccionar con el hierro del grupo hemo dentro del parásito, genera radicales libres que lo matan muy rápido: baja la parasitemia en horas. La lumefantrina, de vida media larga, impide que el parásito desintoxique el hemo y elimina los parásitos que quedan. La combinación evita la resistencia y las recaídas tempranas.",
+ "pk": {
+  "abs": "La comida grasa aumenta mucho la absorción de lumefantrina (hasta 16 veces)",
+  "vm": "Arteméter y dihidroartemisinina ≈2 h; lumefantrina 3 a 6 días",
+  "met": "Hepático por CYP3A4",
+  "el": "Heces principalmente (otras fuentes)"
+ },
+ "ind": [
+  {
+   "i": "Malaria no complicada por Plasmodium falciparum (primera línea en Colombia en niños y adultos, salvo primer trimestre del embarazo)",
+   "a": "Tabletas de 20 mg de arteméter + 120 mg de lumefantrina. Seis dosis en 3 días: horas 0, 8, 24, 36, 48 y 60, con comida o bebida grasa (leche).\nPeso | Tabletas por dosis\n5 a <15 kg | 1\n15 a <25 kg | 2\n25 a <35 kg | 3\n≥35 kg (adultos) | 4\nMás primaquina 0,25 mg/kg en dosis única el día 1, sin necesidad de prueba de G6PD (excepto embarazo, menores de 6 meses y madres que lactan a menores de 6 meses) (GPC Colombia 2022).\nLa CDC 2026 recomienda para P. falciparum un curso de 5 días (dosis a las 0 y 8 h el día 1 y luego cada 12 h los días 2 a 5); la etiqueta y la guía colombiana usan 3 días.",
+   "p": "Desde 2 meses y 5 kg, misma tabla por peso: 5 a <15 kg (<3 años) 1 tableta; 15 a <25 kg (3 a 7 años) 2; 25 a <35 kg (8 a 10 años) 3; ≥35 kg 4. Menores de 5 kg: la guía colombiana indica tratar con la misma dosis por kilo que a un niño de 5 kg, con vigilancia estrecha (la CDC no lo recomienda en <5 kg).\nPrimaquina por tabletas colombianas (5 y 15 mg): <8 kg ¼ de 5 mg; 8 a <13 kg ½ de 5 mg; 13 a <21 kg 1 de 5 mg; 21 a <36 kg ½ de 15 mg; ≥36 kg 1 de 15 mg.",
+   "pr": "Para niños que no tragan tabletas: triturar en 1 a 2 cucharaditas de agua y dar luego comida o bebida. Si vomita en 1 a 2 h, repetir la dosis; si vuelve a vomitar, cambiar de antimalárico.",
+   "f": "Etiqueta FDA (Novartis); GPC MinSalud Colombia 2022; CDC 2026"
+  },
+  {
+   "i": "Malaria por P. vivax u ovale (fase sanguínea)",
+   "a": "Mismo esquema de 3 días y misma tabla por peso, más tratamiento antirrecaídas con primaquina tras confirmar actividad normal de G6PD (CDC 2026). En Colombia la primera línea para P. vivax es cloroquina más primaquina (ver la ficha de cloroquina).",
+   "p": "Misma tabla por peso.",
+   "f": "CDC 2026"
+  },
+  {
+   "i": "Continuación oral tras artesunato IV en malaria grave",
+   "a": "Tras al menos 24 h de artesunato IV o IM y cuando tolere la vía oral (CDC: parasitemia ≤1 %), completar un curso completo de TCA de 3 días; en P. falciparum agregar primaquina en dosis única (GPC Colombia 2022).",
+   "p": "Misma tabla por peso. Artesunato previo: 3 mg/kg por dosis en <20 kg y 2,4 mg/kg en los demás (GPC Colombia).",
+   "f": "GPC MinSalud Colombia 2022; CDC 2026"
+  }
+ ],
+ "aj": {
+  "r": "No estudiado en falla renal grave; usar con precaución. Sin ajuste en leve a moderada.",
+  "h": "No estudiado en hepatopatía grave; usar con precaución. Sin ajuste en leve a moderada.",
+  "e": "Datos humanos sin aumento de malformaciones ni abortos. La guía colombiana usa TCA en segundo y tercer trimestre y, en el primero, quinina más clindamicina por 7 días (TCA si no hay o falla). La CDC 2026 lo acepta en todos los trimestres. La malaria no tratada es grave en el embarazo.",
+  "l": "Sin datos en leche. La CDC no lo recomienda en madres que lactan a bebés de <5 kg.",
+  "g": "Sin ajuste; revisar interacciones y QT."
+ },
+ "ci": [
+  "Hipersensibilidad a arteméter, lumefantrina o excipientes",
+  "Uso con inductores fuertes de CYP3A4 (rifampicina, carbamazepina, fenitoína, hierba de San Juan)",
+  "Malaria grave o complicada (no es su indicación)",
+  "Profilaxis de malaria (no es su indicación)"
+ ],
+ "fr": [
+  "Cefalea",
+  "Mareo",
+  "Anorexia, náuseas, vómito, dolor abdominal",
+  "Astenia",
+  "Artralgias y mialgias",
+  "Fiebre y escalofríos"
+ ],
+ "gr": [
+  "Prolongación del QT",
+  "Reacciones de hipersensibilidad",
+  "Hemólisis tardía tras artemisininas (descrita sobre todo tras artesunato IV; otras fuentes)"
+ ],
+ "it": [
+  [
+   "Inductores fuertes de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Contraindicado: pierde eficacia"
+  ],
+  [
+   "Otros fármacos que alargan el QT y halofantrina",
+   "No dar halofantrina dentro del mes siguiente; vigilar ECG con otros"
+  ],
+  [
+   "Mefloquina previa",
+   "Puede bajar la eficacia; asegurar comida"
+  ],
+  [
+   "Anticonceptivos hormonales",
+   "Pueden perder eficacia; usar método de barrera adicional"
+  ],
+  [
+   "Inhibidores de CYP3A4 y antirretrovirales (efavirenz)",
+   "Cambian los niveles; vigilar"
+  ]
+ ],
+ "mon": [
+  "Gota gruesa de control según la guía",
+  "ECG si hay factores de riesgo para QT largo",
+  "Tolerancia oral y vómito en las 2 h siguientes a cada dosis"
+ ],
+ "pre": "Siempre con comida grasa: sin ella la lumefantrina casi no se absorbe y el tratamiento falla. No sirve para malaria grave ni para prevenir la malaria. Evitar en pacientes con QT largo o con fármacos que lo alargan.",
+ "pres": [
+  "Tabletas 20 mg de arteméter + 120 mg de lumefantrina",
+  "Tabletas dispersables pediátricas 20/120 mg"
+ ],
+ "com": [
+  "Coartem",
+  "Riamet"
+ ],
+ "pe": [
+  "La segunda dosis va a las 8 h, no a las 12: la primera jornada concentra fármaco para bajar la parasitemia rápido.",
+  "La primaquina en dosis única de 0,25 mg/kg no cura al paciente: corta la transmisión porque mata los gametocitos.",
+  "Las fuentes difieren en la duración (3 días en la etiqueta y la guía colombiana; 5 días en la CDC 2026): sigue la guía nacional."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Coartem (arteméter y lumefantrina) información de prescripción (Novartis, rev. ago 2019; información al paciente nov 2024)",
+   "u": "https://www.novartis.com/us-en/sites/novartis_us/files/coartem.pdf",
+   "b": "indicación, esquema de 6 dosis por bandas de peso, administración con comida, vómito, contraindicaciones, QT, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Guía de Práctica Clínica: Diagnóstico y tratamiento de la malaria (MinSalud Colombia, GPC 67-2022, sep 2022)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/Guia-atencion-clinica-malaria.pdf",
+   "b": "primera línea en P. falciparum no complicada, tabla por peso y edad, horas de las 6 dosis, primaquina 0,25 mg/kg, embarazo, menores de 5 kg, malaria grave"
+  },
+  {
+   "t": "Malaria in the United States: Treatment Tables (CDC, 26 jun 2026)",
+   "u": "https://www.cdc.gov/malaria/media/pdfs/2026/06/Malaria-Treatment-Tables_20260624.pdf",
+   "b": "curso de 5 días para P. falciparum, 3 días para P. vivax con primaquina, uso en todos los trimestres, continuación tras artesunato"
+  }
+ ],
+ "rev": "2026-12-30"
+}

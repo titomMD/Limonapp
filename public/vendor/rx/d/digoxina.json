@@ -27,62 +27,129 @@
   "hiperk",
   "qt"
  ],
- "mech": "Inhibe la bomba Na+/K+ ATPasa del miocito: sube el calcio intracelular (efecto inotrópico positivo) y aumenta el tono vagal (baja la conducción en el nodo AV). Margen terapéutico estrecho; se elimina por el riñón.",
+ "mech": "Inhibe la bomba Na+/K+ ATPasa de la membrana del miocito. Sube el sodio intracelular, lo que frena el intercambiador sodio y calcio y deja más calcio dentro de la célula: mayor contractilidad (inotropismo positivo). Además aumenta el tono vagal y alarga el período refractario del nodo AV, lo que baja la respuesta ventricular en fibrilación auricular (pero no con ejercicio ni con catecolaminas altas). La hipopotasemia aumenta su unión a la bomba (más toxicidad); la hiperpotasemia la reduce. Margen terapéutico estrecho y eliminación renal.",
  "ind": [
   {
-   "i": "Control de la frecuencia en fibrilación auricular y falla cardíaca",
-   "a": "Carga IV o VO: 8 a 12 mcg/kg de peso magro repartidos (0,25 a 0,5 mg al inicio y 0,25 mg cada 6 h hasta 1 a 1,5 mg en 24 h). Mantenimiento: 0,125 a 0,25 mg al día. Nivel sanguíneo meta 0,5 a 0,9 ng/mL en falla cardíaca."
+   "i": "Insuficiencia cardíaca leve a moderada en adultos (con diurético e IECA): mejora síntomas y reduce hospitalizaciones, sin efecto en la mortalidad",
+   "a": "IV, carga (si se necesita efecto rápido): 8 a 12 mcg/kg de peso magro en total; la mitad al inicio y luego una cuarta parte cada 6 a 8 h dos veces. Mantenimiento IV: 2,4 a 3,6 mcg/kg/día una vez al día, ajustado por peso magro y depuración (fórmula: mantenimiento = carga × [14 + depuración/5]/100; por ejemplo, depuración 50 y 70 kg magros: 168 mcg al día). Subir cada 2 semanas según respuesta y niveles. Oral: la tableta tiene 60 a 80 % de biodisponibilidad (62,5, 125, 250 y 500 mcg orales equivalen a 50, 100, 200 y 400 mcg IV); el mantenimiento oral habitual es 125 a 250 mcg al día (sin verificar en la etiqueta de tabletas). Nivel útil: 0,5 a 2 ng/mL (en falla cardíaca se busca el extremo bajo; meta de 0,5 a 0,9 ng/mL según otras fuentes, sin verificar).",
+   "p": "Ver la indicación pediátrica.",
+   "pr": "IV en ≥5 min, diluida o no. Toma el nivel justo antes de la siguiente dosis o al menos 6 h después de la última.",
+   "f": "Etiqueta FDA del inyectable; dosis orales sin verificar"
+  },
+  {
+   "i": "Control de la frecuencia ventricular en fibrilación auricular crónica en adultos",
+   "a": "Mismo esquema de carga (8 a 12 mcg/kg IV en dosis divididas) y mantenimiento ajustado por función renal que en insuficiencia cardíaca, titulado por frecuencia y niveles.",
+   "f": "Etiqueta FDA del inyectable"
+  },
+  {
+   "i": "Insuficiencia cardíaca en niños (aumentar la contractilidad)",
+   "a": "No aplica.",
+   "p": "IV, carga total en mcg/kg (la mitad al inicio y el resto en fracciones):\nEdad | Carga total (mcg/kg) | Mantenimiento (mcg/kg por dosis, cada 12 h)\nPrematuro | 15 a 25 | 1,9 a 3,1\nRecién nacido a término | 20 a 30 | 3 a 4,5\n1 a 24 meses | 30 a 50 | 4,5 a 7,5\n2 a 5 años | 25 a 35 | 3,8 a 5,3\n5 a 10 años | 15 a 30 | 2,3 a 4,5\nMayores de 10 años: dosis de adulto por peso. Ajusta por función renal y peso magro (la etiqueta tiene una tabla para menores de 10 años).",
+   "pr": "Usa la presentación pediátrica de 100 mcg/mL. IV en ≥5 min.",
+   "f": "Etiqueta FDA del inyectable"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis; se elimina por el riñón (mantenimiento 0,0625 a 0,125 mg al día con depuración <50 mL/min).",
-  "h": "Sin ajuste.",
-  "e": "Se usa si es necesario.",
-  "l": "Compatible.",
-  "g": "Iniciar con 0,0625 a 0,125 mg al día."
+  "r": "Se elimina por el riñón: ajusta el mantenimiento con la depuración y el peso magro (fórmula de la etiqueta: carga × [14 + depuración/5]/100). Vida media de 3,5 a 5 días en anuria. No se dializa. En falla renal reduce la carga también.",
+  "h": "Sin ajuste (metabolismo mínimo).",
+  "e": "Cruza la placenta; los requerimientos pueden subir en el embarazo y bajar en el posparto: mide niveles. Vigila toxicidad en el neonato.",
+  "l": "Niveles bajos en leche (el lactante recibe hasta ≈4 % de la dosis neonatal de mantenimiento): compatible.",
+  "g": "Más riesgo de toxicidad por menor depuración y menor masa magra: inicia bajo y mide niveles."
  },
  "ci": [
   "Fibrilación ventricular",
-  "Bloqueo AV de 2.º o 3.º grado sin marcapasos",
-  "Vía accesoria con FA (WPW)",
-  "Miocardiopatía hipertrófica obstructiva",
-  "Hipopotasemia no corregida"
+  "Hipersensibilidad a la digoxina u otros digitálicos"
  ],
  "fr": [
-  "Náuseas",
-  "Anorexia",
-  "Visión amarillenta o halos",
-  "Bradicardia"
+  "Náuseas, anorexia, diarrea",
+  "Mareo, cefalea",
+  "Alteraciones visuales (xantopsia, halos)",
+  "Exantema",
+  "Ginecomastia con uso prolongado"
  ],
  "gr": [
-  "Intoxicación digitálica (arritmias, bloqueos, vómito, confusión); antídoto: fragmentos Fab anti-digoxina",
-  "Se agrava con hipopotasemia, hipomagnesemia, hipercalcemia e hipotiroidismo"
+  "Intoxicación digitálica: arritmias (extrasístoles ventriculares, taquicardia auricular con bloqueo, bigeminismo, bloqueos AV), náuseas y vómito, confusión, visión amarilla o con halos",
+  "Fibrilación ventricular en WPW con fibrilación auricular",
+  "Bradicardia y bloqueo AV avanzado",
+  "Hiperpotasemia en intoxicación aguda"
  ],
  "it": [
   [
-   "Amiodarona, verapamilo, claritromicina y quinidina",
-   "suben los niveles"
+   "Quinidina",
+   "Sube el AUC 54 a 83 %: reduce la digoxina 30 a 50 % y vigila"
   ],
   [
-   "Diuréticos",
-   "la hipopotasemia aumenta la toxicidad"
+   "Amiodarona",
+   "Sube el nivel 17 % y el AUC 40 %: reduce la digoxina 15 a 30 % y vigila"
   ],
   [
-   "Betabloqueadores y diltiazem",
-   "bradicardia"
+   "Dronedarona",
+   "Más muerte súbita con la combinación; individualiza"
+  ],
+  [
+   "Propafenona, verapamilo, ritonavir, espironolactona, quinina, mirabegrón",
+   "Suben la digoxina: vigila niveles"
+  ],
+  [
+   "Diuréticos de asa y tiazidas, anfotericina, corticoides",
+   "Hipopotasemia e hipomagnesemia: más toxicidad"
+  ],
+  [
+   "IECA, ARA II, AINE",
+   "Empeoran la función renal y su depuración"
+  ],
+  [
+   "Betabloqueadores, diltiazem, verapamilo",
+   "Más bradicardia y bloqueo AV"
+  ],
+  [
+   "Calcio IV",
+   "Puede precipitar arritmias en el digitalizado"
   ]
  ],
  "pres": [
-  "Tabletas 0,25 mg",
-  "Ampolla 0,25 mg/mL"
+  "Tabletas 0,25 mg (250 mcg)",
+  "Ampolla 0,5 mg/2 mL (250 mcg/mL)",
+  "Ampolla pediátrica 100 mcg/mL (otros mercados)",
+  "Elixir pediátrico 50 mcg/mL (otros mercados)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Lanoxin (digoxina) inyectable (FDA, 2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/009330s039lbl.pdf",
+   "b": "indicaciones, carga y mantenimiento IV en adultos y niños por edad, fórmula renal, equivalencia oral e IV, administración y dilución, niveles, contraindicaciones, advertencias, interacciones, farmacocinética, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «Digitalis», el género de la dedalera (del latín «digitus», dedo, por la forma de dedal de sus flores); William Withering describió su uso en la hidropesía en 1785.",
+ "pk": {
+  "abs": "Tabletas 60 a 80 % (IV 100 %)",
+  "vm": "1,5 a 2 días con función renal normal; 3,5 a 5 días en anuria",
+  "met": "≈13 %",
+  "el": "Renal: 50 a 70 % sin cambios; volumen de distribución ≈475 a 500 L; no se dializa"
+ },
+ "prep": "IV en no menos de 5 min (nunca en bolo rápido). Se puede diluir con al menos 4 veces su volumen de agua estéril, SSN 0,9 % o DAD 5 % y usar de inmediato. No la mezcles ni la coinfundas con otros fármacos. Evita la vía IM (dolor intenso; máximo 500 mcg por sitio en adultos y 200 mcg en niños).",
+ "pre": "Evítala o úsala con mucho cuidado en: Wolff-Parkinson-White con fibrilación auricular (puede causar fibrilación ventricular); bradicardia sinusal, bloqueo sinoauricular o AV (marcapasos primero); infarto agudo; miocarditis; miocardiopatía restrictiva o amiloidosis. Más toxicidad con bajo peso, edad avanzada, falla renal, hipopotasemia, hipercalcemia e hipomagnesemia; menos efecto con hipocalcemia. Riesgo de arritmia en cardioversión eléctrica: considera reducir la dosis 1 a 2 días antes.",
+ "mon": [
+  "Nivel sérico (justo antes de la dosis o ≥6 h después); no ajustes por un solo nivel",
+  "Potasio, magnesio, calcio y creatinina",
+  "Frecuencia cardíaca y EKG",
+  "Síntomas de toxicidad"
+ ],
+ "ant": "Fragmentos Fab antidigoxina (DigiFab) en intoxicación con arritmia grave, hiperpotasemia >5 a 5,5 mEq/L o ingesta masiva (criterios de toxicología, no contrastados aquí).",
+ "com": [
+  "Lanoxin"
+ ],
+ "pe": [
+  "Niveles >2 ng/mL dan más toxicidad sin más beneficio; por debajo de 0,5 ng/mL pierde eficacia.",
+  "Corrige el potasio y el magnesio antes de culpar o subir la digoxina.",
+  "La conversión de tableta a IV es más o menos 80 %: 250 mcg orales equivalen a 200 mcg IV."
+ ],
  "co": {
   "q": [
    "C01AA05"

@@ -13,7 +13,11 @@
  "us": [
   "profilaxis",
   "piel",
-  "sepsis"
+  "sepsis",
+  "endocarditis",
+  "osea",
+  "itu",
+  "obstetricia"
  ],
  "es": [
   "cirugia",
@@ -42,24 +46,62 @@
   {
    "i": "Infecciones graves por cocos grampositivos sensibles: respiratorias, urinarias, piel, biliares, hueso y articulaciones, endocarditis, septicemia",
    "a": "Moderadas a graves: 500 mg a 1 g IV o IM cada 6 a 8 h. Leves por cocos grampositivos: 250 a 500 mg cada 8 h. Cistitis aguda no complicada: 1 g cada 12 h. Neumonía neumocócica: 500 mg cada 12 h. Graves (endocarditis, septicemia): 1 a 1,5 g cada 6 h; rara vez hasta 12 g al día.",
-   "p": "Total diario de 25 a 50 mg/kg dividido en 3 o 4 dosis (leves a moderadas); hasta 100 mg/kg/día en infecciones graves. No se recomienda en recién nacidos ni prematuros.",
+   "p": "Etiqueta: 25 a 50 mg/kg/día en 3 o 4 dosis (leves a moderadas); hasta 100 mg/kg/día en graves; no recomendada en prematuros ni recién nacidos. AAP (desde 1 mes): leves a moderadas 25 a 50 mg/kg/día cada 8 h (máximo 3 g/día); graves 100 a 150 mg/kg/día cada 8 h (máximo 6 g/día). Neonatos (AAP): ≤7 días 25 mg/kg cada 12 h; 8 a 28 días y ≤2 kg 25 mg/kg cada 12 h; 8 a 28 días y >2 kg 25 mg/kg cada 8 h. IDSA 2014 (piel por MSSA): 50 mg/kg/día en 3 dosis (adulto 1 g cada 8 h).",
    "k": {
     "lo": 8.3,
     "hi": 16.7,
     "int": "cada 8 h (25 a 50 mg/kg/día)",
     "maxd": "1,5 g por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care); AAP (vía Drugs.com (resumen de guías))",
+   "pr": "IV directa lenta o en infusión diluida en SSN 0,9 % o DAD 5 %; también IM profunda. Consulta en el inserto del fabricante los volúmenes de reconstitución de tu presentación."
   },
   {
-   "i": "Profilaxis antibiótica quirúrgica (cirugía contaminada o potencialmente contaminada)",
-   "a": "Etiqueta FDA: 1 g IV de 30 a 60 min antes de la incisión; 500 mg a 1 g durante cirugías de 2 h o más; 500 mg a 1 g cada 6 a 8 h por 24 h después. En cirugía cardíaca o prótesis puede continuar 3 a 5 días. Las guías actuales (ASHP/IDSA) usan 2 g (3 g si pesa más de 120 kg); esa cifra no figura en la etiqueta.",
-   "p": "Guías (no etiqueta): 30 mg/kg IV, máximo 2 g, hasta 60 min antes de la incisión.",
+   "i": "Profilaxis antibiótica quirúrgica",
+   "a": "Etiqueta FDA: 1 g IV de 30 a 60 min antes de la incisión; 500 mg a 1 g durante cirugías de 2 h o más; 500 mg a 1 g cada 6 a 8 h por 24 h después (hasta 3 a 5 días en cirugía cardíaca o prótesis). ASHP/IDSA/SIS/SHEA (práctica actual): <120 kg, 2 g IV; ≥120 kg, 3 g IV, en los 60 min previos a la incisión; repetir cada 4 h desde la primera dosis; si se continúa, menos de 24 h.",
+   "p": "ASHP/IDSA/SIS/SHEA: 30 mg/kg IV dosis única antes de la incisión (máximo 2 g, o 3 g si ≥120 kg); repetir cada 4 h.",
    "k": {
     "lo": 30,
     "hi": 30,
-    "int": "una dosis antes de la incisión (guías, no etiqueta)",
-    "maxd": "2 g"
-   }
+    "int": "dosis única antes de la incisión; repetir cada 4 h",
+    "maxd": "2 g (3 g si ≥120 kg)"
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care); ASHP/IDSA/SIS/SHEA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Endocarditis y bacteriemia por S. aureus sensible a meticilina (MSSA) y estreptococos",
+   "a": "AHA/IDSA: 2 g IV cada 8 h, al menos 6 semanas en válvula nativa o material protésico; en válvula protésica con gentamicina las primeras 2 semanas y rifampicina 6 semanas o más. Etiqueta: graves 1 a 1,5 g cada 6 h.",
+   "p": "AHA (desde 1 año): 100 mg/kg/día IV cada 8 h, máximo 12 g/día, por 4 a 6 semanas o más.",
+   "k": {
+    "lo": 33,
+    "hi": 33,
+    "int": "cada 8 h (100 mg/kg/día)",
+    "maxd": "2 g por dosis"
+   },
+   "f": "AHA/IDSA (vía Drugs.com (resumen de guías)); etiqueta FDA"
+  },
+  {
+   "i": "Profilaxis intraparto de estreptococo del grupo B en alérgicas a penicilina sin alto riesgo de anafilaxia (según CDC)",
+   "a": "2 g IV de carga y luego 1 g IV cada 8 h hasta el parto.",
+   "f": "CDC (herramienta Prevent Group B Strep)"
+  },
+  {
+   "i": "Profilaxis de endocarditis en procedimientos dentales en quien no puede tomar vía oral (según AHA)",
+   "a": "1 g IV o IM dosis única 30 a 60 min antes.",
+   "p": "50 mg/kg IV o IM dosis única (máximo 1 g).",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "dosis única antes del procedimiento",
+    "maxd": "1 g"
+   },
+   "f": "AHA (vía Drugs.com (resumen de guías))"
+  },
+  {
+   "i": "Peritonitis asociada a diálisis peritoneal (según ISPD)",
+   "a": "Intraperitoneal continua: carga 500 mg/L y mantenimiento 125 mg/L; intermitente: 15 a 20 mg/kg intraperitoneal una vez al día; 14 a 21 días.",
+   "p": "Continua: carga 500 mg/L y mantenimiento 125 mg/L; intermitente 20 mg/kg una vez al día.",
+   "f": "ISPD (vía Drugs.com (resumen de guías))"
   }
  ],
  "aj": {
@@ -110,15 +152,17 @@
  "ant": "No hay.",
  "pre": "Alergia a cefalosporinas. Ajusta en insuficiencia renal: dosis altas en falla renal causan convulsiones. En profilaxis, la dosis debe estar en sangre al momento de la incisión.",
  "pres": [
-  "Vial 500 mg y 1 g (también 2 g y bolsas premezcladas, otras fuentes)"
+  "Vial 1 g (polvo para inyección; registros INVIMA vigentes)",
+  "Vial 500 mg y 2 g y bolsas premezcladas (otras fuentes)"
  ],
  "com": [
   "Kefzol"
  ],
  "pe": [
-  "Para la profilaxis quirúrgica pon la dosis entre 30 y 60 min antes de la incisión y repítela si la cirugía pasa de 4 h o el sangrado supera 1.500 mL (guías ASHP; no figura en la etiqueta).",
+  "Repite la dosis profiláctica cada 4 h de cirugía y si el sangrado supera 1.500 mL (la regla de los 1.500 mL es de ASHP; sin verificar en esta revisión).",
   "Su alergia cruzada con penicilinas es baja porque su cadena lateral no se parece a la de la amoxicilina.",
-  "En endocarditis y bacteriemia por S. aureus sensible a meticilina es de elección frente a vancomicina."
+  "En endocarditis y bacteriemia por S. aureus sensible a meticilina es de elección frente a vancomicina.",
+  "Para profilaxis quirúrgica la dosis de las guías (2 g, 3 g si ≥120 kg) es mayor que la de la etiqueta (1 g)."
  ],
  "v": {
   "d": 1,
@@ -130,9 +174,24 @@
    "t": "Etiqueta de cefazolina para inyección (DailyMed, Wg Critical Care, Llc, Sep 18, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1999084a-124c-45f9-801f-416a1b942c96",
    "b": "dosis adulto y pediátrica, ajuste renal, profilaxis perioperatoria, interacciones, embarazo"
+  },
+  {
+   "t": "Cefazolin dosage (Drugs.com, consultado dic 2026)",
+   "u": "https://drugs.com/dosage/cefazolin.html",
+   "b": "dosis de guías: profilaxis quirúrgica ASHP, endocarditis AHA/IDSA, GBS CDC, neonatos y lactantes AAP, profilaxis de endocarditis AHA, peritonitis ISPD"
+  },
+  {
+   "t": "Prevent Group B Strep: esquemas antibióticos intraparto (CDC, basado en la guía 2010)",
+   "u": "https://www2.cdc.gov/vaccines/m/gbs3/antibiotics.html",
+   "b": "cefazolina en profilaxis intraparto"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis en piel por MSSA adulto y pediátrica"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DB04"
@@ -159,5 +218,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Cefazolina» viene de cefalosporina (del hongo Cephalosporium) más «-zolina», por los anillos tetrazol y tiadiazol de sus cadenas laterales."
 }

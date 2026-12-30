@@ -25,62 +25,118 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Bloqueador β1 hidrosoluble de eliminación renal. Ya no es primera línea en hipertensión por menor beneficio en desenlaces.",
+ "mech": "Betabloqueador selectivo β1 (cardioselectivo a dosis habituales), hidrosoluble y sin actividad simpaticomimética intrínseca ni estabilizadora de membrana. Baja frecuencia, contractilidad, gasto y renina. Por ser poco liposoluble entra poco al SNC y se elimina casi intacto por el riñón, de ahí el ajuste renal. En hipertensión ya no se considera de primera línea porque protege menos del ACV que otras familias (otras fuentes).",
  "ind": [
   {
-   "i": "Hipertensión y angina",
-   "a": "25 a 100 mg VO una vez al día."
+   "i": "Hipertensión arterial, sola o con diurético, para bajar la presión y el riesgo cardiovascular",
+   "a": "50 mg VO una vez al día; si la respuesta no basta, 100 mg una vez al día. Más de 100 mg rara vez ayuda. Ajusta el máximo por función renal (ver ajuste renal).",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Infarto agudo de miocardio (prevención secundaria)",
-   "a": "5 mg IV lento, repetir a los 10 min; luego 50 mg VO cada 12 h, si no hay contraindicaciones."
+   "i": "Angina de pecho crónica por aterosclerosis coronaria",
+   "a": "50 mg VO una vez al día; si no hay respuesta óptima en 1 semana, 100 mg una vez al día; algunos necesitan 200 mg una vez al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Infarto agudo de miocardio confirmado o sospechado en pacientes hemodinámicamente estables, para reducir la mortalidad cardiovascular",
+   "a": "5 mg IV en 5 min y otros 5 mg IV 10 min después. Si tolera los 10 mg IV: 50 mg VO 10 min después de la última dosis IV y otros 50 mg VO 12 h más tarde; luego 100 mg al día o 50 mg cada 12 h por 6 a 9 días o hasta el alta. Si no se puede usar la vía IV: 50 mg cada 12 h o 100 mg al día VO al menos 7 días. Puede continuarse 1 a 3 años si no hay contraindicaciones.",
+   "pr": "IV lento: 5 mg en 5 min (1 mg/min), con monitoreo de ECG, presión y frecuencia.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Depuración 15 a 35 mL/min: máximo 50 mg al día; <15: 25 mg al día.",
-  "h": "Sin ajuste.",
-  "e": "Puede causar restricción del crecimiento fetal.",
-  "l": "Pasa a la leche; vigilar.",
-  "g": "Reducir si hay deterioro renal."
+  "r": "Depuración (mL/min/1,73 m²) | Dosis máxima oral\n15 a 35 | 50 mg al día\n<15 | 25 mg al día\nHemodiálisis | 25 o 50 mg después de cada sesión, bajo supervisión hospitalaria\nAlgunos pacientes con falla renal o ancianos pueden empezar con 25 mg al día.",
+  "h": "Sin ajuste: casi no se metaboliza en el hígado.",
+  "e": "Puede causar daño fetal y cruza la placenta; su uso desde el segundo trimestre se asocia a recién nacidos pequeños para la edad gestacional. Se prefieren otros (labetalol) en el embarazo.",
+  "l": "Pasa a la leche en concentraciones 1,5 a 6,8 veces la plasmática; se ha descrito bradicardia importante en lactantes. Precaución.",
+  "g": "La depuración es ≈50 % menor: inicia en la parte baja del rango (25 mg). En el infarto, los ancianos con PAS <120 mmHg parecen beneficiarse menos."
  },
  "ci": [
   "Bradicardia sinusal",
-  "Bloqueo AV de 2.º o 3.º grado",
+  "Bloqueo cardíaco mayor de primer grado",
   "Choque cardiogénico",
-  "Insuficiencia cardíaca descompensada",
-  "Feocromocitoma sin bloqueo α"
+  "Falla cardíaca manifiesta",
+  "Hipersensibilidad al atenolol"
  ],
  "fr": [
   "Fatiga",
   "Bradicardia",
-  "Frialdad de extremidades",
-  "Mareo"
+  "Mareo y ortostatismo",
+  "Extremidades frías",
+  "Depresión"
  ],
  "gr": [
-  "Bradicardia y bloqueo AV",
-  "Broncoespasmo",
-  "Síndrome de retiro (angina o infarto al suspender de golpe)"
+  "Angina grave, infarto y arritmias ventriculares al suspender de golpe en coronarios",
+  "Bradicardia y bloqueo AV (más con calcioantagonistas)",
+  "Falla cardíaca",
+  "Broncoespasmo (usar con cautela en broncoespasmo, iniciar 50 mg)",
+  "Enmascara la hipoglucemia y la tirotoxicosis",
+  "Restricción del crecimiento fetal"
  ],
  "it": [
   [
    "Verapamilo y diltiazem",
-   "bradicardia y bloqueo"
+   "Bradicardia, bloqueo y falla cardíaca"
+  ],
+  [
+   "Amiodarona y disopiramida",
+   "Más bradicardia y depresión de la conducción"
   ],
   [
    "Clonidina",
-   "rebote hipertensivo al suspender"
+   "Rebote al suspender: retira primero el atenolol varios días antes"
+  ],
+  [
+   "Reserpina",
+   "Hipotensión y bradicardia aditivas"
+  ],
+  [
+   "AINE (indometacina)",
+   "Menor efecto antihipertensivo"
+  ],
+  [
+   "Digitálicos",
+   "Más bradicardia"
   ]
  ],
  "pres": [
-  "Tabletas 25, 50 y 100 mg"
+  "Tabletas 25, 50 y 100 mg",
+  "Ampolla 5 mg/10 mL (otra etiqueta)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de atenolol tabletas (DailyMed, Aphena/Teva, rev. 5/2024, act. oct 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=247569d6-9a73-f1d0-e063-6394a90a667a",
+   "b": "indicaciones, dosis en hipertensión, angina e infarto (IV y oral), tabla renal y hemodiálisis, adulto mayor, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Atenolol»: el sufijo «-olol» marca a los betabloqueadores; «aten-» viene de su grupo acetamida (fenilacetamida) en la estructura.",
+ "pk": {
+  "abs": "≈50 % se absorbe; pico a las 2 a 4 h; efecto ≥24 h",
+  "vm": "6 a 7 h (16 a 27 h con depuración de 15 a 35, >27 h con <15)",
+  "met": "Casi nulo",
+  "el": "Renal sin cambios; unión a proteínas 6 a 16 %; dializable"
+ },
+ "mon": [
+  "Frecuencia cardíaca y presión",
+  "Creatinina y depuración (ajuste)",
+  "En el infarto: ECG y presión durante la dosis IV"
+ ],
+ "pre": "No lo suspendas de golpe en enfermedad coronaria. En feocromocitoma solo tras alfabloqueo. En cirugía mayor no lo retires de rutina.",
+ "com": [
+  "Tenormin"
+ ],
+ "pe": [
+  "Se acumula en falla renal: es el betabloqueador que más se ajusta por depuración.",
+  "Por ser hidrosoluble causa menos pesadillas y depresión que el propranolol."
+ ],
  "co": {
   "q": [
    "C07AB03"

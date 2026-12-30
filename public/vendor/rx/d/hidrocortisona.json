@@ -13,7 +13,8 @@
  "us": [
   "inflam",
   "choque",
-  "alergia"
+  "alergia",
+  "adrenal"
  ],
  "es": [
   "medint",
@@ -27,7 +28,10 @@
   "im",
   "vo"
  ],
- "al": [],
+ "al": [
+  "inmunosup",
+  "hipopotasemia"
+ ],
  "et": "«Hidrocortisona» es el nombre farmacéutico del cortisol, la hormona natural de la corteza suprarrenal (de ahí «corticoide»).",
  "mech": "Es el cortisol natural. Tiene efecto glucocorticoide y también mineralocorticoide (retención de sodio y pérdida de potasio) a dosis altas. Actúa sobre el receptor intracelular regulando la transcripción de genes antiinflamatorios y suprimiendo los proinflamatorios. Es la elección para reemplazo en insuficiencia suprarrenal, crisis suprarrenal y choque séptico refractario a vasopresores.",
  "pk": {
@@ -40,17 +44,31 @@
   {
    "i": "Crisis suprarrenal aguda (uso habitual, la etiqueta dice que es el fármaco de elección en insuficiencia suprarrenal)",
    "a": "Endocrine Society 2016 (rec. 4.1, evidencia fuerte): 100 mg IV o IM de inmediato, sin esperar laboratorios, y luego 200 mg en 24 h (infusión continua, o 50 mg IV o IM cada 6 h). Después de la primera dosis, repón volumen: en adultos, 1.000 mL de solución salina isotónica en la primera hora (o glucosada al 5 % en salina), y luego salina guiada por la clínica. Cambia a vía oral con una reducción rápida según evolución. Si no hay hidrocortisona, prednisolona; dexametasona solo si no hay otra. La guía ESE 2024 (insuficiencia por glucocorticoides) da el mismo esquema y indica sospecharla ante hipotensión, colapso o dolor abdominal en quien usa o usó glucocorticoides. La dosis inicial de la etiqueta (100 a 500 mg IV) es más amplia.",
-   "p": "Rec. 4.1 y Tabla 3 (Endocrine Society 2016): 50 mg/m² IV o IM de inmediato (lactantes 25 mg, escolares 50 mg, adolescentes 100 mg), y luego 50 a 100 mg/m² en 24 h divididos cada 6 h. Líquidos: bolo de salina 0,9 % de 20 mL/kg, repetible hasta 60 mL/kg en la primera hora si hay choque. Si hay hipoglucemia: dextrosa 0,5 a 1 g/kg (2 a 4 mL/kg de dextrosa al 25 %, máximo 25 g, lento) o 5 a 10 mL/kg de dextrosa al 10 % en menores de 12 años. Etiqueta: 0,56 a 8 mg/kg al día en tres o cuatro dosis."
+   "p": "Rec. 4.1 y Tabla 3 (Endocrine Society 2016): 50 mg/m² IV o IM de inmediato (lactantes 25 mg, escolares 50 mg, adolescentes 100 mg), y luego 50 a 100 mg/m² en 24 h divididos cada 6 h. Líquidos: bolo de salina 0,9 % de 20 mL/kg, repetible hasta 60 mL/kg en la primera hora si hay choque. Si hay hipoglucemia: dextrosa 0,5 a 1 g/kg (2 a 4 mL/kg de dextrosa al 25 %, máximo 25 g, lento) o 5 a 10 mL/kg de dextrosa al 10 % en menores de 12 años. Etiqueta: 0,56 a 8 mg/kg al día en tres o cuatro dosis.",
+   "f": "Endocrine Society 2016; ESE 2024; etiqueta FDA"
   },
   {
-   "i": "Choque séptico con vasopresor persistente (SSC 2021; no figura en la etiqueta)",
+   "i": "Choque séptico con requerimiento persistente de vasopresor (uso fuera de etiqueta, según SSC 2021)",
    "a": "SSC 2021, rec. 58 (débil, evidencia moderada): usa corticoide IV en adultos con requerimiento continuo de vasopresor. Esquema habitual: hidrocortisona 200 mg al día, como 50 mg IV cada 6 h o en infusión continua. Se sugiere iniciarla cuando la dosis de noradrenalina o adrenalina llega a 0,25 mcg/kg/min o más, al menos 4 h después de empezar el vasopresor. Acelera la resolución del choque; aumenta la debilidad neuromuscular (RR 1,21) y no mostró efecto claro en mortalidad.",
-   "p": "—"
+   "f": "Surviving Sepsis 2021"
   },
   {
    "i": "Estados alérgicos graves, anafilaxia como adyuvante, asma grave y otras indicaciones sistémicas",
    "a": "Dosis inicial de 100 a 500 mg IV o IM según la enfermedad, repetible cada 2, 4 o 6 h. La terapia de dosis altas se mantiene solo hasta la estabilización, normalmente no más de 48 a 72 h.",
-   "p": "0,56 a 8 mg/kg al día en tres o cuatro dosis (etiqueta)."
+   "p": "0,56 a 8 mg/kg al día en tres o cuatro dosis (etiqueta).",
+   "f": "Etiqueta FDA Solu-Cortef (DailyMed)",
+   "k": {
+    "lo": 0.14,
+    "hi": 2.7,
+    "int": "cada 6 a 8 h (3 a 4 dosis al día)",
+    "maxd": "0,56 a 8 mg/kg/día en total"
+   }
+  },
+  {
+   "i": "Reemplazo crónico en insuficiencia suprarrenal primaria o secundaria (vía oral)",
+   "a": "15 a 25 mg al día VO repartidos en 2 a 3 tomas, la mayor al despertar; en primaria, sumar fludrocortisona. En enfermedad intercurrente con fiebre, duplicar o triplicar la dosis (reglas de enfermedad) (sin verificar).",
+   "p": "Cerca de 8 mg/m²/día VO repartidos en 3 a 4 tomas (sin verificar).",
+   "f": "Endocrine Society 2016 (PDF aportado; dosis no reabiertas en esta revisión)"
   }
  ],
  "aj": {
@@ -116,9 +134,8 @@
  "ant": "No hay.",
  "pre": "No diluyas ni mezcles el Solu-Cortef con otras soluciones (incompatibilidades físicas). La vía IV es la preferida en emergencia. Si la dosis alta continúa más de 48 a 72 h puede aparecer hipernatremia; considera otro corticoide con poca retención de sodio.",
  "pres": [
-  "Vial 100 mg y 500 mg",
-  "Vial 250 mg y 1.000 mg (según el fabricante)",
-  "Tabletas 5 y 10 mg (forma oral)"
+  "Vial (polvo) 100 mg para IV o IM (Colombia); 250, 500 y 1.000 mg en otros países",
+  "Tabletas 5, 10 y 20 mg (Colombia)"
  ],
  "com": [
   "Solu-Cortef"
@@ -129,8 +146,8 @@
   "La hidrocortisona tiene actividad mineralocorticoide; la dexametasona casi no."
  ],
  "v": {
-  "d": 1,
-  "f": 1,
+  "d": 0,
+  "f": 0,
   "s": 1
  },
  "src": [
@@ -155,7 +172,7 @@
    "b": "hidrocortisona en choque séptico (rec. 58)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H02AB09"
@@ -182,5 +199,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Solu-Cortef (succinato sódico) en vial Act-O-Vial de 100 mg (Colombia) y 250, 500 y 1.000 mg en otros países: reconstituir con el diluyente del sistema. Para bolo IV o IM no se diluye más; para infusión puede añadirse a DAD 5 % o SSN según la etiqueta (no mezclar con otros fármacos en la misma solución)."
 }

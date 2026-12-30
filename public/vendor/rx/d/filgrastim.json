@@ -26,55 +26,130 @@
  "al": [
   "inmunosup"
  ],
- "mech": "Factor de crecimiento recombinante que estimula la proliferación y maduración de neutrófilos y su liberación desde la médula ósea.",
+ "mech": "Factor estimulante de colonias de granulocitos (G-CSF) humano recombinante producido en E. coli (no glicosilado, con una metionina extra). Se une al receptor de G-CSF de los precursores mieloides en la médula y estimula su proliferación, diferenciación y maduración a neutrófilos; además acelera su salida a la sangre y mejora funciones como la fagocitosis. También moviliza células progenitoras CD34+ hacia la sangre periférica (por eso se usa antes de la aféresis). El recuento de neutrófilos sube en 24 h; por eso no se da cerca de la quimioterapia, que destruiría los precursores estimulados.",
  "ind": [
   {
-   "i": "Neutropenia por quimioterapia y movilización de células madre",
-   "a": "5 mcg/kg SC al día, comenzando 24 a 72 h después de la quimioterapia hasta recuperar los neutrófilos; movilización: 10 mcg/kg al día.",
-   "p": "5 mcg/kg al día SC."
+   "i": "Prevención de neutropenia febril en pacientes con cáncer no mieloide que reciben quimioterapia mielosupresora",
+   "a": "5 mcg/kg al día SC, en infusión IV corta (15 a 30 minutos) o continua. Iniciar al menos 24 h después de la quimioterapia y nunca en las 24 h previas a la siguiente. Seguir a diario hasta 2 semanas o hasta que los neutrófilos lleguen a 10.000/mm³ después del nadir. Se puede subir de a 5 mcg/kg por ciclo según la duración y profundidad del nadir.",
+   "p": "Misma dosis por kg (la farmacocinética pediátrica es igual a la del adulto).",
+   "pr": "SC en abdomen, muslo, brazo o glúteo. IV: diluir solo en dextrosa al 5 % (no en SSN, precipita), a 5 a 15 mcg/mL con albúmina humana a 2 mg/mL para evitar que se adhiera al plástico; estable 24 h.",
+   "f": "Etiqueta FDA (Neupogen, jul 2026)"
+  },
+  {
+   "i": "Leucemia mieloide aguda tras quimioterapia de inducción o consolidación (acorta la recuperación de neutrófilos y la fiebre)",
+   "a": "5 mcg/kg al día, iniciando 24 h después de la última dosis de quimioterapia, hasta neutrófilos ≥1.000/mm³ por 3 días seguidos o ≥10.000/mm³ un día (hasta 35 días en el ensayo).",
+   "pr": "SC o IV como arriba.",
+   "f": "Etiqueta FDA (Neupogen, jul 2026)"
+  },
+  {
+   "i": "Quimioterapia mieloablativa seguida de trasplante de médula ósea",
+   "a": "10 mcg/kg al día en infusión IV de no más de 24 h, al menos 24 h después de la quimioterapia y de la infusión de médula.\nTitulación por neutrófilos: >1.000/mm³ por 3 días seguidos, bajar a 5 mcg/kg al día; si siguen >1.000/mm³ otros 3 días, suspender. Si bajan de 1.000/mm³, reanudar a 5 mcg/kg al día (o 10 mcg/kg si bajan con 5 mcg/kg).",
+   "pr": "Infusión IV en dextrosa al 5 % con albúmina si la concentración es 5 a 15 mcg/mL.",
+   "f": "Etiqueta FDA (Neupogen, jul 2026)"
+  },
+  {
+   "i": "Movilización de células progenitoras de sangre periférica autólogas para aféresis",
+   "a": "10 mcg/kg al día SC al menos 4 días antes de la primera aféresis y hasta la última (esquema de 6 a 7 días con aféresis los días 5, 6 y 7). Suspender si los leucocitos pasan de 100.000/mm³.",
+   "f": "Etiqueta FDA (Neupogen, jul 2026)"
+  },
+  {
+   "i": "Neutropenia crónica grave sintomática (congénita, cíclica o idiopática)",
+   "a": "Congénita: 6 mcg/kg SC cada 12 h. Cíclica o idiopática: 5 mcg/kg SC una vez al día. Se necesita uso diario crónico; ajustar la dosis según la respuesta. Confirmar el diagnóstico antes de iniciar.",
+   "p": "Igual que el adulto; eficacia y seguridad establecidas en niños. Vigilar mielodisplasia y leucemia en la neutropenia congénita y la densidad ósea con uso crónico.",
+   "f": "Etiqueta FDA (Neupogen, jul 2026)"
+  },
+  {
+   "i": "Síndrome hematopoyético de la radiación aguda (exposición a más de 2 Gy)",
+   "a": "10 mcg/kg al día SC lo antes posible tras la exposición; hemograma basal y luego cada 3 días; seguir hasta neutrófilos >1.000/mm³ en 3 hemogramas seguidos o >10.000/mm³ después del nadir.",
+   "f": "Etiqueta FDA (Neupogen, jul 2026)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Datos limitados.",
+  "e": "Datos limitados en humanos; usar si el beneficio justifica el riesgo.",
+  "l": "Se desconoce si pasa a la leche en cantidad relevante; al ser una proteína se absorbe poco por vía oral en el lactante.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad",
-  "No dar en las 24 h antes o después de la quimioterapia"
+  "Reacción alérgica grave previa a filgrastim o pegfilgrastim",
+  "No dar entre las 24 h antes y las 24 h después de la quimioterapia; evitar con radioterapia simultánea (precaución de la etiqueta)"
  ],
  "fr": [
-  "Dolor óseo",
-  "Cefalea",
-  "Fiebre"
+  "Dolor óseo (el más frecuente)",
+  "Fiebre, cefalea",
+  "Dolor en el sitio de inyección",
+  "Trombocitopenia leve",
+  "Elevación de fosfatasa alcalina, LDH y ácido úrico"
  ],
  "gr": [
-  "Esplenomegalia y rotura esplénica",
-  "Síndrome de dificultad respiratoria aguda",
-  "Leucocitosis excesiva"
+  "Rotura esplénica, a veces mortal (sospecharla si hay dolor en hipocondrio izquierdo u hombro)",
+  "Síndrome de dificultad respiratoria aguda y hemorragia alveolar",
+  "Anafilaxia (suspender para siempre)",
+  "Crisis falciforme, a veces mortal",
+  "Glomerulonefritis",
+  "Síndrome de fuga capilar",
+  "Leucocitosis ≥100.000/mm³ (cerca de 2 % con dosis >5 mcg/kg al día)",
+  "Mielodisplasia y leucemia mieloide aguda (neutropenia congénita, cáncer de mama y pulmón)",
+  "Vasculitis cutánea; aortitis y arteritis de vasos grandes y medianos"
  ],
  "it": [
   [
-   "Quimioterapia",
-   "separar 24 h"
+   "Quimioterapia mielosupresora",
+   "No dar entre las 24 h antes y las 24 h después: los precursores estimulados se vuelven más sensibles."
+  ],
+  [
+   "Radioterapia simultánea",
+   "Evitar."
   ],
   [
    "Litio",
-   "aumenta la liberación de neutrófilos"
+   "Puede potenciar la liberación de neutrófilos (sin verificar en la etiqueta abierta)."
   ]
  ],
  "pres": [
-  "Vial y jeringa 300 y 480 mcg"
+  "Vial 300 mcg/mL y 480 mcg/1,6 mL",
+  "Jeringa prellenada 300 mcg/0,5 mL y 480 mcg/0,8 mL",
+  "Biosimilares disponibles en Colombia"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Neupogen (filgrastim), información de prescripción (FDA, Amgen, revisada 07/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/103353s5202lbl.pdf",
+   "b": "indicaciones, dosis por indicación, titulación en trasplante, movilización, neutropenia crónica, síndrome de radiación, dilución, presentaciones, contraindicaciones, advertencias, uso pediátrico, almacenamiento"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «fil» (fantasía), «gra» de granulocito y «stim» de estimulante. El sufijo «-grastim» de la OMS agrupa los factores estimulantes de colonias de granulocitos (filgrastim, lenograstim, pegfilgrastim).",
+ "pk": {
+  "abs": "SC buena; también IV.",
+  "vm": "Unas 3 a 4 h (sin verificar en la etiqueta abierta); por eso se da a diario, a diferencia del pegfilgrastim.",
+  "met": "Degradación proteica; depuración por los receptores de los neutrófilos (a más neutrófilos, más depuración) y por el riñón.",
+  "el": "La farmacocinética en niños es igual a la del adulto a la misma dosis por kg (etiqueta)."
+ },
+ "mon": [
+  "Hemograma con plaquetas antes de iniciar y 2 veces por semana durante la quimioterapia",
+  "Neutropenia crónica: hemograma semanal las primeras 4 semanas y 2 semanas después de cada cambio de dosis; luego mensual el primer año",
+  "Leucocitos (suspender si >100.000/mm³ en movilización)",
+  "Dolor abdominal izquierdo, disnea, edema o hipotensión",
+  "Uroanálisis (glomerulonefritis)"
+ ],
+ "pre": "Biosimilares y originales no siempre son intercambiables sin indicación institucional. La tapa de la aguja de las jeringas tiene látex.",
+ "prep": "Conservar en nevera (2 a 8 °C), en su caja, protegido de la luz; no congelar ni agitar. Antes de usar dejar a temperatura ambiente 30 minutos; desechar si estuvo más de 24 h fuera de la nevera. Para IV, diluir solo en dextrosa al 5 % (nunca en SSN). Si la concentración final es 5 a 15 mcg/mL agregar albúmina humana a 2 mg/mL. Estable 24 h a temperatura ambiente incluida la infusión.",
+ "com": [
+  "Neupogen"
+ ],
+ "pe": [
+  "La regla de las 24 h: nunca en las 24 h antes ni en las 24 h después de la quimioterapia.",
+  "El dolor óseo responde a acetaminofén o antihistamínicos (loratadina en algunos protocolos, sin verificar).",
+  "En la práctica las dosis se redondean a la jeringa entera (300 o 480 mcg) según el peso.",
+  "No se diluye en SSN: precipita."
+ ],
  "co": {
   "q": [
    "L03AA02"

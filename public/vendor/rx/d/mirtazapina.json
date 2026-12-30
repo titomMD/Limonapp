@@ -26,56 +26,113 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "Antagoniza receptores α2 presinápticos y 5-HT2/5-HT3 y es un antihistamínico H1 potente: sedante y estimulante del apetito, con poca náusea y poca disfunción sexual.",
+ "mech": "Antidepresivo NaSSA (noradrenérgico y serotoninérgico específico). Bloquea los receptores α2 presinápticos y con eso libera más noradrenalina y serotonina; al bloquear 5-HT2 y 5-HT3 deja actuar la serotonina sobre 5-HT1A con poca náusea, ansiedad o disfunción sexual. Es un antihistamínico H1 potente: sedación y aumento del apetito, más marcados a dosis bajas.",
  "ind": [
   {
-   "i": "Depresión (con insomnio, pérdida de apetito o de peso)",
-   "a": "15 mg VO por la noche; subir a 30 a 45 mg al día tras 1 a 2 semanas."
+   "i": "Depresión mayor en adultos (útil si hay insomnio, pérdida de apetito o de peso)",
+   "a": "15 mg VO una vez al día, de preferencia en la noche antes de dormir. Si no hay respuesta, subir hasta un máximo de 45 mg al día, con cambios no antes de cada 1 a 2 semanas.\nAncianos: empezar en lo bajo del rango.\nFalla renal o hepática moderada a grave: puede requerir bajar la dosis.\nSuspender de forma gradual.",
+   "p": "No aprobada en niños: dos estudios no mostraron eficacia y el 49 % subió 7 % o más de peso en 8 semanas (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis en insuficiencia renal grave.",
-  "h": "Reducir la dosis.",
-  "e": "Si es necesario.",
-  "l": "Pasa a la leche; vigilar.",
-  "g": "Iniciar con 7,5 mg."
+  "r": "La depuración cae 30 % con TFG de 11 a 39 y 50 % con TFG menor de 10 mL/min/1,73 m². En falla renal moderada a grave puede requerir dosis menor.",
+  "h": "Depuración oral 30 % menor; usar con cautela (eleva transaminasas) y considerar dosis menor en hepatopatía moderada a grave.",
+  "e": "Los datos observacionales no muestran un riesgo claro de malformaciones mayores ni aborto.",
+  "l": "Pasa a la leche en niveles bajos (dosis relativa del lactante 1,5 %), sin efectos adversos reportados en 8 parejas madre e hijo.",
+  "g": "Depuración 40 % menor en hombres y 10 % en mujeres mayores; iniciar en lo bajo del rango (7,5 a 15 mg)."
  },
  "ci": [
-  "IMAO en los 14 días previos",
+  "IMAO a la vez o en los 14 días previos (incluye linezolid y azul de metileno IV)",
   "Hipersensibilidad"
  ],
  "fr": [
-  "Somnolencia",
-  "Aumento de apetito y de peso",
+  "Somnolencia (54 % frente a 18 % con placebo)",
+  "Aumento de apetito (17 %) y de peso",
   "Boca seca",
-  "Mareo"
+  "Estreñimiento",
+  "Mareo",
+  "Aumento de colesterol y triglicéridos"
  ],
  "gr": [
-  "Agranulocitosis (rara)",
+  "Agranulocitosis y neutropenia",
   "Síndrome serotoninérgico",
+  "Prolongación del QT y torsades",
+  "DRESS (reacción a medicamentos con eosinofilia)",
+  "Hiponatremia",
+  "Convulsiones",
+  "Glaucoma de ángulo cerrado",
+  "Elevación de transaminasas",
+  "Viraje a manía",
   "Ideación suicida en menores de 25 años"
  ],
  "it": [
   [
-   "IMAO y serotoninérgicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "IMAO, linezolid, azul de metileno",
+   "Contraindicado: síndrome serotoninérgico"
   ],
   [
-   "Alcohol y depresores del SNC",
-   "sumación"
+   "ISRS, IRSN, triptanes, tricíclicos, tramadol, litio",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Inductores fuertes de CYP3A (carbamazepina, fenitoína, rifampicina)",
+   "Bajan los niveles 45 a 60 %; puede requerir dosis mayor"
+  ],
+  [
+   "Inhibidores fuertes de CYP3A (ketoconazol, claritromicina, ritonavir) y cimetidina",
+   "Suben los niveles; puede requerir dosis menor"
+  ],
+  [
+   "Warfarina",
+   "Puede subir el INR"
+  ],
+  [
+   "Benzodiacepinas y alcohol",
+   "Evitar: sedación y deterioro aditivos"
+  ],
+  [
+   "Fármacos que prolongan el QT",
+   "Cautela"
   ]
  ],
  "pres": [
-  "Tabletas 15, 30 y 45 mg",
-  "Tabletas orodispersables"
+  "Tabletas 15 mg",
+  "Tabletas 30 mg",
+  "Tabletas 7,5 y 45 mg (otros mercados)",
+  "Tabletas orodispersables 15, 30 y 45 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de mirtazapina tabletas (DailyMed, Aurobindo / Bryant Ranch Prepack, nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=beaa0678-e4b9-4241-8b08-e69e2e49530f",
+   "b": "indicación, dosis, ancianos, falla renal y hepática, contraindicaciones, advertencias, farmacocinética, interacciones, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Biodisponibilidad cerca de 50 %; pico en 2 h; la comida casi no la afecta",
+  "vm": "20 a 40 h (mujeres 37 h, hombres 26 h); estado estable en 5 días",
+  "met": "Hepático por CYP2D6 y CYP1A2 (8-hidroxi) y CYP3A (N-desmetil y N-óxido). Unión a proteínas 85 %",
+  "el": "Orina 75 %, heces 15 %. Depuración 30 % menor con TFG de 11 a 39 y 50 % menor con TFG menor de 10 mL/min/1,73 m²"
+ },
+ "pre": "Advertencia en recuadro: más pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes. Si aparece fiebre, dolor de garganta u otro signo de infección, pedir hemograma (agranulocitosis). Precaución al conducir por somnolencia.",
+ "mon": [
+  "Peso y perfil lipídico",
+  "Hemograma si hay signos de infección",
+  "Sodio en ancianos",
+  "Ideación suicida al inicio"
+ ],
+ "pe": [
+  "La sedación es mayor a dosis bajas (7,5 a 15 mg) porque predomina el bloqueo H1; a dosis altas pesa más el efecto noradrenérgico.",
+  "Casi no da disfunción sexual ni náusea, a diferencia de los ISRS.",
+  "El aumento de apetito y peso puede ser una ventaja en pacientes con caquexia o anorexia, o un problema en pacientes con obesidad."
+ ],
  "co": {
   "q": [
    "N06AX11"

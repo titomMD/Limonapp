@@ -3,12 +3,13 @@
  "n": "Risperidona",
  "g": [
   "Risperidona",
-  "Risperdal"
+  "Risperdal",
+  "Risperdal M-TAB"
  ],
  "atc": [
   "N05AX08"
  ],
- "cl": "Antipsicótico atípico",
+ "cl": "Antipsicótico atípico (benzisoxazol)",
  "mc": "antipsi_atip",
  "us": [
   "psicosis",
@@ -26,63 +27,134 @@
  "al": [
   "qt"
  ],
- "mech": "Antagoniza potentemente D2 y 5-HT2A. Causa más hiperprolactinemia y síntomas extrapiramidales que otros atípicos a dosis altas.",
+ "mech": "Antagoniza con mucha potencia 5-HT2A y D2, y también α1, α2 e H1. A dosis bajas el bloqueo 5-HT2A atenúa los síntomas extrapiramidales, pero al subir la dosis se comporta más como un típico: más síntomas extrapiramidales e hiperprolactinemia que otros atípicos. Su metabolito 9-hidroxirrisperidona (paliperidona) es igual de activo.",
  "ind": [
   {
-   "i": "Esquizofrenia y manía",
-   "a": "Iniciar con 1 a 2 mg VO al día; subir hasta 4 a 6 mg al día (máximo 16 mg, rara vez útil por encima de 6).",
-   "p": "Autismo (irritabilidad, ≥5 años): 0,25 mg al día si <20 kg y 0,5 mg si ≥20 kg, con ajuste."
+   "i": "Esquizofrenia",
+   "a": "Iniciar 2 mg/día VO (en 1 o 2 tomas); subir 1 a 2 mg/día. Meta 4 a 8 mg/día; rango eficaz 4 a 16 mg/día.\nFalla renal grave o hepática: iniciar 0,5 mg cada 12 h, subir ≤0,5 mg cada 12 h; por encima de 1,5 mg cada 12 h, subir con intervalos ≥1 semana.",
+   "p": "Adolescentes de 13 a 17 años: iniciar 0,5 mg/día, subir 0,5 a 1 mg/día; meta 3 mg/día; rango 1 a 6 mg/día.",
+   "f": "Etiqueta FDA (Risperdal, 2019)"
   },
   {
-   "i": "Agitación y psicosis en demencia (corto plazo)",
-   "a": "0,25 a 0,5 mg cada 12 h; máximo 2 mg al día."
+   "i": "Trastorno bipolar I, episodio maníaco o mixto agudo (monoterapia o con litio o valproato)",
+   "a": "Iniciar 2 a 3 mg/día VO una vez al día; subir 1 mg/día; rango 1 a 6 mg/día. Falla renal o hepática grave: igual ajuste que en esquizofrenia.",
+   "p": "10 a 17 años: iniciar 0,5 mg/día, subir 0,5 a 1 mg/día; meta 1 a 2,5 mg/día; rango 1 a 6 mg/día.",
+   "f": "Etiqueta FDA (Risperdal, 2019)"
+  },
+  {
+   "i": "Irritabilidad asociada al trastorno autista (5 a 16 años)",
+   "p": "<20 kg: iniciar 0,25 mg/día, subir a 0,5 mg/día al día 4; meta 0,5 mg/día.\n≥20 kg: iniciar 0,5 mg/día, subir a 1 mg/día al día 4; meta 1 mg/día.\nRango eficaz 0,5 a 3 mg/día.",
+   "a": "Indicación pediátrica.",
+   "f": "Etiqueta FDA (Risperdal, 2019)"
+  },
+  {
+   "i": "Agresión persistente en demencia de Alzheimer moderada a grave, que no responde a medidas no farmacológicas, con riesgo de daño (aprobada en Europa; en Estados Unidos es fuera de etiqueta y tiene advertencia en recuadro)",
+   "a": "Iniciar 0,25 mg VO cada 12 h; subir 0,25 mg cada 12 h no más de cada 2 días. Dosis óptima habitual 0,5 mg cada 12 h; algunos hasta 1 mg cada 12 h. Máximo 6 semanas, con reevaluación periódica.",
+   "f": "Ficha técnica AEMPS (CIMA, 2021)"
+  },
+  {
+   "i": "Agresividad persistente en trastornos de conducta de niños y adolescentes con capacidad intelectual por debajo de la media (aprobada en Europa; fuera de etiqueta en Estados Unidos)",
+   "a": "≥50 kg: iniciar 0,5 mg una vez al día, subir 0,5 mg no más de cada 2 días; dosis óptima 1 mg/día (algunos 0,5 o 1,5 mg).",
+   "p": "5 a 18 años:\n- <50 kg: iniciar 0,25 mg una vez al día, subir 0,25 mg no más de cada 2 días; dosis óptima 0,5 mg/día (algunos 0,25 o 0,75 mg). Usar la solución oral para 0,25 y 0,75 mg.\n- ≥50 kg: como arriba.\nNo recomendado en menores de 5 años.",
+   "f": "Ficha técnica AEMPS (CIMA, 2021)"
   }
  ],
  "aj": {
-  "r": "Iniciar con 0,5 mg cada 12 h.",
-  "h": "Iniciar con 0,5 mg cada 12 h.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Iniciar con 0,25 a 0,5 mg."
+  "r": "Falla renal grave: iniciar 0,5 mg cada 12 h, subir ≤0,5 mg cada 12 h, y por encima de 1,5 mg cada 12 h subir cada ≥1 semana (FDA). Europa: reducir a la mitad las dosis inicial y posteriores en cualquier indicación.",
+  "h": "Igual que en falla renal (aumenta la fracción libre de risperidona).",
+  "e": "La exposición en el tercer trimestre puede causar síntomas extrapiramidales o de abstinencia en el recién nacido.",
+  "l": "Pasa a la leche en pequeñas cantidades junto con su metabolito: vigilar sedación, poca ganancia de peso, irritabilidad y síntomas extrapiramidales en el lactante.",
+  "g": "Advertencia en recuadro de mayor mortalidad y eventos cerebrovasculares en demencia. Usar el esquema de inicio de 0,5 mg cada 12 h de la falla renal o hepática."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la risperidona, a la paliperidona o a los excipientes"
  ],
  "fr": [
   "Somnolencia",
-  "Aumento de peso",
-  "Hiperprolactinemia",
-  "Síntomas extrapiramidales",
-  "Mareo"
+  "Aumento de peso y de apetito",
+  "Hiperprolactinemia (galactorrea, amenorrea, ginecomastia)",
+  "Síntomas extrapiramidales y acatisia",
+  "Mareo e hipotensión ortostática",
+  "Rinitis"
  ],
  "gr": [
-  "Aumento de mortalidad en demencia",
-  "Discinesia tardía",
+  "Aumento de mortalidad en ancianos con psicosis por demencia (advertencia en recuadro)",
+  "Eventos cerebrovasculares en ancianos con demencia",
   "Síndrome neuroléptico maligno",
-  "Prolongación del QT",
-  "Hiperprolactinemia con galactorrea"
+  "Discinesia tardía",
+  "Hiperglucemia, dislipidemia y aumento de peso",
+  "Leucopenia, neutropenia y agranulocitosis",
+  "Priapismo",
+  "Convulsiones",
+  "Disfagia",
+  "Caídas"
  ],
  "it": [
   [
-   "Carbamazepina y rifampicina",
-   "bajan los niveles"
+   "Carbamazepina y otros inductores (rifampicina, fenitoína)",
+   "Bajan los niveles: puede requerir hasta el doble de la dosis; reducir al suspender el inductor"
   ],
   [
-   "Fluoxetina y paroxetina",
-   "suben los niveles"
+   "Fluoxetina y paroxetina (inhibidores de CYP2D6)",
+   "Suben los niveles: máximo 8 mg/día en adultos"
+  ],
+  [
+   "Antihipertensivos",
+   "Más hipotensión"
+  ],
+  [
+   "Levodopa y agonistas dopaminérgicos",
+   "Se antagonizan"
+  ],
+  [
+   "Depresores del SNC",
+   "Sumación"
   ]
  ],
  "pres": [
-  "Tabletas 1, 2 y 3 mg",
-  "Solución oral 1 mg/mL"
+  "Tabletas 0,25, 0,5, 1, 2, 3 y 4 mg",
+  "Solución oral 1 mg/mL",
+  "Tabletas bucodispersables 0,5, 1, 2, 3 y 4 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Risperdal (risperidona tabletas, solución oral y M-TAB) (FDA, Janssen, revisión 01/2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/020272s082%2C020588s070%2C021444s056lbl.pdf",
+   "b": "indicaciones, tabla de dosis por indicación y edad, ajuste renal y hepático, interacciones con inductores y con fluoxetina o paroxetina, solución oral, advertencia en recuadro, contraindicaciones, advertencias, embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Ficha técnica de Risperidona Cinfa 1 mg/mL solución oral (AEMPS CIMA, revisión nov 2021)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/70047/FichaTecnica_70047.html",
+   "b": "agresión persistente en Alzheimer, trastornos de conducta de 5 a 18 años, reducción a la mitad en falla renal o hepática, farmacocinética, lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Risper-» es de fantasía; «-idona» es el sufijo de los antipsicóticos derivados del benzisoxazol y afines (risperidona, paliperidona, ziprasidona, lurasidona).",
+ "pk": {
+  "abs": "Oral buena; la comida no la afecta",
+  "vm": "Risperidona ≈3 h; 9-hidroxirrisperidona y fracción activa ≈24 h",
+  "met": "Hepático por CYP2D6 (polimórfico) a 9-hidroxirrisperidona activa, y N-desalquilación",
+  "el": "Orina ≈70 % y heces ≈14 % en una semana"
+ },
+ "prep": "Solución oral 1 mg/mL: dar con la pipeta calibrada directamente o mezclada con agua, café, jugo de naranja o leche descremada; no es compatible con gaseosas de cola ni té.",
+ "mon": [
+  "Peso, glucosa y lípidos al inicio y periódicamente",
+  "Prolactina si hay síntomas",
+  "Síntomas extrapiramidales y discinesia",
+  "Presión ortostática",
+  "Hemograma si hay antecedente de leucopenia"
+ ],
+ "pre": "Advertencia en recuadro: mayor mortalidad en ancianos con psicosis por demencia; en Estados Unidos no está aprobada para esa indicación. La tableta bucodispersable contiene fenilalanina (fenilcetonuria).",
+ "pe": [
+  "Es el atípico que más prolactina sube: pregunta por galactorrea y amenorrea.",
+  "En demencia, si se usa, que sea en dosis bajas (0,25 a 1 mg cada 12 h) y máximo 6 semanas.",
+  "Con fluoxetina o paroxetina no pases de 8 mg/día."
+ ],
  "co": {
   "q": [
    "N05AX08"

@@ -45,18 +45,47 @@
   {
    "i": "Preparación antes de la endoscopia en hemorragia digestiva alta (uso fuera de etiqueta)",
    "a": "ACG 2021 (recomendación condicional, evidencia muy baja): 250 mg IV en infusión antes de la endoscopia. En los ensayos que sustentan la guía la infusión duró de 5 a 30 min (casi siempre 20 a 30) y la endoscopia se hizo 20 a 90 min después. Riesgo de torsades con 250 mg únicos: muy raro, descrito sobre todo con dosis repetidas o mayores. La etiqueta FDA no incluye esta indicación.",
-   "p": "No hay recomendación pediátrica en una guía ni estudio pediátrico primario recuperado para esta indicación. Un ensayo en adultos usó 3 mg/kg IV en 30 min (MediSearch; sin contrastar)."
+   "p": "No hay recomendación pediátrica en guía ni estudio pediátrico recuperado para esta indicación.",
+   "pr": "Diluye 250 mg en 50 a 100 mL de SSN 0,9 % e infunde en 20 a 30 min; endoscopia 20 a 90 min después.",
+   "f": "ACG 2021"
   },
   {
-   "i": "Infecciones graves por gérmenes sensibles (por ejemplo Legionella, difteria, alergia a penicilina) (etiqueta)",
-   "a": "15 a 20 mg/kg/día IV, hasta 4 g/día en infecciones graves. En infusión intermitente: un cuarto de la dosis diaria en 20 a 60 min cada 6 h (1 a 5 mg/mL, mínimo 100 mL de diluyente), o infusión continua a 1 mg/mL. Pasar a vía oral lo antes posible. EPI por gonococo en alérgicas a penicilina: 500 mg IV cada 6 h por 3 días.",
-   "p": "Adultos y niños: 15 a 20 mg/kg/día IV (etiqueta). Equivale a 3,75 a 5 mg/kg por dosis cada 6 h.",
+   "i": "Infecciones por gérmenes sensibles cuando se requiere vía IV: respiratorias altas y bajas (S. pyogenes, neumococo; H. influenzae solo con sulfonamida), Mycoplasma, piel y tejidos blandos (S. pyogenes, S. aureus), difteria (con antitoxina, y para erradicar portadores), eritrasma, prevención de fiebre reumática en alérgicos a penicilina",
+   "a": "15 a 20 mg/kg/día IV; hasta 4 g al día en infecciones graves. Pasa a vía oral lo antes posible. Faringoamigdalitis estreptocócica: curso total de 10 días.",
+   "p": "15 a 20 mg/kg/día IV (misma dosis por kg que el adulto en la etiqueta), es decir 3,75 a 5 mg/kg cada 6 h. En lactantes pequeños, riesgo de estenosis hipertrófica del píloro.",
    "k": {
     "lo": 3.75,
     "hi": 5,
-    "int": "IV en 20 a 60 min, cada 6 h (un cuarto de 15 a 20 mg/kg/día; etiqueta FDA)",
-    "maxd": "1.000 mg (4 g/día)"
-   }
+    "int": "cada 6 h IV en 20 a 60 min",
+    "maxd": "1 g por dosis; 4 g al día"
+   },
+   "pr": "Continua (preferida): 1 mg/mL. Intermitente: un cuarto de la dosis diaria cada 6 h, a 1 a 5 mg/mL en al menos 100 mL, en 20 a 60 min. Nunca en bolo IV.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Enfermedad de los legionarios (Legionella pneumophila)",
+   "a": "La dosis óptima no está establecida; los datos clínicos usaron 1 a 4 g al día IV en dosis divididas (etiqueta). Hoy las guías prefieren azitromicina o una quinolona (otras fuentes).",
+   "p": "15 a 20 mg/kg/día IV en 4 dosis.",
+   "k": {
+    "lo": 3.75,
+    "hi": 5,
+    "int": "cada 6 h",
+    "maxd": "1 g por dosis; 4 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Enfermedad pélvica inflamatoria por gonococo en alérgicas a penicilina",
+   "a": "500 mg IV cada 6 h por 3 días y luego eritromicina oral 250 mg cada 6 h por 7 días. Descarta sífilis antes.",
+   "p": "No aplica.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Intolerancia a la nutrición enteral o gastroparesia en el paciente crítico (procinético; uso fuera de etiqueta, según ESPEN 2023)",
+   "a": "100 a 250 mg IV cada 8 h, idealmente por 24 a 48 h; suspende a los 3 días (taquifilaxia). Alternativa o asociación: metoclopramida 10 mg IV 2 a 3 veces al día.",
+   "p": "Sin dosis pediátrica en la guía ESPEN de adultos.",
+   "pr": "Dilución como en la indicación antibiótica (1 a 5 mg/mL en SSN, 20 a 60 min).",
+   "f": "ESPEN 2023"
   }
  ],
  "aj": {
@@ -69,6 +98,7 @@
  "ci": [
   "Hipersensibilidad a la eritromicina",
   "Uso con terfenadina, astemizol, cisaprida, pimozida, ergotamina o dihidroergotamina",
+  "Uso con simvastatina o lovastatina",
   "QT prolongado, alteraciones electrolíticas o cardiopatía estructural (precaución mayor para el uso procinético; criterios de exclusión de los ensayos)"
  ],
  "fr": [
@@ -86,32 +116,28 @@
  ],
  "it": [
   [
-   "Terfenadina, astemizol, cisaprida, pimozida",
-   "Arritmias graves con prolongación del QT; contraindicado (etiqueta)"
+   "Colchicina",
+   "Toxicidad grave; evita o baja la dosis"
   ],
   [
-   "Ergotamina y dihidroergotamina",
-   "Vasoespasmo e isquemia; contraindicado (etiqueta)"
+   "Simvastatina, lovastatina (contraindicadas), atorvastatina",
+   "Miopatía y rabdomiólisis"
   ],
   [
-   "Estatinas (simvastatina, atorvastatina, lovastatina)",
-   "Mayor riesgo de rabdomiólisis por inhibición de CYP3A4 (otras fuentes)"
+   "Verapamilo, diltiazem, amlodipino",
+   "Hipotensión, bradicardia"
   ],
   [
-   "Midazolam, triazolam y benzodiacepinas afines",
-   "Menor depuración y más sedación (etiqueta)"
+   "Ergotamina",
+   "Ergotismo: contraindicada"
   ],
   [
-   "Antiarrítmicos y otros fármacos que prolongan el QT",
-   "Riesgo de torsades; evita la combinación (etiqueta)"
+   "Teofilina, carbamazepina, digoxina, warfarina, midazolam, triazolam, ciclosporina, fenitoína, sildenafil",
+   "Suben sus niveles; vigila o ajusta"
   ],
   [
-   "Verapamilo, diltiazem, azoles",
-   "Pueden elevar los niveles de eritromicina y el riesgo cardiaco (otras fuentes)"
-  ],
-  [
-   "Warfarina, carbamazepina, ciclosporina, teofilina, digoxina",
-   "Niveles elevados de estos fármacos (etiqueta)"
+   "Fármacos que prolongan el QT",
+   "Efecto aditivo; evita"
   ]
  ],
  "mon": [
@@ -154,7 +180,18 @@
    "t": "MediSearch (ficha de eritromicina, origen no verificado)",
    "u": "https://medisearch.io/share/mMXqqzR5kisVhvBztkLtSz",
    "b": "metaanálisis y dosis de 3 mg/kg; sin contrastar"
+  },
+  {
+   "t": "ESPEN practical and partially revised guideline: clinical nutrition in the intensive care unit (Clin Nutr 2023;42:1671-1689)",
+   "u": "https://edepot.wur.nl/637160",
+   "b": "eritromicina IV como procinético de primera línea en intolerancia a la nutrición enteral: dosis y duración"
+  },
+  {
+   "t": "ESPEN practical and partially revised guideline: clinical nutrition in the intensive care unit (Clin Nutr 2023;42:1671-1689)",
+   "u": "https://edepot.wur.nl/637160",
+   "b": "eritromicina IV como procinético de primera línea en intolerancia a la nutrición enteral: dosis y duración"
   }
  ],
- "rev": "2026-10-28"
+ "rev": "2026-12-30",
+ "prep": "Vial de 500 mg liofilizado. Reconstituye SOLO con 10 mL de agua estéril para inyección sin conservantes (50 mg/mL); nunca con SSN, otras sales ni diluyentes con conservantes en este paso. Luego diluye solo en SSN 0,9 %, lactato de Ringer o Normosol-R; las soluciones con pH <5,5 son inestables y pierden potencia. Reconstituida: estable 2 semanas refrigerada o 24 h a temperatura ambiente. Diluida: usar en 8 h. No agregues otros fármacos."
 }

@@ -26,61 +26,130 @@
   "hepatotox",
   "teratogeno"
  ],
- "mech": "Se une a la β-tubulina del parásito e inhibe la polimerización de los microtúbulos y la captación de glucosa. Activo contra nematodos, cestodos (neurocisticercosis, hidatidosis) y algunos protozoos. Se absorbe mejor con comida grasa.",
+ "mech": "Bencimidazol que se une a la β-tubulina del parásito e impide la polimerización de los microtúbulos: el helminto no capta glucosa, se queda sin energía y muere de forma lenta. Se absorbe poco; su metabolito activo, el sulfóxido de albendazol, es el que actúa en los tejidos (quistes de cisticerco e hidatídicos). La comida grasa aumenta mucho la absorción.",
  "ind": [
   {
-   "i": "Geohelmintiasis (áscaris, anquilostoma, tricocéfalo, oxiuros)",
-   "a": "400 mg VO en dosis única (oxiuros: repetir a las 2 semanas).",
-   "p": "Mayores de 2 años: 400 mg en dosis única; de 12 a 24 meses, 200 mg."
+   "i": "Geohelmintiasis: áscaris, uncinarias, tricocéfalo (desparasitación, uso según OMS)",
+   "a": "400 mg VO en dosis única.",
+   "p": "12 a 23 meses: 200 mg en dosis única. 2 años o más: 400 mg en dosis única. En programas comunitarios se repite cada año o cada 6 meses si la prevalencia basal es mayor de 50 %.",
+   "f": "OMS (desparasitación preventiva)"
   },
   {
-   "i": "Neurocisticercosis (con corticoide)",
-   "a": "15 mg/kg al día (máximo 800 mg) en 2 tomas por 8 a 30 días, con dexametasona y antiepiléptico."
+   "i": "Oxiuros (Enterobius)",
+   "a": "400 mg VO en dosis única y repetir a las 2 semanas (sin verificar).",
+   "p": "Igual que en geohelmintiasis por edad (sin verificar).",
+   "f": "Sin fuente verificada en esta revisión"
+  },
+  {
+   "i": "Neurocisticercosis parenquimatosa por lesiones activas de Taenia solium",
+   "a": "Etiqueta FDA: 60 kg o más, 400 mg cada 12 h con comida; menos de 60 kg, 15 mg/kg al día dividido cada 12 h (máximo 800 mg al día), por 8 a 30 días.\nIDSA y ASTMH 2017: 15 mg/kg al día cada 12 h con comida (máximo 1.200 mg al día) por 10 a 14 días en 1 a 2 quistes viables; 7 a 14 días en lesión única que realza; si hay más de 2 quistes, sumar praziquantel 50 mg/kg al día. En enfermedad subaracnoidea se han usado 30 mg/kg al día por tiempo prolongado.\nCorticoide antes de iniciar y antiepiléptico si hay convulsiones. Fondo de ojo antes. No dar en hidrocefalia no tratada, encefalitis cisticercosa ni quistes solo calcificados.",
+   "p": "Mismas dosis por kg (15 mg/kg al día cada 12 h; máximo 800 mg al día según etiqueta). La guía no ve diferencias de manejo con adultos.",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h con comida",
+    "maxd": "800 mg al día (etiqueta) o 1.200 mg al día (IDSA)"
+   },
+   "pr": "Con comida (grasa). Las tabletas se pueden triturar o masticar con agua.",
+   "f": "Etiqueta FDA (DailyMed); IDSA y ASTMH 2017"
+  },
+  {
+   "i": "Hidatidosis quística de hígado, pulmón y peritoneo (Echinococcus granulosus)",
+   "a": "60 kg o más: 400 mg cada 12 h con comida; menos de 60 kg: 15 mg/kg al día dividido cada 12 h (máximo 800 mg al día). Ciclos de 28 días seguidos de 14 días sin fármaco, por 3 ciclos.",
+   "p": "Igual por kg (15 mg/kg al día, máximo 800 mg al día).",
+   "k": {
+    "lo": 7.5,
+    "hi": 7.5,
+    "int": "cada 12 h con comida, ciclos de 28 días",
+    "maxd": "800 mg al día"
+   },
+   "pr": "Con comida.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "Evitar (teratógeno en animales).",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "h": "Vigilar transaminasas; considerar suspender si pasan de 2 veces el límite (etiqueta) o 5 veces (IDSA en neurocisticercosis).",
+  "e": "Evitar en embarazo salvo que no haya alternativa: embriotóxico y teratógeno en animales. Prueba de embarazo antes de cursos prolongados y anticoncepción durante y hasta 1 mes después. La guía IDSA difiere el tratamiento de la neurocisticercosis hasta después del parto.",
+  "l": "Sin datos sobre paso a la leche; valorar beneficio y riesgo.",
+  "g": "Datos insuficientes; sin ajuste fijo."
  },
  "ci": [
-  "Embarazo",
-  "Hipersensibilidad a bencimidazoles"
+  "Hipersensibilidad a bencimidazoles",
+  "Embarazo (evitar salvo que no haya alternativa)"
  ],
  "fr": [
-  "Cefalea",
-  "Dolor abdominal",
-  "Náuseas",
-  "Elevación de transaminasas"
+  "Dolor abdominal y náuseas",
+  "Cefalea y mareo",
+  "Elevación de transaminasas",
+  "Alopecia reversible (cursos largos)"
  ],
  "gr": [
-  "Hepatotoxicidad",
-  "Pancitopenia con uso prolongado",
-  "Hipertensión intracraneal en neurocisticercosis sin corticoide"
+  "Supresión de médula ósea (pancitopenia, agranulocitosis; casos fatales)",
+  "Hepatotoxicidad e insuficiencia hepática aguda",
+  "Convulsiones e hipertensión intracraneal al tratar neurocisticercosis",
+  "Daño retiniano si hay cisticercos en la retina"
  ],
  "it": [
   [
    "Dexametasona y praziquantel",
-   "suben los niveles del metabolito activo"
+   "Suben el sulfóxido de albendazol (se usan juntos en neurocisticercosis)"
   ],
   [
-   "Carbamazepina y fenitoína",
-   "bajan los niveles"
+   "Cimetidina",
+   "Puede subir los niveles"
+  ],
+  [
+   "Carbamazepina, fenitoína, fenobarbital",
+   "Bajan los niveles (sin verificar en esta etiqueta)"
   ]
  ],
  "pres": [
-  "Tabletas 200 y 400 mg",
-  "Suspensión 100 mg/5 mL"
+  "Tabletas 200 mg",
+  "Tabletas 400 mg",
+  "Suspensión 100 mg/5 mL",
+  "Suspensión 400 mg/10 mL (otros mercados)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de albendazol tabletas (DailyMed, Amneal / GSK, sep 2019)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06b5eefc-0b95-4862-b9b6-770063f2adf0",
+   "b": "neurocisticercosis e hidatidosis, dosis por peso, ciclos, advertencias, monitoreo, farmacocinética, embarazo y anticoncepción"
+  },
+  {
+   "t": "Diagnosis and Treatment of Neurocysticercosis: 2017 Clinical Practice Guidelines (IDSA y ASTMH, Am J Trop Med Hyg 2018)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928844",
+   "b": "dosis de albendazol y praziquantel en neurocisticercosis, corticoide, cuándo no dar antiparasitario, fondo de ojo, monitoreo"
+  },
+  {
+   "t": "Desparasitación preventiva en niños (OMS, eLENA, actualizado ago 2023)",
+   "u": "https://www.who.int/tools/elena/interventions/deworming",
+   "b": "dosis única de albendazol 400 mg y 200 mg en menores de 24 meses, frecuencia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Pobre; la comida grasa sube hasta 5 veces los niveles de sulfóxido",
+  "vm": "Sulfóxido de albendazol 8 a 12 h",
+  "met": "Hepático rápido a sulfóxido de albendazol (activo)",
+  "el": "Biliar principalmente"
+ },
+ "pre": "En cursos largos: hemograma y transaminasas al inicio de cada ciclo y cada 2 semanas. Antes de tratar neurocisticercosis, fondo de ojo. Si se trata hidatidosis en paciente con riesgo de neurocisticercosis, evaluarla antes porque puede desenmascararla.",
+ "mon": [
+  "Hemograma y transaminasas al inicio de cada ciclo y cada 2 semanas en cursos largos",
+  "Prueba de embarazo antes de cursos largos",
+  "Fondo de ojo antes de tratar neurocisticercosis"
+ ],
+ "pe": [
+  "Para tejidos (cisticerco, hidatídico) dar con comida grasa; para lombrices intestinales la absorción importa menos.",
+  "En neurocisticercosis el antiparasitario no se da si hay edema cerebral difuso o hidrocefalia sin tratar.",
+  "El ciclo de hidatidosis es de 28 días con 14 días de descanso, tres veces."
+ ],
  "co": {
   "q": [
    "P02CA03"

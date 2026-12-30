@@ -34,75 +34,192 @@
   "teratogeno",
   "nefrotox"
  ],
- "mech": "Inhibe la dihidrofolato reductasa y reduce la síntesis de purinas y timidilato. A dosis bajas semanales es antiinflamatorio e inmunomodulador (artritis reumatoide, psoriasis); a dosis altas, antineoplásico (con rescate de leucovorina). Se da UNA vez por semana en enfermedades reumáticas: un error diario puede ser mortal.",
+ "mech": "Análogo del ácido fólico que inhibe con fuerza la dihidrofolato reductasa: sin tetrahidrofolato no se sintetizan timidilato ni purinas y se frena la síntesis de ADN en fase S. A dosis altas es citotóxico (cáncer) y se rescata con leucovorina (ácido folínico), que entra por otra vía. A dosis bajas semanales (artritis reumatoide, psoriasis) actúa sobre todo como antiinflamatorio: sus poliglutamatos inhiben la AICAR transformilasa, aumentan la adenosina extracelular (antiinflamatoria) y reducen la proliferación de linfocitos. En el embarazo ectópico y la neoplasia trofoblástica destruye el trofoblasto, que se divide rápido.",
  "ind": [
   {
-   "i": "Artritis reumatoide, psoriasis y otras enfermedades inflamatorias",
-   "a": "7,5 a 25 mg VO o SC UNA vez por semana, con ácido fólico 1 mg al día (o 5 mg semanales en un día distinto)."
+   "i": "Artritis reumatoide del adulto",
+   "a": "Inicial 7,5 mg UNA vez por semana (VO, IM o SC) y subir hasta la respuesta; dosis por encima de 20 mg por semana aumentan el riesgo de reacciones graves (etiqueta). En la práctica (ACR, EULAR) se inicia con 15 mg semanales y se sube hasta 20 a 25 mg semanales (sin verificar).\nCon ácido fólico (por ejemplo 5 mg una vez por semana en otro día, o 1 mg al día) para reducir efectos adversos.",
+   "f": "Etiqueta FDA (Hospira, 05/2025)"
   },
   {
-   "i": "Embarazo ectópico (no complicado)",
-   "a": "50 mg/m² IM en dosis única; control seriado de β-hCG."
+   "i": "Artritis idiopática juvenil poliarticular",
+   "p": "Inicial 10 mg/m² UNA vez por semana SC o IM y subir según respuesta; por encima de 30 mg/m² por semana aumenta el riesgo de reacciones graves (etiqueta). Con ácido fólico.",
+   "f": "Etiqueta FDA (Hospira, 05/2025)"
+  },
+  {
+   "i": "Psoriasis grave del adulto",
+   "a": "10 a 25 mg UNA vez por semana (IM o IV en la etiqueta del inyectable; también VO o SC) hasta lograr respuesta; no pasar de 25 mg por semana. Luego bajar a la menor dosis eficaz. Con ácido fólico.",
+   "f": "Etiqueta FDA (Hospira, 05/2025)"
+  },
+  {
+   "i": "Leucemia linfoblástica aguda (adultos y niños), dentro de esquemas combinados",
+   "a": "10 a 5.000 mg/m² IV según el protocolo; dosis bajas de 20 a 30 mg/m² por semana pueden darse IM. Con dosis ≥500 mg/m² siempre rescate con leucovorina (considerarlo con 100 a <500 mg/m²), hidratación y alcalinización urinaria (pH ≥7).",
+   "p": "Igual por m², según el protocolo pediátrico.",
+   "pr": "Dosis altas: hidratación IV y bicarbonato para orina con pH ≥7 antes de iniciar; creatinina y niveles de metotrexato al menos a diario; leucovorina según niveles. Usar solo producto sin conservantes (sin alcohol bencílico) para dosis altas.",
+   "f": "Etiqueta FDA (Hospira, 05/2025; Accord, 10/2026)"
+  },
+  {
+   "i": "Leucemia meníngea (profilaxis y tratamiento) por vía intratecal",
+   "a": "≥9 años: 12 a 15 mg intratecal.",
+   "p": "<1 año: 6 mg; 1 a <2 años: 8 mg; 2 a <3 años: 10 mg; 3 a <9 años: 12 mg; ≥9 años: 12 a 15 mg, intratecal.",
+   "pr": "Solo producto sin conservantes, diluido a 1 mg/mL.",
+   "f": "Etiqueta FDA (Hospira, 05/2025)"
+  },
+  {
+   "i": "Linfoma no Hodgkin (adultos y niños) y linfomas cutáneos (micosis fungoide)",
+   "a": "10 a 8.000 mg/m² IV en combinación; para profilaxis o tratamiento del SNC, 3.000 a 8.000 mg/m² en 4 h con rescate. Linfomas cutáneos como agente único: 5 a 75 mg IV (etiqueta Hospira). Esquemas de 1.000 o 3.000 mg/m² en 24 h con leucovorina (etiqueta Accord).",
+   "f": "Etiqueta FDA (Hospira, 05/2025; Accord, 10/2026)"
+  },
+  {
+   "i": "Osteosarcoma (adultos y niños), en combinación",
+   "a": "Habitualmente 12 g/m² IV en 4 h (máximo 20 g por dosis) con rescate de leucovorina; ajustar las dosis siguientes según el nivel pico.",
+   "p": "Igual por m².",
+   "pr": "Hidratación, alcalinización urinaria y niveles de metotrexato; glucarpidasa si hay niveles tóxicos (>1 µmol/L) con depuración retardada por falla renal (no dar leucovorina en las 2 h antes o después de la glucarpidasa).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Cáncer de mama (esquema CMF) y carcinoma escamocelular de cabeza y cuello",
+   "a": "Mama: 40 mg/m² IV con ciclofosfamida y fluorouracilo. Cabeza y cuello: 40 a 60 mg/m² IV una vez por semana como agente único.",
+   "f": "Etiqueta FDA (Hospira, 05/2025)"
+  },
+  {
+   "i": "Neoplasia trofoblástica gestacional",
+   "a": "Bajo riesgo: 30 a 200 mg/m² o 0,4 a 1 mg/kg IV o IM (según esquema). Alto riesgo: 300 mg/m² IV en 12 h (dentro de esquemas combinados).",
+   "f": "Etiqueta FDA (Hospira, 05/2025)"
+  },
+  {
+   "i": "Embarazo ectópico no roto en paciente estable, con β-hCG en descenso o baja y sin contraindicaciones (uso fuera de etiqueta, según ACOG)",
+   "a": "Dosis única: 50 mg/m² IM el día 1; medir β-hCG los días 4 y 7 y repetir la dosis si no baja al menos 15 % entre el día 4 y el 7.\nEsquema de dos dosis: 50 mg/m² IM los días 1 y 4.\nEsquema de dosis múltiples: 1 mg/kg IM los días 1, 3, 5 y 7 alternando con leucovorina 0,1 mg/kg IM los días 2, 4, 6 y 8 (sin verificar en la guía original).",
+   "f": "ACOG (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Otros usos fuera de etiqueta: enfermedad de Crohn (mantenimiento), artritis psoriásica, vasculitis no grave, polimialgia o arteritis de células gigantes como ahorrador de corticoides, sarcoidosis, uveítis, dermatomiositis",
+   "a": "Habitualmente 15 a 25 mg UNA vez por semana VO o SC, con ácido fólico; en Crohn, inducción 25 mg IM o SC semanal y mantenimiento 15 mg semanal (sin verificar).",
+   "f": "Sin fuente abierta (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <30 mL/min; reducir la dosis con 30 a 60.",
-  "h": "Evitar con hepatopatía.",
-  "e": "Contraindicado (teratógeno, abortivo).",
-  "l": "Contraindicado.",
-  "g": "Reducir la dosis."
+  "r": "La eliminación baja con depuración <90 mL/min (Cockcroft-Gault) y aumenta la toxicidad: considerar reducir o suspender (etiqueta, sin tabla). Muchos reumatólogos reducen 50 % con depuración 30 a 59 mL/min y lo evitan con <30 mL/min (sin verificar). No es dializable de forma útil con hemodiálisis convencional (sin verificar). Antes de dosis altas, función renal normal e hidratación.",
+  "h": "Seguridad desconocida en falla hepática: considerar reducir o suspender. Evitar en hepatopatía crónica salvo beneficio claro; el alcohol aumenta la hepatotoxicidad.",
+  "e": "Contraindicado en el embarazo para enfermedades no malignas (teratógeno y abortivo). Verificar que no haya embarazo antes de iniciar. Mujeres: anticoncepción durante y 6 meses después de la última dosis. Hombres con pareja que pueda embarazarse: anticoncepción durante y 3 meses después.",
+  "l": "No amamantar durante el tratamiento ni 1 semana después de la última dosis (etiqueta).",
+  "g": "Ajustar a la depuración: la función renal baja con la edad aunque la creatinina sea normal."
  },
  "ci": [
-  "Embarazo y lactancia",
-  "Hepatopatía crónica o alcoholismo",
-  "Insuficiencia renal grave",
-  "Inmunodeficiencia",
-  "Discrasias sanguíneas"
+  "Hipersensibilidad grave al metotrexato",
+  "Embarazo (en enfermedades no neoplásicas)",
+  "Enfermedades no malignas con: alcoholismo o hepatopatía crónica, inmunodeficiencia, discrasias sanguíneas preexistentes (sin verificar como lista en la etiqueta abierta)",
+  "Formulaciones con alcohol bencílico: no en neonatos, por vía intratecal ni en dosis altas"
  ],
  "fr": [
-  "Náuseas",
-  "Estomatitis",
-  "Fatiga",
+  "Náuseas, estomatitis y úlceras orales",
+  "Fatiga, malestar el día de la dosis",
   "Aumento de transaminasas",
-  "Alopecia"
+  "Leucopenia leve",
+  "Alopecia",
+  "Fotosensibilidad"
  ],
  "gr": [
-  "Mielosupresión",
-  "Hepatotoxicidad y fibrosis",
-  "Neumonitis",
-  "Nefrotoxicidad",
-  "Teratogenicidad",
-  "Mucositis grave"
+  "Toxicidad embriofetal (advertencia en recuadro)",
+  "Mielosupresión y pancitopenia, a veces mortal",
+  "Mucositis y diarrea graves, perforación intestinal",
+  "Hepatotoxicidad, fibrosis y cirrosis con uso crónico",
+  "Neumonitis intersticial (tos seca, disnea, fiebre)",
+  "Nefrotoxicidad con dosis altas (cristales en el túbulo)",
+  "Neurotoxicidad (leucoencefalopatía, aracnoiditis tras intratecal)",
+  "Reacciones cutáneas graves (Stevens-Johnson, necrólisis)",
+  "Infecciones oportunistas (Pneumocystis)",
+  "Muerte por error de dosis diaria en lugar de semanal"
  ],
  "it": [
   [
-   "TMP-SMX y AINE",
-   "toxicidad medular y renal; evitar"
+   "Trimetoprim-sulfametoxazol y otros antifolatos",
+   "Suman inhibición del folato: pancitopenia grave. Evitar."
   ],
   [
-   "Penicilinas e IBP",
-   "suben los niveles"
+   "AINE y aspirina",
+   "Suben los niveles (sobre todo con dosis altas): toxicidad digestiva y medular grave; con dosis bajas de artritis reumatoide suelen usarse con vigilancia."
+  ],
+  [
+   "Penicilinas, sulfonamidas, probenecid, inhibidores de bomba de protones",
+   "Bajan su eliminación renal y suben los niveles."
+  ],
+  [
+   "Óxido nitroso (anestesia)",
+   "Evitar: potencia la toxicidad por folato."
+  ],
+  [
+   "Teofilina",
+   "El metotrexato sube sus niveles."
+  ],
+  [
+   "Imatinib, dasatinib, mercaptopurina, otros hematotóxicos",
+   "Más toxicidad."
+  ],
+  [
+   "Ácido fólico o folínico",
+   "Reduce la eficacia en cáncer (no en artritis, donde se da a propósito)."
   ],
   [
    "Alcohol",
-   "más hepatotoxicidad"
+   "Más hepatotoxicidad."
   ],
   [
    "Vacunas de virus vivos",
-   "evitar"
+   "Evitar."
   ]
  ],
  "pres": [
   "Tabletas 2,5 mg",
-  "Vial 25 mg/mL y 50 mg/2 mL"
+  "Vial 25 mg/mL (50 mg/2 mL, 500 mg/20 mL) y 1 g",
+  "Jeringas o plumas prellenadas SC (7,5 a 25 mg)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de metotrexato inyectable (DailyMed, Hospira, revisada 05/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d63ba29-b692-41b4-87e8-351265c8273f",
+   "b": "dosis en artritis reumatoide, artritis idiopática juvenil, psoriasis, leucemia, intratecal por edad, linfoma, osteosarcoma, mama, cabeza y cuello, neoplasia trofoblástica; advertencia de toma semanal; falla renal; alcohol bencílico; ácido fólico"
+  },
+  {
+   "t": "Methotrexate Injection, información de prescripción (FDA, Accord, revisada 10/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214121s006lbl.pdf",
+   "b": "dosis altas, leucovorina y glucarpidasa, falla renal y hepática, recuadro, interacciones, anticoncepción 6 y 3 meses, lactancia 1 semana"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Metil» más «ametopterina», su nombre antiguo; «-trexato» quedó como raíz de los antifolatos (pemetrexed, pralatrexato). «Pterina» viene del griego pterón (ala), porque estos pigmentos se descubrieron en las alas de mariposa.",
+ "pk": {
+  "abs": "Oral buena a dosis bajas pero saturable (por encima de unos 15 a 25 mg baja la biodisponibilidad); por eso la vía SC rinde más a dosis altas (sin verificar).",
+  "vm": "3 a 10 h a dosis bajas; 8 a 15 h a dosis altas (sin verificar en la etiqueta abierta). Los poliglutamatos intracelulares duran semanas.",
+  "met": "Hepático e intracelular (poliglutamación); metabolito 7-hidroxi.",
+  "el": "Renal por filtración y secreción tubular; la eliminación baja con depuración <90 mL/min. Se acumula en derrames (ascitis, derrame pleural) y los libera despacio."
+ },
+ "mon": [
+  "Hemograma, creatinina y transaminasas basales; luego cada 2 a 4 semanas al inicio y cada 1 a 3 meses en mantenimiento (pauta de reumatología, sin verificar)",
+  "Radiografía de tórax basal; tos o disnea nuevas",
+  "Hepatitis B y C, y prueba de embarazo antes de iniciar",
+  "Dosis altas: creatinina y niveles de metotrexato diarios, pH urinario",
+  "Confirmar con el paciente que la toma es semanal"
+ ],
+ "ant": "Leucovorina (ácido folínico) para el rescate y la intoxicación: iniciar lo antes posible; la dosis se guía por el nivel de metotrexato. Glucarpidasa si hay niveles tóxicos con falla renal. Hidratación y alcalinización urinaria.",
+ "pre": "Advertencia en recuadro: toxicidad embriofetal, hipersensibilidad y reacciones graves o mortales en médula, hígado, pulmón, riñón, intestino, piel y sistema nervioso. En enfermedades reumáticas y psoriasis se toma UNA vez por semana: formular indicando el día de la semana; los errores de toma diaria han causado muertes.",
+ "prep": "Producto con conservante (alcohol bencílico) no se usa en neonatos, por vía intratecal ni en dosis altas. Intratecal: producto sin conservantes diluido a 1 mg/mL. Manipular como citotóxico.",
+ "com": [
+  "Trexall",
+  "Metoject",
+  "Otrexup"
+ ],
+ "pe": [
+  "En artritis reumatoide y psoriasis, la regla de oro: UNA vez por semana, con ácido fólico otro día.",
+  "Ante úlceras orales, citopenias o fiebre en un paciente con metotrexato, piensa en toxicidad: suspender, hemograma, creatinina y leucovorina si es grave.",
+  "Con trimetoprim-sulfametoxazol (incluso a dosis profiláctica) puede haber pancitopenia grave.",
+  "Si hay derrame pleural o ascitis, el metotrexato se acumula allí y prolonga la toxicidad."
+ ],
  "co": {
   "q": [
    "L04AX03"

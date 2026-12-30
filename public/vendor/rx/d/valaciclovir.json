@@ -25,56 +25,126 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Éster de valina del aciclovir con mayor biodisponibilidad oral (unas 3 a 5 veces); se convierte en aciclovir en el hígado.",
+ "mech": "Profármaco: es el éster L-valílico del aciclovir. Se absorbe por transportadores intestinales de péptidos y la esterasa (valaciclovir hidrolasa) del intestino y el hígado lo convierte casi por completo en aciclovir y valina. El aciclovir, activado por la timidina quinasa viral y luego por quinasas celulares, inhibe la ADN polimerasa de herpes simple y varicela-zóster. Ventaja: biodisponibilidad de aciclovir 3 a 5 veces mayor que el aciclovir oral, con menos tomas al día.",
  "ind": [
   {
-   "i": "Herpes zóster",
-   "a": "1 g VO cada 8 h por 7 días."
+   "i": "Herpes zóster en adultos inmunocompetentes",
+   "a": "1 g VO cada 8 h por 7 días, idealmente en las primeras 48 a 72 h del rash (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Herpes genital y labial",
-   "a": "Primer episodio genital: 1 g cada 12 h por 7 a 10 días; recurrencia: 500 mg cada 12 h por 3 días; labial: 2 g cada 12 h por 1 día; supresión: 500 mg al día."
+   "i": "Herpes labial (fuegos o calenturas)",
+   "a": "2 g VO cada 12 h por 1 día (2 dosis), al primer síntoma (etiqueta).",
+   "p": "Desde 12 años: igual que el adulto. No aprobado para herpes labial en menores de 12 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Herpes genital, primer episodio",
+   "a": "1 g VO cada 12 h por 10 días (etiqueta); CDC 2021: 7 a 10 días, prolongar si no ha cicatrizado.",
+   "f": "Etiqueta FDA (DailyMed); CDC STI 2021"
+  },
+  {
+   "i": "Herpes genital recurrente, tratamiento episódico",
+   "a": "500 mg VO cada 12 h por 3 días (etiqueta y CDC), o 1 g una vez al día por 5 días (CDC). Iniciar en el pródromo o en las primeras 24 h.\nCon VIH: 1 g cada 12 h por 5 a 10 días (CDC).",
+   "f": "Etiqueta FDA (DailyMed); CDC STI 2021"
+  },
+  {
+   "i": "Herpes genital recurrente: supresión crónica y reducción de la transmisión a la pareja",
+   "a": "Inmunocompetente: 1 g VO una vez al día; con 9 recurrencias al año o menos, 500 mg una vez al día.\nCon VIH (CD4 ≥100/mm³): 500 mg cada 12 h.\nReducción de transmisión (pareja fuente con ≤9 recurrencias al año): 500 mg una vez al día, junto con sexo más seguro.",
+   "f": "Etiqueta FDA (DailyMed); CDC STI 2021"
+  },
+  {
+   "i": "Supresión del herpes genital al final del embarazo (desde las 36 semanas) en mujeres con antecedente de herpes genital",
+   "a": "500 mg VO cada 12 h desde las 36 semanas hasta el parto (uso fuera de etiqueta, según CDC 2021).",
+   "f": "CDC STI 2021"
+  },
+  {
+   "i": "Varicela en niños (iniciar en las primeras 24 h del exantema)",
+   "p": "2 a menos de 18 años: 20 mg/kg VO cada 8 h por 5 días, máximo 1 g por dosis (etiqueta). Si no traga tabletas se prepara suspensión de 25 o 50 mg/mL.",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 8 h",
+    "maxd": "1 g por dosis (3 g al día)"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Ajustar con depuración <50 mL/min.",
+  "r": "Adultos (etiqueta):\nIndicación | 30 a 49 mL/min | 10 a 29 mL/min | <10 mL/min\nZóster (1 g cada 8 h) | 1 g cada 12 h | 1 g cada 24 h | 500 mg cada 24 h\nHerpes labial (2 g cada 12 h por 1 día) | 1 g cada 12 h por 1 día | 500 mg cada 12 h por 1 día | 500 mg dosis única\nGenital, primer episodio (1 g cada 12 h) | sin cambio | 1 g cada 24 h | 500 mg cada 24 h\nGenital recurrente (500 mg cada 12 h) | sin cambio | 500 mg cada 24 h | 500 mg cada 24 h\nSupresión 1 g al día | sin cambio | 500 mg cada 24 h | 500 mg cada 24 h\nSupresión 500 mg al día | sin cambio | 500 mg cada 48 h | 500 mg cada 48 h\nSupresión con VIH (500 mg cada 12 h) | sin cambio | 500 mg cada 24 h | 500 mg cada 24 h\nHemodiálisis: dar la dosis después de la sesión. Diálisis peritoneal: sin dosis extra. Sin datos en niños con depuración <50 mL/min/1,73 m².",
   "h": "Sin ajuste.",
-  "e": "Se puede usar.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "e": "Puede usarse cuando está indicado; los registros de aciclovir no muestran más malformaciones. CDC lo usa para supresión desde las 36 semanas.",
+  "l": "El aciclovir pasa a la leche en dosis bajas para el lactante; se considera compatible.",
+  "g": "Más riesgo de falla renal y de efectos neurológicos (agitación, alucinaciones, confusión): ajustar a la depuración y mantener hidratación."
  },
  "ci": [
-  "Hipersensibilidad a aciclovir o valaciclovir"
+  "Hipersensibilidad a valaciclovir, aciclovir o sus componentes (anafilaxia o reacciones cutáneas graves)"
  ],
  "fr": [
   "Cefalea",
-  "Náuseas",
-  "Dolor abdominal"
+  "Náuseas, dolor abdominal, vómito",
+  "Mareo",
+  "Elevación de transaminasas"
  ],
  "gr": [
-  "Neurotoxicidad en insuficiencia renal",
-  "Microangiopatía trombótica con dosis altas en inmunosuprimidos"
+  "Púrpura trombocitopénica trombótica y síndrome hemolítico urémico (VIH avanzado y trasplantados con 8 g al día)",
+  "Falla renal aguda (ancianos, falla renal con dosis altas, nefrotóxicos, deshidratación)",
+  "Efectos en SNC: agitación, alucinaciones, confusión, delirio, convulsiones, encefalopatía",
+  "Reacciones cutáneas graves: DRESS, Stevens-Johnson, necrólisis epidérmica tóxica (agregadas a la etiqueta en 2025)"
  ],
  "it": [
   [
    "Fármacos nefrotóxicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Más riesgo de falla renal; hidratar y vigilar creatinina."
   ],
   [
    "Probenecid y cimetidina",
-   "suben los niveles"
+   "Reducen la depuración renal del aciclovir y suben sus niveles; sin ajuste habitual con función renal normal."
   ]
  ],
  "pres": [
   "Tabletas 500 mg y 1 g"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de valaciclovir clorhidrato tabletas (DailyMed, Mylan, feb 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56bf715d-8280-4557-9f98-9693932199e5",
+   "b": "indicaciones, dosis de adulto y pediátricas, tabla renal por indicación, hemodiálisis, suspensión extemporánea, contraindicaciones, advertencias, farmacocinética"
+  },
+  {
+   "t": "Sexually Transmitted Infections Treatment Guidelines 2021: Genital Herpes (CDC)",
+   "u": "https://www.cdc.gov/STD/treatment-guidelines/herpes.htm",
+   "b": "primer episodio 7 a 10 días, episódico 1 g al día por 5 días, VIH, supresión desde las 36 semanas de embarazo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Val» de L-valina, el aminoácido unido por éster al aciclovir, más «aciclovir».",
+ "pk": {
+  "abs": "Biodisponibilidad absoluta del aciclovir a partir de valaciclovir: 54,5 %; la comida no la cambia (etiqueta).",
+  "vm": "Aciclovir: 2,5 a 3,3 h con función renal normal; unas 14 h en enfermedad renal terminal; unas 4 h durante hemodiálisis (etiqueta).",
+  "met": "Conversión rápida y casi completa a aciclovir (primer paso intestinal y hepático).",
+  "el": "Renal, como aciclovir. Una sesión de hemodiálisis de 4 h retira cerca de un tercio."
+ },
+ "mon": [
+  "Creatinina en ancianos y en falla renal",
+  "Estado mental en ancianos y en falla renal",
+  "Lesiones cutáneas graves"
+ ],
+ "pre": "Ajustar a la función renal: la mayoría de los casos de neurotoxicidad y falla renal ocurren por no reducir la dosis en pacientes con depuración baja. Mantener buena hidratación.",
+ "prep": "Suspensión extemporánea para niños que no tragan tabletas (etiqueta): con tabletas de 500 mg y un vehículo estructurado con sabor a cereza se prepara 25 mg/mL (5 tabletas) o 50 mg/mL (10 tabletas) en 100 mL. Guardar en nevera (2 a 8 °C) y desechar a los 28 días.",
+ "com": [
+  "Valtrex"
+ ],
+ "pe": [
+  "Comparado con el aciclovir oral, el valaciclovir da el triple a quíntuple de aciclovir en sangre y se toma 1 a 3 veces al día en lugar de 5.",
+  "No reemplaza al aciclovir IV en la encefalitis herpética ni en el herpes neonatal.",
+  "En el herpes labial la clave es empezar en el pródromo (hormigueo o ardor): el esquema dura solo 1 día."
+ ],
  "co": {
   "q": [
    "J05AB11"

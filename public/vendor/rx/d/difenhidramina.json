@@ -11,12 +11,16 @@
  "cl": "Antihistamínico H1 de primera generación",
  "mc": "antih1_sed",
  "us": [
-  "alergia"
+  "alergia",
+  "nausea",
+  "parkinson",
+  "insomnio"
  ],
  "es": [
   "medint",
-  "medint",
-  "pediatria"
+  "pediatria",
+  "uci",
+  "psiq"
  ],
  "via": [
   "vo",
@@ -27,30 +31,53 @@
   "anticolinergico",
   "depresor_snc"
  ],
- "mech": "Antagonista H1 de primera generación, anticolinérgico y sedante. En anafilaxia es un adyuvante de la adrenalina, nunca un sustituto.",
+ "mech": "Antagonista (agonista inverso) H1 de primera generación del grupo de las etanolaminas. Bloquea la histamina en vasos, bronquios y piel (menos prurito, habones y rinorrea). Cruza la barrera hematoencefálica: bloquea H1 centrales (sedación, efecto antiemético y contra el mareo por movimiento) y receptores muscarínicos (boca seca, retención urinaria, efecto antiparkinsoniano y contra la distonía aguda). En anafilaxia solo alivia la piel: no trata la obstrucción de la vía aérea ni el choque, por eso nunca reemplaza a la adrenalina.",
  "ind": [
   {
-   "i": "Reacción alérgica y urticaria",
-   "a": "25 a 50 mg VO, IV o IM cada 6 a 8 h; máximo 300 mg al día.",
-   "p": "1 mg/kg por dosis (máximo 50 mg) cada 6 a 8 h."
+   "i": "Reacciones alérgicas: reacciones a sangre o plasma, urticaria y otras alergias inmediatas no complicadas; coadyuvante de la adrenalina en anafilaxia una vez controlados los síntomas agudos",
+   "a": "IV o IM profunda: 10 a 50 mg por dosis; hasta 100 mg si hace falta. Máximo 400 mg al día. VO (rinitis alérgica y alergia leve, etiqueta de venta libre): 25 a 50 mg cada 4 a 6 h, máximo 6 dosis en 24 h.",
+   "p": "IV o IM (excepto prematuros y neonatos): 5 mg/kg/día o 150 mg/m²/día, divididos en 4 dosis (1,25 mg/kg por dosis cada 6 h). Máximo 300 mg al día. VO de 6 a 11 años: 25 mg cada 4 a 6 h, máximo 6 dosis en 24 h; menores de 6 años: no usar la tableta de venta libre. Contraindicada en neonatos y prematuros.",
+   "k": {
+    "lo": 1.25,
+    "hi": 1.25,
+    "int": "cada 6 h IV o IM",
+    "maxd": "300 mg al día"
+   },
+   "pr": "IV a no más de 25 mg/min. IM en músculo profundo. Nunca SC ni intradérmica (necrosis local).",
+   "f": "Etiqueta FDA (DailyMed, inyectable y tableta de venta libre)"
   },
   {
-   "i": "Distonía aguda por antipsicóticos",
-   "a": "25 a 50 mg IV o IM."
+   "i": "Mareo por movimiento (cinetosis), prevención y tratamiento",
+   "a": "10 a 50 mg IV o IM; hasta 100 mg; máximo 400 mg al día.",
+   "p": "5 mg/kg/día divididos en 4 dosis, máximo 300 mg al día (excepto prematuros y neonatos).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Parkinsonismo, incluidas reacciones extrapiramidales y distonía aguda por fármacos (antipsicóticos, metoclopramida), cuando la vía oral no es práctica",
+   "a": "10 a 50 mg IV o IM profunda; hasta 100 mg si hace falta. Máximo 400 mg al día. En distonía aguda suele bastar una dosis IV de 25 a 50 mg.",
+   "p": "5 mg/kg/día divididos en 4 dosis, máximo 300 mg al día (excepto prematuros y neonatos).",
+   "pr": "IV lenta (no más de 25 mg/min).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Insomnio ocasional (uso de venta libre)",
+   "a": "50 mg VO al acostarse (sin verificar).",
+   "p": "No usar en menores de 12 años para dormir (sin verificar).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
-  "r": "Alargar el intervalo con depuración baja.",
-  "h": "Cautela.",
-  "e": "Compatible a corto plazo.",
-  "l": "Evitar.",
-  "g": "Evitar (criterios de Beers)."
+  "r": "Sin ajuste en la etiqueta; con falla renal grave alarga el intervalo por acumulación (otras fuentes).",
+  "h": "Sin datos en la etiqueta; usar con cautela.",
+  "e": "Categoría B: en animales sin daño fetal a 5 veces la dosis humana; úsala solo si es claramente necesaria (etiqueta).",
+  "l": "Contraindicada en madres que amamantan, por el mayor riesgo de los antihistamínicos en lactantes (etiqueta).",
+  "g": "Más mareo, sedación e hipotensión en ancianos (etiqueta). Evitar por su efecto anticolinérgico (criterios de Beers, otras fuentes)."
  },
  "ci": [
-  "Glaucoma de ángulo cerrado",
-  "Retención urinaria",
-  "Menores de 2 años (según etiqueta)",
-  "Recién nacidos y prematuros"
+  "Neonatos y prematuros",
+  "Madres que amamantan",
+  "Uso como anestésico local (riesgo de necrosis)",
+  "Hipersensibilidad a la difenhidramina o a antihistamínicos de estructura parecida"
  ],
  "fr": [
   "Somnolencia",
@@ -59,34 +86,63 @@
   "Retención urinaria"
  ],
  "gr": [
-  "Delirio y alucinaciones en ancianos o por sobredosis",
-  "Convulsiones y arritmias en sobredosis"
+  "En niños, la sobredosis puede causar alucinaciones, convulsiones y muerte; también puede dar excitación paradójica",
+  "Delirio, mareo, sedación e hipotensión en ancianos",
+  "Necrosis local si se aplica SC o intradérmica",
+  "Sobredosis: síndrome anticolinérgico, QRS ancho y arritmias (otras fuentes)"
  ],
  "it": [
   [
+   "Alcohol, hipnóticos, sedantes, tranquilizantes y otros depresores del SNC",
+   "Efecto aditivo: más sedación y depresión"
+  ],
+  [
    "IMAO",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Prolongan e intensifican el efecto anticolinérgico"
   ],
   [
-   "Alcohol y depresores del SNC",
-   "sumación"
-  ],
-  [
-   "Anticolinérgicos",
-   "suma de efectos"
+   "Otros anticolinérgicos",
+   "Suma de efectos (retención urinaria, íleo, delirio)"
   ]
  ],
  "pres": [
-  "Tabletas 25 y 50 mg",
-  "Ampolla 50 mg/mL"
+  "Ampolla 50 mg/mL",
+  "Tabletas o cápsulas 25 y 50 mg",
+  "Jarabe 12,5 mg/5 mL"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de difenhidramina clorhidrato inyectable 50 mg/mL (DailyMed, Fresenius Kabi, reempacado por Cardinal Health, 5/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50df93bf-fe72-48f6-a02e-ea9a313d47c2",
+   "b": "indicaciones IV e IM, dosis de adultos y niños, máximos, velocidad IV, contraindicaciones, advertencias, interacciones, embarazo, lactancia, presentación"
+  },
+  {
+   "t": "Etiqueta de Benadryl (difenhidramina 25 mg tabletas, venta libre) (DailyMed, reempacado por Central Texas Community Health Centers, 9/2018)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37573ee4-4df8-4909-bbaf-9a7dbe336e8e",
+   "b": "dosis oral por edad, máximo de dosis en 24 h, advertencias de venta libre"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Difenhidramina: «di-fenil» (dos anillos fenilo) más «hidr-amina» (una etanolamina): describe su estructura química.",
+ "mon": [
+  "Nivel de conciencia y sedación",
+  "Presión arterial en ancianos",
+  "Retención urinaria"
+ ],
+ "pre": "Cautela en glaucoma de ángulo estrecho, úlcera péptica estenosante, obstrucción pilórica o duodenal, hiperplasia prostática sintomática y obstrucción del cuello vesical. En anafilaxia va después de la adrenalina, nunca en su lugar. Avisa que no conduzca.",
+ "com": [
+  "Benadryl"
+ ],
+ "pe": [
+  "En anafilaxia trata la piel, no la vía aérea ni la presión: primero adrenalina IM.",
+  "Para la distonía aguda por metoclopramida o haloperidol, una dosis IV suele resolverla en minutos.",
+  "En ancianos favorece el delirio y las caídas."
+ ],
  "co": {
   "q": [
    "R06AA02"

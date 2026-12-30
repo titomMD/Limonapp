@@ -3,7 +3,9 @@
  "n": "Metimazol (tiamazol)",
  "g": [
   "Metimazol",
-  "tiamazol",
+  "Tiamazol",
+  "Methimazole",
+  "Thiamazole",
   "Tapazol"
  ],
  "atc": [
@@ -16,7 +18,10 @@
  ],
  "es": [
   "endo",
-  "medint"
+  "medint",
+  "gineco",
+  "pediatria",
+  "cirugia"
  ],
  "via": [
   "vo"
@@ -25,24 +30,41 @@
   "hepatotox",
   "teratogeno"
  ],
- "mech": "Inhibe la peroxidasa tiroidea y bloquea la yodación y el acoplamiento de las tirosinas, con lo que baja la síntesis de hormona tiroidea. No frena la liberación de la hormona ya formada, por lo que el efecto tarda 2 a 4 semanas.",
+ "mech": "Tionamida que inhibe la peroxidasa tiroidea: bloquea la yodación de la tiroglobulina y el acoplamiento de yodotirosinas, y baja la síntesis de T4 y T3. No inactiva la hormona ya almacenada o circulante, por eso el efecto clínico tarda 2 a 4 semanas (o más si hay mucha reserva). Casi no actúa sobre la conversión periférica de T4 a T3. Tiene vida media intratiroidea larga, lo que permite una toma diaria.",
  "ind": [
   {
-   "i": "Hipertiroidismo (enfermedad de Graves, bocio nodular tóxico)",
-   "a": "10 a 30 mg VO al día en una toma al inicio (hasta 40 mg en casos graves) y luego 5 a 10 mg de mantenimiento; ajustar por T4 libre.",
-   "p": "0,2 a 0,5 mg/kg al día en 1 a 2 tomas."
+   "i": "Hipertiroidismo por enfermedad de Graves o bocio multinodular tóxico cuando la cirugía o el yodo radiactivo no son apropiados; preparación para tiroidectomía o yodo radiactivo",
+   "a": "Dosis inicial según gravedad (etiqueta), repartida cada 8 h: leve 15 mg al día; moderadamente grave 30 a 40 mg al día; grave 60 mg al día. Mantenimiento de hasta 15 mg al día (habitual 5 a 15 mg). En la práctica, por su acción prolongada, se suele dar en una sola toma diaria (guía ATA 2016) (sin verificar). Ajustar por T4 libre y T3.",
+   "p": "Inicio 0,4 mg/kg/día VO repartido cada 8 h; mantenimiento cerca de la mitad de la dosis inicial (etiqueta).",
+   "k": {
+    "lo": 0.13,
+    "hi": 0.13,
+    "int": "cada 8 h (0,4 mg/kg/día)",
+    "maxd": "no superar la dosis de adulto (hasta 60 mg al día en casos graves)"
+   },
+   "f": "Etiqueta FDA (DrugCentral)"
+  },
+  {
+   "i": "Hipertiroidismo en el embarazo después del primer trimestre",
+   "a": "En el primer trimestre puede causar defectos congénitos raros (aplasia cutis, embriopatía): usar la menor dosis eficaz o preferir propiltiouracilo en esa etapa; después del primer trimestre suele preferirse el metimazol por el riesgo hepático del propiltiouracilo. Meta: T4 libre en el límite alto normal.",
+   "f": "Etiqueta FDA (DrugCentral)"
+  },
+  {
+   "i": "Tormenta tiroidea (uso de guía, ATA 2016)",
+   "a": "60 a 80 mg al día VO o por sonda repartidos (por ejemplo 20 mg cada 4 a 6 h), con betabloqueador, yodo al menos 1 h después, hidrocortisona y soporte (sin verificar).",
+   "f": "Guía ATA 2016 (no reabierta en esta revisión)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela; reducir en colestasis.",
-  "e": "Evitar en el primer trimestre (preferir propiltiouracilo); luego cambiar.",
-  "l": "Compatible a dosis bajas.",
+  "r": "Sin ajuste establecido.",
+  "h": "Hepatotoxicidad (más colestásica) posible, menos frecuente que con propiltiouracilo; evaluar función hepática si hay síntomas y suspender si hay lesión importante.",
+  "e": "Riesgo de malformaciones raras en el primer trimestre: menor dosis eficaz o cambiar a propiltiouracilo en esa etapa; de elección en el segundo y tercer trimestre.",
+  "l": "Compatible: pasa a la leche sin efectos clínicos en el lactante en los estudios; vigilar la función tiroidea materna cada 1 a 2 semanas (etiqueta).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Agranulocitosis previa por antitiroideos"
+  "Hipersensibilidad al metimazol o a sus componentes",
+  "Antecedente de agranulocitosis o vasculitis por tionamidas (no reexponer)"
  ],
  "fr": [
   "Rash",
@@ -51,19 +73,20 @@
   "Alteración del gusto"
  ],
  "gr": [
-  "Agranulocitosis (consultar de inmediato ante fiebre o dolor de garganta)",
-  "Hepatotoxicidad colestásica",
+  "Agranulocitosis y anemia aplásica (consultar de inmediato ante fiebre o dolor de garganta; suspender)",
+  "Hepatotoxicidad, incluida insuficiencia hepática aguda (menos que con propiltiouracilo)",
   "Vasculitis ANCA positiva",
-  "Embriopatía en el primer trimestre"
+  "Embriopatía en el primer trimestre",
+  "Hipotiroidismo por exceso"
  ],
  "it": [
   [
    "Warfarina",
-   "puede bajar el efecto anticoagulante al normalizar el tiroides"
+   "Puede aumentar el efecto anticoagulante: vigilar INR, sobre todo antes de cirugía"
   ],
   [
-   "Digoxina y teofilina",
-   "ajustar al corregir el hipertiroidismo"
+   "Betabloqueadores, digoxina y teofilina",
+   "Al volver a eutiroidismo cambia su depuración: pueden requerir menor dosis"
   ]
  ],
  "pres": [
@@ -72,10 +95,16 @@
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de metimazol tabletas (DrugCentral, copia de la etiqueta FDA)",
+   "u": "https://drugcentral.org/label/54e30401-7ad3-464b-9aa5-8e4a6527893b/view",
+   "b": "indicaciones, dosis adulto por gravedad y pediátrica, advertencias, embarazo, lactancia, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H03BB02"
@@ -84,5 +113,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "Oral buena",
+  "vm": "Plasmática 4 a 6 h, pero acción intratiroidea mucho más larga (otras fuentes)",
+  "met": "Hígado",
+  "el": "Renal"
+ },
+ "mon": [
+  "T4 libre y T3 a las 4 a 6 semanas y luego cada 1 a 3 meses; TSH tarda en normalizarse",
+  "Hemograma con diferencial ante fiebre o faringitis (algunos hacen basal)",
+  "Pruebas hepáticas basales y si hay síntomas",
+  "Signos de vasculitis"
+ ],
+ "pre": "Agranulocitosis: suspender y pedir hemograma urgente ante fiebre o dolor de garganta. Evitar en el primer trimestre del embarazo si hay alternativa.",
+ "com": [
+  "Tapazol"
+ ],
+ "et": "Met- (metilo) + -imazol (anillo imidazol con azufre, mercapto-imidazol): 1-metil-2-mercaptoimidazol. Tiamazol es su nombre DCI europeo (tio, azufre)."
 }
