@@ -6587,5 +6587,142 @@
    "v": "27",
    "c": "bad"
   }
+ },
+{
+ "id": "cfs",
+ "name": "nivel 3",
+ "v": {
+  "niv": 3
+ },
+ "expect": {
+  "v": "3",
+  "c": "ok"
  }
+},
+{
+ "id": "cfs",
+ "name": "nivel 4",
+ "v": {
+  "niv": 4
+ },
+ "expect": {
+  "v": "4",
+  "c": "warn"
+ }
+},
+{
+ "id": "cfs",
+ "name": "nivel 5",
+ "v": {
+  "niv": 5
+ },
+ "expect": {
+  "v": "5",
+  "c": "bad"
+ }
+},
+{
+ "id": "cfs",
+ "name": "nivel 9",
+ "v": {
+  "niv": 9
+ },
+ "expect": {
+  "v": "9",
+  "c": "warn"
+ }
+},
+{
+ "id": "mnasf",
+ "name": "12 normal",
+ "v": {
+  "tot": 12
+ },
+ "expect": {
+  "v": "12",
+  "c": "ok"
+ }
+},
+{
+ "id": "mnasf",
+ "name": "11 riesgo",
+ "v": {
+  "tot": 11
+ },
+ "expect": {
+  "v": "11",
+  "c": "warn"
+ }
+},
+{
+ "id": "mnasf",
+ "name": "7 desnutrido",
+ "v": {
+  "tot": 7
+ },
+ "expect": {
+  "v": "7",
+  "c": "bad"
+ }
+},
+{
+ "id": "gijon",
+ "name": "mínimo 5",
+ "v": {
+  "fam": "1",
+  "eco": "1",
+  "viv": "1",
+  "rel": "1",
+  "apo": "1"
+ },
+ "expect": {
+  "v": "5",
+  "c": "ok"
+ }
+},
+{
+ "id": "gijon",
+ "name": "10 intermedio",
+ "v": {
+  "fam": "2",
+  "eco": "2",
+  "viv": "2",
+  "rel": "2",
+  "apo": "2"
+ },
+ "expect": {
+  "v": "10",
+  "c": "warn"
+ }
+},
+{
+ "id": "gijon",
+ "name": "16 intermedio",
+ "v": {
+  "fam": "4",
+  "eco": "3",
+  "viv": "3",
+  "rel": "3",
+  "apo": "3"
+ },
+ "expect": {
+  "v": "16",
+  "c": "warn"
+ }
+},
+{
+ "id": "gijon",
+ "name": "17 alto",
+ "v": {
+  "fam": "4",
+  "eco": "4",
+  "viv": "3",
+  "rel": "3",
+  "apo": "3"
+ },
+ "expect": {
+  "v": "17",
+  "c": "bad"
+ }
+}
 ]
