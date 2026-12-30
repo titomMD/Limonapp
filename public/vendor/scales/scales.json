@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "nota": "Escalas clínicas de Limonapp. Un solo archivo para todos los tipos: P puntaje por ítems, C clasificación, A algoritmo o regla de decisión, F fórmula. Ver tools/scales_check.js para el formato y las pruebas.",
   "scales": [
     {
@@ -22663,6 +22663,417 @@
         "n": "Equivalencias cotejadas en la tabla de Liu 2013 (Allergy Asthma Clin Immunol), que coincide con la referencia clásica de Meikle 1977."
       },
       "lic": ""
+    },
+    {
+     "id": "cfs",
+     "n": "CFS (fragilidad clínica)",
+     "full": "Clinical Frailty Scale",
+     "al": [
+      "CFS",
+      "Rockwood",
+      "fragilidad",
+      "frail",
+      "adulto mayor",
+      "geriatría"
+     ],
+     "g": [
+      "ger",
+      "urg",
+      "med"
+     ],
+     "tanda": 15,
+     "tipo": "C",
+     "d": "Registra e interpreta el nivel (1 a 9) que asignaste con la escala oficial. La Ronda no reproduce las descripciones ni los dibujos.",
+     "cre": {
+      "by": "Rockwood",
+      "y": 2005
+     },
+     "fields": [
+      {
+       "id": "niv",
+       "k": "n",
+       "l": "Nivel según la escala oficial",
+       "u": "nivel",
+       "min": 1,
+       "max": 9
+      }
+     ],
+     "calc": {
+      "vars": [],
+      "score": "round(niv)"
+     },
+     "out": {
+      "u": "de 9",
+      "dec": 0
+     },
+     "rules": [
+      {
+       "if": "score>=9",
+       "t": "Enfermedad terminal (nivel 9)",
+       "c": "warn",
+       "do": "Este nivel describe expectativa de vida corta en alguien que no necesariamente es frágil."
+      },
+      {
+       "if": "score>=5",
+       "t": "Vive con fragilidad (5 a 8)",
+       "c": "bad",
+       "do": "Conviene valoración geriátrica integral."
+      },
+      {
+       "if": "score>=4",
+       "t": "Fragilidad muy leve (4)",
+       "c": "warn",
+       "do": ""
+      },
+      {
+       "if": "1",
+       "t": "Sin fragilidad (1 a 3)",
+       "c": "ok",
+       "do": ""
+      }
+     ],
+     "warn": [
+      "Puntúa el estado de 2 semanas antes de la enfermedad actual, no el de hoy.",
+      "No está validada en menores de 65 años ni en discapacidad estable desde hace años.",
+      "Escala con derechos de autor (Dalhousie University). El uso no comercial suele autorizarse sin costo, pero hay que pedir el permiso en su portal."
+     ],
+     "refs": [
+      {
+       "t": "Rockwood K, et al. A global clinical measure of fitness and frailty in elderly people. CMAJ 2005;173(5):489-95 (versión original de 7 niveles).",
+       "kind": "original",
+       "doi": "10.1503/cmaj.050051",
+       "pmid": "16129869"
+      },
+      {
+       "t": "Escala oficial vigente (9 niveles) y solicitud de permiso: Dalhousie University, Geriatric Medicine Research.",
+       "kind": "guia",
+       "url": "https://www.dal.ca/sites/gmr/our-tools/clinical-frailty-scale.html"
+      }
+     ],
+     "ver": {
+      "s": "verificada",
+      "on": "2026-12-30",
+      "n": "Referencia original comprobada en PubMed. La agrupación por niveles es la de uso común de la versión 2.0; no se transcriben sus descripciones."
+     },
+     "lic": "Derechos de autor de Dalhousie University: no se reproduce la escala."
+    },
+    {
+     "id": "mnasf",
+     "n": "MNA-SF",
+     "full": "Mini Nutritional Assessment, versión corta",
+     "al": [
+      "MNA",
+      "mini nutricional",
+      "desnutrición",
+      "nutrición",
+      "adulto mayor",
+      "geriatría"
+     ],
+     "g": [
+      "ger",
+      "med"
+     ],
+     "tanda": 15,
+     "tipo": "C",
+     "d": "Interpreta el total (0 a 14) del formulario oficial MNA-SF. La Ronda no reproduce sus preguntas.",
+     "cre": {
+      "by": "Rubenstein",
+      "y": 2001
+     },
+     "fields": [
+      {
+       "id": "tot",
+       "k": "n",
+       "l": "Total del tamizaje MNA-SF",
+       "u": "puntos",
+       "min": 0,
+       "max": 14
+      }
+     ],
+     "calc": {
+      "vars": [],
+      "score": "round(tot)"
+     },
+     "out": {
+      "u": "de 14",
+      "dec": 0
+     },
+     "rules": [
+      {
+       "if": "score>=12",
+       "t": "12 a 14: estado nutricional normal",
+       "c": "ok",
+       "do": ""
+      },
+      {
+       "if": "score>=8",
+       "t": "8 a 11: riesgo de desnutrición",
+       "c": "warn",
+       "do": "Completar la valoración nutricional."
+      },
+      {
+       "if": "1",
+       "t": "0 a 7: desnutrición",
+       "c": "bad",
+       "do": "Valoración por nutrición."
+      }
+     ],
+     "warn": [
+      "Validada en adultos de 65 años o más.",
+      "Marca registrada y contenido protegido (Société des Produits Nestlé): usa el formulario oficial."
+     ],
+     "refs": [
+      {
+       "t": "Rubenstein LZ, et al. Screening for undernutrition in geriatric practice: developing the short-form mini-nutritional assessment (MNA-SF). J Gerontol A Biol Sci Med Sci 2001;56(6):M366-72.",
+       "kind": "original",
+       "doi": "10.1093/gerona/56.6.m366",
+       "pmid": "11382797"
+      },
+      {
+       "t": "Formulario oficial MNA.",
+       "kind": "guia",
+       "url": "https://www.mna-elderly.com"
+      }
+     ],
+     "ver": {
+      "s": "verificada",
+      "on": "2026-12-30",
+      "n": "Referencia comprobada en PubMed; cortes 12-14, 8-11 y 0-7 según el formulario oficial revisado en 2009."
+     },
+     "lic": "No se reproducen los ítems; solo la interpretación del total."
+    },
+    {
+     "id": "gijon",
+     "n": "Gijón (sociofamiliar)",
+     "full": "Escala de valoración sociofamiliar de Gijón",
+     "al": [
+      "Gijón",
+      "Gijon",
+      "riesgo social",
+      "sociofamiliar",
+      "trabajo social",
+      "adulto mayor",
+      "geriatría"
+     ],
+     "g": [
+      "ger",
+      "med"
+     ],
+     "tanda": 15,
+     "tipo": "P",
+     "d": "Riesgo social del adulto mayor en 5 áreas. De 5 a 25; más puntos, peor situación.",
+     "cre": {
+      "by": "García González",
+      "y": 1999
+     },
+     "fields": [
+      {
+       "id": "fam",
+       "k": "s",
+       "l": "Situación familiar",
+       "o": [
+        {
+         "l": "Con familia, sin dependencia física ni psíquica",
+         "v": "1",
+         "pts": 1
+        },
+        {
+         "l": "Con cónyuge de edad similar",
+         "v": "2",
+         "pts": 2
+        },
+        {
+         "l": "Con familia o cónyuge y con algún grado de dependencia",
+         "v": "3",
+         "pts": 3
+        },
+        {
+         "l": "Vive solo, con hijos cercanos",
+         "v": "4",
+         "pts": 4
+        },
+        {
+         "l": "Vive solo, sin hijos o con hijos lejos",
+         "v": "5",
+         "pts": 5
+        }
+       ]
+      },
+      {
+       "id": "eco",
+       "k": "s",
+       "l": "Situación económica",
+       "o": [
+        {
+         "l": "Ingresos de más de 1,5 salarios mínimos",
+         "v": "1",
+         "pts": 1
+        },
+        {
+         "l": "De 1 a 1,5 salarios mínimos",
+         "v": "2",
+         "pts": 2
+        },
+        {
+         "l": "Menos del mínimo, al menos una pensión mínima contributiva",
+         "v": "3",
+         "pts": 3
+        },
+        {
+         "l": "Solo pensión o subsidio no contributivo",
+         "v": "4",
+         "pts": 4
+        },
+        {
+         "l": "Sin ingresos o inferiores a lo anterior",
+         "v": "5",
+         "pts": 5
+        }
+       ]
+      },
+      {
+       "id": "viv",
+       "k": "s",
+       "l": "Vivienda",
+       "o": [
+        {
+         "l": "Adecuada a sus necesidades",
+         "v": "1",
+         "pts": 1
+        },
+        {
+         "l": "Barreras en la vivienda o la entrada (escalones, puertas estrechas, baño)",
+         "v": "2",
+         "pts": 2
+        },
+        {
+         "l": "Humedad, mala higiene o equipamiento insuficiente (baño, agua caliente, calefacción)",
+         "v": "3",
+         "pts": 3
+        },
+        {
+         "l": "Sin ascensor o sin teléfono",
+         "v": "4",
+         "pts": 4
+        },
+        {
+         "l": "Vivienda inadecuada (en ruina o sin lo mínimo)",
+         "v": "5",
+         "pts": 5
+        }
+       ]
+      },
+      {
+       "id": "rel",
+       "k": "s",
+       "l": "Relaciones sociales",
+       "o": [
+        {
+         "l": "Normales",
+         "v": "1",
+         "pts": 1
+        },
+        {
+         "l": "Solo con familia y vecinos",
+         "v": "2",
+         "pts": 2
+        },
+        {
+         "l": "Solo con familia o con vecinos",
+         "v": "3",
+         "pts": 3
+        },
+        {
+         "l": "No sale de casa, pero recibe a la familia",
+         "v": "4",
+         "pts": 4
+        },
+        {
+         "l": "No sale de casa ni recibe visitas",
+         "v": "5",
+         "pts": 5
+        }
+       ]
+      },
+      {
+       "id": "apo",
+       "k": "s",
+       "l": "Apoyo de la red social",
+       "o": [
+        {
+         "l": "Apoyo familiar o vecinal",
+         "v": "1",
+         "pts": 1
+        },
+        {
+         "l": "Voluntariado o ayuda domiciliaria",
+         "v": "2",
+         "pts": 2
+        },
+        {
+         "l": "Sin apoyo",
+         "v": "3",
+         "pts": 3
+        },
+        {
+         "l": "En espera de ingreso a una residencia geriátrica",
+         "v": "4",
+         "pts": 4
+        },
+        {
+         "l": "Requiere cuidados permanentes",
+         "v": "5",
+         "pts": 5
+        }
+       ]
+      }
+     ],
+     "out": {
+      "u": "puntos",
+      "dec": 0
+     },
+     "rules": [
+      {
+       "if": "score>=17",
+       "t": "17 o más: riesgo social alto (problema social)",
+       "c": "bad",
+       "do": "Solicitar valoración por trabajo social."
+      },
+      {
+       "if": "score>=10",
+       "t": "10 a 16: riesgo social intermedio",
+       "c": "warn",
+       "do": "Considerar trabajo social antes del egreso."
+      },
+      {
+       "if": "1",
+       "t": "Menos de 10: situación normal o riesgo bajo",
+       "c": "ok",
+       "do": ""
+      }
+     ],
+     "warn": [
+      "Los cortes varían según la fuente: aquí <10, 10 a 16 y 17 o más (anexo del Tratado de Geriatría de la SEGG). Otras usan 5 a 9, 10 a 14 y 15 o más.",
+      "Diseñada en España: las categorías económicas y de vivienda no se han adaptado a Colombia."
+     ],
+     "refs": [
+      {
+       "t": "García González JV, et al. Evaluación de la fiabilidad y validez de una escala de valoración social en el anciano. Aten Primaria 1999;23(7):434-40.",
+       "kind": "original",
+       "pmid": "10363397"
+      },
+      {
+       "t": "Sociedad Española de Geriatría y Gerontología. Tratado de geriatría, anexo de escalas.",
+       "kind": "guia",
+       "url": "https://www.segg.es/tratadogeriatria/PDF/S35-05%2076_anexo1_III.pdf"
+      }
+     ],
+     "ver": {
+      "s": "por_verificar",
+      "on": "2026-12-30",
+      "n": "Ítems y cortes tomados del anexo de la SEGG, redactados con palabras propias. Del artículo original solo se leyó el resumen en PubMed."
+     },
+     "lic": ""
     }
   ]
 }
