@@ -21,41 +21,54 @@
   "pediatria"
  ],
  "via": [
-  "vo"
+  "vo",
+  "intravesical"
  ],
  "al": [
   "anticolinergico"
  ],
  "mech": "Antagonista de los receptores muscarínicos del detrusor con un leve efecto relajante directo sobre el músculo liso. Reduce las contracciones involuntarias de la vejiga, aumenta su capacidad y espacia la urgencia. Es una amina terciaria: cruza la barrera hematoencefálica y da más efectos centrales que otros del grupo.",
  "pk": {
-  "abs": "Biodisponibilidad ~6 % por el primer paso hepático",
-  "vm": "2 a 3 h (liberación inmediata)",
-  "met": "Hígado: CYP3A4; metabolito activo desetiloxibutinina",
-  "el": "Renal"
+  "abs": "Biodisponibilidad absoluta cercana al 6 % (1,6 a 10,9 %) por primer paso; pico en 1 h",
+  "vm": "2 a 3 h (liberación inmediata); unas 5 h en ancianos frágiles",
+  "met": "Hígado y pared intestinal por CYP3A4; metabolito activo desetiloxibutinina",
+  "el": "Casi todo como metabolitos; menos del 0,1 % sin cambio en orina"
  },
  "ind": [
   {
-   "i": "Vejiga hiperactiva o vejiga neurogénica (urgencia, polaquiuria, incontinencia)",
-   "a": "5 mg VO 2 a 3 veces al día; máximo 5 mg cuatro veces al día. En ancianos frágiles empezar con 2,5 mg 2 a 3 veces al día.",
-   "p": "Niños mayores de 5 años con vejiga neurogénica: 5 mg 2 veces al día; máximo 5 mg tres veces al día."
+   "i": "Vejiga neurogénica no inhibida o refleja (urgencia, polaquiuria, escape, incontinencia de urgencia, disuria); tabletas o jarabe de liberación inmediata",
+   "a": "5 mg VO 2 a 3 veces al día; máximo 5 mg 4 veces al día (20 mg/día). Ancianos frágiles: empezar con 2,5 mg 2 a 3 veces al día.",
+   "p": "Mayores de 5 años: 5 mg VO 2 veces al día; máximo 5 mg 3 veces al día (15 mg/día). Menores de 5 años: no recomendado (datos insuficientes, etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, Upsher-Smith 2025)"
   },
   {
-   "i": "Vejiga neurogénica pediátrica por vía intravesical (fuera de etiqueta)",
-   "a": "No hay dosis de adulto estandarizada en la etiqueta para esta vía; ver la columna pediátrica.",
-   "p": "Guía EAU/ESPU: alternativa en niños con efectos adversos graves o respuesta insuficiente a la dosis máxima oral (0,2 a 0,4 mg/kg al día). No tiene recomendación de alto grado: la evidencia es de series pequeñas (revisión de 8 estudios, 297 niños).\nEsquemas descritos, dos veces al día:\n- 5 mg en 10 mL de suero estéril\n- 1,25 mg en 5 mL con hidroxipropilcelulosa\n- 0,2 mg/kg (máximo 5 mg) en 5 mL\nResultado: bajó la presión de llenado en unos 16 cmH₂O y solo el 9 % suspendió por efectos sistémicos.\nVerificar con tu servicio."
+   "i": "Vejiga hiperactiva en adultos con liberación prolongada (Ditropan XL, Mutum CR)",
+   "a": "5 o 10 mg VO una vez al día; subir de 5 en 5 mg cada semana aproximadamente; máximo 30 mg/día.",
+   "p": "Mayores de 6 años con hiperactividad del detrusor de causa neurológica (p. ej. espina bífida): 5 mg VO una vez al día, subir de 5 en 5 mg; máximo 20 mg/día.",
+   "pr": "Tragar entera con líquido; no masticar, partir ni triturar. Con o sin comida.",
+   "f": "Etiqueta FDA Ditropan XL (2018)"
+  },
+  {
+   "i": "Vejiga neurogénica pediátrica por vía intravesical (uso fuera de etiqueta, alternativa cuando la vía oral da efectos adversos o no basta)",
+   "a": "Uso descrito también en adultos con vejiga neurogénica que hacen cateterismo intermitente; sin dosis estandarizada en etiqueta.",
+   "p": "Esquemas descritos en series, dos veces al día por la sonda: 5 mg en 10 mL de solución salina estéril; o 0,2 mg/kg (máximo 5 mg) en 5 mL (sin verificar). Un metaanálisis de 19 estudios (392 pacientes) mostró baja de la presión del detrusor de unos 19 cmH2O en niños; 6,6 % suspendió por efectos adversos. Acordar el esquema con urología pediátrica.",
+   "pr": "Triturar tableta de liberación inmediata y disolver en solución salina estéril, instilar por la sonda tras vaciar la vejiga y pinzar o dejar sin drenar 30 min (práctica descrita, sin verificar).",
+   "f": "Metaanálisis 2022 (PubMed 35226282); esquemas de series"
   }
  ],
  "aj": {
-  "r": "Sin ajuste establecido; precaución.",
-  "h": "Precaución (se metaboliza en el hígado).",
-  "e": "Usar solo si el beneficio supera el riesgo.",
-  "l": "Pasa a la leche; puede reducir su producción.",
-  "g": "Dosis inicial menor (2,5 mg); más confusión y caídas. Se evita en demencia."
+  "r": "Usar con precaución; sin ajuste establecido (etiqueta).",
+  "h": "Usar con precaución; se metaboliza por CYP3A4 hepático e intestinal.",
+  "e": "Seguridad no establecida; usar solo si el beneficio supera el riesgo. Sin daño fetal claro en animales.",
+  "l": "Se desconoce si pasa a la leche; precaución. Los anticolinérgicos pueden reducir la producción de leche.",
+  "g": "En ancianos frágiles la vida media sube a unas 5 h: empezar con 2,5 mg 2 a 3 veces al día. Criterios de Beers: evitar por carga anticolinérgica, sobre todo con demencia."
  },
  "ci": [
   "Retención urinaria",
   "Retención gástrica u otras condiciones con motilidad intestinal muy disminuida",
-  "Glaucoma de ángulo estrecho no controlado"
+  "Glaucoma de ángulo estrecho no controlado",
+  "Pacientes en riesgo de estas condiciones",
+  "Hipersensibilidad a la oxibutinina"
  ],
  "fr": [
   "Boca seca (hasta 71 %)",
@@ -74,14 +87,22 @@
  "it": [
   [
    "Otros anticolinérgicos (antihistamínicos de 1.ª generación, tricíclicos, antipsicóticos)",
-   "Carga anticolinérgica aditiva"
+   "Carga anticolinérgica aditiva: boca seca, estreñimiento, somnolencia"
   ],
   [
-   "Inhibidores de CYP3A4 (ketoconazol, itraconazol, eritromicina)",
-   "Suben el nivel de oxibutinina"
+   "Inhibidores de CYP3A4 (ketoconazol, itraconazol, eritromicina, claritromicina)",
+   "El ketoconazol subió 3 a 4 veces los niveles; precaución"
   ],
   [
-   "Depresores del SNC",
+   "Metoclopramida y otros procinéticos",
+   "La oxibutinina antagoniza su efecto"
+  ],
+  [
+   "Fármacos de margen estrecho",
+   "Puede cambiar su absorción al enlentecer el tránsito"
+  ],
+  [
+   "Depresores del SNC y alcohol",
    "Más somnolencia"
   ],
   [
@@ -95,16 +116,19 @@
   "Boca seca y estreñimiento",
   "Diario miccional"
  ],
- "pre": "Evítala en ancianos con deterioro cognitivo: es la que más pasa al cerebro.",
+ "pre": "Angioedema posible desde la primera dosis: si compromete lengua o laringe, suspender y asegurar vía aérea. Riesgo de golpe de calor por menor sudoración. Evítala en ancianos con deterioro cognitivo: es la que más pasa al cerebro.",
  "pres": [
   "Tabletas 5 mg",
-  "Jarabe 5 mg/5 mL",
-  "Liberación prolongada 5, 10 y 15 mg",
-  "Parche transdérmico"
+  "Jarabe 5 mg/5 mL (frasco de 100 mL en Colombia)",
+  "Tableta de liberación prolongada 10 mg (Colombia); 5 y 15 mg en otros países",
+  "Parche y gel transdérmico (no en Colombia)"
  ],
  "com": [
   "Ditropan",
-  "Ditropan XL"
+  "Ditropan XL",
+  "Uropran",
+  "Mutum CR",
+  "Delifon"
  ],
  "pe": [
   "Da más boca seca y más efecto central que los antimuscarínicos más selectivos; en mayores de 65 años suele preferirse otro o mirabegrón.",
@@ -112,11 +136,26 @@
   "En niños con vejiga neurogénica también se usa por vía intravesical (fuera de etiqueta; verificar)."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
  "src": [
+  {
+   "t": "Etiqueta de oxibutinina tabletas (DailyMed, Upsher-Smith, dic 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ee6835a-7a7d-49a9-8460-2f1dd270ead3",
+   "b": "dosis adulto y pediátrica de liberación inmediata, contraindicaciones, advertencias, interacciones, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de Ditropan XL (FDA, sep 2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020897s036lbl.pdf",
+   "b": "dosis de liberación prolongada en adultos y niños de 6 años o más"
+  },
+  {
+   "t": "Metaanálisis de oxibutinina intravesical en hiperactividad neurogénica del detrusor (PubMed 35226282, 2022)",
+   "u": "https://www.pubmed.gov/35226282/",
+   "b": "eficacia y efectos adversos de la vía intravesical"
+  },
   {
    "t": "Etiqueta de oxibutinina (drugs.com)",
    "u": "https://www.drugs.com/pro/oxybutynin.html",
@@ -125,15 +164,15 @@
   {
    "t": "MediSearch (consulta compartida, 28 oct 2026)",
    "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
-   "b": "contraste de puntos específicos"
+   "b": "contraste de puntos específicos (fuente previa, no reabierta)"
   },
   {
    "t": "MediSearch (pediatría y guías, 28 oct 2026)",
    "u": "https://medisearch.io/share/5Ze194iSMqoZ4qg8F7XAJ7",
-   "b": "pediatría, guías EAU/ESPU, series"
+   "b": "pediatría, guías EAU/ESPU, series (fuente previa, no reabierta)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "G04BD04"
@@ -159,5 +198,6 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Oxi- (oxígeno, por el grupo hidroxilo) y -butinina por el grupo butinilo (cadena de 4 carbonos con triple enlace) de su estructura química."
 }

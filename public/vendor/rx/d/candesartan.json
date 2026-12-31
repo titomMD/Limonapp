@@ -27,62 +27,106 @@
   "ajuste_renal",
   "emb_evitar"
  ],
- "mech": "Antagonista del receptor AT1 con unión de larga duración al receptor. Una toma al día.",
+ "et": "El sufijo «-sartán» identifica a los antagonistas del receptor de angiotensina II.",
+ "mech": "Profármaco (candesartán cilexetilo) que se hidroliza a candesartán en la pared intestinal. Bloquea el receptor AT1 con unión muy fuerte y lenta de soltar, lo que da efecto de 24 h. Baja la presión y, en falla cardiaca con FEVI ≤40 %, reduce la muerte cardiovascular y las hospitalizaciones (estudios CHARM).",
+ "pk": {
+  "abs": "Profármaco; biodisponibilidad del candesartán ≈15 %; pico a las 3 a 4 h",
+  "vm": "≈9 h",
+  "met": "Mínimo (pequeña fracción por O-desetilación)",
+  "el": "Sin cambios por orina y heces (bilis); la hemodiálisis no lo remueve"
+ },
  "ind": [
   {
-   "i": "Hipertensión",
-   "a": "8 a 16 mg VO al día; máximo 32 mg al día."
+   "i": "Hipertensión arterial (adultos y niños de 1 a menos de 17 años)",
+   "a": "Inicio 16 mg VO una vez al día si no hay depleción de volumen (corrígela antes). Rango 8 a 32 mg al día en una o dos tomas.",
+   "p": "Menores de 1 año: no darlo (etiqueta).\n1 a <6 años: inicio 0,2 mg/kg una vez al día en suspensión; rango 0,05 a 0,4 mg/kg/día (etiqueta). La tabla AAP 2017 da como inicio 0,02 mg/kg/día (máximo 4 mg) y como tope 0,4 mg/kg/día (hasta 16 mg); las dos fuentes difieren en la dosis inicial.\n6 a <17 años: <50 kg, inicio 4 a 8 mg, rango 2 a 16 mg al día; >50 kg, inicio 8 a 16 mg, rango 4 a 32 mg al día.\nNo darlo con filtrado <30 mL/min/1,73 m².",
+   "f": "Etiqueta FDA (DailyMed, ANI/AstraZeneca 2026); AAP 2017 vía AAFP 2018"
   },
   {
-   "i": "Insuficiencia cardíaca",
-   "a": "Iniciar con 4 mg al día; duplicar cada 2 semanas hasta 32 mg al día."
+   "i": "Insuficiencia cardiaca clase II a IV con FEVI ≤40 % (reduce muerte cardiovascular y hospitalización)",
+   "a": "Inicio 4 mg una vez al día. Duplica la dosis cada 2 semanas según tolerancia hasta la meta de 32 mg una vez al día.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Cautela con depuración <30 mL/min.",
-  "h": "Reducir en hepatopatía moderada.",
-  "e": "Contraindicado.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Sin ajuste inicial en insuficiencia renal (vigila creatinina y potasio; en falla cardiaca el deterioro renal es frecuente). No lo uses en niños con filtrado <30 mL/min/1,73 m². La hemodiálisis no lo remueve.",
+  "h": "Hepatopatía moderada: inicia con 8 mg. Leve: sin ajuste. Grave: sin recomendación.",
+  "e": "Advertencia en recuadro: los fármacos del sistema renina-angiotensina usados en el 2.º y 3.er trimestre reducen la función renal fetal y aumentan la morbimortalidad fetal y neonatal (oligohidramnios). Suspéndelo en cuanto se detecte el embarazo.",
+  "l": "No se recomienda amamantar (pasa a la leche de ratas; sin datos en humanos).",
+  "g": "Sin ajuste inicial por edad."
  },
  "ci": [
-  "Embarazo",
-  "Hipersensibilidad"
+  "Hipersensibilidad al candesartán",
+  "Uso con aliskireno en diabéticos",
+  "Embarazo (advertencia en recuadro; suspender al detectarlo)"
  ],
  "fr": [
   "Mareo",
-  "Hiperpotasemia",
-  "Hipotensión"
+  "Hipotensión",
+  "Infección respiratoria alta",
+  "Dolor de espalda",
+  "Aumento de creatinina y potasio"
  ],
  "gr": [
-  "Lesión renal aguda",
+  "Toxicidad fetal (advertencia en recuadro)",
+  "Hipotensión sintomática con depleción de volumen o sal",
   "Hiperpotasemia",
-  "Fetotoxicidad"
+  "Deterioro de la función renal o insuficiencia renal aguda (estenosis bilateral de arterias renales, falla cardiaca grave)",
+  "Angioedema (raro)"
  ],
  "it": [
   [
-   "Potasio y ahorradores de potasio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Potasio, ahorradores de potasio, trimetoprima y sustitutos de sal",
+   "Hiperpotasemia: vigila el potasio"
   ],
   [
-   "AINE",
-   "Efecto aditivo o interacción relevante; vigila."
+   "AINE, incluidos los inhibidores de COX-2",
+   "Menor efecto antihipertensivo y riesgo de lesión renal, sobre todo en ancianos o deshidratados"
   ],
   [
    "Litio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Sube el litio y su toxicidad: mide niveles"
+  ],
+  [
+   "IECA o aliskireno (doble bloqueo)",
+   "Más hipotensión, hiperpotasemia y daño renal; aliskireno contraindicado en diabéticos"
   ]
  ],
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio, sobre todo en falla cardiaca",
+  "Prueba de embarazo en mujeres en edad fértil"
+ ],
+ "ant": "No hay.",
+ "pre": "Advertencia en recuadro: toxicidad fetal. Corrige la depleción de volumen antes de iniciar. No lo des a menores de 1 año.",
  "pres": [
-  "Tabletas 4, 8, 16 y 32 mg"
+  "Tabletas 8, 16 y 32 mg (existe también 4 mg)"
+ ],
+ "com": [
+  "Atacand"
+ ],
+ "pe": [
+  "En falla cardiaca es el ARA II con el esquema de titulación más simple (4 mg y duplicar cada 2 semanas).",
+  "La prohibición en menores de 1 año viene de toxicidad renal en animales en desarrollo."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de candesartán cilexetilo tabletas (DailyMed, Golden State Medical Supply, distribuido por ANI, ene 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15601654-76da-04cf-e063-6394a90a2cb5",
+   "b": "indicaciones, dosis en adultos y niños, falla cardiaca, ajuste hepático, contraindicaciones, lactancia, farmacocinética"
+  },
+  {
+   "t": "Riley M y col. High Blood Pressure in Children and Adolescents, eTable A, basada en la guía AAP 2017 (American Family Physician, oct 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html",
+   "b": "dosis pediátrica inicial y máxima"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09CA06"

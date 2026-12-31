@@ -25,24 +25,40 @@
  "al": [
   "inmunosup"
  ],
- "mech": "Glucocorticoide inhalado de alta potencia local con metabolismo hepático de primer paso: reduce la inflamación de la vía aérea con poca acción sistémica.",
+ "mech": "Glucocorticoide de alta potencia tópica. Entra a la célula, se une al receptor de glucocorticoides y en el núcleo apaga genes de citocinas, quimiocinas y moléculas de adhesión: baja la inflamación eosinofílica, el edema y la hiperreactividad bronquial. Lo que se traga se inactiva casi todo en el primer paso hepático (CYP3A4), por eso tiene poca acción sistémica. No broncodilata de forma inmediata: su efecto se ve en días a semanas.",
  "ind": [
   {
-   "i": "Asma persistente y croup",
-   "a": "Asma: 200 a 800 mcg al día inhalados repartidos en dos tomas; nebulizada 0,5 a 1 mg cada 12 h. Enjuagar la boca tras cada uso.",
-   "p": "Croup: 2 mg nebulizados en una dosis; asma: 0,25 a 1 mg al día nebulizados."
+   "i": "Asma persistente: mantenimiento con polvo seco inhalado, en 6 años o más",
+   "a": "Adultos (18 años o más): 360 mcg cada 12 h (algunos pueden empezar con 180 mcg cada 12 h). Máximo 720 mcg cada 12 h. Una vez controlado, baja a la menor dosis eficaz.",
+   "p": "6 a 17 años: 180 mcg cada 12 h (algunos pueden empezar con 360 mcg cada 12 h). Máximo 360 mcg cada 12 h. Menores de 6 años: usa la suspensión para nebulizar.",
+   "pr": "Enjuaga la boca con agua y escupe después de cada uso.",
+   "f": "Etiqueta FDA (DailyMed, Pulmicort Flexhaler)"
+  },
+  {
+   "i": "Asma persistente: mantenimiento con suspensión para nebulizar, de 12 meses a 8 años",
+   "a": "No aplica (la etiqueta de la suspensión es pediátrica).",
+   "p": "Dosis total diaria, en una toma o dividida en dos, según el tratamiento previo:\nTratamiento previo | Dosis inicial | Dosis máxima\nSolo broncodilatadores | 0,5 mg al día | 0,5 mg al día\nCorticoide inhalado | 0,5 mg al día | 1 mg al día\nCorticoide oral | 1 mg al día (0,5 mg cada 12 h o 1 mg una vez) | 1 mg al día\nEn niños sintomáticos que no responden a fármacos no esteroideos se puede empezar con 0,25 mg una vez al día. Si una toma diaria no basta, sube la dosis total o divídela en dos. Menores de 12 meses: no establecido.",
+   "pr": "Solo con nebulizador de chorro (jet) conectado a compresor, con boquilla o mascarilla. No uses nebulizador ultrasónico. No la mezcles con otros fármacos en el nebulizador. Lava la cara tras usar mascarilla.",
+   "f": "Etiqueta FDA (DailyMed, Pulmicort Respules)"
+  },
+  {
+   "i": "Crup (laringotraqueobronquitis), sobre todo si el niño vomita la medicación oral (uso fuera de etiqueta, según guía de Children's Health Queensland)",
+   "a": "No aplica.",
+   "p": "2 mg nebulizados en dosis única, con oxígeno. Es alternativa a la dexametasona oral, que es superior (StatPearls) y de primera elección (dexametasona 0,15 a 0,3 mg/kg en crup leve a moderado y 0,6 mg/kg en grave, máximo 12 mg).",
+   "pr": "2 mg son 4 mL de la suspensión de 0,5 mg/mL (2 ampollas de 1 mg/2 mL), nebulizados con oxígeno.",
+   "f": "Children's Health Queensland 2023; StatPearls"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela en hepatopatía grave.",
-  "e": "Preferida en asma del embarazo.",
-  "l": "Compatible.",
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin estudios formales; se elimina sobre todo por el hígado y puede acumularse: vigila de cerca en hepatopatía (etiqueta).",
+  "e": "Un gran registro sueco no mostró más malformaciones con budesonida inhalada en el inicio del embarazo; es el corticoide inhalado con más datos en embarazo. El asma mal controlada tiene sus propios riesgos (etiqueta).",
+  "l": "Pasa a la leche: el lactante recibe 0,3 a 1 % de la dosis inhalada materna; valora beneficio y riesgo (etiqueta).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Broncoespasmo agudo como tratamiento único"
+  "Tratamiento primario del estado asmático u otras crisis agudas de asma que requieren medidas intensivas",
+  "Hipersensibilidad a la budesonida o a cualquier componente"
  ],
  "fr": [
   "Candidiasis oral",
@@ -51,26 +67,77 @@
  ],
  "gr": [
   "Candidiasis orofaríngea",
-  "Supresión suprarrenal con dosis altas",
-  "Retraso del crecimiento en niños con dosis altas"
+  "Empeoramiento del asma o crisis aguda (no es de rescate)",
+  "Hipersensibilidad, incluida anafilaxia",
+  "Inmunosupresión: varicela y sarampión más graves en no inmunizados",
+  "Insuficiencia suprarrenal al pasar de corticoide oral a inhalado; hipercorticismo con dosis altas",
+  "Disminución de la densidad mineral ósea",
+  "Retraso del crecimiento en niños",
+  "Glaucoma y cataratas",
+  "Broncoespasmo paradójico",
+  "Eosinofilia y vasculitis tipo Churg-Strauss (raro)"
  ],
  "it": [
   [
-   "Ketoconazol y ritonavir",
-   "suben los niveles sistémicos"
+   "Inhibidores potentes de CYP3A4 (ketoconazol, itraconazol, ritonavir, atazanavir, claritromicina, nefazodona)",
+   "Suben la budesonida sistémica y sus efectos de corticoide: usar con precaución"
   ]
  ],
  "pres": [
-  "Inhalador 100 y 200 mcg",
-  "Suspensión para nebulizar 0,25 y 0,5 mg/mL"
+  "Inhalador presurizado 100 y 200 mcg por disparo",
+  "Polvo seco 90 y 180 mcg por inhalación (Flexhaler)",
+  "Suspensión para nebulizar 0,25 mg/2 mL, 0,5 mg/2 mL y 1 mg/2 mL (0,125, 0,25 y 0,5 mg/mL)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Pulmicort Flexhaler (budesonida polvo para inhalar) (DailyMed, revisada 1/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d0c6c7e-2f53-4238-ab34-bd8cf49d8a66",
+   "b": "dosis inhalada en adultos y en niños de 6 a 17 años, máximos, concentraciones"
+  },
+  {
+   "t": "Etiqueta de Pulmicort Respules (budesonida suspensión para nebulizar) (DailyMed, AstraZeneca, revisada 10/2019)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33cd9834-76df-4f26-3fa2-aab6b9eee8f2",
+   "b": "dosis nebulizada de 12 meses a 8 años según tratamiento previo, nebulizador, contraindicaciones, advertencias, CYP3A4, embarazo, lactancia, hepatopatía, farmacocinética"
+  },
+  {
+   "t": "Croup: Emergency management in children, CHQ-GDL-60004 v3.0 (Children's Health Queensland, 2023)",
+   "u": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0026/177218/CHQ-GDL-60004-Croup.pdf",
+   "b": "budesonida nebulizada 2 mg en crup; dosis de dexametasona y adrenalina nebulizada"
+  },
+  {
+   "t": "Croup (StatPearls, NCBI Bookshelf, 2025)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK431070/",
+   "b": "la dexametasona es superior a la budesonida en crup"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Budesonida: «butil» y «des-» más el sufijo «-onida» de los corticoides acetónidos (como triamcinolona acetónido).",
+ "pk": {
+  "abs": "Nebulizada en niños de 4 a 6 años: biodisponibilidad total ≈6 % de la dosis rotulada (etiqueta)",
+  "vm": "≈2,3 h tras nebulización en niños de 4 a 6 años (etiqueta)",
+  "met": "Hepático por CYP3A4, con gran primer paso",
+  "el": "Metabolitos por orina y heces"
+ },
+ "mon": [
+  "Control del asma",
+  "Boca: candidiasis y disfonía",
+  "Talla en niños",
+  "Signos de insuficiencia suprarrenal al retirar corticoide oral"
+ ],
+ "pre": "No sirve para la crisis aguda: el efecto antiinflamatorio tarda días. Los niños que la usan deben evitar contagios de varicela y sarampión si no están vacunados.",
+ "com": [
+  "Pulmicort"
+ ],
+ "pe": [
+  "En crup, la dexametasona oral es mejor y más barata; la budesonida nebulizada queda para el niño que vomita.",
+  "No se nebuliza con aparato ultrasónico: rompe la suspensión.",
+  "Enjuagar la boca previene candidiasis."
+ ],
  "co": {
   "q": [
    "R03BA02"

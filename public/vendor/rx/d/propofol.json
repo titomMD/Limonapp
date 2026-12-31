@@ -24,61 +24,112 @@
  ],
  "al": [
   "alto_riesgo",
-  "depresor_snc"
+  "depresor_snc",
+  "hipotension",
+  "anafilaxia"
  ],
- "mech": "Potencia el receptor GABA-A. Inicio en 30 a 60 s y duración de 5 a 10 min por redistribución; sin analgesia. Produce vasodilatación e hipotensión dependientes de la dosis y depresión respiratoria. Vehículo lipídico (aporta calorías: 1,1 kcal/mL).",
+ "mech": "Alquilfenol que potencia el receptor GABA-A. Hipnosis en unos 40 s, con equilibrio sangre-cerebro de 1 a 3 min, y despertar rápido y «limpio» por redistribución y gran depuración hepática; tiene efecto antiemético. No es analgésico. Baja la presión arterial por vasodilatación y depresión miocárdica, y deprime la respiración de forma dependiente de la dosis. Baja la presión intracraneal y el consumo cerebral de oxígeno. Va en emulsión lipídica al 10 % (0,1 g de grasa y 1,1 kcal por mL) con EDTA como antimicrobiano.",
  "ind": [
   {
-   "i": "Inducción de anestesia general",
-   "a": "1,5 a 2,5 mg/kg IV; reducir la dosis en ancianos y en pacientes inestables.",
-   "p": "2,5 a 3,5 mg/kg IV en mayores de 3 años (los niños requieren más por kg)."
+   "i": "Inducción de anestesia general (3 años o más)",
+   "a": "Adultos menores de 65 años ASA I a II: 2 a 2,5 mg/kg. Ancianos, debilitados o ASA III a IV: 1 a 1,5 mg/kg; evitar bolos rápidos. Anestesia cardíaca: 0,5 a 1,5 mg/kg. Neurocirugía: 1 a 2 mg/kg, inducción más lenta.",
+   "p": "Niños sanos de 3 a 16 años: 2,5 a 3,5 mg/kg; dosis menores en ASA III a IV. No aprobado para inducción en menores de 3 años.",
+   "k": {
+    "lo": 2.5,
+    "hi": 3.5,
+    "int": "dosis única IV (3 a 16 años)",
+    "maxd": "Menos en ASA III a IV"
+   },
+   "pr": "Agitar antes de usar. Si se usa lidocaína para el dolor de la inyección, darla antes o mezclar justo antes, máximo 20 mg de lidocaína por cada 200 mg de propofol.",
+   "f": "Etiqueta FDA (Diprivan, rev 08/2022)"
   },
   {
-   "i": "Mantenimiento de anestesia",
-   "a": "100 a 200 mcg/kg/min en infusión (6 a 12 mg/kg/h)."
+   "i": "Inducción en secuencia de intubación rápida (urgencias y UCI)",
+   "a": "1,5 a 3 mg/kg IV según el texto del Manual MSD (jun 2026); su tabla da 0,5 a 1 mg/kg de carga y 0,25 a 0,5 mg/kg de mantenimiento. En el paciente inestable usa el extremo bajo o cambia a etomidato o ketamina por la hipotensión.",
+   "f": "Manual MSD (jun 2026)"
   },
   {
-   "i": "Sedación en UCI con vía aérea asegurada",
-   "a": "5 a 50 mcg/kg/min (0,3 a 3 mg/kg/h), titulada; evitar infusiones prolongadas a dosis altas.",
-   "p": "No aprobado para sedación prolongada en niños en UCI."
+   "i": "Mantenimiento de anestesia general (2 meses o más)",
+   "a": "Infusión: adultos menores de 65 años 100 a 200 mcg/kg/min (6 a 12 mg/kg/h); ancianos, debilitados o ASA III a IV 50 a 100 mcg/kg/min (3 a 6 mg/kg/h); cardíaca 25 a 100 mcg/kg/min; neurocirugía 100 a 200 mcg/kg/min. Bolos intermitentes en adultos: 25 a 50 mg según necesidad.",
+   "p": "2 meses a 16 años: 125 a 300 mcg/kg/min (7,5 a 18 mg/kg/h); tras la primera media hora suelen bastar 125 a 150 mcg/kg/min. Bolo inicial de 1 a 4 mg/kg y luego 0,5 a 2 mg/kg según necesidad (etiqueta).",
+   "f": "Etiqueta FDA (Diprivan)"
+  },
+  {
+   "i": "Sedación monitorizada (procedimientos y anestesia regional) en adultos",
+   "a": "Inicio: 100 a 150 mcg/kg/min (6 a 9 mg/kg/h) por 3 a 5 min, o 0,5 mg/kg en inyección lenta de 3 a 5 min. Mantenimiento: 25 a 75 mcg/kg/min (1,5 a 4,5 mg/kg/h) los primeros 10 a 15 min y luego 25 a 50 mcg/kg/min; bolos de 10 o 20 mg. Esperar unos 2 min para el pico. Ancianos, debilitados o ASA III a IV: alrededor de 80 % de la dosis y sin bolos rápidos.",
+   "p": "No recomendado por la etiqueta para sedación monitorizada en niños.",
+   "f": "Etiqueta FDA (Diprivan)"
+  },
+  {
+   "i": "Sedación en UCI del adulto intubado y ventilado",
+   "a": "Inicio 5 mcg/kg/min (0,3 mg/kg/h) por al menos 5 min; subir 5 a 10 mcg/kg/min (0,3 a 0,6 mg/kg/h) en 5 a 10 min, con al menos 5 min entre ajustes. Mantenimiento 5 a 50 mcg/kg/min (0,3 a 3 mg/kg/h); algunos pacientes de UCI médica necesitan 50 mcg/kg/min o más. No pasar de 4 mg/kg/h salvo que el beneficio supere el riesgo. Bolos de 10 o 20 mg solo si es poco probable la hipotensión. Suspender 10 a 15 min antes de extubar. No pasar de 5 días sin pausa (pérdida de zinc por el EDTA).",
+   "p": "No indicado para sedación en UCI pediátrica: en un ensayo la mortalidad fue 9 % con propofol frente a 4 % con otros sedantes (causalidad no establecida).",
+   "f": "Etiqueta FDA (Diprivan); guía SCCM PAD 2013 coincide (5 a 50 mcg/kg/min)"
   }
  ],
  "aj": {
-  "e": "Usar si es necesario; atraviesa la placenta.",
-  "l": "Compatible; esperar el efecto antes de amamantar.",
-  "g": "Reducir la dosis y administrar lento."
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin ajuste específico en la etiqueta; titular según efecto.",
+  "e": "Atraviesa la placenta y puede causar depresión neonatal: vigilar hipotonía y sedación del recién nacido.",
+  "l": "Pasa a la leche; no se han visto efectos en lactantes, pero los datos son limitados.",
+  "g": "Dosis de inducción menores (1 a 1,5 mg/kg) y mantenimiento más lento (50 a 100 mcg/kg/min); evitar bolos rápidos por depresión cardiorrespiratoria."
  },
  "ci": [
-  "Alergia a propofol o excipientes (soya, huevo: la evidencia de reacción cruzada es débil)",
-  "Sin vía aérea asegurada para sedación profunda"
+  "Hipersensibilidad al propofol o a cualquier componente",
+  "Antecedente de anafilaxia a huevo o productos de huevo, soya o productos de soya (etiqueta FDA)"
  ],
  "fr": [
   "Hipotensión",
+  "Apnea transitoria",
   "Dolor en el sitio de inyección",
-  "Apnea",
-  "Bradicardia"
+  "Bradicardia",
+  "Movimientos involuntarios",
+  "Orina verde o rosada (rara)"
  ],
  "gr": [
-  "Síndrome de infusión de propofol (acidosis metabólica, rabdomiólisis, falla cardíaca) con dosis altas y largas",
+  "Síndrome de infusión de propofol: acidosis metabólica grave, hiperpotasemia, rabdomiólisis, falla renal, hepática y cardíaca; riesgo con más de 5 mg/kg/h por más de 48 h. Suspender de inmediato",
+  "Hipotensión grave y bradicardia, sobre todo en hipovolemia y ancianos",
+  "Sepsis por contaminación del frasco o la tubuladura",
   "Hipertrigliceridemia y pancreatitis",
-  "Infección por contaminación del vial: usar técnica aséptica y desechar a las 6 a 12 h"
+  "Anafilaxia"
  ],
  "it": [
   [
-   "Opioides y benzodiacepinas",
-   "sinergia con depresión respiratoria e hipotensión"
+   "Opioides, benzodiacepinas y otros depresores del SNC",
+   "Sinergia: más hipotensión, apnea y depresión respiratoria; reducir dosis"
+  ],
+  [
+   "Otras emulsiones lipídicas (nutrición parenteral)",
+   "Restar los lípidos del propofol del aporte total"
   ]
  ],
  "pres": [
-  "Emulsión 1 % (10 mg/mL), ampolla o vial de 20 mL y 50 mL"
+  "Emulsión inyectable 1 % (10 mg/mL): ampolla o frasco de 20 mL (200 mg), frasco de 50 mL (500 mg) y 100 mL (1.000 mg)",
+  "Emulsión 2 % (20 mg/mL) en algunos mercados"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Diprivan (propofol) emulsión inyectable (FDA, Fresenius Kabi, rev 08/2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2022/019627s069lbl.pdf",
+   "b": "indicaciones por edad, todas las dosis, preparación, asepsia, contraindicaciones, síndrome de infusión, poblaciones especiales, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Manual MSD versión para profesionales: Medicamentos para facilitar la intubación (revisión jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation",
+   "b": "dosis en secuencia rápida"
+  },
+  {
+   "t": "Barr J y col. Guías de dolor, agitación y delirio en UCI (Crit Care Med 2013)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "dosis de sedación en UCI"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01AX10"
@@ -87,5 +138,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Nombre de su estructura química: 2,6-diisopropilfenol (pro- de propilo, -fol de fenol).",
+ "pk": {
+  "abs": "IV; inicio en unos 40 s",
+  "vm": "Semivida terminal de 1 a 3 días tras infusión de 10 días (por liberación lenta desde la grasa); efecto clínico de minutos",
+  "met": "Hepático, por conjugación (glucurónido, alrededor de 50 %) a metabolitos inactivos; depuración de 23 a 50 mL/kg/min",
+  "el": "Renal, como metabolitos"
+ },
+ "prep": "Emulsión 10 mg/mL. Agitar antes de usar; no congelar; conservar a 4 a 25 °C. Técnica estrictamente aséptica: favorece el crecimiento bacteriano. Cada frasco es para un solo paciente y un solo uso; iniciar la administración enseguida y terminarla dentro de las 12 h de abierto; cambiar tubuladuras y desechar el sobrante a las 12 h. Diluir solo con DAD 5 % y nunca por debajo de 2 mg/mL. Compatible en Y con DAD 5 %, lactato de Ringer, lactato de Ringer con DAD 5 %, DAD 5 % con NaCl 0,45 % o 0,2 %. No pasar por el mismo catéter que sangre o plasma. No usar si la emulsión se separa.",
+ "mon": [
+  "Presión arterial, ECG, SpO2 y capnografía",
+  "Profundidad de sedación (RASS) en UCI",
+  "Triglicéridos en infusiones prolongadas o pacientes en riesgo",
+  "Lactato, gases, potasio y CK si la infusión es alta o larga (síndrome de infusión)"
+ ],
+ "ant": "No hay antídoto; soporte. Suspender ante sospecha de síndrome de infusión.",
+ "pre": "Solo por personal entrenado en vía aérea. Riesgo de neurotoxicidad con exposiciones de más de 3 h en menores de 3 años y tercer trimestre (advertencia de clase). Riesgo de contaminación: no reutilizar frascos ni compartirlos entre pacientes.",
+ "pe": [
+  "Aporta 1,1 kcal/mL: cuenta en el balance nutricional.",
+  "El riesgo del síndrome de infusión sube por encima de 4 a 5 mg/kg/h por más de 48 h.",
+  "La alergia al huevo sin anafilaxia no lo contraindica en la práctica; la etiqueta FDA sí lo pone como contraindicación si hubo anafilaxia."
+ ]
 }

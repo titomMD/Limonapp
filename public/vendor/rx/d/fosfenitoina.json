@@ -1,0 +1,181 @@
+{
+ "id": "fosfenitoina",
+ "n": "Fosfenitoína",
+ "g": [
+  "Fosfenitoína",
+  "fosfenitoina",
+  "Cerebyx",
+  "fosfenitoína sódica",
+  "profármaco de fenitoína"
+ ],
+ "atc": [
+  "N03AB05"
+ ],
+ "cl": "Anticonvulsivante (profármaco hidrosoluble de la fenitoína)",
+ "mc": "canal_na",
+ "us": [
+  "conv"
+ ],
+ "es": [
+  "neuro",
+  "neurocx",
+  "uci",
+  "medint",
+  "pediatria"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "alto_riesgo",
+  "hipotension",
+  "bradicardia",
+  "cyp",
+  "teratogeno"
+ ],
+ "et": "«Fos-» indica el grupo fosfato que se le añade a la fenitoína para volverla soluble en agua; «fenitoína» viene de difenil-hidantoína (dos anillos fenilo sobre un núcleo de hidantoína).",
+ "mech": "Es un profármaco: las fosfatasas de la sangre y los tejidos le quitan el fosfato y la convierten en fenitoína. La fenitoína bloquea los canales de sodio dependientes de voltaje en estado inactivo, de modo que la neurona no puede disparar de forma rápida y repetida (bloqueo dependiente de uso) y la descarga epiléptica no se propaga. Ventaja frente a la fenitoína IV: es hidrosoluble (no necesita propilenglicol ni pH tan alcalino), se puede pasar más rápido y por vía IM, y produce menos dolor local; el riesgo de hipotensión y arritmia con la infusión rápida persiste.",
+ "pk": {
+  "abs": "IV e IM: la fenitoína resultante tiene biodisponibilidad completa. La conversión a fenitoína es casi completa unas 2 h después de terminar la infusión IV y 4 h después de la IM",
+  "vm": "La de la fenitoína, dependiente de la concentración por cinética saturable (la etiqueta consultada no da la cifra)",
+  "met": "Fosfatasas → fenitoína; la fenitoína se metaboliza en el hígado por CYP2C9 (y en menor grado CYP2C19), de forma saturable",
+  "el": "Renal, como metabolitos de la fenitoína; cada mg EF aporta 0,0037 mmol de fosfato"
+ },
+ "ind": [
+  {
+   "i": "Estatus epiléptico tonicoclónico generalizado",
+   "a": "Carga: 15 a 20 mg EF/kg IV a 100 a 150 mg EF/min (nunca más de 150 mg EF/min). Da además una benzodiacepina IV, porque el efecto no es inmediato, y sigue con dosis de mantenimiento (ver la indicación siguiente). AES 2016, segunda línea si la crisis sigue tras la benzodiacepina: 20 mg EF/kg IV en dosis única, máximo 1.500 mg EF. La vía IM no se recomienda en el estatus.",
+   "p": "Desde el nacimiento hasta menores de 17 años: 15 a 20 mg EF/kg IV a 2 mg EF/kg/min o 150 mg EF/min, la que sea más lenta. AES 2016: 20 mg EF/kg, máximo 1.500 mg EF por dosis. No usar IM en niños.",
+   "k": {
+    "lo": 15,
+    "hi": 20,
+    "int": "carga IV única (la dosis está en mg EF: equivalentes de fenitoína sódica)",
+    "maxd": "1.500 mg EF por dosis (AES 2016); velocidad máxima 2 mg EF/kg/min o 150 mg EF/min, la más lenta"
+   },
+   "pr": "Diluye en dextrosa 5 % o SSN 0,9 % a 1,5 a 25 mg EF/mL. Monitoriza ECG, presión y respiración durante la infusión y hasta 10 a 20 min después (pico de niveles). Si aparece hipotensión, arritmia o ardor intenso, enlentece o detén.",
+   "f": "Etiqueta FDA (DailyMed); AES 2016"
+  },
+  {
+   "i": "Carga no urgente y mantenimiento; prevención y tratamiento de convulsiones durante la neurocirugía",
+   "a": "Carga: 10 a 20 mg EF/kg IV o IM (IV sin pasar de 150 mg EF/min). Mantenimiento inicial: 4 a 6 mg EF/kg al día en dosis divididas; luego ajusta por niveles (fenitoína total 10 a 20 mcg/mL; libre 1 a 2 mcg/mL).",
+   "p": "Carga: 10 a 15 mg EF/kg IV a 1 a 2 mg EF/kg/min o 150 mg EF/min, la más lenta. Mantenimiento inicial: 2 a 4 mg EF/kg 12 h después de la carga; luego 4 a 8 mg EF/kg al día divididos cada 12 h, a 1 a 2 mg EF/kg/min o 100 mg EF/min, la más lenta. La etiqueta prefiere la fenitoína oral cuando sea posible y desaconseja la IM en niños.",
+   "k": {
+    "lo": 10,
+    "hi": 15,
+    "int": "carga IV no urgente (mg EF/kg)",
+    "maxd": "velocidad máxima 1 a 2 mg EF/kg/min o 150 mg EF/min"
+   },
+   "pr": "IV diluida igual que arriba. IM sin diluir (adultos).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Sustitución a corto plazo de la fenitoína oral cuando no se puede usar la vía oral",
+   "a": "Usa la misma dosis diaria total en mg EF que venía recibiendo de fenitoína sódica oral (1 mg EF equivale a 1 mg de fenitoína sódica, sin conversión). Los niveles pueden subir un poco porque la IV y la IM tienen biodisponibilidad completa. En los ensayos, la IM se dio una vez al día en 1 o 2 sitios; algunos pacientes necesitan dosis más frecuentes.",
+   "p": "La etiqueta prefiere la fenitoína oral en niños; IM no recomendada.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Sin dosis fija: en falla renal o hepática o con hipoalbuminemia sube la fracción libre de fenitoína y la conversión puede ser más rápida, con más efectos adversos; guíate por la fenitoína libre. Aporta fosfato (0,0037 mmol por mg EF): tenlo en cuenta en falla renal grave.",
+  "h": "Igual que en la renal: sube la fracción libre; vigila fenitoína libre y efectos adversos. Contraindicado si hubo hepatotoxicidad previa por fenitoína o fosfenitoína.",
+  "e": "Teratógeno: malformaciones mayores (hendiduras orofaciales, cardiopatías), síndrome de hidantoína fetal y riesgo de sangrado neonatal. Los niveles bajan en el embarazo: mídelos y ajusta; en el posparto suele volverse a la dosis previa.",
+  "l": "La fenitoína pasa a la leche; pondera el beneficio de amamantar frente a la necesidad materna.",
+  "g": "La depuración de fenitoína baja un poco con la edad: pueden bastar dosis menores o menos frecuentes."
+ },
+ "ci": [
+  "Hipersensibilidad a la fosfenitoína, la fenitoína u otras hidantoínas (incluido angioedema previo)",
+  "Bradicardia sinusal, bloqueo sinoauricular, bloqueo AV de segundo o tercer grado, síndrome de Adams-Stokes",
+  "Antecedente de hepatotoxicidad aguda por fenitoína o fosfenitoína",
+  "Uso con delavirdina"
+ ],
+ "fr": [
+  "Prurito, ardor o parestesias (típicamente en la ingle) durante la infusión",
+  "Nistagmo, mareo, ataxia",
+  "Somnolencia",
+  "Hipotensión leve"
+ ],
+ "gr": [
+  "Hipotensión grave y arritmias con la infusión rápida (recuadro), también a la velocidad recomendada",
+  "Sobredosis mortales por confundir la concentración (50 mg EF/mL) con el contenido del frasco",
+  "Stevens-Johnson, necrólisis epidérmica tóxica, PEGA y DRESS",
+  "Angioedema",
+  "Hepatotoxicidad y falla hepática",
+  "Citopenias y aplasia pura de serie roja",
+  "Toxicidad local y síndrome del guante morado",
+  "Niveles supraterapéuticos: delirio, encefalopatía, daño cerebeloso",
+  "Hiperglucemia",
+  "Convulsiones por retiro brusco"
+ ],
+ "it": [
+  [
+   "Delavirdina",
+   "Contraindicada"
+  ],
+  [
+   "Fluconazol, voriconazol, amiodarona, fluoxetina, sertralina, omeprazol, sulfonamidas, alcohol agudo",
+   "Suben la fenitoína: vigila niveles y toxicidad"
+  ],
+  [
+   "Carbamazepina, rifampicina, hierba de San Juan, alcohol crónico",
+   "Bajan la fenitoína"
+  ],
+  [
+   "Apixabán, rivaroxabán, dabigatrán, edoxabán, estatinas, bloqueadores de calcio, metadona, otros antiepilépticos",
+   "La fenitoína es inductora y baja sus niveles"
+  ],
+  [
+   "Warfarina",
+   "El INR puede subir o bajar: vigílalo"
+  ],
+  [
+   "Valproato",
+   "Más riesgo de hiperamonemia; efecto impredecible sobre niveles"
+  ],
+  [
+   "Bloqueantes neuromusculares no despolarizantes",
+   "Duran menos; pueden necesitar más dosis"
+  ]
+ ],
+ "mon": [
+  "ECG, presión arterial y respiración durante la infusión y 10 a 20 min después",
+  "Niveles de fenitoína solo cuando terminó la conversión: 2 h tras la IV o 4 h tras la IM (en tubo con EDTA; algunos inmunoensayos sobreestiman antes)",
+  "Fenitoína libre si hay hipoalbuminemia o falla renal o hepática",
+  "Sitio de infusión",
+  "Piel (rash), transaminasas, hemograma, glucemia"
+ ],
+ "ant": "No hay antídoto. Si aparece hipotensión o arritmia, enlentece o detén la infusión y da soporte.",
+ "pre": "Recuadro: riesgo cardiovascular con la infusión rápida. No pases de 150 mg EF/min en adultos ni de 2 mg EF/kg/min (o 150 mg EF/min, la más lenta) en niños, y monitoriza durante y después. Prescribe, prepara y rotula siempre en mg EF: 50 mg EF/mL es la concentración, no el contenido del frasco (el de 10 mL trae 500 mg EF); esa confusión ha causado sobredosis mortales.",
+ "prep": "Frascos de 2 mL (100 mg EF) y 10 mL (500 mg EF), a 50 mg EF/mL. Para IV diluye en dextrosa 5 % o SSN 0,9 % hasta 1,5 a 25 mg EF/mL (no más de 25 mg EF/mL). Frasco de uso único: desecha lo sobrante. A diferencia de la fenitoína, sí se puede diluir en dextrosa.",
+ "pres": [
+  "Solución inyectable 50 mg EF/mL: frasco de 2 mL (100 mg EF)",
+  "Solución inyectable 50 mg EF/mL: frasco de 10 mL (500 mg EF)"
+ ],
+ "com": [
+  "Cerebyx"
+ ],
+ "pe": [
+  "1 mg EF (equivalente de fenitoína sódica) de fosfenitoína equivale a 1 mg de fenitoína sódica: no hay que convertir.",
+  "Se puede pasar hasta tres veces más rápido que la fenitoína (150 contra 50 mg/min), pero sigue exigiendo monitoreo cardíaco.",
+  "El prurito o ardor en la ingle durante la infusión es típico y mejora al enlentecerla.",
+  "No midas niveles antes de 2 h de terminar la infusión: darán un valor falso."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Cerebyx (fosfenitoína sódica inyectable) (DailyMed, Pfizer)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4c36fad-0ba2-4cd4-9c5e-dcf843f38a5a",
+   "b": "recuadro, indicaciones, carga y mantenimiento en adultos y niños, velocidad, dilución, niveles, contraindicaciones, advertencias, interacciones, embarazo, presentaciones"
+  },
+  {
+   "t": "Glauser T et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults (American Epilepsy Society, Epilepsy Curr 2016)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/",
+   "b": "segunda línea del estatus: fosfenitoína 20 mg EF/kg, máximo 1.500 mg EF"
+  }
+ ],
+ "rev": "2026-12-30"
+}

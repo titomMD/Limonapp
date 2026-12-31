@@ -24,32 +24,73 @@
   "iv"
  ],
  "al": [
-  "cyp"
+  "cyp",
+  "bradicardia"
  ],
- "mech": "Bloquea los canales de calcio tipo L con efecto marcado en el nodo AV; más depresor de la contractilidad que el diltiazem.",
+ "et": "Nombre de origen químico; la terminación «-pamil» la comparten otros derivados de la fenilalquilamina, como el galopamil.",
+ "mech": "Bloquea los canales de calcio tipo L con efecto marcado en el nodo sinusal y el nodo AV: alarga el periodo refractario del nodo AV, baja la frecuencia ventricular y corta las taquicardias por reentrada que pasan por el nodo. También relaja el músculo liso arteriolar y coronario y deprime la contractilidad (más que el diltiazem), por eso no se usa en falla cardiaca con fracción de eyección baja.",
+ "pk": {
+  "abs": "Oral >90 % absorbido, pero biodisponibilidad de 20 a 35 % por primer paso hepático; pico en 1 a 2 h (liberación inmediata)",
+  "vm": "2,8 a 7,4 h con dosis única y 4,5 a 12 h con dosis repetidas; 14 a 16 h en disfunción hepática grave",
+  "met": "Hepático extenso (CYP3A4); el norverapamilo tiene ≈20 % de la actividad cardiovascular",
+  "el": "Renal ≈70 % como metabolitos (3 a 4 % sin cambios) y ≥16 % por heces; no se elimina por hemodiálisis"
+ },
  "ind": [
   {
-   "i": "Taquicardia supraventricular y control de la frecuencia en fibrilación auricular",
-   "a": "IV: 5 a 10 mg (0,075 a 0,15 mg/kg) en 2 min; repetir 10 mg a los 15 a 30 min si hace falta."
+   "i": "Conversión rápida a ritmo sinusal de la taquicardia supraventricular paroxística (incluida la asociada a vía accesoria por reentrada ortodrómica), tras intentar maniobras vagales",
+   "a": "IV: 5 a 10 mg (0,075 a 0,15 mg/kg) en bolo lento en al menos 2 min. Si la respuesta es insuficiente, 10 mg (0,15 mg/kg) a los 30 min. En adulto mayor, pásalo en al menos 3 min.",
+   "p": "0 a 1 año: 0,1 a 0,2 mg/kg (dosis habitual 0,75 a 2 mg) IV en al menos 2 min con monitoreo ECG continuo; repetir la misma dosis a los 30 min si no responde.\n1 a 15 años: 0,1 a 0,3 mg/kg (dosis habitual 2 a 5 mg) IV en al menos 2 min, sin pasar de 5 mg la primera dosis; repetir a los 30 min si hace falta, sin pasar de 10 mg por dosis.",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.3,
+    "int": "IV en al menos 2 min; repetir una vez a los 30 min (1 a 15 años)",
+    "maxd": "5 mg la primera dosis y 10 mg la segunda"
+   },
+   "pr": "Bolo IV directo sin diluir (2,5 mg/mL), lento, en al menos 2 min (3 min en ancianos), con monitoreo ECG y de presión continuo. Ten a la mano atropina, calcio y marcapasos.",
+   "f": "Etiqueta FDA (DailyMed, Amneal 2024)"
   },
   {
-   "i": "Hipertensión y angina",
-   "a": "80 a 120 mg VO cada 8 h o liberación prolongada 120 a 480 mg al día."
+   "i": "Control temporal de la frecuencia ventricular rápida en fibrilación o flutter auricular (no si hay vía accesoria)",
+   "a": "IV: igual que en taquicardia supraventricular, 5 a 10 mg en al menos 2 min y 10 mg a los 30 min si hace falta.\nVO (crónico, en paciente digitalizado): 240 a 320 mg al día divididos cada 6 a 8 h.",
+   "p": "Misma dosis IV por peso que en taquicardia supraventricular (etiqueta).",
+   "pr": "Igual que el bolo de taquicardia supraventricular.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de la taquicardia supraventricular paroxística recurrente",
+   "a": "VO liberación inmediata: 240 a 480 mg al día divididos cada 6 a 8 h (pacientes no digitalizados). Máximo 480 mg al día.",
+   "p": "La etiqueta oral no da dosis pediátrica.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Angina en reposo (vasoespástica o de Prinzmetal, inestable) y angina crónica estable de esfuerzo",
+   "a": "VO liberación inmediata: 80 a 120 mg cada 8 h. En ancianos o hepatopatía, 40 mg cada 8 h. Titula cada día o cada semana según respuesta (evaluada unas 8 h después de la dosis). Máximo 480 mg al día.",
+   "p": "La etiqueta oral no da dosis pediátrica.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hipertensión arterial esencial",
+   "a": "Liberación inmediata: 80 mg cada 8 h (240 mg al día); en ancianos o personas pequeñas 40 mg cada 8 h. Por encima de 360 mg al día no hay más efecto.\nLiberación prolongada: 180 mg una vez al día en la mañana con comida (120 mg en ancianos o personas pequeñas). Si no alcanza, sube a 240 mg en la mañana, luego 180 mg mañana y noche (o 240 mg mañana y 120 mg noche), y luego 240 mg cada 12 h. Evalúa cada semana. Máximo 480 mg al día.",
+   "p": "No hay dosis pediátrica en la etiqueta.",
+   "f": "Etiqueta FDA (DailyMed, tabletas de liberación inmediata y prolongada)"
   }
  ],
+ "prep": "Ampolla o vial 2,5 mg/mL (5 mg/2 mL). Se da sin diluir en bolo lento. Consérvala a 20 a 25 °C y protegida de la luz en su caja. Las tabletas de liberación prolongada se pueden partir por la mitad sin cambiar su liberación, pero no se trituran.",
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Reducir 30 % o más en cirrosis.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "No se elimina por hemodiálisis. Úsalo con cautela y vigila el PR y la presión en insuficiencia renal; la etiqueta no da cortes de dosis.",
+  "h": "Metabolismo hepático extenso: en disfunción hepática grave usa ≈30 % de la dosis habitual (por ejemplo, 40 mg cada 8 h) y vigila el PR. La vida media sube a 14 a 16 h.",
+  "e": "Cruza la placenta. Sin teratogenicidad en animales ni estudios adecuados en humanos: úsalo solo si es claramente necesario (etiqueta).",
+  "l": "Pasa a la leche materna. La etiqueta indica suspender la lactancia mientras se administra.",
+  "g": "Inicia con 40 mg cada 8 h (liberación inmediata) o 120 mg al día (prolongada). El bolo IV en al menos 3 min. La vida media puede alargarse con la edad."
  },
  "ci": [
-  "Bloqueo AV de 2.º o 3.º grado",
-  "Hipotensión grave o choque",
-  "Insuficiencia cardíaca con FEVI reducida",
-  "FA o flutter con vía accesoria (WPW)",
-  "Taquicardia ventricular (no confundir con TSV de QRS ancho)"
+  "Disfunción ventricular izquierda grave o insuficiencia cardiaca grave (salvo que sea secundaria a una taquicardia supraventricular que responda al verapamilo)",
+  "Hipotensión (sistólica <90 mm Hg) o choque cardiogénico",
+  "Bloqueo AV de 2.º o 3.er grado o enfermedad del nodo sinusal, salvo con marcapasos funcionando",
+  "Fibrilación o flutter auricular con vía accesoria (Wolff-Parkinson-White, Lown-Ganong-Levine)",
+  "Taquicardia de QRS ancho (≥0,12 s) de origen ventricular (forma IV)",
+  "Betabloqueador IV en las horas previas (forma IV)",
+  "Hipersensibilidad al verapamilo"
  ],
  "fr": [
   "Estreñimiento",
@@ -58,35 +99,95 @@
   "Bradicardia"
  ],
  "gr": [
-  "Bloqueo AV y asistolia con betabloqueador",
-  "Descompensación de la IC",
-  "Hipotensión"
+  "Hipotensión",
+  "Bradicardia extrema y asistolia, sobre todo con betabloqueador o enfermedad del nodo",
+  "Bloqueo AV",
+  "Insuficiencia cardiaca",
+  "Respuesta ventricular acelerada o fibrilación ventricular si se da en FA con vía accesoria",
+  "Elevación de transaminasas",
+  "Empeoramiento de la debilidad en distrofia de Duchenne y en miastenia (otras fuentes)"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "bloqueo AV y asistolia"
+   "Efecto aditivo sobre frecuencia, conducción AV y contractilidad; evita la combinación con trastorno de conducción o FEVI baja; no des betabloqueador IV cerca del verapamilo IV. El verapamilo reduce la depuración de metoprolol y propranolol"
   ],
   [
    "Digoxina",
-   "sube hasta 70 %"
+   "El verapamilo crónico sube la digoxina 50 a 75 % en la primera semana: baja la dosis de digoxina y mide niveles"
   ],
   [
-   "Simvastatina y atorvastatina",
-   "miopatía"
+   "Simvastatina",
+   "No pasar de 10 mg al día de simvastatina"
+  ],
+  [
+   "Lovastatina",
+   "No pasar de 40 mg al día"
+  ],
+  [
+   "Atorvastatina",
+   "Puede subir sus niveles: usa dosis menores"
+  ],
+  [
+   "Inhibidores e inductores de CYP3A4",
+   "Los inhibidores suben el verapamilo; los inductores (rifampicina) lo bajan"
+  ],
+  [
+   "Antiarrítmicos (amiodarona, flecainida, disopiramida, quinidina)",
+   "Más depresión de la conducción y de la contractilidad; con quinidina, hipotensión en miocardiopatía hipertrófica"
+  ],
+  [
+   "Litio, carbamazepina, ciclosporina",
+   "El verapamilo puede subir carbamazepina y ciclosporina y alterar el litio (etiqueta)"
   ]
  ],
+ "mon": [
+  "ECG continuo y presión arterial durante el bolo IV",
+  "PR y frecuencia cardiaca",
+  "Signos de insuficiencia cardiaca",
+  "Niveles de digoxina si se combinan",
+  "Transaminasas periódicas en uso crónico"
+ ],
+ "ant": "No hay antídoto específico. En sobredosis: gluconato o cloruro de calcio IV, atropina, vasopresores, isoproterenol, marcapasos y, en casos graves, insulina en dosis alta (otras fuentes).",
+ "pre": "Solo bolo lento con monitoreo. Antes de darlo en una taquicardia de QRS ancho asegúrate de que no sea ventricular: en taquicardia ventricular puede causar colapso hemodinámico. No lo uses en FA preexcitada.",
  "pres": [
-  "Tabletas 80 y 120 mg",
-  "Ampolla 5 mg/2 mL"
+  "Tabletas 80 y 120 mg (liberación inmediata)",
+  "Tabletas de liberación prolongada 120, 180 y 240 mg",
+  "Ampolla 5 mg/2 mL (2,5 mg/mL)"
+ ],
+ "com": [
+  "Isoptin",
+  "Calan"
+ ],
+ "pe": [
+  "En taquicardia de QRS ancho de origen incierto trátala como ventricular: el verapamilo puede llevar a paro.",
+  "En lactantes, las guías de reanimación pediátrica prefieren adenosina y desaconsejan el verapamilo por casos de hipotensión grave y asistolia (otras fuentes).",
+  "Es de los calcioantagonistas que más estreñimiento produce.",
+  "Útil para el control de frecuencia en FA cuando el betabloqueador está contraindicado (por ejemplo, asma), si la FEVI es normal."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de verapamilo clorhidrato inyectable (DailyMed, Amneal Pharmaceuticals, jul 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9055ed6b-f466-4f38-a9d9-f22e9ac97ad4",
+   "b": "dosis IV en adultos y niños, contraindicaciones, advertencias, presentación, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de verapamilo clorhidrato tabletas (DailyMed, A-S Medication Solutions, ene 2020)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=05d865d6-0582-46f1-a1fc-6df60d70b93c",
+   "b": "dosis orales en angina, arritmias e hipertensión, ajuste hepático, interacciones, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de verapamilo de liberación prolongada (DailyMed, A-S Medication Solutions, ago 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed182ebe-8299-4680-9dea-ef79d30db683",
+   "b": "titulación de la forma prolongada en hipertensión"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C08DA01"

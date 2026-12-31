@@ -22,10 +22,12 @@
   "ortopedia",
   "urologia",
   "cxped",
-  "gineco"
+  "gineco",
+  "neonato"
  ],
  "via": [
-  "vo"
+  "vo",
+  "iv"
  ],
  "al": [
   "nefrotox",
@@ -44,18 +46,44 @@
   {
    "i": "Dolor leve a moderado y dismenorrea primaria",
    "a": "Dolor: 400 mg VO cada 4 a 6 h si hace falta (dosis mayores de 400 mg no fueron más eficaces). Dismenorrea: 400 mg cada 4 h desde el inicio del dolor. Máximo 3.200 mg al día (en la práctica analgésica se limita a 2.400 mg).",
-   "p": "La etiqueta de tabletas no establece seguridad ni eficacia en niños. La dosis pediátrica de la suspensión es de otras fuentes: 5 a 10 mg/kg cada 6 a 8 h, máximo 40 mg/kg al día; evitar en menores de 6 meses.",
+   "p": "La etiqueta de tabletas no establece seguridad ni eficacia en niños. La dosis pediátrica de la suspensión es de otras fuentes (sin verificar aquí): 5 a 10 mg/kg cada 6 a 8 h, máximo 40 mg/kg al día; evitar en menores de 6 meses.",
    "k": {
     "lo": 5,
     "hi": 10,
     "int": "cada 6 a 8 h (otras fuentes)",
     "maxd": "400 mg por dosis y 40 mg/kg/día"
-   }
+   },
+   "f": "Etiqueta FDA de tabletas (DailyMed); pediatría oral de otras fuentes"
   },
   {
    "i": "Artritis reumatoide y osteoartrosis",
    "a": "1.200 a 3.200 mg al día en 3 o 4 dosis (400, 600 u 800 mg). Usa la dosis más baja eficaz por el menor tiempo posible.",
-   "p": "—"
+   "f": "Etiqueta FDA de tabletas (DailyMed)"
+  },
+  {
+   "i": "Dolor y fiebre por vía IV (pacientes hospitalizados que no toleran la VO), incluido el dolor posoperatorio con opioides",
+   "a": "Dolor: 400 a 800 mg IV cada 6 h si hace falta. Fiebre: 400 mg IV y luego 400 mg cada 4 a 6 h, o 100 a 200 mg cada 4 h. Máximo 3.200 mg al día. El paciente debe estar bien hidratado antes de la dosis.",
+   "p": "12 a 17 años: 400 mg IV cada 4 a 6 h, máximo 2.400 mg al día. 6 meses a <12 años: 10 mg/kg IV (máximo 400 mg por dosis) cada 4 a 6 h; máximo 40 mg/kg o 2.400 mg al día, lo que sea menor. No aprobado en menores de 6 meses.",
+   "k": {
+    "lo": 10,
+    "hi": 10,
+    "int": "cada 4 a 6 h IV (6 meses a 11 años)",
+    "maxd": "400 mg por dosis; 40 mg/kg o 2.400 mg al día"
+   },
+   "pr": "Vial de 800 mg/8 mL (100 mg/mL): diluir a 4 mg/mL o menos en SSN, dextrosa al 5 % o lactato de Ringer (100 o 200 mg en ≥100 mL; 400 mg en ≥100 mL; 800 mg en ≥200 mL). Infundir en al menos 30 minutos en adultos y 10 minutos en niños. Estable 24 h a temperatura ambiente.",
+   "f": "Etiqueta FDA (Caldolor, 04/2021)"
+  },
+  {
+   "i": "Cierre del ductus arterioso persistente clínicamente significativo en prematuros de 500 a 1.500 g y hasta 32 semanas, si falla el manejo médico (ibuprofeno lisina IV)",
+   "p": "Un curso de 3 dosis IV según el peso al nacer: 10 mg/kg y luego 5 mg/kg a las 24 h y a las 48 h. No dar la 2.ª o 3.ª dosis si hay anuria u oliguria marcada (diuresis <0,6 mL/kg/h) hasta que se normalice la función renal. Si no cierra o se reabre: segundo curso, otro fármaco o cirugía.",
+   "k": {
+    "lo": 5,
+    "hi": 10,
+    "int": "10 mg/kg y luego 5 mg/kg a las 24 y 48 h",
+    "maxd": "10 mg/kg por dosis"
+   },
+   "pr": "Diluir en dextrosa o SSN, preparar e infundir en los 30 minutos siguientes, en infusión continua de 15 minutos por el puerto más cercano al sitio de inserción. No pasar por la misma línea que la nutrición parenteral (suspenderla 15 minutos antes y después). Protegerlo de la luz.",
+   "f": "Etiqueta FDA de ibuprofeno lisina (DailyMed, Prasco, abr 2026)"
   }
  ],
  "aj": {
@@ -71,7 +99,8 @@
   "Cirugía de revascularización coronaria (CABG)",
   "Úlcera activa o sangrado digestivo (por advertencia en recuadro)",
   "Insuficiencia renal grave o avanzada (no recomendado)",
-  "Tercer trimestre del embarazo"
+  "Tercer trimestre del embarazo",
+  "Prematuros (ibuprofeno lisina): infección no tratada, cardiopatía que depende del ductus, sangrado activo (intracraneal o digestivo), trombocitopenia o coagulopatía, enterocolitis necrosante, falla renal significativa"
  ],
  "fr": [
   "Náuseas, vómito, dolor abdominal, dispepsia (4 a 16 %)",
@@ -128,7 +157,9 @@
  "pre": "Advertencia en recuadro por riesgo cardiovascular y digestivo. Usa la dosis más baja el menor tiempo. Evita con deshidratación (vómito, diarrea), enfermedad renal, úlcera o sangrado, y desde la semana 30 del embarazo. Con comida si molesta el estómago.",
  "pres": [
   "Tabletas 400, 600 y 800 mg",
-  "Suspensión 100 mg/5 mL y gotas 40 mg/mL (otras fuentes)"
+  "Suspensión 100 mg/5 mL y gotas 40 mg/mL (otras fuentes)",
+  "Vial IV 800 mg/8 mL y bolsa 800 mg/200 mL (Caldolor, en otros mercados)",
+  "Ibuprofeno lisina IV para uso neonatal (en otros mercados)"
  ],
  "com": [
   "Advil",
@@ -140,7 +171,7 @@
   "No sirve como protector cardíaco y sí interfiere con la aspirina."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -149,9 +180,19 @@
    "t": "Etiqueta de ibuprofeno tabletas (DailyMed, Pd-Rx Pharmaceuticals, Inc., Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fa4cd66-66ad-4ec9-b38c-6b5840df39df",
    "b": "dosis adulto, contraindicaciones, advertencias cardiovasculares y digestivas, interacciones, embarazo"
+  },
+  {
+   "t": "Caldolor (ibuprofeno inyectable), información de prescripción (FDA, revisada 04/2021)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/022348s018lbl.pdf",
+   "b": "dosis IV de adulto y pediátricas desde 6 meses, máximos, dilución, tiempo de infusión, hidratación"
+  },
+  {
+   "t": "Etiqueta de ibuprofeno lisina inyectable (DailyMed, Prasco, abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=307431c7-12de-21e5-e054-00144ff88e88",
+   "b": "cierre del ductus en prematuros: dosis, criterios para suspender, segundo curso, dilución e infusión, contraindicaciones"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "M01AE01"

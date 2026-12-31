@@ -3,12 +3,13 @@
  "n": "Quetiapina",
  "g": [
   "Quetiapina",
-  "Seroquel"
+  "Seroquel",
+  "Seroquel XR"
  ],
  "atc": [
   "N05AH04"
  ],
- "cl": "Antipsicótico atípico",
+ "cl": "Antipsicótico atípico (dibenzotiazepina)",
  "mc": "antipsi_atip",
  "us": [
   "psicosis",
@@ -27,66 +28,138 @@
   "qt",
   "depresor_snc"
  ],
- "mech": "Antagoniza receptores D2 (poco), 5-HT2A, H1 y α1. Con dosis bajas es sedante; las dosis antipsicóticas son más altas. Menos síntomas extrapiramidales que los típicos, pero más efectos metabólicos.",
+ "mech": "Antagoniza 5-HT2A y, con baja afinidad y disociación rápida, D2: por eso casi no da síntomas extrapiramidales ni hiperprolactinemia sostenida. Bloquea con fuerza H1 (sedación, sobre todo a dosis bajas) y α1 (hipotensión). Su metabolito activo, la norquetiapina, inhibe el transportador de noradrenalina y es agonista parcial 5-HT1A, lo que explicaría su efecto antidepresivo, y tiene actividad anticolinérgica.",
  "ind": [
   {
-   "i": "Esquizofrenia y manía bipolar",
-   "a": "Iniciar con 25 mg VO cada 12 h y subir 25 a 50 mg al día hasta 300 a 800 mg al día en 2 tomas."
+   "i": "Esquizofrenia",
+   "a": "Liberación inmediata: día 1, 25 mg VO cada 12 h; subir 25 a 50 mg/día en 2 o 3 tomas los días 2 y 3 hasta 300 a 400 mg/día el día 4. Rango recomendado 150 a 750 mg/día; máximo 750 mg/día.\nLiberación prolongada (XR): 300 mg una vez al día en la noche, subir hasta 300 mg/día cada día; rango 400 a 800 mg/día, máximo 800 mg/día (también mantenimiento).",
+   "p": "Adolescentes de 13 a 17 años (liberación inmediata): día 1 25 mg cada 12 h, día 2 100 mg/día, día 3 200 mg/día, día 4 300 mg/día, día 5 400 mg/día; rango 400 a 800 mg/día, máximo 800 mg/día. XR: 50, 100, 200, 300 y 400 mg/día los días 1 a 5; rango 400 a 800 mg/día.",
+   "f": "Etiquetas FDA (Seroquel y Seroquel XR, 2020)"
   },
   {
-   "i": "Depresión bipolar",
-   "a": "50 mg por la noche el día 1, 100 el día 2, 200 el día 3 y 300 mg al día desde el día 4."
+   "i": "Trastorno bipolar I, episodio maníaco agudo (monoterapia o con litio o divalproato)",
+   "a": "Liberación inmediata, en 2 tomas: día 1 100 mg/día, día 2 200, día 3 300, día 4 400 mg/día; luego hasta 800 mg/día para el día 6 (aumentos ≤200 mg/día). Rango 400 a 800 mg/día, máximo 800 mg/día.\nXR: día 1 300 mg, día 2 600 mg, día 3 400 a 800 mg; máximo 800 mg/día.",
+   "p": "10 a 17 años (monoterapia, liberación inmediata): día 1 25 mg cada 12 h, día 2 100 mg/día, día 3 200, día 4 300, día 5 400 mg/día; rango 400 a 600 mg/día, máximo 600 mg/día. XR: 50, 100, 200, 300 y 400 mg/día los días 1 a 5; rango 400 a 600 mg/día. No aprobado en menores de 10 años.",
+   "f": "Etiquetas FDA (Seroquel y Seroquel XR, 2020)"
+  },
+  {
+   "i": "Depresión bipolar (adultos)",
+   "a": "Una vez al día al acostarse (liberación inmediata o XR): día 1 50 mg, día 2 100 mg, día 3 200 mg, día 4 300 mg. Dosis recomendada y máxima 300 mg/día.",
+   "p": "No establecido en niños (la eficacia de XR no se demostró en depresión bipolar pediátrica).",
+   "f": "Etiquetas FDA (Seroquel y Seroquel XR, 2020)"
+  },
+  {
+   "i": "Mantenimiento del trastorno bipolar I (junto a litio o divalproato)",
+   "a": "400 a 800 mg/día (liberación inmediata en 2 tomas o XR una vez al día), en general la misma dosis con la que se estabilizó; máximo 800 mg/día.",
+   "p": "No establecido en niños.",
+   "f": "Etiquetas FDA (Seroquel y Seroquel XR, 2020)"
+  },
+  {
+   "i": "Depresión mayor, coadyuvante de un antidepresivo (solo liberación prolongada)",
+   "a": "XR: días 1 y 2 50 mg una vez en la noche, día 3 150 mg; rango 150 a 300 mg/día, máximo 300 mg/día.",
+   "p": "No establecido en niños.",
+   "pr": "XR: tragar entero, sin partir, masticar ni triturar; sin comida o con comida ligera (≈300 kcal), preferible en la noche. Se puede pasar de liberación inmediata a XR con la misma dosis total diaria una vez al día.",
+   "f": "Etiqueta FDA (Seroquel XR, 2020)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo.",
-  "h": "Iniciar con 25 mg al día y subir despacio.",
-  "e": "Datos limitados.",
-  "l": "Compatible con vigilancia.",
-  "g": "Iniciar con 12,5 a 25 mg; advertencia de aumento de mortalidad en demencia."
+  "r": "Sin ajuste en la etiqueta; con depuración 10 a 30 mL/min/1,73 m² la depuración oral fue ≈25 % menor (experiencia limitada).",
+  "h": "Iniciar 25 mg/día y subir 25 a 50 mg/día según respuesta.",
+  "e": "La exposición en el tercer trimestre puede causar síntomas extrapiramidales o de abstinencia en el recién nacido.",
+  "l": "Pasa a la leche con dosis relativa del lactante <1 %, sin efectos adversos consistentes; valorar beneficio y riesgo.",
+  "g": "Advertencia en recuadro de mayor mortalidad (y ACV) en demencia. Iniciar 50 mg/día y subir de 50 en 50 mg/día, con meta menor; igual en debilitados o propensos a hipotensión."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Uso concomitante con inhibidores fuertes de CYP3A4 (reducir dosis)"
+  "Hipersensibilidad a la quetiapina o a los excipientes (se ha reportado anafilaxia)"
  ],
  "fr": [
   "Somnolencia",
-  "Mareo",
-  "Boca seca",
+  "Mareo e hipotensión ortostática",
+  "Boca seca y estreñimiento",
   "Aumento de peso",
-  "Hipotensión ortostática"
+  "Taquicardia",
+  "Dispepsia"
  ],
  "gr": [
-  "Aumento de mortalidad en ancianos con demencia",
-  "Síndrome metabólico",
-  "Prolongación del QT",
+  "Aumento de mortalidad y de ACV en ancianos con psicosis por demencia (advertencia en recuadro)",
+  "Ideación y conducta suicida en niños, adolescentes y adultos jóvenes (advertencia en recuadro)",
+  "Síndrome neuroléptico maligno",
+  "Hiperglucemia, dislipidemia y aumento de peso",
   "Discinesia tardía",
-  "Síndrome neuroléptico maligno"
+  "Prolongación del QT",
+  "Leucopenia, neutropenia y agranulocitosis",
+  "Hipotiroidismo",
+  "Aumento de la presión arterial en niños y adolescentes",
+  "Cataratas",
+  "Convulsiones",
+  "Síndrome de suspensión"
  ],
  "it": [
   [
-   "Inhibidores de CYP3A4",
-   "aumentan los niveles"
+   "Inhibidores potentes de CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir)",
+   "Reducir la dosis de quetiapina a una sexta parte; volver a subirla 6 veces al suspender el inhibidor"
+  ],
+  [
+   "Inductores potentes de CYP3A4 (fenitoína, carbamazepina, rifampicina) por más de 7 a 14 días",
+   "Puede requerir hasta 5 veces la dosis; volver a la dosis original en 7 a 14 días al suspender el inductor"
   ],
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Evitar la combinación"
   ],
   [
-   "Depresores del SNC",
-   "sumación"
+   "Depresores del SNC y alcohol",
+   "Sumación"
+  ],
+  [
+   "Antihipertensivos",
+   "Más hipotensión"
   ]
  ],
  "pres": [
-  "Tabletas 25, 100, 200 y 300 mg"
+  "Tabletas de liberación inmediata 25, 50, 100, 200, 300 y 400 mg",
+  "Tabletas de liberación prolongada (XR) 50, 150, 200, 300 y 400 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Seroquel (quetiapina de liberación inmediata) (FDA, AstraZeneca, revisión 01/2020)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020639s069lbl.pdf",
+   "b": "indicaciones, titulación por indicación y edad, ajustes por hepatopatía, edad, inhibidores e inductores de CYP3A4, reinicio, advertencia en recuadro, contraindicaciones, advertencias, embarazo, lactancia, renal, farmacocinética, sobredosis, presentaciones"
+  },
+  {
+   "t": "Etiqueta de Seroquel XR (quetiapina de liberación prolongada) (FDA, AstraZeneca, revisión 01/2020)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/022047s043lbl.pdf",
+   "b": "dosis de liberación prolongada por indicación, coadyuvante en depresión mayor, cambio desde liberación inmediata, administración"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Quet-» es de fantasía y «-iapina» viene del grupo de antipsicóticos tricíclicos con anillo de tiazepina o diacepina (clozapina, olanzapina).",
+ "pk": {
+  "abs": "Oral, pico ≈1,5 h (liberación inmediata); la comida sube algo la absorción (Cmax +25 %)",
+  "vm": "≈6 h (quetiapina)",
+  "met": "Hepático extenso por CYP3A4 (a sulfóxido inactivo y a norquetiapina activa)",
+  "el": "Orina ≈73 % y heces ≈20 %, <1 % sin cambios"
+ },
+ "mon": [
+  "Glucosa, lípidos y peso al inicio y periódicamente",
+  "Presión arterial (ortostática en adultos; en niños, presión al inicio y periódicamente)",
+  "Hemograma si hay antecedente de leucopenia",
+  "TSH",
+  "Examen de cristalino al inicio y cada 6 meses (cataratas)",
+  "ECG si hay riesgo de QT"
+ ],
+ "pre": "Advertencia en recuadro: mayor mortalidad en ancianos con psicosis por demencia y aumento de ideación suicida en menores de 25 años; no aprobada en menores de 10 años. Si estuvo sin tomarla más de 1 semana, reinicia la titulación desde el principio.",
+ "ant": "No hay antídoto. Sobredosis: vía aérea, oxígeno y ventilación, monitoreo continuo con ECG desde el inicio (QT, bloqueo AV) y soporte.",
+ "pe": [
+  "Las dosis bajas (25 a 50 mg) solo dan sedación por H1: no son antipsicóticas.",
+  "En el delirium del anciano y en el insomnio no está aprobada y la advertencia de mortalidad en demencia sigue aplicando.",
+  "Con inhibidores potentes de CYP3A4 la dosis baja a una sexta parte: revisa antifúngicos y macrólidos."
+ ],
  "co": {
   "q": [
    "N05AH04"

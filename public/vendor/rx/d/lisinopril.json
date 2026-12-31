@@ -27,67 +27,134 @@
   "ajuste_renal",
   "emb_evitar"
  ],
- "mech": "Inhibidor de la ECA que no necesita activación hepática y se elimina sin cambios por el riñón. Una toma al día.",
+ "et": "El sufijo «-pril» identifica a los inhibidores de la ECA; «lisino-» viene de la lisina, el aminoácido que forma parte de su molécula (es un análogo lisínico del enalaprilato).",
+ "mech": "Inhibidor de la ECA que ya es activo (no necesita conversión hepática) y no se metaboliza: se elimina sin cambios por el riñón. Al bajar la angiotensina II y la aldosterona produce vasodilatación, natriuresis y menos remodelado; al subir la bradicinina explica la tos y el angioedema. Una toma al día.",
+ "pk": {
+  "abs": "≈25 % (6 a 60 %), 16 % en falla cardiaca; pico a las 7 h; la comida no la cambia",
+  "vm": "12 h efectiva con dosis repetidas",
+  "met": "No se metaboliza; no se une a proteínas",
+  "el": "Renal sin cambios; la hemodiálisis lo remueve"
+ },
  "ind": [
   {
-   "i": "Hipertensión",
-   "a": "Iniciar con 5 a 10 mg VO al día; mantenimiento 10 a 40 mg al día.",
-   "p": "Mayores de 6 años: 0,07 mg/kg al día (máximo 5 mg al inicio)."
+   "i": "Hipertensión arterial (adultos y niños desde 6 años)",
+   "a": "Inicio 10 mg VO una vez al día (5 mg si recibe diurético). Rango habitual 20 a 40 mg al día en una toma; hasta 80 mg no da más efecto. Si hace falta, agrega diurético a dosis baja (hidroclorotiazida 12,5 mg).",
+   "p": "Desde 6 años y con filtrado >30 mL/min/1,73 m²: inicio 0,07 mg/kg una vez al día (hasta 5 mg); máximo 0,61 mg/kg al día (hasta 40 mg). No recomendado en menores de 6 años ni con filtrado <30 (etiqueta). La AAP 2017 da el mismo esquema (máximo 0,6 mg/kg/día).",
+   "k": {
+    "lo": 0.07,
+    "hi": 0.07,
+    "int": "VO una vez al día, dosis inicial",
+    "maxd": "5 mg al inicio; máximo 0,61 mg/kg/día o 40 mg/día"
+   },
+   "f": "Etiqueta FDA (DailyMed, 2026); AAP 2017 vía AAFP 2018"
   },
   {
-   "i": "Insuficiencia cardíaca e infarto reciente",
-   "a": "Iniciar con 2,5 a 5 mg al día; subir hasta 20 a 40 mg."
+   "i": "Insuficiencia cardiaca sistólica (complemento para reducir síntomas)",
+   "a": "Inicio 5 mg una vez al día (con diurético y, por lo general, digital); 2,5 mg si el sodio es <130 mEq/L. Titula según tolerancia hasta máximo 40 mg una vez al día.",
+   "p": "No estudiado en niños con falla cardiaca (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Infarto agudo de miocardio, en las primeras 24 h, paciente hemodinámicamente estable (reduce la mortalidad)",
+   "a": "5 mg al ingreso, 5 mg a las 24 h, 10 mg a las 48 h y luego 10 mg una vez al día por al menos 6 semanas.\nSistólica >100 y ≤120 mm Hg: 2,5 mg en los primeros 3 días. Sistólica ≤100: mantenimiento de 5 mg con reducción temporal a 2,5 mg si hace falta. Sistólica <90 por más de 1 h: suspéndelo.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Con depuración 10 a 30 mL/min: iniciar con 5 mg (HTA) o 2,5 mg.",
-  "h": "Sin ajuste.",
-  "e": "Contraindicado.",
-  "l": "Compatible.",
-  "g": "Iniciar con 2,5 a 5 mg."
+  "r": "Depuración (mL/min) | HTA | Falla cardiaca o IAM\n>30 | Sin ajuste | Sin ajuste\n10 a 30 | 5 mg inicial | 2,5 mg inicial\n<10 o hemodiálisis | 2,5 mg al día | 2,5 mg al día\nCon 10 a 30 mL/min titula hasta máximo 40 mg al día. La hemodiálisis lo remueve.",
+  "h": "No se metaboliza en el hígado: sin ajuste; suspende si aparece ictericia (efecto raro de clase).",
+  "e": "Advertencia en recuadro: toxicidad fetal en el 2.º y 3.er trimestre. Suspéndelo al detectar el embarazo.",
+  "l": "No se recomienda amamantar durante el tratamiento (está en la leche de ratas; sin datos en humanos).",
+  "g": "Inicia con 2,5 a 5 mg y ajusta a la función renal."
  },
  "ci": [
-  "Angioedema previo",
-  "Embarazo",
-  "Estenosis bilateral de arterias renales",
-  "Uso con sacubitrilo"
+  "Antecedente de angioedema o hipersensibilidad con un IECA",
+  "Angioedema hereditario o idiopático",
+  "Uso con sacubitrilo (o en las 36 h antes o después de sacubitrilo/valsartán)",
+  "Uso con aliskireno en diabéticos",
+  "Embarazo (advertencia en recuadro; suspender al detectarlo)"
  ],
  "fr": [
   "Tos seca",
   "Mareo",
   "Cefalea",
-  "Hiperpotasemia"
+  "Hipotensión",
+  "Hiperpotasemia y aumento de creatinina"
  ],
  "gr": [
-  "Angioedema",
-  "Lesión renal aguda",
-  "Hiperpotasemia",
-  "Fetotoxicidad"
+  "Angioedema de cara, lengua o vía aérea y angioedema intestinal",
+  "Hipotensión sintomática con depleción de volumen o diuréticos",
+  "Lesión renal aguda (sobre todo con estenosis bilateral de arterias renales) e hiperpotasemia",
+  "Ictericia colestásica y necrosis hepática (raro)",
+  "Neutropenia o agranulocitosis (raro)",
+  "Toxicidad fetal (recuadro)"
  ],
  "it": [
   [
-   "Potasio y ahorradores de potasio",
-   "hiperpotasemia"
+   "Potasio, espironolactona, amilorida, trimetoprima y sustitutos de sal",
+   "Hiperpotasemia: vigila el potasio"
   ],
   [
-   "AINE",
-   "lesión renal"
+   "AINE, incluidos los inhibidores de COX-2",
+   "Menor efecto antihipertensivo y riesgo de lesión renal aguda"
   ],
   [
    "Litio",
-   "sube sus niveles"
+   "Sube sus niveles y su toxicidad"
+  ],
+  [
+   "Diuréticos",
+   "Hipotensión con la primera dosis"
+  ],
+  [
+   "Sacubitrilo/valsartán",
+   "Contraindicado: angioedema"
+  ],
+  [
+   "ARA II o aliskireno (doble bloqueo)",
+   "Más hipotensión, hiperpotasemia y daño renal sin beneficio"
+  ],
+  [
+   "Inhibidores de mTOR (sirolimus, everolimus) y de DPP-4",
+   "Más riesgo de angioedema"
   ]
  ],
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio a 1 a 2 semanas de iniciar o subir la dosis",
+  "Tos o angioedema"
+ ],
+ "ant": "No hay. En angioedema: suspender, asegurar la vía aérea, adrenalina (otras fuentes).",
+ "pre": "Advertencia en recuadro: toxicidad fetal. Hipotensión con depleción de volumen. Vigila potasio y creatinina.",
  "pres": [
-  "Tabletas 5, 10 y 20 mg"
+  "Tabletas 5, 10 y 20 mg (existen también 2,5, 30 y 40 mg)"
+ ],
+ "com": [
+  "Prinivil",
+  "Zestril"
+ ],
+ "pe": [
+  "Es el IECA de elección cuando hay hepatopatía porque no necesita activación hepática.",
+  "En el infarto se da solo si el paciente está estable y con sistólica >100 mm Hg; suspéndelo si la sistólica queda <90 por más de 1 h."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de lisinopril tabletas (DailyMed, Coupler LLC, fuente Solco Healthcare, jul 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=560513ef-4d2c-8ca0-e063-6394a90a674a",
+   "b": "indicaciones, dosis en adultos y niños, tabla renal, contraindicaciones, lactancia, farmacocinética"
+  },
+  {
+   "t": "Riley M y col. High Blood Pressure in Children and Adolescents, eTable A, basada en la guía AAP 2017 (American Family Physician, oct 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html",
+   "b": "dosis pediátrica inicial y máxima"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09AA03"

@@ -1,0 +1,142 @@
+{
+ "id": "complejo-protrombinico",
+ "n": "Concentrado de complejo protrombínico (CCP)",
+ "g": [
+  "Complejo protrombínico",
+  "CCP",
+  "PCC",
+  "4F-PCC",
+  "CCP de 4 factores",
+  "Kcentra",
+  "Beriplex",
+  "Octaplex"
+ ],
+ "atc": [
+  "B02BD01"
+ ],
+ "cl": "Hemoderivado con factores de coagulación II, VII, IX y X, más proteínas C y S",
+ "mc": "factores_coag",
+ "us": [
+  "reversion",
+  "sangrado",
+  "anticoag"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "cirugia",
+  "neurocx",
+  "neuro",
+  "cardio",
+  "hemato",
+  "geria",
+  "ortopedia",
+  "gastro"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "trombosis",
+  "alto_riesgo",
+  "hemoderivado",
+  "anafilaxia"
+ ],
+ "et": "«Protrombínico» viene de protrombina (pro-, antes de, y trombina, del griego thrombos, coágulo): el concentrado agrupa la protrombina y los otros factores que, como ella, dependen de la vitamina K.",
+ "mech": "Repone de forma directa los factores dependientes de vitamina K (II, VII, IX y X) y las proteínas C y S, que la warfarina deja sin carboxilar y por tanto sin función. Así corrige el INR en minutos, más rápido que el plasma y con un volumen mucho menor. Trae además heparina y antitrombina. Su efecto dura lo que duran los factores infundidos (el factor VII dura pocas horas), por eso en la reversión de warfarina siempre se da vitamina K, que permite al hígado volver a fabricarlos.",
+ "pk": {
+  "abs": "IV; corrige el INR en minutos",
+  "vm": "Factor VII ≈5 h; X ≈32 h; IX ≈42 h; proteínas C y S ≈50 h; II ≈60 h (voluntarios sanos, 50 U/kg)",
+  "met": "Como proteínas plasmáticas",
+  "el": "Catabolismo proteico"
+ },
+ "ind": [
+  {
+   "i": "Reversión urgente de antagonistas de la vitamina K (warfarina) en adultos con sangrado mayor agudo o necesidad de cirugía o procedimiento invasivo urgente",
+   "a": "Dosis en unidades de factor IX según el INR previo:\nINR | Dosis | Máximo\n2 a <4 | 25 U/kg | 2.500 U\n4 a 6 | 35 U/kg | 3.500 U\n>6 | 50 U/kg | 5.000 U\nCalcula con el peso hasta 100 kg; por encima de 100 kg usa el máximo. Ejemplo: 80 kg con INR 5 = 35 × 80 = 2.800 U. Da vitamina K IV al mismo tiempo (ACC 2020: 5 a 10 mg IV en sangrado mayor). No se recomienda repetir la dosis (seguridad no establecida).\nAlternativa de dosis fija baja (ACC 2020): 1.000 U en sangrado mayor no intracraneal y 1.500 U en hemorragia intracraneal.",
+   "p": "Seguridad y eficacia no estudiadas en niños (etiqueta).",
+   "pr": "Reconstituir con el diluente del kit (20 mL para 500 U, 40 mL para 1.000 U) con el dispositivo de transferencia Mix2Vial. Velocidad máxima 0,12 mL/kg/min (≈3 U/kg/min), sin pasar de 8,4 mL/min (≈210 U/min). Por vía aparte, sin mezclar con otros fármacos. Usar dentro de las 4 h siguientes. Se pueden juntar varios frascos para un mismo paciente (un dispositivo de transferencia nuevo por frasco).",
+   "f": "Etiqueta FDA Kcentra; ACC 2020"
+  },
+  {
+   "i": "Sangrado grave asociado a inhibidores del factor Xa (apixabán, rivaroxabán, edoxabán) cuando no hay andexanet alfa (uso fuera de etiqueta, según ACC 2020)",
+   "a": "CCP de 4 factores o CCP activado 50 U/kg IV. La recomendación se basa en estudios preclínicos, reportes y series de casos; no hay ensayos aleatorizados.",
+   "p": "Sin dosis pediátrica en la fuente.",
+   "f": "ACC 2020"
+  },
+  {
+   "i": "Sangrado grave con dabigatrán cuando no hay idarucizumab (uso fuera de etiqueta, según ACC 2020)",
+   "a": "CCP o CCP activado 50 U/kg IV.",
+   "p": "Sin dosis pediátrica en la fuente.",
+   "f": "ACC 2020"
+  }
+ ],
+ "prep": "Conservar a 2 a 25 °C, sin congelar, en su caja (protegido de la luz). La potencia real en U de factor IX varía por lote (frasco nominal de 500 U: 400 a 620 U; de 1.000 U: 800 a 1.240 U): calcula el volumen con la potencia del frasco que tienes. Reconstituido debe verse incoloro a ligeramente opalescente, sin partículas.",
+ "aj": {
+  "r": "La etiqueta no da ajuste.",
+  "h": "La etiqueta no da ajuste.",
+  "e": "Sin datos; usar solo si es claramente necesario.",
+  "l": "Sin datos; usar solo si es claramente necesario.",
+  "g": "Sin ajuste; el riesgo trombótico de base suele ser mayor."
+ },
+ "ci": [
+  "Anafilaxia o reacción sistémica grave a cualquier componente (heparina, factores II, VII, IX y X, proteínas C y S, antitrombina, albúmina humana)",
+  "Coagulación intravascular diseminada (CID)",
+  "Trombocitopenia inducida por heparina conocida (el producto contiene heparina)"
+ ],
+ "fr": [
+  "Cefalea, náuseas, vómito e hipotensión (sin verificar en la fuente)"
+ ],
+ "gr": [
+  "Tromboembolismo arterial y venoso, fatal o no (advertencia en recuadro)",
+  "Hipersensibilidad y anafilaxia",
+  "Transmisión de agentes infecciosos (derivado de plasma)"
+ ],
+ "it": [
+  [
+   "Vitamina K",
+   "Siempre junto al CCP en la reversión de warfarina: el CCP dura horas y la vitamina K sostiene la corrección"
+  ],
+  [
+   "Ácido aminocaproico",
+   "Su etiqueta desaconseja combinarlo con concentrados de factor IX por más trombosis"
+  ]
+ ],
+ "mon": [
+  "INR después de la infusión y en las horas siguientes",
+  "Control del sangrado",
+  "Signos de trombosis"
+ ],
+ "pre": "Advertencia en recuadro: complicaciones tromboembólicas arteriales y venosas. No se estudiaron pacientes con trombosis, IAM, CID, ACV, AIT, angina inestable o enfermedad vascular periférica grave en los 3 meses previos. Sopesa el beneficio de revertir frente al riesgo de trombosis y reinicia la anticoagulación cuando el riesgo trombótico supere al de sangrado.",
+ "pres": [
+  "Polvo liofilizado 500 U de factor IX con 20 mL de diluente",
+  "Polvo liofilizado 1.000 U de factor IX con 40 mL de diluente"
+ ],
+ "com": [
+  "Kcentra / Beriplex (CSL Behring)",
+  "Octaplex (Octapharma)"
+ ],
+ "pe": [
+  "Si no hay CCP, la alternativa para la warfarina es plasma 10 a 15 mL/kg (ACC 2020), con más volumen y más tiempo.",
+  "El CCP corrige rápido, pero sin vitamina K el INR vuelve a subir en horas.",
+  "Calcula con el peso real y tope de 100 kg."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Kcentra (Prothrombin Complex Concentrate, Human), prescribing information (CSL Behring, FDA)",
+   "u": "https://fda.gov/media/85512/download",
+   "b": "indicación, tabla de dosis por INR, velocidad de infusión, reconstitución, contraindicaciones, advertencia en recuadro, semividas, presentación"
+  },
+  {
+   "t": "ACC Reversal Agent Fact Sheet, basada en la 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants (Tomaselli et al., JACC 2020; actualizada oct 2020)",
+   "u": "https://pharmacy.media.uconn.edu/wp-content/uploads/sites/2740/2025/07/ACC-Reversal-Agent-Fact-Sheet-1-of-3-articles-to-include-for-scavenger-hunt.pdf",
+   "b": "dosis de idarucizumab, CCP por INR y dosis fija, CCP 50 U/kg para anti-Xa y dabigatrán, vitamina K, plasma"
+  }
+ ],
+ "rev": "2026-12-30"
+}

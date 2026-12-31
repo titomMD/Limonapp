@@ -31,24 +31,59 @@
  "mech": "Imita a la acetilcolina y mantiene despolarizada la placa motora, con fasciculaciones y luego parálisis. Inicio en 30 a 60 s y duración de 5 a 10 min; la degrada la colinesterasa plasmática.",
  "ind": [
   {
-   "i": "Intubación en secuencia rápida",
-   "a": "1 a 1,5 mg/kg IV (la dosis plena de 1,5 mg/kg es la habitual en urgencias).",
-   "p": "1 a 2 mg/kg IV; lactantes hasta 2 mg/kg. IM 4 mg/kg si no hay vía venosa."
+   "i": "Intubación de secuencia rápida en urgencias (uso de guía)",
+   "a": "1,5 mg/kg IV en bolo (Manual MSD); inicio en 30 a 60 s, duración 3 a 5 min. La etiqueta da un rango de 0,3 a 1,1 mg/kg para anestesia; en urgencias se prefiere 1,5 mg/kg (las dosis bajas dan peores condiciones de intubación).",
+   "p": "Etiqueta (solo para intubación de emergencia o vía aérea inmediata): lactantes y niños pequeños 2 mg/kg IV; niños mayores y adolescentes 1 mg/kg IV. La dosis eficaz puede ser mayor que la calculada por peso. MSD: 2 mg/kg en lactantes. Considera atropina previa en lactantes y niños por riesgo de bradicardia.",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "dosis única (2 mg/kg lactantes, 1 mg/kg niños mayores)",
+    "maxd": "IM máximo 150 mg en total"
+   },
+   "pr": "Bolo IV sin diluir (20 mg/mL). No mezclar con soluciones alcalinas (pH >8,5) como los barbitúricos (tiopental) en la misma jeringa o línea.",
+   "f": "Etiqueta FDA (DailyMed, Anectine); Manual MSD (jun 2026)"
+  },
+  {
+   "i": "Relajación para intubación y procedimientos cortos en anestesia general",
+   "a": "0,6 mg/kg IV en promedio (rango 0,3 a 1,1 mg/kg); bloqueo en ≈1 min, recuperación en 4 a 6 min. Se puede dar una dosis de prueba de 5 a 10 mg si se sospecha déficit de colinesterasa.",
+   "p": "Ver secuencia rápida; en niños se reserva para intubación de emergencia o necesidad inmediata de vía aérea (advertencia en recuadro).",
+   "pr": "Bolo IV sin diluir.",
+   "f": "Etiqueta FDA (DailyMed, Anectine)"
+  },
+  {
+   "i": "Procedimientos largos: dosis intermitentes o infusión continua",
+   "a": "Intermitente: 0,3 a 1,1 mg/kg IV al inicio y luego 0,04 a 0,07 mg/kg según necesidad. Infusión: 2,5 a 4,3 mg/min en promedio (rango 0,5 a 10 mg/min con solución de 1 mg/mL). Vigila con estimulador de nervio periférico (riesgo de bloqueo de fase II).",
+   "p": "No se recomienda la infusión en niños (etiqueta: uso pediátrico solo para vía aérea de emergencia).",
+   "pr": "Diluir a 1 mg/mL (preferido) o 2 mg/mL en DAD 5 % o SSN 0,9 %. Refrigerar la dilución y usarla en 24 h.",
+   "f": "Etiqueta FDA (DailyMed, Anectine)"
+  },
+  {
+   "i": "Vía intramuscular cuando no hay acceso venoso",
+   "a": "Hasta 3 a 4 mg/kg IM, máximo 150 mg en total; inicio en 2 a 3 min.",
+   "p": "Igual que adultos: hasta 3 a 4 mg/kg IM, máximo 150 mg en total.",
+   "k": {
+    "lo": 3,
+    "hi": 4,
+    "int": "dosis única IM",
+    "maxd": "150 mg en total"
+   },
+   "pr": "IM profunda, preferiblemente en deltoides.",
+   "f": "Etiqueta FDA (DailyMed, Anectine)"
   }
  ],
  "aj": {
-  "r": "Evitar o usar con cuidado si hay hiperpotasemia.",
-  "h": "Efecto prolongado si hay colinesterasa baja.",
-  "l": "Compatible.",
-  "g": "Sin ajuste fijo."
+  "r": "Sin ajuste fijo. Evítala si hay hiperpotasemia; el Manual MSD aconseja evitarla en lesión renal aguda por riesgo de hiperpotasemia.",
+  "h": "Efecto prolongado si hay colinesterasa plasmática baja (hepatopatía grave, desnutrición).",
+  "l": "La etiqueta no trae datos; por durar minutos se considera compatible (sin verificar).",
+  "g": "Sin ajuste fijo.",
+  "e": "Se usa con frecuencia en la cesárea. La colinesterasa plasmática baja ≈24 % en el embarazo y unos días posparto, lo que puede prolongar la apnea. Cruza la placenta según el gradiente; con dosis maternas altas repetidas o colinesterasa atípica materna puede haber apnea o flacidez neonatal."
  },
  "ci": [
-  "Antecedente personal o familiar de hipertermia maligna",
-  "Hiperpotasemia",
-  "Quemaduras extensas, aplastamiento o inmovilización prolongada (más de 24 a 72 h)",
-  "Enfermedad neuromuscular (distrofias, lesión medular crónica)",
-  "Rabdomiólisis",
-  "Deficiencia conocida de colinesterasa plasmática"
+  "Susceptibilidad genética conocida o sospechada a hipertermia maligna",
+  "Miopatías del músculo esquelético",
+  "Hipersensibilidad a la succinilcolina",
+  "Fase aguda (después de las primeras 24 a 72 h) de quemaduras extensas, politrauma, denervación muscular extensa o lesión de motoneurona superior",
+  "Hiperpotasemia (por extensión de la advertencia; evítala)"
  ],
  "fr": [
   "Fasciculaciones",
@@ -57,10 +92,13 @@
   "Bradicardia (sobre todo en niños y con segunda dosis)"
  ],
  "gr": [
-  "Hiperpotasemia con paro cardíaco",
+  "Rabdomiólisis aguda con hiperpotasemia, arritmia ventricular, paro cardíaco y muerte en niños aparentemente sanos con miopatía no diagnosticada (advertencia en recuadro)",
   "Hipertermia maligna",
-  "Parálisis prolongada por deficiencia de colinesterasa",
-  "Aumento de la presión intraocular e intracraneal"
+  "Bradicardia y asistolia (más en niños y con la segunda dosis)",
+  "Apnea prolongada por déficit de colinesterasa plasmática (homocigotos para el gen atípico, ≈1 en 2.500)",
+  "Aumento de la presión intraocular, intragástrica e intracraneal",
+  "Bloqueo de fase II con dosis repetidas o infusión",
+  "Anafilaxia"
  ],
  "it": [
   [
@@ -73,15 +111,41 @@
   ]
  ],
  "pres": [
-  "Vial 100 mg/5 mL (20 mg/mL); conservar en frío"
+  "Vial 20 mg/mL (100 mg/5 mL o 200 mg/10 mL); conservar en frío"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Anectine (succinilcolina inyectable) (DailyMed, Civica, nov 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b990f84-9515-44bd-a97d-a97bbead065c",
+   "b": "indicaciones, dosis adulto, pediátrica, IM e infusión, preparación, conservación, contraindicaciones, advertencia en recuadro, embarazo, colinesterasa"
+  },
+  {
+   "t": "Medications to Aid Intubation (Manual MSD para profesionales, Sankari, jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation",
+   "b": "dosis de secuencia rápida 1,5 mg/kg y 2 mg/kg en lactantes, inicio y duración, situaciones a evitar"
+  }
+ ],
+ "rev": "2026-12-30",
+ "prep": "Vial de 20 mg/mL. Conservar refrigerado a 2 a 8 °C; el vial multidosis aguanta hasta 14 días a temperatura ambiente sin pérdida importante de potencia. El producto es ácido (pH ≈3,5): no mezclar con soluciones alcalinas como el tiopental. Diluciones para infusión (1 o 2 mg/mL en DAD 5 % o SSN 0,9 %): refrigerar y usar en 24 h.",
+ "pre": "Advertencia en recuadro (FDA): en niños aparentemente sanos puede causar rabdomiólisis aguda con hiperpotasemia, arritmias, paro cardíaco y muerte, casi siempre por una miopatía no diagnosticada (p. ej. distrofia de Duchenne). En pediatría reservarla para intubación de emergencia o cuando se necesita asegurar la vía aérea de inmediato.",
+ "pk": {
+  "abs": "IV: inicio en 30 a 60 s; IM: 2 a 3 min",
+  "vm": "Duración clínica 4 a 6 min (3 a 5 min según MSD)",
+  "met": "Hidrólisis rápida por la colinesterasa plasmática (butirilcolinesterasa)",
+  "el": "Renal, una pequeña fracción sin cambios"
+ },
+ "mon": [
+  "Potasio antes de usarla si hay riesgo (falla renal, quemaduras, inmovilización)",
+  "Temperatura y CO2 espirado (hipertermia maligna)",
+  "Estimulador de nervio periférico en dosis repetidas o infusión"
+ ],
+ "ant": "No tiene antagonista: el bloqueo cede solo en minutos. En hipertermia maligna: dantroleno. En apnea prolongada por déficit de colinesterasa: ventilación y sedación hasta que se recupere.",
+ "et": "«Succinilcolina»: dos moléculas de colina unidas al ácido succínico (del latín succinum, ámbar, de donde se obtuvo ese ácido). «Suxametonio» es su nombre internacional.",
  "co": {
   "q": [
    "M03AB01"

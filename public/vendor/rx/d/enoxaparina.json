@@ -44,27 +44,36 @@
   {
    "i": "Profilaxis de trombosis venosa profunda",
    "a": "Cirugía abdominal: 40 mg SC una vez al día, con la primera dosis 2 h antes de la cirugía, 7 a 10 días. Cadera o rodilla: 30 mg SC cada 12 h, empezando 12 a 24 h tras la cirugía con hemostasia, 7 a 10 días (en cadera, 40 mg una vez al día hasta 3 semanas es opción, con la primera dosis 12 h antes). Pacientes médicos con movilidad muy restringida: 40 mg SC una vez al día, 6 a 11 días.",
-   "p": "La seguridad y eficacia en pediatría no se han establecido y no está aprobada en neonatos ni lactantes (etiqueta). En la práctica se usan 0,5 mg/kg SC cada 12 h en profilaxis (otras fuentes; no contrastado aquí)."
+   "p": "No aprobada en niños por la etiqueta (seguridad y eficacia no establecidas). Protocolo pediátrico (Children's Mercy, basado en CHEST): 2 meses o más, 0,5 mg/kg SC cada 12 h; menores de 2 meses, 0,75 mg/kg SC cada 12 h. Anti-Xa meta 0,1 a 0,3 U/mL; en profilaxis no se necesita monitoreo adicional.",
+   "f": "Etiqueta FDA (DailyMed); pediatría: Protocolo de HBPM de Children's Mercy (basado en CHEST 2008)",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.75,
+    "int": "SC cada 12 h (0,5 mg/kg desde 2 meses; 0,75 mg/kg en menores de 2 meses)",
+    "maxd": "Sin tope definido en el protocolo; no superar la dosis adulta (40 mg al día) sin hematología"
+   }
   },
   {
    "i": "Tratamiento de TVP con o sin embolia pulmonar",
    "a": "1 mg/kg SC cada 12 h (manejo ambulatorio de TVP sin embolia, o en hospital), o 1,5 mg/kg SC una vez al día a la misma hora (solo hospital). Inicia warfarina cuando corresponda (por lo común en 72 h) y continúa la enoxaparina al menos 5 días y hasta que el INR esté entre 2 y 3.",
-   "p": "En pediatría se usan 1 mg/kg SC cada 12 h (lactantes menores de 2 meses, más: 1,5 mg/kg) con anti-Xa objetivo 0,5 a 1 U/mL (otras fuentes; no contrastado aquí).",
+   "p": "No aprobada en niños por la etiqueta. Protocolo pediátrico (Children's Mercy, basado en CHEST): 2 meses o más, 1 mg/kg SC cada 12 h; menores de 2 meses, 1,5 mg/kg SC cada 12 h (los lactantes suelen necesitar más: hasta 1,7 mg/kg a término y 2 mg/kg en prematuros). Máximo 2 mg/kg cada 12 h sin hematología. Anti-Xa meta 0,5 a 1 U/mL, medido 4 h después de la tercera dosis; no ajustes antes de ese resultado. Con depuración menor de 30 mL/min/1,73 m², considera heparina no fraccionada y consulta a hematología.",
    "k": {
     "lo": 1,
-    "hi": 1,
-    "int": "SC cada 12 h (otras fuentes en pediatría; la etiqueta no la aprueba)"
-   }
+    "hi": 1.5,
+    "int": "SC cada 12 h (1 mg/kg desde 2 meses; 1,5 mg/kg en menores de 2 meses)",
+    "maxd": "2 mg/kg por dosis sin hematología"
+   },
+   "f": "Etiqueta FDA (DailyMed); pediatría: Protocolo de HBPM de Children's Mercy (basado en CHEST 2008)"
   },
   {
    "i": "Angina inestable e infarto sin onda Q",
    "a": "1 mg/kg SC cada 12 h junto con aspirina oral (100 a 325 mg al día), mínimo 2 días y hasta estabilizar (duración usual de 2 a 8 días).",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Infarto agudo con elevación del ST (IAMCEST)",
    "a": "Menores de 75 años: bolo IV de 30 mg más 1 mg/kg SC, y luego 1 mg/kg SC cada 12 h (máximo 100 mg en las dos primeras dosis). Mayores de 75 años: sin bolo IV; 0,75 mg/kg SC cada 12 h (máximo 75 mg en las dos primeras dosis). Con aspirina y, si hay fibrinólisis, entre 15 min antes y 30 min después de iniciarla.",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
@@ -141,9 +150,14 @@
    "t": "Etiqueta de enoxaparina sódica (inyectable) (DailyMed, Sandoz Inc., Oct 19, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e0ac5e2-329c-d0a8-e063-6394a90afba8",
    "b": "dosis profiláctica y terapéutica, ajuste renal, anestesia neuroaxial, contraindicaciones, embarazo, lactancia"
+  },
+  {
+   "t": "Low Molecular Weight (LMW) Heparin, protocolo pediátrico (Children's Mercy Kansas City; cita CHEST 2008)",
+   "u": "https://www.childrensmercy.org/siteassets/media-documents-for-depts-section/documents-for-health-care-providers/evidence-based-practice/clinical-practice-guidelines--care-process-models/low-molecular-weight-management.pdf",
+   "b": "dosis pediátricas de tratamiento y profilaxis por edad, metas de anti-Xa, momento de la medición, falla renal"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "B01AB05"

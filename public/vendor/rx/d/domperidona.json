@@ -11,8 +11,7 @@
  "cl": "Procinético antagonista D2 periférico",
  "mc": "procinetico",
  "us": [
-  "nausea",
-  "reflujo"
+  "nausea"
  ],
  "es": [
   "gastro",
@@ -25,56 +24,108 @@
  "al": [
   "qt"
  ],
- "mech": "Antagonista de receptores de dopamina D2 en el tubo digestivo y en la zona gatillo quimiorreceptora (fuera de la barrera hematoencefálica). Aumenta el tono del esfínter esofágico inferior y acelera el vaciamiento gástrico.",
+ "mech": "Antagonista de los receptores de dopamina D2 periféricos, en el tubo digestivo y en la zona gatillo quimiorreceptora del área postrema, que queda fuera de la barrera hematoencefálica. Al quitar el freno dopaminérgico aumenta las contracciones antrales y duodenales, acelera el vaciamiento gástrico y sube el tono del esfínter esofágico inferior. Casi no entra al cerebro, por eso da pocos efectos extrapiramidales, pero sí sube la prolactina (la hipófisis también está fuera de la barrera).",
  "ind": [
   {
-   "i": "Náuseas, vómito y dispepsia por vaciamiento lento",
-   "a": "10 mg VO cada 8 h, 15 a 30 min antes de las comidas; máximo 30 mg al día y por no más de una semana."
+   "i": "Alivio de náuseas y vómito",
+   "a": "10 mg VO hasta 3 veces al día, antes de las comidas; máximo 30 mg al día. Duración máxima habitual: 1 semana. Usa la menor dosis el menor tiempo posible. Falla renal grave: reduce la frecuencia a 1 o 2 veces al día. Contraindicada en hepatopatía moderada o grave.",
+   "p": "No usar en menores de 12 años ni en adolescentes de menos de 35 kg (falta de eficacia demostrada). De 12 años o más y 35 kg o más: igual que el adulto (suspensión 1 mg/mL, 10 mL hasta 3 veces al día, máximo 30 mL al día).",
+   "f": "AEMPS CIMA, Motilium (sep 2025)"
   }
  ],
  "aj": {
-  "r": "Reducir la frecuencia con insuficiencia renal grave.",
-  "h": "Contraindicada en insuficiencia hepática moderada a grave.",
-  "e": "Evitar.",
-  "l": "Compatible a dosis bajas.",
-  "g": "Más riesgo cardíaco."
+  "r": "Falla renal grave: reduce la frecuencia a 1 o 2 veces al día; puede hacer falta bajar la dosis (la vida media pasa de 7,4 a 20,8 h).",
+  "h": "Leve: sin ajuste. Moderada o grave: contraindicada.",
+  "e": "Datos limitados; en ratas toxicidad solo con dosis tóxicas para la madre. Úsala solo si el beneficio lo justifica.",
+  "l": "Pasa a la leche, pero el lactante recibe menos del 0,1 % de la dosis materna ajustada por peso. Valora suspender la lactancia o el fármaco; precaución si hay factores de riesgo de QT largo.",
+  "g": "Mayores de 60 años: más riesgo de arritmias ventriculares y muerte súbita; usa la menor dosis."
  },
  "ci": [
-  "QT largo o arritmias",
-  "Insuficiencia cardíaca",
-  "Hemorragia digestiva u obstrucción",
+  "Hipersensibilidad a la domperidona",
   "Prolactinoma",
-  "Hipopotasemia"
+  "Hemorragia digestiva, obstrucción mecánica o perforación",
+  "Hepatopatía moderada o grave",
+  "QTc prolongado, alteraciones electrolíticas importantes o cardiopatía de base (por ejemplo, insuficiencia cardiaca)",
+  "Uso con fármacos que prolongan el QT (excepto apomorfina con precauciones)",
+  "Uso con inhibidores potentes de CYP3A4",
+  "Feocromocitoma confirmado o sospechado"
  ],
  "fr": [
   "Boca seca",
   "Cefalea",
+  "Somnolencia",
+  "Diarrea",
   "Aumento de prolactina"
  ],
  "gr": [
-  "Prolongación del QT y muerte súbita",
-  "Galactorrea y ginecomastia"
+  "Prolongación del QT, torsade de pointes, taquicardia ventricular y muerte súbita (más en >60 años y con dosis >30 mg al día)",
+  "Galactorrea, ginecomastia y amenorrea",
+  "Convulsiones y efectos extrapiramidales (raros)"
  ],
  "it": [
   [
-   "Ketoconazol, macrólidos y otros fármacos que prolongan el QT",
-   "contraindicados"
+   "Antiarrítmicos IA y III (amiodarona, sotalol), haloperidol, pimozida, citalopram, escitalopram, eritromicina, levofloxacino, moxifloxacino, fluconazol, metadona",
+   "Contraindicado: prolongan el QT"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "suben los niveles"
+   "Ritonavir y otros inhibidores de proteasa, ketoconazol, itraconazol, posaconazol, voriconazol, claritromicina",
+   "Contraindicado: inhibidores potentes de CYP3A4"
+  ],
+  [
+   "Diltiazem y verapamilo",
+   "No recomendado (inhibidores moderados de CYP3A4)"
+  ],
+  [
+   "Azitromicina, fármacos que dan bradicardia o hipopotasemia",
+   "Precaución"
+  ],
+  [
+   "Antiácidos y antisecretores",
+   "Bajan su absorción: da la domperidona antes de comer y el antiácido después"
+  ],
+  [
+   "Levodopa",
+   "Sube sus niveles 30 a 40 %"
   ]
  ],
  "pres": [
-  "Tabletas 10 mg"
+  "Tabletas 10 mg",
+  "Suspensión oral 1 mg/mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Ficha técnica Motilium 10 mg comprimidos y 1 mg/mL suspensión (AEMPS CIMA, Esteve Pharmaceuticals, rev. sep 2025)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/55410/FT_55410.html",
+   "b": "indicación, dosis, máximo diario y duración, pediatría, ajuste renal y hepático, contraindicaciones, QT, interacciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre acuñado por Janssen (1974); comparte el núcleo benzimidazolona-piperidina, de ahí «-peridona», como en otros fármacos de esa casa.",
+ "pk": {
+  "abs": "Rápida, pico en ≈1 h; la comida aumenta la biodisponibilidad; tomar 15 a 30 min antes de comer",
+  "vm": "7 a 9 h; 20,8 h en falla renal grave y 15 a 23 h en hepatopatía moderada",
+  "met": "Hepático extenso: CYP3A4 (N-desalquilación), CYP1A2 y CYP2E1",
+  "el": "Heces 66 % y orina 31 %, casi todo como metabolitos"
+ },
+ "mon": [
+  "EKG (QTc) si hay factores de riesgo",
+  "Potasio y magnesio",
+  "Suspende si aparecen palpitaciones, síncope o arritmia"
+ ],
+ "pre": "Riesgo de arritmia ventricular grave y muerte súbita: máximo 30 mg al día y 1 semana; evítala en mayores de 60 años con factores de riesgo, con fármacos que prolongan el QT o inhibidores de CYP3A4. Desde 2014 la EMA restringió su uso a náuseas y vómito.",
+ "com": [
+  "Motilium"
+ ],
+ "pe": [
+  "A diferencia de la metoclopramida, casi no da distonías porque no cruza la barrera hematoencefálica.",
+  "En Parkinson la metoclopramida está contraindicada (ficha CIMA); la domperidona entra poco al cerebro, pero igual vigila el QT.",
+  "Su uso para aumentar la producción de leche es fuera de ficha y tiene el riesgo del QT."
+ ],
  "co": {
   "q": [
    "A03FA03"

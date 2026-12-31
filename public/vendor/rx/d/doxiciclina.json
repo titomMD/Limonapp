@@ -13,7 +13,10 @@
  "us": [
   "resp",
   "piel",
-  "itu"
+  "itu",
+  "ets",
+  "profilaxis",
+  "parasitos"
  ],
  "es": [
   "infecto",
@@ -44,7 +47,9 @@
     "hi": 2.2,
     "int": "cada 12 h",
     "maxd": "100 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Chartwell)",
+   "pr": "Con un vaso lleno de agua y sin acostarse en la hora siguiente (esofagitis). Separar 2 a 3 h de antiácidos, calcio, hierro, magnesio o bismuto. Si irrita el estómago, con comida o leche."
   },
   {
    "i": "Profilaxis de malaria y ántrax por inhalación (posexposición)",
@@ -55,7 +60,19 @@
     "hi": 2,
     "int": "una vez al día (profilaxis de malaria)",
     "maxd": "100 mg al día"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Chartwell)"
+  },
+  {
+   "i": "Infecciones de piel y tejidos blandos por S. aureus, incluido SAMR de la comunidad (uso según IDSA 2014)",
+   "a": "100 mg VO cada 12 h.",
+   "p": "IDSA 2014 no la recomienda en menores de 8 años para esta indicación. Desde 8 años, usa la dosis por peso de la etiqueta (primera indicación).",
+   "f": "IDSA 2014"
+  },
+  {
+   "i": "Sífilis primaria y secundaria en alérgicos a penicilina, no embarazadas (alternativa, según CDC 2021)",
+   "a": "100 mg VO cada 12 h por 14 días. Si no se asegura la adherencia o el seguimiento, desensibilizar y usar penicilina benzatínica.",
+   "f": "CDC 2021"
   }
  ],
  "aj": {
@@ -145,9 +162,19 @@
    "t": "Etiqueta de doxiciclina (hiclato) (DailyMed, Chartwell Rx Llc, Oct 19, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e7cf78f-3b48-4614-9fa4-c6d1e0c05a35",
    "b": "dosis adulto y pediátrica, interacciones, embarazo, lactancia, advertencias"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "doxiciclina 100 mg c/12 h en piel por MSSA y SAMR; no en menores de 8 años"
+  },
+  {
+   "t": "Guías de ITS 2021: sífilis primaria y secundaria (CDC, jul 2021)",
+   "u": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm",
+   "b": "doxiciclina como alternativa en alérgicos"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01AA02"

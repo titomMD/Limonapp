@@ -27,68 +27,140 @@
   "ajuste_renal",
   "emb_evitar"
  ],
- "mech": "Inhibe la enzima convertidora de angiotensina: baja la angiotensina II y la aldosterona y aumenta la bradicinina (de ahí la tos y el angioedema). De acción corta; útil en crisis hipertensiva moderada.",
+ "et": "Su nombre une «capto-» (del grupo sulfhidrilo o mercapto que lo distingue) y «-pril», sufijo que después tomaron todos los inhibidores de la ECA. Se diseñó a partir de péptidos del veneno de la serpiente brasileña Bothrops jararaca.",
+ "mech": "Inhibe la enzima convertidora de angiotensina: baja la angiotensina II (vasoconstrictora y estímulo de la aldosterona) y sube la bradicinina (vasodilatadora; de ahí la tos y el angioedema). Resultado: vasodilatación arterial y venosa, menos retención de sodio, menos poscarga y precarga, menos remodelado cardiaco y menos presión intraglomerular (protección renal en proteinuria). Es el único IECA con grupo sulfhidrilo, ligado a disgeusia, rash y neutropenia, y su acción es corta (2 a 3 tomas al día).",
+ "pk": {
+  "abs": "Rápida, pico a 1 h; absorción mínima ≈75 %. La comida la reduce 30 a 40 %: tómalo 1 h antes de comer",
+  "vm": "<2 h (captopril sin cambios)",
+  "met": "Parcial a disulfuros; no es profármaco",
+  "el": "Renal: >95 % de lo absorbido en 24 h, 40 a 50 % sin cambios"
+ },
  "ind": [
   {
-   "i": "Hipertensión",
-   "a": "12,5 a 25 mg VO cada 8 a 12 h; máximo 150 mg al día.",
-   "p": "0,3 a 0,5 mg/kg por dosis cada 8 h."
+   "i": "Hipertensión arterial",
+   "a": "Inicia 25 mg VO cada 8 a 12 h, 1 h antes de las comidas. Si a la 1 a 2 semanas no se controla, sube a 50 mg cada 8 a 12 h. Rango habitual 25 a 150 mg cada 8 a 12 h; agrega tiazida si hace falta. Máximo 450 mg al día. En insuficiencia renal inicia más bajo y titula cada 1 a 2 semanas.",
+   "p": "Uso pediátrico no establecido en la etiqueta (solo si fallaron otras medidas; los lactantes y neonatos son más sensibles a la hipotensión).\nGuía AAP 2017 (resumen AAFP 2018): lactantes, inicio 0,05 mg/kg por dosis; niños, inicio 0,5 mg/kg por dosis; máximo 6 mg/kg/día; de 1 a 4 tomas al día según la edad.",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "dosis inicial en niños; cada 6 a 24 h según la edad (en lactantes iniciar con 0,05 mg/kg)",
+    "maxd": "6 mg/kg/día"
+   },
+   "f": "Etiqueta FDA (DailyMed, 2026); AAP 2017 vía AAFP 2018 para niños"
   },
   {
-   "i": "Insuficiencia cardíaca",
-   "a": "Iniciar con 6,25 mg cada 8 h; subir hasta 50 mg cada 8 h."
+   "i": "Insuficiencia cardiaca (con diurético y digital)",
+   "a": "Inicio habitual 25 mg cada 8 h. Si la presión es normal o baja y hubo diuresis intensa, inicia 6,25 o 12,5 mg cada 8 h. Al llegar a 50 mg cada 8 h espera al menos 2 semanas antes de seguir subiendo; la mayoría responde con 50 a 100 mg cada 8 h. Máximo 450 mg al día.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Disfunción ventricular izquierda tras infarto (FEVI ≤40 %, paciente estable): mejora la supervivencia y reduce la falla cardiaca",
+   "a": "Desde el día 3 posinfarto: dosis única de 6,25 mg, luego 12,5 mg cada 8 h; sube a 25 mg cada 8 h en los días siguientes y a la meta de 50 mg cada 8 h en semanas, según tolerancia.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Nefropatía diabética en diabetes tipo 1 con retinopatía y proteinuria >500 mg/día",
+   "a": "25 mg VO cada 8 h a largo plazo.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis e intervalos más largos con depuración <40 mL/min.",
-  "h": "Sin ajuste.",
-  "e": "Contraindicado (fetotoxicidad).",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "Se elimina por el riñón: inicia con dosis diaria menor, sube en pasos pequeños cada 1 a 2 semanas y luego baja hasta la mínima eficaz. En insuficiencia grave usa diurético de asa (furosemida) en vez de tiazida. Con creatinina ≥1,6 mg/dL el riesgo de neutropenia sube a ≈1 en 500: haz hemograma antes y cada 2 semanas por 3 meses. La etiqueta no da cortes por depuración.",
+  "h": "La etiqueta no da ajuste hepático; se han descrito ictericia colestásica y necrosis hepática (raro): suspende si aparece ictericia.",
+  "e": "Advertencia en recuadro: los fármacos del sistema renina-angiotensina dañan y pueden matar al feto, sobre todo en el 2.º y 3.er trimestre. Suspéndelo en cuanto se detecte el embarazo.",
+  "l": "En la leche hay ≈1 % de la concentración materna. Decide entre suspender la lactancia o el fármaco según su importancia para la madre (etiqueta).",
+  "g": "Inicia bajo; más riesgo de hipotensión, hiperpotasemia y deterioro renal."
  },
  "ci": [
-  "Angioedema previo",
-  "Embarazo",
-  "Estenosis bilateral de arterias renales",
-  "Uso con sacubitrilo (36 h de separación)",
-  "Hiperpotasemia"
+  "Hipersensibilidad al captopril o a otro IECA, incluido angioedema previo con cualquier IECA",
+  "Uso con aliskireno en diabéticos",
+  "Uso con sacubitrilo (o en las 36 h antes o después de sacubitrilo/valsartán)",
+  "Embarazo (advertencia en recuadro)"
  ],
  "fr": [
   "Tos seca",
+  "Rash con prurito",
+  "Disgeusia (alteración del gusto)",
   "Hipotensión",
-  "Hiperpotasemia",
-  "Disgeusia"
+  "Hiperpotasemia"
  ],
  "gr": [
-  "Angioedema",
-  "Lesión renal aguda",
-  "Hiperpotasemia",
-  "Fetotoxicidad"
+  "Angioedema de cara, lengua o vía aérea (puede ser mortal) y angioedema intestinal (dolor abdominal)",
+  "Neutropenia o agranulocitosis (más en insuficiencia renal y enfermedades del colágeno)",
+  "Proteinuria (>1 g/día en ≈0,7 %, sobre todo con enfermedad renal previa o más de 150 mg al día)",
+  "Hipotensión con depleción de volumen o diuréticos",
+  "Lesión renal aguda (estenosis bilateral de arterias renales) e hiperpotasemia",
+  "Toxicidad fetal"
  ],
  "it": [
   [
-   "Potasio, espironolactona y trimetoprima",
-   "hiperpotasemia"
+   "Potasio, espironolactona, amilorida, trimetoprima y sustitutos de sal",
+   "Hiperpotasemia"
   ],
   [
    "AINE",
-   "menor efecto y riesgo renal"
+   "Menor efecto y riesgo de lesión renal"
   ],
   [
    "Litio",
-   "sube sus niveles"
+   "Sube sus niveles y su toxicidad"
+  ],
+  [
+   "Diuréticos",
+   "Hipotensión con la primera dosis"
+  ],
+  [
+   "Alopurinol",
+   "Más riesgo de neutropenia y reacciones de hipersensibilidad (otras fuentes)"
+  ],
+  [
+   "Sacubitrilo/valsartán y aliskireno",
+   "Contraindicados (angioedema; doble bloqueo)"
   ]
  ],
+ "mon": [
+  "Presión arterial, sobre todo tras la primera dosis",
+  "Creatinina y potasio a 1 a 2 semanas",
+  "Hemograma en insuficiencia renal o enfermedad del colágeno",
+  "Proteinuria"
+ ],
+ "ant": "No hay. En angioedema: suspender, asegurar la vía aérea, adrenalina; icatibant o plasma fresco en casos refractarios (otras fuentes).",
+ "pre": "Advertencia en recuadro: toxicidad fetal. Hipotensión con la primera dosis si hay depleción de volumen. Tómalo 1 h antes de las comidas.",
  "pres": [
   "Tabletas 12,5, 25, 50 y 100 mg"
  ],
+ "com": [
+  "Capoten"
+ ],
+ "pe": [
+  "Por su acción rápida y corta se usa en pruebas (renograma con captopril) y para titular en falla cardiaca antes de pasar a un IECA de una toma.",
+  "En la urgencia hipertensiva sin daño de órgano la meta es bajar la presión despacio, en 24 a 48 h, con fármacos orales (StatPearls 2023).",
+  "La disgeusia y el rash son más propios del captopril por su grupo sulfhidrilo."
+ ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de captopril tabletas (DailyMed, Bryant Ranch Prepack, may 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=563737c5-4d63-4957-8022-e3bc3112dfac",
+   "b": "indicaciones y dosis en adultos, ajuste renal, contraindicaciones, advertencias, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Riley M y col. High Blood Pressure in Children and Adolescents, eTable A, basada en la guía AAP 2017 (American Family Physician, oct 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html",
+   "b": "dosis pediátrica inicial y máxima"
+  },
+  {
+   "t": "Hypertensive Urgency (StatPearls, NCBI Bookshelf, sep 2023)",
+   "u": "https://ncbi.nlm.nih.gov/books/NBK513351",
+   "b": "meta de descenso lento en urgencia hipertensiva"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09AA01"

@@ -26,56 +26,114 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Libera óxido nítrico y dilata arterias y venas con efecto inmediato y duración de minutos. Se degrada a cianuro y tiocianato, que se acumulan con dosis altas, infusiones largas o insuficiencia renal o hepática.",
+ "mech": "Libera óxido nítrico en contacto con la hemoglobina y el músculo liso, activa la guanilato ciclasa y relaja por igual arteriolas y venas: baja la poscarga y la precarga en 1 a 2 min, y el efecto desaparece en minutos al suspender. Al liberar el NO también se liberan cinco iones de cianuro por molécula; el cuerpo los convierte en tiocianato con el tiosulfato (rodanasa), y el tiocianato se elimina por riñón. Por eso la toxicidad por cianuro aparece con dosis altas o infusiones largas, y la de tiocianato en falla renal.",
  "ind": [
   {
-   "i": "Emergencia hipertensiva y falla cardíaca aguda con hipertensión",
-   "a": "Iniciar con 0,3 a 0,5 mcg/kg/min en infusión y subir cada pocos minutos hasta la meta; habitual 0,5 a 4 mcg/kg/min; máximo 10 mcg/kg/min por no más de 10 min. Línea arterial y protección de la luz."
+   "i": "Reducción inmediata de la presión en crisis hipertensiva (adultos y niños)",
+   "a": "Infusión IV con bomba. Inicio 0,3 mcg/kg/min; titula cada pocos minutos hasta el efecto. Dosis promedio eficaz ≈3 mcg/kg/min; máximo 10 mcg/kg/min, y a la dosis máxima nunca más de 10 min. Por encima de 2 mcg/kg/min se genera cianuro más rápido de lo que se depura; infusiones prolongadas >3 mcg/kg/min elevan el tiocianato. En anuria, máximo 1 mcg/kg/min.",
+   "p": "Mismo esquema por kg: inicio 0,3 mcg/kg/min, titular, máximo 10 mcg/kg/min no más de 10 min (eficacia en niños apoyada por estudios pediátricos, etiqueta).",
+   "pr": "No apto para inyección directa. Diluye 50 mg en 250 a 1.000 mL de dextrosa al 5 % (200 a 50 mcg/mL). Protege de la luz la bolsa y el equipo (papel aluminio o bolsa opaca). Desecha a las 24 h. Solo con bomba de infusión, nunca por gravedad. Presión arterial continua (idealmente línea arterial).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hipotensión controlada para reducir el sangrado en cirugía",
+   "a": "Mismo esquema de infusión, titulado a la presión deseada. Contraindicado si la circulación cerebral es inadecuada o en cirugía de emergencia en moribundos (ASA 5E).",
+   "p": "Mismo esquema por kg.",
+   "pr": "Igual que arriba.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Falla cardíaca congestiva aguda",
+   "a": "Mismo esquema; titula según presión y, si se tiene, gasto y presión en cuña. No en falla con resistencia vascular baja (alto gasto séptico).",
+   "p": "Mismo esquema por kg.",
+   "pr": "Igual que arriba.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Más riesgo de tiocianato; limitar la dosis y el tiempo.",
-  "h": "Más riesgo de cianuro.",
-  "e": "Evitar si es posible.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Riesgo de tiocianato: en anuria no pases de 1 mcg/kg/min y vigila el tiocianato en infusiones largas; la hemodiálisis lo remueve.",
+  "h": "Cautela en insuficiencia hepática (menor conversión del cianuro).",
+  "e": "Categoría C; cruza la placenta en animales (riesgo de cianuro fetal). Úsalo solo si es claramente necesario y por poco tiempo.",
+  "l": "Se desconoce si pasa a la leche; decide entre suspender la lactancia o el fármaco.",
+  "g": "Más sensibilidad al efecto hipotensor: precaución especial."
  },
  "ci": [
-  "Hipertensión compensatoria (coartación, shunt)",
-  "Insuficiencia hepática grave o deficiencia de vitamina B12 (relativa)"
+  "Hipertensión compensatoria (coartación de aorta, cortocircuito arteriovenoso)",
+  "Hipotensión controlada en cirugía con circulación cerebral inadecuada o en cirugía de emergencia en moribundos (ASA 5E)",
+  "Atrofia óptica congénita de Leber o ambliopía tabáquica (déficit de rodanasa)",
+  "Falla cardíaca con resistencia periférica baja (alto gasto, sepsis)"
  ],
  "fr": [
   "Hipotensión excesiva",
-  "Náuseas",
-  "Sudoración",
-  "Cefalea"
+  "Náuseas, vómito, dolor abdominal",
+  "Sudoración, cefalea, inquietud, palpitaciones",
+  "Irritación en el sitio de infusión"
  ],
  "gr": [
-  "Toxicidad por cianuro (acidosis láctica, confusión, convulsiones)",
-  "Toxicidad por tiocianato en insuficiencia renal",
-  "Hipotensión grave",
-  "Metahemoglobinemia"
+  "Caída brusca de la presión con isquemia irreversible o muerte",
+  "Toxicidad por cianuro: acidosis metabólica (láctica), saturación venosa alta, confusión, convulsiones, muerte",
+  "Toxicidad por tiocianato en falla renal o infusiones largas: psicosis, convulsiones, hipotiroidismo",
+  "Metahemoglobinemia (>10 %, rara)",
+  "Aumento de la presión intracraneal",
+  "Menor agregación plaquetaria"
  ],
  "it": [
   [
-   "Inhibidores de PDE5",
-   "hipotensión grave"
+   "Otros antihipertensivos y anestésicos volátiles",
+   "Mayor sensibilidad e hipotensión aditiva"
   ],
   [
-   "Otros antihipertensivos",
-   "efecto aditivo"
+   "Inhibidores de PDE5 (sildenafilo) y riociguat",
+   "Hipotensión grave (otras fuentes)"
+  ],
+  [
+   "Dobutamina",
+   "Combinados aumentan el gasto y bajan la presión en cuña"
   ]
  ],
  "pres": [
-  "Vial 50 mg (se diluye y se protege de la luz)"
+  "Vial 50 mg/2 mL (25 mg/mL) para diluir, protegido de la luz",
+  "Polvo liofilizado 50 mg (otras presentaciones)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de nitroprusiato de sodio inyectable (DailyMed, Armas Pharmaceuticals/Micro Labs, feb 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7581e618-d03a-4968-ad6a-c15e246b4169",
+   "b": "advertencia en recuadro, indicaciones, dosis, dilución, renal, contraindicaciones, advertencias, embarazo, farmacocinética, manejo de la sobredosis"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Nitroprusiato» une «nitro» (el grupo NO, nitrosilo) y «prusiato», nombre antiguo de los cianuros por el azul de Prusia (ferrocianuro férrico): la molécula es hierro unido a cinco cianuros y un óxido nítrico.",
+ "pk": {
+  "abs": "Solo IV en infusión",
+  "vm": "≈2 min en circulación; tiocianato ≈3 días (más en falla renal)",
+  "met": "Eritrocitos y tejidos: cianuro, luego tiocianato en el hígado",
+  "el": "Renal (tiocianato); la hemodiálisis remueve el tiocianato pero no el cianuro"
+ },
+ "prep": "Vial 50 mg/2 mL (25 mg/mL). Diluir solo en dextrosa al 5 %. La solución recién preparada es pardo rojiza clara; descártala si se vuelve azul, verde o roja intensa (degradación). Fotoprotección de bolsa y línea. Usar en 24 h. No mezclar con otros fármacos (otras fuentes).",
+ "mon": [
+  "Presión arterial continua (línea arterial)",
+  "Gases y lactato (acidosis por cianuro)",
+  "Tiocianato si la infusión dura >72 h o hay falla renal (objetivo <1 mmol/L, otras fuentes)",
+  "Metahemoglobina si hay cianosis o saturación baja",
+  "Estado neurológico"
+ ],
+ "ant": "Toxicidad por cianuro: suspende la infusión y da nitrito de sodio seguido de tiosulfato de sodio (kit de cianuro); la hidroxocobalamina es alternativa (otras fuentes). Metahemoglobinemia: azul de metileno 1 a 2 mg/kg IV, con mucha cautela si hay cianuro unido.",
+ "pre": "Advertencia en recuadro: no se inyecta directo, siempre diluido en dextrosa al 5 %; puede causar caídas bruscas de la presión, por lo que exige monitoreo continuo; salvo infusiones breves o <2 mcg/kg/min, genera cianuro tóxico; la dosis máxima no se mantiene más de 10 min.",
+ "com": [
+  "Nipride",
+  "Nitropress"
+ ],
+ "pe": [
+  "Acidosis metabólica inexplicada en un paciente con nitroprusiato = cianuro hasta que se demuestre lo contrario.",
+  "En la disección aórtica se combina con betabloqueador primero, para no causar taquicardia refleja.",
+  "En el embarazo y en el ACV se prefieren otros agentes."
+ ],
  "co": {
   "q": [
    "C02DD01"

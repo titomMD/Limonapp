@@ -41,7 +41,28 @@
   {
    "i": "Neumonía comunitaria leve, faringitis (segunda línea), piel y estructuras cutáneas no complicada",
    "a": "500 mg VO el día 1 y luego 250 mg una vez al día los días 2 a 5.",
-   "p": "Neumonía (desde 6 meses): 10 mg/kg el día 1 y 5 mg/kg una vez al día los días 2 a 5. Faringitis y amigdalitis (desde 2 años): 12 mg/kg una vez al día por 5 días."
+   "p": "Neumonía (desde 6 meses): 10 mg/kg el día 1 y 5 mg/kg una vez al día los días 2 a 5. Faringitis y amigdalitis (desde 2 años): 12 mg/kg una vez al día por 5 días.",
+   "f": "Etiqueta FDA (DailyMed, tabletas y suspensión)",
+   "k": {
+    "lo": 10,
+    "hi": 10,
+    "int": "día 1; luego 5 mg/kg/día los días 2 a 5",
+    "maxd": "500 mg el día 1 y 250 mg/día después"
+   }
+  },
+  {
+   "i": "Neumonía adquirida en la comunidad que requiere vía IV (incluye Legionella, Mycoplasma, Chlamydophila)",
+   "a": "500 mg IV una vez al día por al menos 2 días y luego 500 mg VO al día hasta completar 7 a 10 días.",
+   "p": "La forma IV no está establecida en niños (etiqueta); por vía oral ver la indicación de neumonía.",
+   "pr": "IV: nunca en bolo ni IM. 1 mg/mL (5 mL reconstituidos en 500 mL) en 3 h, o 2 mg/mL (5 mL en 250 mL) en 1 h.",
+   "f": "Etiqueta FDA (Zithromax IV)"
+  },
+  {
+   "i": "Enfermedad pélvica inflamatoria (etiqueta IV)",
+   "a": "500 mg IV una vez al día por 1 o 2 días y luego 250 mg VO al día hasta completar 7 días. Si se sospecha anaerobios, añade un antimicrobiano anaerobicida. CDC 2021 no la incluye entre sus esquemas de EPI (prefiere ceftriaxona + doxiciclina + metronidazol).",
+   "p": "No establecida.",
+   "pr": "IV: nunca en bolo ni IM. 1 mg/mL (5 mL reconstituidos en 500 mL) en 3 h, o 2 mg/mL (5 mL en 250 mL) en 1 h.",
+   "f": "Etiqueta FDA (Zithromax IV); CDC 2021"
   },
   {
    "i": "Exacerbación bacteriana de EPOC y sinusitis bacteriana aguda",
@@ -52,17 +73,44 @@
     "hi": 10,
     "int": "una vez al día por 3 días",
     "maxd": "500 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, tabletas y suspensión)"
   },
   {
    "i": "Otitis media aguda (desde 6 meses)",
    "a": "No aplica en adultos.",
-   "p": "30 mg/kg en dosis única, o 10 mg/kg al día por 3 días, o 10 mg/kg el día 1 y 5 mg/kg/día los días 2 a 5."
+   "p": "30 mg/kg en dosis única, o 10 mg/kg al día por 3 días, o 10 mg/kg el día 1 y 5 mg/kg/día los días 2 a 5.",
+   "f": "Etiqueta FDA (DailyMed, tabletas y suspensión)",
+   "k": {
+    "lo": 10,
+    "hi": 10,
+    "int": "una vez al día por 3 días (o 30 mg/kg dosis única)",
+    "maxd": "500 mg por dosis (1.500 mg en dosis única)"
+   }
   },
   {
-   "i": "Uretritis, cervicitis y úlcera genital por Chlamydia, gonococo o chancroide",
-   "a": "Uretritis o cervicitis no gonocócica y chancroide: 1 g en dosis única. Gonocócica: 2 g en dosis única.",
-   "p": "—"
+   "i": "Infecciones de transmisión sexual: clamidia, uretritis no gonocócica, chancroide; gonococo solo en alérgicos a cefalosporinas",
+   "a": "Etiqueta: uretritis o cervicitis no gonocócica y chancroide 1 g VO dosis única; gonocócica 2 g VO dosis única.\nCDC 2021 (cambia la práctica):\n- Clamidia: de elección doxiciclina 100 mg cada 12 h por 7 días; azitromicina 1 g VO dosis única es alternativa, y es la de elección en el embarazo.\n- Uretritis no gonocócica: alternativa 1 g dosis única, o 500 mg el día 1 y 250 mg al día por 4 días.\n- Gonococo: el tratamiento es ceftriaxona 500 mg IM; la azitromicina sola ya no se usa. Solo en alergia a cefalosporinas: gentamicina 240 mg IM más azitromicina 2 g VO, ambas en dosis única.\n- M. genitalium sensible a macrólidos: tras 7 días de doxiciclina, azitromicina 1 g el primer día y luego 500 mg al día por 3 días (2,5 g en total).",
+   "p": "Clamidia (CDC 2021):\n- Neonatos (conjuntivitis o neumonía): 20 mg/kg VO una vez al día por 3 días (vigila estenosis del píloro en <6 semanas).\n- <45 kg: de elección eritromicina 50 mg/kg/día en 4 dosis por 14 días (datos limitados con azitromicina).\n- ≥45 kg: 1 g VO dosis única.",
+   "f": "Etiqueta FDA; CDC 2021"
+  },
+  {
+   "i": "Tos ferina: tratamiento y profilaxis posexposición (de elección en menores de 1 mes) (uso fuera de etiqueta, según CDC)",
+   "a": "500 mg VO el día 1 y 250 mg al día los días 2 a 5.",
+   "p": "- <6 meses: 10 mg/kg una vez al día por 5 días (de elección en <1 mes; vigila estenosis del píloro).\n- ≥6 meses: 10 mg/kg el día 1 (máximo 500 mg) y 5 mg/kg al día los días 2 a 5 (máximo 250 mg).",
+   "k": {
+    "lo": 10,
+    "hi": 10,
+    "int": "una vez al día",
+    "maxd": "500 mg el día 1; 250 mg/día después (≥6 meses)"
+   },
+   "f": "CDC (MMWR 2005)"
+  },
+  {
+   "i": "Profilaxis primaria de complejo Mycobacterium avium en VIH (CD4 <50 sin TAR supresor) (según guía NIH/CDC/IDSA)",
+   "a": "1.200 mg VO una vez por semana (de elección) o 600 mg VO dos veces por semana. Descarta MAC diseminado antes. No se indica si inicia TAR de inmediato.",
+   "p": "Ver guía pediátrica de infecciones oportunistas.",
+   "f": "Guía NIH/CDC/IDSA de infecciones oportunistas"
   }
  ],
  "aj": {
@@ -143,9 +191,29 @@
    "t": "Etiqueta de azitromicina tabletas (DailyMed, A-S Medication Solutions, Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c4861f2-825e-4e3b-9907-9658a849079e",
    "b": "dosis adulto y pediátrica, contraindicaciones, interacciones, embarazo, lactancia, advertencias"
+  },
+  {
+   "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
+   "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
+   "b": "clamidia, gonococo en alérgicos, uretritis no gonocócica, M. genitalium, dosis en embarazo, niños y neonatos"
+  },
+  {
+   "t": "Recommended Antimicrobial Agents for the Treatment and Postexposure Prophylaxis of Pertussis (CDC, MMWR 2005;54 RR-14)",
+   "u": "https://Www.cdc.gov/mmwr/PDF/rr/rr5414.pdf",
+   "b": "dosis de tos ferina por edad"
+  },
+  {
+   "t": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: primary prophylaxis (NIH/CDC/IDSA, clinicalinfo.hiv.gov)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/primary-prophylaxis-adult-adolescent-oi.pdf",
+   "b": "profilaxis primaria de MAC"
+  },
+  {
+   "t": "Etiqueta de Zithromax IV (azitromicina para inyección) (Pfizer, revisada 7/2026)",
+   "u": "https://labeling.pfizer.com/showlabeling.aspx?id=513",
+   "b": "dosis IV de NAC y EPI con paso a vía oral, reconstitución, dilución, tiempos de infusión, estabilidad, uso pediátrico IV"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01FA10"
@@ -184,5 +252,6 @@
   ],
   "mas": 46,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Vial IV de 500 mg: reconstituye con 4,8 mL de agua estéril (100 mg/mL), usando jeringa de 5 mL no automatizada; estable 24 h por debajo de 30 °C. Diluye a 1 mg/mL (en 500 mL) o 2 mg/mL (en 250 mL) en SSN 0,9 %, DAD 5 % o lactato de Ringer (otras fuentes para los diluyentes); estable 24 h a ≤30 °C o 7 días refrigerada. No agregues otros fármacos ni los pases por la misma línea a la vez."
 }

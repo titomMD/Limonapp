@@ -39,17 +39,26 @@
   {
    "i": "Hipertensión grave (inyectable, hospitalizados y en decúbito)",
    "a": "Bolos repetidos: 20 mg IV lento en 2 min; mide la presión antes y a los 5 y 10 min. Luego 40 u 80 mg cada 10 min hasta lograr la presión buscada o un total de 300 mg. El efecto máximo suele llegar a los 5 min. Infusión continua: 200 mg en 200 mL (1 mg/mL) a 2 mL/min, o en 250 mL (≈2 mg/3 mL) a 3 mL/min, ajustando según la presión; la dosis eficaz total suele estar entre 50 y 200 mg. Mantén al paciente en decúbito y comprueba que tolera estar de pie antes de dejarlo caminar.",
-   "p": "La seguridad y eficacia en niños no se han establecido (etiqueta)."
+   "p": "La seguridad y eficacia en niños no se han establecido (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "Bolo: sin diluir (5 mg/mL), IV lento en 2 min. Infusión: 200 mg (40 mL) en 160 mL de solución para 200 mL (1 mg/mL), o en 250 mL (≈2 mg/3 mL); compatible con dextrosa al 5 %, solución salina 0,9 %, Ringer lactato y mezclas de dextrosa y salina. Incompatible con bicarbonato de sodio al 5 % y con furosemida en la misma línea. Paciente en decúbito."
   },
   {
    "i": "Hipertensión crónica (tabletas)",
    "a": "Inicio 100 mg dos veces al día; sube en pasos de 100 mg dos veces al día cada 2 a 3 días. Mantenimiento habitual 200 a 400 mg dos veces al día; en hipertensión grave 1.200 a 2.400 mg al día. Ancianos: muchos requieren solo 100 a 200 mg dos veces al día. Después del IV: 200 mg y otra de 200 a 400 mg 6 a 12 h después.",
-   "p": "No se han establecido en niños."
+   "p": "No se han establecido en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Urgencia hipertensiva en el embarazo o la preeclampsia (uso habitual)",
-   "a": "Los protocolos obstétricos usan el mismo esquema IV (20 mg y luego 40 y 80 mg cada 10 min, con tope total en 220 a 300 mg según el protocolo; otras fuentes, no contrastado aquí). La etiqueta no trae indicación específica en el embarazo.",
-   "p": "—"
+   "i": "Hipertensión grave aguda en el embarazo o el posparto (PAS ≥160 o PAD ≥110 mmHg sostenida 15 min o más) (uso de primera línea según ACOG; la etiqueta no trae indicación obstétrica)",
+   "a": "Trata en 30 a 60 min desde la confirmación. 20 mg IV en 2 min y mide la presión a los 10 min. Si sigue ≥160/110: 40 mg IV en 2 min y mide a los 10 min. Si sigue: 80 mg IV en 2 min y mide a los 10 min. Si persiste tras 80 mg, cambia a hidralazina IV (o a otro agente si está contraindicada). No lo des si la frecuencia materna es <60 lpm. Meta habitual: 140 a 150/90 a 100 mmHg. Monitoreo de presión, pulso y respiración cada 10 min la primera hora, luego cada 15 min por 1 h, cada 30 min por 1 h y cada hora por 4 h. Si no responde a dosis sucesivas adecuadas, consulta a medicina materno fetal, anestesia o cuidado intensivo.",
+   "pr": "Bolo sin diluir en 2 min. Evítalo como primera opción si hay asma, cardiopatía o falla cardíaca (ahí se prefiere hidralazina) y si no hay vía IV (nifedipino oral).",
+   "f": "Protocolo UIHC 2020 basado en ACOG"
+  },
+  {
+   "i": "Hipertensión crónica en el embarazo (primera línea según ACOG)",
+   "a": "Dos veces al día, hasta 2.400 mg al día (ACOG 2019); inicio habitual 100 mg dos veces al día con aumentos según la presión (etiqueta). Evítalo si hay asma, cardiopatía estructural, función cardíaca reducida, bloqueo cardíaco o bradicardia. Iniciar tratamiento con PAS ≥160 o PAD ≥110 (antes si hay comorbilidad o daño renal); meta 120 a 159/80 a 109 mmHg.",
+   "f": "ACOG 2019 (resumen AAFP)"
   }
  ],
  "aj": {
@@ -148,9 +157,19 @@
    "t": "Etiqueta de labetalol inyectable (DailyMed, Hospira, Inc., Sep 14, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=abfc6b75-1ed5-41f1-0484-4597488237bc",
    "b": "dosis IV en hipertensión grave, bolos e infusión"
+  },
+  {
+   "t": "Emergent Therapy for Acute-Onset, Severe Hypertension during Pregnancy and the Postpartum Period (UIHC, basado en ACOG CO 692, oct 2020)",
+   "u": "https://www.healthcare.uiowa.edu/familymedicine/fpinfo/OB/OB2020/Severe%20HTN%20Pregnancy%2010.28.2020.pdf",
+   "b": "algoritmo IV 20, 40, 80 mg cada 10 min, cambio a hidralazina, monitoreo"
+  },
+  {
+   "t": "Managing Chronic Hypertension in Pregnant Women: ACOG Practice Bulletin 203 (AAFP, 15 dic 2019)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2019/1215/p782.html",
+   "b": "labetalol de primera línea en hipertensión crónica del embarazo, hasta 2.400 mg al día"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C07AG01"

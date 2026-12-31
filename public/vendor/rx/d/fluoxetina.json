@@ -25,63 +25,146 @@
   "serotoninergico",
   "cyp"
  ],
- "mech": "Inhibe la recaptación de serotonina. Su metabolito activo (norfluoxetina) tiene una vida media de hasta 1 a 2 semanas, lo que hace casi nula la abstinencia, pero deja interacciones activas semanas después de suspender. Inhibe CYP2D6.",
+ "mech": "Inhibidor selectivo de la recaptación de serotonina (ISRS). Su metabolito activo, la norfluoxetina, tiene una vida media muy larga, por eso la abstinencia al suspender es rara pero las interacciones duran semanas después de la última dosis. Es un inhibidor potente de CYP2D6 (sube niveles de tricíclicos, antiarrítmicos, betabloqueadores y bloquea la activación de codeína, tramadol y tamoxifeno).",
  "ind": [
   {
-   "i": "Depresión, TOC, bulimia y pánico",
-   "a": "20 mg VO cada mañana; subir a 40 a 60 mg si hace falta (máximo 80 mg). Bulimia: 60 mg al día.",
-   "p": "Depresión en mayores de 8 años: 10 a 20 mg al día; subir con cuidado."
+   "i": "Depresión mayor (agudo y mantenimiento)",
+   "a": "20 mg VO al día en la mañana. Si no hay respuesta tras varias semanas, subir. Máximo 80 mg al día. El efecto completo puede tardar 4 semanas o más.",
+   "p": "8 a 18 años (no establecido en menores de 8 años): iniciar 10 o 20 mg al día. Si se inicia con 10 mg, subir a 20 mg tras 1 semana. En niños de menor peso se puede dejar en 10 mg al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Trastorno obsesivo compulsivo (agudo y mantenimiento)",
+   "a": "20 mg al día en la mañana; rango usual 20 a 60 mg al día. Máximo 80 mg al día. El efecto completo puede tardar 5 semanas o más.",
+   "p": "7 a 17 años (no establecido en menores de 7 años):\n- Mayor peso: iniciar 10 mg al día, subir a 20 mg a las 2 semanas; rango 20 a 60 mg al día.\n- Menor peso: iniciar 10 mg al día; rango 20 a 30 mg al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Bulimia nerviosa (atracones y vómito, agudo y mantenimiento)",
+   "a": "60 mg al día en la mañana; puede titularse en varios días. No se estudiaron dosis mayores de 60 mg.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Trastorno de pánico, con o sin agorafobia",
+   "a": "10 mg al día; subir a 20 mg tras 1 semana. Rango 10 a 60 mg al día (no se evaluaron más de 60 mg).",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Depresión del trastorno bipolar tipo I, combinada con olanzapina (la fluoxetina sola no está indicada)",
+   "a": "Olanzapina 5 mg más fluoxetina 20 mg una vez en la noche. Ajustar fluoxetina 20 a 50 mg y olanzapina 5 a 12,5 mg.\nCon riesgo de hipotensión, hepatopatía o metabolismo lento: olanzapina 2,5 a 5 mg más fluoxetina 20 mg y titular despacio.",
+   "p": "10 a 17 años: olanzapina 2,5 mg más fluoxetina 20 mg en la noche. No se evaluó más de olanzapina 12 mg con fluoxetina 50 mg.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Depresión resistente (sin respuesta a dos antidepresivos adecuados en el episodio actual), combinada con olanzapina",
+   "a": "Olanzapina 5 mg más fluoxetina 20 mg una vez en la noche. Ajustar fluoxetina 20 a 50 mg y olanzapina 5 a 20 mg. No se evaluó más de olanzapina 18 mg con fluoxetina 75 mg.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo.",
-  "h": "Reducir la dosis o espaciar.",
-  "e": "Se usa si es necesario.",
-  "l": "Evitar si es posible (vida media larga).",
-  "g": "Iniciar bajo."
+  "r": "Sin ajuste fijo en la etiqueta.",
+  "h": "Usar dosis menor o menos frecuente.",
+  "e": "Uso al final del embarazo se asocia a hipertensión pulmonar persistente del recién nacido y síndrome de adaptación neonatal; en el mes previo al parto, algo más de hemorragia posparto (menos de 2 veces). Valorar el riesgo de recaída si se suspende.",
+  "l": "Pasa a la leche. Por la vida media larga suya y de la norfluoxetina, suele preferirse sertralina en lactancia (sin verificar).",
+  "g": "Dosis menor o menos frecuente; más riesgo de hiponatremia."
  },
  "ci": [
-  "IMAO en los 14 días previos (esperar 5 semanas después de suspender fluoxetina antes de dar un IMAO)",
-  "Pimozida y tioridazina"
+  "IMAO psiquiátricos a la vez, en los 14 días tras suspender un IMAO, o iniciar un IMAO antes de 5 semanas de suspender la fluoxetina",
+  "Iniciar fluoxetina en paciente con linezolid o azul de metileno IV",
+  "Pimozida y tioridazina (QT; la tioridazina no se da hasta 5 semanas después)",
+  "Hipersensibilidad"
  ],
  "fr": [
   "Náuseas",
   "Insomnio",
   "Cefalea",
-  "Ansiedad",
-  "Disfunción sexual"
+  "Ansiedad o nerviosismo",
+  "Disfunción sexual",
+  "Pérdida de apetito y de peso",
+  "Temblor"
  ],
  "gr": [
   "Síndrome serotoninérgico",
-  "Hiponatremia",
-  "Sangrado",
+  "Prolongación del QT y torsades",
+  "Sangrado (más con AINE, aspirina, anticoagulantes)",
+  "Hiponatremia por SIADH",
+  "Glaucoma de ángulo cerrado",
+  "Viraje a manía o hipomanía",
+  "Convulsiones",
+  "Exantema y reacciones alérgicas",
   "Ideación suicida en menores de 25 años"
  ],
  "it": [
   [
-   "Tamoxifeno y codeína",
-   "inhibe CYP2D6 y reduce su activación"
+   "IMAO, linezolid, azul de metileno",
+   "Contraindicado: síndrome serotoninérgico"
   ],
   [
-   "Tramadol, IMAO, triptanes",
-   "síndrome serotoninérgico"
+   "Tramadol, triptanes, otros ISRS, IRSN, litio, fentanilo",
+   "Síndrome serotoninérgico"
   ],
   [
-   "Warfarina y AINE",
-   "más sangrado"
+   "Tricíclicos, antiarrítmicos 1C y otros sustratos de CYP2D6",
+   "Suben sus niveles; bajar la dosis del tricíclico y medir niveles"
+  ],
+  [
+   "Tamoxifeno, codeína y tramadol",
+   "Menos activación por bloqueo de CYP2D6"
+  ],
+  [
+   "Pimozida, tioridazina y otros que prolongan el QT",
+   "Riesgo de arritmia"
+  ],
+  [
+   "Warfarina, AINE, aspirina, antiagregantes",
+   "Más sangrado; vigilar INR"
+  ],
+  [
+   "Fármacos muy unidos a proteínas",
+   "Desplazamiento y efectos adversos"
   ]
  ],
  "pres": [
-  "Cápsulas y tabletas 20 mg",
-  "Solución oral 20 mg/5 mL"
+  "Cápsulas 20 mg",
+  "Tabletas 20 mg",
+  "Solución oral 20 mg/5 mL",
+  "Cápsulas 10 y 40 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de fluoxetina cápsulas (DailyMed, Aurobindo / Major Pharmaceuticals, revisión feb 2024, actualizada ago 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76b264ce-2a13-4511-8e21-4ffad0a327f9",
+   "b": "todas las indicaciones y dosis de adultos y niños, combinación con olanzapina, IMAO, contraindicaciones, advertencias, embarazo, metabolismo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral buena; se toma con o sin comida",
+  "vm": "Fluoxetina y norfluoxetina tienen vidas medias de eliminación largas: los cambios de dosis tardan varias semanas en reflejarse en plasma",
+  "met": "Hepático por CYP2D6 a norfluoxetina (activa); inhibe con potencia CYP2D6. Muy unida a proteínas",
+  "el": "Lenta; en hepatopatía se acumula (usar dosis menor o espaciada)"
+ },
+ "pre": "Advertencia en recuadro: aumento del riesgo de pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes; vigilar al inicio y con cambios de dosis. No aprobada en menores de 7 años. Descartar trastorno bipolar antes de iniciar. Si urge linezolid o azul de metileno: suspender la fluoxetina y vigilar síndrome serotoninérgico 5 semanas o hasta 24 h después de la última dosis del otro fármaco.",
+ "mon": [
+  "Ideación suicida y conducta en las primeras semanas",
+  "Sodio en ancianos o con diuréticos",
+  "EKG si hay factores de riesgo de QT",
+  "Peso en niños"
+ ],
+ "pe": [
+  "Por la norfluoxetina no necesita desmonte largo, pero hay que esperar 5 semanas antes de iniciar un IMAO.",
+  "Es el ISRS con más aprobación pediátrica (depresión desde los 8 años y TOC desde los 7).",
+  "Por ser un inhibidor fuerte de CYP2D6, cuidado con codeína, tramadol, tamoxifeno y metoprolol."
+ ],
+ "et": "De su estructura: «flu» por el grupo trifluorometilo y «-oxetina», raíz de la OMS de varios inhibidores de recaptación con esqueleto fenoxifenilpropilamina (fluoxetina, atomoxetina, duloxetina, reboxetina).",
  "co": {
   "q": [
    "N06AB03"

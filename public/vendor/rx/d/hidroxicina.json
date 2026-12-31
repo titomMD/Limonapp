@@ -1,0 +1,176 @@
+{
+ "id": "hidroxicina",
+ "n": "Hidroxicina",
+ "g": [
+  "Hidroxicina",
+  "hidroxizina",
+  "Atarax",
+  "Vistaril",
+  "Hiderax"
+ ],
+ "atc": [
+  "N05BB01"
+ ],
+ "cl": "Antihistamínico H1 piperazínico de primera generación (ansiolítico, antipruriginoso y sedante)",
+ "mc": "antih1_sed",
+ "us": [
+  "sedacion",
+  "alergia",
+  "nausea"
+ ],
+ "es": [
+  "psiq",
+  "derma",
+  "medint",
+  "pediatria",
+  "anest"
+ ],
+ "via": [
+  "vo",
+  "im"
+ ],
+ "al": [
+  "qt",
+  "depresor_snc",
+  "anticolinergico"
+ ],
+ "et": "«Hidroxi-» por su grupo hidroxilo; el sufijo «-izina» la ubica entre las piperazinas. La cetirizina es su metabolito activo, por eso hay alergia cruzada entre ambas.",
+ "mech": "Bloquea el receptor H1 en la periferia (prurito, habones) y en el SNC (sedación, efecto ansiolítico no benzodiacepínico). Tiene además efecto anticolinérgico y antiemético.",
+ "pk": {
+  "abs": "Oral rápida; efecto a los 15 a 30 min",
+  "vm": "La etiqueta consultada no la da",
+  "met": "Hepático; su metabolito activo es la cetirizina",
+  "el": "La excreción renal no se ha determinado (etiqueta)"
+ },
+ "ind": [
+  {
+   "i": "Ansiedad y tensión (psiconeurosis) y como coadyuvante cuando hay ansiedad en enfermedad orgánica",
+   "a": "50 a 100 mg VO cuatro veces al día. La eficacia más allá de 4 meses no se ha evaluado: reevalúa periódicamente.",
+   "p": "Menores de 6 años: 50 mg al día en dosis divididas. Mayores de 6 años: 50 a 100 mg al día en dosis divididas.",
+   "f": "Etiqueta FDA (tabletas)"
+  },
+  {
+   "i": "Prurito por alergias (urticaria crónica, dermatitis atópica y de contacto) y prurito mediado por histamina",
+   "a": "25 mg VO tres o cuatro veces al día.",
+   "p": "Menores de 6 años: 50 mg al día en dosis divididas. Mayores de 6 años: 50 a 100 mg al día en dosis divididas.",
+   "f": "Etiqueta FDA (tabletas)"
+  },
+  {
+   "i": "Sedación como premedicación y después de la anestesia general; coadyuvante pre y posoperatorio (y pre y posparto) para reducir opioides",
+   "a": "VO: 50 a 100 mg. IM: 25 a 100 mg. Reduce la dosis de opioides y barbitúricos que se den juntos.",
+   "p": "VO: 0,6 mg/kg. IM (pre y posoperatorio): 0,5 mg por libra (≈1,1 mg/kg).",
+   "k": {
+    "lo": 0.6,
+    "hi": 0.6,
+    "int": "dosis única VO de premedicación (IM ≈1,1 mg/kg)",
+    "maxd": "dosis adulta 50 a 100 mg"
+   },
+   "pr": "IM profunda, ver preparación.",
+   "f": "Etiqueta FDA (tabletas e inyectable IM)"
+  },
+  {
+   "i": "Emergencias psiquiátricas o emocionales en adultos, incluido el alcoholismo agudo (agitación, abstinencia, delirium tremens) (IM)",
+   "a": "50 a 100 mg IM de inmediato y luego cada 4 a 6 h según necesidad; pasa a VO en cuanto se pueda.",
+   "p": "Sin dosis pediátrica en la etiqueta para esta indicación.",
+   "pr": "IM profunda, ver preparación.",
+   "f": "Etiqueta FDA (inyectable IM)"
+  },
+  {
+   "i": "Náuseas y vómito (excepto los del embarazo) (IM)",
+   "a": "25 a 100 mg IM.",
+   "p": "0,5 mg por libra (≈1,1 mg/kg) IM.",
+   "k": {
+    "lo": 1.1,
+    "hi": 1.1,
+    "int": "dosis IM",
+    "maxd": "dosis adulta 25 a 100 mg"
+   },
+   "pr": "IM profunda, ver preparación.",
+   "f": "Etiqueta FDA (inyectable IM)"
+  }
+ ],
+ "aj": {
+  "r": "La excreción renal no se ha determinado: elige la dosis con cuidado y empieza bajo.",
+  "h": "Empieza en el extremo bajo del rango.",
+  "e": "Contraindicada en el embarazo temprano (anomalías fetales en roedores a dosis altas y datos humanos insuficientes).",
+  "l": "La etiqueta no la recomienda en madres que amamantan.",
+  "g": "Inicia en el extremo bajo: más confusión y sedación excesiva."
+ },
+ "ci": [
+  "Hipersensibilidad a la hidroxicina, la cetirizina o la levocetirizina",
+  "QT prolongado",
+  "Embarazo temprano",
+  "Inyección IV, subcutánea o intraarterial"
+ ],
+ "fr": [
+  "Somnolencia",
+  "Boca seca",
+  "Cefalea",
+  "Mareo"
+ ],
+ "gr": [
+  "Prolongación del QT y torsades de pointes",
+  "Pustulosis exantemática generalizada aguda (PEGA)",
+  "Necrosis, gangrena y daño tisular con inyección no IM",
+  "Convulsiones e hipersedación en sobredosis"
+ ],
+ "it": [
+  [
+   "Opioides, barbitúricos, meperidina, alcohol y otros depresores",
+   "Los potencia: reduce sus dosis"
+  ],
+  [
+   "Fármacos que prolongan el QT (amiodarona, sotalol, macrólidos, quinolonas, ondansetrón, metadona, citalopram, antipsicóticos)",
+   "Más riesgo de arritmia"
+  ]
+ ],
+ "mon": [
+  "ECG si hay cardiopatía, alteración electrolítica o fármacos que alargan el QT",
+  "Piel: suspende ante rash pustuloso",
+  "Sedación"
+ ],
+ "ant": "No hay antídoto; soporte con monitoreo del QT. La hemodiálisis sirve poco.",
+ "pre": "Inyectable solo IM: nunca IV, subcutáneo ni intraarterial (necrosis y gangrena que han requerido injertos o amputación). Riesgo de QT prolongado con otros factores de riesgo.",
+ "prep": "Inyectable 25 o 50 mg/mL, sin diluir. Inyecta bien dentro de un músculo grande, con aspiración previa: en adultos glúteo superoexterno o cara lateral del muslo; en niños, preferiblemente el vasto lateral (el glúteo solo si es necesario, por riesgo de lesión del ciático). El deltoides solo si está bien desarrollado. Fotoprotege.",
+ "pres": [
+  "Tabletas 25 mg y 50 mg (según el producto)",
+  "Jarabe (según el producto)",
+  "Solución inyectable IM 25 mg/mL y 50 mg/mL"
+ ],
+ "com": [
+  "Atarax",
+  "Vistaril"
+ ],
+ "pe": [
+  "Es útil para el prurito nocturno porque seda; en ancianos esa misma sedación y el efecto anticolinérgico son el problema.",
+  "Si hubo PEGA o alergia a la hidroxicina, evita también la cetirizina y la levocetirizina."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de hidroxicina clorhidrato tabletas (DailyMed, A-S Medication Solutions, 02/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1350964e-663e-4a50-8c4c-cda371a694a0",
+   "b": "indicaciones y dosis orales en adultos y niños, ancianos, contraindicaciones, QT, PEGA, interacciones, embarazo, lactancia"
+  },
+  {
+   "t": "Etiqueta de hidroxicina clorhidrato inyectable IM (ref. 116216, 2024; vía RxReasoner)",
+   "u": "https://www.rxreasoner.com/monographs/hydroxyzine-sol/usage",
+   "b": "dosis IM por indicación en adultos y niños"
+  },
+  {
+   "t": "Hydroxyzine Injection Prescribing Information (American Regent, rev. 10/2016; vía Drugs.com)",
+   "u": "https://drugs.com/pro/hydroxyzine-injection.html",
+   "b": "indicaciones IM, vía exclusivamente IM, necrosis, contraindicaciones"
+  },
+  {
+   "t": "Etiqueta de hidroxicina inyectable 50 mg/mL (Henry Schein; vía NDC List)",
+   "u": "https://ndclist.com/ndc/0404-9878/label",
+   "b": "técnica de inyección IM y sitios en adultos y niños"
+  }
+ ],
+ "rev": "2026-12-30"
+}

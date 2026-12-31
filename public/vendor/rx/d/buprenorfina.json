@@ -29,31 +29,52 @@
  ],
  "al": [
   "depresor_snc",
-  "cyp"
+  "cyp",
+  "abuso",
+  "qt"
  ],
- "mech": "Agonista parcial del receptor μ con gran afinidad y disociación lenta. Tiene techo para la depresión respiratoria, pero puede desplazar a otros opioides y precipitar abstinencia; la naloxona la revierte con dificultad.",
+ "mech": "Agonista parcial del receptor μ con afinidad muy alta y disociación lenta, y antagonista del κ. Por ser parcial tiene efecto techo en la depresión respiratoria (aunque con benzodiacepinas o alcohol puede ser mortal). Por su gran afinidad desplaza a otros opioides: si el paciente tiene un agonista pleno en el cuerpo puede precipitar abstinencia, y la naloxona la revierte con dificultad (se necesitan dosis altas y repetidas). Su efecto prolongado permite una toma al día en la dependencia y parches semanales en dolor crónico.",
  "ind": [
   {
-   "i": "Dolor moderado a grave",
-   "a": "Sublingual 0,2 a 0,4 mg cada 6 a 8 h; IV o IM 0,3 mg cada 6 a 8 h. Parche transdérmico 5, 10 o 20 mcg/h cada 7 días.",
-   "p": "IV o IM 3 a 6 mcg/kg cada 6 a 8 h en mayores de 2 años."
+   "i": "Dolor lo bastante intenso como para requerir un opioide (inyectable IV o IM)",
+   "a": "0,3 mg (1 mL) IM profunda o IV lenta en al menos 2 min, cada 6 h según necesidad. Puede repetirse hasta 0,3 mg a los 30 a 60 min de la primera dosis y luego solo según necesidad. Ocasionalmente dosis únicas de hasta 0,6 mg, solo IM y en adultos sin alto riesgo. Dosis mínima en pacientes de alto riesgo o con otros depresores; extrema cautela por vía IV.",
+   "p": "2 a 12 años: 2 a 6 mcg/kg cada 4 a 6 h; no pasar de 6 mcg/kg por dosis ni repetir a los 30 a 60 min. Menores de 2 años: sin datos para recomendar dosis.",
+   "pr": "IV lenta en al menos 2 min; IM profunda.",
+   "f": "Etiqueta FDA (buprenorfina inyectable, Hospira, rev 12/2025)"
   },
   {
-   "i": "Dependencia de opioides (especialista)",
-   "a": "Sublingual 2 a 4 mg el primer día, con abstinencia leve ya instalada; mantenimiento 8 a 16 mg al día."
+   "i": "Dolor moderado a intenso por vía sublingual (tabletas de 0,2 mg; producto europeo)",
+   "a": "Adultos y mayores de 12 años: 0,2 a 0,4 mg sublingual cada 6 a 8 h o según necesidad; inicio recomendado 0,2 a 0,4 mg cada 8 h.",
+   "p": "Menores de 12 años, cada 6 a 8 h: 16 a 25 kg, 0,1 mg; 25 a 37,5 kg, 0,1 a 0,2 mg; 37,5 a 50 kg, 0,2 a 0,3 mg. No apta por vía sublingual en menores de 6 años.",
+   "pr": "Disolver bajo la lengua sin tragar ni masticar.",
+   "f": "Ficha técnica británica (Buprenorphine G.L. Pharma 200 mcg sublingual, MHRA/emc, oct 2026)"
+  },
+  {
+   "i": "Dolor intenso y persistente que requiere opioide diario y prolongado (parche transdérmico de 7 días)",
+   "a": "Sin opioides previos o con menos de 30 mg/día de morfina oral equivalente: 5 mcg/h. Con 30 a 80 mg/día: bajar el opioide a no más de 30 mg/día en hasta 7 días y empezar 10 mcg/h. Con más de 80 mg/día, 20 mcg/h puede no bastar: considerar otro analgésico. Ajustar cada 72 h como mínimo en pasos de 5, 7,5 o 10 mcg/h, con no más de 2 parches; máximo 20 mcg/h (prolongación del QT). No es para uso según necesidad.",
+   "p": "Seguridad y eficacia no establecidas en menores de 18 años.",
+   "pr": "Parche de 7 días en brazo superior externo, pecho, espalda alta o costado; rotar entre 8 sitios y esperar 21 días para repetir el mismo sitio. Evitar calor directo (sube los niveles 26 a 55 %).",
+   "f": "Etiqueta FDA (Butrans, rev 12/2023)"
+  },
+  {
+   "i": "Dependencia de opioides (trastorno por uso de opioides): inducción y mantenimiento sublingual",
+   "a": "Inducción: primera dosis solo con signos objetivos de abstinencia moderada y no antes de 4 h tras el último opioide de acción corta (heroína) o, en general, 24 h tras metadona u otro de acción larga. Titular rápido con incrementos de 2 a 4 mg; esquema estudiado: 8 mg el día 1 y 16 mg el día 2. Mantenimiento: 4 a 24 mg al día, objetivo habitual 16 mg una vez al día, ajustando de 2 en 2 o de 4 en 4 mg; más de 24 mg no da beneficio adicional. Para mantenimiento se prefiere buprenorfina con naloxona.",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "f": "Etiqueta FDA (buprenorfina sublingual, Sun Pharma, 2024)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste en insuficiencia renal.",
-  "h": "Cautela y dosis menores en insuficiencia hepática moderada a grave.",
-  "e": "Usar solo si el beneficio supera el riesgo.",
-  "l": "Compatible a dosis habituales.",
-  "g": "Sin ajuste fijo."
+  "r": "Inyectable: se excreta en parte por riñón, considera vigilar la función renal (etiqueta, sin cifras). Sin ajuste fijo.",
+  "h": "Inyectable: actividad aumentada o prolongada, usar con cautela. Sublingual en dependencia: leve sin cambios; moderada o grave, niveles más altos, vigilar toxicidad; grave, reducir a la mitad la dosis de inicio y los incrementos. Parche: no evaluado en falla grave, considerar otro analgésico. Sublingual analgésico: reducir la dosis según corresponda.",
+  "e": "Datos humanos insuficientes para el dolor; en la dependencia no se ha visto más riesgo de malformaciones y se favorece continuar el tratamiento (el trastorno sin tratar es más riesgoso). Se espera abstinencia neonatal tratable: observar al recién nacido. Puede requerir ajustes en el embarazo y posparto.",
+  "l": "Inyectable para dolor: no se aconseja amamantar (etiqueta). En la dependencia, pasa a la leche en niveles bajos (menos de 1 % de la dosis): vigila somnolencia y respiración del lactante.",
+  "g": "Empezar por el extremo bajo y titular despacio; vigilar depresión del SNC y respiratoria."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Depresión respiratoria grave",
-  "Íleo paralítico"
+  "Depresión respiratoria significativa",
+  "Asma bronquial aguda o grave en un entorno sin monitoreo ni equipo de reanimación",
+  "Obstrucción digestiva conocida o sospechada, incluido el íleo paralítico",
+  "Hipersensibilidad a la buprenorfina"
  ],
  "fr": [
   "Náuseas",
@@ -63,36 +84,77 @@
   "Cefalea"
  ],
  "gr": [
-  "Depresión respiratoria (con benzodiacepinas o alcohol)",
-  "Hepatotoxicidad",
-  "Síndrome de abstinencia precipitado en dependientes de otros opioides"
+  "Depresión respiratoria potencialmente mortal, sobre todo con benzodiacepinas o alcohol (recuadro)",
+  "Adicción, abuso y mal uso (recuadro)",
+  "Síndrome de abstinencia neonatal (recuadro)",
+  "Abstinencia precipitada en dependientes de agonistas plenos",
+  "Prolongación del QT (parches de más de 20 mcg/h)",
+  "Hepatitis y lesión hepática",
+  "Síndrome serotoninérgico con serotoninérgicos"
  ],
  "it": [
   [
-   "Benzodiacepinas y alcohol",
-   "riesgo de depresión respiratoria"
+   "Benzodiacepinas, alcohol y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria, coma y muerte (recuadro)"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "aumentan los niveles"
+   "Inhibidores de CYP3A4 (eritromicina, ketoconazol, ritonavir)",
+   "Suben la buprenorfina"
+  ],
+  [
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Bajan la buprenorfina"
   ],
   [
    "Agonistas μ plenos",
-   "pueden perder efecto o precipitar abstinencia"
+   "Puede bloquear su efecto o precipitar abstinencia"
+  ],
+  [
+   "Nalbufina, butorfanol, pentazocina",
+   "Evitar la combinación"
+  ],
+  [
+   "IMAO",
+   "No recomendado durante ni en los 14 días siguientes"
+  ],
+  [
+   "Fármacos que prolongan el QT",
+   "Riesgo desconocido; vigilar ECG"
   ]
  ],
  "pres": [
-  "Ampolla 0,3 mg/mL",
-  "Tabletas sublinguales 0,2 y 0,4 mg y 2 y 8 mg",
-  "Parches 5, 10 y 20 mcg/h"
+  "Solución inyectable 0,3 mg/mL (ampolla de 1 mL)",
+  "Tabletas sublinguales 0,2 mg (dolor) y 2 y 8 mg (dependencia), también combinadas con naloxona",
+  "Parches transdérmicos de 5, 7,5, 10, 15 y 20 mcg/h (7 días)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de buprenorfina clorhidrato inyectable (Pfizer Medical, Hospira, rev 12/2025)",
+   "u": "https://www.pfizermedical.com/buprenorphine",
+   "b": "dosis IV e IM de adultos y niños de 2 a 12 años, poblaciones especiales, contraindicaciones, recuadro, interacciones, QT, farmacocinética"
+  },
+  {
+   "t": "Ficha técnica de Buprenorphine G.L. Pharma 200 microgramos tabletas sublinguales (emc, Reino Unido, rev oct 2026)",
+   "u": "https://www.medicines.org.uk/emc/product/102418/smpc",
+   "b": "dosis sublingual analgésica en adultos y niños por peso"
+  },
+  {
+   "t": "Etiqueta de Butrans (buprenorfina transdérmica) (FDA, Purdue, rev 12/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021306s041lbl.pdf",
+   "b": "dosis del parche, conversión, máximo y QT, aplicación, calor, hepatopatía"
+  },
+  {
+   "t": "Etiqueta de buprenorfina tabletas sublinguales para dependencia de opioides (DailyMed, Sun Pharma, 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2204e135-6a0c-68a2-e063-6394a90ac019",
+   "b": "inducción y mantenimiento, hepatopatía, embarazo, lactancia, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N02AE01"
@@ -101,5 +163,25 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Nombre derivado de su estructura semisintética a partir de la tebaína: «bu-» por el grupo butilo terciario y «-orfina» de morfina; la desarrolló Reckitt & Colman en 1966.",
+ "pk": {
+  "abs": "IM: efecto en unos 15 min, pico a 1 h; sublingual con biodisponibilidad parcial; oral con gran primer paso",
+  "vm": "IV 0,3 mg: 1,2 a 7,2 h (media 2,2 h); duración analgésica de 6 h o más",
+  "met": "Hepático: N-desalquilación por CYP3A4 a norbuprenorfina y glucuronidación",
+  "el": "Heces y orina"
+ },
+ "mon": [
+  "Frecuencia respiratoria y sedación",
+  "Signos de abstinencia en la inducción (escala COWS)",
+  "Pruebas hepáticas en tratamiento prolongado",
+  "ECG si hay riesgo de QT largo"
+ ],
+ "ant": "Naloxona en dosis más altas y repetidas o en infusión, porque la buprenorfina se disocia lento del receptor.",
+ "pre": "Advertencia en recuadro: adicción y mal uso, depresión respiratoria potencialmente mortal, riesgo con benzodiacepinas y síndrome de abstinencia neonatal. En la dependencia, no iniciarla sin abstinencia instalada.",
+ "pe": [
+  "Antes de la primera dosis en dependencia, espera la abstinencia moderada: si no, la precipitas.",
+  "El techo respiratorio desaparece con benzodiacepinas o alcohol.",
+  "La naloxona funciona, pero se necesitan dosis más altas y repetidas."
+ ]
 }

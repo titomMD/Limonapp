@@ -24,53 +24,107 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "Se une a la subunidad α1 del receptor GABA-A y produce sueño sin gran efecto ansiolítico ni miorrelajante. Vida media corta (2 a 3 h).",
+ "mech": "Hipnótico no benzodiacepínico (fármaco Z) que se une con preferencia a los receptores GABA-A que llevan la subunidad α1 (sitio benzodiacepínico) y potencia la apertura del canal de cloro. Por esa selectividad produce sueño con poco efecto ansiolítico, anticonvulsivante o miorrelajante. Acción rápida y corta.",
  "ind": [
   {
-   "i": "Insomnio de conciliación (uso corto)",
-   "a": "5 mg VO (mujeres y ancianos) o 5 a 10 mg (hombres) justo antes de acostarse; máximo 10 mg y solo si quedan 7 a 8 h de sueño."
+   "i": "Insomnio de conciliación, tratamiento a corto plazo (estudios de 4 a 5 semanas)",
+   "a": "Mujeres: 5 mg VO una vez en la noche, justo antes de acostarse y solo si quedan 7 a 8 h antes de despertar.\nHombres: 5 o 10 mg con las mismas condiciones.\nSi 5 mg no sirve, se puede subir a 10 mg. Máximo 10 mg al día, una sola dosis por noche (no repetir la misma noche).\nAncianos o debilitados: 5 mg.\nHepatopatía leve a moderada: 5 mg; evitar en hepatopatía grave.\nCon otros depresores del SNC o inhibidores potentes de CYP3A4 (ketoconazol): considerar dosis menor.\nUsar el menor tiempo posible; reevaluar si el insomnio dura más de 7 a 10 días.",
+   "p": "No recomendado en menores de 18 años: en niños de 6 a 17 años con TDAH no redujo la latencia de sueño y el 7 % tuvo alucinaciones (etiqueta).",
+   "pr": "Tomar con el estómago vacío; con comida o justo después tarda más en actuar.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Máximo 5 mg.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Máximo 5 mg."
+  "r": "Sin ajuste. No se elimina por hemodiálisis.",
+  "h": "Child-Pugh A y B (leve a moderada): 5 mg en la noche. Grave: evitar (puede precipitar encefalopatía hepática).",
+  "e": "Sin señal clara de malformaciones. Al final del tercer trimestre puede causar depresión respiratoria y sedación en el recién nacido; vigilar al neonato.",
+  "l": "Pasa a la leche y puede dar somnolencia excesiva al lactante. La etiqueta sugiere extraer y desechar la leche durante el tratamiento y hasta 23 h después de la dosis.",
+  "g": "5 mg en la noche. Más riesgo de caídas, confusión y sedación al día siguiente."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Apnea del sueño grave",
-  "Insuficiencia respiratoria grave",
-  "Miastenia gravis"
+  "Antecedente de conductas complejas del sueño con zolpidem",
+  "Hipersensibilidad (anafilaxia, angioedema)"
  ],
  "fr": [
-  "Somnolencia",
-  "Mareo",
+  "Somnolencia y mareo",
   "Cefalea",
-  "Amnesia"
+  "Diarrea",
+  "Sensación de drogado",
+  "Amnesia anterógrada"
  ],
  "gr": [
   "Conductas complejas durante el sueño (sonambulismo, conducir dormido)",
-  "Dependencia",
+  "Deterioro psicomotor al día siguiente",
+  "Angioedema y anafilaxia",
+  "Depresión respiratoria con otros depresores",
+  "Empeoramiento de la depresión e ideación suicida",
+  "Abstinencia al suspender de golpe",
   "Caídas y fracturas en ancianos"
  ],
  "it": [
   [
-   "Alcohol, opioides y benzodiacepinas",
-   "sumación"
+   "Alcohol, benzodiacepinas y otros depresores del SNC",
+   "Sedación y deterioro psicomotor aditivos; ajustar dosis. Nunca con alcohol"
+  ],
+  [
+   "Opioides",
+   "Depresión respiratoria, coma y muerte; limitar dosis y duración"
+  ],
+  [
+   "Rifampicina y hierba de San Juan",
+   "Bajan mucho los niveles (rifampicina reduce el AUC 73 %); no recomendado"
+  ],
+  [
+   "Ketoconazol, itraconazol y otros inhibidores de CYP3A4",
+   "Suben los niveles; considerar dosis menor"
+  ],
+  [
+   "Sertralina",
+   "Sube el pico de zolpidem cerca de 43 %"
+  ],
+  [
+   "Imipramina, clorpromazina",
+   "Menos alerta, efecto aditivo"
   ]
  ],
  "pres": [
-  "Tabletas 5 y 10 mg"
+  "Tabletas 10 mg",
+  "Tabletas 5 mg",
+  "Tabletas de liberación prolongada 6,25 y 12,5 mg (no en todos los países)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de zolpidem tartrato tabletas (DailyMed, Sandoz Inc., sep 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0553e26c-f2aa-43aa-adf9-6eb951a501d3",
+   "b": "indicación, dosis por sexo, ancianos y hepatopatía, advertencia en recuadro, contraindicaciones, interacciones, farmacocinética, embarazo, lactancia, pediatría"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Rápida; pico en 1,6 h en ayunas. Con comida baja el pico 25 % y se retrasa el inicio",
+  "vm": "2,5 h (2,9 h en ancianos; cerca de 10 h en cirrosis)",
+  "met": "Hepático (CYP3A4 principalmente) a metabolitos inactivos; unión a proteínas 92,5 %",
+  "el": "Renal, como metabolitos inactivos; no se elimina por hemodiálisis"
+ },
+ "pre": "Advertencia en recuadro: conductas complejas durante el sueño (sonambulismo, conducir dormido, cocinar, otras actividades sin estar despierto), que pueden causar lesiones graves o la muerte, incluso con la primera dosis y a dosis recomendadas. Suspéndelo de inmediato si ocurren. Deterioro al día siguiente: no conducir si no durmió 7 a 8 h. Precaución en apnea del sueño, EPOC, miastenia y depresión.",
+ "mon": [
+  "Conductas complejas del sueño o amnesia",
+  "Somnolencia al día siguiente, sobre todo en mujeres y ancianos",
+  "Duración del tratamiento y signos de dependencia",
+  "Respiración en apnea del sueño o EPOC"
+ ],
+ "pe": [
+  "Las mujeres eliminan el zolpidem más lento: con la misma dosis tienen niveles cerca de 45 % mayores. Por eso la dosis inicial en mujeres es 5 mg.",
+  "Solo se toma si quedan 7 a 8 h de cama; tomarlo a media noche aumenta el riesgo de manejar dormido en la mañana.",
+  "El flumazenil revierte su efecto en sobredosis porque actúa en el sitio benzodiacepínico."
+ ],
+ "ant": "Flumazenil puede revertir la sedación en sobredosis (actúa en el mismo sitio del receptor GABA-A); soporte ventilatorio.",
+ "et": "Nombre derivado de su estructura de imidazopiridina: «zol» por el anillo imidazol y «pid» por la piridina, con el sufijo «-em».",
  "co": {
   "q": [
    "N05CF02"

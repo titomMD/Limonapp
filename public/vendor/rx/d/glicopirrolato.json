@@ -1,0 +1,155 @@
+{
+ "id": "glicopirrolato",
+ "n": "Glicopirrolato",
+ "g": [
+  "Glicopirrolato",
+  "glicopirronio",
+  "glycopyrrolate",
+  "glycopyrronium",
+  "Robinul"
+ ],
+ "atc": [
+  "A03AB02"
+ ],
+ "cl": "Antimuscarínico de amonio cuaternario (no atraviesa la barrera hematoencefálica)",
+ "mc": "antimuscarinico",
+ "us": [
+  "anestesia",
+  "reversion",
+  "arritmia"
+ ],
+ "es": [
+  "anest",
+  "cirugia",
+  "pediatria",
+  "uci"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "anticolinergico"
+ ],
+ "et": "«Glicopirrolato» viene de su estructura: un éster del ácido glicólico (glico-, de «glicol») unido a un anillo de pirrolidinio (-pirrolato). «Glicopirronio» es el nombre de la OMS, que subraya que es un ion de amonio cuaternario.",
+ "mech": "Bloquea competitivamente los receptores muscarínicos de la acetilcolina en glándulas, músculo liso y nodo sinusal: seca las secreciones salivales y bronquiales, reduce el volumen y la acidez gástrica y evita la bradicardia vagal. Como es una amina cuaternaria (con carga positiva permanente) casi no cruza la barrera hematoencefálica ni la placenta, así que a diferencia de la atropina no produce confusión ni delirio. Al revertir un bloqueo neuromuscular con neostigmina, contrarresta los efectos muscarínicos del exceso de acetilcolina (bradicardia, secreciones, broncoespasmo) sin quitar el efecto nicotínico que recupera el músculo.",
+ "pk": {
+  "abs": "IV inicio en ≈1 min; IM inicio en 15 a 30 min, pico 30 a 45 min",
+  "vm": "0,83 h (IV); efecto vagolítico 2 a 3 h y antisialagogo hasta 7 h",
+  "met": "Mínimo",
+  "el": "Más del 80 % sin cambio en orina y bilis; se reduce mucho en falla renal"
+ },
+ "ind": [
+  {
+   "i": "Medicación preanestésica: reducir secreciones salivales, traqueobronquiales y faríngeas, reducir volumen y acidez gástrica y bloquear reflejos vagales en la inducción y la intubación",
+   "a": "0,004 mg/kg (4 mcg/kg) IM, 30 a 60 min antes de la inducción (o junto con el opioide o el sedante de la premedicación).",
+   "p": "0,004 mg/kg IM, 30 a 60 min antes de la inducción. Menores de 2 años pueden necesitar hasta 0,009 mg/kg. No usar presentaciones con alcohol bencílico en neonatos menores de 1 mes.",
+   "k": {
+    "lo": 0.004,
+    "hi": 0.009,
+    "int": "dosis única 30 a 60 min antes (hasta 0,009 mg/kg en menores de 2 años)",
+    "maxd": "según edad; ver texto"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Arritmias intraoperatorias por reflejos vagales, fármacos o tracción quirúrgica (bradicardia)",
+   "a": "0,1 mg IV, repetible cada 2 a 3 min según necesidad.",
+   "p": "0,004 mg/kg IV, máximo 0,1 mg por dosis, repetible cada 2 a 3 min.",
+   "k": {
+    "lo": 0.004,
+    "hi": 0.004,
+    "int": "cada 2 a 3 min según necesidad",
+    "maxd": "0,1 mg por dosis"
+   },
+   "pr": "IV directa sin diluir, o en la vía de una infusión de SSN 0,9 % en marcha.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Reversión del bloqueo neuromuscular no despolarizante: protección frente a los efectos muscarínicos de la neostigmina o la piridostigmina",
+   "a": "0,2 mg IV por cada 1 mg de neostigmina o cada 5 mg de piridostigmina, en la misma jeringa o justo antes (por ejemplo, neostigmina 2,5 mg con glicopirrolato 0,5 mg).",
+   "p": "Igual que en adultos: 0,2 mg IV por cada 1 mg de neostigmina o 5 mg de piridostigmina.",
+   "pr": "Puede mezclarse en la misma jeringa con neostigmina o piridostigmina (físicamente compatibles). Inicio en 1 min, coincide bien con el de la neostigmina.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Úlcera péptica como adyuvante, cuando se necesita un efecto anticolinérgico rápido o no se tolera la vía oral (solo adultos)",
+   "a": "0,1 mg IV o IM cada 4 h, 3 a 4 veces al día; hasta 0,2 mg si se necesita más efecto. Máximo 4 veces al día. No es monoterapia (no se ha demostrado que cicatrice la úlcera).",
+   "p": "No indicado en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "prep": "Concentración 0,2 mg/mL. Compatible con DAD 5 % y 10 %, SSN 0,9 %, DAD 5 % en SSN 0,45 % y Ringer; incompatible con Ringer lactato. No lo mezcles en jeringa con tiopental, metohexital, pentobarbital, bicarbonato, diazepam ni otras soluciones alcalinas (pH >6 genera gas o precipitado). Algunas presentaciones multidosis contienen alcohol bencílico.",
+ "aj": {
+  "r": "La eliminación renal se reduce mucho en falla renal; puede requerir menos dosis o más intervalo (sin cifras en la etiqueta).",
+  "h": "Sin ajuste descrito.",
+  "e": "Cruza poco la placenta por ser cuaternario; úsalo si está indicado.",
+  "l": "Se desconoce si pasa a la leche; puede disminuir la producción de leche (efecto anticolinérgico).",
+  "g": "Más riesgo de golpe de calor, retención urinaria y estreñimiento; usa la menor dosis."
+ },
+ "ci": [
+  "Hipersensibilidad al glicopirrolato o a sus componentes",
+  "En la indicación de úlcera péptica: glaucoma, uropatía obstructiva, obstrucción gastrointestinal, íleo paralítico, inestabilidad cardiovascular por sangrado agudo, colitis ulcerosa grave o megacolon tóxico, miastenia gravis"
+ ],
+ "fr": [
+  "Boca seca",
+  "Taquicardia",
+  "Retención urinaria",
+  "Visión borrosa y fotofobia",
+  "Disminución de la sudoración",
+  "Estreñimiento"
+ ],
+ "gr": [
+  "Golpe de calor por falta de sudoración (fiebre, ambiente caliente, ejercicio; sobre todo niños y ancianos)",
+  "Glaucoma agudo de ángulo cerrado",
+  "Taquiarritmias",
+  "Obstrucción intestinal o retención gástrica",
+  "Síndrome de jadeo en neonatos por alcohol bencílico"
+ ],
+ "it": [
+  [
+   "Otros anticolinérgicos (antihistamínicos, tricíclicos, fenotiazinas)",
+   "Suman efectos anticolinérgicos"
+  ],
+  [
+   "Potasio oral en tabletas de cera",
+   "El vaciamiento gástrico lento aumenta las lesiones digestivas"
+  ],
+  [
+   "Fármacos alcalinos en la misma jeringa (tiopental, bicarbonato, diazepam)",
+   "Precipita o forma gas"
+  ]
+ ],
+ "mon": [
+  "Frecuencia cardíaca",
+  "Temperatura en ambientes calurosos o con fiebre",
+  "Diuresis en ancianos"
+ ],
+ "ant": "No hay antídoto específico; soporte. La fisostigmina se reserva para la toxicidad anticolinérgica central, rara con glicopirrolato porque no cruza al SNC (otras fuentes).",
+ "pre": "Puede producir golpe de calor por anhidrosis. Puede precipitar glaucoma agudo. No uses presentaciones con alcohol bencílico en neonatos. Frente a la atropina: el glicopirrolato casi no tiene efectos centrales.",
+ "pres": [
+  "Ampolla 0,2 mg/mL (1 mL y 2 mL)",
+  "Frascos multidosis 1 mg/5 mL y 4 mg/20 mL (etiqueta FDA)"
+ ],
+ "com": [
+  "Robinul"
+ ],
+ "pe": [
+  "Para revertir con neostigmina (dosis en su ficha), calcula 0,2 mg de glicopirrolato por cada mg de neostigmina.",
+  "Atropina frente a glicopirrolato: la atropina cruza la barrera hematoencefálica (delirio en ancianos); el glicopirrolato no.",
+  "Su efecto antisialagogo dura hasta 7 h."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de glicopirrolato inyectable (DailyMed, Gland Pharma, revisión 4/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d670bd26-8a44-44be-90e1-107d4c380233",
+   "b": "indicaciones, dosis en anestesia, reversión del bloqueo neuromuscular y úlcera péptica, dosis pediátricas, contraindicaciones, advertencias, farmacocinética, compatibilidad, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30"
+}

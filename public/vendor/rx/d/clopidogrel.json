@@ -11,8 +11,7 @@
  "cl": "Antiagregante antagonista P2Y12",
  "mc": "p2y12",
  "us": [
-  "antiagreg",
-  "anticoag"
+  "antiagreg"
  ],
  "es": [
   "cardio",
@@ -27,23 +26,45 @@
   "sangrado",
   "cyp"
  ],
- "mech": "Profármaco activado por CYP2C19 que bloquea de forma irreversible el receptor P2Y12 plaquetario. La respuesta varía según el polimorfismo de CYP2C19 y el uso de inhibidores de bomba de protones.",
+ "mech": "Profármaco tienopiridínico. En el hígado, sobre todo por CYP2C19 (dos pasos), se convierte en un metabolito tiol activo que se une de forma irreversible al receptor P2Y12 del ADP en la plaqueta. Bloquea la activación del complejo glicoproteína IIb/IIIa mediada por ADP y así la agregación. El efecto dura toda la vida de la plaqueta (7 a 10 días). Los metabolizadores lentos de CYP2C19 (dos alelos no funcionales) forman poco metabolito activo y tienen menos protección.",
  "ind": [
   {
-   "i": "Síndrome coronario agudo, intervención coronaria y ACV isquémico",
-   "a": "Carga de 300 a 600 mg VO y luego 75 mg al día, con ASA en SCA; duración según el cuadro."
+   "i": "Síndrome coronario agudo sin elevación del ST (angina inestable o IAMSEST), con manejo médico o revascularización, junto con aspirina",
+   "a": "Carga de 300 mg VO una vez y luego 75 mg una vez al día. Sin la carga el efecto tarda varios días. Aspirina 75 a 325 mg al día en el estudio CURE.\nACC/AHA (citado en AHFS): carga de 300 o 600 mg y luego 75 mg al día, con estrategia invasiva temprana o guiada por isquemia.",
+   "p": "No establecido en niños; en lactantes con cardiopatía cianótica un estudio no mostró beneficio (etiqueta).",
+   "f": "Etiqueta FDA Plavix (2019); Monografía AHFS (drugs.com, revisada dic 2026)"
+  },
+  {
+   "i": "Infarto con elevación del ST con fibrinólisis o manejo médico, junto con aspirina",
+   "a": "Etiqueta: 75 mg VO una vez al día con aspirina (el estudio COMMIT usó 75 mg al día con aspirina 162 mg).\nCon fibrinólisis (AHFS, guías ACC/AHA): carga de 300 mg en pacientes de 75 años o menos; en mayores de 75 años sin carga, 75 mg. Iniciar antes o junto con el trombolítico y continuar 75 mg al día al menos 14 días y hasta 1 año.",
+   "f": "Etiqueta FDA Plavix (2019); Monografía AHFS (drugs.com, revisada dic 2026)"
+  },
+  {
+   "i": "Infarto reciente, ACV isquémico reciente o enfermedad arterial periférica establecida (prevención secundaria)",
+   "a": "75 mg VO una vez al día, sin carga.",
+   "f": "Etiqueta FDA Plavix (2019)"
+  },
+  {
+   "i": "Intervención coronaria percutánea con stent (dosis de guía, según AHFS)",
+   "a": "Carga de 600 mg VO antes del procedimiento y luego 75 mg al día con aspirina por al menos 12 meses tras un síndrome coronario agudo con stent; puede prolongarse si no hubo sangrado y el riesgo de sangrado no es alto. Con stent farmacoactivo y riesgo de sangrado alto, suspender el inhibidor de P2Y12 a los 3 meses puede ser razonable.",
+   "f": "Monografía AHFS (drugs.com, revisada dic 2026)"
+  },
+  {
+   "i": "ACV reciente o AIT por estenosis de 70 a 99 % de una arteria intracraneal mayor (uso fuera de etiqueta, según AHFS)",
+   "a": "75 mg VO una vez al día junto con aspirina por 90 días, según algunos expertos citados por AHFS (la monografía no da carga ni dosis de aspirina para esta indicación). La doble antiagregación corta en AIT de alto riesgo o ACV menor se define con la guía de neurología vigente.",
+   "f": "Monografía AHFS (drugs.com, revisada dic 2026)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Evitar si es posible.",
-  "l": "Evitar.",
+  "r": "Sin ajuste; poca experiencia en falla renal moderada y grave, donde la inhibición plaquetaria fue menor en un estudio (etiqueta).",
+  "h": "Sin ajuste de dosis (etiqueta); más riesgo de sangrado en hepatopatía grave.",
+  "e": "Datos publicados sin riesgo identificado de malformaciones ni aborto; no se debe suspender por temor al feto si está indicado. Suspender 5 a 7 días antes del parto o de la analgesia neuroaxial (etiqueta).",
+  "l": "Sin datos en leche humana; pasa a la leche en ratas. Sopesa beneficio y riesgo (etiqueta).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Sangrado activo",
-  "Hipersensibilidad"
+  "Sangrado patológico activo (úlcera péptica, hemorragia intracraneal)",
+  "Hipersensibilidad al clopidogrel o a un componente"
  ],
  "fr": [
   "Sangrado",
@@ -51,33 +72,80 @@
   "Dispepsia"
  ],
  "gr": [
-  "Hemorragia",
-  "Púrpura trombocitopénica trombótica (rara)"
+  "Sangrado, incluso mortal; la transfusión de plaquetas sirve menos si se da poco después de la dosis",
+  "Púrpura trombocitopénica trombótica (a veces mortal, incluso con menos de 2 semanas de uso)",
+  "Eventos cardiovasculares por suspensión prematura",
+  "Reactividad cruzada con otras tienopiridinas (alergia, angioedema, reacciones hematológicas)",
+  "Menor efecto en metabolizadores lentos de CYP2C19 (advertencia en recuadro)"
  ],
  "it": [
   [
    "Omeprazol y esomeprazol",
-   "reducen la activación (preferir pantoprazol)"
+   "Reducen mucho la activación: evítalos; si se necesita un IBP, otro (pantoprazol es la opción usual)"
   ],
   [
-   "Warfarina y anticoagulantes orales",
-   "más sangrado"
+   "Opioides (morfina)",
+   "Retrasan y reducen la absorción; en SCA considera un antiagregante parenteral"
   ],
   [
-   "Morfina",
-   "retrasa la absorción de los P2Y12"
+   "AINE, warfarina, ISRS e IRSN",
+   "Más sangrado"
+  ],
+  [
+   "Repaglinida",
+   "El clopidogrel aumenta mucho su exposición: evitar"
+  ],
+  [
+   "Inhibidores potentes de CYP2C19 (fluconazol, fluvoxamina)",
+   "Menos efecto antiagregante (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 75 y 300 mg"
+  "Tabletas 75 y 300 mg",
+  "Combinación fija con aspirina (75/100 mg)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Plavix, clopidogrel (FDA, Bristol-Myers Squibb/Sanofi, mayo 2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/020839s072lbl.pdf",
+   "b": "indicaciones, dosis de carga y mantenimiento, suspensión antes de cirugía, advertencia por CYP2C19, contraindicaciones, interacciones, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Clopidogrel (monografía AHFS DI, drugs.com, revisión médica dic 2026)",
+   "u": "https://www.drugs.com/monograph/plavix.html",
+   "b": "dosis de guía en SCA sin ST, IAMCEST con fibrinólisis, intervención con stent, duración de doble antiagregación, ACV por estenosis intracraneal"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Tienopiridina: el sufijo «-grel» marca a los antiagregantes inhibidores del receptor P2Y12 (clopidogrel, prasugrel, ticagrelor); viene de aggregation (agregación).",
+ "pk": {
+  "abs": "Oral, al menos 50 %; con dosis de carga hay efecto en horas, sin carga tarda varios días",
+  "vm": "Clopidogrel unas 6 h; metabolito activo unos 30 minutos (pero el efecto dura 7 a 10 días)",
+  "met": "Hepático: 85 % se hidroliza a un derivado inactivo; el resto pasa a metabolito activo por CYP2C19 (más CYP3A4, 1A2, 2B6)",
+  "el": "Orina y heces"
+ },
+ "prep": "Cirugía electiva con riesgo de sangrado mayor: suspender 5 días antes si es posible y reiniciar al lograr la hemostasia. Suspender 5 a 7 días antes del parto o de un bloqueo neuroaxial cuando sea posible (etiqueta). La suspensión prematura aumenta el riesgo de eventos (trombosis del stent).",
+ "mon": [
+  "Signos de sangrado",
+  "Hemograma si hay fiebre, púrpura o alteración neurológica (PTT)",
+  "Adherencia (no suspender sin hablar con cardiología)"
+ ],
+ "ant": "No hay antídoto específico. En sangrado grave, transfusión de plaquetas (menos eficaz poco después de la dosis).",
+ "pre": "Advertencia en recuadro: menor eficacia en metabolizadores lentos de CYP2C19; considera otro inhibidor de P2Y12 en ellos. No suspender antes de tiempo en pacientes con stent reciente.",
+ "com": [
+  "Plavix",
+  "Iscover"
+ ],
+ "pe": [
+  "Sin carga tarda días en hacer efecto: en SCA siempre carga.",
+  "Si el paciente toma omeprazol, cámbialo a pantoprazol.",
+  "El efecto dura lo que vive la plaqueta: suspende 5 días antes de cirugía electiva."
+ ],
  "co": {
   "q": [
    "B01AC04"

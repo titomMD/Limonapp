@@ -25,64 +25,115 @@
   "hepatotox",
   "depresion"
  ],
- "mech": "Derivado de la vitamina A que reduce el tamaño y la actividad de las glándulas sebáceas; es el tratamiento del acné nodular grave. Teratógeno de alto riesgo (programa iPLEDGE).",
+ "et": "«Iso-» porque es un isómero (el 13-cis) del ácido retinoico; «tretinoína» viene de «retinoide», derivado de la vitamina A (retinol, de retina, donde actúa en la visión).",
+ "mech": "Retinoide oral (ácido 13-cis-retinoico). Reduce mucho el tamaño y la secreción de las glándulas sebáceas, normaliza la queratinización del folículo, disminuye la colonización por Cutibacterium acnes y tiene efecto antiinflamatorio. Es el único tratamiento que actúa sobre todos los mecanismos del acné, por eso puede inducir remisiones largas. Es un teratógeno potente.",
+ "pk": {
+  "abs": "Pico a las 3 a 6 h (más tardío con comida); la absorción de las formulaciones convencionales mejora con comida (otras fuentes)",
+  "vm": "≈18 a 24 h; su metabolito 4-oxo-isotretinoína ≈38 h",
+  "met": "Hepático (CYP2C8, 2C9, 3A4, 2B6) a metabolitos con actividad retinoide (4-oxo-isotretinoína, tretinoína); >99,9 % unida a albúmina",
+  "el": "Heces y orina en proporciones similares"
+ },
  "ind": [
   {
-   "i": "Acné nodulo-quístico grave",
-   "a": "0,5 a 1 mg/kg VO al día con comida por 15 a 20 semanas (dosis acumulada 120 a 150 mg/kg); control de lípidos y transaminasas."
+   "i": "Acné nodular grave y resistente (nódulos inflamatorios de 5 mm o más que no respondieron al tratamiento convencional, incluidos antibióticos sistémicos), en pacientes no embarazadas desde 12 años",
+   "a": "0,5 a 1 mg/kg/día VO divididos en 2 tomas por 15 a 20 semanas. En enfermedad muy grave (con cicatrices o sobre todo en el tronco) hasta 2 mg/kg/día según tolerancia. Suspende antes si el número de nódulos baja más de 70 %. Un segundo curso solo tras al menos 2 meses sin el fármaco, si el acné persiste o recae y el crecimiento óseo terminó. No se recomienda una sola toma al día ni el uso prolongado.\nLas formulaciones no son intercambiables: la convencional se toma con comida (otras fuentes); la de liberación especial (Absorica) con o sin comida, y la Absorica LD a 0,4 a 0,8 mg/kg/día (hasta 1,6 mg/kg/día).",
+   "p": "Desde 12 años, igual dosis por kg. Vigila el crecimiento: puede causar cierre prematuro de epífisis.",
+   "k": {
+    "lo": 0.25,
+    "hi": 0.5,
+    "int": "cada 12 h (0,5 a 1 mg/kg/día en 2 tomas)",
+    "maxd": "hasta 2 mg/kg/día en enfermedad muy grave"
+   },
+   "pr": "Traga la cápsula entera con un vaso lleno de líquido. Si se olvida una dosis, sáltala; no la dupliques.",
+   "f": "Etiqueta FDA (Absorica, jun 2026)"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Contraindicada en hepatopatía.",
-  "e": "Contraindicada: riesgo muy alto de malformaciones.",
-  "l": "Contraindicada.",
-  "g": "Sin ajuste."
+  "r": "La etiqueta no da ajuste renal.",
+  "h": "Puede causar hepatitis: pruebas hepáticas antes y durante; suspende si suben de forma importante.",
+  "e": "Contraindicada (advertencia en recuadro): riesgo muy alto de malformaciones graves. Programa de prevención: 2 pruebas de embarazo negativas antes (una de tamizaje y otra de confirmación al menos 30 días después, tras 30 días de anticoncepción), prueba antes de cada fórmula, al final y 1 mes después. Dos métodos anticonceptivos a la vez, uno de ellos primario, desde 1 mes antes hasta 1 mes después. La minipíldora de solo progestágeno no es un método adecuado.",
+  "l": "No amamantar durante el tratamiento ni por al menos 8 días tras la última dosis.",
+  "g": "No aplica (uso en adolescentes y adultos jóvenes)."
  },
  "ci": [
-  "Embarazo",
-  "Lactancia",
-  "Hepatopatía",
-  "Hiperlipidemia grave",
-  "Uso con tetraciclinas"
+  "Embarazo (advertencia en recuadro)",
+  "Hipersensibilidad a la isotretinoína, a la vitamina A o a algún componente"
  ],
  "fr": [
-  "Resequedad de labios y piel",
+  "Queilitis y resequedad de labios, piel y mucosas",
   "Epistaxis",
-  "Cefalgia",
-  "Fotosensibilidad"
+  "Ojo seco y conjuntivitis",
+  "Artralgias y dolor lumbar",
+  "Fotosensibilidad",
+  "Aumento de triglicéridos y de transaminasas"
  ],
  "gr": [
-  "Teratogenicidad",
-  "Depresión y cambios del ánimo",
-  "Hipertrigliceridemia y pancreatitis",
-  "Hepatotoxicidad",
-  "Hipertensión intracraneal (con tetraciclinas)"
+  "Malformaciones congénitas graves",
+  "Depresión, psicosis, ideación suicida y agresividad",
+  "Hipertensión intracraneal idiopática (más con tetraciclinas)",
+  "Pancreatitis (casos mortales raros) e hipertrigliceridemia >800 mg/dL",
+  "Hepatitis",
+  "Stevens-Johnson y necrólisis epidérmica tóxica",
+  "Pérdida auditiva y tinnitus",
+  "Enfermedad inflamatoria intestinal",
+  "Pérdida de densidad ósea, cierre prematuro de epífisis e hiperostosis",
+  "Opacidad corneal y menor visión nocturna",
+  "Alteración de la glucemia; elevación de CK y rabdomiólisis rara"
  ],
  "it": [
   [
-   "Tetraciclinas",
-   "pseudotumor cerebral"
+   "Vitamina A y suplementos que la contengan",
+   "Toxicidad aditiva: evítalos"
   ],
   [
-   "Vitamina A",
-   "toxicidad aditiva"
+   "Tetraciclinas (doxiciclina, minociclina)",
+   "Hipertensión intracraneal: no combinarlas"
   ],
   [
-   "Anticonceptivos de solo progestina",
-   "menos eficaces"
+   "Anticonceptivos de solo progestágeno (minipíldora)",
+   "No son método adecuado durante el tratamiento"
+  ],
+  [
+   "Hierba de San Juan",
+   "Puede reducir la eficacia de los anticonceptivos hormonales: avisa (guía del paciente)"
   ]
  ],
+ "mon": [
+  "Pruebas de embarazo según el programa",
+  "Perfil lipídico en ayunas antes y periódicamente hasta conocer la respuesta (en general a las 4 semanas); sin alcohol 36 h antes",
+  "Pruebas hepáticas antes y durante",
+  "Glucemia",
+  "Ánimo y conducta en cada control",
+  "Visión, audición y dolor abdominal o diarrea con sangre"
+ ],
+ "ant": "No hay.",
+ "pre": "Advertencia en recuadro: contraindicada en el embarazo; solo con programa de prevención de embarazo. No donar sangre durante el tratamiento ni 1 mes después. Evalúa síntomas psiquiátricos antes y durante. No combinar con tetraciclinas ni vitamina A. Evita depilación con cera, láser y dermoabrasión durante el tratamiento (otras fuentes).",
  "pres": [
-  "Cápsulas 10 y 20 mg"
+  "Cápsulas blandas 10 y 20 mg"
+ ],
+ "com": [
+  "Roaccutane",
+  "Accutane",
+  "Absorica"
+ ],
+ "pe": [
+  "Dos pruebas de embarazo negativas antes de la primera cápsula y dos métodos anticonceptivos: es la regla que más se olvida.",
+  "Muchos dermatólogos ajustan la duración a una dosis acumulada total por kg (en torno a 120 a 150 mg/kg) (sin verificar en esta revisión).",
+  "La resequedad de labios casi universal sirve como señal de adherencia."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Absorica y Absorica LD, isotretinoína cápsulas (FDA, Sun Pharmaceutical, jun 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021951s029lbl.pdf",
+   "b": "indicación, dosis, duración, segundo curso, programa de prevención de embarazo, contraindicaciones, advertencias, lactancia, interacciones, monitoreo, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "D10BA01"

@@ -11,7 +11,8 @@
  "cl": "Antihistamínico",
  "mc": "antih1",
  "us": [
-  "alergia"
+  "alergia",
+  "piel"
  ],
  "es": [
   "medint",
@@ -25,28 +26,30 @@
  "mech": "Antagonista (agonista inverso) del receptor H1 de histamina de acción periférica. Como casi no atraviesa la barrera hematoencefálica (es de segunda generación), controla rinorrea, estornudos y prurito sin la somnolencia que producen los de primera generación (difenhidramina, clorfeniramina). Su metabolito activo es la desloratadina.",
  "pk": {
   "abs": "Oral rápida; los alimentos aumentan la absorción (otras fuentes)",
-  "vm": "≈8 h (otras fuentes); el metabolito activo, ≈28 h",
+  "vm": "8,4 h; el metabolito activo (desloratadina), 28 h (ficha UK)",
   "met": "Hepático (CYP3A4 y CYP2D6) a desloratadina",
   "el": "Renal y fecal"
  },
  "ind": [
   {
    "i": "Rinitis alérgica y síntomas respiratorios de alergia (estornudos, rinorrea, picazón de ojos, nariz o garganta)",
-   "a": "10 mg VO una vez al día; no más de una tableta en 24 h.",
-   "p": "6 años o más: 10 mg una vez al día. 2 a menos de 6 años: 5 mg una vez al día (forma masticable o jarabe), sin pasar de una dosis en 24 h. Menores de 2 años: consulta al médico."
+   "a": "10 mg VO una vez al día; no más de una tableta en 24 h. En hepatopatía grave: 10 mg en días alternos (ficha UK).",
+   "p": "6 años o más: 10 mg una vez al día. 2 a menos de 6 años: 5 mg una vez al día (forma masticable o jarabe), sin pasar de una dosis en 24 h. Menores de 2 años: consulta al médico.",
+   "f": "Etiqueta FDA de venta libre (DailyMed)"
   },
   {
-   "i": "Urticaria crónica (uso habitual, no figura en la etiqueta contrastada)",
-   "a": "10 mg VO una vez al día (otras fuentes; no contrastado aquí).",
-   "p": "2 a 12 años: 5 mg una vez al día si pesan menos de 30 kg y 10 mg si pesan 30 kg o más (otras fuentes; no contrastado aquí)."
+   "i": "Urticaria crónica idiopática (ficha técnica europea; fuera de la etiqueta FDA de venta libre)",
+   "a": "10 mg VO una vez al día. En hepatopatía grave: empieza con 10 mg en días alternos.",
+   "p": "6 años o más con más de 30 kg: 10 mg una vez al día. 30 kg o menos, o menores de 6 años: la ficha UK pide usar otras formulaciones (jarabe); la etiqueta FDA usa 5 mg una vez al día de 2 a menos de 6 años. Menores de 2 años: no establecido.",
+   "f": "Ficha técnica UK de Clarityn Allergy 10 mg (emc); etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "La etiqueta no da dosis; pide consultar al médico en enfermedad renal. Otras fuentes: dosis cada 48 h en filtrado menor de 30 mL/min.",
-  "h": "La etiqueta pide consultar al médico en enfermedad hepática. Otras fuentes: 10 mg en días alternos en hepatopatía grave.",
-  "e": "Los datos de las etiquetas contrastadas son limitados; consulta al médico (otras fuentes: uso considerado de bajo riesgo).",
-  "l": "Pasa a la leche en poca cantidad (otras fuentes); consulta al médico.",
-  "g": "Sin ajuste en la etiqueta."
+  "r": "Sin ajuste de dosis (ficha UK).",
+  "h": "Hepatopatía grave: dosis inicial de 10 mg en días alternos en adultos y niños de más de 30 kg (ficha UK).",
+  "e": "Más de 1.000 embarazos expuestos sin malformaciones ni toxicidad fetal o neonatal; por precaución, preferible evitarla (ficha UK).",
+  "l": "Pasa a la leche: no se recomienda durante la lactancia (ficha UK).",
+  "g": "Sin ajuste (ficha UK)."
  },
  "ci": [
   "Reacción alérgica previa a la loratadina o a algún componente"
@@ -76,7 +79,7 @@
   "Somnolencia al conducir u operar maquinaria (rara)"
  ],
  "ant": "No hay.",
- "pre": "La etiqueta contrastada es la de venta libre, sin dosis para insuficiencia hepática o renal: consulta al médico. No sirve en anafilaxia: la prioridad es la adrenalina.",
+ "pre": "No sirve en anafilaxia: la prioridad es la adrenalina. Ajusta en hepatopatía grave.",
  "pres": [
   "Tabletas 10 mg",
   "Tabletas masticables 5 mg",
@@ -104,9 +107,14 @@
    "t": "Etiqueta de loratadina masticable (Claritin infantil) (DailyMed, Bayer Healthcare Llc., Dec 05, 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20938e05-bc3e-51aa-e054-00144ff88e88",
    "b": "dosis en niños de 2 a menos de 6 años"
+  },
+  {
+   "t": "Ficha técnica de Clarityn Allergy 10 mg tabletas (emc, Reino Unido, Bayer, revisada 28/08/2018)",
+   "u": "https://www.medicines.org.uk/emc/product/3506/smpc",
+   "b": "indicaciones (rinitis y urticaria crónica), dosis en adultos y niños de más de 30 kg, hepatopatía grave, falla renal, ancianos, embarazo, lactancia, vidas medias"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "R06AX13"

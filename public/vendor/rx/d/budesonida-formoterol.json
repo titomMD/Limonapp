@@ -21,23 +21,54 @@
  "via": [
   "inh"
  ],
- "al": [],
- "mech": "El formoterol broncodilata en 1 a 3 min y dura 12 h, por lo que esta combinación sirve para mantenimiento y para rescate (esquema SMART, GINA).",
+ "al": [
+  "cyp",
+  "hipopotasemia"
+ ],
+ "mech": "Combina un corticoide inhalado (budesonida), que apaga la inflamación eosinofílica de la vía aérea, con un agonista beta-2 de acción prolongada (formoterol). A diferencia del salmeterol, el formoterol empieza a broncodilatar en 1 a 3 min y dura unas 12 h; por eso GINA permite usar esta combinación también como rescate (esquema MART o de mantenimiento y alivio), de modo que cada vez que el paciente se rescata recibe además corticoide.",
  "ind": [
   {
-   "i": "Asma persistente (mantenimiento y rescate) y EPOC",
-   "a": "Mantenimiento: 160/4,5 mcg, 1 a 2 inhalaciones cada 12 h. Rescate con la misma combinación: 1 inhalación extra según necesidad (máximo 12 inhalaciones al día en total)."
+   "i": "Asma: mantenimiento con corticoide inhalado más LABA, en 12 años o más (etiqueta FDA, inhalador presurizado)",
+   "a": "2 inhalaciones de 80/4,5 o de 160/4,5 mcg cada 12 h según gravedad y uso previo de corticoide inhalado. Máximo 2 inhalaciones de 160/4,5 mcg cada 12 h. Si 80/4,5 no basta tras 1 a 2 semanas, pasa a 160/4,5. En la etiqueta FDA no está indicado como rescate: para síntomas entre dosis usa un beta-2 de acción corta.",
+   "p": "6 a menos de 12 años: 2 inhalaciones de 80/4,5 mcg cada 12 h. Menores de 6 años: no establecido (etiqueta).",
+   "pr": "Agita 5 s antes de cada disparo. Antes del primer uso dispara 2 veces al aire (y de nuevo si lleva más de 7 días sin usarse o se cayó). Enjuaga la boca y escupe tras cada dosis.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Asma: mantenimiento y rescate con el mismo inhalador (MART) en 12 años o más (aprobado en la ficha técnica europea; fuera de la etiqueta FDA; recomendado por GINA)",
+   "a": "Turbuhaler 200/6 mcg (dosis medida; equivale a 160/4,5 liberados): mantenimiento 2 inhalaciones al día (1 cada 12 h o 2 una vez al día), se puede subir a 2 cada 12 h. Rescate: 1 inhalación cuando haya síntomas; si siguen a los pocos minutos, 1 más. Máximo 6 inhalaciones en una sola ocasión; usual hasta 8 al día y, de forma temporal, hasta 12 en un día (si necesita más de 8 al día, debe consultar y revisar el mantenimiento).\nTurbuhaler 100/6 mcg: igual número de inhalaciones y los mismos máximos.\nInhalador presurizado 100/3 mcg: mantenimiento 2 inhalaciones cada 12 h (hasta 4 cada 12 h); rescate 2 inhalaciones; máximo 12 por ocasión, 16 al día y 24 en un día de forma temporal.\nCon MART el paciente no usa salbutamol aparte.",
+   "p": "El documento consultado solo describe MART desde los 12 años; para 6 a 11 años consulta GINA.",
+   "f": "Ficha técnica UK de DuoResp Spiromax 160/4,5 (emc 2024) y National Asthma Council Australia 2026"
+  },
+  {
+   "i": "Asma leve: solo a necesidad como alivio antiinflamatorio (AIR), pasos 1 y 2 de GINA (aprobado en la ficha técnica europea; fuera de la etiqueta FDA)",
+   "a": "160/4,5 mcg liberados (200/6 medidos): 1 inhalación cuando haya síntomas, en lugar de salbutamol solo; si siguen a los pocos minutos, 1 más. Máximo 6 inhalaciones por ocasión; usualmente no se necesitan más de 8 al día, y hasta 12 al día por un tiempo limitado.",
+   "p": "Adolescentes de 12 a 17 años: igual. Menores de 12 años: no recomendado en la ficha técnica consultada.",
+   "f": "Ficha técnica UK de DuoResp Spiromax 160/4,5 (emc 2024)"
+  },
+  {
+   "i": "Asma: solo mantenimiento con polvo seco 160/4,5 mcg (ficha técnica europea)",
+   "a": "Adultos: 1 a 2 inhalaciones cada 12 h; algunos necesitan hasta 4 inhalaciones cada 12 h. Una vez controlado, se puede bajar a una toma al día. Rescate con un broncodilatador de acción rápida aparte.",
+   "p": "12 a 17 años: 1 a 2 inhalaciones cada 12 h. Menores de 12 años: no recomendado con esta presentación.",
+   "f": "Ficha técnica UK de DuoResp Spiromax 160/4,5 (emc 2024)"
+  },
+  {
+   "i": "EPOC: mantenimiento de la obstrucción al flujo aéreo (bronquitis crónica, enfisema) y reducción de exacerbaciones",
+   "a": "2 inhalaciones de 160/4,5 mcg cada 12 h (inhalador presurizado FDA o polvo seco 160/4,5 liberados en Europa, solo adultos). Es la única concentración aprobada en EPOC. No pasar de 2 inhalaciones cada 12 h.",
+   "p": "No aplica.",
+   "f": "Etiqueta FDA (DailyMed) y ficha técnica UK (emc 2024)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Sin estudios formales en falla renal (etiqueta).",
+  "h": "Sin estudios formales; ambos se eliminan sobre todo por el hígado, así que pueden acumularse: vigila de cerca (etiqueta).",
+  "e": "No hay estudios controlados de la combinación; con budesonida inhalada los datos humanos no muestran más malformaciones. El asma mal controlada tiene riesgos para la madre y el neonato. En trabajo de parto solo si el beneficio supera el riesgo (etiqueta).",
+  "l": "La budesonida pasa a la leche: el lactante recibe 0,3 a 1 % de la dosis inhalada materna. Sin datos de formoterol. Valora beneficio y riesgo (etiqueta).",
+  "g": "Sin ajuste; vigila efectos cardiovasculares e hipopotasemia."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Tratamiento primario del estado asmático u otras crisis agudas de asma o EPOC que requieren medidas intensivas",
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
   "Candidiasis oral",
@@ -46,30 +77,83 @@
   "Cefalea"
  ],
  "gr": [
-  "Hipopotasemia con dosis altas",
-  "Taquiarritmias",
-  "Neumonía en EPOC"
+  "Eventos graves relacionados con el asma (hospitalización, intubación, muerte) con LABA sin corticoide",
+  "Neumonía e infecciones respiratorias bajas (sobre todo en EPOC)",
+  "Supresión suprarrenal e hipercorticismo con dosis altas o con inhibidores de CYP3A4",
+  "Broncoespasmo paradójico",
+  "Reacciones de hipersensibilidad inmediata",
+  "Efectos cardiovasculares (taquiarritmias) y del SNC",
+  "Hipopotasemia e hiperglucemia con dosis altas",
+  "Disminución de la densidad mineral ósea, glaucoma y cataratas",
+  "Retraso del crecimiento en niños",
+  "Eosinofilia y vasculitis tipo Churg-Strauss (raro)"
  ],
  "it": [
   [
-   "Betabloqueadores",
-   "antagonizan el efecto"
+   "Inhibidores potentes de CYP3A4 (ritonavir, ketoconazol, claritromicina, itraconazol)",
+   "Suben la budesonida sistémica: usar con cuidado y vigilar efectos de corticoide"
   ],
   [
-   "Diuréticos",
-   "más hipopotasemia"
+   "Betabloqueadores",
+   "Bloquean la broncodilatación y pueden dar broncoespasmo grave; en asma, solo cardioselectivos y si no hay alternativa"
+  ],
+  [
+   "Diuréticos de asa o tiazidas",
+   "Más hipopotasemia y cambios del EKG"
+  ],
+  [
+   "IMAO y antidepresivos tricíclicos",
+   "Usar con extrema precaución (también hasta 2 semanas después del IMAO): potencian el efecto vascular del formoterol"
+  ],
+  [
+   "Otros LABA",
+   "No combinarlos"
   ]
  ],
  "pres": [
-  "Inhalador 80/4,5 y 160/4,5 mcg"
+  "Inhalador presurizado 80/4,5 y 160/4,5 mcg por disparo",
+  "Polvo seco (Turbuhaler) 100/6 y 200/6 mcg (dosis medida; 80/4,5 y 160/4,5 mcg liberados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Symbicort (budesonida y formoterol, aerosol para inhalar) (DailyMed, Sportpharm LLC, revisada 3/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a645756c-c692-4bc6-a858-7e7e249561bd",
+   "b": "indicaciones, dosis en asma (6 años o más) y EPOC, máximos, contraindicaciones, advertencias, interacciones, embarazo, lactancia, hepatopatía"
+  },
+  {
+   "t": "Ficha técnica de DuoResp Spiromax 160/4,5 mcg (budesonida y formoterol, polvo para inhalar) (emc, Reino Unido, revisada 22/03/2024)",
+   "u": "https://www.medicines.org.uk/emc/medicine/29186/spc",
+   "b": "posología de alivio a necesidad, MART y solo mantenimiento en 12 años o más, máximos por ocasión y por día, EPOC, falla renal y hepática"
+  },
+  {
+   "t": "Maintenance-and-reliever therapy for asthma (National Asthma Council Australia, 2026; basado en GINA)",
+   "u": "https://files.nationalasthma.org.au/resources/NAC076-HPIS_02_MART_Jun2026_WEB.pdf",
+   "b": "dosis de MART con Turbuhaler 200/6 y 100/6 y con inhalador 100/3: mantenimiento, rescate y máximos por ocasión y por día"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Budesonida: de «butil» y «des-» más el sufijo «-onida» de los corticoides acetónidos. Formoterol: de su grupo formamida («formo-») y el sufijo «-terol» de los agonistas beta-2.",
+ "mon": [
+  "Control del asma y número de inhalaciones de rescate al día",
+  "Boca: candidiasis y disfonía",
+  "Potasio y frecuencia cardíaca si usa muchas inhalaciones",
+  "Signos de neumonía en EPOC",
+  "Crecimiento en niños"
+ ],
+ "pre": "En la etiqueta FDA no es de rescate, pero GINA sí lo usa como rescate (MART y AIR) por el inicio rápido del formoterol. Si un paciente en MART necesita más de 12 inhalaciones en un día, debe consultar ese mismo día. Al pasar de corticoide oral a inhalado puede haber insuficiencia suprarrenal.",
+ "com": [
+  "Symbicort"
+ ],
+ "pe": [
+  "Es el único combinado que GINA usa como rescate, por el inicio rápido del formoterol.",
+  "Con MART no se usa salbutamol aparte: cada rescate lleva corticoide.",
+  "La dosis del Turbuhaler se expresa de dos formas: 200/6 (medida) es lo mismo que 160/4,5 (liberada)."
+ ],
  "co": {
   "q": [
    "R03AK07"

@@ -3,12 +3,13 @@
  "n": "Clorpromazina",
  "g": [
   "Clorpromazina",
-  "Largactil"
+  "Largactil",
+  "Thorazine"
  ],
  "atc": [
   "N05AA01"
  ],
- "cl": "Antipsicótico típico (fenotiazina)",
+ "cl": "Antipsicótico típico de baja potencia (fenotiazina alifática)",
  "mc": "d2",
  "us": [
   "psicosis",
@@ -30,69 +31,172 @@
   "anticolinergico",
   "depresor_snc"
  ],
- "mech": "Antagoniza receptores D2, H1, α1 y muscarínicos. Sedante e hipotensora; también antiemética y para el hipo intratable.",
+ "mech": "Bloquea receptores dopaminérgicos D2 en la vía mesolímbica (efecto antipsicótico) y en la zona gatillo quimiorreceptora (antiemético). Al ser de baja potencia bloquea también H1 (sedación), α1 (hipotensión ortostática) y muscarínicos (boca seca, estreñimiento, retención), lo que le da menos síntomas extrapiramidales que el haloperidol pero más sedación e hipotensión.",
  "ind": [
   {
-   "i": "Psicosis y agitación",
-   "a": "25 a 100 mg VO cada 6 a 8 h; IM 25 a 50 mg cada 6 a 8 h; máximo 800 mg al día.",
-   "p": "0,5 mg/kg cada 6 a 8 h; máximo 40 mg al día en <5 años y 75 mg al día entre 5 y 12 años."
+   "i": "Esquizofrenia y otros trastornos psicóticos",
+   "a": "Ambulatorio leve: 30 a 75 mg/día VO en 2 a 4 tomas. Ambulatorio más grave: 25 mg VO cada 8 h y subir 20 a 50 mg dos veces por semana. Mantenimiento habitual 200 mg/día; hasta 800 mg/día en algunos.\nHospitalizado: 500 mg/día VO suele bastar; a veces se requieren >2 g/día, pero hay poca ganancia con más de 1 g/día a largo plazo. Menos agitados: 25 mg cada 8 h, habitualmente ≤400 mg/día.",
+   "p": "Trastornos de conducta graves (1 a 12 años, ambulatorio): 0,55 mg/kg VO cada 4 a 6 h o IM cada 6 a 8 h, subir de forma gradual. Hospitalizados graves: 50 a 100 mg/día; niños mayores ≥200 mg/día; poco beneficio con más de 500 mg/día. Máximo parenteral: <5 años o <22,7 kg, 40 mg/día; 5 a 12 años o 22,7 a 45,5 kg, 75 mg/día (salvo casos graves). Evitar en menores de 6 meses salvo situación potencialmente mortal.",
+   "k": {
+    "lo": 0.55,
+    "hi": 0.55,
+    "int": "cada 4 a 6 h VO o cada 6 a 8 h IM",
+    "maxd": "40 mg/día en <5 años y 75 mg/día de 5 a 12 años (parenteral)"
+   },
+   "f": "Monografía AHFS (Drugs.com, 2025)"
   },
   {
-   "i": "Náuseas y vómito, hipo intratable",
-   "a": "10 a 25 mg VO cada 4 a 6 h o 25 mg IM."
+   "i": "Agitación aguda en esquizofrenia o manía (IM)",
+   "a": "25 mg IM; si hace falta, 25 a 50 mg más a la hora. En casos excepcionalmente graves se ha subido hasta 400 mg cada 4 a 6 h. El paciente debe quedar acostado al menos 30 min tras la inyección (hipotensión ortostática).",
+   "p": "Ver la indicación de trastornos de conducta. Máximo parenteral: <5 años o <22,7 kg, 40 mg/día; 5 a 12 años o 22,7 a 45,5 kg, 75 mg/día (salvo casos graves). Evitar en menores de 6 meses salvo situación potencialmente mortal.",
+   "pr": "IM profunda y lenta en el cuadrante superior externo del glúteo; no SC (irrita).",
+   "f": "Monografía AHFS (Drugs.com, 2025)"
+  },
+  {
+   "i": "Náuseas y vómito",
+   "a": "VO: 10 a 25 mg cada 4 a 6 h; se puede subir si hace falta. IM: 25 mg inicial; si no hay hipotensión, 25 a 50 mg cada 3 a 4 h hasta que ceda.\nDurante cirugía: IV en fracciones de 2 mg cada 2 min, máximo 25 mg en total; o IM 12,5 mg, repetir a los 30 min si no hay hipotensión.",
+   "p": "6 meses a 12 años: 0,55 mg/kg VO cada 4 a 6 h o IM cada 6 a 8 h según necesidad. Durante cirugía: IV en fracciones de 1 mg cada 2 min hasta 0,275 mg/kg en total (repetir a los 30 min si no hay hipotensión) o IM 0,275 mg/kg. Máximo parenteral: <5 años o <22,7 kg, 40 mg/día; 5 a 12 años o 22,7 a 45,5 kg, 75 mg/día (salvo casos graves). Evitar en menores de 6 meses salvo situación potencialmente mortal.",
+   "k": {
+    "lo": 0.55,
+    "hi": 0.55,
+    "int": "cada 4 a 6 h VO o cada 6 a 8 h IM",
+    "maxd": "40 mg/día en <5 años y 75 mg/día de 5 a 12 años"
+   },
+   "pr": "IV directa solo diluida a ≤1 mg/mL en SSN 0,9 %, a 1 mg/min en adultos y 0,5 mg/min en niños. Nunca IV sin diluir.",
+   "f": "Monografía AHFS (Drugs.com, 2025)"
+  },
+  {
+   "i": "Hipo intratable",
+   "a": "25 a 50 mg VO cada 6 a 8 h (3 a 4 veces al día). Si persiste 2 a 3 días: 25 a 50 mg IM. Si aún persiste: 25 a 50 mg IV en infusión lenta, con el paciente acostado y vigilando la presión.",
+   "p": "No hay dosis pediátrica para esta indicación en la fuente.",
+   "pr": "Infusión: 25 a 50 mg en 500 a 1.000 mL de SSN 0,9 %, lenta, en decúbito, con control de presión arterial.",
+   "f": "Monografía AHFS (Drugs.com, 2025)"
+  },
+  {
+   "i": "Tétanos (coadyuvante)",
+   "a": "25 a 50 mg IM cada 6 a 8 h (3 a 4 veces al día), habitualmente con barbitúricos; o 25 a 50 mg IV diluido.",
+   "p": "6 meses a 12 años: 0,55 mg/kg IM o IV cada 6 a 8 h. Máximo parenteral: <5 años o <22,7 kg, 40 mg/día; 5 a 12 años o 22,7 a 45,5 kg, 75 mg/día (salvo casos graves). Evitar en menores de 6 meses salvo situación potencialmente mortal.",
+   "k": {
+    "lo": 0.55,
+    "hi": 0.55,
+    "int": "cada 6 a 8 h IM o IV",
+    "maxd": "40 mg/día en <5 años o <22,7 kg; 75 mg/día de 5 a 12 años"
+   },
+   "pr": "IV diluido a ≤1 mg/mL en SSN, a 1 mg/min (adulto) o 0,5 mg/min (niño).",
+   "f": "Monografía AHFS (Drugs.com, 2025)"
+  },
+  {
+   "i": "Sedación y ansiedad preoperatoria",
+   "a": "VO 25 a 50 mg 2 a 3 h antes de la cirugía, o IM 12,5 a 25 mg 1 a 2 h antes.",
+   "p": "0,55 mg/kg VO 2 a 3 h antes o IM 1 a 2 h antes.",
+   "k": {
+    "lo": 0.55,
+    "hi": 0.55,
+    "int": "dosis única preoperatoria",
+    "maxd": "según tope por edad"
+   },
+   "f": "Monografía AHFS (Drugs.com, 2025)"
+  },
+  {
+   "i": "Porfiria aguda intermitente",
+   "a": "VO 25 a 50 mg cada 6 a 8 h (3 a 4 veces al día); se puede suspender tras varias semanas, algunos requieren mantenimiento. IM 25 mg 3 a 4 veces al día hasta que tolere la vía oral.",
+   "p": "No hay dosis pediátrica para esta indicación en la fuente.",
+   "f": "Monografía AHFS (Drugs.com, 2025)"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Evitar o reducir.",
-  "e": "Si es necesario.",
-  "l": "Evitar.",
-  "g": "Evitar por hipotensión y anticolinérgicos."
+  "r": "Usar con precaución; la fuente no da ajuste. La diálisis casi no lo remueve.",
+  "h": "Usar con precaución (ictericia colestásica y riesgo de encefalopatía); la fuente no da ajuste.",
+  "e": "Categoría C. Los recién nacidos expuestos en el tercer trimestre pueden tener síntomas extrapiramidales o de abstinencia. Usar solo si el beneficio justifica el riesgo.",
+  "l": "Pasa a la leche materna: suspender la lactancia o el fármaco.",
+  "g": "Advertencia en recuadro de mayor mortalidad en demencia. Usar el extremo bajo del rango y subir más despacio: más sensibles a efectos sobre SNC, anticolinérgicos y cardiovasculares."
  },
  "ci": [
-  "Coma o depresión intensa del SNC",
-  "Hipersensibilidad",
-  "Discrasias sanguíneas"
+  "Estados de coma o uso de grandes cantidades de depresores del SNC (alcohol, barbitúricos, opioides)",
+  "Hipersensibilidad a las fenotiazinas"
  ],
  "fr": [
   "Somnolencia",
-  "Hipotensión ortostática",
-  "Boca seca",
-  "Estreñimiento",
-  "Fotosensibilidad"
+  "Hipotensión ortostática (sobre todo IM o IV)",
+  "Boca seca, estreñimiento, retención urinaria",
+  "Fotosensibilidad",
+  "Aumento de peso",
+  "Síntomas extrapiramidales"
  ],
  "gr": [
+  "Aumento de mortalidad en ancianos con psicosis por demencia (advertencia en recuadro)",
   "Síndrome neuroléptico maligno",
-  "Prolongación del QT",
   "Discinesia tardía",
-  "Agranulocitosis",
-  "Ictericia colestásica"
+  "Prolongación del QT y arritmias",
+  "Agranulocitosis y leucopenia",
+  "Ictericia colestásica",
+  "Convulsiones (baja el umbral)"
  ],
  "it": [
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Efecto aditivo; evitar o vigilar ECG"
   ],
   [
-   "Depresores del SNC y antihipertensivos",
-   "sumación"
+   "Depresores del SNC (alcohol, opioides, benzodiacepinas, barbitúricos)",
+   "Sumación; reducir dosis"
+  ],
+  [
+   "Antihipertensivos",
+   "Más hipotensión"
   ],
   [
    "Anticolinérgicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Efecto aditivo (íleo, retención, delirium)"
+  ],
+  [
+   "Levodopa y agonistas dopaminérgicos",
+   "Se antagonizan"
+  ],
+  [
+   "Epinefrina",
+   "Puede invertir su efecto presor (bloqueo α); en hipotensión por clorpromazina usar norepinefrina o fenilefrina"
   ]
  ],
  "pres": [
   "Tabletas 25 y 100 mg",
-  "Ampolla 25 mg/5 mL"
+  "Ampolla 25 mg/5 mL (5 mg/mL)",
+  "Ampolla 25 mg/mL (Estados Unidos)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Chlorpromazine, monografía AHFS (Drugs.com, revisada 22 dic 2025)",
+   "u": "https://drugs.com/monograph/chlorpromazine.html",
+   "b": "dosis por indicación en adultos y niños, máximos pediátricos por edad y peso, administración IV, geriatría, contraindicaciones, advertencia en recuadro, embarazo, lactancia, vida media"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del griego «chlōrós» (verde amarillento, por el átomo de cloro de la molécula) más «promazina», la fenotiazina de la que deriva. Fue el primer antipsicótico (1952) y su nombre comercial Largactil alude a su «amplia acción» (large action).",
+ "pk": {
+  "abs": "Oral con importante primer paso hepático; IM más rápida y completa",
+  "vm": "Bifásica: ≈2 h la fase inicial y ≈30 h la terminal",
+  "met": "Hepático extenso, muchos metabolitos",
+  "el": "Renal y biliar como metabolitos; la diálisis casi no lo remueve"
+ },
+ "mon": [
+  "Presión arterial (acostado 30 min tras IM)",
+  "ECG si hay riesgo de QT",
+  "Hemograma ante fiebre o infección",
+  "Síntomas extrapiramidales y discinesia",
+  "Glucosa, peso y lípidos en uso crónico"
+ ],
+ "pre": "Advertencia en recuadro: mayor mortalidad en ancianos con psicosis por demencia; no está aprobada para esa indicación. Por vía IV solo diluida y lenta, y solo en las situaciones indicadas (cirugía, tétanos, hipo intratable).",
+ "ant": "No hay antídoto. Hipotensión: líquidos y norepinefrina o fenilefrina (no epinefrina). Distonía aguda: difenhidramina o biperideno.",
+ "pe": [
+  "Fue el primer antipsicótico: su descubrimiento en 1952 inició la psicofarmacología moderna.",
+  "Si una ampolla trae 25 mg/5 mL y otra 25 mg/mL, revisa la concentración antes de cargar.",
+  "En hipotensión por clorpromazina evita la epinefrina: con el bloqueo α puede bajar aún más la presión."
+ ],
  "co": {
   "q": [
    "N05AA01"

@@ -13,7 +13,8 @@
  "cl": "Vasopresor (hormona peptídica)",
  "mc": "vasopresina_v1",
  "us": [
-  "choque"
+  "choque",
+  "paro"
  ],
  "es": [
   "uci",
@@ -40,14 +41,39 @@
  },
  "ind": [
   {
-   "i": "Choque séptico con presión media inadecuada pese a noradrenalina (adjunta)",
-   "a": "Etiqueta FDA (choque vasodilatador): inicio con 0,01 U/min y subir 0,005 U/min cada 10 a 15 min hasta la presión objetivo; rango habitual 0,01 a 0,07 U/min. Hay pocos datos con dosis mayores y las reacciones adversas aumentan. Surviving Sepsis 2021 (recomendación débil, evidencia moderada): añadir vasopresina en vez de seguir subiendo la noradrenalina; en la práctica se inicia con noradrenalina de 0,25 a 0,5 mcg/kg/min. La dosis fija habitual en los ensayos fue de 0,03 U/min, hasta 0,06.",
-   "p": "La etiqueta FDA dice que no se estableció seguridad ni eficacia en pediatría. Series pediátricas aisladas la usaron (0,0003 a 0,002 U/kg/min, o 0,02 a 0,03 U/kg/h) como rescate; no contrastado aquí (MediSearch). No se recuperó la recomendación de la guía pediátrica de Surviving Sepsis."
+   "i": "Choque vasodilatador (séptico) con presión media inadecuada pese a líquidos y catecolaminas, como adjunto a la noradrenalina",
+   "a": "Etiqueta FDA: inicio 0,01 U/min IV en infusión continua; subir 0,005 U/min cada 10 a 15 min hasta la presión objetivo, a la menor dosis eficaz. Pocos datos por encima de 0,07 U/min y más efectos adversos.\nSurviving Sepsis 2021 (recomendación débil): añadir vasopresina en vez de seguir subiendo la noradrenalina, en la práctica con noradrenalina de 0,25 a 0,5 mcg/kg/min; dosis fija habitual 0,03 U/min, hasta 0,06 U/min en ensayos (dosis mayores se asocian a isquemia cardiaca, digital y esplácnica).\nRetiro: cuando la presión objetivo se mantiene 8 h sin catecolaminas, bajar 0,005 U/min cada hora según tolerancia.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta). Surviving Sepsis pediátrica sugiere añadir vasopresina o seguir titulando catecolaminas en choque refractario, sin dosis fija (según AHFS). Las dosis pediátricas se expresan en miliunidades/kg/min; usar el protocolo de la UCI pediátrica.",
+   "pr": "Infusión continua IV con bomba. Diluir según la sección de preparación (0,1 o 1 U/mL) o usar bolsa premezclada. No se titula en bolos como una catecolamina.",
+   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021; AHFS (drugs.com, jul 2026)"
   },
   {
-   "i": "Choque posterior a cirugía cardiaca",
-   "a": "Inicio con 0,03 U/min; subir 0,005 U/min cada 10 a 15 min; rango 0,03 a 0,1 U/min (etiqueta FDA).",
-   "p": "No establecido en niños (etiqueta)."
+   "i": "Choque posterior a cirugía cardiaca (poscardiotomía)",
+   "a": "Inicio 0,03 U/min IV; subir 0,005 U/min cada 10 a 15 min hasta la presión objetivo; pocos datos por encima de 0,1 U/min. Mismo esquema de retiro.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed); AHFS"
+  },
+  {
+   "i": "Choque cardiogénico (uso fuera de etiqueta, según AHFS)",
+   "a": "0,01 a 0,04 U/min IV en infusión continua.",
+   "f": "AHFS (drugs.com, jul 2026)"
+  },
+  {
+   "i": "Mantenimiento del donante de órganos en muerte encefálica con hipotensión y resistencia vascular baja, o diabetes insípida (uso fuera de etiqueta, según AHFS)",
+   "a": "0,01 a 0,04 U/min IV; dosis mayores con precaución.",
+   "p": "Algunos expertos: 0,5 miliunidades/kg/h IV, titulada a una diuresis de 3 a 4 mL/kg/h.",
+   "f": "AHFS (drugs.com, jul 2026)"
+  },
+  {
+   "i": "Diabetes insípida central, por ejemplo tras cirugía hipofisaria (uso fuera de etiqueta; la desmopresina es de elección)",
+   "a": "5 a 10 U IM o SC 2 a 3 veces al día, guiado por diuresis, osmolaridad y sodio.",
+   "p": "Las dosis pediátricas se expresan en miliunidades/kg/h en infusión; usar protocolo institucional (según AHFS).",
+   "f": "AHFS (drugs.com, jul 2026)"
+  },
+  {
+   "i": "Paro cardiaco (uso fuera de etiqueta, según AHA 2020)",
+   "a": "AHA 2020 (clase 2b, LOE C-LD): la vasopresina sola o con adrenalina puede considerarse, pero no ofrece ventaja como sustituto de la adrenalina; salió del algoritmo de ACLS. La adrenalina sigue siendo el vasopresor del paro.",
+   "f": "AHA 2020 (Part 3 Adult BLS y ALS)"
   }
  ],
  "aj": {
@@ -100,7 +126,7 @@
   "Electrocardiograma si hay cardiopatía"
  ],
  "ant": "No hay antídoto específico; se suspende la infusión y se trata la hiponatremia o la isquemia.",
- "pre": "Diluir el vial de 20 U/mL en suero fisiológico o dextrosa 5% a 0,1 o 1 U/mL; descartar la dilución tras 18 h a temperatura ambiente o 24 h en nevera (etiqueta). No es vasopresor de primera línea. No titular como una catecolamina: se da a dosis fija baja. La etiqueta no exige vía central; MediSearch y un caso clínico sugieren vía central por riesgo de necrosis cutánea (no contrastado aquí).",
+ "pre": "No es vasopresor de primera línea en choque séptico: se añade a la noradrenalina. No titular como una catecolamina: se da a dosis baja. La etiqueta no exige vía central, pero por el riesgo de necrosis cutánea por extravasación muchas UCI la pasan por catéter central (práctica descrita, no contrastada con la etiqueta). Al suspender, vigilar diuresis y sodio por diabetes insípida reversible.",
  "pres": [
   "Vial 20 U/mL (1 mL)",
   "Vial multidosis 200 U/10 mL",
@@ -131,10 +157,21 @@
    "b": "añadir vasopresina en vez de subir la noradrenalina; dosis fija 0,03 U/min; máximo 0,06 en ensayos"
   },
   {
+   "t": "Vasopressin, monografía AHFS (drugs.com, rev. 10 jul 2026)",
+   "u": "https://www.drugs.com/monograph/vasopressin.html",
+   "b": "titulación, retiro, usos fuera de etiqueta (choque cardiogénico, donante, diabetes insípida), pediatría, dilución y estabilidad"
+  },
+  {
+   "t": "2020 AHA Guidelines, Part 3: Adult Basic and Advanced Life Support",
+   "u": "https://eccguidelines.heart.org/circulation/cpr-ecc-guidelines/part-7-adult-advanced-cardiovascular-life-support/",
+   "b": "vasopresina en paro cardiaco, clase 2b"
+  },
+  {
    "t": "MediSearch (ficha de vasopresina, origen no verificado)",
    "u": "https://medisearch.io/share/mMXqqzR5kisVhvBztkLtSz",
    "b": "vía central, datos pediátricos y metaanálisis; sin contrastar"
   }
  ],
- "rev": "2026-10-28"
+ "rev": "2026-12-30",
+ "prep": "Vial de 20 U/mL. Sin restricción de líquidos: 50 U (2,5 mL) en 500 mL de SSN o DAD 5 % = 0,1 U/mL. Con restricción de líquidos: 100 U (5 mL) en 100 mL = 1 U/mL. Las bolsas premezcladas (20 o 40 U en 100 mL) no se diluyen más. Estabilidad de la dilución: 18 h a temperatura ambiente o 24 h en nevera. Viales sin abrir en nevera a 2 a 8 °C, sin congelar (Vasostrict sin abrir hasta 12 meses a temperatura ambiente). Concentraciones pediátricas estándar: 0,05, 0,2 o 1 U/mL."
 }

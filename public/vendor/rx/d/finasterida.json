@@ -13,11 +13,14 @@
  "cl": "Inhibidor de la 5-α reductasa",
  "mc": "inh5ar",
  "us": [
-  "lut"
+  "lut",
+  "piel"
  ],
  "es": [
   "urologia",
-  "medint"
+  "medint",
+  "derma",
+  "geria"
  ],
  "via": [
   "vo"
@@ -28,28 +31,41 @@
  "et": "El sufijo «-asterida» marca a los inhibidores de la 5-α reductasa (finasterida, dutasterida).",
  "mech": "Inhibe de forma competitiva la 5-α reductasa tipo II, la enzima que convierte la testosterona en dihidrotestosterona (DHT) dentro de la próstata. La DHT baja cerca de 70 % y, con los meses, la próstata se reduce y el flujo mejora.",
  "pk": {
-  "abs": "Buena; la comida no la modifica",
-  "vm": "~6 h (8 h en mayores de 70 años)",
-  "met": "Hígado: CYP3A4",
-  "el": "Heces y orina como metabolitos"
+  "abs": "Biodisponibilidad cercana al 63 %, sin efecto de la comida; pico en 1 a 2 h",
+  "vm": "Unas 6 h (8 h en mayores de 70 años, sin ajuste)",
+  "met": "Hígado: CYP3A4; metabolitos con 20 % o menos de actividad",
+  "el": "Heces 57 % y orina 39 % como metabolitos"
  },
  "ind": [
   {
-   "i": "Hiperplasia prostática benigna con próstata aumentada",
-   "a": "5 mg VO una vez al día, con o sin comida. Puede tardar 6 meses en notarse la mejoría.",
-   "p": "No indicada en niños."
+   "i": "Hiperplasia prostática benigna sintomática con próstata aumentada, en monoterapia (mejora síntomas, reduce retención urinaria aguda y necesidad de cirugía)",
+   "a": "5 mg VO una vez al día, con o sin comida. La mejoría se nota en meses (hasta 6 meses).",
+   "p": "No indicada en niños (etiqueta).",
+   "f": "Etiqueta FDA Proscar (drugs.com, mar 2026)"
+  },
+  {
+   "i": "Hiperplasia prostática benigna, combinada con un alfabloqueador (doxazosina en la etiqueta; en la práctica también tamsulosina) para reducir el riesgo de progresión",
+   "a": "5 mg VO una vez al día junto con el alfabloqueador.",
+   "p": "No indicada en niños.",
+   "f": "Etiqueta FDA Proscar (drugs.com, mar 2026)"
+  },
+  {
+   "i": "Alopecia androgenética masculina (presentación de 1 mg, Propecia)",
+   "a": "1 mg VO una vez al día; el beneficio aparece tras 3 meses o más y se pierde en los 12 meses siguientes a suspender. Solo hombres.",
+   "p": "No indicada en niños ni en mujeres (etiqueta).",
+   "f": "Etiqueta FDA Propecia (DailyMed, 2013)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Precaución en hepatopatía (se metaboliza en el hígado).",
-  "e": "Contraindicada: puede dañar al feto masculino; la mujer embarazada no debe tocar tabletas trituradas o rotas.",
-  "l": "No indicada.",
-  "g": "Sin ajuste."
+  "h": "Precaución: metabolismo hepático extenso, no estudiada en hepatopatía.",
+  "e": "Contraindicada: puede causar anomalías genitales en el feto masculino; la mujer embarazada o que pueda estarlo no debe manipular tabletas trituradas o rotas.",
+  "l": "No indicada en mujeres.",
+  "g": "Sin ajuste (vida media algo mayor)."
  },
  "ci": [
-  "Embarazo y mujeres que puedan estarlo (por contacto con tabletas rotas)",
-  "Hipersensibilidad a finasterida"
+  "Mujeres embarazadas o que puedan estarlo",
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
   "Disfunción eréctil (8,1 % vs 3,7 % con placebo)",
@@ -58,19 +74,20 @@
   "Sensibilidad o aumento mamario"
  ],
  "gr": [
+  "Cáncer de próstata de alto grado (Gleason 8 a 10) algo más frecuente en el estudio de prevención PCPT (1,8 % frente a 1,1 %)",
   "Cáncer de mama masculino (raro; consultar por masas)",
-  "Cáncer de próstata de alto grado (Gleason 8 a 10) algo más frecuente en un estudio de prevención (1,8 % vs 1,1 %)",
-  "Alteraciones del ánimo, depresión (reportes poscomercialización)",
-  "Ideación suicida: señal en farmacovigilancia poscomercialización; la causalidad sigue debatida"
+  "Depresión e ideación suicida (poscomercialización; causalidad incierta)",
+  "Disfunción sexual persistente tras suspender, infertilidad o mala calidad seminal (poscomercialización)",
+  "Angioedema y reacciones de hipersensibilidad"
  ],
  "it": [
   [
-   "Dutasterida u otro inhibidor de la 5-α reductasa",
+   "Dutasterida u otro inhibidor de la 5-alfa reductasa",
    "Misma clase: no combinar"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "Podrían subir el nivel; efecto clínico poco claro"
+   "Otros fármacos (digoxina, warfarina, propranolol, teofilina)",
+   "Sin interacciones clínicamente importantes identificadas (etiqueta)"
   ]
  ],
  "mon": [
@@ -80,7 +97,8 @@
  ],
  "pre": "Baja el PSA cerca de 50 % tras 6 meses: duplica el valor medido para interpretarlo. Una mujer embarazada no debe manipular tabletas rotas.",
  "pres": [
-  "Tabletas 5 mg (HBP). La de 1 mg es para alopecia"
+  "Tabletas 5 mg (HBP)",
+  "Tabletas 1 mg (alopecia)"
  ],
  "com": [
   "Proscar",
@@ -98,17 +116,22 @@
  },
  "src": [
   {
-   "t": "Etiqueta de Proscar 5 mg (drugs.com)",
+   "t": "Etiqueta de Proscar 5 mg (drugs.com, rev. mar 2026)",
    "u": "https://www.drugs.com/pro/proscar.html",
-   "b": "dosis, farmacología, seguridad"
+   "b": "indicaciones, dosis, contraindicaciones, advertencias, PSA, farmacocinética, poscomercialización"
+  },
+  {
+   "t": "Etiqueta de Propecia 1 mg (DailyMed, Merck, jun 2013)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e7329eb-39f1-4f84-a0bb-91daffaba1c3",
+   "b": "alopecia androgenética: dosis, tiempo de efecto, límites de uso"
   },
   {
    "t": "MediSearch (consulta compartida, 28 oct 2026)",
    "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
-   "b": "contraste de puntos específicos"
+   "b": "contraste de puntos específicos (fuente previa, no reabierta)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "G04CB01"

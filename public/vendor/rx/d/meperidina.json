@@ -1,0 +1,200 @@
+{
+ "id": "meperidina",
+ "n": "Meperidina (petidina)",
+ "g": [
+  "Meperidina",
+  "petidina",
+  "meperidine",
+  "pethidine",
+  "Demerol",
+  "Dolantina"
+ ],
+ "atc": [
+  "N02AB02"
+ ],
+ "cl": "Opioide agonista μ sintético (fenilpiperidina), con metabolito neurotóxico",
+ "mc": "opioide_mu",
+ "us": [
+  "dolor",
+  "anestesia",
+  "obstetricia"
+ ],
+ "es": [
+  "anest",
+  "cirugia",
+  "gineco",
+  "uci"
+ ],
+ "via": [
+  "im",
+  "sc",
+  "iv",
+  "vo"
+ ],
+ "al": [
+  "depresor_snc",
+  "alto_riesgo",
+  "ajuste_renal",
+  "convulsiones",
+  "serotoninergico",
+  "cyp"
+ ],
+ "et": "«Meperidina» viene de su nombre químico metil-fenil-piperidina-carboxilato de etilo (me-pe-ridina); «petidina» es el nombre de la OMS (DCI). Fue el primer opioide totalmente sintético (Eisleb y Schaumann, 1939), buscado inicialmente como antiespasmódico atropínico.",
+ "mech": "Agonista del receptor μ con cerca de una décima parte de la potencia de la morfina por vía parenteral. Tiene además efecto anestésico local (bloquea canales de sodio), acción anticolinérgica leve (taquicardia, boca seca) y actividad sobre receptores κ, a la que se atribuye su eficacia contra el escalofrío posanestésico. Su metabolito normeperidina tiene la mitad de potencia analgésica pero el doble de potencia estimulante del SNC: se acumula en falla renal, en ancianos y con dosis repetidas, y causa temblor, mioclonías y convulsiones que la naloxona no revierte.",
+ "pk": {
+  "abs": "IM pico de analgesia en 30 a 50 min; oral pico en 1 h (biodisponibilidad ≈50 %, sube a 80 a 90 % en hepatopatía)",
+  "vm": "Meperidina 3 a 5 h (7 a 11 h en cirrosis); normeperidina 8 a 21 h (mucho más en falla renal)",
+  "met": "Hepático (N-desmetilación por CYP3A4 y CYP2B6 a normeperidina; hidrólisis)",
+  "el": "Renal, como metabolitos y fármaco sin cambio; la orina ácida aumenta la excreción"
+ },
+ "ind": [
+  {
+   "i": "Dolor agudo lo bastante intenso como para necesitar un opioide cuando las alternativas son inadecuadas",
+   "a": "IM o SC: 50 a 150 mg cada 3 a 4 h según necesidad, a la menor dosis eficaz.\nIV: reduce la dosis, inyecta muy lento y preferiblemente diluido (10 mg/mL); infusión continua de 15 a 35 mg/h (AHFS). PCA: carga de 12,5 a 25 mg cada 10 min hasta 50 a 125 mg; bolos de 5 a 10 mg con bloqueo de 6 a 12 min (AHFS).\nOral: 50 a 150 mg cada 3 a 4 h (AHFS).\nLimita el uso a menos de 48 h y a un máximo de 600 mg en 24 h (StatPearls). Paciente en decúbito durante la administración parenteral.",
+   "p": "IM o SC: 1,1 a 1,8 mg/kg (0,5 a 0,8 mg/lb) cada 3 a 4 h, sin pasar la dosis de adulto (etiqueta). No se recomienda en menores de 6 meses y muchos expertos desaconsejan su uso en niños (AHFS).",
+   "k": {
+    "lo": 1.1,
+    "hi": 1.8,
+    "int": "cada 3 a 4 h (IM o SC)",
+    "maxd": "dosis de adulto (100 mg por dosis)"
+   },
+   "pr": "IV: diluye a 10 mg/mL (por ejemplo, 100 mg en 10 mL de SSN 0,9 %) y pasa en 3 a 5 min o más; para infusión usa 1 mg/mL. Ten naloxona, oxígeno y monitoreo respiratorio disponibles.",
+   "f": "Etiqueta FDA (DailyMed); AHFS (Drugs.com); StatPearls"
+  },
+  {
+   "i": "Medicación preoperatoria",
+   "a": "50 a 100 mg IM o SC, 30 a 90 min antes de la anestesia.",
+   "p": "1,1 a 2,2 mg/kg (0,5 a 1 mg/lb) IM o SC, sin pasar la dosis de adulto, 30 a 90 min antes de la anestesia.",
+   "k": {
+    "lo": 1.1,
+    "hi": 2.2,
+    "int": "dosis única 30 a 90 min antes",
+    "maxd": "dosis de adulto (100 mg)"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Soporte de la anestesia",
+   "a": "Dosis IV fraccionadas, repetidas y lentas de una solución de 10 mg/mL, o infusión IV continua de una solución más diluida (1 mg/mL), tituladas según la respuesta. Reduce la dosis 25 a 50 % si se combina con fenotiazinas u otros tranquilizantes.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Analgesia obstétrica",
+   "a": "50 a 100 mg IM o SC cuando el dolor se vuelve regular; puede repetirse cada 1 a 3 h. Puede deprimir la respiración del recién nacido si se aplica cerca del expulsivo.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Escalofrío posanestésico (uso fuera de etiqueta)",
+   "a": "Dosis única de 12,5 a 25 mg IV (sin verificar).",
+   "f": "OpenAnesthesia (eficacia); dosis sin verificar"
+  }
+ ],
+ "aj": {
+  "r": "Evítala en falla renal, sobre todo con dosis repetidas o altas, y no la uses en enfermedad renal terminal: la normeperidina se acumula y produce convulsiones (AHFS; OpenAnesthesia).",
+  "h": "Puede requerir menor dosis o más intervalo: sube la biodisponibilidad oral y la semivida (7 a 11 h).",
+  "e": "Cruza la placenta; el uso prolongado causa síndrome de abstinencia neonatal y cerca del parto deprime la respiración del recién nacido.",
+  "l": "Pasa a la leche (meperidina y normeperidina); evita dosis repetidas en la lactancia.",
+  "g": "Usa el extremo bajo y vigila: eliminación más lenta y más riesgo de neurotoxicidad."
+ },
+ "ci": [
+  "Depresión respiratoria significativa",
+  "Asma bronquial aguda o grave sin monitoreo o sin equipo de reanimación",
+  "Uso de IMAO actual o en los últimos 14 días (coma, depresión respiratoria grave, cianosis, hipotensión)",
+  "Obstrucción gastrointestinal conocida o sospechada, incluido íleo paralítico",
+  "Hipersensibilidad a la meperidina"
+ ],
+ "fr": [
+  "Mareo, sudoración, náuseas y vómito",
+  "Sedación",
+  "Boca seca y taquicardia (efecto anticolinérgico)",
+  "Retención urinaria",
+  "Estreñimiento"
+ ],
+ "gr": [
+  "Convulsiones, temblor y mioclonías por normeperidina",
+  "Depresión respiratoria potencialmente mortal",
+  "Síndrome serotoninérgico (con IMAO, ISRS, linezolid, azul de metileno, tramadol)",
+  "Hipotensión grave y síncope",
+  "Insuficiencia suprarrenal",
+  "Síndrome de abstinencia neonatal"
+ ],
+ "it": [
+  [
+   "IMAO (incluido linezolid)",
+   "Contraindicado: reacción grave, a veces mortal, con coma, depresión respiratoria e hipotensión"
+  ],
+  [
+   "ISRS, IRSN, tricíclicos, tramadol, azul de metileno",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Inhibidores de CYP3A4 o CYP2B6 (eritromicina, ketoconazol, ritonavir)",
+   "Más niveles y efecto prolongado"
+  ],
+  [
+   "Inductores (rifampicina, carbamazepina, fenitoína)",
+   "Menos efecto y más normeperidina; al suspender el inductor los niveles suben"
+  ],
+  [
+   "Benzodiacepinas y otros depresores",
+   "Sedación profunda, depresión respiratoria y muerte"
+  ],
+  [
+   "Aciclovir y cimetidina",
+   "Aumentan la exposición a meperidina y normeperidina"
+  ],
+  [
+   "Fenotiazinas y tranquilizantes",
+   "Reduce la dosis de meperidina 25 a 50 %"
+  ]
+ ],
+ "mon": [
+  "Frecuencia respiratoria, saturación y sedación",
+  "Signos de neurotoxicidad (temblor, mioclonías, agitación)",
+  "Creatinina antes de dosis repetidas",
+  "Duración total del tratamiento (menos de 48 h)"
+ ],
+ "ant": "Naloxona IV titulada (dosis en la ficha de naloxona) revierte la depresión respiratoria, pero no las convulsiones por normeperidina, que pueden empeorar al quitar el efecto opioide; trátalas con benzodiacepina.",
+ "pre": "Advertencia en recuadro: adicción, abuso y uso indebido; depresión respiratoria; riesgo con benzodiacepinas; abstinencia neonatal; interacción con CYP3A4; uso con IMAO. No es un opioide de primera línea para dolor: muchas guías la reservan para el escalofrío posanestésico por la neurotoxicidad de la normeperidina. Evítala en falla renal, ancianos, epilepsia y tratamientos de más de 48 h.",
+ "pres": [
+  "Ampolla 100 mg/2 mL (50 mg/mL) (presentación frecuente en Colombia; no verificada en INVIMA)",
+  "Cartuchos de 25, 50, 75 y 100 mg/mL; frasco multidosis 50 mg/mL (etiqueta FDA)"
+ ],
+ "com": [
+  "Demerol",
+  "Dolantina"
+ ],
+ "pe": [
+  "Meperidina 75 a 100 mg parenteral equivale aproximadamente a morfina 10 mg; 300 mg oral equivalen a morfina 30 mg oral (AHFS).",
+  "La naloxona no revierte la neurotoxicidad de la normeperidina.",
+  "Su asociación con IMAO es una de las interacciones más graves de la farmacología: pregúntala siempre."
+ ],
+ "v": {
+  "d": 0,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Demerol inyectable (meperidina) (DailyMed, Hospira, revisión 12/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975",
+   "b": "indicaciones, dosis IM, SC e IV en adultos y niños, preoperatorio, obstetricia, contraindicaciones (IMAO), advertencia en recuadro, convulsiones por normeperidina, interacciones, presentaciones"
+  },
+  {
+   "t": "Meperidine (Monograph) (Drugs.com, AHFS)",
+   "u": "https://www.drugs.com/monograph/meperidine.html",
+   "b": "farmacocinética (semivida de meperidina y normeperidina), dosis oral, infusión IV y PCA, uso en falla renal, equivalencia con morfina"
+  },
+  {
+   "t": "Meperidine (StatPearls, NCBI Bookshelf, actualización 7/2023)",
+   "u": "https://statpearls.com/point-of-care/25000",
+   "b": "límite de 48 h y 600 mg al día, dosis pediátricas, efectos adversos"
+  },
+  {
+   "t": "Meperidine (OpenAnesthesia, International Anesthesia Research Society)",
+   "u": "https://www.openanesthesia.org/keywords/meperidine/",
+   "b": "uso antiescalofrío (mecanismo κ), efecto anestésico local, evitar en falla renal"
+  }
+ ],
+ "rev": "2026-12-30"
+}

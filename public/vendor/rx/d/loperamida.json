@@ -21,57 +21,114 @@
   "vo"
  ],
  "al": [],
- "mech": "Agonista opioide μ en la pared intestinal que reduce el peristaltismo y la secreción; casi no cruza la barrera hematoencefálica en dosis habituales.",
+ "mech": "Opioide agonista de los receptores mu del plexo mientérico de la pared intestinal. Frena el peristaltismo propulsivo, alarga el tiempo de tránsito, aumenta la absorción de agua y electrolitos y sube el tono del esfínter anal. A dosis habituales casi no llega al cerebro porque la glicoproteína P lo saca de la barrera hematoencefálica; en sobredosis o con inhibidores de esa bomba sí da efectos opioides centrales y bloquea canales cardiacos (QT y QRS largos).",
  "ind": [
   {
-   "i": "Diarrea aguda no invasiva y crónica",
-   "a": "4 mg al inicio y luego 2 mg tras cada deposición líquida; máximo 16 mg al día (8 mg al día sin receta).",
-   "p": "No usar en menores de 2 años; en 2 a 12 años, solo con indicación médica."
+   "i": "Diarrea aguda inespecífica (no invasiva) en 2 años o más",
+   "a": "13 años o más: 4 mg VO al inicio y luego 2 mg tras cada deposición no formada; máximo 16 mg al día (la venta libre limita a 8 mg al día). La mejoría suele verse en 48 h. Sin ajuste renal; precaución en hepatopatía.",
+   "p": "Primer día: 2 a 5 años (13 a 20 kg), 1 mg cada 8 h (3 mg al día), con la solución de 1 mg/5 mL; 6 a 8 años (20 a 30 kg), 2 mg cada 12 h (4 mg al día); 8 a 12 años (más de 30 kg), 2 mg cada 8 h (6 mg al día). Días siguientes: 1 mg por cada 10 kg solo después de una deposición líquida, sin pasar la dosis total del primer día. Contraindicada en menores de 2 años.",
+   "f": "Etiqueta FDA cápsulas (Teva)"
+  },
+  {
+   "i": "Diarrea crónica asociada a enfermedad inflamatoria intestinal en adultos",
+   "a": "4 mg VO al inicio y luego 2 mg tras cada deposición no formada hasta controlar; después baja a la menor dosis eficaz (mantenimiento promedio 4 a 8 mg al día). Máximo 16 mg al día; si no mejora tras 10 días con 16 mg, no sirve subir más.",
+   "p": "No establecido en niños para esta indicación.",
+   "f": "Etiqueta FDA cápsulas (Teva)"
+  },
+  {
+   "i": "Reducción del gasto de ileostomía",
+   "a": "Igual que en diarrea crónica: titula hasta la menor dosis eficaz; máximo 16 mg al día.",
+   "f": "Etiqueta FDA cápsulas (Teva)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Evitar en el primer trimestre.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "h": "Sin estudios; precaución porque sube la exposición sistémica.",
+  "e": "La etiqueta revisada no se contrastó en este punto (sin verificar); se suele evitar en el primer trimestre.",
+  "l": "No contrastado en esta revisión (sin verificar).",
+  "g": "Sin ajuste; más sensibles al efecto en el QT."
  },
  "ci": [
-  "Diarrea con sangre o fiebre alta (disentería)",
-  "Colitis pseudomembranosa o por C. difficile",
-  "Colitis ulcerosa aguda",
   "Menores de 2 años",
-  "Íleo u obstrucción"
+  "Hipersensibilidad a la loperamida",
+  "Dolor abdominal sin diarrea",
+  "Disentería aguda (sangre en heces y fiebre alta)",
+  "Colitis ulcerosa aguda",
+  "Enterocolitis bacteriana por invasivos (Salmonella, Shigella, Campylobacter)",
+  "Colitis seudomembranosa asociada a antibióticos"
  ],
  "fr": [
   "Estreñimiento",
-  "Cólico",
-  "Mareo"
+  "Mareo",
+  "Náuseas",
+  "Dolor abdominal"
  ],
  "gr": [
-  "Megacolon tóxico en colitis infecciosa o inflamatoria",
-  "Prolongación del QT y arritmias con dosis altas (abuso)"
+  "Torsade de pointes, paro cardiaco y muerte con dosis mayores de las recomendadas (advertencia en recuadro)",
+  "Prolongación del QT y del QRS, arritmias ventriculares en sobredosis o abuso (60 mg o más)",
+  "Íleo y megacolon tóxico en colitis",
+  "Depresión del sistema nervioso central en niños pequeños"
  ],
  "it": [
   [
-   "Inhibidores de CYP3A4 y P-gp (ritonavir, quinidina)",
-   "suben los niveles"
+   "Itraconazol, ketoconazol, claritromicina (CYP3A4 y glicoproteína P)",
+   "Suben la exposición 3 a 4 veces; vigila el corazón"
+  ],
+  [
+   "Gemfibrozilo (CYP2C8)",
+   "Sube la exposición ≈2 veces; con itraconazol, 12 veces"
+  ],
+  [
+   "Quinidina y ritonavir",
+   "Niveles 2 a 3 veces mayores; efectos centrales"
   ],
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Riesgo sumado de arritmias"
+  ],
+  [
+   "Saquinavir",
+   "La loperamida baja su exposición 54 %"
   ]
  ],
  "pres": [
-  "Tabletas 2 mg"
+  "Tabletas o cápsulas 2 mg",
+  "Solución oral 1 mg/5 mL (presentación de EE. UU.; verificar en INVIMA)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Loperamida clorhidrato cápsulas, información de prescripción de EE. UU. (Teva, rev. 11/2016, vía PrescriberPoint)",
+   "u": "https://prescriberpoint.com/therapies/loperamide-hydrochloride-8bf47ac",
+   "b": "indicaciones, dosis de adultos y niños, máximos, contraindicaciones, advertencia en recuadro, sobredosis, farmacocinética, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre acuñado por Janssen a finales de los años 60; la terminación «-amida» señala el grupo amida de su molécula, una butiramida unida a una piperidina.",
+ "pk": {
+  "abs": "Oral baja por primer paso hepático intenso",
+  "vm": "10,8 h (9,1 a 14,4 h)",
+  "met": "Hepático: CYP3A4 y CYP2C8; sustrato de glicoproteína P",
+  "el": "Heces sobre todo"
+ },
+ "mon": [
+  "Número de deposiciones y signos de alarma (sangre, fiebre, distensión)",
+  "EKG si hay arritmia inexplicada o sospecha de abuso"
+ ],
+ "ant": "Naloxona revierte la depresión central y respiratoria; vigila al menos 24 h tras la última dosis de naloxona. Si hay cardiotoxicidad, suspende y maneja la arritmia. Las pruebas de opioides en orina habituales no la detectan.",
+ "pre": "Advertencia en recuadro: torsade de pointes, paro cardiaco y muerte con dosis mayores de las recomendadas. No la uses en diarrea con sangre y fiebre, colitis por C. difficile ni en menores de 2 años. Suspende si hay distensión abdominal o estreñimiento.",
+ "com": [
+  "Imodium"
+ ],
+ "pe": [
+  "Es un opioide que no cruza la barrera hematoencefálica gracias a la glicoproteína P, no por su química.",
+  "En el abuso se toman dosis de 60 mg o más para efecto opioide central: el riesgo es la arritmia.",
+  "La rehidratación sigue siendo el tratamiento principal; la loperamida solo alivia el síntoma."
+ ],
  "co": {
   "q": [
    "A07DA03"

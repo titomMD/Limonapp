@@ -13,7 +13,8 @@
  "us": [
   "piel",
   "itu",
-  "resp"
+  "resp",
+  "osea"
  ],
  "es": [
   "pediatria",
@@ -45,18 +46,44 @@
     "hi": 12.5,
     "int": "cada 6 h (25 a 50 mg/kg/día)",
     "maxd": "1 g por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Otitis media",
-   "a": "Igual que arriba.",
+   "a": "No es indicación habitual en adultos; si se usa, la dosis general de arriba.",
    "p": "75 a 100 mg/kg/día en dosis iguales cada 6 h.",
    "k": {
     "lo": 18.75,
     "hi": 25,
     "int": "cada 6 h (75 a 100 mg/kg/día)",
     "maxd": "1 g por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Celulitis no purulenta, impétigo e infección de piel por MSSA o estreptococo (uso según IDSA 2014)",
+   "a": "Impétigo: 250 mg VO cada 6 h. Infección de piel por MSSA o celulitis: 500 mg VO cada 6 h. Infección superficial de sitio quirúrgico: 500 mg cada 6 h.",
+   "p": "Impétigo: 25 a 50 mg/kg/día en 3 a 4 dosis. Infección de piel por MSSA: 25 a 50 mg/kg/día en 4 dosis.",
+   "k": {
+    "lo": 6.25,
+    "hi": 12.5,
+    "int": "cada 6 h (25 a 50 mg/kg/día)",
+    "maxd": "500 mg por dosis"
+   },
+   "f": "IDSA 2014"
+  },
+  {
+   "i": "Faringitis por estreptococo del grupo A en alérgicos a penicilina sin reacción inmediata (uso según IDSA 2012)",
+   "a": "500 mg VO cada 12 h por 10 días (dosis máxima por dosis de la guía).",
+   "p": "20 mg/kg por dosis VO cada 12 h (máximo 500 mg por dosis) por 10 días. Evítala si la alergia a penicilina fue inmediata (anafilaxia, urticaria).",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 12 h por 10 días",
+    "maxd": "500 mg por dosis"
+   },
+   "f": "IDSA 2012 (resumen AAFP 2013)"
   }
  ],
  "aj": {
@@ -105,8 +132,9 @@
  "ant": "No hay.",
  "pre": "Alergia a cefalosporinas. Ajusta en insuficiencia renal. La etiqueta indica 10 días mínimo en infección por estreptococo β-hemolítico. Los niños deben poder tragar la cápsula.",
  "pres": [
-  "Cápsulas 250 y 500 mg",
-  "Suspensión 125 y 250 mg/5 mL (otras fuentes)"
+  "Cápsulas 500 mg",
+  "Tabletas 500 mg y 1 g",
+  "Polvo para suspensión 125 y 250 mg/5 mL (registros INVIMA vigentes)"
  ],
  "com": [
   "Keflex"
@@ -126,9 +154,19 @@
    "t": "Etiqueta de cefalexina cápsulas (DailyMed, Remedyrepack Inc., Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0ca008e-0e28-412e-a58f-70f63817713b",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo, farmacocinética"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis de impétigo, piel por MSSA y sitio quirúrgico"
+  },
+  {
+   "t": "IDSA actualiza la guía de faringitis por estreptococo del grupo A (American Family Physician, 2013)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2013/0901/p338.html",
+   "b": "dosis en faringitis en alérgicos a penicilina"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DB01"
@@ -166,5 +204,6 @@
   ],
   "mas": 28,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Cefalexina» viene de cefalosporina (del hongo Cephalosporium, griego kephale, cabeza, y sporos, semilla) más un sufijo comercial."
 }

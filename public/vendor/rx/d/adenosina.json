@@ -25,59 +25,113 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Activa el receptor A1 y abre canales de potasio en el nodo AV y el sinusal: produce un bloqueo AV de segundos. Vida media de menos de 10 s: se da en bolo rápido por una vena proximal seguido de lavado con suero.",
+ "mech": "Nucleósido endógeno que activa los receptores A1 del nodo AV y del nodo sinusal: abre canales de potasio (IK-Ado), hiperpolariza la célula y frena la conducción por el nodo AV durante segundos. Así corta las taquicardias que usan el nodo AV en su circuito de reentrada. No convierte el flutter, la fibrilación auricular ni la taquicardia ventricular, aunque al frenar el nodo puede desenmascarar ondas de flutter.",
  "ind": [
   {
-   "i": "Taquicardia supraventricular paroxística (reentrada)",
-   "a": "6 mg IV en bolo rápido (1 a 3 s) seguido de 20 mL de suero; si no responde en 1 a 2 min, 12 mg; puede repetirse una vez más. Con acceso central o en trasplantados, empezar con 3 mg; con dipiridamol o carbamazepina, 3 mg.",
-   "p": "0,1 mg/kg IV rápido (máximo 6 mg); segunda dosis 0,2 mg/kg (máximo 12 mg)."
+   "i": "Conversión a ritmo sinusal de la taquicardia supraventricular paroxística, incluida la asociada a vías accesorias (síndrome de Wolff-Parkinson-White), tras intentar maniobras vagales",
+   "a": "6 mg IV en bolo rápido (1 a 2 s); si la TSV persiste a los 1 a 2 min, 12 mg en bolo rápido; los 12 mg se pueden repetir una vez más. No se recomiendan dosis únicas mayores de 12 mg. Con dipiridamol, carbamazepina o acceso venoso central, o en trasplantados cardíacos, se suele empezar con 3 mg (otras fuentes, sin verificar).",
+   "p": "Menos de 50 kg: 0,05 a 0,1 mg/kg IV en bolo rápido (central o periférico) con lavado de solución salina; si persiste a los 1 a 2 min, sube de 0,05 a 0,1 mg/kg en cada dosis hasta la conversión, máximo 0,3 mg/kg por dosis. 50 kg o más: dosis de adulto. El algoritmo PALS de la AHA usa 0,1 mg/kg (máximo 6 mg) y, si no convierte, 0,2 mg/kg (máximo 12 mg) (AHA, sin verificar aquí).",
+   "k": {
+    "lo": 0.05,
+    "hi": 0.1,
+    "int": "Bolo IV rápido; si no convierte en 1 a 2 min, subir 0,05 a 0,1 mg/kg por dosis (menos de 50 kg)",
+    "maxd": "0,3 mg/kg por dosis y nunca más de 12 mg"
+   },
+   "pr": "Sin diluir, en bolo lo más proximal posible (vena antecubital), seguido de inmediato de un lavado rápido con solución salina (10 a 20 mL en adulto). Usa una llave de tres vías con las dos jeringas. Monitor y desfibrilador listos.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Taquicardia de complejo ancho regular y monomórfica, como prueba diagnóstica y terapéutica si se sospecha TSV con aberrancia (uso fuera de etiqueta, según AHA soporte vital avanzado)",
+   "a": "Mismo esquema: 6 mg y luego 12 mg en bolo rápido (sin verificar). Nunca en taquicardia irregular de complejo ancho (FA preexcitada): puede acelerar la conducción por la vía accesoria.",
+   "f": "AHA (sin verificar)"
+  },
+  {
+   "i": "Estrés farmacológico en imagen de perfusión miocárdica (otra presentación, Adenoscan)",
+   "a": "Infusión de 140 mcg/kg/min durante 6 min (dosis total 0,84 mg/kg), con el radiotrazador a los 3 min (sin verificar).",
+   "f": "Etiqueta de Adenoscan (sin verificar)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Se usa si es necesario.",
-  "l": "Compatible.",
+  "e": "Categoría C: sin estudios; úsala si es claramente necesaria. Se usa en TSV de la embarazada por su semivida corta (otras fuentes).",
+  "l": "La etiqueta no lo trata; por su semivida de segundos la exposición del lactante es despreciable (otras fuentes).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Bloqueo AV de 2.º o 3.º grado sin marcapasos",
-  "Síndrome del seno enfermo",
-  "Asma grave o broncoespasmo activo",
-  "FA o flutter con vía accesoria (puede acelerar la respuesta)",
-  "Taquicardia ventricular con QRS ancho (no es TSV)"
+  "Bloqueo AV de segundo o tercer grado, salvo con marcapasos funcionante",
+  "Enfermedad del nodo sinusal (síndrome del seno enfermo) o bradicardia sintomática, salvo con marcapasos",
+  "Hipersensibilidad a la adenosina",
+  "Evitar en asma o broncoespasmo; cautela en EPOC (advertencia de la etiqueta)"
  ],
  "fr": [
-  "Rubor",
-  "Disnea",
-  "Opresión torácica",
-  "Pausa breve o asistolia transitoria"
+  "Rubor facial (≈18 %)",
+  "Disnea y opresión torácica",
+  "Náuseas, mareo, cefalea",
+  "Ritmos nuevos breves en la conversión (≈55 %): extrasístoles, FA, bradicardia sinusal"
  ],
  "gr": [
-  "Broncoespasmo",
-  "Fibrilación auricular o ventricular transitoria",
-  "Pausas prolongadas en pacientes con trasplante cardíaco"
+  "Asistolia transitoria o prolongada (incluidos casos fatales)",
+  "Bloqueo AV de alto grado (no repitas la dosis)",
+  "Fibrilación ventricular (rara; más con digoxina o verapamilo)",
+  "Broncoespasmo grave",
+  "Convulsiones (poscomercialización)",
+  "Fibrilación auricular"
  ],
  "it": [
   [
-   "Dipiridamol y carbamazepina",
-   "potencian el efecto (reducir la dosis)"
+   "Metilxantinas (cafeína, teofilina, aminofilina)",
+   "Antagonizan el efecto: puede necesitar más dosis o no funcionar"
   ],
   [
-   "Teofilina y cafeína",
-   "bloquean el efecto (pueden requerir más dosis)"
+   "Dipiridamol",
+   "Potencia el efecto: dosis menores"
+  ],
+  [
+   "Carbamazepina",
+   "Puede aumentar el grado de bloqueo"
+  ],
+  [
+   "Digoxina y verapamilo",
+   "Efecto aditivo y riesgo de fibrilación ventricular"
   ]
  ],
  "pres": [
-  "Ampolla 6 mg/2 mL (3 mg/mL)"
+  "Vial o jeringa prellenada 6 mg/2 mL (3 mg/mL)",
+  "Vial 12 mg/4 mL"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de adenosina inyectable (DailyMed, ProPharma Distribution, act. ene 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48d72391-b3d4-bd97-e063-6294a90a9d6f",
+   "b": "indicación, dosis adulto y pediátrica, administración, contraindicaciones, advertencias, interacciones, farmacocinética, presentación"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Adenosina» une «adenina» (del griego aden, glándula, porque se aisló del páncreas) y «ribosa» (azúcar, con el sufijo -osina de los nucleósidos).",
+ "pk": {
+  "abs": "Solo IV en bolo rápido",
+  "vm": "<10 s",
+  "met": "Captación por glóbulos rojos y endotelio; adenosina cinasa y desaminasa",
+  "el": "No depende del hígado ni del riñón"
+ },
+ "mon": [
+  "ECG continuo con tira impresa durante la dosis (permite ver el ritmo de base)",
+  "Presión arterial",
+  "Desfibrilador disponible"
+ ],
+ "ant": "No necesita antídoto por su semivida de segundos; la aminofilina o teofilina antagonizan su efecto si hay broncoespasmo o bradicardia persistentes (otras fuentes).",
+ "pre": "Avisa al paciente de la sensación de muerte inminente, rubor y opresión de pocos segundos. Ten listo el desfibrilador. No la uses en taquicardia irregular de QRS ancho.",
+ "pe": [
+  "Si no funciona, revisa la técnica antes de subir la dosis: bolo lento o vía distal la degradan antes de llegar al corazón.",
+  "Imprime la tira: la pausa puede revelar flutter o taquicardia auricular.",
+  "Mucho café o teofilina = adenosina menos eficaz."
+ ],
  "co": {
   "q": [
    "C01EB10"

@@ -19,62 +19,138 @@
   "cirugia"
  ],
  "via": [
-  "vo",
-  "iv"
+  "vo"
  ],
  "al": [
   "cyp"
  ],
- "mech": "Bloquea los receptores NK1 de la sustancia P en el tronco cerebral: eficaz contra el vómito tardío de la quimioterapia emetógena. Se usa con ondansetrón y dexametasona.",
+ "mech": "Antagonista selectivo y de alta afinidad del receptor NK1 de la sustancia P. La sustancia P, liberada en el núcleo del tracto solitario y el área postrema, es el mediador principal de la fase tardía del vómito por quimioterapia (después de 24 h), mientras que la serotonina domina la fase aguda. Por eso se suma a un antagonista 5-HT3 y a dexametasona: cubre las dos fases por vías distintas. Cruza la barrera hematoencefálica y ocupa los receptores NK1 centrales.",
  "ind": [
   {
-   "i": "Prevención de emesis por quimioterapia altamente emetógena",
-   "a": "125 mg VO una hora antes de la quimioterapia y 80 mg los días 2 y 3, con un 5-HT3 y dexametasona."
+   "i": "Prevención de náuseas y vómito agudos y tardíos por quimioterapia altamente emetógena (incluido cisplatino en dosis alta), cursos iniciales y repetidos",
+   "a": "Esquema de 3 días con un antagonista 5-HT3: día 1, 125 mg VO 1 h antes de la quimioterapia; días 2 y 3, 80 mg VO (1 h antes de la quimioterapia o en la mañana si no hay quimioterapia). Dexametasona ya reducida: 12 mg VO el día 1 y 8 mg los días 2 a 4. Sin ajuste renal ni en Child-Pugh A o B.",
+   "p": "12 años o más (cápsulas): igual que el adulto; si se da corticoide, usa el 50 % de su dosis habitual los días 1 a 4. 6 meses a <12 años (suspensión): día 1, 3 mg/kg (máximo 125 mg); días 2 y 3, 2 mg/kg (máximo 80 mg). No recomendado con menos de 6 kg.",
+   "k": {
+    "lo": 2,
+    "hi": 3,
+    "int": "una vez al día por 3 días (3 mg/kg el día 1 y 2 mg/kg los días 2 y 3)",
+    "maxd": "125 mg el día 1 y 80 mg los días 2 y 3"
+   },
+   "f": "Etiqueta FDA Emend (Merck, rev. 5/2022)"
+  },
+  {
+   "i": "Prevención de náuseas y vómito por quimioterapia moderadamente emetógena, cursos iniciales y repetidos",
+   "a": "Mismo esquema: 125 mg VO el día 1 y 80 mg los días 2 y 3, con antagonista 5-HT3; dexametasona 12 mg VO solo el día 1. No sirve para tratar el vómito ya establecido ni para uso crónico continuo.",
+   "p": "Igual que en quimioterapia altamente emetógena (3 mg/kg el día 1 y 2 mg/kg los días 2 y 3 en 6 meses a <12 años).",
+   "k": {
+    "lo": 2,
+    "hi": 3,
+    "int": "una vez al día por 3 días",
+    "maxd": "125 mg el día 1 y 80 mg los días 2 y 3"
+   },
+   "f": "Etiqueta FDA Emend (Merck, rev. 5/2022)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela en Child-Pugh C.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
+  "r": "Sin ajuste en ningún grado de falla renal, incluida la hemodiálisis (no se dializa).",
+  "h": "Child-Pugh A o B (5 a 9): sin ajuste. Child-Pugh C: sin datos; vigila más.",
+  "e": "Sin datos suficientes en humanas. Baja la eficacia de los anticonceptivos hormonales.",
+  "l": "Se desconoce si pasa a la leche; pondera el beneficio.",
   "g": "Sin ajuste."
  },
  "ci": [
+  "Hipersensibilidad a cualquier componente",
   "Uso con pimozida"
  ],
  "fr": [
-  "Fatiga",
-  "Estreñimiento",
-  "Hipo"
+  "Fatiga y astenia",
+  "Estreñimiento o diarrea",
+  "Hipo",
+  "Dispepsia",
+  "Anorexia",
+  "Aumento de transaminasas"
  ],
  "gr": [
-  "Reacciones de hipersensibilidad",
-  "Aumenta los niveles de dexametasona; ajustar la dosis"
+  "Anafilaxia y reacciones de hipersensibilidad",
+  "Stevens-Johnson y necrólisis epidérmica tóxica (posmercadeo)",
+  "Neurotoxicidad con ifosfamida en niños"
  ],
  "it": [
   [
+   "Dexametasona",
+   "Duplica su exposición: reduce la dosis oral ≈50 % (ya incluido en el esquema)"
+  ],
+  [
+   "Metilprednisolona",
+   "Reduce la dosis IV ≈25 % y la oral ≈50 %"
+  ],
+  [
+   "Pimozida",
+   "Contraindicado"
+  ],
+  [
    "Warfarina",
-   "puede bajar el INR"
+   "Baja el INR: mide el INR en las 2 semanas siguientes, sobre todo a los 7 a 10 días"
   ],
   [
    "Anticonceptivos hormonales",
-   "baja la eficacia"
+   "Menor eficacia durante el uso y 28 días después: método de respaldo por 1 mes"
   ],
   [
-   "Inhibidores e inductores de CYP3A4",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Midazolam, alprazolam, triazolam",
+   "Suben sus niveles; vigila y reduce el midazolam IV si hace falta"
+  ],
+  [
+   "Inhibidores potentes o moderados de CYP3A4 (ketoconazol, claritromicina, diltiazem)",
+   "Evitar"
+  ],
+  [
+   "Inductores potentes (rifampicina, carbamazepina, fenitoína)",
+   "Evitar: pierde efecto"
+  ],
+  [
+   "Alcaloides de la vinca e ifosfamida",
+   "Vigila toxicidad"
   ]
  ],
  "pres": [
-  "Cápsulas 80 y 125 mg"
+  "Cápsulas 80 y 125 mg (paquete de 3 días: 125 + 80 + 80 mg)",
+  "Polvo para suspensión oral 125 mg (25 mg/mL; presentación de EE. UU.)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Emend (aprepitant) cápsulas y suspensión oral, información de prescripción de EE. UU. (Merck, rev. 5/2022)",
+   "u": "https://www.merck.com/product/usa/pi_circulars/e/emend/emend_pi.pdf",
+   "b": "indicaciones, dosis de adultos y niños, ajuste de dexametasona, ajuste renal y hepático, contraindicaciones, advertencias, interacciones, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«-pitant» es el sufijo de la OMS para los antagonistas del receptor NK1 (aprepitant, fosaprepitant, netupitant, rolapitant).",
+ "pk": {
+  "abs": "Oral 60 a 65 %; pico en ≈4 h",
+  "vm": "9 a 13 h",
+  "met": "Hepático extenso por CYP3A4 (menor CYP1A2 y CYP2C19); es sustrato, inhibidor débil a moderado e inductor de CYP3A4 y CYP2C9",
+  "el": "No se elimina por riñón sin cambios; no se dializa"
+ },
+ "mon": [
+  "INR si recibe warfarina",
+  "Signos de hipersensibilidad",
+  "Anticoncepción de respaldo"
+ ],
+ "pre": "Interacciones por CYP3A4 frecuentes en oncología: revisa la quimioterapia (vinca, ifosfamida) y reduce el corticoide. No trata el vómito ya establecido.",
+ "com": [
+  "Emend"
+ ],
+ "pe": [
+  "Cuando lo agregas debes bajar la dexametasona: de 20 a 12 mg el día 1.",
+  "Su fuerte es el vómito tardío (días 2 a 5), donde los 5-HT3 fallan.",
+  "El fosaprepitant es su profármaco IV (tiene ficha propia; no contrastado aquí)."
+ ],
  "co": {
   "q": [
    "A04AD12"

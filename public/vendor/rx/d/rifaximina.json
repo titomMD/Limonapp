@@ -23,53 +23,95 @@
   "vo"
  ],
  "al": [],
- "mech": "Rifamicina con casi nula absorción intestinal: actúa en la luz del intestino sobre bacterias productoras de amoníaco y enteropatógenos, y se usa en encefalopatía hepática y diarrea del viajero.",
+ "mech": "Derivado semisintético de la rifamicina que se une a la subunidad beta de la ARN polimerasa dependiente de ADN bacteriana y bloquea la transcripción. Casi no se absorbe, así que actúa en la luz intestinal: en la encefalopatía hepática reduce las bacterias colónicas productoras de amonio, y en diarrea del viajero actúa sobre E. coli no invasiva.",
  "ind": [
   {
-   "i": "Encefalopatía hepática (prevención de recurrencia, con lactulosa)",
-   "a": "550 mg VO cada 12 h."
+   "i": "Reducción del riesgo de recurrencia de encefalopatía hepática manifiesta",
+   "a": "550 mg VO cada 12 h, con o sin comida. En los ensayos 91 % recibía también lactulosa. Sin ajuste en hepatopatía, con precaución en Child-Pugh C (los ensayos incluyeron MELD <25).",
+   "p": "No establecido en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA Xifaxan (rev. 10/2023)"
   },
   {
-   "i": "Diarrea del viajero no invasiva",
-   "a": "200 mg VO cada 8 h por 3 días."
+   "i": "Diarrea del viajero por E. coli no invasiva",
+   "a": "200 mg VO cada 8 h por 3 días. No la uses si hay fiebre o sangre en las heces ni para otros patógenos (no sirve para Campylobacter; eficacia no probada para Shigella ni Salmonella). Suspende si la diarrea empeora o dura más de 24 a 48 h.",
+   "p": "12 años o más: igual que el adulto. No establecido en menores de 12 años.",
+   "f": "Etiqueta FDA Xifaxan (rev. 10/2023)"
+  },
+  {
+   "i": "Síndrome de intestino irritable con predominio de diarrea",
+   "a": "550 mg VO cada 8 h por 14 días. Si recae, se puede repetir el mismo esquema hasta dos veces.",
+   "p": "No establecido en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA Xifaxan (rev. 10/2023)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Más exposición en Child-Pugh C; cautela.",
-  "e": "Datos limitados.",
-  "l": "Datos limitados.",
+  "r": "Sin ajuste (absorción mínima).",
+  "h": "Sin ajuste; precaución en Child-Pugh C por la mayor exposición.",
+  "e": "Sin datos en humanas; en animales teratogénica con múltiplos de la dosis. Informa el riesgo fetal.",
+  "l": "Se desconoce si pasa a la leche; pondera el beneficio.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad a rifamicinas",
-  "Diarrea con fiebre o sangre"
+  "Hipersensibilidad a la rifaximina, a otras rifamicinas o a la formulación"
  ],
  "fr": [
-  "Náuseas",
-  "Mareo",
-  "Edema periférico"
+  "Edema periférico, náuseas, mareo (encefalopatía)",
+  "Cefalea, flatulencia",
+  "Aumento de ALT (intestino irritable)"
  ],
  "gr": [
-  "Colitis por C. difficile",
-  "Resistencia"
+  "Diarrea por Clostridioides difficile (aun 2 meses después)",
+  "Anafilaxia, angioedema, dermatitis exfoliativa",
+  "Resistencia bacteriana si se usa sin infección probable"
  ],
  "it": [
   [
-   "Ciclosporina y warfarina",
-   "pueden alterarse sus niveles"
+   "Ciclosporina y otros inhibidores de glicoproteína P",
+   "Suben mucho la exposición (AUC 124 veces con ciclosporina); precaución, más con hepatopatía"
+  ],
+  [
+   "Warfarina",
+   "Cambios del INR; vigila INR y ajusta"
   ]
  ],
  "pres": [
   "Tabletas 200 y 550 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Xifaxan (rifaximina) tabletas, etiqueta FDA (accessdata.fda.gov, rev. 10/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/021361s031lbl.pdf",
+   "b": "indicaciones y dosis, límites de uso, pediatría, hepatopatía, contraindicaciones, advertencias, farmacocinética, embarazo, lactancia, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Rif-» viene de las rifamicinas, nombradas por la película francesa «Rififi» (1955) en el laboratorio Lepetit; «-aximina» es la terminación propia de este derivado.",
+ "pk": {
+  "abs": "Muy baja (actúa en la luz intestinal); la comida grasa duplica la exposición; en cirrosis la exposición sistémica sube 10, 14 y 21 veces en Child-Pugh A, B y C",
+  "vm": "≈5,6 a 6 h",
+  "met": "Hepático (CYP3A4) la poca fracción absorbida",
+  "el": "Heces casi todo sin cambios"
+ },
+ "mon": [
+  "Estado mental y número de deposiciones (con lactulosa)",
+  "INR si toma warfarina",
+  "Diarrea persistente (C. difficile)"
+ ],
+ "pre": "En diarrea con fiebre o sangre no sirve. En encefalopatía no reemplaza a la lactulosa: se suma.",
+ "com": [
+  "Xifaxan",
+  "Normix"
+ ],
+ "pe": [
+  "En encefalopatía hepática se suma a la lactulosa para prevenir recaídas, no la reemplaza.",
+  "Casi no se absorbe: por eso no sirve para diarrea invasiva con fiebre o sangre.",
+  "La dosis de intestino irritable (550 mg cada 8 h) es mayor que la de encefalopatía (550 mg cada 12 h)."
+ ],
  "co": {
   "q": [
    "A07AA11"

@@ -27,72 +27,131 @@
  ],
  "al": [
   "alto_riesgo",
-  "depresor_snc"
+  "depresor_snc",
+  "abuso",
+  "hepatotox"
  ],
- "mech": "Antagonista no competitivo del receptor NMDA. Produce anestesia disociativa con analgesia intensa, conserva los reflejos de la vía aérea y la ventilación y mantiene o sube la presión arterial y la frecuencia cardíaca por estímulo simpático.",
+ "mech": "Antagonista no competitivo y no selectivo del receptor NMDA (mezcla racémica; la norketamina tiene un tercio de la actividad). Produce anestesia «disociativa»: el paciente parece despierto, con ojos abiertos y nistagmo, pero no responde, con analgesia intensa. Conserva en buena parte los reflejos de la vía aérea y el impulso respiratorio, aunque no los garantiza. Estimula el simpático: la presión arterial sube 10 a 50 % y vuelve a la basal en unos 15 min; en el paciente con catecolaminas agotadas puede deprimir el miocardio. A dosis bajas (subdisociativas) bloquea la sensibilización central del dolor y reduce el consumo de opioides.",
  "ind": [
   {
-   "i": "Inducción de anestesia",
-   "a": "1 a 2 mg/kg IV o 4 a 10 mg/kg IM.",
-   "p": "1 a 2 mg/kg IV o 4 a 5 mg/kg IM."
+   "i": "Anestésico único para procedimientos diagnósticos y quirúrgicos que no requieren relajación muscular; inducción y complemento de otros anestésicos",
+   "a": "Inducción IV: 1 a 4,5 mg/kg IV en 60 s; 2 mg/kg dan 5 a 10 min de anestesia quirúrgica, con efecto en 30 s. Alternativa: infusión de 0,5 mg/kg/min para la inducción. Inducción IM: 6,5 a 13 mg/kg; 9 a 13 mg/kg dan anestesia en 3 a 4 min que dura 12 a 25 min. Mantenimiento: repetir la mitad a la totalidad de la dosis de inducción según necesidad, o microgoteo de 0,1 a 0,5 mg/min. Dar benzodiacepina si está indicado para prevenir reacciones de emergencia. Ancianos: empezar por el extremo bajo.",
+   "p": "Etiqueta FDA: seguridad y eficacia no establecidas en menores de 16 años (en la práctica se usa ampliamente en niños; ver sedación para procedimientos).",
+   "pr": "10 y 50 mg/mL: pueden darse IV sin diluir. 100 mg/mL: diluir antes de uso IV con igual volumen de agua estéril, NaCl 0,9 % o DAD 5 % y usar de inmediato (IM sin diluir). Inyección IV en 60 s: la rápida causa depresión respiratoria y más hipertensión.",
+   "f": "Etiqueta FDA (Ketalar, Par, rev 03/2026)"
   },
   {
-   "i": "Analgesia en dosis subdisociativa",
-   "a": "0,1 a 0,3 mg/kg IV (en bolo lento o infusión de 0,1 a 0,5 mg/kg/h)."
+   "i": "Inducción en secuencia de intubación rápida (urgencias y UCI; asma grave, choque, hipotensión)",
+   "a": "1 a 2 mg/kg IV en 1 a 2 min; mantenimiento 0,25 a 0,5 mg/kg. Ajustar si se combina con otros sedantes; en obesidad usar peso ideal (Manual MSD, jun 2026). La supervivencia a 28 días es similar a la del etomidato.",
+   "p": "El Manual MSD no da dosis pediátrica para intubación; la etiqueta no establece su uso en menores de 16 años. Para niños, ver las dosis IV de sedación para procedimientos (RCH).",
+   "f": "Manual MSD (jun 2026)"
   },
   {
-   "i": "Sedación para procedimientos",
-   "a": "1 a 2 mg/kg IV en 1 a 2 min, o 4 a 5 mg/kg IM.",
-   "p": "Igual que en adultos; considerar ondansetrón por el vómito."
+   "i": "Sedación y analgesia para procedimientos en urgencias pediátricas (uso fuera de etiqueta en menores de 16 años, según Royal Children's Hospital Melbourne)",
+   "a": "En adultos se usan las dosis de anestesia de corta duración de la etiqueta (2 mg/kg IV dan 5 a 10 min).",
+   "p": "RCH Melbourne (dic 2021). IV: 1 a 1,5 mg/kg en 1 a 2 min justo antes del procedimiento; repetir 0,25 a 0,5 mg/kg cada 10 min hasta terminar; máximo 4,5 mg/kg (más de 2,5 mg/kg se asocia a más eventos adversos). IM: 4 mg/kg (máximo 6 mg/kg); si no basta, una sola dosis de 2 mg/kg a los 10 min. Intranasal: no recomendada para procedimientos. Contraindicada en menores de 3 meses; relativa en menores de 12 meses.",
+   "k": {
+    "lo": 1,
+    "hi": 1.5,
+    "int": "IV, dosis inicial; luego 0,25 a 0,5 mg/kg cada 10 min",
+    "maxd": "Máximo 4,5 mg/kg en total"
+   },
+   "pr": "IV en 1 a 2 min. Ten aspirador y bolsa-mascarilla: laringoespasmo en alrededor de 0,3 %. El vómito es más frecuente en mayores de 8 años.",
+   "f": "Royal Children's Hospital Melbourne (2021)"
+  },
+  {
+   "i": "Analgesia en dosis subanestésica para dolor agudo (posoperatorio, trauma, pacientes tolerantes a opioides, drepanocitosis, apnea del sueño) (uso fuera de etiqueta, según consenso ASRA, AAPM y ASA 2018)",
+   "a": "Bolo de no más de 0,35 mg/kg IV; infusión de no más de 1 mg/kg/h fuera de unidades con monitoreo intensivo; a menudo bastan 0,1 a 0,5 mg/kg/h. Como complemento de la PCA de opioide se usaron 1 a 5 mg de ketamina por bolo. Evitar en enfermedad cardiovascular mal controlada, embarazo, psicosis activa, cirrosis e hipertensión intracraneal o intraocular.",
+   "p": "El consenso considera la vía intranasal (0,5 a 1 mg/kg en estudios) cuando no hay acceso IV, sobre todo en niños (evidencia baja).",
+   "pr": "Bolo lento en 10 a 15 min o infusión con bomba; monitoreo continuo y personal entrenado en vía aérea.",
+   "f": "Consenso ASRA, AAPM y ASA (Reg Anesth Pain Med 2018)"
+  },
+  {
+   "i": "Analgesia y sedación coadyuvante en UCI en el adulto ventilado (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Carga de 0,1 a 0,5 mg/kg IV y luego 0,05 a 0,4 mg/kg/h.",
+   "f": "Guía SCCM de dolor, agitación y delirio (Crit Care Med 2013)"
   }
  ],
  "aj": {
-  "h": "Dosis menores en cirrosis.",
-  "e": "Evitar en preeclampsia grave y en dosis altas en el parto.",
-  "l": "Compatible tras una dosis única.",
-  "g": "Cautela por delirio y presión arterial."
+  "h": "Se han descrito lesión hepática colestásica y colangitis esclerosante, sobre todo con uso repetido: pruebas hepáticas basales (fosfatasa alcalina y GGT) si se va a repetir. El consenso ASRA 2018 recomienda evitarla en cirrosis y usarla con cautela en enfermedad moderada.",
+  "e": "Sin datos adecuados en embarazadas; en animales hubo hipoplasia ósea y reabsorciones. El consenso ASRA 2018 recomienda evitar las infusiones de dosis subanestésica en el embarazo.",
+  "l": "La ketamina y su metabolito pasan a la leche; la etiqueta limita su uso en la lactancia a la anestesia.",
+  "g": "Pocos datos en mayores de 65 años: empezar por el extremo bajo del rango; vigila delirio."
  },
  "ci": [
-  "Hipertensión grave no controlada",
-  "Eclampsia o preeclampsia grave",
-  "Aumento de la presión intracraneal (relativa; se discute)",
-  "Psicosis activa",
-  "Hipersensibilidad"
+  "Pacientes en quienes una subida importante de la presión arterial sería un riesgo grave (etiqueta)",
+  "Hipersensibilidad a la ketamina o a sus excipientes",
+  "Menores de 3 meses para sedación de procedimientos (RCH)",
+  "Infusión subanestésica: evitar en enfermedad cardiovascular mal controlada, embarazo, psicosis activa, cirrosis, hipertensión intracraneal o intraocular (consenso ASRA 2018)"
  ],
  "fr": [
-  "Taquicardia",
-  "Hipertensión",
-  "Alucinaciones o delirio de emergencia",
-  "Nistagmo",
+  "Aumento transitorio de presión arterial y frecuencia cardíaca",
+  "Reacciones de emergencia (delirio, sueños vívidos, alucinaciones) en alrededor de 12 %, menos con la vía IM",
+  "Nistagmo y diplopía",
   "Hipersalivación",
-  "Náuseas y vómito"
+  "Náuseas y vómito",
+  "Dolor en el sitio de inyección"
  ],
  "gr": [
-  "Laringoespasmo (raro)",
-  "Depresión respiratoria con bolo rápido o con opioides",
-  "Reacciones psicóticas al despertar",
-  "Cistitis ulcerativa con uso crónico"
+  "Depresión respiratoria o apnea con dosis altas o inyección rápida",
+  "Laringoespasmo",
+  "Arritmias, hipotensión y descompensación cardíaca",
+  "Aumento de la presión intracraneal",
+  "Lesión hepática colestásica con uso repetido",
+  "Cistitis y daño urológico grave con uso prolongado o abuso",
+  "Abuso y dependencia"
  ],
  "it": [
   [
-   "Benzodiacepinas",
-   "reducen los fenómenos de emergencia"
+   "Benzodiacepinas, opioides, alcohol y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria, coma y muerte; los opioides prolongan la recuperación. Las benzodiacepinas a dosis bajas reducen las reacciones de emergencia"
   ],
   [
-   "Simpaticomiméticos",
-   "más hipertensión y taquicardia"
+   "Teofilina o aminofilina",
+   "Pueden bajar el umbral convulsivo"
+  ],
+  [
+   "Simpaticomiméticos y vasopresina",
+   "Aumentan el efecto simpaticomimético (hipertensión, taquicardia)"
   ]
  ],
  "pres": [
-  "Frasco 50 mg/mL (10 mL)"
+  "Solución inyectable 50 mg/mL (frasco de 10 mL, 500 mg)",
+  "Solución inyectable 10 mg/mL (20 mL) y 100 mg/mL (5 mL) en otros mercados"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Ketalar (ketamina) inyectable (FDA, Par Pharmaceutical, rev 03/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/016812s057lbl.pdf",
+   "b": "indicaciones, dosis IV e IM, dilución, contraindicaciones, advertencias, poblaciones especiales, interacciones, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Manual MSD versión para profesionales: Medicamentos para facilitar la intubación (revisión jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation",
+   "b": "dosis en secuencia rápida"
+  },
+  {
+   "t": "Ketamine use for procedural sedation (Royal Children's Hospital Melbourne, dic 2021)",
+   "u": "https://rch.org.au/clinicalguide/guideline_index/Ketamine_use_for_procedural_sedation",
+   "b": "dosis pediátricas IV e IM, límites de edad, eventos adversos"
+  },
+  {
+   "t": "Schwenk ES y col. Consensus guidelines on the use of intravenous ketamine infusions for acute pain management (Reg Anesth Pain Med 2018)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6023582",
+   "b": "dosis subanestésica, indicaciones y contraindicaciones de la analgesia"
+  },
+  {
+   "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult ICU patients (Crit Care Med 2013)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "dosis de ketamina en UCI"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01AX03"
@@ -101,5 +160,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Nombre derivado de su estructura: es una arilciclohexilamina con un grupo cetona (keto-) y una amina (-amina), pariente de la fenciclidina; la sintetizó Calvin Stevens en 1962.",
+ "pk": {
+  "abs": "IV: efecto en 30 s; IM: anestesia en 3 a 4 min. Oral solo 20 % de biodisponibilidad",
+  "vm": "Distribución 10 a 15 min; semivida beta 2,5 h",
+  "met": "Hepático: N-desmetilación a norketamina por CYP2B6 y CYP3A4, luego hidroxilación y conjugación",
+  "el": "Redistribución y biotransformación hepática; metabolitos por riñón"
+ },
+ "prep": "Frascos multidosis de 10 mg/mL (20 mL), 50 mg/mL (10 mL) y 100 mg/mL (5 mL). Para infusión de mantenimiento: 10 mL de 50 mg/mL o 5 mL de 100 mg/mL en 500 mL de NaCl 0,9 % o DAD 5 % da 1 mg/mL; con restricción de líquidos, en 250 mL da 2 mg/mL. Conservar a 20 a 25 °C y protegida de la luz.",
+ "mon": [
+  "Presión arterial, frecuencia cardíaca, SpO2 y ventilación (capnografía en sedación)",
+  "Vía aérea: aspirador listo por hipersalivación y laringoespasmo",
+  "Estado mental al despertar (ambiente tranquilo)",
+  "Pruebas hepáticas si el uso es repetido"
+ ],
+ "ant": "No hay antídoto; soporte. Benzodiacepina para la agitación de emergencia.",
+ "pre": "Administrar solo por personal entrenado en vía aérea y con monitoreo. Neurotoxicidad potencial con exposiciones de más de 3 h a anestésicos en menores de 3 años y en el tercer trimestre (advertencia de clase). Sustancia de abuso: guardar bajo control.",
+ "pe": [
+  "Útil en el paciente hipotenso o con broncoespasmo (broncodilata), pero en el choque con catecolaminas agotadas puede deprimir el corazón.",
+  "La preocupación clásica por la presión intracraneal se ha relativizado, pero la etiqueta todavía advierte que puede subirla.",
+  "Una dosis de 0,1 a 0,3 mg/kg ahorra opioides sin disociar."
+ ]
 }

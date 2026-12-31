@@ -13,53 +13,92 @@
  "cl": "Análogo de vasopresina (V2)",
  "mc": "v2",
  "us": [
-  "enuresis"
+  "enuresis",
+  "sangrado",
+  "electrolitos"
  ],
  "es": [
   "urologia",
   "pediatria",
   "cxped",
-  "medint"
+  "medint",
+  "endo",
+  "hemato",
+  "neurocx",
+  "uci",
+  "nefro"
  ],
  "via": [
-  "vo"
+  "vo",
+  "sl",
+  "iv",
+  "sc",
+  "nasal"
  ],
  "al": [
   "hiponatremia"
  ],
  "et": "«Desmopresina» viene de «des-amino-D-arginina-vasopresina» (DDAVP). «Vasopresina» une «vaso-» (vaso) y «presina» (presión), por su efecto sobre la presión arterial.",
- "mech": "Análogo sintético de la vasopresina con acción selectiva sobre los receptores V2 del túbulo colector. Aumenta las acuaporinas-2 y por lo tanto la reabsorción de agua libre: la orina se concentra y su volumen baja. Casi no actúa sobre V1, así que tiene poco efecto presor.",
+ "mech": "Análogo sintético de la vasopresina (1-desamino-8-D-arginina vasopresina) con acción selectiva sobre los receptores V2. En el túbulo colector aumenta las acuaporinas-2 y la reabsorción de agua libre: la orina se concentra y su volumen baja. Por V2 extrarrenales del endotelio libera factor de von Willebrand y factor VIII de sus depósitos, lo que mejora la hemostasia primaria. Casi no actúa sobre V1, así que tiene poco efecto presor.",
  "pk": {
-  "abs": "Oral muy baja (~0,16 % respecto a IV)",
-  "vm": "1,5 a 2,5 h",
-  "met": "Poco",
-  "el": "Renal"
+  "abs": "Oral muy baja: cerca del 5 % de la nasal y 0,16 % de la IV; efecto antidiurético en 1 h, máximo a las 4 a 7 h",
+  "vm": "1,5 a 2,5 h oral; unas 2,8 h IV (4 a 8,7 h con falla renal)",
+  "met": "No se metaboliza por CYP450",
+  "el": "Renal; 52 % de la dosis IV sin cambio en 24 h"
  },
  "ind": [
   {
-   "i": "Diabetes insípida central",
-   "a": "0,05 mg VO dos veces al día; ajustar según la diuresis. Rango habitual 0,1 a 0,8 mg al día repartido en 2 a 3 tomas.",
-   "p": "Experiencia de seguridad desde los 4 años (hasta 44 meses).\nEn menores se ajusta individualmente, empezando con 0,05 mg (media tableta de 0,1 mg).\nRestringir líquidos: riesgo de hiponatremia y convulsiones."
+   "i": "Diabetes insípida central y poliuria transitoria tras trauma craneal o cirugía hipofisaria, vía oral (no sirve en la nefrogénica)",
+   "a": "Inicio 0,05 mg VO 2 veces al día; ajustar según diuresis y sodio. Habitual 0,1 a 0,8 mg al día repartido; rango total 0,1 a 1,2 mg al día. Desde spray nasal: iniciar tabletas 12 h después de la última dosis nasal.",
+   "p": "Misma pauta de inicio, 0,05 mg (media tableta de 0,1 mg) 2 veces al día, ajuste individual; uso seguro descrito desde los 4 años. Restringir líquidos: riesgo de hiponatremia y convulsiones.",
+   "f": "Etiqueta FDA DDAVP tabletas (DailyMed)"
   },
   {
-   "i": "Enuresis nocturna primaria (≥6 años)",
-   "a": "No aplica a adultos en esta presentación.",
-   "p": "Desde los 6 años.\nDosis:\n- Tableta: 0,2 mg VO al acostarse; puede subir hasta 0,6 mg según respuesta. La etiqueta llega a 0,6 mg; en atención primaria se recomienda 0,2 a 0,4 mg y reservar dosis mayores a un centro especializado.\n- Liofilizado oral (melt): 120 µg al acostarse; habitual hasta 240 µg. 120 µg equivalen a 0,2 mg de tableta y 240 µg a 0,4 mg.\n- Spray nasal: ya no está indicado en enuresis desde la alerta de la FDA de 2007.\nLíquidos: limitar al mínimo desde 1 h antes hasta la mañana siguiente (al menos 8 h después).\nSuspender durante enfermedad aguda con pérdida de líquidos o electrolitos (fiebre, vómito, diarrea), calor extremo o ejercicio intenso.\nRiesgo de hiponatremia:\n- Exceso de líquidos\n- Dosis mayor a la indicada\n- Edad menor de 6 años\n- Vía nasal\nSi aparece cefalea, náuseas, vómito o alteración de conciencia: suspender y consultar de urgencia."
+   "i": "Diabetes insípida central, vía IV o SC (paciente sin vía oral, posoperatorio de hipófisis, UCI)",
+   "a": "2 a 4 mcg al día IV o SC en 1 o 2 dosis, ajustado a la respuesta. Desde spray nasal: empezar con una décima parte de la dosis nasal diaria.",
+   "p": "Seguridad establecida solo desde los 12 años por esta vía (etiqueta).",
+   "f": "Etiqueta FDA DDAVP inyectable (DailyMed, 2022)"
+  },
+  {
+   "i": "Diabetes insípida central, spray nasal 0,1 mg/mL (10 mcg por disparo)",
+   "a": "10 a 40 mcg al día por vía nasal, en 1 a 3 tomas (sin verificar).",
+   "p": "Niños de 3 meses a 12 años: 5 a 30 mcg al día por vía nasal (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
+  },
+  {
+   "i": "Enuresis nocturna primaria (6 años o más)",
+   "a": "No aplica a adultos.",
+   "p": "Tableta: 0,2 mg VO al acostarse; puede subir hasta 0,6 mg (etiqueta). En atención primaria se suele usar 0,2 a 0,4 mg y reservar dosis mayores a especialistas.\nLiofilizado oral (melt): 120 mcg al acostarse, hasta 240 mcg (120 mcg equivalen a 0,2 mg de tableta).\nSpray nasal: no indicado en enuresis desde la alerta FDA de 2007 (riesgo de hiponatremia).\nLíquidos: mínimos desde 1 h antes hasta la mañana siguiente (al menos 8 h). Suspender con fiebre, vómito, diarrea, calor o ejercicio intenso. Desde spray nasal: iniciar tabletas la noche siguiente.",
+   "f": "Etiqueta FDA DDAVP tabletas (DailyMed); equivalencia del liofilizado según ficha previa"
+  },
+  {
+   "i": "Hemofilia A con factor VIII >5 % y enfermedad de von Willebrand tipo 1 leve a moderada: cirugía o sangrado",
+   "a": "0,3 mcg/kg IV (máximo 20 mcg) en 15 a 30 min; antes de cirugía, 30 min antes del procedimiento. Si sangra, repetir a las 8 a 12 h y luego 1 vez al día si hace falta. Dosis más frecuentes que cada 48 h dan taquifilaxia.",
+   "p": "Desde los 3 meses: 0,3 mcg/kg IV (máximo 20 mcg) igual que en adultos. No establecido en menores de 3 meses.",
+   "pr": "Diluir en SSN 0,9 %: 10 mL si pesa 10 kg o menos, 50 mL si pesa más; pasar en 15 a 30 min. Vigilar presión arterial y frecuencia. No en von Willebrand tipo 2B (trombocitopenia y trombosis).",
+   "f": "Etiqueta FDA DDAVP inyectable (DailyMed, 2022)"
+  },
+  {
+   "i": "Sangrado asociado a antiagregantes (hemorragia intracraneal) o a uremia (uso fuera de etiqueta)",
+   "a": "Hemorragia intracraneal con antiplaquetarios: 0,4 mcg/kg IV dosis única (guía Neurocritical Care Society/SCCM 2016) (sin verificar). Sangrado urémico: 0,3 mcg/kg IV en 15 a 30 min (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
   }
  ],
  "aj": {
-  "r": "Contraindicada con depuración <50 mL/min. También contraindicada en hiponatremia o antecedente de hiponatremia.",
-  "h": "Sin datos suficientes; precaución.",
-  "e": "Usar solo si es necesaria (diabetes insípida central).",
-  "l": "Pasa a la leche en poca cantidad.",
-  "g": "Más riesgo de hiponatremia."
+  "r": "Contraindicada con depuración <50 mL/min (todas las vías, etiqueta). La vida media sube de unas 3 h a 9 h en falla renal grave.",
+  "h": "Sin estudios; no se metaboliza por CYP450.",
+  "e": "Usar solo si es necesaria (diabetes insípida central); no tiene efecto oxitócico relevante a dosis antidiuréticas.",
+  "l": "Muy poca cantidad en la leche tras dosis nasal; precaución (etiqueta).",
+  "g": "Más riesgo de hiponatremia: sodio a la semana y al mes."
  },
  "ci": [
   "Hiponatremia o antecedente de hiponatremia",
+  "SIADH conocido o sospechado",
   "Polidipsia primaria o psicógena",
-  "Insuficiencia cardíaca o uso de diuréticos de asa o corticoides sistémicos",
+  "Uso de diuréticos de asa o glucocorticoides sistémicos o inhalados",
+  "Enfermedades con desequilibrio de líquidos o electrolitos (vómito, diarrea, fiebre)",
+  "Insuficiencia cardiaca o hipertensión no controlada",
   "Depuración de creatinina <50 mL/min",
-  "SIADH",
   "Hipersensibilidad a desmopresina"
  ],
  "fr": [
@@ -69,35 +108,44 @@
   "Hiponatremia leve"
  ],
  "gr": [
-  "Hiponatremia grave con convulsiones, coma o muerte",
-  "Retención de líquidos"
+  "Hiponatremia grave con convulsiones, coma o muerte (advertencia en recuadro del inyectable)",
+  "Retención de líquidos; precaución con hipertensión intracraneal",
+  "Trombosis y trombocitopenia en von Willebrand tipo 2B",
+  "Anafilaxia (incluso mortal) con la vía IV",
+  "Hipotensión o hipertensión y taquicardia tras dosis IV"
  ],
  "it": [
   [
-   "Diuréticos de asa y corticoides sistémicos",
+   "Diuréticos de asa y glucocorticoides sistémicos o inhalados",
    "Contraindicados: más riesgo de hiponatremia"
   ],
   [
-   "ISRS, tricíclicos, carbamazepina, AINE",
-   "Favorecen hiponatremia"
+   "ISRS, tricíclicos, carbamazepina, clorpromazina, AINE, opioides",
+   "Favorecen la retención de agua e hiponatremia"
   ],
   [
    "Loperamida",
-   "Sube el nivel de desmopresina"
+   "Sube el nivel de desmopresina oral"
   ]
  ],
  "mon": [
-  "Sodio sérico basal, a la semana, al mes y ante cambios",
-  "Peso y diuresis",
+  "Sodio sérico basal, en los primeros 7 días, al mes y luego periódico",
+  "Peso, balance y diuresis",
+  "Presión arterial y frecuencia con la vía IV",
+  "Factor VIII y von Willebrand si se usa en hemostasia",
   "Cefalea, náuseas o confusión (sospecha de hiponatremia)"
  ],
- "pre": "Riesgo de hiponatremia grave. Restringe líquidos de 1 h antes a 8 h después; suspende si hay vómito o diarrea.",
+ "pre": "Advertencia en recuadro: hiponatremia grave. Restringe líquidos de 1 h antes a 8 h después de la dosis y suspende si hay vómito, diarrea o fiebre. Taquifilaxia si se repite antes de 48 h en hemostasia.",
  "pres": [
-  "Tabletas 0,1 y 0,2 mg"
+  "Tabletas 0,1 y 0,2 mg",
+  "Liofilizado oral sublingual 60, 120 y 240 mcg (Colombia: 120 mcg)",
+  "Solución nasal 0,1 mg/mL (10 mcg por disparo)",
+  "Ampollas 4 mcg/mL y 15 mcg/mL (Octostim) para uso IV o SC"
  ],
  "com": [
   "DDAVP",
-  "Minirin"
+  "Minirin",
+  "Octostim"
  ],
  "pe": [
   "Explica a la familia la restricción de líquidos en la noche: es lo que previene la hiponatremia.",
@@ -105,23 +153,28 @@
   "Si el niño tiene gripe con vómito o diarrea, pausar hasta que se recupere."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
  "src": [
   {
-   "t": "Etiqueta de DDAVP tabletas (DailyMed, Ferring)",
+   "t": "Etiqueta de DDAVP tabletas (DailyMed, Ferring, feb 2021)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6d55baa9-2b62-469c-93ae-3909ab249332",
-   "b": "dosis, pediatría, contraindicaciones"
+   "b": "diabetes insípida oral, enuresis, contraindicaciones, farmacocinética, lactancia"
+  },
+  {
+   "t": "Etiqueta de DDAVP inyectable 4 mcg/mL (DailyMed, Ferring, sep 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244",
+   "b": "diabetes insípida IV/SC, hemofilia A y von Willebrand, dilución, contraindicaciones, advertencias, pediatría, farmacocinética"
   },
   {
    "t": "MediSearch (pediatría y guías, 28 oct 2026)",
    "u": "https://medisearch.io/share/5Ze194iSMqoZ4qg8F7XAJ7",
-   "b": "pediatría, guías EAU/ESPU, series"
+   "b": "enuresis: dosis en atención primaria y liofilizado (fuente previa, no reabierta)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H01BA02"

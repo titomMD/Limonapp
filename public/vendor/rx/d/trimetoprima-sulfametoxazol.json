@@ -44,30 +44,65 @@
  "ind": [
   {
    "i": "Infección urinaria, shigelosis, otitis media aguda (niños), exacerbación de bronquitis crónica, diarrea del viajero",
-   "a": "1 tableta doble (800/160 mg) cada 12 h. Infección urinaria 10 a 14 días; shigelosis 5 días; bronquitis 14 días; diarrea del viajero 5 días.",
-   "p": "Desde 2 meses: 40 mg/kg de sulfametoxazol + 8 mg/kg de trimetoprima por día en 2 dosis, cada 12 h; infección urinaria y otitis 10 días, shigelosis 5 días. Dosis por peso: 10 kg, ½ tableta; 20 kg, 1 tableta; 30 kg, 1½; 40 kg, 2 o 1 doble. Según IDSA se usa más trimetoprima (hasta 12 mg/kg/día) en SAMR de piel (otras fuentes).",
+   "a": "1 tableta doble (800/160 mg) cada 12 h. Infección urinaria 10 a 14 días; shigelosis 5 días; bronquitis 14 días; diarrea del viajero 5 días. IV (si no puede tomar VO), IVU grave o complicada: 8 a 10 mg/kg/día de trimetoprima en 2 a 4 dosis (cada 6, 8 o 12 h) por 14 días; shigelosis IV igual por 5 días; máximo 960 mg de trimetoprima al día IV.\nCistitis no complicada en mujeres (IDSA/ESCMID 2010): 1 tableta doble cada 12 h por 3 días, solo si la resistencia local de E. coli no pasa de 20 %.",
+   "p": "Desde 2 meses: 40 mg/kg de sulfametoxazol + 8 mg/kg de trimetoprima por día en 2 dosis, cada 12 h; infección urinaria y otitis 10 días, shigelosis 5 días. Dosis por peso: 10 kg, ½ tableta; 20 kg, 1 tableta; 30 kg, 1½; 40 kg, 2 o 1 doble.",
    "k": {
     "lo": 4,
     "hi": 4,
     "int": "cada 12 h (de trimetoprima; 8 mg/kg/día)",
     "maxd": "160 mg de trimetoprima por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, tabletas)",
+   "pr": "IV: diluye cada 5 mL (80 mg de TMP) en 125 mL de DAD 5 % e infunde en 60 a 90 min; nunca en bolo ni IM."
+  },
+  {
+   "i": "Infección de piel y tejidos blandos purulenta por SAMR (absceso, forúnculo tras drenaje, si requiere antibiótico) (uso fuera de etiqueta, según IDSA 2014)",
+   "a": "1 a 2 tabletas dobles (160/800 mg) VO cada 12 h. El drenaje es el tratamiento principal.",
+   "p": "8 a 12 mg/kg/día de trimetoprima VO en 2 dosis (o IV en 4 dosis).",
+   "k": {
+    "lo": 4,
+    "hi": 6,
+    "int": "cada 12 h VO (mg/kg de trimetoprima)",
+    "maxd": "320 mg de TMP por dosis (2 tabletas dobles)"
+   },
+   "f": "IDSA 2014"
   },
   {
    "i": "Neumonía por Pneumocystis jirovecii (tratamiento)",
-   "a": "15 a 20 mg/kg/día de trimetoprima (75 a 100 mg/kg/día de sulfametoxazol) en 4 dosis iguales cada 6 h por 14 a 21 días.",
-   "p": "Igual que adultos.",
+   "a": "VO (etiqueta de tabletas): 15 a 20 mg/kg/día de trimetoprima (75 a 100 mg/kg/día de sulfametoxazol) en 4 dosis cada 6 h por 14 a 21 días.\nIV (etiqueta de la inyección): 15 a 20 mg/kg/día de trimetoprima en 3 a 4 dosis cada 6 a 8 h por 14 días.",
+   "p": "Desde 2 meses: igual que adultos por kg (15 a 20 mg/kg/día de trimetoprima).",
    "k": {
     "lo": 3.75,
     "hi": 5,
-    "int": "cada 6 h (de trimetoprima)",
-    "maxd": "según peso, guía de la etiqueta"
-   }
+    "int": "cada 6 h (mg/kg de trimetoprima)",
+    "maxd": "calcula por peso: 15 a 20 mg/kg/día de TMP"
+   },
+   "pr": "IV: cada 5 mL en 125 mL de DAD 5 % (en restricción de líquidos, 5 mL en 75 mL y administrar en 2 h); infusión de 60 a 90 min. Si hay hipoxemia (PaO2 <70 mmHg), las guías añaden prednisona (otras fuentes).",
+   "f": "Etiqueta FDA (tabletas e inyección)"
   },
   {
-   "i": "Profilaxis de Pneumocystis",
-   "a": "1 tableta doble al día.",
-   "p": "750 mg/m²/día de sulfametoxazol + 150 mg/m²/día de trimetoprima en 2 dosis, 3 días consecutivos a la semana (máximo 1.600 mg + 320 mg al día)."
+   "i": "Profilaxis de Pneumocystis (VIH con CD4 <200, y otros inmunosuprimidos)",
+   "a": "1 tableta doble (160/800 mg) VO al día (etiqueta). Guía de infecciones oportunistas: 1 tableta doble o 1 sencilla (80/400 mg) al día de elección; alternativa 1 doble 3 veces por semana.",
+   "p": "750 mg/m²/día de sulfametoxazol + 150 mg/m²/día de trimetoprima en 2 dosis, 3 días consecutivos a la semana (máximo 1.600 mg + 320 mg al día).",
+   "f": "Etiqueta FDA; guía NIH/CDC/IDSA de infecciones oportunistas"
+  },
+  {
+   "i": "Profilaxis primaria de encefalitis por Toxoplasma (VIH con IgG positiva y CD4 <100) (uso fuera de etiqueta, según guía NIH/CDC/IDSA)",
+   "a": "1 tableta doble VO al día (de elección). Alternativas: 1 doble 3 veces por semana o 1 sencilla al día.",
+   "p": "Ver guía pediátrica de infecciones oportunistas.",
+   "f": "Guía NIH/CDC/IDSA de infecciones oportunistas"
+  },
+  {
+   "i": "Tos ferina: tratamiento y profilaxis posexposición en alérgicos o intolerantes a macrólidos, o con cepa resistente (uso fuera de etiqueta, según CDC)",
+   "a": "Trimetoprima 320 mg/día con sulfametoxazol 1.600 mg/día en 2 dosis (1 tableta doble cada 12 h) por 14 días.",
+   "p": "Contraindicada en menores de 2 meses. Desde 2 meses: trimetoprima 8 mg/kg/día con sulfametoxazol 40 mg/kg/día en 2 dosis por 14 días.",
+   "k": {
+    "lo": 4,
+    "hi": 4,
+    "int": "cada 12 h por 14 días (mg/kg de trimetoprima)",
+    "maxd": "160 mg de TMP por dosis"
+   },
+   "f": "CDC (MMWR 2005)"
   }
  ],
  "aj": {
@@ -100,7 +135,9 @@
   "Mielosupresión, anemia hemolítica en déficit de G6PD, trombocitopenia",
   "Hepatitis y necrosis hepática",
   "Meningitis aséptica",
-  "Colitis por C. difficile"
+  "Colitis por C. difficile",
+  "Linfohistiocitosis hemofagocítica",
+  "Toxicidad por alcohol bencílico (síndrome de jadeo) y por propilenglicol con la forma IV"
  ],
  "it": [
   [
@@ -176,9 +213,34 @@
    "t": "Etiqueta de trimetoprima-sulfametoxazol tabletas (DailyMed, Pd-Rx Pharmaceuticals, Inc., Oct 16, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ef62512-0dc3-4821-9b60-6b375841c4c0",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo, lactancia"
+  },
+  {
+   "t": "Etiqueta de sulfametoxazol y trimetoprima inyección (FDA accessdata, revisada 2/2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/018374s029lbl.pdf",
+   "b": "dosis IV de Pneumocystis, IVU grave y shigelosis, máximo diario, ajuste renal, dilución, tiempo de infusión, estabilidad, contraindicaciones, advertencias"
+  },
+  {
+   "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis en infección de piel por SAMR, adulto y niño"
+  },
+  {
+   "t": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: primary prophylaxis (NIH/CDC/IDSA, clinicalinfo.hiv.gov)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/primary-prophylaxis-adult-adolescent-oi.pdf",
+   "b": "profilaxis primaria de Pneumocystis y Toxoplasma: indicaciones y dosis"
+  },
+  {
+   "t": "Recommended Antimicrobial Agents for the Treatment and Postexposure Prophylaxis of Pertussis (CDC, MMWR 2005;54 RR-14)",
+   "u": "https://Www.cdc.gov/mmwr/PDF/rr/rr5414.pdf",
+   "b": "dosis de tos ferina"
+  },
+  {
+   "t": "Diagnosis and Treatment of Acute Uncomplicated Cystitis (Am Fam Physician 2011;84:771), resumen de la guía IDSA/ESCMID 2010",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/1001/p771.html",
+   "b": "esquemas de cistitis no complicada en mujeres: nitrofurantoína 5 días, TMP-SMX 3 días, fosfomicina 3 g, quinolonas de segunda línea"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01EE01"
@@ -219,5 +281,6 @@
   ],
   "mas": 21,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Ampolla IV de 5 mL con 80 mg de trimetoprima y 400 mg de sulfametoxazol. Diluye cada 5 mL en 125 mL de DAD 5 % y úsala en 6 h (no refrigerar); en 100 mL úsala en 4 h; en restricción de líquidos, 5 mL en 75 mL justo antes y en 2 h. No mezcles con otros fármacos. Viales multidosis: usar en 48 h. Contiene alcohol bencílico y propilenglicol (evitar en neonatos). La dosis se calcula siempre por el componente de trimetoprima."
 }

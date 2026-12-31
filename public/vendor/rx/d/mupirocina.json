@@ -23,47 +23,86 @@
   "topica"
  ],
  "al": [],
- "mech": "Inhibe la isoleucil-ARNt sintetasa y bloquea la síntesis de proteínas bacterianas. Activa contra S. aureus (incluido MRSA) y estreptococos; también para descolonizar la nariz.",
+ "et": "Su nombre viene de su origen y de su química: es el ácido pseudomónico A, producido por la bacteria Pseudomonas fluorescens (otras fuentes).",
+ "mech": "Antibiótico de origen bacteriano que se une de forma reversible y específica a la isoleucil-ARNt sintetasa bacteriana y frena la síntesis de proteínas. Por ese blanco único no tiene resistencia cruzada con otros grupos de antibióticos. Activa contra Staphylococcus aureus (incluido el resistente a meticilina) y Streptococcus pyogenes. Si llega a la sangre se inactiva en minutos a ácido mónico, por eso solo sirve en uso tópico.",
+ "pk": {
+  "abs": "Mínima por piel intacta (no medible tras 24 h de oclusión)",
+  "vm": "20 a 40 min si llega a la sangre (dato IV)",
+  "met": "Rápido a ácido mónico, sin actividad antibacteriana",
+  "el": "Renal (como ácido mónico); el vehículo de polietilenglicol también se elimina por riñón"
+ },
  "ind": [
   {
-   "i": "Impétigo e infección localizada de la piel",
-   "a": "Aplicar ungüento al 2 % cada 8 h por 5 a 10 días.",
-   "p": "Igual en niños mayores de 2 meses."
+   "i": "Impétigo por S. aureus y S. pyogenes (ungüento al 2 %)",
+   "a": "Aplica una pequeña cantidad en la lesión cada 8 h; se puede cubrir con gasa. Si no hay respuesta en 3 a 5 días, revalora.",
+   "p": "Igual que en adultos, de 2 meses a 16 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, ungüento 2 %)"
   },
   {
-   "i": "Descolonización nasal de S. aureus",
-   "a": "Aplicar en las fosas nasales cada 12 h por 5 días.",
-   "p": "Igual."
+   "i": "Eliminación del portador nasal de estafilococos, incluido SARM (pomada nasal al 2 %)",
+   "a": "Una cantidad del tamaño de la cabeza de un fósforo en la cara interna de cada fosa nasal anterior, 2 a 3 veces al día; presiona las alas de la nariz para repartirla. El portador suele eliminarse en 5 a 7 días.",
+   "p": "Igual en niños; en lactantes o pacientes muy enfermos aplica con un copito (ficha técnica).",
+   "pr": "Usa la presentación nasal, no el ungüento cutáneo: el ungüento con polietilenglicol no está formulado para mucosas y en la nariz arde y reseca.",
+   "f": "Ficha técnica Bactroban nasal (EMC, GSK, nov 2024)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
+  "r": "Sin ajuste del fármaco. El vehículo de polietilenglicol del ungüento se absorbe por heridas abiertas o piel dañada y se elimina por riñón: no lo uses sobre áreas grandes (quemaduras extensas) si hay insuficiencia renal moderada o grave.",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
+  "e": "Sin daño fetal en animales ni estudios adecuados en humanos: úsalo solo si es claramente necesario.",
+  "l": "No se sabe si pasa a la leche; precaución. Si se aplica en el pezón, límpialo antes de amamantar (otras fuentes).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la mupirocina o a cualquier componente"
  ],
  "fr": [
-  "Ardor local",
-  "Prurito"
+  "Ardor, picor o dolor local",
+  "Prurito",
+  "Eritema",
+  "Con la forma nasal: rinitis y ardor nasal"
  ],
  "gr": [
-  "Resistencia con uso prolongado",
-  "Dermatitis de contacto"
+  "Sensibilización o irritación química intensa (suspender)",
+  "Sobreinfección por microorganismos no sensibles, incluidos hongos, con uso prolongado",
+  "Selección de resistencia de S. aureus con uso repetido o largo",
+  "Colitis por Clostridioides difficile (rara con uso tópico)"
  ],
+ "it": [],
+ "mon": [
+  "Respuesta clínica a los 3 a 5 días"
+ ],
+ "ant": "No aplica.",
+ "pre": "No es de uso oftálmico. El ungüento cutáneo no se usa en la nariz ni en mucosas. Evita usarlo por tiempo prolongado o repetido para no seleccionar resistencia.",
  "pres": [
-  "Ungüento 2 %"
+  "Ungüento cutáneo 2 %",
+  "Pomada nasal 2 % (mupirocina cálcica; confirma disponibilidad)"
+ ],
+ "com": [
+  "Bactroban"
+ ],
+ "pe": [
+  "Si a los 3 a 5 días el impétigo no mejora, revalora: puede haber resistencia o una infección más profunda.",
+  "Para impétigo extenso o con muchas lesiones se prefiere un antibiótico oral (otras fuentes)."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de mupirocina ungüento 2 % (DailyMed, DirectRX, oct 2015)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1d0416b-4d94-4e00-bc53-1dca40afdf21",
+   "b": "indicación y dosis en impétigo, edad pediátrica, advertencias, embarazo, mecanismo, absorción"
+  },
+  {
+   "t": "Ficha técnica de Bactroban 2 % pomada nasal (EMC, GlaxoSmithKline UK, nov 2024)",
+   "u": "https://www.medicines.org.uk/emc/product/1155/smpc",
+   "b": "dosis y duración en descolonización nasal, advertencias, embarazo, lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "D06AX09"

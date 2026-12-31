@@ -26,23 +26,40 @@
   "convulsiones",
   "alto_riesgo"
  ],
- "mech": "Antagonista competitivo del sitio de las benzodiacepinas en el receptor GABA-A. Su vida media (cerca de 1 h) es más corta que la de muchas benzodiacepinas, por lo que puede reaparecer la sedación.",
+ "mech": "Antagonista competitivo del sitio de las benzodiacepinas en el receptor GABA-A. Desplaza a la benzodiacepina y revierte la sedación en 1 a 2 min, pero revierte de forma poco fiable la depresión respiratoria. No antagoniza el alcohol, los barbitúricos ni los opioides. Su vida media (40 a 80 min) es más corta que la de casi todas las benzodiacepinas, así que la sedación puede reaparecer. En quien depende de benzodiacepinas o ingirió tricíclicos puede precipitar convulsiones.",
  "ind": [
   {
-   "i": "Reversión de sedación por benzodiacepinas",
-   "a": "0,2 mg IV en 15 s; si no hay respuesta en 45 s, 0,2 mg cada minuto hasta 1 mg en total (máximo 3 mg en una hora). Si reaparece la sedación, repetir o dar infusión de 0,1 a 0,4 mg/h.",
-   "p": "0,01 mg/kg IV (máximo 0,2 mg); repetir cada minuto hasta 0,05 mg/kg o 1 mg."
+   "i": "Reversión de la sedación por benzodiacepinas tras anestesia general o sedación para procedimientos",
+   "a": "0,2 mg IV en 15 s. Si no despierta a los 45 s, otros 0,2 mg y luego cada 60 s, hasta 4 veces más (máximo 1 mg en total). Si reaparece la sedación, repite cada 20 min, máximo 1 mg por vez y 3 mg en una hora.",
+   "p": "1 a 17 años: 0,01 mg/kg IV (máximo 0,2 mg por inyección) en 15 s; repite cada 60 s según necesidad hasta un total máximo de 0,05 mg/kg o 1 mg, lo que sea menor. Menores de 1 año: no establecido.",
+   "k": {
+    "lo": 0.01,
+    "hi": 0.01,
+    "int": "cada 60 s según necesidad",
+    "maxd": "0,2 mg por dosis; total 0,05 mg/kg o 1 mg"
+   },
+   "pr": "Solo IV, por una vena grande con una infusión que corra libre (reduce el dolor en el sitio). Compatible con dextrosa al 5 %, lactato de Ringer y solución salina 0,9 %; desecha lo cargado o mezclado a las 24 h.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Sobredosis sospechada de benzodiacepinas (adultos), con mucha cautela",
+   "a": "0,2 mg IV en 30 s; si no responde a los 30 s, 0,3 mg en 30 s; luego 0,5 mg en 30 s cada minuto hasta un total de 3 mg. Rara vez se necesitan hasta 5 mg; si no responde con 5 mg, la causa principal probablemente no es la benzodiacepina. Si reaparece la sedación, repite cada 20 min, máximo 1 mg por vez y 3 mg en una hora.",
+   "p": "No aprobado en niños para sobredosis (etiqueta).",
+   "pr": "Igual: IV por vena grande con infusión que corre.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "h": "Reducir la dosis y espaciar.",
-  "l": "Dato limitado.",
-  "g": "Sin ajuste fijo."
+  "r": "Sin ajuste.",
+  "h": "Depuración baja al 40 a 60 % en hepatopatía moderada y al 25 % en grave: la dosis inicial es la misma, pero reduce el tamaño o la frecuencia de las repeticiones (etiqueta).",
+  "e": "Categoría C: solo si el beneficio justifica el riesgo; no se recomienda para revertir benzodiacepinas usadas en el trabajo de parto (etiqueta).",
+  "l": "Se desconoce si pasa a la leche: precaución (etiqueta).",
+  "g": "Sin ajuste fijo; titula con cuidado."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Uso crónico de benzodiacepinas para epilepsia",
-  "Sobredosis mixta con antidepresivos tricíclicos u otros convulsivantes"
+  "Hipersensibilidad al flumazenil o a las benzodiacepinas",
+  "Benzodiacepina dada para controlar una condición que amenaza la vida (hipertensión intracraneal, estado epiléptico)",
+  "Signos de sobredosis grave de antidepresivos tricíclicos o cíclicos"
  ],
  "fr": [
   "Náuseas",
@@ -51,25 +68,59 @@
   "Agitación"
  ],
  "gr": [
-  "Convulsiones en dependientes de benzodiacepinas o en ingestas mixtas",
-  "Resedación al pasar el efecto"
+  "Convulsiones, sobre todo en dependencia de benzodiacepinas, intoxicación por tricíclicos o antecedente de epilepsia",
+  "Resedación y depresión respiratoria cuando pasa el efecto (vigila hasta 120 min)",
+  "Síndrome de abstinencia agudo en dependientes",
+  "Arritmias en intoxicaciones mixtas (otras fuentes)"
  ],
  "it": [
   [
-   "Antidepresivos tricíclicos",
-   "riesgo de convulsiones y arritmias"
+   "Antidepresivos tricíclicos y otros proconvulsivantes en ingestas mixtas",
+   "Al quitar la benzodiacepina quedan sin freno: convulsiones y arritmias"
+  ],
+  [
+   "Benzodiacepinas de vida media larga",
+   "Resedación: vigila y repite si hace falta"
   ]
  ],
  "pres": [
-  "Ampolla 0,5 mg/5 mL"
+  "Vial 0,5 mg/5 mL y 1 mg/10 mL (0,1 mg/mL)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de flumazenil inyectable USP 0,1 mg/mL (DailyMed, Baxter, reempacado por Henry Schein, 20/10/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54abb0b0-8223-451b-a4f8-bccd1a7f429a",
+   "b": "indicaciones, dosis en sedación, anestesia y sobredosis, pediatría, administración y compatibilidad, contraindicaciones, convulsiones, resedación, hepatopatía, embarazo, lactancia, farmacocinética, presentación"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Flumazenil: «flu-» por el flúor de su estructura y «-azenil», sufijo de los ligandos del sitio de benzodiacepinas que no son benzodiacepinas clásicas (imidazobenzodiacepina).",
+ "pk": {
+  "abs": "IV",
+  "vm": "Terminal 40 a 80 min (niños ≈40 min); 1,3 h en hepatopatía moderada y 2,4 h en grave (etiqueta)",
+  "met": "Hepático",
+  "el": "Renal como metabolitos inactivos"
+ },
+ "mon": [
+  "Nivel de conciencia y frecuencia respiratoria hasta 120 min después",
+  "Convulsiones",
+  "EKG si hay sospecha de ingesta mixta"
+ ],
+ "pre": "No es tratamiento establecido de la hipoventilación por benzodiacepinas: prioriza la vía aérea y la ventilación. En sobredosis de origen desconocido o con dependencia crónica el riesgo de convulsiones suele superar el beneficio. Ten listo el manejo de convulsiones.",
+ "com": [
+  "Anexate",
+  "Lanexat"
+ ],
+ "pe": [
+  "Su mejor uso es revertir una sedación de procedimiento con benzodiacepina, no la intoxicación de urgencias.",
+  "Dura menos que el midazolam: vigila 2 h.",
+  "Nunca en el paciente con estado epiléptico tratado con benzodiacepinas."
+ ],
  "co": {
   "q": [
    "V03AB25"

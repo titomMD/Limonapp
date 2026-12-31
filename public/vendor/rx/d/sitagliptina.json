@@ -23,23 +23,30 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Inhibe la enzima DPP-4 y prolonga la acción de las incretinas (GLP-1 y GIP): aumenta la insulina y baja el glucagón de forma dependiente de la glucosa. Riesgo bajo de hipoglucemia y neutra en peso.",
+ "mech": "Inhibe de forma selectiva la DPP-4, la enzima que degrada en minutos las incretinas GLP-1 y GIP liberadas por el intestino al comer. Al prolongar su acción aumenta la secreción de insulina y baja el glucagón solo cuando la glucosa está alta, por eso sola casi no da hipoglucemia y no cambia el peso. Es selectiva sobre DPP-8 y DPP-9.",
  "ind": [
   {
-   "i": "Diabetes mellitus tipo 2",
-   "a": "100 mg VO una vez al día."
+   "i": "Diabetes mellitus tipo 2 en adultos (adyuvante de dieta y ejercicio), en monoterapia o combinada",
+   "a": "100 mg VO una vez al día, con o sin comida.\nAjuste por función renal (TFGe en mL/min/1,73 m²):\nTFGe | Dosis\n45 o más | 100 mg una vez al día\n30 a menos de 45 | 50 mg una vez al día\nMenos de 30, incluida hemodiálisis o diálisis peritoneal | 25 mg una vez al día\nEn diálisis se da sin importar el horario de la sesión. Evalúa la función renal antes de iniciar y luego periódicamente. Con insulina o sulfonilurea puede hacer falta bajar la dosis de estas.",
+   "p": "No establecida en niños: en 3 estudios de 10 a 17 años no fue mejor que placebo (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, 2026)"
+  },
+  {
+   "i": "Hiperglucemia leve en el paciente hospitalizado o en el posoperatorio (uso según ADA 2026)",
+   "a": "ADA 2026 permite considerar un inhibidor de DPP-4 en la hiperglucemia posoperatoria leve; la dosis es la de la etiqueta ajustada a la función renal. Para hiperglucemia moderada o grave se prefiere insulina.",
+   "f": "ADA Standards of Care 2026 (resumen de cambios)"
   }
  ],
  "aj": {
-  "r": "Con depuración 30 a 44 mL/min: 50 mg; <30 o diálisis: 25 mg.",
-  "h": "Sin ajuste en hepatopatía leve a moderada.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Ajustar a la función renal."
+  "r": "TFGe 45 o más: 100 mg; 30 a menos de 45: 50 mg; menos de 30 o diálisis: 25 mg (etiqueta).",
+  "h": "No requiere ajuste en hepatopatía leve a moderada; no estudiada en hepatopatía grave (etiqueta).",
+  "e": "Datos humanos insuficientes; sin efectos en el desarrollo en animales a dosis altas. La diabetes mal controlada tiene sus propios riesgos (etiqueta).",
+  "l": "Se desconoce si pasa a la leche humana (pasa en ratas); sopesa beneficio de la lactancia y necesidad de la madre (etiqueta).",
+  "g": "Sin diferencias de eficacia, pero se elimina por riñón: evalúa la función renal con más frecuencia (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Antecedente de pancreatitis (cautela)"
+  "Antecedente de reacción de hipersensibilidad grave a la sitagliptina (anafilaxia, angioedema)",
+  "No usar en diabetes tipo 1 (limitación); no estudiada en antecedente de pancreatitis"
  ],
  "fr": [
   "Cefalea",
@@ -47,26 +54,65 @@
   "Dolor abdominal"
  ],
  "gr": [
-  "Pancreatitis",
-  "Artralgias graves",
+  "Pancreatitis aguda, incluso hemorrágica o necrosante y mortal",
+  "Insuficiencia cardíaca (visto con otros dos inhibidores de DPP-4)",
+  "Lesión renal aguda (poscomercialización)",
+  "Hipersensibilidad: anafilaxia, angioedema, Stevens-Johnson",
+  "Artralgia grave e incapacitante",
   "Penfigoide ampolloso"
  ],
  "it": [
   [
+   "Insulina y sulfonilureas",
+   "Más hipoglucemia: puede hacer falta bajar su dosis"
+  ],
+  [
    "Digoxina",
-   "puede subir sus niveles (leve)"
+   "Leve aumento de la concentración de digoxina; vigila"
   ]
  ],
  "pres": [
-  "Tabletas 25, 50 y 100 mg"
+  "Tabletas 25, 50 y 100 mg",
+  "Combinación fija con metformina (50/500, 50/850, 50/1.000 mg)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Januvia, sitagliptina (DailyMed, Merck/A-S Medication, jul 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b03c82f-b52e-4092-b9dc-f2c9b0d6ab40",
+   "b": "indicación, dosis, ajuste renal, contraindicaciones, advertencias, poblaciones especiales, mecanismo, farmacocinética"
+  },
+  {
+   "t": "Summary of Revisions: Standards of Care in Diabetes 2026 (ADA, Diabetes Care, dic 2025)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690167",
+   "b": "inhibidor de DPP-4 en hiperglucemia posoperatoria leve"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "El sufijo «-gliptina» marca a los inhibidores de la dipeptidil peptidasa 4 (DPP-4); «sita-» es el prefijo de fantasía que la distingue.",
+ "pk": {
+  "abs": "Biodisponibilidad oral de unos 87 %, con o sin comida",
+  "vm": "Unas 12,4 h",
+  "met": "Metabolismo menor (CYP3A4 y algo de CYP2C8)",
+  "el": "Renal: 79 % sin cambios en orina (secreción tubular activa)"
+ },
+ "mon": [
+  "TFGe antes de iniciar y periódica",
+  "HbA1c",
+  "Dolor abdominal intenso (pancreatitis), ampollas en piel"
+ ],
+ "com": [
+  "Januvia",
+  "Janumet (con metformina)"
+ ],
+ "pe": [
+  "Es la gliptina que más depende del riñón: ajusta siempre la dosis a la TFGe.",
+  "No sube el peso y casi no da hipoglucemia sola: útil en adultos mayores."
+ ],
  "co": {
   "q": [
    "A10BH01"

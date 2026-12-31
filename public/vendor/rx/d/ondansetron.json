@@ -41,13 +41,15 @@
   {
    "i": "Prevención de náuseas y vómito por quimioterapia o radioterapia",
    "a": "Alta emetogenicidad: 24 mg VO en dosis única 30 min antes de la quimioterapia de un solo día. Moderada: 8 mg VO 30 min antes, 8 mg 8 h después y luego 8 mg cada 12 h por 1 a 2 días. IV (diluido en 50 mL de solución salina o dextrosa al 5 %): 0,15 mg/kg por dosis, 3 dosis (máximo 16 mg por dosis), en 15 min: la primera 30 min antes y las otras 4 y 8 h después. Radioterapia: 8 mg VO 1 a 2 h antes; en irradiación abdominal, 8 mg cada 8 h por 1 a 2 días.",
-   "p": "Quimioterapia moderada VO: 12 a 17 años, 8 mg como el adulto; 4 a 11 años, 4 mg 30 min antes, 4 mg a las 4 y 8 h, y luego 4 mg tres veces al día 1 a 2 días. IV desde 6 meses: 0,15 mg/kg por dosis, tres dosis (máximo 16 mg por dosis).",
+   "p": "Quimioterapia moderada VO: 12 a 17 años, 8 mg como el adulto; 4 a 11 años, 4 mg 30 min antes, 4 mg a las 4 y 8 h, y luego 4 mg tres veces al día 1 a 2 días. IV desde 6 meses: 0,15 mg/kg por dosis, tres dosis (máximo 16 mg por dosis). Seguridad y eficacia de la vía IV no establecidas en menores de 6 meses para quimioterapia (etiqueta).",
    "k": {
     "lo": 0.15,
     "hi": 0.15,
     "int": "IV en 15 min, 3 dosis (30 min antes y a las 4 y 8 h); quimioterapia, desde 6 meses",
     "maxd": "16 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "IV: diluye en 50 mL de SSN o DAD 5 % y pasa en 15 min. Dosis únicas IV mayores de 16 mg no se usan por el riesgo de QT largo."
   },
   {
    "i": "Prevención de náuseas y vómito posoperatorios",
@@ -58,12 +60,21 @@
     "hi": 0.1,
     "int": "IV en 30 s a 5 min, dosis única (posoperatorio)",
     "maxd": "4 mg"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "IV sin diluir en no menos de 30 s (mejor 2 a 5 min), o IM."
   },
   {
-   "i": "Náuseas y vómito en urgencias o gastroenteritis (uso habitual, no figura en la etiqueta)",
-   "a": "4 a 8 mg IV o VO cada 8 h (otras fuentes; no contrastado aquí).",
-   "p": "0,1 a 0,15 mg/kg por dosis IV o VO (máximo 4 a 8 mg) cada 8 h (otras fuentes; no contrastado aquí)."
+   "i": "Vómito en gastroenteritis aguda en niños de 6 meses o más con deshidratación leve a moderada o que fallaron a la rehidratación oral (uso fuera de etiqueta, según Sociedad Canadiense de Pediatría)",
+   "a": "La guía es pediátrica y no da dosis para adultos; en adultos usa las dosis de las indicaciones de la etiqueta.",
+   "p": "Dosis única VO de 0,15 mg/kg (máximo 8 mg), en líquido o tableta orodispersable. Por peso: 8 a 15 kg, 2 mg; 15 a 30 kg, 4 mg; más de 30 kg, 6 a 8 mg. Empieza la rehidratación oral 15 a 30 min después. Una sola dosis: repetir no aporta beneficio. Evítalo si la diarrea es el síntoma dominante (empeora la diarrea). No hace falta EKG previo para una dosis única sin factores de riesgo.",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.15,
+    "int": "dosis única",
+    "maxd": "8 mg"
+   },
+   "f": "Sociedad Canadiense de Pediatría (2018, reafirmada nov 2026)"
   }
  ],
  "aj": {
@@ -147,9 +158,14 @@
    "t": "Etiqueta de ondansetrón inyectable (DailyMed, Apotex Corp., Mar 05, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60d09eb8-40e8-48f8-bbbf-70ba701754e2",
    "b": "dosis IV en quimioterapia y posoperatorio"
+  },
+  {
+   "t": "Sociedad Canadiense de Pediatría: ondansetrón oral en gastroenteritis aguda (2018, reafirmada 24 nov 2026)",
+   "u": "https://cps.ca/en/documents/position/oral-ondansetron",
+   "b": "dosis única oral pediátrica por kg y por peso, indicaciones y precauciones"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "A04AA01"

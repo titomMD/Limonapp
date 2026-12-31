@@ -12,13 +12,22 @@
  "us": [
   "sepsis",
   "resp",
-  "piel"
+  "piel",
+  "snc_inf",
+  "endocarditis",
+  "itu",
+  "abdominal",
+  "profilaxis",
+  "obstetricia"
  ],
  "es": [
   "pediatria",
+  "neonato",
   "medint",
   "infecto",
-  "gineco"
+  "gineco",
+  "cirugia",
+  "uci"
  ],
  "via": [
   "iv",
@@ -38,52 +47,89 @@
  },
  "ind": [
   {
-   "i": "Infecciones de vías respiratorias y tejidos blandos",
+   "i": "Infecciones de vías respiratorias y de tejidos blandos por gérmenes sensibles",
    "a": "≥40 kg: 250 a 500 mg IV o IM cada 6 h.",
-   "p": "<40 kg: 25 a 50 mg/kg/día en dosis iguales cada 6 a 8 h.",
+   "p": "<40 kg: 25 a 50 mg/kg/día en dosis iguales cada 6 a 8 h. AAP (desde 1 mes): 50 a 200 mg/kg/día IV o IM cada 6 h según gravedad, máximo 8 g al día. Neumonía (PIDS/IDSA, mayores de 3 meses): 37,5 a 50 mg/kg IV cada 6 h para neumococo con CMI ≤2 o H. influenzae β-lactamasa negativo; 50 mg/kg cada 6 h para estreptococo del grupo A; 75 a 100 mg/kg cada 6 h para neumococo con CMI ≥4.",
    "k": {
     "lo": 6,
     "hi": 12.5,
     "int": "cada 6 h (25 a 50 mg/kg/día)",
     "maxd": "500 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Sagent); Drugs.com (resumen de guías AHA, IDSA, AAP, CDC)"
   },
   {
-   "i": "Infecciones gastrointestinales y genitourinarias",
-   "a": "≥40 kg: 500 mg IV o IM cada 6 h. Uretritis gonocócica en varones: dos dosis de 500 mg con 8 a 12 h de intervalo.",
+   "i": "Infecciones gastrointestinales y genitourinarias (incluida infección urinaria por enterococo sensible)",
+   "a": "≥40 kg: 500 mg IV o IM cada 6 h. Uretritis gonocócica en varones: dos dosis de 500 mg con 8 a 12 h de intervalo (CDC ya no recomienda penicilinas para gonorrea por resistencia).",
    "p": "<40 kg: 50 mg/kg/día cada 6 a 8 h.",
    "k": {
     "lo": 12.5,
     "hi": 12.5,
     "int": "cada 6 h (50 mg/kg/día)",
     "maxd": "500 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, Sagent)"
   },
   {
-   "i": "Meningitis bacteriana",
-   "a": "150 a 200 mg/kg/día en dosis iguales cada 3 a 4 h (en adultos, 2 g cada 4 h es lo habitual).",
-   "p": "Niños: 150 a 200 mg/kg/día cada 3 a 4 h. Neonatos ≤28 días: según edad gestacional y posnatal (ver nota).",
+   "i": "Meningitis bacteriana (incluye cubrir Listeria en mayores de 50 años, inmunosuprimidos y neonatos)",
+   "a": "Etiqueta: 150 a 200 mg/kg/día cada 3 a 4 h. IDSA: 12 g al día IV divididos cada 4 h (2 g cada 4 h); Listeria al menos 21 días.",
+   "p": "Etiqueta: 150 a 200 mg/kg/día cada 3 a 4 h. IDSA: neonatos ≤7 días 150 mg/kg/día cada 8 h; 8 a 28 días 200 mg/kg/día cada 6 a 8 h; lactantes y niños 300 mg/kg/día cada 6 h. AAP (desde 1 mes): 300 a 400 mg/kg/día cada 4 h. Meningitis por estreptococo del grupo B (AAP): ≤7 días 200 a 300 mg/kg/día en 3 dosis; >7 días 300 mg/kg/día en 4 dosis, 14 días. Máximo 12 g al día.",
    "k": {
-    "lo": 25,
-    "hi": 33,
-    "int": "cada 4 h (150 a 200 mg/kg/día)",
-    "maxd": "2 g por dosis (dosis de adulto habitual)"
-   }
+    "lo": 50,
+    "hi": 100,
+    "int": "cada 6 h (200 a 400 mg/kg/día)",
+    "maxd": "2 g por dosis; 12 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed, Sagent); IDSA y AAP (vía Drugs.com (resumen de guías AHA, IDSA, AAP, CDC))"
   },
   {
-   "i": "Septicemia y endocarditis por grampositivos sensibles",
-   "a": "150 a 200 mg/kg/día; iniciar IV al menos 3 días y seguir cada 3 a 4 h.",
-   "p": "Igual que adultos; neonatos según la tabla de edad.",
+   "i": "Septicemia neonatal y otras infecciones del neonato (≤28 días)",
+   "p": "Etiqueta (sepsis y meningitis): ≤34 semanas y ≤7 días, 100 mg/kg/día cada 12 h; ≤34 semanas y 8 a 28 días, 150 mg/kg/día cada 12 h; >34 semanas y ≤28 días, 150 mg/kg/día cada 8 h. AAP (otras infecciones): ≤34 semanas y ≤7 días, 50 mg/kg cada 12 h; ≤34 semanas y 8 a 28 días, 75 mg/kg cada 12 h; >34 semanas, 50 mg/kg cada 8 h.",
+   "f": "Etiqueta FDA (DailyMed, Sagent); AAP (vía Drugs.com (resumen de guías AHA, IDSA, AAP, CDC))"
+  },
+  {
+   "i": "Septicemia y endocarditis por grampositivos sensibles (enterococo, estreptococos)",
+   "a": "Etiqueta: 150 a 200 mg/kg/día, IV al menos los primeros 3 días, cada 3 a 4 h. AHA/IDSA (endocarditis): 2 g IV cada 4 h por 4 a 6 semanas en válvula nativa y 6 semanas en protésica; en enterococo se combina con gentamicina o ceftriaxona según la guía.",
+   "p": "AHA (desde 1 año): 200 a 300 mg/kg/día cada 4 a 6 h por al menos 4 a 6 semanas; AAP (desde 1 mes): 300 a 400 mg/kg/día cada 4 h. Máximo 12 g al día.",
    "k": {
-    "lo": 25,
-    "hi": 33,
-    "int": "cada 4 h (150 a 200 mg/kg/día)",
-    "maxd": "2 g por dosis (dosis de adulto habitual)"
-   }
+    "lo": 33,
+    "hi": 50,
+    "int": "cada 4 h (200 a 300 mg/kg/día)",
+    "maxd": "2 g por dosis; 12 g al día"
+   },
+   "f": "Etiqueta FDA (DailyMed, Sagent); AHA (vía Drugs.com (resumen de guías AHA, IDSA, AAP, CDC))"
+  },
+  {
+   "i": "Profilaxis intraparto de sepsis neonatal por estreptococo del grupo B (alternativa a penicilina G; uso según CDC)",
+   "a": "2 g IV de carga y luego 1 g IV cada 4 h hasta el parto.",
+   "f": "CDC (herramienta Prevent Group B Strep)"
+  },
+  {
+   "i": "Ruptura prematura de membranas pretérmino: antibiótico de latencia (uso según CDC y ACOG)",
+   "a": "2 g IV una vez y luego 1 g IV cada 6 h por al menos 48 h (también cubre la profilaxis contra estreptococo del grupo B). El esquema completo de latencia de ACOG (con macrólido y paso a amoxicilina oral) no se contrastó aquí.",
+   "f": "CDC (herramienta Prevent Group B Strep); Drugs.com (resumen de guías AHA, IDSA, AAP, CDC)"
+  },
+  {
+   "i": "Profilaxis antibiótica quirúrgica y profilaxis de endocarditis en quien no puede tomar vía oral",
+   "a": "Quirúrgica (ASHP/IDSA/SIS/SHEA): 2 g IV en los 60 min previos a la incisión; repetir a las 2 h. Endocarditis (AHA): 2 g IM o IV dosis única 30 a 60 min antes del procedimiento.",
+   "p": "50 mg/kg IV (o IM en endocarditis) dosis única, máximo 2 g.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "dosis única antes del procedimiento",
+    "maxd": "2 g"
+   },
+   "f": "ASHP/IDSA y AHA (vía Drugs.com (resumen de guías AHA, IDSA, AAP, CDC))"
+  },
+  {
+   "i": "Ántrax sistémico (sensible a penicilina)",
+   "a": "CDC: 3 g IV cada 6 h, en combinación según la guía.",
+   "p": "AAP (desde 1 mes): 200 mg/kg/día IV cada 6 h; 400 mg/kg/día si hay o se sospecha meningitis; máximo 3 g por dosis.",
+   "f": "CDC y AAP (vía Drugs.com (resumen de guías AHA, IDSA, AAP, CDC))"
   }
  ],
  "aj": {
-  "r": "La etiqueta de ampicilina no da tabla de ajuste renal. Referencia de otras fuentes (no contrastada aquí): alargar el intervalo a cada 8 a 12 h con depuración 10 a 50 mL/min y a cada 12 a 24 h con <10 mL/min. Se elimina por hemodiálisis, no por diálisis peritoneal.",
+  "r": "La etiqueta y el resumen de Drugs.com no dan tabla de ajuste renal. Otras fuentes alargan el intervalo a cada 6 a 12 h con depuración 10 a 50 mL/min y cada 12 a 24 h con <10 mL/min (sin verificar). Se elimina por hemodiálisis, no por diálisis peritoneal: dar la dosis después de la sesión.",
   "h": "Sin ajuste.",
   "e": "Categoría B de la FDA: sin daño en animales y sin estudios controlados en mujeres; úsala solo si es necesaria.",
   "l": "Pasa a la leche; se considera compatible (otras fuentes).",
@@ -125,13 +171,15 @@
  "ant": "No hay.",
  "pre": "Alergia a penicilinas. Trata al menos 10 días las infecciones por estreptococo β-hemolítico del grupo A. Con sospecha de sífilis concomitante, haz serología mensual por 4 meses.",
  "pres": [
-  "Vial 500 mg, 1 g y 2 g (polvo para inyección)"
+  "Vial 500 mg, 1 g y 2 g (polvo para inyección)",
+  "Cápsulas 500 mg, tabletas 500 mg y 1 g, y polvo para suspensión oral 250 mg/5 mL (registros INVIMA vigentes)"
  ],
  "com": [],
  "pe": [
   "Dosis neonatal de la etiqueta (meningitis y septicemia): edad gestacional ≤34 semanas y ≤7 días de vida: 100 mg/kg/día cada 12 h; ≤34 semanas y 8 a 28 días: 150 mg/kg/día cada 12 h; >34 semanas y ≤28 días: 150 mg/kg/día cada 8 h.",
   "Es la elección para Listeria y para cubrir enterococo sensible; el aminoglucósido sumado mejora la cobertura de gramnegativos.",
-  "Su uso oral es pobre; para vía oral se prefiere amoxicilina."
+  "Su uso oral es pobre; para vía oral se prefiere amoxicilina.",
+  "Con meningitis en mayores de 50 años o inmunosuprimidos, agrega ampicilina a la ceftriaxona y vancomicina para cubrir Listeria (IDSA)."
  ],
  "v": {
   "d": 1,
@@ -143,9 +191,19 @@
    "t": "Etiqueta de ampicilina para inyección (DailyMed, Sagent Pharmaceuticals, Jul 30, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9d2aebe8-4f04-49dd-b1e5-80b962868dc3",
    "b": "dosis adulto, pediátrica y neonatal, contraindicaciones, interacciones, embarazo"
+  },
+  {
+   "t": "Ampicillin dosage (Drugs.com, consultado dic 2026)",
+   "u": "https://www.drugs.com/dosage/ampicillin.html",
+   "b": "dosis de guías: meningitis IDSA y AAP, endocarditis AHA, neonatos AAP, neumonía PIDS/IDSA, profilaxis quirúrgica y de endocarditis, ántrax, máximos pediátricos"
+  },
+  {
+   "t": "Prevent Group B Strep: esquemas antibióticos intraparto (CDC, basado en la guía 2010)",
+   "u": "https://www2.cdc.gov/vaccines/m/gbs3/antibiotics.html",
+   "b": "profilaxis intraparto y esquema de latencia en ruptura prematura de membranas"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CA01"
@@ -183,5 +241,6 @@
   ],
   "mas": 10,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Reconstituir el polvo con agua estéril para inyección según el volumen del frasco (inserto del fabricante). IV directa en 3 a 5 min (dosis de hasta 500 mg) o 10 a 15 min (1 a 2 g); para infusión diluir en SSN 0,9 %, que es la solución más estable; en dextrosa se degrada más rápido (otras fuentes; sin verificar). Inyecciones IV rápidas pueden causar convulsiones. No mezclar con aminoglucósidos en el mismo frasco (los inactiva)."
 }

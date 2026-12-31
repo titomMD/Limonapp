@@ -1,0 +1,149 @@
+{
+ "id": "ceftazidima-avibactam",
+ "n": "Ceftazidima-avibactam",
+ "g": [
+  "Ceftazidima avibactam",
+  "Ceftazidime-avibactam",
+  "Avycaz",
+  "Zavicefta",
+  "CAZ-AVI"
+ ],
+ "atc": [
+  "J01DD52"
+ ],
+ "cl": "Cefalosporina de tercera generación con inhibidor de β-lactamasas no β-lactámico (diazabiciclooctano)",
+ "mc": "betalact_inh",
+ "us": [
+  "abdominal",
+  "itu",
+  "resp",
+  "sepsis"
+ ],
+ "es": [
+  "infecto",
+  "uci",
+  "medint",
+  "cirugia",
+  "pediatria",
+  "urologia"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "ajuste_renal",
+  "cdiff",
+  "convulsiones"
+ ],
+ "et": "«Avibactam» lleva la raíz «-bactam» de los inhibidores de β-lactamasas, aunque no es un β-lactámico.",
+ "mech": "La ceftazidima inhibe la síntesis de pared (PBP3) con buena actividad antipseudomonas. El avibactam inhibe de forma covalente y reversible β-lactamasas de clase A (incluidas BLEE y KPC), clase C (AmpC) y algunas de clase D (OXA-48), y así devuelve la actividad de la ceftazidima. No inhibe metalo-β-lactamasas (NDM, VIM, IMP) ni cubre bien Acinetobacter ni anaerobios.",
+ "pk": {
+  "abs": "IV",
+  "vm": "Ceftazidima ≈2,8 h; avibactam ≈2,7 h",
+  "met": "Mínimo",
+  "el": "Renal sin cambios (80 a 90 %); ambos se dializan"
+ },
+ "ind": [
+  {
+   "i": "Infección intraabdominal complicada (con metronidazol)",
+   "a": "2,5 g (2 g de ceftazidima + 0,5 g de avibactam) IV cada 8 h en infusión de 2 h, más metronidazol 500 mg IV cada 8 h, por 5 a 14 días. Ajuste renal en la sección de ajustes.",
+   "p": "Desde ≥31 semanas de edad gestacional, dosis de la combinación cada 8 h en 2 h:\nEdad | Dosis\n≤28 días | 25 mg/kg\n>28 días a <3 meses | 37,5 mg/kg\n3 a <6 meses | 50 mg/kg\n6 meses a <2 años | 62,5 mg/kg\n2 a <18 años | 62,5 mg/kg, máximo 2,5 g\nMás metronidazol 10 mg/kg IV cada 8 h.",
+   "k": {
+    "lo": 62.5,
+    "hi": 62.5,
+    "int": "cada 8 h en 2 h (desde 6 meses)",
+    "maxd": "2,5 g por dosis"
+   },
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección urinaria complicada, incluida pielonefritis",
+   "a": "2,5 g IV cada 8 h en 2 h, por 7 a 14 días.",
+   "p": "Mismas dosis por edad que en infección intraabdominal (25 a 62,5 mg/kg cada 8 h, máximo 2,5 g).",
+   "k": {
+    "lo": 62.5,
+    "hi": 62.5,
+    "int": "cada 8 h en 2 h (desde 6 meses)",
+    "maxd": "2,5 g por dosis"
+   },
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Neumonía adquirida en el hospital y asociada al ventilador",
+   "a": "2,5 g IV cada 8 h en 2 h, por 7 a 14 días.",
+   "p": "Mismas dosis por edad (25 a 62,5 mg/kg cada 8 h, máximo 2,5 g).",
+   "k": {
+    "lo": 62.5,
+    "hi": 62.5,
+    "int": "cada 8 h en 2 h (desde 6 meses)",
+    "maxd": "2,5 g por dosis"
+   },
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infecciones por enterobacterias productoras de carbapenemasa KPC u OXA-48, o Pseudomonas resistente (uso dirigido por cultivo; con aztreonam para metalo-β-lactamasas)",
+   "a": "Misma dosis de 2,5 g cada 8 h; guías de resistencia antimicrobiana prefieren infusión prolongada de 3 h, y para metalo-β-lactamasas la combinan con aztreonam en infusión simultánea (uso fuera de etiqueta, según IDSA; sin verificar).",
+   "f": "Guía IDSA de gramnegativos resistentes (sin verificar)"
+  }
+ ],
+ "prep": "Reconstituir el frasco de 2,5 g con 10 mL de agua estéril, salina 0,9 %, dextrosa 5 %, mezclas dextrosa salina o lactato de Ringer (≈12 mL finales; ≈167 mg/mL de ceftazidima y 42 mg/mL de avibactam). No es para inyección directa. Volumen a extraer: 2,5 g = 12 mL; 1,25 g = 6 mL; 0,94 g = 4,5 mL. Diluir a 8 a 40 mg/mL de ceftazidima (2 a 10 mg/mL de avibactam); bolsa de 250 mL solo para la dosis de 2,5 g. La solución reconstituida puede esperar hasta 30 minutos antes de diluir. Diluida: 12 h a temperatura ambiente, o hasta 24 h refrigerada y luego 12 h a temperatura ambiente.",
+ "aj": {
+  "r": "Adultos (Cockcroft-Gault):\nDepuración (mL/min) | Dosis | Intervalo\n>50 | 2,5 g | cada 8 h\n31 a 50 | 1,25 g | cada 8 h\n16 a 30 | 0,94 g | cada 12 h\n6 a 15 | 0,94 g | cada 24 h\n≤5 | 0,94 g | cada 48 h\nHemodiálisis: dar después de la sesión.\nNiños ≥2 años (Schwartz, mL/min/1,73 m²): 31 a 50, 31,25 mg/kg (máx 1,25 g) cada 8 h; 16 a 30, 23,75 mg/kg (máx 0,94 g) cada 12 h; 6 a 15, igual cada 24 h; ≤5, igual cada 48 h. En menores de 2 años con falla renal no hay datos.\nVigilar la depuración al menos a diario: en el ensayo de infección intraabdominal la curación fue menor con depuración de 30 a 50 mL/min (con dosis más bajas que las actuales).",
+  "h": "Sin ajuste.",
+  "e": "Sin datos humanos suficientes; usar si el beneficio lo justifica (otras fuentes).",
+  "l": "Ceftazidima pasa en baja cantidad a la leche (otras fuentes).",
+  "g": "Ajustar por depuración."
+ },
+ "ci": [
+  "Hipersensibilidad grave a ceftazidima, avibactam, productos con avibactam o a cefalosporinas"
+ ],
+ "fr": [
+  "Náuseas, vómito, diarrea",
+  "Estreñimiento",
+  "Ansiedad",
+  "Coombs directo positivo",
+  "Elevación de transaminasas"
+ ],
+ "gr": [
+  "Anafilaxia",
+  "Convulsiones, estado epiléptico, encefalopatía y mioclonías (sobre todo en falla renal)",
+  "Diarrea por Clostridioides difficile"
+ ],
+ "it": [
+  [
+   "Probenecid",
+   "No se recomienda: bloquea la secreción del avibactam"
+  ]
+ ],
+ "mon": [
+  "Depuración de creatinina al menos a diario y ajustar dosis",
+  "Estado neurológico",
+  "Cultivos y antibiograma (cubre KPC y OXA-48, no metalo-β-lactamasas)"
+ ],
+ "pre": "Reservar para gramnegativos multirresistentes con antibiograma o alta sospecha. Ajustar al día a la función renal (cambia rápido en el paciente crítico). Precaución en alérgicos a penicilinas u otros β-lactámicos.",
+ "pres": [
+  "Polvo para solución inyectable 2 g/0,5 g (frasco)"
+ ],
+ "com": [
+  "Avycaz",
+  "Zavicefta"
+ ],
+ "pe": [
+  "Sirve contra KPC (la carbapenemasa más común en Colombia) pero no contra NDM o VIM: para esas se suma aztreonam.",
+  "La dosis de 2,5 g ya incluye los dos componentes.",
+  "En la infección intraabdominal no cubre anaerobios: siempre con metronidazol."
+ ],
+ "v": {
+  "d": 0,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Avycaz (ceftazidima y avibactam) información de prescripción (FDA, AbbVie, rev. ene 2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/206494s012lbl.pdf",
+   "b": "indicaciones, dosis adulta y pediátrica por edad, tablas renales adulto y pediátrica, preparación, advertencias, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30"
+}

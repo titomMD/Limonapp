@@ -16,19 +16,30 @@
  "us": [
   "inflam",
   "asma",
-  "alergia"
+  "alergia",
+  "resp",
+  "tb",
+  "inmunosupresion",
+  "cancer"
  ],
  "es": [
   "medint",
   "neumo",
   "pediatria",
   "onco",
-  "nefro"
+  "nefro",
+  "reuma",
+  "derma",
+  "hemato",
+  "infecto",
+  "gastro"
  ],
  "via": [
   "vo"
  ],
- "al": [],
+ "al": [
+  "inmunosup"
+ ],
  "mech": "La prednisona es un profármaco que el hígado convierte en prednisolona (la forma activa). Es un glucocorticoide de potencia intermedia (4 veces el cortisol) con poco efecto mineralocorticoide. Se une al receptor intracelular de glucocorticoides y regula la transcripción de genes antiinflamatorios y proinflamatorios. Se usa en asma, EPOC, enfermedades autoinmunes y como parte de esquemas de quimioterapia.",
  "pk": {
   "abs": "Oral rápida y buena; se convierte en prednisolona en el hígado (otras fuentes)",
@@ -39,35 +50,49 @@
  "ind": [
   {
    "i": "Enfermedades inflamatorias e inmunes (reumatológicas, dermatológicas, respiratorias, hematológicas, alérgicas)",
-   "a": "Inicio de 5 a 60 mg al día de prednisona según la enfermedad; baja de a poco a la dosis mínima eficaz. Si no hay respuesta, suspende y cambia de tratamiento. Si el uso fue largo, retira de forma gradual.",
-   "p": "La etiqueta no da una dosis pediátrica propia; se individualiza según la enfermedad."
+   "a": "Prednisona VO: 5 a 60 mg al día según la enfermedad (AHFS: en 2 a 4 tomas; en la práctica una toma en la mañana); bajar de a poco a la dosis mínima eficaz. Si no hay respuesta, suspender y cambiar. Si el uso fue largo, retirar en forma gradual.",
+   "p": "0,14 a 2 mg/kg/día (o 4 a 60 mg/m²/día) en 4 dosis, según gravedad y respuesta más que por edad o peso (AHFS). La etiqueta no da dosis pediátrica propia.",
+   "f": "Etiqueta FDA (DailyMed); AHFS"
   },
   {
    "i": "Exacerbación aguda de esclerosis múltiple",
    "a": "200 mg de prednisolona al día durante una semana y luego 80 mg en días alternos durante un mes (el mismo rango para prednisona).",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Terapia en días alternos (ADT)",
    "a": "El doble de la dosis diaria habitual cada dos mañanas; reduce la supresión suprarrenal, el aspecto cushingoide y la supresión del crecimiento en tratamientos largos.",
-   "p": "Útil para limitar la supresión del crecimiento."
+   "p": "Útil para limitar la supresión del crecimiento.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Exacerbación de EPOC (GOLD 2026; no figura en la etiqueta)",
-   "a": "Los corticoides sistémicos mejoran el FEV1 y la oxigenación y acortan la recuperación y la estancia; la duración no debe pasar de 5 días (evidencia A, resumen de GOLD 2026). La dosis de 40 mg VO al día por 5 días viene de otras fuentes (el informe oficial de GOLD); no está en el resumen aportado.",
-   "p": "—"
+   "i": "Exacerbación de EPOC (uso fuera de etiqueta, según GOLD 2026)",
+   "a": "Corticoide sistémico por no más de 5 días (evidencia A, resumen de GOLD 2026): mejora FEV1 y oxigenación y acorta recuperación y estancia. Dosis habitual 40 mg VO al día por 5 días (sin verificar en el informe oficial).",
+   "f": "Resumen GOLD 2026"
   },
   {
-   "i": "Exacerbación de asma (GINA 2026; no figura en la etiqueta)",
+   "i": "Exacerbación de asma (uso fuera de etiqueta, según GINA 2026)",
    "a": "Prednisona o prednisolona 1 mg/kg al día hasta un máximo de 50 mg, por 5 a 7 días (GINA 2026, p.180; al alta, 40 a 50 mg al día por 5 a 7 días, Box 9-5). Dala pronto en crisis moderada o grave. Antibióticos solo si hay infección clara.",
-   "p": "6 a 11 años: 1 a 2 mg/kg al día, máximo 40 mg, por 3 a 5 días. Hasta 5 años: 1 a 2 mg/kg, máximo 20 mg si tiene menos de 2 años y 30 mg si tiene 2 a 5 años (Box 12-4). Alternativa: dexametasona oral 0,3 a 0,6 mg/kg (máximo 12 mg) por 1 a 2 días (ver ficha de dexametasona)."
+   "p": "6 a 11 años: 1 a 2 mg/kg al día, máximo 40 mg, por 3 a 5 días. Hasta 5 años: 1 a 2 mg/kg, máximo 20 mg si tiene menos de 2 años y 30 mg si tiene 2 a 5 años (Box 12-4). Alternativa: dexametasona oral 0,3 a 0,6 mg/kg (máximo 12 mg) por 1 a 2 días (ver ficha de dexametasona).",
+   "f": "GINA 2026",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "una vez al día por 3 a 5 días",
+    "maxd": "20 mg (<2 años), 30 mg (2 a 5 años), 40 mg (6 a 11 años) al día"
+   }
+  },
+  {
+   "i": "Coadyuvante en tuberculosis: meningitis tuberculosa y tuberculosis pulmonar avanzada (uso con antituberculosos)",
+   "a": "Meningitis tuberculosa: 1 mg/kg/día por 30 días y luego reducción gradual en semanas (AHFS; la guía OMS prefiere dexametasona en adultos). Tuberculosis pulmonar avanzada: 40 a 60 mg al día, reducidos en 4 a 8 semanas.",
+   "f": "Monografía AHFS (drugs.com, feb 2026)"
   }
  ],
  "aj": {
   "r": "Sin ajuste en la etiqueta.",
-  "h": "Sin ajuste en la etiqueta; en hepatopatía grave la prednisona se activa menos y se prefiere prednisolona (otras fuentes).",
+  "h": "Sin ajuste en la etiqueta. En cirrosis la respuesta a glucocorticoides está aumentada (AHFS). La prednisona necesita activación hepática; en hepatopatía grave algunos prefieren prednisolona (otras fuentes).",
   "e": "Úsalo solo si el beneficio justifica el riesgo (teratógeno en animales). Vigila al recién nacido por hipoadrenalismo.",
-  "l": "Pasa a la leche; con dosis altas separa la toma de la lactancia unas 4 h (otras fuentes).",
+  "l": "Pasa a la leche y con dosis altas podría frenar el crecimiento del lactante o su cortisol (AHFS); con dosis altas, separar la toma de la lactancia unas 4 h (otras fuentes).",
   "g": "Mayor riesgo de osteoporosis, diabetes y delirio (otras fuentes); usa la dosis mínima."
  },
  "ci": [
@@ -131,8 +156,8 @@
  "ant": "No hay.",
  "pre": "Hiperglucemia, inmunosupresión y riesgo de úlcera con AINE. Tras tratamientos largos no se suspende de golpe. Tómalo en la mañana con comida. Equivalencias orales: prednisona 5 mg = hidrocortisona 20 mg = dexametasona 0,75 mg = metilprednisolona 4 mg.",
  "pres": [
-  "Tabletas 5, 20 y 50 mg",
-  "Jarabe de prednisolona (según el producto)"
+  "Tabletas de prednisona 5 y 50 mg (Colombia); 20 mg en otros países",
+  "Prednisolona jarabe o solución oral (frascos de 100 mL; concentración según el producto, p. ej. 1 mg/mL o 3 mg/mL)"
  ],
  "com": [
   "Meticorten"
@@ -143,8 +168,8 @@
   "Si necesitas prednisolona en hepatopatía grave, cámbiala: la prednisona exige activación hepática."
  ],
  "v": {
-  "d": 1,
-  "f": 1,
+  "d": 0,
+  "f": 0,
   "s": 1
  },
  "src": [
@@ -162,9 +187,14 @@
    "t": "Resumen de manejo básico de EPOC adaptado de GOLD 2026 (1aria.com; PDF aportado por Esteban). Es un resumen de terceros, no el informe oficial",
    "u": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
    "b": "corticoides sistémicos en exacerbación de EPOC (máximo 5 días)"
+  },
+  {
+   "t": "Prednisone, monografía AHFS (drugs.com, rev. feb 2026)",
+   "u": "https://www.drugs.com/monograph/prednisone.html",
+   "b": "dosis usual adulto y pediátrica, tuberculosis, hepatopatía, lactancia"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H02AB06",

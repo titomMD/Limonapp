@@ -3,8 +3,10 @@
  "n": "Metilprednisolona",
  "g": [
   "Metilprednisolona",
+  "Methylprednisolone",
   "Solu-Medrol",
-  "Medrol"
+  "Medrol",
+  "Depo-Medrol"
  ],
  "atc": [
   "H02AB04"
@@ -14,14 +16,21 @@
  "us": [
   "inflam",
   "alergia",
-  "asma"
+  "asma",
+  "inmunosupresion",
+  "adrenal"
  ],
  "es": [
   "medint",
   "reuma",
   "neuro",
   "neumo",
-  "uci"
+  "uci",
+  "nefro",
+  "hemato",
+  "derma",
+  "gastro",
+  "pediatria"
  ],
  "via": [
   "vo",
@@ -29,28 +38,62 @@
   "im"
  ],
  "al": [
-  "hiperk",
-  "hipoglucemia",
   "inmunosup"
  ],
- "mech": "Glucocorticoide sintético con casi nada de acción mineralocorticoide. 4 mg equivalen a 5 mg de prednisona o 20 mg de hidrocortisona. Se une a receptores intracelulares y modifica la transcripción de genes inflamatorios.",
+ "mech": "Glucocorticoide sintético (6-alfa-metil derivado de la prednisolona) con mínima acción mineralocorticoide. 4 mg equivalen a 5 mg de prednisona o 20 mg de hidrocortisona. Entra a la célula, se une al receptor de glucocorticoides y en el núcleo reprime genes proinflamatorios (citocinas, COX-2, moléculas de adhesión) e induce genes antiinflamatorios; a dosis altas (pulsos) tiene además efectos no genómicos rápidos.",
  "ind": [
   {
-   "i": "Inflamación grave, asma, lupus, esclerosis múltiple, rechazo",
-   "a": "VO: 4 a 48 mg al día. IV: 40 a 125 mg cada 6 a 12 h. Pulsos: 500 a 1.000 mg IV al día por 3 a 5 días (por ejemplo, brote de esclerosis múltiple, nefritis lúpica).",
-   "p": "0,5 a 1,7 mg/kg al día IV o VO en 1 a 4 tomas."
+   "i": "Enfermedades que responden a corticoide cuando no es posible la vía oral: alergias graves (asma, enfermedad del suero, reacciones transfusionales), dermatológicas (pénfigo, Stevens-Johnson), endocrinas, digestivas (colitis ulcerosa, Crohn), hematológicas (anemia hemolítica autoinmune, PTI del adulto), neoplásicas (paliativo en leucemias y linfomas), renales, respiratorias, reumáticas, edema cerebral por tumor",
+   "a": "IV o IM: 10 a 40 mg de inicio según la enfermedad, repetido según respuesta; en situaciones con riesgo vital pueden justificarse dosis mayores. VO (Medrol): 4 a 48 mg al día según la enfermedad. Tras tratamientos largos, retirar en forma gradual.",
+   "p": "0,11 a 1,6 mg/kg/día IV o IM en 3 a 4 dosis; no bajar de 0,5 mg/kg cada 24 h (etiqueta).",
+   "k": {
+    "lo": 0.03,
+    "hi": 0.4,
+    "int": "cada 6 a 8 h (3 a 4 dosis al día)",
+    "maxd": "0,11 a 1,6 mg/kg/día en total"
+   },
+   "pr": "IV directa en varios minutos o en infusión en DAD 5 %, SSN o DAD 5 % en SSN. IM profunda, evitando el deltoides (atrofia).",
+   "f": "Etiqueta FDA Solu-Medrol (DailyMed, nov 2025)"
+  },
+  {
+   "i": "Terapia a dosis altas en condiciones agudas graves",
+   "a": "30 mg/kg IV en al menos 30 min; puede repetirse cada 4 a 6 h por 48 h, solo hasta estabilizar (no más de 48 a 72 h). Dosis de más de 0,5 g en menos de 10 min se han asociado a arritmias y paro cardiaco.",
+   "f": "Etiqueta FDA Solu-Medrol (DailyMed, nov 2025)"
+  },
+  {
+   "i": "Exacerbación aguda de esclerosis múltiple",
+   "a": "Etiqueta: 160 mg al día por 1 semana y luego 64 mg en días alternos por 1 mes. En la práctica se usan pulsos de 500 a 1.000 mg IV al día por 3 a 5 días (sin verificar).",
+   "f": "Etiqueta FDA Solu-Medrol (DailyMed, nov 2025)"
+  },
+  {
+   "i": "Pulsos IV en enfermedades autoinmunes graves: nefritis lúpica, vasculitis, rechazo agudo de trasplante (uso de guía de especialidad)",
+   "a": "250 a 1.000 mg IV al día por 3 días, seguido de corticoide oral (sin verificar).",
+   "p": "10 a 30 mg/kg/día IV (máximo 1 g) por 3 días (sin verificar).",
+   "pr": "Pasar en al menos 30 a 60 min, con monitoreo de presión, glucemia y ritmo cardiaco.",
+   "f": "Sin fuente abierta en esta revisión"
+  },
+  {
+   "i": "Crisis asmática o exacerbación de EPOC en paciente que no tolera la vía oral (uso de guía)",
+   "a": "Dosis equivalente a prednisona 40 a 50 mg al día: 40 a 60 mg IV al día, o cada 6 a 12 h en crisis grave, y pasar a la vía oral lo antes posible (sin verificar).",
+   "p": "1 a 2 mg/kg/día IV en 1 a 2 dosis, máximo 60 mg al día (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Preferir prednisolona o prednisona en el embarazo (se inactivan en la placenta).",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "h": "Sin ajuste habitual; en cirrosis puede aumentar el efecto.",
+  "e": "La placenta la inactiva parcialmente; para tratar a la madre se prefieren prednisona o prednisolona. Con dosis altas, observar en el recién nacido signos de insuficiencia suprarrenal.",
+  "l": "Compatible en dosis habituales; con pulsos altos algunas fuentes sugieren esperar unas horas para amamantar (sin verificar).",
+  "g": "Sin ajuste; más riesgo de osteoporosis, hiperglucemia, delirium y sangrado digestivo."
  },
  "ci": [
-  "Infecciones fúngicas sistémicas",
-  "Hipersensibilidad"
+  "Infecciones micóticas sistémicas",
+  "Hipersensibilidad al producto",
+  "Administración intratecal",
+  "Vía IM en púrpura trombocitopénica idiopática",
+  "Formulaciones con alcohol bencílico en prematuros",
+  "Presentación de 40 mg en alergia a la proteína de la leche de vaca (contiene lactosa)",
+  "Vacunas vivas con dosis inmunosupresoras (advertencia)"
  ],
  "fr": [
   "Hiperglucemia",
@@ -59,37 +102,63 @@
   "Cambios de ánimo"
  ],
  "gr": [
-  "Inmunosupresión e infecciones",
-  "Hiperglucemia",
-  "Úlcera péptica con AINE",
+  "Arritmias y paro cardiaco con bolos rápidos de más de 0,5 g",
+  "Inmunosupresión e infecciones (incluidas oportunistas)",
+  "Hiperglucemia y descompensación diabética",
+  "Úlcera péptica y sangrado, más con AINE",
   "Osteoporosis y necrosis avascular",
-  "Supresión suprarrenal con más de 3 semanas"
+  "Psicosis, delirium",
+  "Supresión del eje hipotálamo-hipófisis-suprarrenal con más de 3 semanas",
+  "Miopatía"
  ],
  "it": [
   [
-   "AINE",
-   "más sangrado digestivo"
+   "AINE y aspirina",
+   "Más riesgo de úlcera y sangrado"
   ],
   [
-   "Diuréticos",
-   "hipopotasemia"
+   "Diuréticos que bajan potasio y anfotericina B",
+   "Hipopotasemia"
   ],
   [
-   "Antidiabéticos",
-   "ajustar"
+   "Antidiabéticos e insulina",
+   "Hiperglucemia: ajustar dosis"
+  ],
+  [
+   "Inductores de CYP3A4 (rifampicina, fenitoína, carbamazepina)",
+   "Bajan el efecto del corticoide"
+  ],
+  [
+   "Inhibidores de CYP3A4 (ketoconazol, claritromicina)",
+   "Suben el nivel"
+  ],
+  [
+   "Vacunas vivas",
+   "Contraindicadas con dosis inmunosupresoras"
+  ],
+  [
+   "Relajantes musculares no despolarizantes",
+   "Miopatía en UCI con uso conjunto prolongado"
   ]
  ],
  "pres": [
   "Tabletas 4, 16 y 40 mg",
-  "Vial 40, 125, 500 y 1.000 mg"
+  "Polvo para inyección (succinato) 40, 125, 500 y 1.000 mg",
+  "Suspensión inyectable de depósito (acetato) 40 y 80 mg/mL para IM o intraarticular"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Solu-Medrol (DailyMed, Cardinal Health, rev. nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2af28649-2553-4bcc-9cb1-c73f7cec76d5",
+   "b": "indicaciones, dosis IV/IM adulto y pediátrica, dosis altas, esclerosis múltiple, reconstitución, estabilidad, contraindicaciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H02AB04"
@@ -98,5 +167,32 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "Oral buena (cerca del 80 a 90 %); IV inmediata; IM del succinato rápida y del acetato (Depo-Medrol) lenta, de semanas",
+  "vm": "Plasmática 2 a 3 h; biológica 12 a 36 h (acción intermedia)",
+  "met": "Hígado (CYP3A4)",
+  "el": "Renal como metabolitos"
+ },
+ "prep": "Polvo con diluyente (Act-O-Vial) de 40, 125, 500 y 1.000 mg. Reconstituir solo con el diluyente provisto (o agua bacteriostática con alcohol bencílico si no trae diluyente; nunca esta en prematuros). No mezclar con otras soluciones en la misma jeringa. Para infusión diluir en DAD 5 %, SSN o DAD 5 % en SSN; estable 4 h a menos de 25 °C o 24 h en nevera. Reconstituido usar en 48 h; proteger de la luz. La presentación de 40 mg contiene lactosa de leche de vaca.",
+ "mon": [
+  "Glucemia",
+  "Presión arterial y electrolitos",
+  "Ritmo cardiaco con pulsos",
+  "Signos de infección",
+  "Ánimo y sueño",
+  "Densitometría y protección ósea si el uso es prolongado"
+ ],
+ "pre": "Bolos de más de 0,5 g en menos de 10 min pueden causar arritmias y paro cardiaco: pasar los pulsos en al menos 30 min. Tras más de 3 semanas, retirar en forma gradual.",
+ "com": [
+  "Solu-Medrol",
+  "Medrol",
+  "Depo-Medrol"
+ ],
+ "pe": [
+  "Equivalencias: 4 mg de metilprednisolona = 5 mg de prednisona = 20 mg de hidrocortisona = 0,75 mg de dexametasona.",
+  "El acetato de depósito (Depo-Medrol) nunca va IV.",
+  "Casi sin efecto mineralocorticoide: no sirve sola como reemplazo en insuficiencia suprarrenal primaria."
+ ],
+ "et": "Metil- por el grupo metilo añadido en el carbono 6 de la prednisolona; prednisolona viene de pregnano (esqueleto de esteroides del embarazo) + dieno + -olona (alcohol y cetona)."
 }

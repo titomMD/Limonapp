@@ -4,7 +4,9 @@
  "g": [
   "Litio",
   "Carbonato de litio",
-  "Lithium"
+  "Lithium",
+  "Theralite",
+  "Lithobid"
  ],
  "atc": [
   "N05AN01"
@@ -27,63 +29,111 @@
   "hiponatremia",
   "emb_evitar"
  ],
- "mech": "Mecanismo no del todo claro: inhibe la inositol monofosfatasa y la GSK-3 y modula la neurotransmisión. Margen terapéutico estrecho; se elimina por el riñón y compite con el sodio.",
+ "mech": "Mecanismo no del todo claro: inhibe la inositol monofosfatasa (agota el inositol y frena la señal del fosfatidilinositol en neuronas hiperactivas) y la glucógeno sintasa cinasa 3 (GSK-3), y modula neurotransmisión y neuroprotección. El riñón lo maneja como al sodio: se reabsorbe en el túbulo proximal, por eso la deshidratación, la dieta baja en sal, los diuréticos tiazídicos, los AINE y los IECA suben la litemia. Margen terapéutico estrecho.",
  "ind": [
   {
-   "i": "Trastorno bipolar (manía aguda y mantenimiento)",
-   "a": "Iniciar con 300 mg VO cada 8 a 12 h; ajustar por litemia (0,6 a 1,2 mEq/L; meta de mantenimiento 0,6 a 1,0), medida 12 h después de la última toma y a los 5 a 7 días de cada cambio."
+   "i": "Trastorno bipolar I: episodio maníaco o mixto agudo y mantenimiento (monoterapia, desde los 7 años)",
+   "a": "Adultos y >30 kg (tabletas o cápsulas): iniciar 300 mg VO cada 8 h; subir 300 mg cada 3 días.\nAgudo: meta de litemia 0,8 a 1,2 mEq/L; dosis habitual 600 mg 2 a 3 veces al día.\nMantenimiento: meta 0,8 a 1,0 mEq/L; dosis habitual 300 a 600 mg 2 a 3 veces al día.\nSolución oral (8 mEq = 5 mL, equivale a 300 mg): iniciar 5 mL cada 8 h y subir 5 mL cada 3 días.\nLitemia 12 h después de la última dosis, a partir del día 3 y luego con regularidad hasta estabilizar; repetir tras cada cambio de dosis, al iniciar o suspender diuréticos, AINE, IECA, ARA II o metronidazol, con ejercicio intenso o enfermedad intercurrente.\nFalla renal: depuración 30 a 89 mL/min, iniciar con menos y subir despacio; <30 mL/min no recomendado.",
+   "p": "7 a 17 años:\n- >30 kg: igual que adultos.\n- 20 a 30 kg: iniciar 300 mg cada 12 h y subir 300 mg cada semana; agudo 600 a 1.500 mg/día en tomas divididas; mantenimiento 600 a 1.200 mg/día. Solución: 5 mL cada 12 h, subir 5 mL por semana (agudo 10 a 25 mL/día, mantenimiento 10 a 20 mL/día).\nNo aprobado en menores de 7 años.",
+   "pr": "Antes de iniciar: función renal, signos vitales, electrolitos, función tiroidea, medicamentos concomitantes y prueba de embarazo. Mantener dieta normal con sal y 2.500 a 3.000 mL de líquidos al día al menos al inicio. Con sudoración prolongada, diarrea o fiebre: dar líquidos y sal y reducir o suspender temporalmente el litio.",
+   "f": "Etiqueta FDA (carbonato de litio, 2018)"
   }
  ],
  "aj": {
-  "r": "Evitar o reducir mucho con depuración <60 mL/min; contraindicado en insuficiencia renal grave.",
-  "h": "Sin ajuste hepático.",
-  "e": "Riesgo de malformaciones cardíacas (Ebstein); evitar si hay alternativa; si se usa, vigilar litemia.",
-  "l": "Evitar (pasa en cantidad importante).",
-  "g": "Reducir la dosis; mayor sensibilidad."
+  "r": "Depuración (mL/min) | Dosis\n30 a 89 | Iniciar con dosis menor y titular despacio, litemias frecuentes\n<30 | No recomendado\nSe elimina por hemodiálisis (tratamiento de la intoxicación grave).",
+  "h": "No se metaboliza; sin ajuste.",
+  "e": "Puede dañar al feto y al recién nacido (malformaciones cardíacas como la de Ebstein, toxicidad neonatal). Si se usa, litemias frecuentes, porque la depuración cambia en el embarazo; reducir o suspender 2 a 3 días antes del parto y reiniciar la dosis previa al embarazo cuando la paciente esté estable, con litemias.",
+  "l": "No se recomienda amamantar.",
+  "g": "Vida media más larga y más sensibilidad: iniciar bajo y vigilar litemia y función renal."
  },
  "ci": [
-  "Insuficiencia renal grave",
-  "Deshidratación o hiponatremia",
-  "Insuficiencia cardíaca grave",
-  "Embarazo (relativa)"
+  "Hipersensibilidad a cualquier componente inactivo (única contraindicación en la etiqueta actual)",
+  "Por la etiqueta, evitar con depuración <30 mL/min, deshidratación significativa o hiponatremia no corregida (advertencias)"
  ],
  "fr": [
   "Temblor fino",
   "Poliuria y polidipsia",
-  "Náuseas",
+  "Náuseas, diarrea",
   "Aumento de peso",
-  "Hipotiroidismo"
+  "Hipotiroidismo",
+  "Acné, edema"
  ],
  "gr": [
-  "Intoxicación (temblor grueso, ataxia, vómito, convulsiones; con litemia >1,5 mEq/L)",
-  "Diabetes insípida nefrogénica",
-  "Hipotiroidismo e hipercalcemia",
-  "Lesión renal crónica"
+  "Intoxicación por litio (advertencia en recuadro): desde 1,5 mEq/L; más de 3 mEq/L puede llevar a convulsiones, coma y daño cerebral irreversible",
+  "Diabetes insípida nefrogénica (poliuria)",
+  "Hiponatremia",
+  "Enfermedad renal crónica",
+  "Síndrome encefalopático (sobre todo con antipsicóticos)",
+  "Síndrome serotoninérgico",
+  "Hipotiroidismo, hipertiroidismo e hipercalcemia (hiperparatiroidismo)",
+  "Desenmascarar síndrome de Brugada",
+  "Seudotumor cerebral"
  ],
  "it": [
   [
-   "AINE, IECA, ARA II y tiazidas",
-   "suben mucho la litemia"
-  ],
-  [
-   "Diuréticos y deshidratación",
-   "aumentan la toxicidad"
+   "Diuréticos (sobre todo tiazidas), AINE, IECA y ARA II",
+   "Suben la litemia: medir litemia y ajustar"
   ],
   [
    "Metronidazol",
-   "eleva los niveles"
+   "Sube la litemia"
+  ],
+  [
+   "Bloqueadores de canales de calcio",
+   "Más riesgo de neurotoxicidad"
+  ],
+  [
+   "Antipsicóticos (haloperidol)",
+   "Síndrome encefalopático o neurotoxicidad"
+  ],
+  [
+   "ISRS y otros serotoninérgicos",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Dieta baja en sal, deshidratación, diarrea, fiebre",
+   "Suben la litemia"
   ]
  ],
  "pres": [
-  "Tabletas 300 mg"
+  "Tabletas 300 mg (carbonato de litio)",
+  "Cápsulas 150, 300 y 600 mg",
+  "Solución oral 8 mEq de litio por 5 mL (equivale a 300 mg de carbonato)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de carbonato de litio cápsulas, tabletas y solución oral (FDA, revisión 12/2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/017812s033,018421s032,018558s027lbl.pdf",
+   "b": "advertencia en recuadro, indicación, tabla de dosis por peso, metas de litemia, toma de muestras, ajuste renal, tamizaje previo, advertencias, interacciones, embarazo y parto, lactancia, farmacocinética, umbrales de toxicidad, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del griego «líthos», piedra: se descubrió (1817, Arfwedson) en un mineral, a diferencia del sodio y el potasio, que se aislaron de plantas.",
+ "pk": {
+  "abs": "Oral rápida y casi completa",
+  "vm": "≈18 a 36 h (más larga en ancianos y en falla renal)",
+  "met": "No se metaboliza",
+  "el": "Renal casi en su totalidad; se dializa"
+ },
+ "mon": [
+  "Litemia 12 h después de la última dosis (día 3, luego hasta estabilizar y tras cada cambio)",
+  "Creatinina y electrolitos (sodio)",
+  "TSH y calcio",
+  "ECG si hay riesgo cardíaco (Brugada)",
+  "Signos de toxicidad: temblor grueso, diarrea, vómito, ataxia, confusión"
+ ],
+ "pre": "Advertencia en recuadro: la toxicidad se relaciona de cerca con la litemia y puede aparecer con niveles cercanos a los terapéuticos. Debe poder medirse la litemia antes de iniciar. Si hay deshidratación, diarrea, fiebre o se agrega un AINE, IECA o diurético, revisa la litemia.",
+ "ant": "No hay antídoto: suspender, hidratar con SSN y hemodiálisis en intoxicación grave.",
+ "pe": [
+  "La muestra de litemia se toma 12 h después de la última dosis (valle), si no el valor no sirve para ajustar.",
+  "Un AINE por unos días puede llevar a toxicidad: en un paciente con litio prefiere acetaminofén.",
+  "300 mg de carbonato de litio son 8 mEq de litio."
+ ],
  "co": {
   "q": [
    "N05AN01"

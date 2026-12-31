@@ -23,24 +23,26 @@
  "al": [
   "hipoglucemia"
  ],
- "mech": "Sulfonilurea de una toma diaria con menos riesgo de hipoglucemia prolongada que la glibenclamida.",
+ "mech": "Sulfonilurea de segunda generación: cierra el canal de potasio sensible a ATP (receptor SUR1) de la célula beta y estimula la secreción de insulina. Su metabolito M1 tiene alrededor de un tercio de la actividad del fármaco madre. Comparada con la glibenclamida tiene menos hipoglucemia prolongada y se da una vez al día.",
  "ind": [
   {
-   "i": "Diabetes mellitus tipo 2",
-   "a": "1 a 2 mg VO con el desayuno; subir cada 1 a 2 semanas; máximo 8 mg al día."
+   "i": "Diabetes mellitus tipo 2 en adultos (adyuvante de dieta y ejercicio)",
+   "a": "Inicio: 1 o 2 mg VO una vez al día con el desayuno o la primera comida principal. En adultos mayores, falla renal u otro riesgo de hipoglucemia: 1 mg.\nAl llegar a 2 mg al día, subir de 1 o 2 mg en 1 o 2 mg, no más seguido que cada 1 a 2 semanas.\nMáximo 8 mg una vez al día.\nSi se toma colesevelam, dar la glimepirida al menos 4 h antes.\nAl pasar desde una sulfonilurea de vida media larga (clorpropamida) los efectos se superponen 1 a 2 semanas: vigila hipoglucemia.",
+   "p": "No recomendada en niños: en un estudio de 8 a 17 años no fue equivalente a metformina y causó más aumento de peso e hipoglucemia (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, 2025)"
   }
  ],
  "aj": {
-  "r": "Iniciar con 1 mg; cautela.",
-  "h": "Cautela.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Iniciar con 1 mg."
+  "r": "Dosis inicial de 1 mg al día en cualquier grado de falla renal y titulación conservadora; los metabolitos se eliminan menos (etiqueta).",
+  "h": "Sin recomendación específica en la etiqueta; usa con cautela por riesgo de hipoglucemia.",
+  "e": "No hay riesgo claro de malformaciones con los datos disponibles, pero cruza la placenta y causa hipoglucemia neonatal: suspéndela al menos 2 semanas antes de la fecha probable de parto (etiqueta).",
+  "l": "Se desconoce si pasa a la leche humana (pasa en ratas); si se usa, vigila en el lactante hipoglucemia (temblor, mala succión, convulsiones, somnolencia) (etiqueta).",
+  "g": "Se elimina sobre todo por riñón y la hipoglucemia es difícil de reconocer: cautela al iniciar y subir la dosis (etiqueta)."
  },
  "ci": [
-  "Diabetes tipo 1",
-  "Cetoacidosis",
-  "Hipersensibilidad a sulfonamidas"
+  "Hipersensibilidad a la glimepirida o a sus componentes",
+  "Hipersensibilidad a derivados de sulfonamidas",
+  "No sirve en diabetes tipo 1 ni en cetoacidosis (limitación de uso)"
  ],
  "fr": [
   "Hipoglucemia",
@@ -48,29 +50,77 @@
   "Mareo"
  ],
  "gr": [
-  "Hipoglucemia",
-  "Anemia hemolítica con déficit de G6PD"
+  "Hipoglucemia grave (inconsciencia, convulsiones, daño cerebral, muerte)",
+  "Reacciones de hipersensibilidad: anafilaxia, angioedema, Stevens-Johnson",
+  "Anemia hemolítica en déficit de G6PD",
+  "Posible aumento de mortalidad cardiovascular (advertencia de clase, estudio UGDP)"
  ],
  "it": [
   [
-   "Fluconazol y otros inhibidores de CYP2C9",
-   "más hipoglucemia"
+   "IECA, fluoroquinolonas, AINE, sulfonamidas, fibratos, otros antidiabéticos",
+   "Más hipoglucemia"
   ],
   [
-   "Betabloqueadores",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Tiazidas, corticoides, estrógenos, anticonceptivos, fenitoína, rifampicina, isoniazida",
+   "Menos efecto y peor control"
+  ],
+  [
+   "Fluconazol (inhibe CYP2C9)",
+   "Sube la glimepirida: hipoglucemia"
+  ],
+  [
+   "Miconazol oral",
+   "Hipoglucemia grave"
+  ],
+  [
+   "Betabloqueadores, clonidina, reserpina",
+   "Efecto variable y enmascaran los síntomas de hipoglucemia"
+  ],
+  [
+   "Colesevelam",
+   "Baja la absorción: dar glimepirida 4 h antes"
+  ],
+  [
+   "Alcohol",
+   "Efecto impredecible en la glucemia"
   ]
  ],
  "pres": [
-  "Tabletas 1, 2 y 4 mg"
+  "Tabletas 1, 2, 3, 4, 6 y 8 mg (en Colombia suelen circular 2 y 4 mg)",
+  "Combinación fija con metformina"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de glimepirida tabletas (DailyMed, Micro Labs/Bryant Ranch, jun 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4513181-4558-4d9a-851b-acf7e3eda25a",
+   "b": "indicación, dosis, ajuste renal, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Gli-» por glucosa, prefijo de las sulfonilureas hipoglucemiantes; «-mepirida» por su grupo pirrolidina metilado.",
+ "pk": {
+  "abs": "Completa; pico a las 2 a 3 h",
+  "vm": "Unas 5 h (efecto de 24 h)",
+  "met": "Hepático por CYP2C9 a M1 (algo activo) y luego a M2 (inactivo)",
+  "el": "60 % en orina y 40 % en heces como metabolitos"
+ },
+ "mon": [
+  "Glucometría y HbA1c",
+  "Función renal",
+  "Hemograma si hay sospecha de hemólisis (G6PD)"
+ ],
+ "com": [
+  "Amaryl"
+ ],
+ "pe": [
+  "Es la sulfonilurea preferida en adultos mayores y en falla renal leve a moderada frente a la glibenclamida, iniciando con 1 mg.",
+  "Se toma con el desayuno: si el paciente no va a comer, no la tome."
+ ],
  "co": {
   "q": [
    "A10BB12"

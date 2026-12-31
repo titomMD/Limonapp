@@ -1,0 +1,148 @@
+{
+ "id": "esmolol",
+ "n": "Esmolol",
+ "g": [
+  "Esmolol",
+  "esmolol clorhidrato",
+  "Brevibloc"
+ ],
+ "atc": [
+  "C07AB09"
+ ],
+ "cl": "Betabloqueador β1 selectivo IV de acción ultracorta (metabolizado por esterasas del glóbulo rojo)",
+ "mc": "beta1",
+ "us": [
+  "arritmia",
+  "crisis_hta",
+  "hta"
+ ],
+ "es": [
+  "cardio",
+  "uci",
+  "anest",
+  "cirugia",
+  "cxtorax",
+  "cxvasc"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "bradicardia",
+  "broncoespasmo",
+  "hipoglucemia",
+  "extravasacion",
+  "alto_riesgo"
+ ],
+ "et": "«Esmolol» une «es-» (por el enlace éster que lo hace desaparecer en minutos) con «-olol», el sufijo de los betabloqueadores (propranolol, metoprolol).",
+ "mech": "Bloquea selectivamente los receptores β1 del corazón: baja la frecuencia cardíaca, enlentece la conducción por el nodo AV y reduce la contractilidad y la presión arterial. Su ventaja es la duración: las esterasas del glóbulo rojo lo hidrolizan con una semivida de unos 9 min, así que el efecto se va 10 a 20 min después de suspenderlo. Eso lo hace ideal cuando se teme la bradicardia o la hipotensión (paciente crítico, perioperatorio, disección aórtica), porque si hay problemas basta con cerrar la infusión.",
+ "pk": {
+  "abs": "Solo IV; inicio en minutos",
+  "vm": "≈9 min; metabolito ácido ≈3,7 h (≈48 h en enfermedad renal terminal)",
+  "met": "Hidrólisis por esterasas del citosol del glóbulo rojo (no depende del hígado ni del riñón)",
+  "el": "Metabolito ácido (casi inactivo) por vía renal"
+ },
+ "ind": [
+  {
+   "i": "Control rápido de la frecuencia ventricular en taquicardia supraventricular (fibrilación o aleteo auricular) y en taquicardia sinusal no compensatoria",
+   "a": "Carga opcional de 500 mcg/kg en 1 min; luego 50 mcg/kg/min por 4 min. Si la respuesta no basta, repite la carga (opcional) y sube la infusión en escalones: 100 → 150 → hasta 200 mcg/kg/min, cada 4 min aproximadamente. Máximo 200 mcg/kg/min para taquicardia. Mantenimiento hasta 48 h.\nTransición a otro antiarrítmico: 30 min después de la primera dosis del nuevo fármaco reduce el esmolol 50 %; si el control se mantiene 1 h después de la segunda dosis, suspéndelo.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Frasco de 10 mg/mL listo para usar (no diluir para la carga). Usa una vena grande o catéter central; evita venas pequeñas y agujas tipo mariposa (necrosis por extravasación).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Taquicardia e hipertensión intraoperatorias y posoperatorias",
+   "a": "Control inmediato: bolo de 1 mg/kg en 30 s, luego 150 mcg/kg/min. Control gradual: carga de 500 mcg/kg en 1 min, luego 50 mcg/kg/min y titula como en la taquicardia supraventricular. Máximo 200 mcg/kg/min para taquicardia; para hipertensión pueden requerirse 250 a 300 mcg/kg/min.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste para una infusión de mantenimiento de 150 mcg/kg/min por 4 h; el metabolito ácido se acumula en enfermedad renal terminal (semivida ≈48 h), por lo que con infusiones largas hay que vigilar.",
+  "h": "Sin precauciones especiales (no depende del hígado).",
+  "e": "Los betabloqueadores pueden causar bradicardia fetal y restricción del crecimiento; úsalo si el beneficio lo justifica.",
+  "l": "Se desconoce si pasa a la leche; su semivida corta limita la exposición.",
+  "g": "Empieza en el extremo bajo del rango."
+ },
+ "ci": [
+  "Bradicardia sinusal grave",
+  "Bloqueo AV de segundo o tercer grado",
+  "Enfermedad del nodo sinusal",
+  "Insuficiencia cardíaca descompensada",
+  "Choque cardiogénico",
+  "Hipertensión pulmonar",
+  "Bloqueadores de calcio cardiodepresores IV (verapamilo) administrados en tiempo cercano",
+  "Hipersensibilidad al esmolol"
+ ],
+ "fr": [
+  "Hipotensión (dependiente de la dosis, frecuente)",
+  "Mareo y somnolencia",
+  "Náuseas",
+  "Dolor, inflamación o flebitis en el sitio de infusión",
+  "Diaforesis"
+ ],
+ "gr": [
+  "Hipotensión grave",
+  "Bradicardia grave, bloqueo AV y paro",
+  "Insuficiencia cardíaca",
+  "Broncoespasmo en asma o EPOC",
+  "Necrosis por extravasación",
+  "Hiperpotasemia (sobre todo en falla renal)",
+  "Isquemia por suspensión brusca en enfermedad coronaria"
+ ],
+ "it": [
+  [
+   "Verapamilo o diltiazem IV",
+   "Paro, asistolia o bradicardia grave; no combinar en tiempo cercano"
+  ],
+  [
+   "Digoxina",
+   "Más bradicardia y bloqueo; sube algo la digoxina"
+  ],
+  [
+   "Adrenalina",
+   "Menor respuesta y posible hipertensión con bradicardia refleja"
+  ],
+  [
+   "Insulina y antidiabéticos",
+   "Enmascara la taquicardia de la hipoglucemia"
+  ],
+  [
+   "Succinilcolina",
+   "Prolonga el bloqueo levemente"
+  ]
+ ],
+ "mon": [
+  "ECG y frecuencia cardíaca continuos",
+  "Presión arterial cada 5 min al titular",
+  "Sitio de infusión",
+  "Glucemia en diabéticos"
+ ],
+ "ant": "Suspende la infusión (el efecto cae en 10 a 20 min). Bradicardia con repercusión: atropina; refractaria: glucagón o inotrópico según la ficha correspondiente (otras fuentes).",
+ "pre": "En feocromocitoma úsalo solo con un alfabloqueador previo (estímulo α sin oposición). No lo suspendas de golpe en enfermedad coronaria. La hipotensión es el efecto adverso más frecuente; revierte en unos 30 min tras bajar o suspender.",
+ "pres": [
+  "Frasco 100 mg/10 mL (10 mg/mL), listo para usar",
+  "Bolsas premezcladas (según fabricante; no incluidas en la etiqueta consultada)"
+ ],
+ "com": [
+  "Brevibloc"
+ ],
+ "pe": [
+  "En disección aórtica es el betabloqueador IV preferido por su titulación fina (uso según guías, misma pauta de dosis).",
+  "Si hay duda de tolerancia a un betabloqueador (EPOC, función ventricular dudosa), una prueba con esmolol se puede revertir en minutos.",
+  "Calcula siempre en mcg/kg/min y revisa la concentración de la presentación."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de esmolol clorhidrato inyectable 10 mg/mL (DailyMed, A-S Medication Solutions / AuroMedics, actualización 9/2019)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d407833b-817e-4579-a226-0b02e1b49727",
+   "b": "indicaciones, dosis en taquicardia supraventricular y en taquicardia e hipertensión perioperatorias, transición, ajuste renal, contraindicaciones, advertencias, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30"
+}

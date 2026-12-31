@@ -27,62 +27,128 @@
   "ajuste_renal",
   "emb_evitar"
  ],
- "mech": "Profármaco que se convierte en ramiprilato, inhibidor de la ECA de acción prolongada. Demostró reducir eventos cardiovasculares en pacientes de alto riesgo (estudio HOPE).",
+ "et": "El sufijo «-pril» marca a los inhibidores de la ECA; el nombre completo es de origen químico.",
+ "mech": "Profármaco que el hígado convierte en ramiprilato, inhibidor de la ECA unas 6 veces más potente y de acción prolongada. Baja la angiotensina II y la aldosterona y sube la bradicinina: vasodilatación, natriuresis, menos remodelado cardiaco y vascular. En el estudio HOPE redujo infarto, ACV y muerte cardiovascular en pacientes de alto riesgo.",
+ "pk": {
+  "abs": "Pico de ramipril en ≈1 h y de ramiprilato a las 2 a 4 h",
+  "vm": "Ramiprilato 13 a 17 h con dosis repetidas (fase terminal >50 h por unión a la ECA)",
+  "met": "Hepático: se hidroliza a ramiprilato (activo)",
+  "el": "≈60 % orina y 40 % heces; <2 % como ramipril sin cambios"
+ },
  "ind": [
   {
-   "i": "Hipertensión, prevención cardiovascular y posinfarto",
-   "a": "Iniciar con 2,5 mg VO al día; subir hasta 5 a 10 mg al día. Posinfarto con falla cardíaca: 2,5 mg cada 12 h."
+   "i": "Reducción del riesgo de infarto, ACV o muerte cardiovascular en mayores de 55 años de alto riesgo (enfermedad coronaria, ACV, enfermedad vascular periférica o diabetes con otro factor de riesgo)",
+   "a": "2,5 mg VO una vez al día por 1 semana, luego 5 mg una vez al día por 3 semanas, y después sube según tolerancia a 10 mg una vez al día de mantenimiento.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, 2026)"
+  },
+  {
+   "i": "Hipertensión arterial",
+   "a": "Inicio 2,5 mg una vez al día (sin diurético). Ajusta a las 2 a 4 semanas. Mantenimiento 2,5 a 20 mg al día en una o dos tomas. Si recibe diurético, reduce el diurético o inicia con dosis menor (1,25 mg si hay depleción de volumen o estenosis de arteria renal).",
+   "p": "No aprobado en niños (etiqueta). Guía AAP 2017 (uso fuera de etiqueta): inicio 1,6 mg/m²/día una vez al día, máximo 6 mg/m²/día.",
+   "f": "Etiqueta FDA (DailyMed); AAP 2017 vía AAFP 2018"
+  },
+  {
+   "i": "Insuficiencia cardiaca después de infarto en paciente estable",
+   "a": "Inicio 2,5 mg cada 12 h (1,25 mg cada 12 h si hay hipotensión). Titula hacia la meta de 5 mg cada 12 h, con aumentos cada 3 semanas aproximadamente.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
+ "prep": "Las cápsulas se tragan enteras, pero se pueden abrir y mezclar con ≈120 mL de agua o jugo de manzana, o espolvorear sobre compota de manzana; hay que consumir toda la mezcla. La mezcla dura 24 h a temperatura ambiente o 48 h refrigerada.",
  "aj": {
-  "r": "Con depuración <40 mL/min: iniciar con 1,25 mg, máximo 5 mg.",
-  "h": "Reducir.",
-  "e": "Contraindicado.",
-  "l": "Evitar.",
-  "g": "Iniciar con 1,25 mg."
+  "r": "Depuración >40 mL/min: dosis habitual. Depuración <40 mL/min (el 25 % de la dosis da niveles terapéuticos):\nIndicación | Inicio | Máximo\nHTA | 1,25 mg al día | 5 mg al día\nFalla cardiaca posinfarto | 1,25 mg al día (luego 1,25 mg cada 12 h) | 2,5 mg cada 12 h",
+  "h": "La disfunción hepática puede subir mucho los niveles de ramipril; la etiqueta no da una dosis concreta: inicia bajo y vigila.",
+  "e": "Advertencia en recuadro: toxicidad fetal en el 2.º y 3.er trimestre. Suspéndelo al detectar el embarazo.",
+  "l": "No se recomienda: con dosis repetidas puede pasar a la leche en concentraciones bajas impredecibles (etiqueta).",
+  "g": "Inicia con 1,25 a 2,5 mg y titula despacio."
  },
  "ci": [
-  "Angioedema previo",
-  "Embarazo",
-  "Estenosis bilateral de arterias renales",
-  "Uso con sacubitrilo"
+  "Antecedente de angioedema o hipersensibilidad con un IECA",
+  "Angioedema hereditario o idiopático",
+  "Uso con sacubitrilo (o en las 36 h antes o después de sacubitrilo/valsartán)",
+  "Uso con aliskireno en diabéticos",
+  "Embarazo (advertencia en recuadro; suspender al detectarlo)"
  ],
  "fr": [
   "Tos seca",
   "Mareo",
   "Hipotensión",
-  "Hiperpotasemia"
+  "Hiperpotasemia y aumento de creatinina"
  ],
  "gr": [
-  "Angioedema",
-  "Lesión renal aguda",
-  "Hiperpotasemia",
-  "Fetotoxicidad"
+  "Angioedema de cara, lengua o vía aérea y angioedema intestinal",
+  "Hipotensión sintomática con depleción de volumen o diuréticos",
+  "Lesión renal aguda (sobre todo con estenosis bilateral de arterias renales) e hiperpotasemia",
+  "Ictericia colestásica y necrosis hepática (raro)",
+  "Neutropenia o agranulocitosis (raro)",
+  "Toxicidad fetal (recuadro)"
  ],
  "it": [
   [
-   "Potasio y ahorradores de potasio",
-   "hiperpotasemia"
+   "Potasio, espironolactona, amilorida, trimetoprima y sustitutos de sal",
+   "Hiperpotasemia: vigila el potasio"
   ],
   [
-   "AINE",
-   "lesión renal"
+   "AINE, incluidos los inhibidores de COX-2",
+   "Menor efecto antihipertensivo y riesgo de lesión renal aguda"
   ],
   [
    "Litio",
-   "niveles"
+   "Sube sus niveles y su toxicidad"
+  ],
+  [
+   "Diuréticos",
+   "Hipotensión con la primera dosis"
+  ],
+  [
+   "Sacubitrilo/valsartán",
+   "Contraindicado: angioedema"
+  ],
+  [
+   "ARA II o aliskireno (doble bloqueo)",
+   "Más hipotensión, hiperpotasemia y daño renal sin beneficio"
+  ],
+  [
+   "Inhibidores de mTOR (sirolimus, everolimus) y de DPP-4",
+   "Más riesgo de angioedema"
   ]
  ],
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio a 1 a 2 semanas",
+  "Tos o angioedema"
+ ],
+ "ant": "No hay. En angioedema: suspender, asegurar la vía aérea, adrenalina (otras fuentes).",
+ "pre": "Advertencia en recuadro: toxicidad fetal. Con depleción de volumen o estenosis de arteria renal inicia con 1,25 mg.",
  "pres": [
-  "Cápsulas 2,5, 5 y 10 mg"
+  "Cápsulas o tabletas 2,5, 5 y 10 mg (existe también 1,25 mg)"
+ ],
+ "com": [
+  "Tritace",
+  "Altace"
+ ],
+ "pe": [
+  "El esquema de prevención cardiovascular (2,5 mg, 5 mg y luego 10 mg) viene del estudio HOPE.",
+  "Se puede abrir la cápsula para pacientes con disfagia."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de ramipril cápsulas (DailyMed, A-S Medication Solutions, fuente Aurobindo, oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a91b706-c614-4472-92f2-4da5d7bdbf27",
+   "b": "indicaciones, dosis, ajuste renal, contraindicaciones, embarazo, lactancia, farmacocinética, administración de la cápsula abierta"
+  },
+  {
+   "t": "Riley M y col. High Blood Pressure in Children and Adolescents, eTable A, basada en la guía AAP 2017 (American Family Physician, oct 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/1015/p486.html",
+   "b": "dosis pediátrica inicial y máxima"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09AA05"

@@ -25,59 +25,146 @@
   "vo"
  ],
  "al": [],
- "mech": "Nitroimidazol con efecto similar al del metronidazol y vida media más larga (12 a 14 h), lo que permite dosis única.",
+ "mech": "Nitroimidazol de segunda generación. Entra a protozoos y bacterias anaerobias, donde su grupo nitro se reduce y forma radicales que dañan el ADN. Igual espectro que el metronidazol (Trichomonas, Giardia, Entamoeba, anaerobios de la vaginosis), con vida media más larga, lo que permite dosis única o cursos cortos.",
  "ind": [
   {
-   "i": "Giardiasis y tricomoniasis",
+   "i": "Tricomoniasis (tratar a la pareja sexual al mismo tiempo con la misma dosis)",
    "a": "2 g VO en dosis única con comida.",
-   "p": "Giardiasis: 50 mg/kg en dosis única (máximo 2 g)."
+   "p": "No establecido en niños (etiqueta).",
+   "pr": "Con comida. Si no puede tragar: triturar 4 tabletas de 500 mg en jarabe de cereza para 30 mL de suspensión (estable 7 días a temperatura ambiente; agitar antes de cada dosis).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Amebiasis intestinal o absceso hepático amebiano",
-   "a": "Intestinal: 2 g al día por 3 días; hepática: 2 g al día por 3 a 5 días."
+   "i": "Giardiasis",
+   "a": "2 g VO en dosis única con comida.",
+   "p": "Mayores de 3 años: 50 mg/kg en dosis única con comida (máximo 2 g).",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "dosis única",
+    "maxd": "2 g"
+   },
+   "pr": "Con comida. Si no puede tragar: triturar 4 tabletas de 500 mg en jarabe de cereza para 30 mL de suspensión (estable 7 días a temperatura ambiente; agitar antes de cada dosis).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Amebiasis intestinal (no para portador asintomático de quistes)",
+   "a": "2 g VO al día por 3 días con comida.",
+   "p": "Mayores de 3 años: 50 mg/kg al día (máximo 2 g al día) por 3 días.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "una vez al día por 3 días",
+    "maxd": "2 g al día"
+   },
+   "pr": "Con comida. Si no puede tragar: triturar 4 tabletas de 500 mg en jarabe de cereza para 30 mL de suspensión (estable 7 días a temperatura ambiente; agitar antes de cada dosis).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Absceso hepático amebiano",
+   "a": "2 g VO al día por 3 a 5 días con comida.",
+   "p": "Mayores de 3 años: 50 mg/kg al día (máximo 2 g al día) por 3 a 5 días; poca experiencia más allá de 3 días, vigilar.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "una vez al día por 3 a 5 días",
+    "maxd": "2 g al día"
+   },
+   "pr": "Con comida. Si no puede tragar: triturar 4 tabletas de 500 mg en jarabe de cereza para 30 mL de suspensión (estable 7 días a temperatura ambiente; agitar antes de cada dosis).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Vaginosis bacteriana en mujeres no embarazadas",
+   "a": "2 g VO una vez al día por 2 días, o 1 g una vez al día por 5 días, con comida.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela.",
-  "e": "Evitar en el primer trimestre.",
-  "l": "Evitar durante el tratamiento y 3 días después.",
+  "r": "Sin ajuste (incluso con depuración menor de 22 mL/min). Hemodiálisis: si la dosis se da el mismo día antes de la diálisis, dar media dosis adicional después.",
+  "h": "Sin datos: usar la dosis usual con cautela.",
+  "e": "Contraindicado en el primer trimestre.",
+  "l": "Contraindicado salvo que se suspenda la lactancia durante el tratamiento y 3 días después de la última dosis.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Primer trimestre",
-  "Hipersensibilidad a nitroimidazoles",
-  "Alteración hematológica"
+  "Hipersensibilidad a tinidazol u otros nitroimidazoles",
+  "Primer trimestre del embarazo",
+  "Lactancia, salvo que se suspenda durante el tratamiento y 3 días después"
  ],
  "fr": [
-  "Sabor metálico",
-  "Náuseas",
-  "Mareo"
+  "Sabor metálico o amargo",
+  "Náuseas y anorexia",
+  "Dispepsia",
+  "Mareo y cefalea",
+  "Candidiasis vaginal (4,7 % en vaginosis)"
  ],
  "gr": [
-  "Reacción tipo disulfiram con alcohol (evitar alcohol hasta 72 h después)",
-  "Neurotoxicidad con uso prolongado"
+  "Convulsiones y neuropatía periférica",
+  "Leucopenia y neutropenia transitorias",
+  "Hipersensibilidad, incluido síndrome de Stevens-Johnson",
+  "Reacción tipo disulfiram con alcohol"
  ],
  "it": [
   [
-   "Alcohol",
-   "reacción tipo disulfiram"
+   "Alcohol y productos con propilenglicol",
+   "Reacción tipo disulfiram: evitar hasta 3 días después"
+  ],
+  [
+   "Disulfiram",
+   "Psicosis; no usar en las 2 semanas siguientes al disulfiram (sin verificar en esta etiqueta)"
   ],
   [
    "Warfarina",
-   "sube el INR"
+   "Puede subir el INR"
+  ],
+  [
+   "Inductores de CYP3A4 (fenobarbital, rifampicina, fenitoína)",
+   "Aceleran su eliminación"
+  ],
+  [
+   "Inhibidores de CYP3A4 (cimetidina, ketoconazol)",
+   "Prolongan la vida media"
+  ],
+  [
+   "Litio, ciclosporina, tacrolimus, fluorouracilo",
+   "Pueden subir sus niveles (sin verificar en esta etiqueta)"
   ]
  ],
  "pres": [
-  "Tabletas 500 mg"
+  "Tabletas 500 mg",
+  "Tabletas 1 g (otros mercados)",
+  "Tabletas 250 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de tinidazol tabletas (DailyMed, Novel Laboratories, may 2012)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e03b4ac-c88a-4044-9d58-0cfcda3db53c",
+   "b": "todas las indicaciones y dosis en adultos y niños mayores de 3 años, trituración, hemodiálisis, contraindicaciones, advertencia en recuadro, farmacocinética, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral completa; la comida retrasa el pico 2 h y lo baja 10 % sin cambiar la biodisponibilidad",
+  "vm": "12 a 14 h (4,9 h durante hemodiálisis)",
+  "met": "Hepático, principalmente por CYP3A4",
+  "el": "Renal y fecal; la hemodiálisis de 6 h retira cerca de 43 %"
+ },
+ "pre": "Advertencia en recuadro: posible carcinogenicidad (el metronidazol, emparentado, fue carcinógeno en roedores con uso crónico); reservar para las indicaciones aprobadas. Evitar alcohol y propilenglicol durante el tratamiento y 3 días después. Suspender si aparecen signos neurológicos.",
+ "mon": [
+  "Signos neurológicos (convulsiones, parestesias)",
+  "Hemograma si hay antecedente de discrasia"
+ ],
+ "pe": [
+  "Ventaja frente al metronidazol: dosis única de 2 g en tricomoniasis y giardiasis.",
+  "En amebiasis invasiva, después del nitroimidazol se da un amebicida luminal (paromomicina o yodoquinol) para erradicar quistes.",
+  "Nada de alcohol hasta 3 días después de la última dosis."
+ ],
  "co": {
   "q": [
    "P01AB02"

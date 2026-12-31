@@ -26,47 +26,84 @@
   "ajuste_renal",
   "cyp"
  ],
- "mech": "Antagonista selectivo del receptor de mineralocorticoides, sin los efectos antiandrógenos de la espironolactona (no causa ginecomastia). Reduce la mortalidad tras el infarto con disfunción ventricular.",
+ "mech": "Antagonista selectivo del receptor de mineralocorticoides en riñón, corazón y vasos: bloquea la aldosterona, aumenta la excreción de sodio y retiene potasio, y frena la fibrosis y el remodelado miocárdico. A diferencia de la espironolactona casi no se une a receptores de andrógenos ni de progesterona, así que no causa ginecomastia ni trastornos menstruales. Redujo la mortalidad tras el infarto con disfunción ventricular (EPHESUS) y en falla cardíaca leve (EMPHASIS-HF).",
  "ind": [
   {
-   "i": "Insuficiencia cardíaca con FEVI reducida o posinfarto",
-   "a": "Iniciar con 25 mg VO al día y subir a 50 mg al día en 4 semanas, vigilando el potasio."
+   "i": "Falla cardíaca con FEVI reducida tras infarto de miocardio (FEVI ≤40 % con signos de falla) en paciente estable, para mejorar la supervivencia",
+   "a": "Inicio 25 mg VO una vez al día; sube a 50 mg una vez al día (meta) en 4 semanas según el potasio. Ajuste por potasio sérico:\nPotasio (mEq/L) | Acción\n<5,0 | Subir: 25 mg en días alternos a 25 mg al día, o 25 mg al día a 50 mg al día\n5,0 a 5,4 | Mantener\n5,5 a 5,9 | Bajar: 50 mg a 25 mg al día, 25 mg al día a 25 mg en días alternos, 25 mg en días alternos a suspender\n≥6,0 | Suspender; reiniciar con 25 mg en días alternos cuando baje de 5,5\nCon inhibidores moderados de CYP3A4, máximo 25 mg al día (sin verificar). Al agregar un inhibidor moderado, mide potasio y creatinina a los 3 a 7 días.",
+   "p": "No aplica.",
+   "f": "Etiqueta FDA (Inspra, DailyMed) y tope con inhibidores moderados sin verificar"
+  },
+  {
+   "i": "Falla cardíaca crónica con FEVI reducida (clase II a IV) sumada al tratamiento de base (uso según guías ESC y AHA/ACC y estudio EMPHASIS-HF; aprobado por la EMA)",
+   "a": "25 mg al día y a las 4 semanas 50 mg al día si el potasio es ≤5,0 mEq/L; con TFG de 30 a 49 mL/min, 25 mg en días alternos y luego 25 mg al día (sin verificar).",
+   "f": "Guías ESC (sin verificar)"
+  },
+  {
+   "i": "Hipertensión arterial",
+   "a": "50 mg VO una vez al día; si la respuesta no basta, 50 mg cada 12 h. No se recomiendan dosis mayores. Con inhibidores moderados de CYP3A4 (verapamilo, eritromicina, fluconazol, saquinavir), inicia con 25 mg al día.",
+   "p": "En un estudio de 10 semanas en niños con hipertensión no bajó la presión de forma eficaz; no estudiada en menores de 4 años ni en falla cardíaca pediátrica (etiqueta).",
+   "f": "Etiqueta FDA (Inspra, DailyMed)"
+  },
+  {
+   "i": "Hiperaldosteronismo primario cuando no se tolera la espironolactona (uso fuera de etiqueta, según Endocrine Society)",
+   "a": "25 mg cada 12 h, ajustando según potasio y presión (sin verificar).",
+   "f": "Endocrine Society (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Contraindicada con depuración <30 mL/min; vigilar el potasio.",
-  "h": "Cautela en hepatopatía grave.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Vigilar potasio."
+  "r": "Contraindicada con depuración ≤30 mL/min (todas las indicaciones) y, en hipertensión, con depuración <50 mL/min o creatinina >2,0 mg/dL en hombres o >1,8 mg/dL en mujeres. El riesgo de hiperpotasemia sube al bajar la función renal y con diabetes y proteinuria. No se remueve por hemodiálisis.",
+  "h": "Sin cambio de dosis en hepatopatía leve a moderada; la grave no se ha evaluado.",
+  "e": "Categoría B: úsala solo si es claramente necesaria.",
+  "l": "Se desconoce si pasa a la leche humana; decide entre suspender la lactancia o el fármaco.",
+  "g": "Sin cambio de dosis inicial. En falla cardíaca, los mayores de 75 años no parecieron beneficiarse y la hiperpotasemia fue más frecuente desde los 65 años."
  },
  "ci": [
-  "Potasio sérico >5 mEq/L",
-  "Depuración <30 mL/min",
-  "Uso de inhibidores potentes de CYP3A4 (ketoconazol, itraconazol, claritromicina)",
-  "Uso de ahorradores de potasio o suplementos"
+  "Potasio sérico >5,5 mEq/L al iniciar",
+  "Depuración de creatinina ≤30 mL/min",
+  "Uso con inhibidores potentes de CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir, nelfinavir, nefazodona)",
+  "Solo en hipertensión: diabetes tipo 2 con microalbuminuria, creatinina >2,0 mg/dL (hombres) o >1,8 mg/dL (mujeres), depuración <50 mL/min, o uso de suplementos de potasio o ahorradores de potasio (amilorida, espironolactona, triamtereno)"
  ],
  "fr": [
   "Hiperpotasemia",
   "Mareo",
-  "Hipotensión"
+  "Aumento de creatinina",
+  "Hipotensión",
+  "Diarrea"
  ],
  "gr": [
-  "Hiperpotasemia grave",
-  "Lesión renal"
+  "Hiperpotasemia grave con arritmias",
+  "Lesión renal aguda",
+  "Hiponatremia"
  ],
  "it": [
   [
-   "IECA y ARA II",
-   "más hiperpotasemia"
+   "Inhibidores potentes de CYP3A4",
+   "Contraindicados: niveles 5 veces mayores"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "contraindicados"
+   "Inhibidores moderados (eritromicina, fluconazol, verapamilo, saquinavir)",
+   "Reduce la dosis (máximo 25 mg al día)"
+  ],
+  [
+   "IECA, ARA II, ARNI, aliskireno",
+   "Más hiperpotasemia: vigila potasio"
+  ],
+  [
+   "Suplementos de potasio y ahorradores de potasio",
+   "Hiperpotasemia (contraindicados en hipertensión)"
+  ],
+  [
+   "AINE",
+   "Más hiperpotasemia y menor efecto"
   ],
   [
    "Litio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Sube la litemia: vigila"
+  ],
+  [
+   "Trimetoprim",
+   "Más hiperpotasemia"
   ]
  ],
  "pres": [
@@ -74,11 +111,38 @@
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Inspra (eplerenona) tabletas (DailyMed, Rebel Distributors, prescripción rev. 8/2009)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7bc9486-8e61-4ba1-827f-2cd8c304b454",
+   "b": "indicaciones, dosis posinfarto con tabla de potasio, hipertensión, inhibidores moderados de CYP3A4, contraindicaciones, renal, hepático, poblaciones especiales, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Eplerenona»: «-renona» es el sufijo de los antagonistas de mineralocorticoides derivados de la espironolactona; «eple-» alude al grupo epoxi (9,11-epoxi) que la hace más selectiva.",
+ "pk": {
+  "abs": "Oral 69 %; la comida no la afecta",
+  "vm": "4 a 6 h; estado estable en ≈2 días",
+  "met": "Hepático por CYP3A4",
+  "el": "Renal y heces (metabolitos); no se remueve por hemodiálisis"
+ },
+ "mon": [
+  "Potasio antes de iniciar, en la primera semana, al mes de iniciar o cambiar la dosis y luego periódicamente",
+  "Potasio y creatinina a los 3 a 7 días si se agrega un inhibidor moderado de CYP3A4",
+  "Creatinina",
+  "Presión arterial"
+ ],
+ "pre": "No la inicies con potasio >5,0 mEq/L (falla cardíaca) o >5,5 mEq/L. Evita la diarrea, el vómito y la deshidratación, que disparan el potasio.",
+ "com": [
+  "Inspra"
+ ],
+ "pe": [
+  "Es la alternativa a la espironolactona cuando hay ginecomastia o mastodinia.",
+  "Su riesgo real es la hiperpotasemia: mide el potasio a la semana."
+ ],
  "co": {
   "q": [
    "C03DA04"

@@ -29,59 +29,134 @@
   "hipoglucemia",
   "alto_riesgo"
  ],
- "mech": "Insulina humana soluble. SC: inicio a los 30 a 60 min, pico a las 2 a 4 h y duración de 6 a 8 h. IV: efecto en 10 a 15 min y vida media de minutos; es la única que se da en infusión.",
+ "mech": "Insulina humana idéntica a la endógena, en solución. Se une al receptor de insulina (tirosina cinasa) y activa la vía PI3K/AKT: lleva el transportador GLUT4 a la membrana del músculo y la grasa (entra glucosa), frena la gluconeogénesis y la glucogenólisis hepáticas, frena la lipólisis y la cetogénesis, y mete potasio a la célula al activar la bomba Na+/K+ ATPasa (de ahí su uso en hiperpotasemia y el riesgo de hipopotasemia). En el tejido SC forma hexámeros que se disocian lento, por eso tarda 30 min; por vía IV actúa en minutos.",
  "ind": [
   {
-   "i": "Hiperglucemia hospitalaria y cetoacidosis diabética",
-   "a": "SC: dosis según protocolo (aprox. 0,1 U/kg antes de las comidas, 30 min antes). Cetoacidosis o estado hiperosmolar: infusión de 0,1 U/kg/h IV (con potasio >3,3 mEq/L), con meta de bajar la glucemia 50 a 75 mg/dL por hora.",
-   "p": "Cetoacidosis: 0,05 a 0,1 U/kg/h IV, sin bolo, tras iniciar el líquido."
+   "i": "Diabetes mellitus tipo 1 y 2 (control glucémico, prandial)",
+   "a": "SC 30 min antes de las comidas, en general 3 o más veces al día. Dosis total diaria de inicio 0,2 a 0,4 U/kg; mantenimiento 0,5 a 1 U/kg al día (más en pubertad, obesidad o resistencia a la insulina). Ajusta según glucometrías. Falla renal o hepática: reduce la dosis y mide más seguido.",
+   "p": "Indicada en niños con la misma lógica de U/kg al día; dosis individualizada.",
+   "f": "Etiqueta FDA Humulin R"
   },
   {
-   "i": "Hiperpotasemia",
-   "a": "10 U IV con 25 g de dextrosa (50 mL de dextrosa al 50 %); vigilar glucemia por 4 a 6 h."
+   "i": "Cetoacidosis diabética en adultos",
+   "a": "Criterios: glucosa ≥200 mg/dL o diabetes conocida, beta-hidroxibutirato ≥3,0 mmol/L (o cetonuria 2+ o más) y pH <7,3 o bicarbonato <18 mmol/L. CAD grave: infusión IV fija de 0,1 U/kg/h (o protocolo de velocidad variable), ajustando para mantener glucosa ≈200 mg/dL hasta resolver la cetosis. Añade dextrosa al 5 a 10 % cuando la glucosa baje de 250 mg/dL y no suspendas la insulina hasta que se resuelva la cetonemia. Potasio: si al ingreso es <3,5 mmol/L, repón 10 mmol/h y aplaza la insulina hasta K >3,5; repón cuando baje de 5,0 (meta 4 a 5). Si ya usaba insulina basal, puede continuarla. CAD leve o moderada no complicada: puede tratarse con análogo rápido SC cada 1 a 2 h con vigilancia estrecha. Transición: dosis total 0,3 a 0,6 U/kg al día en esquema basal bolo, con la basal 1 a 2 h antes de apagar la infusión.",
+   "p": "0,05 a 0,1 U/kg/h IV, iniciando al menos 1 h después de comenzar los líquidos; sin bolo IV.",
+   "pr": "Prepara 0,1 a 1 U/mL en SSN 0,9 % (por ejemplo, 100 U en 100 mL = 1 U/mL); la etiqueta menciona bolsas de PVC. Purga el equipo con la solución porque la insulina se adhiere al plástico. Mide potasio al inicio, a las 2 h y cada 4 h.",
+   "f": "Consenso ADA 2024 (vía CCJM 2025); Pediatr Diabetes 2020; etiqueta FDA"
+  },
+  {
+   "i": "Estado hiperosmolar hiperglucémico en adultos",
+   "a": "Criterios: glucosa ≥600 mg/dL, osmolalidad efectiva >300 mOsm/kg (o total >320), beta-hidroxibutirato <3,0 mmol/L y pH ≥7,3 con bicarbonato ≥15. Infusión IV fija de 0,05 U/kg/h (si tiene rasgos mixtos con CAD, trátalo como CAD a 0,1 U/kg/h). No bajes la glucosa más de 90 a 120 mg/dL por hora; el sodio no debe caer más de 10 mmol/L en 24 h ni la osmolalidad más de 3 a 8 mOsm/kg por hora.",
+   "pr": "Misma preparación que en cetoacidosis. Líquidos: SSN o cristaloide balanceado 500 a 1.000 mL/h las primeras 2 a 4 h si no hay falla cardiaca o renal (bolos de 250 mL en ancianos o cardiópatas).",
+   "f": "Consenso ADA 2024 (vía CCJM 2025)"
+  },
+  {
+   "i": "Hiperpotasemia (desplazamiento intracelular del potasio) (uso fuera de etiqueta, según UK Kidney Association)",
+   "a": "10 U de insulina soluble (regular) con 25 g de glucosa en infusión IV. Recomendada con K ≥6,5 mmol/L (grado 1B) y sugerida con K 6,0 a 6,4 (grado 2C); también en paro cardiaco por hiperpotasemia. Si la glucemia previa es <7,0 mmol/L (≈126 mg/dL), sigue con dextrosa al 10 % a 50 mL/h por 5 h (25 g). Glucemia a los 0, 30, 60, 90, 120, 180, 240, 300 y 360 min. No elimina potasio: haz además el tratamiento definitivo.",
+   "p": "La guía es para adultos; no da dosis pediátrica.",
+   "f": "UK Kidney Association (jul 2026)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis; mayor riesgo de hipoglucemia.",
-  "h": "Reducir la dosis.",
-  "e": "Segura.",
-  "l": "Compatible.",
-  "g": "Reducir la dosis."
+  "r": "Reduce la dosis y aumenta el monitoreo: el riñón degrada insulina y la falla renal prolonga su efecto (etiqueta).",
+  "h": "Reduce la dosis y mide más seguido (menos gluconeogénesis y menos degradación).",
+  "e": "La insulina humana es el tratamiento de elección de la diabetes en el embarazo; los requerimientos suben en el segundo y tercer trimestre y caen tras el parto (otras fuentes).",
+  "l": "Compatible; puede requerir menos dosis.",
+  "g": "Metas menos estrictas y más riesgo de hipoglucemia."
  },
  "ci": [
-  "Hipoglucemia",
-  "Hipopotasemia (<3,3 mEq/L) antes de la infusión en cetoacidosis"
+  "Episodios de hipoglucemia",
+  "Hipersensibilidad a la insulina humana o a los excipientes",
+  "Infusión en cetoacidosis con potasio <3,5 mmol/L: aplaza la insulina y repón potasio primero (ADA 2024)"
  ],
  "fr": [
   "Hipoglucemia",
-  "Hipopotasemia",
-  "Aumento de peso"
+  "Lipodistrofia y reacciones en el sitio de inyección",
+  "Aumento de peso",
+  "Edema"
  ],
  "gr": [
-  "Hipoglucemia grave",
-  "Hipopotasemia",
-  "Error de unidades o de vía"
+  "Hipoglucemia grave (convulsiones, coma)",
+  "Hipopotasemia, sobre todo con la vía IV",
+  "Anafilaxia",
+  "Insuficiencia cardiaca con tiazolidinedionas",
+  "Errores de dosis o de vía (medicamento de alto riesgo)"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "enmascaran la hipoglucemia"
+   "Enmascaran los síntomas adrenérgicos de la hipoglucemia"
   ],
   [
-   "Corticoides y diuréticos",
-   "suben la glucemia"
+   "Corticoides, diuréticos tiazídicos, simpaticomiméticos",
+   "Suben la glucemia: aumenta la dosis"
+  ],
+  [
+   "Sulfonilureas, alcohol, IECA",
+   "Más hipoglucemia"
+  ],
+  [
+   "Pioglitazona y otras tiazolidinedionas",
+   "Retención de líquidos e insuficiencia cardiaca"
   ]
  ],
  "pres": [
   "Frasco 100 U/mL (10 mL)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Humulin R U-100 (insulina regular humana), etiqueta FDA (accessdata.fda.gov, literatura revisada feb 2015)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/018780s150lbl.pdf",
+   "b": "indicaciones, dosis diaria, vía IV y concentración, contraindicaciones, precauciones, farmacodinamia, almacenamiento"
+  },
+  {
+   "t": "Rodríguez Álvarez P, et al. Hyperglycemic crises in adults: a look at the 2024 consensus report (ADA, EASD, JBDS, AACE, DTS). Cleve Clin J Med 2025;92(3):152",
+   "u": "https://www.ccjm.org/content/92/3/152",
+   "b": "criterios de CAD y EHH, líquidos, infusión de insulina, dextrosa, potasio, transición a SC"
+  },
+  {
+   "t": "Tabla de tratamiento IV de la cetoacidosis pediátrica (Pediatr Diabetes 2020;22(2):148, vía PMC)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10127934/table/T3",
+   "b": "insulina 0,05 a 0,1 U/kg/h, iniciar 1 h después de los líquidos, sin bolo"
+  },
+  {
+   "t": "UK Kidney Association: guía de manejo de la hiperpotasemia en adultos (actualizada jul 2026)",
+   "u": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf",
+   "b": "insulina 10 U con glucosa 25 g, umbrales de potasio, glucosa extra si glucemia <7 mmol/L, monitoreo de glucemia por 6 h"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del latín insula (isla), por los islotes de Langerhans del páncreas donde se produce; «regular» o «cristalina» porque es la insulina soluble sin modificar, transparente.",
+ "pk": {
+  "abs": "SC: inicio ≈30 min (10 a 75), efecto máximo ≈3 h, duración ≈8 h (3 a 14). IV: inicio 10 a 15 min y fin del efecto en ≈4 h (2 a 6)",
+  "vm": "IV de minutos (≈5 a 10 min; otras fuentes)",
+  "met": "Hepática y renal (insulinasa)",
+  "el": "Renal; la falla renal prolonga su efecto"
+ },
+ "mon": [
+  "Glucemia capilar (cada hora durante la infusión)",
+  "Potasio al inicio, a las 2 h y cada 4 h en CAD",
+  "Beta-hidroxibutirato o brecha aniónica para la resolución",
+  "Glucemia hasta 6 h después del tratamiento de hiperpotasemia"
+ ],
+ "ant": "Hipoglucemia: dextrosa IV (por ejemplo, dextrosa al 10 o 50 %) o glucagón si no hay acceso venoso; glucosa oral si está consciente.",
+ "pre": "Medicamento de alto riesgo: escribe «unidades» completo (nunca «U» que se confunde con 0), usa jeringa de insulina y doble verificación en infusiones. No compartas plumas ni jeringas.",
+ "prep": "Frasco 100 U/mL. Para infusión: 0,1 a 1 U/mL en SSN 0,9 %; la mezcla es estable 48 h refrigerada y luego hasta 48 h a temperatura ambiente. Sin abrir: refrigerar a 2 a 8 °C, no congelar. Abierto: por debajo de 30 °C y desechar a los 31 días.",
+ "com": [
+  "Humulin R",
+  "Novolin R",
+  "Actrapid"
+ ],
+ "pe": [
+  "Es la única insulina que se usa en infusión IV continua de rutina.",
+  "En CAD lo que guía la insulina es la cetosis, no la glucosa: cuando la glucosa baja, añade dextrosa y sigue la insulina.",
+  "En hiperpotasemia el efecto dura unas horas: el potasio vuelve a subir si no lo sacas del cuerpo."
+ ],
  "co": {
   "q": [
    "A10AB01"

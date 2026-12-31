@@ -11,7 +11,8 @@
  "cl": "Anticolinérgico inhalado",
  "mc": "antimuscarinico",
  "us": [
-  "asma"
+  "asma",
+  "resp"
  ],
  "es": [
   "neumo",
@@ -34,14 +35,24 @@
  },
  "ind": [
   {
-   "i": "Broncoespasmo asociado a EPOC (mantenimiento), sola o con un beta2 agonista",
+   "i": "Broncoespasmo asociado a EPOC (mantenimiento), con solución para nebulizar, sola o con un beta-2 agonista",
    "a": "500 mcg (un vial de 2,5 mL) nebulizados tres o cuatro veces al día, con 6 a 8 h entre dosis. Se puede mezclar en el nebulizador con albuterol o metaproterenol si se usa en la primera hora. La etiqueta no recomienda usarla sola como alivio inicial en la exacerbación aguda de EPOC. En exacerbación aguda de EPOC, un resumen de GOLD 2026 recomienda un SABA, con o sin anticolinérgico de acción corta, como broncodilatador inicial (evidencia C); la etiqueta de este vial no lo indica como alivio inicial.",
-   "p": "Menores de 12 años: seguridad y eficacia no establecidas en la etiqueta."
+   "p": "Menores de 12 años: seguridad y eficacia no establecidas en la etiqueta.",
+   "f": "Etiqueta FDA (DailyMed); GOLD 2026 (resumen)",
+   "pr": "Vial de 0,5 mg/2,5 mL: se nebuliza sin diluir con nebulizador de chorro. Se puede mezclar en el nebulizador con salbutamol si se usa dentro de la primera hora. Con mascarilla, protege los ojos."
   },
   {
-   "i": "Crisis asmática moderada o grave, asociada a salbutamol (GINA 2026; no figura en la etiqueta)",
+   "i": "Broncoespasmo asociado a EPOC (mantenimiento) con inhalador de dosis medida",
+   "a": "2 inhalaciones de 17 mcg (etiqueta FDA; en Colombia 20 o 21 mcg por disparo) cuatro veces al día. Se pueden dar inhalaciones adicionales según necesidad, sin pasar de 12 inhalaciones en 24 h. No está indicado como tratamiento inicial de una crisis aguda que requiere rescate.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Purga el inhalador antes del primer uso según las instrucciones; en niños o adultos con mala técnica, úsalo con aerocámara.",
+   "f": "Etiqueta FDA (Atrovent HFA)"
+  },
+  {
+   "i": "Crisis asmática moderada o grave, asociada a salbutamol (uso fuera de etiqueta, según GINA 2026)",
    "a": "GINA 2026 (Box 9-4 y 9-6): 4 inhalaciones de 20 mcg con aerocámara, o 0,25 mg nebulizados, junto con cada dosis de salbutamol, hasta 3 veces cada 20 a 30 min. La combinación redujo hospitalizaciones en adultos (evidencia A) y en adolescentes y niños (evidencia B). No aporta beneficio después de la primera o segunda hora de tratamiento ni en niños ya hospitalizados.",
-   "p": "Hasta 5 años (Box 12-4): 4 inhalaciones de 20 mcg con aerocámara, o 0,25 mg nebulizados, con el salbutamol, hasta 3 veces, solo en crisis moderada o grave. En 6 a 11 años, igual que en adultos."
+   "p": "Hasta 5 años (Box 12-4): 4 inhalaciones de 20 mcg con aerocámara, o 0,25 mg nebulizados, con el salbutamol, hasta 3 veces, solo en crisis moderada o grave. En 6 a 11 años, igual que en adultos.",
+   "f": "GINA 2026"
   }
  ],
  "aj": {
@@ -115,9 +126,15 @@
    "t": "Resumen de manejo básico de EPOC adaptado de GOLD 2026 (1aria.com; PDF aportado por Esteban). Es un resumen de terceros, no el informe oficial",
    "u": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
    "b": "broncodilatadores iniciales en exacerbación de EPOC"
+  },
+  {
+   "t": "Etiqueta de Atrovent HFA (ipratropio aerosol para inhalar) (FDALabel, Boehringer Ingelheim, 5/11/2025)",
+   "u": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/170e98ef-5560-4068-be7d-e649068eb884/spl-doc",
+   "b": "dosis con inhalador en EPOC, máximo 12 inhalaciones al día, contraindicaciones, pediatría"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
+ "et": "Ipratropio: de «isopropil» (el grupo que se agregó a la atropina para hacerla amonio cuaternario) y «-tropio», sufijo de los antimuscarínicos derivados de la atropina.",
  "co": {
   "q": [
    "R03BB01"

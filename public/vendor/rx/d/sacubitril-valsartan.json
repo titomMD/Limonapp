@@ -24,25 +24,40 @@
   "hiperk",
   "emb_evitar"
  ],
- "mech": "El sacubitrilo inhibe la neprilisina y retrasa la degradación de péptidos natriuréticos; el valsartán bloquea el receptor AT1. Superó al enalapril en reducir mortalidad y hospitalizaciones en IC con FEVI reducida.",
+ "et": "«Sacubitrilo» lleva la terminación de los inhibidores de neprilisina (-trilo/-tril); «valsartán», la de los antagonistas del receptor de angiotensina II (-sartán).",
+ "mech": "Combina dos acciones. El sacubitrilo es un profármaco que se convierte en LBQ657, que inhibe la neprilisina, la enzima que degrada los péptidos natriuréticos (BNP, ANP), la bradicinina y otros vasodilatadores: aumenta la natriuresis, la vasodilatación y frena la fibrosis. Como la neprilisina también degrada angiotensina II, se combina con valsartán, que bloquea el receptor AT1. En PARADIGM-HF superó al enalapril en mortalidad y hospitalizaciones. Por subir la bradicinina, no se combina con un IECA (angioedema). El BNP sube con el fármaco; el NT-proBNP sigue siendo útil para seguimiento.",
+ "pk": {
+  "abs": "Rápida; el sacubitrilo se activa a LBQ657",
+  "vm": "Sacubitrilo ≈1,4 h; LBQ657 ≈11,5 h; valsartán ≈9,9 h",
+  "met": "Sacubitrilo por esterasas a LBQ657; valsartán poco metabolizado",
+  "el": "Sacubitrilo 52 a 68 % por orina (como LBQ657) y 37 a 48 % por heces; valsartán 86 % por heces y 13 % por orina"
+ },
  "ind": [
   {
-   "i": "Insuficiencia cardíaca con FEVI reducida",
-   "a": "Iniciar con 49/51 mg VO cada 12 h (24/26 mg si no recibía IECA o ARA II, hay insuficiencia renal grave o hepatopatía moderada); duplicar cada 2 a 4 semanas hasta 97/103 mg cada 12 h. Suspender el IECA al menos 36 h antes."
+   "i": "Insuficiencia cardiaca crónica en adultos (reduce muerte cardiovascular y hospitalización; el beneficio es mayor con FEVI por debajo de lo normal)",
+   "a": "Inicio 49/51 mg VO cada 12 h. Duplica a las 2 a 4 semanas hasta la meta de 97/103 mg cada 12 h, según tolerancia.\nInicia con 24/26 mg cada 12 h si: no toma IECA ni ARA II o tomaba dosis bajas, filtrado <30 mL/min/1,73 m², o hepatopatía moderada (Child-Pugh B).\nSi viene de un IECA, suspéndelo y espera 36 h antes de la primera dosis. Si viene de un ARA II, suspéndelo y empieza en la siguiente dosis programada.",
+   "f": "Etiqueta FDA (Entresto, abr 2024)"
+  },
+  {
+   "i": "Insuficiencia cardiaca sintomática con disfunción sistólica del ventrículo izquierdo sistémico en niños desde 1 año",
+   "p": "Cada 12 h, en tres escalones cada 2 semanas (dosis combinadas sacubitrilo más valsartán):\nPeso | Inicio | Segundo | Final\n<40 kg | 1,6 mg/kg | 2,3 mg/kg | 3,1 mg/kg\n40 a <50 kg | 24/26 mg | 49/51 mg | 72/78 mg\n≥50 kg | 49/51 mg | 72/78 mg | 97/103 mg\nCon gránulos (13 a <50 kg) la etiqueta da dosis fijas por franja de peso; en <13 kg usa la suspensión. Si no tomaba IECA o ARA II, o tomaba dosis bajas, inicia a la mitad.",
+   "pr": "Suspensión de 4 mg/mL: se prepara con ocho tabletas de 49/51 mg en 200 mL según la etiqueta; no se refrigera, se agita antes de usar y dura 15 días. Los gránulos se abren y se espolvorean sobre una cucharadita de comida blanda; no se trituran.",
+   "f": "Etiqueta FDA (Entresto, abr 2024)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: iniciar con 24/26 mg.",
-  "h": "Iniciar con 24/26 mg en hepatopatía moderada; evitar si es grave.",
-  "e": "Contraindicado.",
-  "l": "Evitar.",
-  "g": "Vigilar la hipotensión."
+  "r": "Solo se ajusta con filtrado <30 mL/min/1,73 m²: inicia con 24/26 mg cada 12 h (adultos) y titula igual. Vigila creatinina y potasio.",
+  "h": "Child-Pugh A: sin ajuste. Child-Pugh B: inicia con 24/26 mg cada 12 h. Child-Pugh C: no se recomienda.",
+  "e": "Advertencia en recuadro: toxicidad fetal por el valsartán en el 2.º y 3.er trimestre. Suspéndelo al detectar el embarazo.",
+  "l": "No se recomienda amamantar durante el tratamiento (etiqueta).",
+  "g": "Sin ajuste por edad; vigila hipotensión y función renal."
  },
  "ci": [
-  "Angioedema previo",
-  "Uso con IECA (o en las 36 h siguientes)",
-  "Embarazo",
-  "Uso con aliskireno en diabéticos"
+  "Hipersensibilidad a cualquier componente",
+  "Antecedente de angioedema con un IECA o un ARA II previo",
+  "Uso con un IECA (o en las 36 h siguientes a suspenderlo)",
+  "Uso con aliskireno en diabéticos",
+  "Embarazo (advertencia en recuadro; suspender al detectarlo)"
  ],
  "fr": [
   "Hipotensión",
@@ -51,35 +66,73 @@
   "Tos"
  ],
  "gr": [
-  "Angioedema",
+  "Angioedema (más frecuente en personas negras y con antecedente de angioedema)",
+  "Hipotensión sintomática, sobre todo con depleción de volumen o en mayores de 75 años",
+  "Deterioro de la función renal",
   "Hiperpotasemia",
-  "Lesión renal",
-  "Fetotoxicidad"
+  "Toxicidad fetal"
  ],
  "it": [
   [
    "IECA",
-   "contraindicado (angioedema)"
+   "Contraindicado: angioedema; separa 36 h"
   ],
   [
-   "Potasio y ahorradores de potasio",
-   "Efecto aditivo o interacción relevante; vigila."
+   "ARA II",
+   "No combinar: ya contiene valsartán"
+  ],
+  [
+   "Aliskireno",
+   "Contraindicado en diabéticos"
+  ],
+  [
+   "Potasio, ahorradores de potasio y antagonistas de aldosterona",
+   "Hiperpotasemia: vigila el potasio"
   ],
   [
    "AINE",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Deterioro renal y menor efecto"
+  ],
+  [
+   "Litio",
+   "Sube el litio: mide niveles"
+  ],
+  [
+   "Estatinas (atorvastatina)",
+   "El sacubitrilo inhibe OATP1B1/1B3 y sube su exposición (otras fuentes)"
   ]
  ],
+ "mon": [
+  "Presión arterial",
+  "Creatinina y potasio a 1 a 2 semanas de iniciar o subir la dosis",
+  "NT-proBNP (el BNP sube por el fármaco)"
+ ],
+ "ant": "No hay.",
+ "pre": "Advertencia en recuadro: toxicidad fetal. No lo des en las 36 h siguientes a un IECA. Hipotensión al iniciar: corrige la volemia y ajusta los diuréticos.",
  "pres": [
-  "Tabletas 24/26, 49/51 y 97/103 mg"
+  "Tabletas 24/26, 49/51 y 97/103 mg (sacubitrilo/valsartán)",
+  "Gránulos en cápsula para abrir 6/6 y 15/16 mg (pediatría; presentación de EE. UU., confirma disponibilidad)"
+ ],
+ "com": [
+  "Entresto"
+ ],
+ "pe": [
+  "Al cambiar desde un IECA, el error más peligroso es no respetar las 36 h de lavado.",
+  "Mide NT-proBNP y no BNP para seguir la respuesta."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Entresto y Entresto Sprinkle (FDA, Novartis, abr 2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/207620s025,218591s000lbl.pdf",
+   "b": "indicaciones en adultos y niños, dosis y titulación, ajuste renal y hepático, contraindicaciones, lactancia, farmacocinética, preparación de la suspensión"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C09DX04"

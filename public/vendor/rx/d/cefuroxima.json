@@ -15,70 +15,151 @@
   "resp",
   "piel",
   "itu",
-  "profilaxis"
+  "profilaxis",
+  "ets",
+  "osea",
+  "snc_inf"
  ],
  "es": [
   "medint",
   "pediatria",
   "cirugia",
-  "orl"
+  "orl",
+  "infecto",
+  "cxtorax"
  ],
  "via": [
   "vo",
-  "iv"
+  "iv",
+  "im"
  ],
  "al": [
-  "ajuste_renal"
+  "ajuste_renal",
+  "cdiff"
  ],
- "mech": "Cefalosporina con buena actividad contra S. pneumoniae, H. influenzae y M. catarrhalis y algunos gramnegativos. Pasa el LCR en poca cantidad: no se usa en meningitis.",
+ "mech": "Cefalosporina de segunda generación que inhibe las PBP y la síntesis de pared. Su grupo metoxiimino la hace estable frente a muchas β-lactamasas, por eso cubre S. pneumoniae, H. influenzae y M. catarrhalis productores de β-lactamasa, estafilococo sensible a meticilina y algunas enterobacterias de la comunidad. No cubre Pseudomonas, enterococo, SAMR ni la mayoría de anaerobios. La axetil es un profármaco oral que se hidroliza a cefuroxima en la mucosa intestinal.",
  "ind": [
   {
-   "i": "Infecciones respiratorias, de piel y urinarias",
-   "a": "VO: 250 a 500 mg cada 12 h con comida. IV: 750 mg a 1,5 g cada 8 h.",
-   "p": "VO: 20 a 30 mg/kg al día cada 12 h; IV: 50 a 100 mg/kg al día cada 8 h."
+   "i": "Faringoamigdalitis y sinusitis maxilar aguda (vía oral)",
+   "a": "Desde 13 años: 250 mg VO cada 12 h por 10 días.",
+   "p": "Menores de 13 años que tragan la tableta entera: 250 mg cada 12 h por 10 días (sinusitis). Quien no la traga usa la suspensión, que no es bioequivalente; su dosis por kg es de 20 a 30 mg/kg/día cada 12 h según la etiqueta de la suspensión (sin verificar).",
+   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+  },
+  {
+   "i": "Otitis media aguda (vía oral)",
+   "p": "Menores de 13 años que tragan la tableta: 250 mg VO cada 12 h por 10 días. Suspensión: 30 mg/kg/día cada 12 h, máximo 1 g/día (sin verificar).",
+   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+  },
+  {
+   "i": "Exacerbación bacteriana de bronquitis crónica e infecciones no complicadas de piel (vía oral)",
+   "a": "250 o 500 mg VO cada 12 h por 10 días.",
+   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+  },
+  {
+   "i": "Infección urinaria no complicada (vía oral)",
+   "a": "250 mg VO cada 12 h por 7 a 10 días.",
+   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+  },
+  {
+   "i": "Enfermedad de Lyme temprana (eritema migratorio)",
+   "a": "500 mg VO cada 12 h por 20 días.",
+   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+  },
+  {
+   "i": "Gonorrea no complicada (esquema de la etiqueta; las guías CDC actuales prefieren ceftriaxona)",
+   "a": "Oral: 1.000 mg VO dosis única. IM: 1,5 g IM dosis única repartida en dos sitios, con probenecid 1 g VO.",
+   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging); Etiqueta FDA inyectable (DailyMed, Hikma)"
+  },
+  {
+   "i": "Infecciones moderadas a graves por vía parenteral: neumonía, urinaria complicada, piel, septicemia, gonococo diseminado, hueso y articulaciones",
+   "a": "Usual: 750 mg a 1,5 g IV o IM cada 8 h por 5 a 10 días. No complicadas (urinaria, piel, neumonía, gonococo diseminado): 750 mg cada 8 h. Graves o complicadas, hueso y articulación: 1,5 g cada 8 h. Riesgo vital o gérmenes menos sensibles: 1,5 g cada 6 h.",
+   "p": "Mayores de 3 meses: 50 a 100 mg/kg/día divididos cada 6 a 8 h (la dosis alta en infección grave). Hueso y articulación: 150 mg/kg/día cada 8 h. Sin superar la dosis de adulto.",
+   "k": {
+    "lo": 12.5,
+    "hi": 33,
+    "int": "cada 6 a 8 h (50 a 100 mg/kg/día)",
+    "maxd": "1,5 g por dosis"
+   },
+   "pr": "IV directa lenta en 3 a 5 min, por Y o en infusión. IV: vial de 750 mg con 8,3 mL o de 1,5 g con 16 mL de agua estéril (≈90 mg/mL). IM: 750 mg con 3 mL (suspensión ≈225 mg/mL), profunda en músculo grande.",
+   "f": "Etiqueta FDA inyectable (DailyMed, Hikma)"
+  },
+  {
+   "i": "Meningitis bacteriana (la cefotaxima o la ceftriaxona son preferibles en la práctica)",
+   "a": "No pasar de 3 g IV cada 8 h.",
+   "p": "Mayores de 3 meses: 200 a 240 mg/kg/día IV divididos cada 6 a 8 h. Se ha descrito pérdida auditiva leve a moderada en niños tratados por meningitis.",
+   "f": "Etiqueta FDA inyectable (DailyMed, Hikma)"
+  },
+  {
+   "i": "Profilaxis antibiótica quirúrgica, incluida cirugía cardíaca abierta",
+   "a": "1,5 g IV 30 a 60 min antes de la incisión; en cirugías prolongadas 750 mg IV o IM cada 8 h. Cirugía cardíaca abierta: 1,5 g IV en la inducción y luego cada 12 h hasta 6 g en total.",
+   "f": "Etiqueta FDA inyectable (DailyMed, Hikma)"
   }
  ],
  "aj": {
-  "r": "Con depuración 10 a 20 mL/min, cada 12 h; <10, cada 24 h.",
+  "r": "Oral (tabletas):\nDepuración (mL/min) | Dosis\n30 o más | Sin ajuste\n10 a 29 | Dosis habitual cada 24 h\nMenos de 10 (sin hemodiálisis) | Dosis habitual cada 48 h\nHemodiálisis | Una dosis extra al final de cada sesión\nInyectable:\nDepuración (mL/min) | Dosis\nMás de 20 | 750 mg a 1,5 g cada 8 h\n10 a 20 | 750 mg cada 12 h\nMenos de 10 | 750 mg cada 24 h\nHemodiálisis | Dosis extra al final de la sesión\nEn niños se ajusta la frecuencia igual que en adultos.",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "e": "Décadas de datos con cefalosporinas no muestran relación con malformaciones ni abortos.",
+  "l": "Pasa a la leche; el lactante recibe menos del 1 % de la dosis.",
+  "g": "Ajustar por función renal."
  },
  "ci": [
-  "Alergia grave a cefalosporinas o β-lactámicos"
+  "Hipersensibilidad grave (anafilaxia) a cefuroxima u otros β-lactámicos, incluidas penicilinas y cefalosporinas (etiqueta oral)",
+  "Alergia conocida a cefalosporinas (etiqueta inyectable)"
  ],
  "fr": [
   "Diarrea",
-  "Náuseas",
+  "Náuseas y vómito",
   "Rash",
-  "Flebitis"
+  "Flebitis (IV)",
+  "Sabor amargo (suspensión)"
  ],
  "gr": [
   "Anafilaxia",
-  "Colitis por C. difficile"
+  "Colitis por Clostridioides difficile (hasta 2 meses después)",
+  "Pérdida auditiva en niños tratados por meningitis",
+  "Sobreinfección por hongos u otras bacterias"
  ],
  "it": [
   [
-   "Antiácidos e inhibidores de bomba",
-   "bajan la absorción oral"
+   "Antiácidos",
+   "Dar la cefuroxima oral 1 h antes o 2 h después"
+  ],
+  [
+   "Antagonistas H2 e inhibidores de bomba de protones",
+   "Bajan la biodisponibilidad oral; evitarlos"
   ],
   [
    "Probenecid",
-   "sube los niveles"
+   "Sube el AUC ≈50 %; no se recomienda combinar"
+  ],
+  [
+   "Pruebas de glucosa por reducción de cobre o ferricianuro",
+   "Falsos resultados; usar métodos de glucosa oxidasa o hexocinasa"
   ]
  ],
  "pres": [
   "Tabletas 250 y 500 mg",
-  "Vial IV 750 mg y 1,5 g"
+  "Polvo para suspensión oral 125 y 250 mg/5 mL (otras fuentes)",
+  "Vial 750 mg y 1,5 g (polvo para inyección)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de cefuroxima axetil tabletas (DailyMed, American Health Packaging, ago 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f38418a7-dd90-4f20-b747-7ac086c53015",
+   "b": "dosis oral por indicación, ajuste renal, comida, contraindicaciones, advertencias, interacciones, embarazo, lactancia, vida media"
+  },
+  {
+   "t": "Etiqueta de cefuroxima para inyección (DailyMed, Hikma, rev. may 2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=703cc338-c0b6-4a02-b8db-c27aeff181df",
+   "b": "dosis IV e IM adulto y pediátrica, meningitis, profilaxis quirúrgica, ajuste renal, preparación, estabilidad"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DC02"
@@ -87,5 +168,29 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Cefuroxima» viene de cefalosporina (del hongo Cephalosporium) y de su grupo furilo con una oxima (metoxiimino) en la cadena lateral, que la protege de β-lactamasas.",
+ "pk": {
+  "abs": "Oral (axetil): biodisponibilidad 37 % en ayunas y 52 % con comida. IV o IM completa",
+  "vm": "≈1,2 a 1,3 h (oral) y ≈80 min (IV/IM); 3,5 h en ancianos con falla renal",
+  "met": "No se metaboliza (la axetil se hidroliza a cefuroxima)",
+  "el": "Renal; se elimina por hemodiálisis"
+ },
+ "prep": "Inyectable: reconstituida (IM o IV) dura 24 h a temperatura ambiente o 48 h refrigerada. Oral: la tableta triturada es muy amarga; la suspensión y la tableta no son intercambiables mg a mg.",
+ "mon": [
+  "Función renal",
+  "Diarrea",
+  "Audición en niños con meningitis"
+ ],
+ "pre": "Pregunta por alergia a penicilinas y cefalosporinas. La tableta y la suspensión no son bioequivalentes. Ajusta por función renal.",
+ "com": [
+  "Zinnat",
+  "Zinacef",
+  "Ceftin"
+ ],
+ "pe": [
+  "La oral se absorbe mejor con comida (52 % frente a 37 %).",
+  "En meningitis es inferior a ceftriaxona o cefotaxima: esterilizan el LCR más rápido.",
+  "Cubre los tres gérmenes clásicos de otitis y sinusitis, incluidos los productores de β-lactamasa."
+ ]
 }

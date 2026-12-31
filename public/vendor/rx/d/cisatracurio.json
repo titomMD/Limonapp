@@ -27,53 +27,108 @@
  "mech": "Bencilisoquinolina que se degrada por eliminación de Hofmann (espontánea, según pH y temperatura), por lo que no depende del hígado ni del riñón. Útil en falla orgánica y en infusión prolongada en UCI.",
  "ind": [
   {
-   "i": "Intubación",
-   "a": "0,15 a 0,2 mg/kg IV.",
-   "p": "0,1 a 0,15 mg/kg IV en mayores de 1 mes."
+   "i": "Intubación orotraqueal en anestesia general (no para secuencia rápida)",
+   "a": "0,15 a 0,2 mg/kg IV en bolo con inducción con propofol o tiopental (se han dado hasta 0,4 mg/kg con seguridad). Bloqueo máximo en ≈3,5 min (0,15 mg/kg) o ≈2,9 min (0,2 mg/kg); recuperación al 25 % a los ≈55 y ≈65 min. En ancianos y en enfermedad renal terminal, espera al menos 1 min más entre el bolo y la intubación. Enfermedad neuromuscular: bolo inicial máximo 0,02 mg/kg. Quemados: pueden requerir dosis mayores.",
+   "p": "Lactantes de 1 a 23 meses: 0,15 mg/kg IV en 5 a 10 s. Niños de 2 a 12 años: 0,1 a 0,15 mg/kg IV en 5 a 10 s (con 0,1 mg/kg, bloqueo máximo en ≈2,8 min y recuperación al 25 % a los ≈28 min). No usar el vial multidosis de 10 mL (alcohol bencílico) en menores de 1 mes ni prematuros de bajo peso.",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.15,
+    "int": "dosis única de intubación",
+    "maxd": "sin tope fijo"
+   },
+   "pr": "Bolo IV en 5 a 10 s, sin diluir.",
+   "f": "Etiqueta FDA (DailyMed, cisatracurio Hospira)"
   },
   {
-   "i": "Infusión en UCI (SDRA, ventilación difícil)",
-   "a": "1 a 3 mcg/kg/min tras un bolo de 0,15 a 0,2 mg/kg, con monitoreo del tren de cuatro.",
-   "p": "Dosis similar por kg."
+   "i": "Mantenimiento en cirugía",
+   "a": "Bolos de 0,03 mg/kg IV; el primero a los 40 a 50 min tras 0,15 mg/kg o a los 50 a 60 min tras 0,2 mg/kg. Infusión: iniciar 3 mcg/kg/min tras la recuperación espontánea y seguir con 1 a 2 mcg/kg/min. Reducir la infusión 30 a 40 % con isoflurano por más de 30 min y a la mitad en revascularización coronaria con hipotermia inducida.",
+   "p": "Infusión desde los 2 años: igual que adultos (3 mcg/kg/min y luego 1 a 2 mcg/kg/min).",
+   "pr": "Para infusión diluir a 0,1 mg/mL en DAD 5 %, SSN 0,9 % o DAD 5 % en SSN (estable 24 h).",
+   "f": "Etiqueta FDA (DailyMed, cisatracurio Hospira)"
+  },
+  {
+   "i": "Relajación en UCI durante ventilación mecánica (adultos)",
+   "a": "Infusión de 3 mcg/kg/min (rango 0,5 a 10,2 mcg/kg/min), titulada con tren de cuatro y siempre con sedación y analgesia profundas.",
+   "p": "Uso en UCI aprobado solo en adultos (etiqueta).",
+   "pr": "Diluir a 0,1 mg/mL (o 0,1 a 0,2 mg/mL en Lactato de Ringer con DAD 5 %, refrigerado, máximo 24 h). No diluir en Lactato de Ringer solo. Incompatible en Y con propofol y ketorolaco; compatible con opioides, midazolam y droperidol. El vial de 20 mL es para un solo paciente de UCI.",
+   "f": "Etiqueta FDA (DailyMed, cisatracurio Hospira)"
+  },
+  {
+   "i": "SDRA temprano con PaO2/FiO2 <150 mmHg (uso fuera de etiqueta, según guía SCCM 2016 y ensayos ACURASYS y ROSE)",
+   "a": "Dosis fija de los ensayos: 15 mg IV en bolo y luego 37,5 mg/h en infusión por 48 h. ACURASYS (2010) mostró menos mortalidad; ROSE (2019) no la mostró frente a sedación ligera, por eso hoy se reserva para hipoxemia grave o asincronía refractaria.",
+   "pr": "Igual que en UCI; sedación profunda obligatoria.",
+   "f": "Ensayos ACURASYS y ROSE; guía SCCM 2016 (resumen UIC Drug Information Group, 2021)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Sin cambio de dosis en la etiqueta (eliminación de Hofmann). En enfermedad renal terminal espera 1 min más para intubar. Con uso prolongado el metabolito laudanosina se acumula y aumenta el riesgo de convulsiones.",
+  "h": "Sin cambio de dosis en la etiqueta; misma precaución por acumulación de laudanosina.",
+  "l": "Sin datos sobre paso a la leche (etiqueta).",
+  "g": "Espera al menos 1 min más entre el bolo y la intubación.",
+  "e": "Sin datos en humanos; sin daño fetal en animales. Prefiere los viales sin alcohol bencílico (5 y 20 mL)."
  },
  "ci": [
-  "Hipersensibilidad al cisatracurio o al atracurio"
+  "Hipersensibilidad al cisatracurio",
+  "Vial multidosis de 10 mL (alcohol bencílico) en menores de 1 mes y prematuros de bajo peso"
  ],
  "fr": [
   "Bradicardia leve",
   "Hipotensión leve"
  ],
  "gr": [
-  "Anafilaxia",
-  "Debilidad adquirida en UCI con uso prolongado"
+  "Anafilaxia, con posible reacción cruzada con otros relajantes",
+  "Parálisis residual",
+  "Toxicidad por alcohol bencílico (síndrome de jadeo) en lactantes con el vial multidosis",
+  "Convulsiones por laudanosina con uso prolongado y falla renal o hepática",
+  "Debilidad adquirida en UCI con uso prolongado",
+  "Muerte por errores de medicación"
  ],
  "it": [
   [
-   "Aminoglucósidos y magnesio",
-   "potencian"
+   "Anestésicos inhalados, aminoglucósidos y otros antibióticos, magnesio",
+   "Potencian el bloqueo"
   ],
   [
-   "Anticonvulsivantes crónicos",
-   "menor efecto"
+   "Fenitoína y carbamazepina",
+   "Resistencia: inicio más lento y menor duración"
   ]
  ],
  "pres": [
-  "Vial 2 mg/mL (5 mL y 10 mL); conservar en frío"
+  "Vial 2 mg/mL (10 mg/5 mL y 20 mg/10 mL multidosis)",
+  "Vial 200 mg/20 mL (10 mg/mL) para UCI; conservar en frío"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de besilato de cisatracurio inyectable (DailyMed, Hospira, revisión jun 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0",
+   "b": "indicaciones, dosis de intubación adulto y pediátrica, mantenimiento, infusión en cirugía y UCI, ajustes, preparación, compatibilidad, contraindicaciones, advertencias, farmacocinética"
+  },
+  {
+   "t": "Fixed-dose cisatracurium for ARDS (UIC Drug Information Group, nov 2021)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2021-2/november-2021-faqs/are-there-data-available-to-support-use-of-fixed-dose-cisatracurium-for-acute-respiratory-distress-syndrome-ards",
+   "b": "dosis fija de ACURASYS y ROSE y recomendación SCCM 2016 en SDRA"
+  }
+ ],
+ "rev": "2026-12-30",
+ "prep": "Viales de 2 mg/mL (5 mL y 10 mL) y de 10 mg/mL (20 mL). El vial multidosis de 10 mL tiene alcohol bencílico. Conservar refrigerado. Diluir a 0,1 mg/mL en DAD 5 %, SSN 0,9 % o DAD 5 % en SSN: estable 24 h a temperatura ambiente o en nevera. No mezclar con soluciones alcalinas (barbitúricos), propofol ni ketorolaco.",
+ "pk": {
+  "abs": "IV; bloqueo máximo en 2,9 a 3,5 min",
+  "vm": "Duración clínica 55 a 65 min (0,15 a 0,2 mg/kg)",
+  "met": "Eliminación de Hofmann (degradación espontánea según pH y temperatura) a laudanosina y un acrilato; no depende del hígado ni del riñón",
+  "el": "Metabolitos por riñón e hígado"
+ },
+ "mon": [
+  "Tren de cuatro (TOF) durante todo el uso",
+  "Sedación y analgesia profundas antes y durante la parálisis",
+  "Debilidad y tiempo de uso en UCI (miopatía)"
+ ],
+ "ant": "Neostigmina con glicopirrolato o atropina cuando hay recuperación parcial. El sugammadex NO lo revierte (solo encapsula aminoesteroides como rocuronio y vecuronio).",
+ "et": "Cisatracurio: es el isómero «cis» (uno de los diez isómeros) del atracurio; «-curio» viene de curare.",
  "co": {
   "q": [
    "M03AC11"

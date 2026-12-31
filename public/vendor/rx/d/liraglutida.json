@@ -16,34 +16,41 @@
  ],
  "es": [
   "endo",
-  "medint"
+  "medint",
+  "pediatria",
+  "cardio"
  ],
  "via": [
   "sc"
  ],
  "al": [],
- "mech": "Imita al GLP-1: aumenta la insulina dependiente de glucosa, baja el glucagón, retrasa el vaciamiento gástrico y reduce el apetito. Reduce eventos cardiovasculares en diabéticos de alto riesgo.",
+ "mech": "Análogo de GLP-1 humano (97 % de homología) con un ácido graso que se une a la albúmina y lo protege de la DPP-4, lo que permite una dosis al día. Activa el receptor de GLP-1: aumenta la secreción de insulina solo con glucosa alta, baja el glucagón, retrasa el vaciamiento gástrico y, en el hipotálamo, reduce el apetito. Reduce eventos cardiovasculares mayores en diabéticos con enfermedad cardiovascular (estudio LEADER).",
  "ind": [
   {
-   "i": "Diabetes tipo 2",
-   "a": "0,6 mg SC al día por 1 semana, luego 1,2 mg al día y, si hace falta, 1,8 mg."
+   "i": "Diabetes mellitus tipo 2 en adultos (glucemia) y reducción de eventos cardiovasculares mayores en diabéticos con enfermedad cardiovascular establecida (Victoza)",
+   "a": "0,6 mg SC una vez al día por 1 semana (dosis para tolerancia digestiva, no controla la glucemia); luego 1,2 mg al día. Si hace falta más control, 1,8 mg al día tras al menos 1 semana con 1,2 mg. Máximo 1,8 mg al día.\nDosis olvidada: seguir con la siguiente dosis programada, sin dosis extra. Si pasaron más de 3 días sin aplicarla, reiniciar con 0,6 mg.",
+   "p": "Desde 10 años con diabetes tipo 2: 0,6 mg SC una vez al día; subir 0,6 mg tras al menos 1 semana en cada dosis hasta un máximo de 1,8 mg al día. En niños hay más hipoglucemia aun sin insulina. No establecida en menores de 10 años (etiqueta).",
+   "pr": "SC en abdomen, muslo o brazo, a cualquier hora, sin relación con comidas. Si se usa con insulina, en inyecciones separadas y nunca mezcladas.",
+   "f": "Etiqueta FDA Victoza (dic 2026)"
   },
   {
-   "i": "Obesidad (presentación específica)",
-   "a": "3 mg SC al día, con titulación semanal desde 0,6 mg."
+   "i": "Obesidad (IMC 30 o más) o sobrepeso (IMC 27 a 29,9) con al menos una comorbilidad, en adultos; obesidad en niños desde 12 años con peso mayor de 60 kg (Saxenda)",
+   "a": "Escalada semanal, una vez al día SC:\nSemana | Dosis diaria\n1 | 0,6 mg\n2 | 1,2 mg\n3 | 1,8 mg\n4 | 2,4 mg\n5 en adelante | 3 mg\nSi una subida no se tolera, retrasarla una semana más. Suspender si no tolera 3 mg o si a las 16 semanas no bajó al menos 4 % del peso inicial. Dosis olvidada: igual que Victoza; más de 3 días sin dosis, reiniciar en 0,6 mg.",
+   "p": "Desde 12 años con peso mayor de 60 kg y obesidad: misma escalada hasta 3 mg al día; puede bajarse a 2,4 mg si no tolera (suspender si no tolera 2,4 mg). Si una subida no se tolera, volver a la dosis previa; la escalada puede tardar hasta 8 semanas. Suspender si tras 12 semanas en mantenimiento el IMC no bajó al menos 1 % (etiqueta).",
+   "f": "Etiqueta FDA Saxenda (feb 2026)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste; vigilar la función renal si hay vómito y deshidratación.",
-  "h": "Sin ajuste.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste; experiencia limitada en enfermedad renal terminal. Vigila la función renal si hay vómito, diarrea o deshidratación por riesgo de lesión renal aguda (etiqueta).",
+  "h": "Sin ajuste; experiencia limitada, usar con cautela (etiqueta).",
+  "e": "Datos en animales muestran riesgo fetal; usar solo si el beneficio lo justifica en diabetes (Victoza). Saxenda: puede causar daño fetal; suspender al confirmar el embarazo (el embarazo dejó de ser contraindicación formal en 2025) (etiquetas).",
+  "l": "Sin datos en humanos; pasa a la leche en ratas (etiqueta).",
+  "g": "Sin diferencias de eficacia ni seguridad (etiqueta)."
  },
  "ci": [
   "Antecedente personal o familiar de carcinoma medular de tiroides",
-  "Neoplasia endocrina múltiple tipo 2",
-  "Embarazo"
+  "Neoplasia endocrina múltiple tipo 2 (MEN 2)",
+  "Hipersensibilidad grave a la liraglutida o a sus excipientes"
  ],
  "fr": [
   "Náuseas",
@@ -53,27 +60,78 @@
   "Dolor abdominal"
  ],
  "gr": [
-  "Pancreatitis",
-  "Colelitiasis",
-  "Lesión renal por deshidratación",
-  "Retraso del vaciamiento gástrico antes de anestesia"
+  "Tumores de células C de tiroides (en roedores; advertencia en recuadro)",
+  "Pancreatitis aguda",
+  "Lesión renal aguda por depleción de volumen",
+  "Enfermedad aguda de vesícula (colelitiasis, colecistitis)",
+  "Hipoglucemia con insulina o secretagogos",
+  "Reacciones digestivas graves; no recomendada en gastroparesia grave",
+  "Neuropatía óptica isquémica anterior no arterítica (pérdida visual unilateral)",
+  "Broncoaspiración en anestesia general o sedación profunda",
+  "Aumento de la frecuencia cardiaca (Saxenda)",
+  "Hipersensibilidad: anafilaxia y angioedema"
  ],
  "it": [
   [
    "Insulina y sulfonilureas",
-   "más hipoglucemia"
+   "Más hipoglucemia: baja la dosis de estas"
+  ],
+  [
+   "Fármacos orales de margen estrecho (warfarina, por ejemplo)",
+   "El retraso del vaciamiento gástrico puede cambiar su absorción; vigila"
+  ],
+  [
+   "Otros agonistas de GLP-1 u otra liraglutida",
+   "No combinar"
   ]
  ],
  "pres": [
-  "Pluma 6 mg/mL"
+  "Pluma prellenada 6 mg/mL x 3 mL (Victoza, dosis de 0,6, 1,2 y 1,8 mg)",
+  "Pluma prellenada 6 mg/mL x 3 mL (Saxenda, dosis hasta 3 mg)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Victoza, liraglutida (FDA, Novo Nordisk, dic 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022341s049lbl.pdf",
+   "b": "indicaciones, dosis de adulto y pediátrica, dosis olvidada, contraindicaciones, advertencias, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de Saxenda, liraglutida (FDA, Novo Nordisk, feb 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206321s025lbl.pdf",
+   "b": "indicaciones en obesidad, escalada de adulto y pediátrica, criterios de suspensión, embarazo, presentación y conservación"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "El sufijo «-glutida» marca a los análogos del péptido similar al glucagón (GLP-1); «lira-» viene de su cadena lateral lipídica (ácido graso) que lo une a la albúmina y alarga su acción.",
+ "pk": {
+  "abs": "SC; pico a las 8 a 12 h",
+  "vm": "Unas 13 h",
+  "met": "Degradación proteolítica endógena (no por un órgano específico)",
+  "el": "Pequeñas cantidades de metabolitos en orina y heces"
+ },
+ "prep": "Pluma de 18 mg/3 mL (6 mg/mL). Victoza marca 0,6, 1,2 y 1,8 mg; Saxenda marca 0,6, 1,2, 1,8, 2,4 y 3 mg. Antes de usar: nevera a 2 a 8 °C; ya en uso dura 30 días. No compartir la pluma aunque se cambie la aguja. No usar con otro producto que contenga liraglutida ni con otro agonista de GLP-1.",
+ "mon": [
+  "Glucometría y HbA1c",
+  "Peso (Saxenda: respuesta a las 16 semanas)",
+  "Función renal si hay síntomas digestivos",
+  "Frecuencia cardiaca",
+  "Avisar antes de cirugía o sedación"
+ ],
+ "pre": "Advertencia en recuadro: riesgo de tumores de células C de tiroides; contraindicada con antecedente de carcinoma medular o MEN 2. Antes de procedimientos con anestesia o sedación profunda, el paciente debe avisar que la usa por riesgo de broncoaspiración.",
+ "com": [
+  "Victoza",
+  "Saxenda"
+ ],
+ "pe": [
+  "La dosis de 0,6 mg es solo para tolerancia: no controla la glucosa.",
+  "Más de 3 días sin dosis obliga a reiniciar la escalada.",
+  "Las náuseas son la principal causa de abandono: sube despacio."
+ ],
  "co": {
   "q": [
    "A10BJ02"

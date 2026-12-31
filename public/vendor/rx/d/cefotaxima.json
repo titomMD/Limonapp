@@ -14,71 +14,159 @@
   "sepsis",
   "snc_inf",
   "resp",
-  "abdominal"
+  "abdominal",
+  "itu",
+  "piel",
+  "osea",
+  "ets",
+  "profilaxis",
+  "endocarditis"
  ],
  "es": [
   "infecto",
   "pediatria",
   "neonato",
   "uci",
-  "medint"
+  "medint",
+  "gineco",
+  "cirugia"
  ],
  "via": [
   "iv",
   "im"
  ],
  "al": [
-  "ajuste_renal"
+  "ajuste_renal",
+  "cdiff",
+  "convulsiones"
  ],
- "mech": "Cefalosporina de amplio espectro con buena penetración al LCR; es de elección en meningitis neonatal y se usa en sepsis y neumonía.",
+ "mech": "Cefalosporina de tercera generación que inhibe las PBP y la síntesis de pared (bactericida). Cubre neumococo (incluidos muchos con sensibilidad disminuida a penicilina), meningococo, H. influenzae, gonococo y enterobacterias de la comunidad, con buena penetración al LCR. No cubre Pseudomonas, enterococo, Listeria ni SAMR. A diferencia de la ceftriaxona, no desplaza la bilirrubina ni precipita con calcio, por eso se prefiere en neonatos.",
  "ind": [
   {
-   "i": "Infecciones graves y meningitis",
-   "a": "1 a 2 g IV cada 8 h; en meningitis 2 g cada 4 a 6 h (máximo 12 g al día).",
-   "p": "100 a 200 mg/kg al día cada 6 a 8 h; en meningitis 225 a 300 mg/kg al día. En neonatos, según la edad gestacional y los días de vida."
+   "i": "Infecciones graves por gérmenes sensibles: respiratorias, ORL, urinarias, piel y tejidos blandos, hueso y articulaciones, ginecológicas, intraabdominales (peritonitis), sepsis y endocarditis",
+   "a": "Ficha técnica (AEMPS): habitual 1 a 2 g cada 12 h. Germen sensible: 1 g cada 12 h. Varios gérmenes de sensibilidad media: 2 g cada 12 h. Graves o con riesgo vital: 2 a 3 g cada 8 h, hasta cada 6 h (8 g/día) o cada 4 h (12 g/día). Máximo 12 g al día. Etiqueta FDA (vía Drugs.com): no complicadas 1 g cada 12 h; moderadas a graves 1 a 2 g cada 8 h; graves 2 g cada 6 a 8 h; riesgo vital 2 g IV cada 4 h.",
+   "p": "Ficha técnica: menores de 12 años, lactantes y neonatos, 50 a 100 mg/kg/día (hasta 150) en dosis iguales cada 12 h (o cada 6 h) según gravedad; riesgo vital hasta 200 mg/kg/día. Prematuros: no superar 50 mg/kg/día. Desde 1 mes y <50 kg (etiqueta FDA vía Drugs.com): 50 a 180 mg/kg/día en 4 a 6 dosis, máximo 12 g/día. Neonatos por peso y edad (IDSA vía Drugs.com): <1.200 g, 100 mg/kg/día cada 12 h; ≤7 días y 1.200 a 2.000 g, 100 mg/kg/día cada 12 h; ≤7 días y >2.000 g, 100 a 150 mg/kg/día cada 8 a 12 h; >7 días y 1.200 a 2.000 g, 150 mg/kg/día cada 8 h; >7 días y >2.000 g, 150 a 200 mg/kg/día cada 6 a 8 h.",
+   "k": {
+    "lo": 25,
+    "hi": 50,
+    "int": "cada 6 a 8 h (100 a 200 mg/kg/día, según gravedad)",
+    "maxd": "2 g por dosis; 12 g al día"
+   },
+   "pr": "IM profunda en glúteo: 1 g con 4 mL de lidocaína al 1 % (esa mezcla nunca IV ni en menores de 30 meses); máximo 1 g por sitio. Si la dosis diaria pasa de 2 g o se da más de 2 veces al día, usar vía IV. El bolo IV rápido por catéter central causó arritmias potencialmente mortales: respeta la velocidad indicada en la presentación IV.",
+   "f": "Ficha técnica AEMPS (CIMA, Cefotaxima Normon, jun 2024); Drugs.com (resumen de etiqueta y guías)"
+  },
+  {
+   "i": "Meningitis bacteriana",
+   "a": "IDSA: 8 a 12 g al día IV divididos cada 4 a 6 h (2 g cada 4 a 6 h).",
+   "p": "IDSA: neonatos de 0 a 7 días, 100 a 150 mg/kg/día cada 8 a 12 h, con ampicilina; de 8 a 28 días, 150 a 200 mg/kg/día cada 6 a 8 h, con ampicilina; lactantes y niños, 225 a 300 mg/kg/día cada 6 a 8 h, con vancomicina; nosocomial 300 mg/kg/día. Máximo 12 g/día.",
+   "k": {
+    "lo": 56,
+    "hi": 100,
+    "int": "cada 6 a 8 h (225 a 300 mg/kg/día, desde 1 mes)",
+    "maxd": "2 g por dosis; 12 g al día"
+   },
+   "f": "IDSA/AAN/AANS/NCS (vía Drugs.com (resumen de etiqueta y guías))"
+  },
+  {
+   "i": "Neumonía grave en niños (uso según PIDS/IDSA)",
+   "p": "Mayores de 3 meses: 150 mg/kg/día IV divididos cada 8 h. Niños con VIH (IDSA/NIH): 40 a 50 mg/kg cada 6 h o 50 a 65 mg/kg cada 8 h, máximo 8 a 10 g/día.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "cada 8 h (150 mg/kg/día)",
+    "maxd": "2 g por dosis"
+   },
+   "f": "PIDS/IDSA (vía Drugs.com (resumen de etiqueta y guías))"
+  },
+  {
+   "i": "Gonorrea no complicada e infección gonocócica diseminada",
+   "a": "No complicada (ficha técnica): 0,5 g IM dosis única; descartar sífilis antes (no la trata). Diseminada (CDC): 1 g IV cada 8 h.",
+   "p": "Neonatos con infección gonocócica diseminada (CDC): 25 mg/kg cada 12 h por 7 días (10 a 14 días si hay meningitis). Adolescentes: 1 g IV cada 8 h.",
+   "f": "Ficha técnica AEMPS (CIMA, Cefotaxima Normon, jun 2024); CDC (vía Drugs.com (resumen de etiqueta y guías))"
+  },
+  {
+   "i": "Enfermedad de Lyme con compromiso neurológico (estadios II y III)",
+   "a": "Ficha técnica: 6 g al día por 14 a 21 días (habitualmente 2 g cada 8 h). AAN/IDSA: 2 g IV cada 8 h por 14 a 28 días.",
+   "p": "AAN/IDSA: 150 a 200 mg/kg/día en 3 a 4 dosis, máximo 6 g/día, por 14 a 28 días.",
+   "k": {
+    "lo": 50,
+    "hi": 67,
+    "int": "cada 8 h (150 a 200 mg/kg/día)",
+    "maxd": "2 g por dosis; 6 g al día"
+   },
+   "f": "Ficha técnica AEMPS (CIMA, Cefotaxima Normon, jun 2024); AAN/IDSA (vía Drugs.com (resumen de etiqueta y guías))"
+  },
+  {
+   "i": "Profilaxis perioperatoria (incluida cesárea y trasplante hepático)",
+   "a": "Ficha técnica: 1 a 2 g 30 a 60 min antes de la cirugía; se puede repetir según el riesgo. Cesárea (etiqueta FDA vía Drugs.com): 1 g IV al pinzar el cordón y luego 1 g a las 6 y 12 h. Trasplante hepático (ASHP/IDSA/SIS/SHEA): 1 g (2 g en obesos) IV con ampicilina; repetir cada 3 h.",
+   "p": "ASHP/IDSA/SIS/SHEA (trasplante hepático): 50 mg/kg IV con ampicilina, máximo 1 g por dosis.",
+   "f": "Ficha técnica AEMPS (CIMA, Cefotaxima Normon, jun 2024); Drugs.com (resumen de etiqueta y guías)"
   }
  ],
  "aj": {
-  "r": "Con depuración <20 mL/min reducir la dosis a la mitad.",
-  "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "r": "Ficha técnica (AEMPS): con aclaramiento <10 mL/min, tras una primera dosis normal, la mitad de la dosis de mantenimiento con el mismo intervalo. Etiqueta FDA (vía Drugs.com): con <20 mL/min reducir la dosis a la mitad. Hemodiálisis: 1 a 2 g al día según gravedad, dando la dosis después de la sesión. Diálisis peritoneal: 1 a 2 g al día (no la remueve).",
+  "h": "Sin ajuste habitual.",
+  "e": "Atraviesa la placenta; sin daño en animales y sin estudios controlados en humanos. Usar si el beneficio supera el riesgo.",
+  "l": "Pasa a la leche: posible alteración de la flora intestinal, diarrea o sensibilización del lactante; valorar.",
+  "g": "Vigila la función renal (vida media 120 a 150 min en ancianos)."
  },
  "ci": [
-  "Alergia grave a cefalosporinas"
+  "Hipersensibilidad a cefotaxima o a excipientes",
+  "Hipersensibilidad inmediata grave a cefalosporinas",
+  "Reacción anafiláctica a penicilinas u otros β-lactámicos",
+  "Presentación IM con lidocaína: menores de 30 meses, uso IV y alergia a la lidocaína"
  ],
  "fr": [
-  "Flebitis",
+  "Flebitis y dolor en el sitio de inyección",
   "Diarrea",
   "Rash",
-  "Eosinofilia"
+  "Eosinofilia",
+  "Coombs positivo"
  ],
  "gr": [
   "Anafilaxia",
-  "Colitis por C. difficile",
-  "Arritmias con bolo IV rápido por vía central"
+  "Arritmias potencialmente mortales con bolo IV rápido por catéter central",
+  "Encefalopatía, convulsiones y confusión con dosis altas o falla renal",
+  "Leucopenia, neutropenia y agranulocitosis con tratamientos de más de 7 a 10 días",
+  "Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica, DRESS, PEGA)",
+  "Colitis por Clostridioides difficile"
  ],
  "it": [
   [
-   "Aminoglucósidos",
-   "nefrotoxicidad aditiva"
+   "Aminoglucósidos y otros nefrotóxicos",
+   "Vigilar la función renal"
   ],
   [
    "Probenecid",
-   "sube los niveles"
+   "Sube los niveles (otras fuentes)"
+  ],
+  [
+   "Antidiarreicos que frenan la motilidad",
+   "Evitarlos si aparece colitis por C. difficile"
   ]
  ],
  "pres": [
-  "Vial 500 mg y 1 g"
+  "Vial 500 mg y 1 g (polvo para inyección IV o IM)",
+  "Presentación IM 1 g con ampolla de 4 mL de lidocaína al 1 % (AEMPS)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Ficha técnica de Cefotaxima Normon 1 g IM (CIMA AEMPS, rev. jun 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/57721/FT_57721.html",
+   "b": "indicaciones, posología adulto y pediátrica, insuficiencia renal, diálisis, administración IM, contraindicaciones, advertencias, embarazo, lactancia, vida media"
+  },
+  {
+   "t": "Cefotaxime dosage (Drugs.com, consultado dic 2026)",
+   "u": "https://Drugs.com/dosage/cefotaxime.html",
+   "b": "dosis por gravedad de la etiqueta FDA, meningitis IDSA, neonatos por peso, neumonía PIDS, gonococo CDC, Lyme AAN/IDSA, profilaxis quirúrgica y cesárea, ajuste renal"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DD01"
@@ -87,5 +175,28 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Cefotaxima» viene de cefalosporina (del hongo Cephalosporium) y de su cadena lateral aminotiazol con grupo metoxiimino («-tax-»), que la protege de β-lactamasas.",
+ "pk": {
+  "abs": "IV o IM",
+  "vm": "50 a 80 min; 120 a 150 min en ancianos; 2,5 a 10 h con aclaramiento de 3 a 10 mL/min",
+  "met": "Hepático parcial a desacetilcefotaxima (activa)",
+  "el": "Renal; se elimina por hemodiálisis, no por diálisis peritoneal"
+ },
+ "prep": "Vial con polvo; la presentación IM trae ampolla de lidocaína al 1 % (no usar IV). Para IV usa la presentación IV y su volumen de reconstitución (inserto del fabricante). Aporta ≈50,6 mg de sodio por vial de 1 g (ficha técnica Normon).",
+ "mon": [
+  "Hemograma si dura más de 7 a 10 días",
+  "Función renal (ancianos, nefrotóxicos)",
+  "Estado neurológico con dosis altas",
+  "Diarrea"
+ ],
+ "pre": "Respeta la velocidad de inyección IV. No trata la sífilis. La presentación IM con lidocaína no va IV ni en menores de 30 meses.",
+ "com": [
+  "Claforan"
+ ],
+ "pe": [
+  "En neonatos se prefiere a la ceftriaxona: no desplaza la bilirrubina y se puede dar con calcio IV.",
+  "En meningitis neonatal va con ampicilina (para cubrir Listeria y enterococo).",
+  "Su metabolito desacetilcefotaxima también es activo, y se acumula en falla renal."
+ ]
 }

@@ -27,54 +27,100 @@
   "sc"
  ],
  "al": [],
- "mech": "Cofactor de la metionina sintasa y de la metilmalonil-CoA mutasa: necesaria para la síntesis de ADN y la mielina. Su déficit causa anemia megaloblástica y neuropatía.",
+ "mech": "Es cofactor de dos enzimas. La metionina sintasa usa metilcobalamina para pasar un metilo del metiltetrahidrofolato a la homocisteína: así regenera el tetrahidrofolato que necesita la síntesis de ADN (por eso su déficit da anemia megaloblástica igual que la falta de folato y sube la homocisteína). La metilmalonil-CoA mutasa usa adenosilcobalamina para convertir metilmalonil-CoA en succinil-CoA; si falla, se acumula ácido metilmalónico y se altera la mielina (neuropatía, degeneración combinada subaguda). La absorción oral normal depende del factor intrínseco; dosis orales altas se absorben por difusión pasiva (≈1 %).",
  "ind": [
   {
-   "i": "Déficit de B12 y anemia perniciosa",
-   "a": "1.000 mcg IM al día por 1 semana, luego semanal por 4 semanas y mensual de por vida; VO 1.000 a 2.000 mcg al día es una alternativa si no hay síntomas neurológicos graves."
+   "i": "Déficit de vitamina B12 por malabsorción: anemia perniciosa, enfermedad o cirugía digestiva (gastrectomía, resección ileal), Diphyllobothrium latum, neoplasia de páncreas o intestino",
+   "a": "Etiqueta: 100 mcg IM o SC profunda al día por 6 a 7 días; luego 100 mcg en días alternos por 7 dosis; luego cada 3 a 4 días por 2 a 3 semanas más; después 100 mcg mensuales de por vida. Si la absorción intestinal es normal, el tratamiento crónico debe ser oral. En la práctica clínica se usa con frecuencia 1.000 mcg IM al día por 1 semana, luego semanal por 4 semanas y luego mensual (otras fuentes; sin verificar).",
+   "p": "La etiqueta no da una dosis terapéutica pediátrica; solo cita el aporte diario recomendado (0,5 a 3 mcg).",
+   "pr": "Solo IM o SC. No la des IV: casi toda se pierde por la orina. Si se sospecha alergia, la etiqueta sugiere una prueba intradérmica.",
+   "f": "Etiqueta FDA (DailyMed); esquema de 1.000 mcg sin verificar"
+  },
+  {
+   "i": "Déficit de B12 sin síntomas neurológicos graves en paciente que absorbe (dieta vegana, metformina, inhibidores de bomba de protones) o como alternativa a la vía IM",
+   "a": "1.000 a 2.000 mcg VO al día (otras fuentes; sin verificar).",
+   "f": "Sin verificar"
+  },
+  {
+   "i": "Prueba de Schilling (diagnóstica, en desuso)",
+   "a": "1.000 mcg IM como dosis de lavado.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
+  "r": "Sin ajuste de dosis. El inyectable contiene aluminio, que se acumula con uso parenteral prolongado en falla renal.",
   "h": "Sin ajuste.",
-  "e": "Indicada.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "e": "Sin estudios controlados; el requerimiento sube en el embarazo (4 mcg al día de la dieta, según la etiqueta). Trata el déficit si existe.",
+  "l": "Pasa a la leche; requerimiento de 4 mcg al día en lactancia (etiqueta).",
+  "g": "Sin ajuste; el déficit es frecuente por gastritis atrófica."
  },
  "ci": [
-  "Hipersensibilidad a cobalaminas o cobalto",
-  "Neuropatía óptica de Leber"
+  "Sensibilidad al cobalto o a la vitamina B12"
  ],
  "fr": [
-  "Dolor local",
+  "Dolor en el sitio de inyección",
   "Diarrea leve",
-  "Prurito"
+  "Prurito, exantema transitorio",
+  "Sensación de hinchazón"
  ],
  "gr": [
-  "Hipopotasemia al iniciar la corrección de anemia megaloblástica grave",
-  "Reacción alérgica (rara)"
+  "Hipopotasemia grave en las primeras 48 h de tratar anemia megaloblástica intensa",
+  "Anafilaxia tras uso parenteral",
+  "Atrofia óptica en enfermedad de Leber",
+  "Edema pulmonar e insuficiencia cardíaca al inicio del tratamiento",
+  "Trombosis periférica y policitemia vera (reportes)"
  ],
  "it": [
   [
-   "Metformina e IBP",
-   "reducen la absorción oral con el uso prolongado"
+   "Metformina e inhibidores de bomba de protones (uso prolongado)",
+   "Reducen la absorción oral de B12; vigila niveles"
   ],
   [
    "Cloranfenicol",
-   "puede antagonizar la respuesta"
+   "Puede reducir la respuesta hematológica"
+  ],
+  [
+   "Ácido fólico en dosis altas",
+   "Corrige la anemia pero no el daño neurológico por falta de B12"
   ]
  ],
  "pres": [
-  "Ampolla 1.000 mcg/mL",
-  "Tabletas"
+  "Ampolla o vial 1.000 mcg/mL",
+  "Tabletas de 1.000 mcg (suplemento)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de cianocobalamina inyectable 1.000 mcg/mL (DailyMed, Meitheal Pharmaceuticals, abr 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccf5b124-083d-4465-a666-c1bc6e84d630",
+   "b": "indicaciones, esquema de 100 mcg, vía IM o SC, contraindicación, advertencias (Leber, hipopotasemia, anafilaxia, alcohol bencílico, aluminio), embarazo, lactancia, farmacocinética, presentación"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Cobalamina»: por el cobalto que tiene en el centro del anillo de corrina; «ciano» por el grupo cianuro unido al cobalto en esta forma estable (en la hidroxocobalamina es un grupo hidroxilo).",
+ "pk": {
+  "abs": "IM o SC rápida (pico en 1 h). Oral fisiológica con factor intrínseco en íleon terminal; a dosis altas, pasiva",
+  "vm": "Se almacena en el hígado (reservas de años)",
+  "met": "Se convierte en metilcobalamina y adenosilcobalamina",
+  "el": "Renal: 50 a 98 % de una dosis parenteral sale en orina en 48 h (la mayor parte en 8 h), por eso no se da IV"
+ },
+ "pre": "En la enfermedad de Leber temprana (neuropatía óptica hereditaria) puede causar atrofia óptica rápida y grave. Al tratar una anemia megaloblástica grave puede haber hipopotasemia y muerte súbita: vigila el potasio de cerca en las primeras 48 h. Contiene alcohol bencílico (evita en prematuros) y aluminio.",
+ "mon": [
+  "Potasio sérico en las primeras 48 h",
+  "Reticulocitos (pico al 5.º a 7.º día) y hemoglobina",
+  "Hierro y folato (la respuesta puede desenmascarar su déficit)",
+  "Nivel de B12 o ácido metilmalónico"
+ ],
+ "pe": [
+  "Nunca IV: se elimina por la orina antes de servir.",
+  "En anemia megaloblástica grave, mide el potasio a las 24 y 48 h: la producción de glóbulos rojos lo consume.",
+  "La anemia perniciosa necesita tratamiento de por vida.",
+  "No confundas con Cyanokit: es hidroxocobalamina en dosis de gramos para intoxicación por cianuro."
+ ],
  "co": {
   "q": [
    "B03BA01"

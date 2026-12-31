@@ -1,1 +1,171 @@
-{"id":"bicalutamida","n":"Bicalutamida","g":["Bicalutamida","Bicalutamide","Casodex"],"atc":["L02BB03"],"cl":"Antiandrógeno no esteroideo","mc":"antiandrogeno","us":["prostata_ca"],"es":["urologia","medint"],"via":["vo"],"al":["hepatotox","cyp"],"et":"El sufijo «-lutamida» marca a los antiandrógenos no esteroideos (flutamida, bicalutamida, enzalutamida).","mech":"Antagonista competitivo del receptor de andrógenos: impide que la testosterona y la DHT activen el receptor en las células prostáticas. No baja la testosterona, por eso se combina con un análogo de la LHRH (o con castración quirúrgica) y ayuda a evitar el brote inicial de testosterona.","pk":{"abs":"Buena; la comida no la modifica","vm":"~5,8 días","met":"Hígado: oxidación y glucuronidación","el":"Heces y orina"},"ind":[{"i":"Cáncer de próstata metastásico (estadio D2) en combinación con análogo de LHRH","a":"50 mg VO una vez al día, junto con el análogo de LHRH o tras castración quirúrgica.","p":"No indicada en niños."}],"aj":{"r":"Sin ajuste.","h":"Precaución en hepatopatía moderada a grave (se acumula). Suspender si ALT >2 × LSN o hay ictericia.","e":"Contraindicada en mujeres: puede dañar al feto.","l":"No indicada.","g":"Sin ajuste."},"ci":["Hipersensibilidad a bicalutamida","Mujeres, sobre todo embarazadas"],"fr":["Sofocos (53 %)","Ginecomastia y dolor mamario","Astenia","Estreñimiento o diarrea","Náuseas","Anemia","Aumento de transaminasas"],"gr":["Hepatotoxicidad grave, rara y a veces fatal","Enfermedad pulmonar intersticial","Hiperglucemia con análogos de LHRH","Fotosensibilidad"],"it":[["Warfarina","Se desplaza de la albúmina; sube el INR, vigilar"],["Sustratos de CYP3A4 (midazolam)","Posible aumento leve de su nivel"]],"mon":["Transaminasas: basal, cada mes durante los primeros 4 meses y luego de forma periódica","PSA","INR si toma warfarina","Glucemia","Tos o disnea nuevas"],"pre":"Vigila el hígado los primeros 4 meses. Para el paciente con pareja fértil, anticoncepción hasta 130 días tras la última dosis.","pres":["Tabletas 50 mg"],"com":["Casodex"],"pe":["Se inicia junto con el análogo de LHRH (o antes) para cubrir el brote de testosterona.","La dosis de 150 mg como monoterapia no está aprobada en EE. UU.; revisa lo que acepta tu servicio.","Su vida media de días permite una toma diaria constante."],"v":{"d":1,"f":1,"s":1},"src":[{"t":"Etiqueta de Casodex (drugs.com)","u":"https://www.drugs.com/pro/casodex.html","b":"dosis, farmacología, seguridad"}],"rev":"2026-10-28","co":{"q":["L02BB03"],"fecha":"2026-10-16","f":"Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16","n":7,"np":15,"pres":["Tableta recubierta 50 mg","Tableta 150 mg","Tableta cubierta con pelicula 150 mg","Tableta 50 mg","Tableta cubierta con pelicula 50 mg"],"m":["Bicalex® 50 mg tabletas recubiertas (Laboratorios Legrand)","Lutamidal® 150 (Asofarma De Mexico De C.V)","Hb oncoprost® 150 mg tabletas recubiertas (Hb Human Bioscience)","Tamida® 50mg (Eurofarma Colombia)","Bicahet® 150 mg (Hetero Labs Limitedunit)","Lutamidal® 50 (Asofarma De México S. A. De C.V)","Bicahet® 50 mg (Hetero Labs)"],"mas":0,"nota":"Un registro vigente no garantiza que el producto se esté vendiendo hoy."}}
+{
+ "id": "bicalutamida",
+ "n": "Bicalutamida",
+ "g": [
+  "Bicalutamida",
+  "Bicalutamide",
+  "Casodex"
+ ],
+ "atc": [
+  "L02BB03"
+ ],
+ "cl": "Antiandrógeno no esteroideo",
+ "mc": "antiandrogeno",
+ "us": [
+  "prostata_ca"
+ ],
+ "es": [
+  "urologia",
+  "medint"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "hepatotox",
+  "cyp"
+ ],
+ "et": "El sufijo «-lutamida» marca a los antiandrógenos no esteroideos (flutamida, bicalutamida, enzalutamida).",
+ "mech": "Antagonista competitivo del receptor de andrógenos: impide que la testosterona y la DHT activen el receptor en las células prostáticas. No baja la testosterona, por eso se combina con un análogo de la LHRH (o con castración quirúrgica) y ayuda a evitar el brote inicial de testosterona.",
+ "pk": {
+  "abs": "Buena; la comida no la modifica",
+  "vm": "~5,8 días",
+  "met": "Hígado: oxidación y glucuronidación",
+  "el": "Heces y orina"
+ },
+ "ind": [
+  {
+   "i": "Cáncer de próstata metastásico (avanzado, estadio D2), en combinación con un análogo de LHRH o con castración quirúrgica (bloqueo androgénico combinado)",
+   "a": "50 mg VO una vez al día, con o sin comida. Iniciar al mismo tiempo que el análogo de LHRH (etiqueta FDA) o 3 días antes (ficha técnica española), para cubrir el brote inicial de testosterona; con castración quirúrgica, desde el mismo momento.",
+   "p": "No indicada en niños; contraindicada en menores de 18 años (ficha técnica española).",
+   "f": "Etiqueta FDA (Casodex); ficha técnica AEMPS (Casodex, jun 2020)"
+  },
+  {
+   "i": "Cáncer de próstata localmente avanzado con alto riesgo de progresión, como monoterapia o adyuvante tras prostatectomía radical o radioterapia (aprobado en Europa y otros países; no en Estados Unidos)",
+   "a": "150 mg VO una vez al día (tres tabletas de 50 mg o una de 150 mg) por al menos 2 años o hasta progresión. En cáncer localizado sin enfermedad avanzada el balance beneficio-riesgo de 150 mg es desfavorable.",
+   "f": "Ficha técnica AEMPS (Casodex, jun 2020)"
+  },
+  {
+   "i": "Prevención del brote de testosterona («flare») al iniciar un agonista de LHRH en cáncer de próstata avanzado (uso por guía)",
+   "a": "50 mg VO al día iniciados el mismo día o unos días antes del agonista y mantenidos unas 2 a 4 semanas (duración sin verificar en guía).",
+   "f": "Ficha técnica AEMPS (inicio 3 días antes); duración sin verificar"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste. Sin experiencia con depuración <30 mL/min: usar con precaución (ficha técnica española).",
+  "h": "Sin ajuste en falla hepática leve. Puede acumularse en falla moderada a grave: precaución. Suspender si ALT >2 veces el límite superior o hay ictericia (etiqueta FDA).",
+  "e": "Contraindicada en mujeres: puede dañar al feto.",
+  "l": "No indicada.",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "Hipersensibilidad a bicalutamida o excipientes",
+  "Mujeres (incluidos embarazo y lactancia)",
+  "Niños y adolescentes menores de 18 años",
+  "Uso con terfenadina, astemizol o cisaprida (ficha técnica española)"
+ ],
+ "fr": [
+  "Sofocos (53 %)",
+  "Ginecomastia y dolor mamario",
+  "Astenia",
+  "Estreñimiento o diarrea",
+  "Náuseas",
+  "Anemia",
+  "Aumento de transaminasas"
+ ],
+ "gr": [
+  "Hepatotoxicidad grave, rara y a veces fatal",
+  "Enfermedad pulmonar intersticial",
+  "Hiperglucemia con análogos de LHRH",
+  "Fotosensibilidad",
+  "Prolongación del QT por la deprivación androgénica",
+  "Más riesgo cardiovascular con 150 mg en cardiopatía"
+ ],
+ "it": [
+  [
+   "Warfarina y otros cumarínicos",
+   "Aumenta el INR y el riesgo de sangrado; vigilar INR de cerca y ajustar."
+  ],
+  [
+   "Sustratos de CYP3A4 (midazolam, ciclosporina, antagonistas del calcio)",
+   "La bicalutamida inhibe CYP3A4: el midazolam sube hasta 80 %; vigilar niveles de ciclosporina."
+  ],
+  [
+   "Terfenadina, astemizol, cisaprida",
+   "Contraindicados (QT)."
+  ],
+  [
+   "Cimetidina y ketoconazol",
+   "Pueden subir los niveles de bicalutamida."
+  ],
+  [
+   "Fármacos que prolongan el QT (antiarrítmicos IA y III, metadona, moxifloxacino, antipsicóticos)",
+   "Evaluar con cuidado por riesgo de torsade de pointes."
+  ]
+ ],
+ "mon": [
+  "Transaminasas: basal, cada mes durante los primeros 4 meses y luego de forma periódica",
+  "PSA",
+  "INR si toma warfarina",
+  "Glucemia",
+  "Tos o disnea nuevas"
+ ],
+ "pre": "Vigila el hígado los primeros 4 meses. Para el paciente con pareja fértil, anticoncepción hasta 130 días tras la última dosis.",
+ "pres": [
+  "Tabletas 50 mg",
+  "Tabletas 150 mg (registradas en Colombia)"
+ ],
+ "com": [
+  "Casodex"
+ ],
+ "pe": [
+  "Se inicia junto con el análogo de LHRH (o antes) para cubrir el brote de testosterona.",
+  "La dosis de 150 mg como monoterapia está aprobada en Europa (y registrada en Colombia) para cáncer localmente avanzado de alto riesgo, no en Estados Unidos.",
+  "Su vida media de días permite una toma diaria constante."
+ ],
+ "v": {
+  "d": 0,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Casodex (drugs.com)",
+   "u": "https://www.drugs.com/pro/casodex.html",
+   "b": "dosis, farmacología, seguridad"
+  },
+  {
+   "t": "Ficha técnica de Casodex 50 mg (AEMPS, CIMA, revisada jun 2020)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/61055/FichaTecnica.html",
+   "b": "indicación de 150 mg en enfermedad localmente avanzada, inicio 3 días antes del análogo, poblaciones especiales, contraindicaciones, QT, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "co": {
+  "q": [
+   "L02BB03"
+  ],
+  "fecha": "2026-10-16",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
+  "n": 7,
+  "np": 15,
+  "pres": [
+   "Tableta recubierta 50 mg",
+   "Tableta 150 mg",
+   "Tableta cubierta con pelicula 150 mg",
+   "Tableta 50 mg",
+   "Tableta cubierta con pelicula 50 mg"
+  ],
+  "m": [
+   "Bicalex® 50 mg tabletas recubiertas (Laboratorios Legrand)",
+   "Lutamidal® 150 (Asofarma De Mexico De C.V)",
+   "Hb oncoprost® 150 mg tabletas recubiertas (Hb Human Bioscience)",
+   "Tamida® 50mg (Eurofarma Colombia)",
+   "Bicahet® 150 mg (Hetero Labs Limitedunit)",
+   "Lutamidal® 50 (Asofarma De México S. A. De C.V)",
+   "Bicahet® 50 mg (Hetero Labs)"
+  ],
+  "mas": 0,
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ }
+}

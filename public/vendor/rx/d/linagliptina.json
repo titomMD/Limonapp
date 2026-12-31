@@ -22,22 +22,30 @@
   "vo"
  ],
  "al": [],
- "mech": "Inhibidor de DPP-4 de eliminación casi total por vía biliar: no necesita ajuste renal.",
+ "mech": "Inhibidor de DPP-4 que prolonga la acción de GLP-1 y GIP: más insulina y menos glucagón solo cuando la glucosa está alta. Se une con mucha afinidad a la enzima y se elimina sobre todo sin cambios por vía enterohepática (bilis y heces), por eso no necesita ajuste renal.",
  "ind": [
   {
-   "i": "Diabetes mellitus tipo 2",
-   "a": "5 mg VO una vez al día."
+   "i": "Diabetes mellitus tipo 2 en adultos (adyuvante de dieta y ejercicio)",
+   "a": "5 mg VO una vez al día, con o sin comida. Sin ajuste en falla renal (incluida grave) ni hepática. Con insulina o sulfonilurea puede hacer falta bajar la dosis de estas.",
+   "p": "No establecida en niños: un estudio de 26 semanas en 10 a 17 años no mostró eficacia (etiqueta).",
+   "f": "Etiqueta FDA (2023)"
+  },
+  {
+   "i": "Hiperglucemia leve en el paciente hospitalizado o en el posoperatorio (uso según ADA 2026)",
+   "a": "ADA 2026 permite considerar un inhibidor de DPP-4 en la hiperglucemia posoperatoria leve; 5 mg una vez al día, sin ajuste renal. Para hiperglucemia moderada o grave se prefiere insulina.",
+   "f": "ADA Standards of Care 2026 (resumen de cambios)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste, incluida falla renal grave; con falla grave más insulina hubo más hipoglucemia (etiqueta).",
+  "h": "Sin ajuste (etiqueta).",
+  "e": "Datos humanos limitados; sin efectos en el desarrollo en animales (etiqueta).",
+  "l": "Se desconoce si pasa a la leche humana (pasa en ratas); sopesa riesgo y beneficio (etiqueta).",
+  "g": "Sin diferencias de seguridad ni eficacia (etiqueta)."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la linagliptina o a un excipiente (anafilaxia, angioedema, urticaria, hiperreactividad bronquial)",
+  "No usar en diabetes tipo 1 (limitación); no estudiada en antecedente de pancreatitis"
  ],
  "fr": [
   "Nasofaringitis",
@@ -45,25 +53,65 @@
   "Diarrea"
  ],
  "gr": [
-  "Pancreatitis",
-  "Penfigoide ampolloso"
+  "Pancreatitis aguda, incluso mortal",
+  "Hipersensibilidad grave: anafilaxia, angioedema, dermatitis exfoliativa",
+  "Artralgia grave e incapacitante",
+  "Penfigoide ampolloso",
+  "Insuficiencia cardíaca (visto con otros dos inhibidores de DPP-4)",
+  "Hipoglucemia con insulina o secretagogos"
  ],
  "it": [
   [
-   "Rifampicina",
-   "baja los niveles"
+   "Rifampicina y otros inductores potentes de P-gp o CYP3A4",
+   "Bajan mucho la exposición: usa otra alternativa"
+  ],
+  [
+   "Insulina y sulfonilureas",
+   "Más hipoglucemia: puede hacer falta bajar su dosis"
   ]
  ],
  "pres": [
-  "Tabletas 5 mg"
+  "Tabletas 5 mg",
+  "Combinación fija con metformina (2,5/850 y 2,5/1.000 mg) y con empagliflozina"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Tradjenta, linagliptina (FDA, Boehringer Ingelheim, jun 2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/201280s027lbl.pdf",
+   "b": "indicación, dosis, ajuste renal y hepático, contraindicaciones, advertencias, interacciones, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Summary of Revisions: Standards of Care in Diabetes 2026 (ADA, Diabetes Care, dic 2025)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690167",
+   "b": "inhibidor de DPP-4 en hiperglucemia posoperatoria leve"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«-gliptina», sufijo de los inhibidores de DPP-4; «lina-» es el prefijo propio.",
+ "pk": {
+  "abs": "Biodisponibilidad de unos 30 %, con o sin comida",
+  "vm": "Vida media terminal de unos 200 h (unión fuerte a la DPP-4), pero vida media de acumulación de unos 11 h: dosis una vez al día",
+  "met": "Metabolismo menor (90 % se elimina sin cambios)",
+  "el": "80 % enterohepática (heces) y 5 % en orina"
+ },
+ "mon": [
+  "HbA1c",
+  "Dolor abdominal intenso (pancreatitis), ampollas en piel"
+ ],
+ "com": [
+  "Trayenta",
+  "Tradjenta",
+  "Jentadueto (con metformina)"
+ ],
+ "pe": [
+  "Es la gliptina de elección en enfermedad renal crónica avanzada o diálisis: no se ajusta.",
+  "La combinación con metformina sí exige revisar la TFGe por la metformina."
+ ],
  "co": {
   "q": [
    "A10BH05"

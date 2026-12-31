@@ -25,57 +25,118 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Agonista β1 (y algo β2): aumenta el gasto cardíaco y baja la resistencia vascular sistémica. Útil en choque cardiogénico y bajo gasto con presión adecuada.",
+ "mech": "Agonista directo de los receptores β1 del corazón, con efecto β2 y α1 leve. Aumenta la contractilidad y el gasto cardíaco con un efecto cronotrópico e hipotensor menor que el de otras catecolaminas, y baja un poco la resistencia vascular sistémica. A diferencia de la dopamina, no libera noradrenalina endógena.",
  "ind": [
   {
-   "i": "Choque cardiogénico y falla cardíaca descompensada con bajo gasto",
-   "a": "Infusión de 2 a 20 mcg/kg/min; iniciar con 2 a 5 mcg/kg/min y titular según el gasto, la perfusión y los efectos adversos.",
-   "p": "Igual por kg."
+   "i": "Apoyo inotrópico de corta duración en descompensación cardíaca por contractilidad deprimida (enfermedad cardíaca orgánica o cirugía cardíaca)",
+   "a": "Infusión IV continua. Inicio 0,5 a 1 mcg/kg/min y titula cada pocos minutos según presión, diuresis, ectopia, frecuencia cardíaca y, si se tiene, gasto cardíaco o presión en cuña. Rango óptimo habitual 2 a 20 mcg/kg/min; rara vez se han necesitado hasta 40 mcg/kg/min. La experiencia controlada no pasa de 48 h. Corrige antes la hipovolemia.",
+   "p": "La etiqueta describe que aumenta el gasto y la presión en todas las edades pediátricas, por lo general a velocidades más bajas que las que dan taquicardia, pero no da una dosis distinta. En prematuros sube menos la presión que la dopamina. En la práctica se usa el mismo rango por kg, 2 a 20 mcg/kg/min (sin verificar).",
+   "pr": "Diluye hasta al menos 50 mL. Compatible con dextrosa al 5 %, solución salina 0,9 %, dextrosa en salina, dextrosa al 10 %, Ringer lactato y dextrosa en Ringer lactato. Concentraciones de 500, 1.000 o 2.000 mcg/mL (hasta 5.000 mcg/mL). Ejemplo: 250 mg en 250 mL = 1.000 mcg/mL. Cálculo: mL/h = dosis (mcg/kg/min) x peso (kg) x 60 / concentración (mcg/mL). Usa la mezcla en 24 h. Bomba de infusión.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Choque cardiogénico, puente a revascularización, asistencia mecánica o trasplante, y falla cardíaca estadio D (incluida infusión paliativa domiciliaria) (uso fuera de etiqueta, según StatPearls y guías de falla cardíaca)",
+   "a": "Mismo rango: inicia 0,5 a 1 (o 2,5 a 5) mcg/kg/min y sube según respuesta; rango alto 5 a 20 mcg/kg/min, máximo 40 mcg/kg/min.",
+   "p": "Ver la indicación anterior.",
+   "f": "StatPearls"
+  },
+  {
+   "i": "Estrés farmacológico en ecocardiografía de estrés cuando el paciente no puede hacer ejercicio (uso fuera de etiqueta, según StatPearls)",
+   "a": "Inicia 5 mcg/kg/min y sube 10 mcg/kg/min cada 3 a 5 min hasta la frecuencia cardíaca objetivo. Los protocolos de laboratorio de eco suelen llegar a 40 mcg/kg/min y agregar atropina si no se alcanza la frecuencia (sin verificar).",
+   "f": "StatPearls"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Se usa si es necesario.",
-  "l": "Evitar mientras sea posible.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Categoría B: estudios en animales sin daño fetal y sin estudios adecuados en humanos; úsala si es claramente necesaria.",
+  "l": "Se desconoce si pasa a la leche. La etiqueta pide precaución y suspender la lactancia mientras la madre la necesite.",
+  "g": "Sin diferencias en los estudios (49 % tenía ≥65 años), pero inicia en la parte baja del rango."
  },
  "ci": [
-  "Estenosis subaórtica hipertrófica idiopática",
-  "Hipersensibilidad a sulfitos (relativa)"
+  "Estenosis subaórtica hipertrófica idiopática (miocardiopatía hipertrófica obstructiva)",
+  "Hipersensibilidad previa a la dobutamina",
+  "Precaución: alergia a sulfitos (contiene metabisulfito)"
  ],
  "fr": [
-  "Taquicardia",
-  "Palpitaciones",
-  "Cefalea",
-  "Temblor"
+  "Aumento de la presión sistólica de 10 a 20 mmHg y de la frecuencia de 5 a 10 lpm",
+  "Extrasístoles ventriculares (≈5 %)",
+  "Náuseas, cefalea, dolor torácico, palpitaciones, disnea (1 a 3 %)",
+  "Flebitis en el sitio de infusión"
  ],
  "gr": [
-  "Taquiarritmias y fibrilación auricular rápida",
-  "Hipotensión por vasodilatación",
-  "Isquemia miocárdica",
-  "Taquifilaxia (tolerancia) tras 72 h"
+  "Taquicardia marcada (≥30 lpm en ≈10 %) e hipertensión (≥50 mmHg en ≈7,5 %)",
+  "Fibrilación auricular con respuesta ventricular rápida (facilita la conducción AV)",
+  "Ectopia ventricular y, rara vez, taquicardia ventricular",
+  "Hipotensión (rara)",
+  "Hipopotasemia leve",
+  "Reacciones alérgicas por sulfitos (anafilaxia, broncoespasmo), eosinofilia, fiebre",
+  "Isquemia miocárdica (seguridad no establecida tras infarto agudo)"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "contrarrestan el efecto"
+   "Pueden anular su efecto y subir la resistencia periférica"
   ],
   [
-   "Anestésicos halogenados",
-   "arritmias"
+   "Nitroprusiato",
+   "Combinados dan más gasto y menor presión en cuña que cada uno solo"
+  ],
+  [
+   "Anestésicos halogenados (ciclopropano, halotano)",
+   "Más riesgo de arritmias ventriculares (otras fuentes)"
+  ],
+  [
+   "IMAO (fenelzina) y dihidroergotamina",
+   "Respuesta presora exagerada; evitar (StatPearls)"
   ]
  ],
  "pres": [
-  "Ampolla 250 mg/20 mL"
+  "Vial 250 mg/20 mL (12,5 mg/mL) para diluir",
+  "Bolsa premezclada en dextrosa al 5 % (1, 2 o 4 mg/mL) (otra etiqueta)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de dobutamina inyectable (DailyMed, Hikma Pharmaceuticals USA, jul 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74ba9408-17d3-48ac-be0b-a4fee9e7a1a5",
+   "b": "indicación, dosis, dilución, uso pediátrico, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética, presentación"
+  },
+  {
+   "t": "Dobutamine (StatPearls, NCBI Bookshelf, 2024)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK470431/",
+   "b": "usos fuera de etiqueta (choque cardiogénico, estadio D, eco de estrés), dosis de eco de estrés, contraindicaciones, monitoreo"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Dobutamina» se formó a partir de «dopamina» (dihidroxifenil + amina), con la sílaba «-but-» por el grupo butilo que lleva en su cadena lateral.",
+ "pk": {
+  "abs": "Solo IV; inicio en 1 a 2 min y efecto máximo hasta 10 min después de cada cambio de velocidad",
+  "vm": "≈2 min",
+  "met": "Metilación por COMT y conjugación (3-O-metildobutamina, inactiva)",
+  "el": "Renal (conjugados)"
+ },
+ "prep": "Vial de 20 mL con 250 mg (12,5 mg/mL); contiene metabisulfito de sodio. Siempre se diluye antes de infundir. No la mezcles con bicarbonato de sodio ni otras soluciones alcalinas fuertes, ni con otros fármacos en la misma mezcla. Usa la dilución en 24 h. La solución puede tomar un color rosado leve por oxidación sin perder potencia (otras fuentes).",
+ "mon": [
+  "ECG continuo y presión arterial",
+  "Gasto cardíaco y presión en cuña si se tienen",
+  "Diuresis y perfusión",
+  "Potasio sérico",
+  "En FA: frecuencia ventricular (considera digitalizar antes)"
+ ],
+ "pre": "Corrige la hipovolemia antes de iniciarla. En fibrilación auricular puede acelerar la respuesta ventricular. No mejora el gasto si hay obstrucción mecánica importante (estenosis aórtica grave). Contiene sulfitos. No está demostrada para el tratamiento prolongado de la falla cardíaca.",
+ "com": [
+  "Dobutrex"
+ ],
+ "pe": [
+  "Es un inotrópico, no un vasopresor: si hay hipotensión franca, suele necesitar noradrenalina al lado.",
+  "Con betabloqueador previo puede no funcionar: ahí la milrinona actúa por otra vía.",
+  "Si la frecuencia o la ectopia suben mucho, bajar la velocidad suele bastar."
+ ],
  "co": {
   "q": [
    "C01CA07"

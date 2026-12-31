@@ -1,0 +1,147 @@
+{
+ "id": "clozapina",
+ "n": "Clozapina",
+ "g": [
+  "Clozapina",
+  "Clozaril",
+  "Leponex"
+ ],
+ "atc": [
+  "N05AH02"
+ ],
+ "cl": "Antipsicótico atípico (dibenzodiazepina) para esquizofrenia resistente",
+ "mc": "antipsi_atip",
+ "us": [
+  "psicosis"
+ ],
+ "es": [
+  "psiq",
+  "neuro"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "neutropenia",
+  "convulsiones",
+  "hipotension",
+  "cardiotox",
+  "qt",
+  "anticolinergico",
+  "depresor_snc"
+ ],
+ "et": "El sufijo «-apina» agrupa a los antipsicóticos tricíclicos con anillo diazepina, oxazepina o tiazepina (olanzapina, quetiapina); «cloz-» alude al átomo de cloro de su molécula.",
+ "mech": "Antagonista débil de D2 y potente de 5-HT2A, con bloqueo de D4, H1, alfa1 y muscarínicos. Ocupa poco el receptor D2 y se suelta rápido, por eso casi no da efectos extrapiramidales ni sube la prolactina, y es el único antipsicótico con eficacia demostrada en esquizofrenia resistente. El bloqueo H1, alfa1 y muscarínico explica la sedación, la hipotensión y el estreñimiento.",
+ "pk": {
+  "abs": "Oral; pico medio 2,5 h (1 a 6 h); la comida no cambia la biodisponibilidad",
+  "vm": "Media 8 h tras dosis única y 12 h en estado estable (4 a 66 h)",
+  "met": "Hepático, sobre todo CYP1A2 (también CYP2D6 y CYP3A4); unión a proteínas ≈97 %",
+  "el": "≈50 % en orina y 30 % en heces, como metabolitos"
+ },
+ "ind": [
+  {
+   "i": "Esquizofrenia resistente a tratamiento (fracaso de antipsicóticos estándar a dosis y tiempo adecuados)",
+   "a": "Inicia 12,5 mg una o dos veces al día. Sube la dosis diaria 25 a 50 mg al día si se tolera, hasta 300 a 450 mg al día divididos (150 a 225 mg cada 12 h) al final de 2 semanas; después, aumentos de hasta 100 mg una o dos veces por semana. Máximo 900 mg al día (450 mg cada 12 h). Solo inicia si el RAN basal es ≥1.500/µL (≥1.000/µL en neutropenia étnica benigna). Si se interrumpe 2 días o más, reinicia con 12,5 mg una o dos veces al día. Retiro planeado: baja en 1 a 2 semanas.",
+   "p": "No aprobada en niños.",
+   "f": "Etiqueta FDA (Clozaril, 2025)"
+  },
+  {
+   "i": "Reducción del riesgo de conducta suicida recurrente en esquizofrenia o trastorno esquizoafectivo",
+   "a": "Misma titulación y mismos requisitos de RAN que en la esquizofrenia resistente.",
+   "p": "No aprobada en niños.",
+   "f": "Etiqueta FDA (Clozaril)"
+  }
+ ],
+ "aj": {
+  "r": "Puede necesitarse una dosis menor en insuficiencia renal.",
+  "h": "Puede necesitarse una dosis menor en insuficiencia hepática.",
+  "e": "Sin estudios humanos adecuados (animales sin daño fetal). La exposición en el tercer trimestre puede dar síntomas extrapiramidales o de abstinencia en el recién nacido.",
+  "l": "Pasa a la leche: decide entre suspender la lactancia o el fármaco.",
+  "g": "Más mortalidad en ancianos con psicosis por demencia (no aprobada para ese uso). Metabolizadores lentos de CYP2D6: puede necesitarse dosis menor."
+ },
+ "ci": [
+  "Antecedente de agranulocitosis o neutropenia grave inducida por clozapina",
+  "Hipersensibilidad a la clozapina"
+ ],
+ "fr": [
+  "Sedación",
+  "Sialorrea",
+  "Estreñimiento",
+  "Taquicardia y mareo",
+  "Aumento de peso",
+  "Fiebre transitoria en las primeras 3 semanas"
+ ],
+ "gr": [
+  "Neutropenia grave y agranulocitosis con infección mortal (recuadro)",
+  "Hipotensión ortostática, bradicardia, síncope y paro cardíaco, sobre todo en la titulación (recuadro)",
+  "Convulsiones dependientes de la dosis (recuadro)",
+  "Miocarditis, pericarditis y miocardiopatía, a veces mortales (recuadro)",
+  "Íleo paralítico, obstrucción e impactación fecal, a veces mortales",
+  "Hiperglucemia, dislipidemia, aumento de peso",
+  "Prolongación del QT",
+  "Síndrome neuroléptico maligno",
+  "Tromboembolismo pulmonar, eosinofilia"
+ ],
+ "it": [
+  [
+   "Inhibidores potentes de CYP1A2 (fluvoxamina, ciprofloxacino, enoxacino)",
+   "Usa un tercio de la dosis de clozapina; vuelve a la dosis previa al suspenderlos"
+  ],
+  [
+   "Inhibidores moderados o débiles de CYP1A2 (anticonceptivos orales, cafeína) y de CYP2D6 o CYP3A4",
+   "Vigila y considera bajar la dosis"
+  ],
+  [
+   "Tabaco (inductor de CYP1A2)",
+   "Fumar baja los niveles; al dejar de fumar suben: revisa la dosis"
+  ],
+  [
+   "Inductores potentes de CYP3A4 (carbamazepina, fenitoína, rifampicina, hierba de San Juan)",
+   "No recomendado; si se suspende el inductor, baja la clozapina"
+  ],
+  [
+   "Fármacos que prolongan el QT",
+   "Precaución"
+  ]
+ ],
+ "mon": [
+  "RAN (población general): basal; semanal los 6 primeros meses, cada 2 semanas del mes 7 al 12 y mensual desde el mes 13. Confirma en 24 h un RAN inicial <1.500/µL.\nRAN (/µL) | Conducta | Frecuencia\n≥1.500 | Continuar | Esquema habitual\n1.000 a 1.499 | Continuar | Tres veces por semana hasta ≥1.500\n500 a 999 | Interrumpir; hematología; reanudar con ≥1.000 | Diario hasta ≥1.000, luego tres por semana\n<500 | Suspender; hematología | Diario; reanudar solo si el beneficio supera el riesgo",
+  "Neutropenia étnica benigna: continuar con RAN ≥1.000/µL; de 500 a 999, interconsulta a hematología y control tres veces por semana; <500, suspender",
+  "Síntomas de miocarditis (taquicardia, dolor torácico, disnea, fiebre)",
+  "Hábito intestinal: trata el estreñimiento temprano",
+  "Glucosa, lípidos y peso",
+  "Presión de pie y acostado en la titulación; ECG"
+ ],
+ "ant": "No hay antídoto; soporte. Si se suspende por neutropenia, control hematológico estrecho.",
+ "pre": "Recuadro: neutropenia grave, hipotensión ortostática con bradicardia y síncope, convulsiones, miocarditis y miocardiopatía, y más mortalidad en ancianos con demencia. Empieza con 12,5 mg y titula despacio; no inicies con RAN <1.500/µL. Al suspender de golpe vigila recaída psicótica y rebote colinérgico (sudoración, cefalea, náuseas, diarrea).",
+ "pres": [
+  "Tabletas 25 mg y 100 mg"
+ ],
+ "com": [
+  "Clozaril",
+  "Leponex"
+ ],
+ "pe": [
+  "Pregunta siempre si fuma: dejar el cigarrillo (por ejemplo al hospitalizarse) puede subir mucho los niveles.",
+  "El estreñimiento por clozapina mata: pregúntalo en cada control.",
+  "Fiebre en las primeras semanas: descarta neutropenia, miocarditis y síndrome neuroléptico maligno."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Clozaril (clozapina) (FDA, rev. 06/2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019758Orig1s107lbl.pdf",
+   "b": "recuadro, titulación, tablas de monitoreo de RAN (población general y neutropenia étnica benigna), farmacocinética, presentaciones"
+  },
+  {
+   "t": "Etiqueta de Clozaril (DailyMed, TYA, rev. 09/2014)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cf63b13-48b2-4b07-b241-617725b52f6b",
+   "b": "indicaciones, reinicio, interacciones CYP1A2 y CYP3A4, advertencias, embarazo, lactancia"
+  }
+ ],
+ "rev": "2026-12-30"
+}

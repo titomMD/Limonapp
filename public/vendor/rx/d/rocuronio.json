@@ -29,55 +29,128 @@
  "mech": "Aminoesteroide que compite con la acetilcolina en la placa neuromuscular. Es el relajante de inicio más rápido entre los no despolarizantes y el alternativo a la succinilcolina en la secuencia rápida; el sugammadex lo revierte con rapidez.",
  "ind": [
   {
-   "i": "Intubación orotraqueal",
-   "a": "0,6 mg/kg IV (anestesia habitual) o 1 a 1,2 mg/kg IV en secuencia rápida.",
-   "p": "0,6 a 1,2 mg/kg IV, igual que en adultos."
+   "i": "Intubación de secuencia rápida",
+   "a": "0,6 a 1,2 mg/kg IV en bolo (peso real en obesos). Con 1,2 mg/kg: ≥80 % de bloqueo en ≈0,7 min y duración clínica mediana de 67 min (38 a 160); en ≥65 años, 94 min. En urgencias se suele usar 1 a 1,2 mg/kg para lograr condiciones parecidas a la succinilcolina. Con ascitis puede necesitarse una dosis inicial mayor.",
+   "p": "La etiqueta FDA no recomienda la secuencia rápida en niños. Perth Children's Hospital (mayores de 1 mes, a término): 1 a 1,2 mg/kg IV (uso fuera de etiqueta); en niños con sobrepeso calcular con peso ajustado.",
+   "k": {
+    "lo": 1,
+    "hi": 1.2,
+    "int": "dosis única (secuencia rápida, uso fuera de etiqueta)",
+    "maxd": "sin tope fijo"
+   },
+   "pr": "Bolo IV sin diluir (10 mg/mL). Lavar la línea antes y después: precipita con soluciones alcalinas (tiopental) y es incompatible con vancomicina, furosemida, anfotericina y dexametasona.",
+   "f": "Etiqueta FDA (DailyMed); Perth Children's Hospital 2024 (pediatría)"
   },
   {
-   "i": "Mantenimiento",
-   "a": "0,1 a 0,2 mg/kg IV según monitoreo de bloqueo neuromuscular, o infusión de 5 a 12 mcg/kg/min.",
-   "p": "Igual por kg."
+   "i": "Intubación programada en anestesia general",
+   "a": "0,6 mg/kg IV (0,45 mg/kg es aceptable). Con 0,6 mg/kg: ≥80 % de bloqueo en ≈1 min y duración clínica mediana de 31 min (15 a 85); en ≥65 años, 46 min.",
+   "p": "0,6 mg/kg IV (0,45 mg/kg según técnica y edad). Bloqueo máximo en 0,4 a 1 min; reaparición de T3 a los 37 a 60 min según edad (más larga en lactantes de 28 días a 3 meses).",
+   "k": {
+    "lo": 0.45,
+    "hi": 0.6,
+    "int": "dosis única de intubación",
+    "maxd": "sin tope fijo en la etiqueta"
+   },
+   "pr": "Bolo IV.",
+   "f": "Etiqueta FDA (DailyMed, rocuronio)"
+  },
+  {
+   "i": "Mantenimiento de la relajación (bolos)",
+   "a": "0,1, 0,15 o 0,2 mg/kg IV al 25 % de recuperación de T1 (dan ≈12, 17 o 24 min más de bloqueo). Dar solo cuando haya recuperación evidente.",
+   "p": "Con sevoflurano o isoflurano: 0,15 mg/kg al reaparecer T3, en todas las edades. Con halotano: 0,075 a 0,125 mg/kg.",
+   "f": "Etiqueta FDA (DailyMed, rocuronio)"
+  },
+  {
+   "i": "Infusión continua (cirugía; relajación en ventilación mecánica)",
+   "a": "Iniciar 10 a 12 mcg/kg/min solo cuando empiece la recuperación espontánea tras la dosis de intubación; titular con estimulador de nervio periférico. Reducir 30 a 50 % con isoflurano o enflurano en estado estable.",
+   "p": "Con sevoflurano o isoflurano: 7 a 10 mcg/kg/min al reaparecer T2. Con halotano: iniciar 12 mcg/kg/min.",
+   "pr": "Diluir hasta 5 mg/mL máximo en SSN 0,9 %, DAD 5 %, agua estéril, Lactato de Ringer o DAD 5 % en SSN; estable 24 h. Concentraciones habituales 0,5, 1 o 5 mg/mL.",
+   "f": "Etiqueta FDA (DailyMed, rocuronio)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste de la dosis de intubación; el efecto puede durar más.",
-  "h": "El efecto dura más: monitorear.",
-  "e": "Se usa en cesárea.",
-  "l": "Compatible.",
-  "g": "Mayor duración del efecto: monitorear."
+  "r": "Dosis habitual. La duración no se prolonga en promedio, pero la variabilidad es grande (22 a 90 min).",
+  "h": "Usa con precaución: duración más larga (0,6 mg/kg en cirrosis: mediana 60 min frente a 42 min). Con ascitis puede hacer falta mayor dosis inicial en secuencia rápida.",
+  "e": "Usar solo si el beneficio lo justifica. La etiqueta NO lo recomienda para la inducción de secuencia rápida en cesárea (condiciones de intubación pobres en algunas pacientes y APGAR bajo).",
+  "l": "Sin datos en la etiqueta (sin verificar).",
+  "g": "≥65 años: duración algo mayor (0,6 mg/kg: mediana 46 min; 1,2 mg/kg: 94 min) y más riesgo de parálisis residual."
  },
  "ci": [
-  "Hipersensibilidad a bromuros o a rocuronio"
+  "Hipersensibilidad (p. ej. anafilaxia) al rocuronio o a otros bloqueantes neuromusculares"
  ],
  "fr": [
   "Taquicardia leve",
   "Hipotensión leve"
  ],
  "gr": [
-  "Anafilaxia (frecuente entre los relajantes)",
-  "Parálisis prolongada, sobre todo con aminoglucósidos, magnesio y miastenia",
-  "Parálisis sin sedación: siempre se acompaña de hipnosis y analgesia"
+  "Anafilaxia grave, a veces mortal, con posible reacción cruzada con otros relajantes",
+  "Paro respiratorio por error de medicación o parálisis sin ventilación",
+  "Parálisis consciente si la sedación es insuficiente",
+  "Parálisis residual tras la extubación",
+  "Miopatía en UCI con uso prolongado, sobre todo con corticoides",
+  "Prolongación del QTc en niños"
  ],
  "it": [
   [
-   "Aminoglucósidos, magnesio, clindamicina, anestésicos inhalados",
-   "potencian el bloqueo"
+   "Anestésicos inhalados (isoflurano, enflurano)",
+   "Potencian; reducir infusión 30 a 50 %"
   ],
   [
-   "Corticoides crónicos y anticonvulsivantes (fenitoína, carbamazepina)",
-   "resistencia o menor duración"
+   "Aminoglucósidos y otros antibióticos, magnesio, litio, anestésicos locales, procainamida, quinidina",
+   "Potencian o prolongan el bloqueo"
+  ],
+  [
+   "Anticonvulsivantes crónicos (fenitoína, carbamazepina)",
+   "Menor efecto y duración"
+  ],
+  [
+   "Succinilcolina previa",
+   "Esperar a que ceda antes de dar rocuronio"
   ]
  ],
  "pres": [
-  "Vial 50 mg/5 mL; conservar en frío"
+  "Vial 50 mg/5 mL y 100 mg/10 mL (10 mg/mL); conservar en frío"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de bromuro de rocuronio inyectable (DailyMed, ProPharma, reempaque de Sagent, revisión jul 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=579c4dfd-4877-33bb-e063-6394a90ae3d9",
+   "b": "dosis de intubación, secuencia rápida, mantenimiento, infusión, pediatría, ancianos, hepático, renal, cesárea, conservación, compatibilidad, advertencias"
+  },
+  {
+   "t": "Medications to Aid Intubation (Manual MSD para profesionales, jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation",
+   "b": "rocuronio como relajante preferido en la práctica actual de secuencia rápida"
+  },
+  {
+   "t": "Rocuronium, Medication Management Manual (Perth Children's Hospital, CAHS, revisión mar 2024)",
+   "u": "https://www.pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Rocuronium.pdf",
+   "b": "dosis pediátricas de intubación, secuencia rápida y mantenimiento; peso ajustado en obesos; administración"
+  }
+ ],
+ "rev": "2026-12-30",
+ "prep": "Vial 10 mg/mL (50 mg/5 mL, 100 mg/10 mL). Refrigerar a 2 a 8 °C sin congelar; fuera de nevera úsalo en 60 días; vial abierto en 30 días. Diluciones (hasta 5 mg/mL) estables 24 h. Incompatible con barbitúricos, vancomicina, furosemida, anfotericina y dexametasona: lava la línea.",
+ "pk": {
+  "abs": "IV; inicio de bloqueo útil en 1 min (0,6 mg/kg) o menos (1,2 mg/kg)",
+  "vm": "Duración clínica 31 min (0,6 mg/kg) a 67 min (1,2 mg/kg)",
+  "met": "Poco metabolizado; metabolito 17-desacetil con mínima actividad",
+  "el": "Biliar principalmente; renal en menor proporción"
+ },
+ "mon": [
+  "Tren de cuatro (TOF) durante todo el uso y antes de extubar",
+  "Sedación y analgesia adecuadas"
+ ],
+ "ant": "Sugammadex (revierte incluso el bloqueo profundo de una dosis de secuencia rápida) o neostigmina con glicopirrolato o atropina cuando T1 se ha recuperado a ≈25 %.",
+ "pe": [
+  "En obesos se dosifica por peso real (etiqueta).",
+  "Su ventaja en secuencia rápida no es la velocidad sino que no tiene las contraindicaciones de la succinilcolina (hiperpotasemia, hipertermia maligna) y se revierte con sugammadex."
+ ],
+ "et": "Rocuronio: de «rapid onset curonium», un relajante «-curonio» (de curare) de inicio rápido.",
  "co": {
   "q": [
    "M03AC09"

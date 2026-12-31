@@ -29,21 +29,49 @@
   "ajuste_renal",
   "depresor_snc"
  ],
- "mech": "Se une a la subunidad α2δ de los canales de calcio, como la gabapentina, con absorción más predecible y dosis más bajas.",
+ "mech": "Se une a la subunidad α2δ de los canales de calcio dependientes de voltaje y reduce la liberación de neurotransmisores excitadores, igual que la gabapentina, pero con absorción lineal y predecible (biodisponibilidad de 90 % o más sin importar la dosis), lo que permite dosis más bajas y 2 tomas al día.",
  "ind": [
   {
-   "i": "Dolor neuropático, fibromialgia, ansiedad generalizada y convulsiones focales",
-   "a": "Iniciar con 75 mg VO cada 12 h (o 150 mg al día); subir a 150 mg cada 12 h en 3 a 7 días; máximo 600 mg al día."
+   "i": "Dolor neuropático por neuropatía diabética periférica (adultos)",
+   "a": "50 mg VO cada 8 h (150 mg al día); subir a 300 mg al día en 1 semana según tolerancia. Más de 300 mg al día no se recomienda (más efectos adversos sin más beneficio).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Neuralgia posherpética (adultos)",
+   "a": "75 mg cada 12 h o 50 mg cada 8 h (150 mg al día); subir a 300 mg al día en 1 semana. Si persiste el dolor tras 2 a 4 semanas con 300 mg al día y se tolera, hasta 600 mg al día en 2 a 3 tomas.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Dolor neuropático por lesión de la médula espinal (adultos); en Europa, dolor neuropático periférico y central",
+   "a": "FDA: 75 mg cada 12 h; subir a 150 mg cada 12 h en 1 semana; si hace falta, a 300 mg cada 12 h tras 2 a 3 semanas (150 a 600 mg al día). Ficha europea: 150 mg al día; a los 3 a 7 días 300 mg; tras otros 7 días hasta 600 mg al día.",
+   "f": "Etiqueta FDA (DailyMed) y ficha técnica AEMPS (Lyrica)"
+  },
+  {
+   "i": "Fibromialgia (adultos, aprobada por la FDA)",
+   "a": "75 mg cada 12 h; subir a 150 mg cada 12 h en 1 semana; si hace falta, 225 mg cada 12 h (450 mg al día). Más de 450 mg al día no se recomienda.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Crisis focales, tratamiento adyuvante (FDA: 1 mes de edad o más; Europa: adultos)",
+   "a": "17 años o más: 150 mg al día en 2 a 3 tomas; subir según respuesta hasta máximo 600 mg al día (Europa: 300 mg tras 1 semana y 600 mg tras otra).",
+   "p": "30 kg o más: inicio 2,5 mg/kg/día, máximo 10 mg/kg/día (sin pasar de 600 mg al día), en 2 a 3 tomas.\nMenos de 30 kg: inicio 3,5 mg/kg/día, máximo 14 mg/kg/día; de 1 mes a menos de 4 años en 3 tomas, de 4 años en adelante en 2 a 3 tomas (etiqueta FDA). En Europa no está establecido en menores de 18 años.",
+   "f": "Etiqueta FDA (DailyMed) y ficha técnica AEMPS (Lyrica)"
+  },
+  {
+   "i": "Trastorno de ansiedad generalizada (adultos; aprobado en Europa, no por la FDA)",
+   "a": "150 mg al día en 2 a 3 tomas; subir cada semana a 300, 450 y hasta máximo 600 mg al día. Reevaluar periódicamente la necesidad.",
+   "f": "Ficha técnica AEMPS (Lyrica)"
   }
  ],
  "aj": {
-  "r": "Ajustar por depuración: 30 a 60 mL/min: 75 a 300 mg al día; 15 a 30: 25 a 150 mg al día; <15: 25 a 75 mg al día.",
-  "e": "Solo si es necesario.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Por depuración de creatinina (dosis total diaria):\nDepuración (mL/min) | Dosis diaria | Esquema\n60 o más | 150 a 600 mg | cada 8 o 12 h\n30 a 60 | 75 a 300 mg | cada 8 o 12 h\n15 a 30 | 25 a 150 mg | cada 12 o 24 h\nMenos de 15 | 25 a 75 mg | cada 24 h\nHemodiálisis: además de la dosis diaria, una dosis suplementaria justo después de cada sesión de 4 h (FDA: 25 a 150 mg según la dosis diaria; ficha europea: 25 a 100 mg).",
+  "e": "Usar solo si el beneficio lo justifica (otras fuentes; no contrastado aquí).",
+  "l": "No se recomienda amamantar (etiqueta FDA).",
+  "g": "Dosis menor según la función renal; mareo y somnolencia con riesgo de caídas.",
+  "h": "Sin ajuste (ficha europea)."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a la pregabalina o a sus componentes"
  ],
  "fr": [
   "Mareo",
@@ -53,30 +81,69 @@
   "Visión borrosa"
  ],
  "gr": [
-  "Depresión respiratoria con opioides",
+  "Angioedema potencialmente mortal (más riesgo con IECA)",
+  "Hipersensibilidad (urticaria, disnea, sibilancias)",
+  "Depresión respiratoria con opioides u otros depresores, o enfermedad respiratoria de base",
   "Ideación suicida",
-  "Angioedema"
+  "Mareo (30 %) y somnolencia (23 %)",
+  "Edema periférico (cautela en falla cardíaca NYHA III a IV y con tiazolidinedionas)",
+  "Prolongación del PR, plaquetas bajas, elevación de CK",
+  "Abstinencia y crisis al suspender de golpe"
  ],
  "it": [
   [
-   "Opioides, benzodiacepinas y alcohol",
-   "sumación y depresión respiratoria"
+   "Opioides, benzodiacepinas, alcohol",
+   "Sedación y depresión respiratoria aditivas"
   ],
   [
-   "Tiazolidinedionas",
-   "más edema"
+   "Tiazolidinedionas (pioglitazona)",
+   "Más edema y aumento de peso"
+  ],
+  [
+   "IECA",
+   "Más riesgo de angioedema"
   ]
  ],
  "pres": [
-  "Cápsulas 25, 50, 75, 150 y 300 mg"
+  "Cápsulas 25, 50, 75, 150 y 300 mg (también existen 100, 200 y 225 mg)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de pregabalina cápsulas (DailyMed, Cadila Pharmaceuticals, rev. sep 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=170c0c95-2ee8-4dff-bbd6-b87a21e8cf81",
+   "b": "indicaciones FDA, dosis por indicación, pediatría por peso, tabla renal y hemodiálisis, retiro, advertencias, lactancia"
+  },
+  {
+   "t": "Ficha técnica de Lyrica cápsulas (AEMPS CIMA, Viatris)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/04279005/FT_04279005.html",
+   "b": "indicaciones europeas (incluido trastorno de ansiedad generalizada), posología, renal, hepática, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Pregabalina» viene de GABA, del que es análogo (3-isobutil GABA); el origen del prefijo «pre-» no está documentado en las fuentes consultadas.",
+ "pk": {
+  "abs": "Oral 90 % o más, independiente de la dosis; pico en ≈1 h (la comida lo retrasa sin cambiar la cantidad absorbida)",
+  "vm": "≈6,3 h",
+  "met": "Despreciable",
+  "el": "Renal sin cambios, proporcional a la depuración de creatinina; la hemodiálisis de 4 h baja ≈50 % los niveles"
+ },
+ "mon": [
+  "Función renal",
+  "Edema y peso",
+  "Sedación y respiración si hay opioides",
+  "Estado de ánimo",
+  "Signos de mal uso"
+ ],
+ "pe": [
+  "A diferencia de la gabapentina, su absorción no se satura: la respuesta a la dosis es más predecible.",
+  "Retirar en al menos 1 semana.",
+  "El mareo y la somnolencia son la causa principal de abandono: titula despacio en ancianos."
+ ],
  "co": {
   "q": [
    "N03AX16"

@@ -1,0 +1,118 @@
+{
+ "id": "mebendazol",
+ "n": "Mebendazol",
+ "g": [
+  "Mebendazol",
+  "Mebendazole",
+  "Vermox",
+  "Emverm",
+  "Pantelmin"
+ ],
+ "atc": [
+  "P02CA01"
+ ],
+ "cl": "Antihelmíntico bencimidazólico",
+ "mc": "antihelm_ben",
+ "us": [
+  "parasitos"
+ ],
+ "es": [
+  "pediatria",
+  "famil",
+  "medint",
+  "infecto",
+  "gastro"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [],
+ "et": "La terminación «-bendazol» agrupa a los antihelmínticos del tipo del tiabendazol (albendazol, mebendazol); «me-» por el carbamato de metilo.",
+ "mech": "Se une a la β-tubulina del parásito e impide que se formen los microtúbulos: el gusano no puede captar glucosa, agota su glucógeno y muere lentamente. Casi no se absorbe, así que actúa sobre todo en la luz intestinal.",
+ "pk": {
+  "abs": "Muy baja (actúa en la luz intestinal); una comida grasa aumenta la absorción",
+  "vm": "No consta en la etiqueta revisada",
+  "met": "Hepático extenso a metabolitos inactivos; 90 a 95 % unido a proteínas",
+  "el": "Heces; <2 % en orina; recirculación enterohepática"
+ },
+ "ind": [
+  {
+   "i": "Oxiuriasis (Enterobius vermicularis)",
+   "a": "100 mg VO en dosis única. Si no hay curación a las 3 semanas, repetir el curso.",
+   "p": "≥2 años: igual que adultos (100 mg en dosis única; repetir a las 3 semanas si persiste).",
+   "f": "Etiqueta FDA (Emverm)"
+  },
+  {
+   "i": "Ascariasis, tricuriasis y uncinariasis (Ancylostoma, Necator)",
+   "a": "100 mg VO cada 12 h por 3 días.\nAscariasis y uncinariasis: alternativa de 500 mg en dosis única (CDC). En tricuriasis se usa el esquema de 3 días.",
+   "p": "≥2 años: igual que adultos. Datos limitados en menores de 2 años; la OMS lo lista para mayores de 2 años en sus programas (CDC).",
+   "f": "Etiqueta FDA (Emverm); CDC 2024"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste (casi no se absorbe).",
+  "h": "En falla hepática o biliar pueden subir los niveles plasmáticos.",
+  "e": "Los estudios publicados no muestran aumento claro de malformaciones ni abortos; fue embriotóxico en ratas. La OMS lo permite en segundo y tercer trimestre en programas masivos (CDC). La helmintiasis no tratada causa anemia materna y bajo peso al nacer.",
+  "l": "Pasa poco a la leche; sin efectos descritos en lactantes (datos limitados).",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "Hipersensibilidad conocida al mebendazol o sus excipientes"
+ ],
+ "fr": [
+  "Dolor abdominal",
+  "Diarrea",
+  "Flatulencia",
+  "Náuseas",
+  "Exantema"
+ ],
+ "gr": [
+  "Convulsiones en menores de 1 año (poscomercialización)",
+  "Neutropenia y agranulocitosis con dosis altas o uso prolongado",
+  "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica con metronidazol"
+ ],
+ "it": [
+  [
+   "Metronidazol",
+   "Asociado a Stevens-Johnson y necrólisis epidérmica tóxica; evitar la combinación"
+  ]
+ ],
+ "mon": [
+  "Hemograma si dosis altas o prolongadas",
+  "Control coprológico si persisten síntomas"
+ ],
+ "pre": "No aprobado en menores de 2 años. En oxiuriasis tratar a todos los convivientes e insistir en higiene (lavado de manos, uñas cortas, ropa de cama).",
+ "pres": [
+  "Tabletas masticables 100 mg",
+  "Tabletas 500 mg",
+  "Suspensión oral 100 mg/5 mL"
+ ],
+ "com": [
+  "Vermox",
+  "Pantelmin",
+  "Emverm"
+ ],
+ "pe": [
+  "La tableta se puede masticar, tragar o triturar con comida; no hace falta ayuno ni purgante.",
+  "Frente al albendazol: se absorbe menos, por eso no sirve para infecciones de tejidos (neurocisticercosis, hidatidosis) a dosis habituales.",
+  "Para equinococosis o triquinosis se han usado dosis altas y prolongadas; no se contrastaron aquí."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Emverm (mebendazol) tabletas masticables 100 mg, etiqueta (DrugCentral; Amneal/Alcami, rev. 2019)",
+   "u": "https://drugcentral.org/label/a8c46363-f739-4f6e-bca8-1ce5e8d3f78d/view",
+   "b": "indicaciones desde 2 años, dosis por parásito, administración, convulsiones en lactantes, neutropenia, interacción con metronidazol, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Clinical Care of Soil-transmitted Helminths (CDC, 3 jun 2024)",
+   "u": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+   "b": "esquemas de albendazol, mebendazol (incluida dosis única de 500 mg), pirantel e ivermectina; notas pediátricas y de embarazo según OMS"
+  }
+ ],
+ "rev": "2026-12-30"
+}

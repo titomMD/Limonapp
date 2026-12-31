@@ -24,50 +24,89 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Potencia el receptor GABA-A. Se destaca por su estabilidad hemodinámica, útil en el paciente inestable o en choque. No da analgesia.",
+ "mech": "Hipnótico derivado del imidazol que potencia el receptor GABA-A. Produce hipnosis en menos de 1 min y dura 3 a 5 min con 0,3 mg/kg. Casi no deprime el miocardio ni baja la resistencia vascular, por eso se elige en el paciente inestable. No es analgésico: necesita opioide para atenuar la respuesta a la laringoscopia. Bloquea la 11-beta-hidroxilasa suprarrenal y baja el cortisol y la aldosterona durante unas 6 a 8 h (no responde a ACTH). Baja de forma transitoria el flujo sanguíneo cerebral 20 a 30 %.",
  "ind": [
   {
-   "i": "Inducción para intubación o anestesia",
-   "a": "0,2 a 0,3 mg/kg IV (habitual 0,3 mg/kg).",
-   "p": "Mayores de 10 años: 0,2 a 0,3 mg/kg IV."
+   "i": "Inducción de anestesia general",
+   "a": "0,2 a 0,6 mg/kg IV según el paciente; dosis habitual 0,3 mg/kg IV en 30 a 60 s. Ancianos: pueden requerir dosis menores.",
+   "p": "Mayores de 10 años: igual que adultos (0,2 a 0,6 mg/kg; habitual 0,3 mg/kg). Menores de 10 años: no recomendado por la etiqueta (datos insuficientes).",
+   "k": {
+    "lo": 0.2,
+    "hi": 0.3,
+    "int": "dosis única IV en 30 a 60 s",
+    "maxd": "Hasta 0,6 mg/kg según etiqueta (mayores de 10 años)"
+   },
+   "pr": "Solución lista para usar de 2 mg/mL; inyección IV en 30 a 60 s, en vena grande para reducir el dolor. Fentanilo 0,1 mg antes de la inducción redujo los movimientos musculares.",
+   "f": "Etiqueta FDA (DailyMed, Amidate Hospira, rev 04/2022)"
+  },
+  {
+   "i": "Secuencia de intubación rápida en urgencias y UCI (uso habitual; la etiqueta solo dice inducción de anestesia)",
+   "a": "0,3 mg/kg IV en bolo (Manual MSD, jun 2026). La tabla del mismo manual da 0,1 a 0,15 mg/kg en 1 min como carga; las dos cifras no coinciden, la de 0,3 mg/kg es la de la etiqueta y la habitual en secuencia rápida. Asociar opioide si hace falta atenuar la respuesta simpática. Se discute si aumenta la mortalidad en el crítico o el séptico por la supresión suprarrenal; sigue siendo un agente recomendado.",
+   "p": "Mayores de 10 años: 0,3 mg/kg IV (etiqueta). Menores de 10 años: no recomendado por la etiqueta.",
+   "f": "Manual MSD (jun 2026); Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Complemento de agentes poco potentes (óxido nitroso) en el mantenimiento de procedimientos cortos (legrado, conización)",
+   "a": "Incrementos menores que la dosis de inducción en procedimientos cortos del adulto. No recomendado en procedimientos largos ni como infusión (supresión prolongada de cortisol y aldosterona).",
+   "p": "No recomendado en procedimientos pediátricos.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "h": "Menor dosis en cirrosis.",
-  "e": "Usar solo si es necesario.",
-  "l": "Compatible tras una dosis única.",
-  "g": "Menor dosis."
+  "r": "Se excreta sobre todo por riñón: vigila la función renal y la toxicidad en ancianos con falla renal (etiqueta, sin cifras de ajuste).",
+  "h": "En cirrosis con várices el volumen de distribución y la semivida casi se duplican: titula con dosis menores.",
+  "e": "Sin estudios adecuados en embarazadas; en animales hubo muertes fetales a dosis menores que la humana. Datos insuficientes para el parto y la cesárea: la etiqueta no recomienda su uso en obstetricia.",
+  "l": "Se desconoce si pasa a la leche: precaución (etiqueta).",
+  "g": "Puede causar depresión cardíaca, sobre todo con hipertensión; pueden requerirse dosis menores."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Menores de 10 años (según etiqueta)"
+  "Hipersensibilidad al etomidato",
+  "Menores de 10 años: no recomendado por la etiqueta (no es contraindicación formal)",
+  "Infusión prolongada (supresión suprarrenal)"
  ],
  "fr": [
-  "Dolor en la inyección",
-  "Mioclonías",
-  "Náuseas y vómito",
-  "Supresión suprarrenal"
+  "Movimientos musculares transitorios y mioclonías (alrededor de 32 %)",
+  "Dolor venoso en la inyección (alrededor de 20 %)",
+  "Náuseas y vómito al despertar",
+  "Hipo"
  ],
  "gr": [
-  "Supresión suprarrenal transitoria (inhibe la 11β-hidroxilasa); su impacto en sepsis es debatido",
-  "Mioclonías que pueden confundirse con convulsiones"
+  "Supresión suprarrenal de 6 a 8 h tras una dosis (bloquea la 11-beta-hidroxilasa); considerar reemplazo en estrés grave. Su impacto en la mortalidad en sepsis es debatido",
+  "Mioclonías que pueden confundirse con convulsiones",
+  "Laringoespasmo, apnea e hipoventilación",
+  "Hipotensión con inyección muy rápida o repetida"
  ],
  "it": [
   [
-   "Opioides y benzodiacepinas",
-   "sumación"
+   "Opioides, benzodiacepinas y otros depresores del SNC",
+   "Suman depresión respiratoria; el fentanilo previo reduce las mioclonías"
+  ],
+  [
+   "Corticoides",
+   "Considerar su uso si hay estrés grave por la supresión suprarrenal"
   ]
  ],
  "pres": [
-  "Ampolla 2 mg/mL (10 mL y 20 mL)"
+  "Solución inyectable 2 mg/mL, frasco de 10 mL (20 mg) y 20 mL (40 mg)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Amidate (etomidato) inyectable (DailyMed, Henry Schein/Hospira, rev 04/2022, actualizada oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb63c7d7-5eca-4751-be51-45cf4d7715aa",
+   "b": "indicaciones, dosis de adultos y mayores de 10 años, advertencias, embarazo, lactancia, farmacocinética, presentación"
+  },
+  {
+   "t": "Manual MSD versión para profesionales: Medicamentos para facilitar la intubación (revisión jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation",
+   "b": "dosis en secuencia rápida y debate sobre mortalidad"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01AX07"
@@ -76,5 +115,25 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Nombre genérico construido a partir de su estructura química: derivado carboxilado del imidazol (et-, por el éster etílico; -midato, de imidazol).",
+ "pk": {
+  "abs": "IV; inicio en menos de 1 min, duración 3 a 5 min",
+  "vm": "Alrededor de 75 min (fase terminal)",
+  "met": "Hidrólisis hepática rápida a un ácido carboxílico inactivo; en cirrosis el volumen de distribución y la semivida casi se duplican",
+  "el": "Renal: alrededor de 75 % de la dosis en orina el primer día (80 % como metabolito)"
+ },
+ "prep": "Frasco ampolla de dosis única de 2 mg/mL (20 mg en 10 mL; también 40 mg en 20 mL). No diluir; inspeccionar que sea transparente y desechar el sobrante. Conservar a 20 a 25 °C.",
+ "mon": [
+  "Presión arterial, ECG y SpO2",
+  "Movimientos anormales tras la inducción",
+  "En choque séptico: considerar la supresión suprarrenal si hay hipotensión refractaria"
+ ],
+ "ant": "No hay antídoto; soporte ventilatorio.",
+ "pre": "Solo por personal entrenado en anestesia general y manejo de la vía aérea. No usar en infusión prolongada. Riesgo de neurotoxicidad en menores de 3 años y en el tercer trimestre con exposiciones de más de 3 h a anestésicos (advertencia de clase).",
+ "pe": [
+  "Es el inductor más estable hemodinámicamente, pero no es analgésico: la laringoscopia sin opioide puede dar hipertensión y taquicardia.",
+  "Una sola dosis suprime el cortisol de 6 a 8 h.",
+  "Las mioclonías no son convulsiones y disminuyen con fentanilo previo."
+ ]
 }

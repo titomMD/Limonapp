@@ -25,28 +25,44 @@
  "al": [
   "emb_evitar"
  ],
- "mech": "Mecanismo múltiple: bloquea canales de sodio, potencia el GABA, antagoniza el glutamato (AMPA) e inhibe la anhidrasa carbónica. También se usa para prevenir la migraña.",
+ "mech": "Mecanismo múltiple: bloquea canales de sodio dependientes de voltaje, potencia la acción del GABA en el receptor GABA-A, antagoniza los receptores de glutamato tipo AMPA/kainato e inhibe débilmente la anhidrasa carbónica. Esta última explica la acidosis metabólica, los cálculos renales y las parestesias.",
  "ind": [
   {
-   "i": "Epilepsia",
-   "a": "Iniciar con 25 a 50 mg VO al día; subir 25 a 50 mg por semana hasta 100 a 200 mg cada 12 h.",
-   "p": "Iniciar con 1 a 3 mg/kg por la noche y subir hasta 5 a 9 mg/kg al día."
+   "i": "Epilepsia, monoterapia: crisis focales o tonicoclónicas generalizadas primarias (2 años o más)",
+   "a": "10 años o más: titular cada semana en 2 tomas.\nSemana | Mañana | Noche\n1 | 25 mg | 25 mg\n2 | 50 mg | 50 mg\n3 | 75 mg | 75 mg\n4 | 100 mg | 100 mg\n5 | 150 mg | 150 mg\n6 | 200 mg | 200 mg\nMeta 400 mg al día.",
+   "p": "2 a 9 años: iniciar 25 mg cada noche la primera semana y titular hasta la meta por peso (mg al día, mínimo a máximo, en 2 tomas):\nPeso | Dosis diaria\nHasta 11 kg | 150 a 250 mg\n12 a 22 kg | 200 a 300 mg\n23 a 31 kg | 200 a 350 mg\n32 a 38 kg | 250 a 350 mg\nMás de 38 kg | 250 a 400 mg",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Prevención de migraña",
-   "a": "25 mg por la noche e ir subiendo hasta 50 mg cada 12 h."
+   "i": "Epilepsia, tratamiento adyuvante: crisis focales, tonicoclónicas generalizadas primarias y síndrome de Lennox-Gastaut (2 años o más)",
+   "a": "17 años o más: iniciar 25 a 50 mg al día y subir 25 a 50 mg al día cada semana hasta 200 a 400 mg al día en 2 tomas (focales o Lennox-Gastaut); 400 mg al día en tonicoclónicas generalizadas primarias. Más de 400 mg al día no mejoró la respuesta.",
+   "p": "2 a 16 años: iniciar 25 mg cada noche (o 1 a 3 mg/kg/día) la primera semana; subir 1 a 3 mg/kg/día cada 1 a 2 semanas hasta 5 a 9 mg/kg/día en 2 tomas. Máximo 400 mg al día.",
+   "k": {
+    "lo": 2.5,
+    "hi": 4.5,
+    "int": "cada 12 h (mantenimiento 5 a 9 mg/kg/día)",
+    "maxd": "400 mg al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Prevención de la migraña (12 años o más)",
+   "a": "Meta 100 mg al día en 2 tomas. Semana 1: 25 mg en la noche. Semana 2: 25 mg cada 12 h. Semana 3: 25 mg en la mañana y 50 mg en la noche. Semana 4: 50 mg cada 12 h.",
+   "p": "12 años o más: igual que el adulto. No aprobado para migraña en menores de 12 años.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Reducir 50 % si la depuración es <70 mL/min.",
-  "h": "Cautela.",
-  "e": "Riesgo de labio y paladar hendido y bajo peso al nacer; evitar.",
-  "l": "Evitar o vigilar al lactante.",
-  "g": "Iniciar bajo."
+  "r": "Depuración menor de 70 mL/min/1,73 m²: la mitad de la dosis habitual. Hemodiálisis: puede requerir dosis suplementaria según duración y tipo de diálisis (etiqueta).",
+  "h": "La depuración puede bajar en hepatopatía: usar con cautela (otras fuentes).",
+  "e": "Toxicidad fetal: labio y paladar hendido y recién nacido pequeño para la edad gestacional (etiqueta). Para migraña, evitar en mujeres que puedan embarazarse sin anticoncepción eficaz.",
+  "l": "Pasa a la leche; vigilar diarrea y somnolencia en el lactante (otras fuentes).",
+  "g": "Ajustar a la función renal."
  },
  "ci": [
-  "Hipersensibilidad",
-  "En migraña: embarazo o mujer fértil sin anticoncepción eficaz"
+  "La etiqueta FDA no tiene contraindicaciones",
+  "Hipersensibilidad al topiramato (otras fuentes)",
+  "Prevención de migraña en embarazo o mujer fértil sin anticoncepción eficaz (ficha europea, otras fuentes)"
  ],
  "fr": [
   "Parestesias",
@@ -56,35 +72,69 @@
   "Alteración de la atención"
  ],
  "gr": [
-  "Cálculos renales",
+  "Miopía aguda con glaucoma secundario de ángulo cerrado (puede dejar pérdida visual permanente): suspender cuanto antes",
+  "Defectos del campo visual",
+  "Oligohidrosis e hipertermia, sobre todo en niños",
   "Acidosis metabólica",
-  "Glaucoma agudo de ángulo cerrado y miopía aguda",
-  "Oligohidrosis e hipertermia (niños)"
+  "Ideación suicida",
+  "Efectos cognitivos y neuropsiquiátricos (lentitud, problemas para encontrar palabras, depresión)",
+  "Cálculos renales",
+  "Hiperamoniemia y encefalopatía, e hipotermia, con valproato",
+  "Stevens-Johnson y NET",
+  "Menor densidad mineral ósea y menor crecimiento en niños"
  ],
  "it": [
   [
-   "Anticonceptivos hormonales (dosis altas)",
-   "pueden fallar"
-  ],
-  [
-   "Otros inhibidores de la anhidrasa carbónica",
-   "más riesgo de cálculos"
+   "Anticonceptivos hormonales",
+   "Menor eficacia y sangrado intermenstrual, sobre todo con más de 200 mg al día"
   ],
   [
    "Valproato",
-   "hiperamoniemia"
+   "Hiperamoniemia e hipotermia"
+  ],
+  [
+   "Litio",
+   "Vigilar niveles con dosis altas de topiramato"
+  ],
+  [
+   "Otros inhibidores de la anhidrasa carbónica (acetazolamida), dieta cetogénica",
+   "Más cálculos y acidosis"
   ]
  ],
  "pres": [
-  "Tabletas 25, 50 y 100 mg"
+  "Tabletas 25, 50 y 100 mg (también hay 200 mg)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de topiramato tabletas (DailyMed, Cipla, reempacado por A-S Medication Solutions, abr 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea0bcab1-cfe1-491c-875e-8c865449557e",
+   "b": "indicaciones, titulaciones adulta, pediátrica y de migraña, renal, advertencias, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Topiramato» alude a su estructura: un derivado sulfamato de la fructopiranosa (azúcar), de ahí «-pira-» (anillo piranosa) y «-mato» (sulfamato).",
+ "pk": {
+  "abs": "Oral buena, con o sin comida",
+  "vm": "≈21 h (otras fuentes)",
+  "met": "Poco metabolizado",
+  "el": "Renal, en gran parte sin cambios (≈70 %, otras fuentes)"
+ },
+ "mon": [
+  "Bicarbonato sérico al inicio y de forma periódica",
+  "Visión (dolor ocular o visión borrosa súbita)",
+  "Sudoración y temperatura en niños",
+  "Peso y cognición"
+ ],
+ "pe": [
+  "Si un paciente con topiramato llega con dolor ocular y visión borrosa en el primer mes, piensa en glaucoma agudo de ángulo cerrado.",
+  "No partir las tabletas: sabor muy amargo.",
+  "Retirar de forma gradual."
+ ],
  "co": {
   "q": [
    "N03AX11"

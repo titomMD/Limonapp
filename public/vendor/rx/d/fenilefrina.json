@@ -25,59 +25,105 @@
  "al": [
   "extravasacion"
  ],
- "mech": "Agonista α1 puro: vasoconstricción sin efecto cronotrópico directo; puede producir bradicardia refleja. Útil para corregir la hipotensión por vasodilatación (anestesia neuroaxial, cesárea) o con taquicardia.",
+ "mech": "Agonista α1 adrenérgico casi puro. Contrae arteriolas y venas, sube la resistencia vascular sistémica y la presión; no estimula β1, así que no aumenta la frecuencia y la presión alta suele causar bradicardia refleja por barorreceptores, con posible caída del gasto cardíaco. Útil cuando la hipotensión viene de vasodilatación (anestesia general o neuroaxial) y sobre todo si hay taquicardia; en la cesárea con raquídea mantiene la perfusión uteroplacentaria mejor que la efedrina.",
  "ind": [
   {
-   "i": "Hipotensión durante la anestesia",
-   "a": "Bolo de 50 a 200 mcg IV, repetible cada 1 a 5 min; infusión de 10 a 100 mcg/min (0,5 a 1,4 mcg/kg/min)."
+   "i": "Hipotensión clínicamente importante por vasodilatación durante la anestesia (general o neuroaxial, incluida la cesárea)",
+   "a": "Bolo: 40 a 100 mcg IV, repetible cada 1 a 2 min según necesidad; no pases de 200 mcg en total por la etiqueta. Infusión: inicia 10 a 35 mcg/min si la presión sigue baja y titula; máximo 200 mcg/min.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Bolo de la dilución de 100 mcg/mL (0,4 a 1 mL); infusión de 20 mcg/mL por bomba.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Choque vasopléjico (alternativa)",
-   "a": "Infusión de 0,5 a 6 mcg/kg/min."
+   "i": "Choque vasodilatado o vasopléjico como alternativa cuando la noradrenalina no es adecuada (uso fuera de etiqueta)",
+   "a": "Infusión 0,1 a 0,5 mcg/kg/min titulada (Manual MSD). La etiqueta advierte que en choque séptico puede aumentar la necesidad de terapia de reemplazo renal; no es de primera línea en sepsis.",
+   "p": "Infusión 0,1 a 0,5 mcg/kg/min (Manual MSD); no establecida en la etiqueta.",
+   "f": "Manual MSD; advertencia de la etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Se usa en cesárea.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste en la etiqueta; en choque séptico puede aumentar la necesidad de diálisis.",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Ensayos en cesárea sin aumento de malformaciones, abortos ni efectos maternos o en el Apgar; sin datos en el primer y segundo trimestre. Se usa para la hipotensión de la raquídea en cesárea.",
+  "l": "Sin datos en la etiqueta; vida media corta (otras fuentes).",
+  "g": "Más riesgo de bradicardia e isquemia; titula con cuidado."
  },
  "ci": [
-  "Hipertensión grave",
-  "Taquicardia ventricular",
-  "Hipersensibilidad a sulfitos (relativa)"
+  "La etiqueta no declara contraindicaciones",
+  "Úsala con cuidado en hipertensión grave, enfermedad coronaria grave, insuficiencia cardíaca y bradicardia (advertencias)"
  ],
  "fr": [
   "Bradicardia refleja",
   "Hipertensión",
-  "Cefalea"
+  "Náuseas y vómito",
+  "Cefalea",
+  "Nerviosismo"
  ],
  "gr": [
   "Hipertensión grave",
-  "Bradicardia",
-  "Isquemia periférica y necrosis por extravasación"
+  "Bradicardia refleja grave con bajo gasto",
+  "Isquemia miocárdica, periférica y visceral",
+  "Necrosis por extravasación",
+  "ACV hemorrágico con oxitócicos"
  ],
  "it": [
   [
-   "IMAO",
-   "crisis hipertensiva"
+   "IMAO, antidepresivos tricíclicos, oxitocina y oxitócicos, ergóticos, atropina, corticoides, atomoxetina",
+   "Aumentan la respuesta presora"
   ],
   [
-   "Antidepresivos tricíclicos",
-   "potencian el efecto"
+   "Bloqueadores α, inhibidores de PDE5, bloqueadores α y β (labetalol, carvedilol), calcioantagonistas, IECA, benzodiacepinas, simpaticolíticos centrales",
+   "Reducen la respuesta presora"
   ]
  ],
  "pres": [
-  "Ampolla 10 mg/mL (se diluye)"
+  "Ampolla 10 mg/mL (1 mL) para diluir",
+  "Jeringa precargada 100 mcg/mL (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de fenilefrina HCl inyectable 10 mg/mL (DailyMed, Fresenius Kabi, rev. 8/2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7026b15-1228-4acb-beed-4474fcdbb972",
+   "b": "indicación en anestesia, bolos e infusión, dilución, estabilidad, advertencias, interacciones, pediatría, embarazo en cesárea, vida media"
+  },
+  {
+   "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
+   "b": "dosis de infusión en adultos y niños"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre químico: fenil (anillo bencénico) + «efrina», de epinefrina, la amina de la que es análoga.",
+ "pk": {
+  "abs": "Solo IV (en esta presentación)",
+  "vm": "Efectiva ≈5 min; terminal 2,5 h",
+  "met": "MAO y sulfatación",
+  "el": "Renal (metabolitos)"
+ },
+ "prep": "Ampolla de 10 mg/mL: SIEMPRE se diluye. Para bolos: 1 mL (10 mg) en 99 mL de DAD 5 % o SSN 0,9 % = 100 mcg/mL. Para infusión: 1 mL (10 mg) en 500 mL de DAD 5 % o SSN = 20 mcg/mL. Diluida dura máximo 4 h a temperatura ambiente o 24 h refrigerada.",
+ "pre": "Puede precipitar angina en aterosclerosis grave, empeorar la insuficiencia cardíaca y subir la presión pulmonar. Bradicardia grave con caída del gasto. Isquemia periférica y visceral (más con vasculopatía periférica). Necrosis por extravasación. La disfunción autonómica (lesión medular) y los oxitócicos aumentan mucho la respuesta (riesgo de ACV hemorrágico).",
+ "mon": [
+  "Presión arterial cada 1 a 2 min con bolos (idealmente invasiva con infusión)",
+  "Frecuencia cardíaca (bradicardia)",
+  "Perfusión periférica y sitio de infusión",
+  "En cesárea, frecuencia cardíaca fetal"
+ ],
+ "ant": "Extravasación: fentolamina infiltrada en el área (dosis no contrastada aquí).",
+ "com": [
+  "Neo-Synephrine",
+  "Biorphen",
+  "Vazculep"
+ ],
+ "pe": [
+  "La ampolla de 10 mg/mL es 100 veces más concentrada que la dilución de bolo: nunca la des sin diluir.",
+  "Si hay bradicardia y la presión es baja, piensa en efedrina o adrenalina en lugar de fenilefrina.",
+  "Etiqueta: bolo de 40 a 100 mcg, no 1 mg."
+ ],
  "co": {
   "q": [
    "C01CA06"

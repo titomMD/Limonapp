@@ -24,61 +24,133 @@
   "sangrado",
   "cyp"
  ],
- "mech": "Antagonista reversible y directo del receptor P2Y12 (no necesita activación). Inicio más rápido y efecto más consistente que el clopidogrel. Se asocia con disnea y bradiarritmias.",
+ "mech": "Antagonista directo y reversible del receptor P2Y12 del ADP en la plaqueta. No es profármaco (no necesita activación hepática, a diferencia del clopidogrel), así que el efecto empieza rápido y es más constante. Su metabolito activo (por CYP3A4) aporta 30 a 40 % de la exposición. Al ser reversible, el efecto se va a medida que baja el nivel (3 a 5 días). Además inhibe la recaptación de adenosina, lo que explica la disnea y las pausas ventriculares.",
  "ind": [
   {
-   "i": "Síndrome coronario agudo",
-   "a": "Carga de 180 mg VO y luego 90 mg cada 12 h con ASA ≤100 mg al día; después de 12 meses, 60 mg cada 12 h."
+   "i": "Síndrome coronario agudo (con o sin elevación del ST) o antecedente de infarto: reducir muerte cardiovascular, infarto, ACV y trombosis del stent",
+   "a": "Carga de 180 mg VO (dos tabletas de 90 mg). Primera dosis de mantenimiento 6 a 12 h después: 90 mg cada 12 h durante el primer año; después del año, 60 mg cada 12 h. Siempre con ASA de mantenimiento 75 a 100 mg al día (no más de 100 mg: dosis mayores reducen su eficacia). Tras angioplastia, el médico puede considerar dejar ticagrelor solo, según riesgo trombótico y de sangrado.",
+   "p": "No aprobado en menores de 18 años (seguridad y eficacia no establecidas en la etiqueta).",
+   "pr": "Se puede triturar la tableta, mezclarla con agua y beberla, o darla por sonda nasogástrica (CH8 o mayor) y lavar la sonda con agua. Si se olvida una dosis, toma la siguiente a su hora (no dupliques).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Enfermedad coronaria sin infarto ni ACV previos, con alto riesgo (estudiada en diabetes tipo 2): reducir el primer infarto o ACV",
+   "a": "60 mg VO cada 12 h, en general con ASA 75 a 100 mg al día.",
+   "p": "No aprobado en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "ACV isquémico agudo menor (NIHSS ≤5) o AIT de alto riesgo: reducir el riesgo de nuevo ACV",
+   "a": "Carga de 180 mg VO y luego 90 mg cada 12 h hasta por 30 días; la primera dosis de mantenimiento 6 a 12 h después de la carga. Con ASA: carga de 300 a 325 mg y luego 75 a 100 mg al día.",
+   "p": "No aprobado en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "Evitar.",
-  "l": "Evitar.",
+  "r": "Sin ajuste de dosis. No se estudiaron pacientes en diálisis por enfermedad renal terminal en los ensayos.",
+  "h": "Child-Pugh A: sin ajuste. Child-Pugh B: experiencia limitada, pondera riesgo de sangrado. Child-Pugh C (grave): evítalo.",
+  "e": "Los reportes de casos no muestran aumento de malformaciones mayores ni abortos; en animales hubo anomalías a exposiciones 5 a 7 veces la dosis humana máxima. Úsalo solo si el beneficio lo justifica.",
+  "l": "Sin datos en humanos; pasa a la leche en ratas a concentraciones mayores que en plasma. La etiqueta no recomienda amamantar durante el tratamiento.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hemorragia activa",
-  "Hemorragia intracraneal previa",
-  "Hepatopatía grave",
-  "Uso con inhibidores potentes de CYP3A4"
+  "Antecedente de hemorragia intracraneal",
+  "Sangrado patológico activo (úlcera péptica, hemorragia intracraneal)",
+  "Hipersensibilidad al ticagrelor o a sus componentes"
  ],
  "fr": [
+  "Sangrado menor",
   "Disnea",
-  "Sangrado",
-  "Cefalea",
-  "Aumento de ácido úrico y creatinina"
+  "Cefalea, mareo",
+  "Aumento de ácido úrico y de creatinina"
  ],
  "gr": [
-  "Hemorragia",
-  "Bradiarritmias y pausas ventriculares",
-  "Disnea"
+  "Hemorragia, incluida la mortal e intracraneal",
+  "Bradiarritmias y pausas ventriculares (sobre todo en la primera semana)",
+  "Disnea (efecto adenosínico; en general leve y transitoria)",
+  "Apnea central del sueño y respiración de Cheyne-Stokes",
+  "Púrpura trombocitopénica trombótica (rara)",
+  "Reacciones de hipersensibilidad, incluido angioedema"
  ],
  "it": [
   [
-   "Inhibidores potentes de CYP3A4 (ketoconazol, claritromicina)",
-   "contraindicados"
+   "Inhibidores potentes de CYP3A (ketoconazol, itraconazol, claritromicina, ritonavir)",
+   "Evítalos: suben mucho el ticagrelor, más disnea y sangrado"
   ],
   [
-   "ASA >100 mg",
-   "reduce la eficacia"
+   "Inductores potentes de CYP3A (rifampicina, fenitoína, carbamazepina, fenobarbital)",
+   "Evítalos: bajan su efecto"
+  ],
+  [
+   "ASA >100 mg al día",
+   "Reduce la eficacia: usa 75 a 100 mg"
   ],
   [
    "Simvastatina y lovastatina",
-   "limitar a 40 mg"
+   "No pases de 40 mg al día (suben sus niveles)"
+  ],
+  [
+   "Rosuvastatina",
+   "Puede subir su nivel: vigila efectos de la estatina"
+  ],
+  [
+   "Digoxina",
+   "Sube la digoxina: mide niveles al iniciar o cambiar"
+  ],
+  [
+   "Opioides (morfina)",
+   "Retrasan y reducen su absorción; en SCA con morfina considera un antiagregante parenteral"
+  ],
+  [
+   "Otros inhibidores P2Y12 orales",
+   "No los combines"
+  ],
+  [
+   "Anticoagulantes, AINE, ISRS",
+   "Más sangrado"
   ]
  ],
  "pres": [
-  "Tabletas 60 y 90 mg"
+  "Tabletas recubiertas 90 mg",
+  "Tabletas recubiertas 60 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Brilinta (ticagrelor) tabletas (DailyMed, AstraZeneca vía Cardinal Health, revisión 11/2024, actualizada abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f9bd52a-99a7-4606-92b4-456a917aabef",
+   "b": "indicaciones (SCA, EAC sin IAM previo, ACV menor y AIT), dosis de carga y mantenimiento, ASA, tabletas trituradas, contraindicaciones, advertencia en recuadro, interacciones, farmacocinética, embarazo, lactancia, pediatría"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Nombre genérico de fantasía; el sufijo «-grel» agrupa a los antiagregantes antagonistas del receptor P2Y12 (clopidogrel, prasugrel, ticagrelor).",
+ "pk": {
+  "abs": "Oral rápida; se puede triturar y dar con agua o por sonda nasogástrica",
+  "vm": "≈7 h (ticagrelor) y ≈9 h (metabolito activo)",
+  "met": "Hepático, sobre todo por CYP3A4, a un metabolito activo",
+  "el": "Principalmente hepática: ≈58 % en heces y ≈26 % en orina (menos de 1 % sin cambios)"
+ },
+ "pre": "Advertencia en recuadro: puede causar sangrado grave y a veces mortal. No lo inicies si el paciente irá a revascularización quirúrgica (CABG) urgente; si se puede, suspéndelo al menos 5 días antes de cirugía. Si hay sangrado, trata de manejarlo sin suspender, porque suspenderlo antes de tiempo aumenta el riesgo de infarto, trombosis del stent y muerte. ASA de mantenimiento mayor de 100 mg reduce su eficacia.",
+ "mon": [
+  "Signos de sangrado y hemoglobina",
+  "Frecuencia cardíaca y síntomas de bradicardia",
+  "Disnea",
+  "Ácido úrico y creatinina"
+ ],
+ "ant": "No hay antídoto aprobado. La transfusión de plaquetas sirve poco mientras haya fármaco circulante (se une a las plaquetas nuevas). Bentracimab está en estudio.",
+ "com": [
+  "Brilinta",
+  "Brilique"
+ ],
+ "pe": [
+  "La primera dosis de mantenimiento va 6 a 12 h después de la carga de 180 mg.",
+  "Disnea leve al inicio no obliga a suspender: es por la adenosina, no es broncoespasmo.",
+  "Antes de cirugía cardíaca se suspende 5 días (clopidogrel también 5, prasugrel 7)."
+ ],
  "co": {
   "q": [
    "B01AC24"

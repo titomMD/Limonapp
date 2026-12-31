@@ -11,7 +11,8 @@
  "cl": "Antimuscarínico de acción prolongada (LAMA)",
  "mc": "lama",
  "us": [
-  "asma"
+  "asma",
+  "resp"
  ],
  "es": [
   "neumo",
@@ -23,22 +24,31 @@
  "al": [
   "anticolinergico"
  ],
- "mech": "Antagonista de los receptores muscarínicos M3 de acción prolongada (unas 24 h): broncodilata de forma sostenida. Base de la terapia de mantenimiento de la EPOC.",
+ "mech": "Antagonista muscarínico de acción prolongada (LAMA). Bloquea los receptores M3 del músculo liso bronquial, donde la acetilcolina vagal produce broncoconstricción, y se disocia muy lento de ellos, por lo que una dosis dura 24 h. Al ser amonio cuaternario casi no pasa al SNC y se absorbe poco. Es base del mantenimiento de la EPOC y adyuvante en asma no controlada con corticoide más LABA.",
  "ind": [
   {
-   "i": "EPOC (mantenimiento) y asma grave (adyuvante)",
-   "a": "18 mcg inhalados una vez al día (polvo seco) o 5 mcg (2 inhalaciones de 2,5 mcg) con el inhalador de niebla suave."
+   "i": "EPOC: mantenimiento del broncoespasmo (bronquitis crónica, enfisema) y reducción de exacerbaciones",
+   "a": "HandiHaler (polvo seco): el contenido de 1 cápsula de 18 mcg, en 2 inhalaciones, una vez al día. Respimat (niebla suave): 2 inhalaciones de 2,5 mcg (5 mcg) una vez al día. No más de una dosis en 24 h.",
+   "p": "No aplica.",
+   "pr": "HandiHaler: la cápsula se perfora en el dispositivo; nunca se traga. Inhala dos veces del mismo contenido. Respimat: carga el cartucho y prepáralo antes del primer uso según las instrucciones.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Asma: mantenimiento una vez al día en 6 años o más (Respimat), como adyuvante",
+   "a": "Respimat: 2 inhalaciones de 1,25 mcg (2,5 mcg) una vez al día. El beneficio máximo en función pulmonar puede tardar 4 a 8 semanas.",
+   "p": "6 años o más: igual que el adulto (2 inhalaciones de 1,25 mcg una vez al día). Menores de 6 años: no aprobado (etiqueta).",
+   "f": "Etiqueta FDA (Spiriva Respimat)"
   }
  ],
  "aj": {
-  "r": "Vigilar con depuración <60 mL/min.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Datos limitados.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste de dosis. Con depuración <60 mL/min vigila de cerca los efectos anticolinérgicos; con <30 mL/min los datos con inhalación son insuficientes (etiqueta).",
+  "h": "Sin ajuste (no se esperan cambios relevantes).",
+  "e": "Datos humanos insuficientes; en animales sin malformaciones a dosis muy altas (etiqueta).",
+  "l": "Sin datos en leche humana; pasa a la leche de ratas. Valora beneficio y riesgo (etiqueta).",
+  "g": "Sin ajuste; vigila retención urinaria y glaucoma."
  },
  "ci": [
-  "Hipersensibilidad a atropina o derivados"
+  "Hipersensibilidad al tiotropio, al ipratropio o a cualquier componente (la cápsula de HandiHaler lleva lactosa)"
  ],
  "fr": [
   "Boca seca",
@@ -46,27 +56,61 @@
   "Estreñimiento"
  ],
  "gr": [
-  "Retención urinaria",
-  "Glaucoma de ángulo cerrado",
-  "Broncoespasmo paradójico"
+  "No sirve en broncoespasmo agudo",
+  "Reacciones de hipersensibilidad inmediata (angioedema, anafilaxia)",
+  "Broncoespasmo paradójico",
+  "Empeoramiento de glaucoma de ángulo estrecho (dolor ocular, visión borrosa, halos)",
+  "Empeoramiento de retención urinaria (hiperplasia prostática, obstrucción del cuello vesical)"
  ],
  "it": [
   [
-   "Otros anticolinérgicos",
-   "suma de efectos"
+   "Otros anticolinérgicos (ipratropio, antimuscarínicos urinarios, antihistamínicos de primera generación)",
+   "Suma de efectos anticolinérgicos: evita combinarlo con ipratropio de mantenimiento"
   ]
  ],
  "pres": [
-  "Cápsulas 18 mcg para inhalar",
-  "Inhalador de niebla suave 2,5 mcg"
+  "Cápsulas de 18 mcg para inhalar con dispositivo HandiHaler",
+  "Solución para inhalar Respimat 2,5 mcg por inhalación (EPOC) y 1,25 mcg por inhalación (asma)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Spiriva HandiHaler (tiotropio polvo para inhalar) (FDA accessdata, NDA 021395 s078, 2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021395Orig1s078lbl.pdf",
+   "b": "indicación y dosis en EPOC (18 mcg), contraindicaciones, advertencias, falla renal, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de Spiriva Respimat (tiotropio solución para inhalar) (FDALabel, revisada 17/08/2026)",
+   "u": "https://nctr-crs.fda.gov/fdalabel/services/spl/set-ids/7b656b14-fcaa-2741-f6f0-e0be48971c02/spl-doc",
+   "b": "dosis en EPOC (2,5 mcg x 2) y en asma desde 6 años (1,25 mcg x 2), falla renal, vida media"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Tiotropio: de «tio-» (anillos de tiofeno en su estructura) y «-tropio», sufijo de los antimuscarínicos derivados de la atropina con amonio cuaternario (ipratropio, tiotropio).",
+ "pk": {
+  "abs": "Polvo seco: biodisponibilidad absoluta 19,5 % (etiqueta)",
+  "vm": "Terminal ≈25 h en EPOC y ≈44 h en asma (etiqueta)",
+  "met": "Poco metabolismo (CYP2D6 y CYP3A4 menores)",
+  "el": "Renal: 74 % de una dosis IV sale sin cambios por orina (etiqueta)"
+ },
+ "mon": [
+  "Síntomas y función pulmonar",
+  "Retención urinaria y síntomas oculares",
+  "Efectos anticolinérgicos si la depuración es <60 mL/min"
+ ],
+ "pre": "No es de rescate. Si el polvo cae en los ojos puede precipitar glaucoma agudo. No combinar con otro antimuscarínico inhalado de mantenimiento.",
+ "com": [
+  "Spiriva"
+ ],
+ "pe": [
+  "Una vez al día, siempre a la misma hora.",
+  "La cápsula no se traga: va en el dispositivo.",
+  "En EPOC, LAMA es tan importante como LABA en el mantenimiento."
+ ],
  "co": {
   "q": [
    "R03BB04"

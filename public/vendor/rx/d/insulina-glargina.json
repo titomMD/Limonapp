@@ -27,23 +27,53 @@
   "hipoglucemia",
   "alto_riesgo"
  ],
- "mech": "Análogo que precipita en el tejido subcutáneo y se libera lentamente: perfil casi plano de unas 24 h, sin pico marcado. No se mezcla con otras insulinas.",
+ "mech": "Análogo de insulina humana con glicina en A21 y dos argininas en B31 y B32. Esos cambios suben su punto isoeléctrico: es soluble en el pH ácido (4) del frasco y precipita en microcristales al llegar al pH neutro del tejido subcutáneo, desde donde se libera lentamente. Resultado: concentración casi constante unas 24 h, sin pico marcado. Actúa sobre el receptor de insulina: baja la glucosa al aumentar su captación en músculo y grasa y al frenar la producción hepática; también inhibe la lipólisis y la proteólisis. Por el pH ácido no se mezcla con otras insulinas.",
  "ind": [
   {
-   "i": "Diabetes mellitus (basal)",
-   "a": "DM2: 10 U o 0,1 a 0,2 U/kg una vez al día, a la misma hora; ajustar cada 3 días según la glucemia en ayunas. Al cambiar de NPH dos veces al día, usar 80 % de la dosis total de NPH.",
-   "p": "Desde los 6 años: dosis basal individual."
+   "i": "Diabetes mellitus tipo 1 (adultos y niños desde los 6 años), insulina basal",
+   "a": "Insulina glargina U-100 (Lantus, Basaglar): una vez al día, SC, a la misma hora todos los días. Dosis inicial: aproximadamente un tercio de la dosis total diaria de insulina; el resto como insulina rápida o ultrarrápida repartida en las comidas. Ajustar según glucometrías bajo supervisión médica.\nU-300 (Toujeo): un tercio a la mitad de la dosis total diaria como basal; para calcular la dosis total inicial en pacientes sin insulina previa se puede usar 0,2 a 0,4 U/kg/día. Titular no más seguido que cada 3 a 4 días.",
+   "p": "U-100: aprobada desde los 6 años en diabetes tipo 1; mismo esquema que el adulto (un tercio de la dosis total diaria como basal), individualizado con glucometrías. No establecida en menores de 6 años (etiqueta). U-300 (Toujeo): aprobada desde los 6 años (etiqueta).",
+   "pr": "SC en abdomen, muslo o deltoides, rotando el sitio dentro de la misma región. No diluir, no mezclar con otras insulinas, no usar IV ni en bomba.",
+   "f": "Etiqueta FDA Lantus 2019 y Toujeo 2025"
+  },
+  {
+   "i": "Diabetes mellitus tipo 2 en adultos, inicio de insulina basal",
+   "a": "U-100: 0,2 U/kg o hasta 10 U una vez al día. Ajustar la dosis según la glucemia en ayunas.\nU-300 (Toujeo): 0,2 U/kg una vez al día; titular no más seguido que cada 3 a 4 días.",
+   "p": "No establecida en diabetes tipo 2 pediátrica (etiqueta de U-100).",
+   "f": "Etiqueta FDA Lantus 2019 y Toujeo 2025"
+  },
+  {
+   "i": "Cambio desde otra insulina basal",
+   "a": "A glargina U-100:\n- Desde NPH una vez al día: misma dosis.\n- Desde NPH dos veces al día: 80 % de la dosis total diaria de NPH.\n- Desde Toujeo (U-300) una vez al día: 80 % de la dosis de Toujeo.\nA Toujeo (U-300):\n- Desde una basal una vez al día (incluida Lantus): misma dosis en unidades; suele requerir más unidades de Toujeo para el mismo control.\n- Desde basal dos veces al día (NPH o detemir): 80 % de la dosis total diaria.\nVigila más la glucemia las primeras semanas.",
+   "f": "Etiqueta FDA Lantus 2019 y Toujeo 2025"
+  },
+  {
+   "i": "Hiperglucemia en el paciente hospitalizado no crítico (uso fuera de etiqueta en esquema, según ADA 2025)",
+   "a": "ADA prefiere insulina basal más bolo o basal más corrección; no da una dosis inicial en U/kg en la sección de hospital. Meta de glucemia 100 a 180 mg/dL fuera de UCI y 140 a 180 mg/dL en UCI. Dosis menores en insuficiencia renal. En estudios citados por ADA se usó una basal a dosis baja de 0,15 a 0,3 U/kg junto con la insulina IV.",
+   "f": "ADA Standards of Care 2025, sección 16"
+  },
+  {
+   "i": "Paso de insulina IV en infusión a insulina SC (incluida la salida de cetoacidosis o estado hiperosmolar) (según ADA 2025)",
+   "a": "Aplica la glargina SC unas 2 h antes de suspender la infusión (en la cetoacidosis, 2 a 4 h antes) para evitar la hiperglucemia de rebote. La dosis total diaria SC se puede calcular a partir de la tasa de infusión de las 6 a 8 h previas con glucemia estable.",
+   "f": "ADA Standards of Care 2025, sección 16"
+  },
+  {
+   "i": "Manejo perioperatorio (según ADA 2025)",
+   "a": "La noche anterior o la mañana de la cirugía, da el 75 a 80 % de la dosis habitual de la basal de acción prolongada (25 % menos). Meta perioperatoria 100 a 180 mg/dL.",
+   "f": "ADA Standards of Care 2025, sección 16"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis.",
-  "h": "Reducir la dosis.",
-  "e": "Segura.",
-  "l": "Compatible.",
-  "g": "Reducir y evitar hipoglucemia."
+  "r": "No estudiada en insuficiencia renal; la insulina se acumula y aumenta el riesgo de hipoglucemia. Vigila glucometrías con más frecuencia y ajusta la dosis (etiqueta). ADA: dosis menores en insuficiencia renal.",
+  "h": "No estudiada; puede requerir ajuste y monitoreo más frecuente (etiqueta).",
+  "e": "Los estudios publicados no muestran asociación clara con desenlaces adversos del desarrollo. La diabetes mal controlada sí tiene riesgos maternos y fetales. Las necesidades de insulina cambian durante el embarazo (etiqueta).",
+  "l": "Datos limitados; se considera la necesidad de tratamiento de la madre (etiqueta). La insulina no se absorbe por vía oral en el lactante.",
+  "g": "Dosis inicial y ajustes conservadores: la hipoglucemia es más difícil de reconocer en adultos mayores (etiqueta)."
  },
  "ci": [
-  "Hipoglucemia"
+  "Durante episodios de hipoglucemia",
+  "Hipersensibilidad a la insulina glargina o a sus excipientes",
+  "No es tratamiento de la cetoacidosis diabética (no recomendada para ello)"
  ],
  "fr": [
   "Hipoglucemia",
@@ -51,30 +81,87 @@
   "Reacción en el sitio de inyección"
  ],
  "gr": [
-  "Hipoglucemia grave y prolongada",
-  "Error de concentración (U-100 frente a U-300)"
+  "Hipoglucemia grave, que puede ser prolongada por la acción larga",
+  "Hipopotasemia (la insulina mete potasio en la célula)",
+  "Reacciones alérgicas graves y anafilaxia",
+  "Errores de medicación (confusión con insulinas rápidas o entre U-100 y U-300)",
+  "Retención de líquidos e insuficiencia cardíaca si se combina con tiazolidinedionas"
  ],
  "it": [
   [
-   "Betabloqueadores",
-   "enmascaran la hipoglucemia"
+   "Betabloqueadores, clonidina, guanetidina, reserpina",
+   "Enmascaran los síntomas adrenérgicos de la hipoglucemia"
   ],
   [
-   "Corticoides",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Corticoides, diuréticos, simpaticomiméticos, antipsicóticos atípicos, hormona tiroidea, estrógenos",
+   "Suben la glucemia; puede hacer falta subir la dosis"
+  ],
+  [
+   "Otros antidiabéticos, IECA, fluoxetina, salicilatos, sulfonamidas, IMAO",
+   "Más riesgo de hipoglucemia; puede hacer falta bajar la dosis"
+  ],
+  [
+   "Tiazolidinedionas (pioglitazona)",
+   "Retención de líquidos e insuficiencia cardíaca"
+  ],
+  [
+   "Alcohol",
+   "Puede causar hipoglucemia o hiperglucemia"
   ]
  ],
  "pres": [
-  "Pluma 100 U/mL",
-  "Pluma 300 U/mL"
+  "Frasco 100 U/mL x 10 mL",
+  "Pluma prellenada 100 U/mL x 3 mL (Lantus SoloStar, Basaglar KwikPen)",
+  "Pluma prellenada 300 U/mL x 1,5 mL (Toujeo SoloStar) y x 3 mL (Toujeo Max SoloStar)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Lantus, insulina glargina U-100 (FDA, Sanofi, mayo 2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021081s072lbl.pdf",
+   "b": "indicaciones, dosis inicial en DM1 y DM2, conversión desde NPH y Toujeo, contraindicaciones, advertencias, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de Toujeo, insulina glargina U-300 (DailyMed, Sanofi, mayo 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9561d96-124d-48ca-982f-0aa1575bff36",
+   "b": "dosis de U-300, conversión, plumas, titulación cada 3 a 4 días, aprobación desde los 6 años"
+  },
+  {
+   "t": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes 2025 (ADA, Diabetes Care, dic 2024)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/11635037",
+   "b": "metas hospitalarias, paso de IV a SC, reducción perioperatoria de la basal"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Glargina» viene de la modificación de la cadena de la insulina: glicina (gly) en la posición A21 y dos argininas (arg) añadidas al final de la cadena B. Insulina, del latín insula (isla), por los islotes de Langerhans.",
+ "pk": {
+  "abs": "SC lenta y prolongada, sin pico pronunciado (más lenta que la NPH)",
+  "vm": "Efecto que dura unas 24 h (frente a una mediana de 14,5 h de la NPH, etiqueta U-100); U-300 aún más plana",
+  "met": "Se degrada parcialmente en el tejido a dos metabolitos activos (M1 y M2) con actividad similar a la insulina humana",
+  "el": "Degradación como la insulina endógena (hígado y riñón)"
+ },
+ "prep": "Frasco U-100 de 10 mL y pluma SoloStar U-100 de 3 mL (1 a 80 U por inyección). Toujeo SoloStar U-300 de 1,5 mL (450 U, pasos de 1 U, hasta 80 U) y Max SoloStar de 3 mL (900 U, pasos de 2 U, hasta 160 U; para quien necesita 20 U o más al día). Las plumas U-300 ya marcan la dosis en unidades: no hagas conversiones de volumen. No compartir plumas ni agujas entre pacientes, aunque se cambie la aguja.",
+ "mon": [
+  "Glucometría capilar (en ayunas para titular)",
+  "HbA1c cada 3 meses",
+  "Potasio en pacientes en riesgo de hipopotasemia",
+  "Sitios de inyección (lipodistrofia)"
+ ],
+ "pre": "No usar IV ni en bomba. No mezclar ni diluir. Revisar siempre la etiqueta antes de inyectar para no confundir con insulina rápida. Los cambios de esquema se hacen con monitoreo glucémico estrecho.",
+ "com": [
+  "Lantus",
+  "Toujeo",
+  "Basaglar"
+ ],
+ "pe": [
+  "Lantus y Toujeo no son intercambiables unidad por unidad en sentido inverso: de Toujeo a Lantus usa el 80 %.",
+  "La glargina es la insulina basal; no se usa sola para corregir la hiperglucemia aguda.",
+  "En la salida de la cetoacidosis, la basal se pone antes de apagar la bomba de insulina, no después."
+ ],
  "co": {
   "q": [
    "A10AE04"

@@ -51,7 +51,9 @@
     "hi": 112.5,
     "int": "cada 8 h (combinación)",
     "maxd": "3,375 g por dosis (dosis de adulto)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care)",
+   "pr": "Infusión IV de 30 min (etiqueta). Reconstituir cada vial con SSN 0,9 % o agua estéril y diluir en 50 a 150 mL. No mezclar con aminoglucósidos en la misma bolsa."
   },
   {
    "i": "Neumonía nosocomial",
@@ -62,12 +64,26 @@
     "hi": 112.5,
     "int": "cada 6 h (combinación)",
     "maxd": "4,5 g por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed, WG Critical Care)"
   },
   {
-   "i": "Sepsis, neutropenia febril e infecciones graves por gramnegativos (uso clínico habitual)",
-   "a": "4,5 g IV cada 6 a 8 h; muchos protocolos usan infusión extendida de 4 h. La etiqueta usa infusión de 30 min y no describe la extendida (otras fuentes).",
-   "p": "Según guías; no contrastado aquí."
+   "i": "Infección necrosante de piel y tejidos blandos o polimicrobiana; infección de sitio quirúrgico intestinal o genitourinario (uso según IDSA 2014)",
+   "a": "3,375 g IV cada 6 a 8 h (necrosante, con vancomicina); en sitio quirúrgico 3,375 g cada 6 h o 4,5 g cada 8 h.",
+   "p": "60 a 75 mg/kg por dosis del componente piperacilina IV cada 6 h.",
+   "k": {
+    "lo": 60,
+    "hi": 75,
+    "int": "cada 6 h (mg/kg de piperacilina)",
+    "maxd": "4 g de piperacilina por dosis (dosis de adulto)"
+   },
+   "f": "IDSA 2014"
+  },
+  {
+   "i": "Neutropenia febril (monoterapia empírica de primera línea según IDSA 2010) y sepsis por gramnegativos",
+   "a": "IDSA 2010 la recomienda como monoterapia empírica, sin dar la dosis en el texto revisado. En la práctica se usa la dosis de neumonía nosocomial de la etiqueta, 4,5 g IV cada 6 h (sin verificar para esta indicación). La infusión extendida de 3 a 4 h la usan muchos protocolos para mejorar el tiempo por encima de la CMI; no figura en la etiqueta (sin verificar).",
+   "p": "Dosis de neumonía nosocomial de la etiqueta (90 a 112,5 mg/kg cada 6 h según la edad) (sin verificar para esta indicación).",
+   "f": "IDSA 2010 (sin dosis); etiqueta FDA"
   }
  ],
  "aj": {
@@ -147,7 +163,7 @@
   "En fibrosis quística hay más fiebre y rash con piperacilina."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -156,9 +172,19 @@
    "t": "Etiqueta de piperacilina-tazobactam para inyección (DailyMed, Wg Critical Care, L, Oct 16, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2cd82553-79dc-45f0-9755-2c08df524ed5",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo y lactancia"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis en infección necrosante, polimicrobiana y de sitio quirúrgico, adulto y pediátrica"
+  },
+  {
+   "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
+   "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
+   "b": "piperacilina-tazobactam como monoterapia empírica de primera línea (sin dosis en el texto)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CR05"
@@ -193,5 +219,6 @@
   ],
   "mas": 4,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Viales de 2,25 g, 3,375 g y 4,5 g: reconstituir con 10, 15 o 20 mL (respectivamente) de SSN 0,9 %, agua estéril o DAD 5 % y diluir en 50 a 150 mL para infusión (volúmenes del inserto habitual; sin verificar en esta revisión). Aporta ≈2,35 mEq de sodio por gramo de piperacilina."
 }

@@ -2,7 +2,9 @@
  "id": "dexametasona",
  "n": "Dexametasona",
  "g": [
-  "Dexametasona"
+  "Dexametasona",
+  "Dexamethasone",
+  "Decadron"
  ],
  "atc": [
   "H02AB02"
@@ -12,7 +14,14 @@
  "us": [
   "inflam",
   "nausea",
-  "alergia"
+  "alergia",
+  "snc_inf",
+  "emesis",
+  "resp",
+  "obstetricia",
+  "cancer",
+  "asma",
+  "choque"
  ],
  "es": [
   "medint",
@@ -20,74 +29,131 @@
   "onco",
   "anest",
   "neumo",
-  "pediatria"
+  "pediatria",
+  "gineco",
+  "infecto",
+  "uci",
+  "endo",
+  "hemato",
+  "neuro"
  ],
  "via": [
   "iv",
   "vo",
   "im"
  ],
- "al": [],
+ "al": [
+  "inmunosup",
+  "cyp"
+ ],
  "et": "«Corticoide» viene de «corteza» (la corteza suprarrenal donde se producen); «dexametasona» = dexa + metasona (metilación en C16).",
  "mech": "Glucocorticoide sintético 25 a 30 veces más potente que el cortisol y sin efecto mineralocorticoide. Se une al receptor intracelular de glucocorticoides, se desplaza al núcleo y regula la transcripción: aumenta genes antiinflamatorios (lipocortina) y reprime genes proinflamatorios (NF-κB). Disminuye edema, inflamación e inmunidad celular. Su vida media biológica es muy larga (36 a 72 h).",
  "pk": {
-  "abs": "Oral rápida y casi completa (otras fuentes)",
-  "vm": "3 a 4 h en plasma; efecto biológico 36 a 72 h (otras fuentes)",
-  "met": "Hepático (CYP3A4)",
-  "el": "Renal, como metabolitos"
+  "abs": "Oral rápida y casi completa; IM más lenta que IV",
+  "vm": "Plasmática 3 a 4 h; efecto biológico 36 a 72 h (supresión del eje unos 2,75 días tras 5 mg VO)",
+  "met": "Hígado (CYP3A4); además induce CYP3A4",
+  "el": "Renal como metabolitos; cruza la placenta y pasa a la leche"
  },
  "ind": [
   {
    "i": "Edema cerebral por tumor, craneotomía o traumatismo craneal",
-   "a": "Dexametasona fosfato: 10 mg IV al inicio y luego 4 mg IM cada 6 h hasta que cedan los síntomas. La respuesta se nota en 12 a 24 h; la dosis puede bajar a los 2 a 4 días y retirarse en 5 a 7 días. Tumor cerebral recurrente o inoperable (paliativo): 2 mg dos o tres veces al día, VO o inyectable.",
-   "p": "Etiqueta: dosis inicial pediátrica de 0,02 a 0,3 mg/kg al día en tres o cuatro dosis (0,6 a 9 mg/m² al día), según la enfermedad."
+   "a": "Dexametasona fosfato: 10 mg IV al inicio y luego 4 mg IM cada 6 h hasta que cedan los síntomas. La respuesta se nota en 12 a 24 h; la dosis puede bajar a los 2 a 4 días y retirarse en 5 a 7 días. Tumor cerebral recurrente o inoperable (paliativo): 2 mg dos o tres veces al día, VO o inyectable. La vía oral de 1 a 3 mg 3 veces al día puede reemplazar la IM cuando sea posible.",
+   "p": "Etiqueta: dosis inicial pediátrica de 0,02 a 0,3 mg/kg al día en tres o cuatro dosis (0,6 a 9 mg/m² al día), según la enfermedad.",
+   "f": "Etiqueta FDA (DailyMed); AHFS"
   },
   {
    "i": "Exacerbación aguda de esclerosis múltiple",
    "a": "30 mg al día durante una semana y luego 4 a 12 mg en días alternos durante un mes.",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Estados alérgicos agudos y autolimitados",
    "a": "Día 1: 1 a 2 mL de fosfato (4 mg/mL) IM; día 2 y 3: 4 tabletas de 0,75 mg al día en dos tomas; día 4: 2 tabletas; día 5 y 6: 1 tableta; día 7 sin tratamiento.",
-   "p": "—"
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Dosis oral general (enfermedades inflamatorias, endocrinas, hematológicas, reumatológicas)",
-   "a": "Inicio de 0,75 a 9 mg al día según la enfermedad; luego baja de a poco a la dosis mínima eficaz. Si el tratamiento fue largo, retira de forma gradual.",
-   "p": "0,02 a 0,3 mg/kg al día en tres o cuatro dosis (etiqueta)."
+   "i": "Dosis general (enfermedades inflamatorias, alérgicas, endocrinas, hematológicas, reumatológicas, dermatológicas)",
+   "a": "VO: 0,75 a 9 mg al día según la enfermedad (habitual 0,75 a 6 mg al día en 2 a 4 tomas); IV o IM: 0,5 a 24 mg al día. Bajar de a poco a la dosis mínima eficaz; si fue largo, retirar en forma gradual.",
+   "p": "VO: 0,02 a 0,3 mg/kg/día en 3 o 4 dosis (etiqueta; AHFS: 0,024 a 0,34 mg/kg/día en 4 dosis). IV o IM: 6 a 40 mcg/kg una o dos veces al día (AHFS).",
+   "k": {
+    "lo": 0.005,
+    "hi": 0.1,
+    "int": "cada 6 a 8 h (3 a 4 dosis al día)",
+    "maxd": "0,02 a 0,3 mg/kg/día en total"
+   },
+   "f": "Etiqueta FDA (DailyMed); AHFS"
   },
   {
-   "i": "Crup (laringotraqueítis) (uso habitual, no figura en la etiqueta)",
-   "a": "—",
-   "p": "Dosis única de 0,6 mg/kg (máximo 8 mg VO o IM en el estudio ambulatorio; máximo 12 mg IV en el estudio hospitalario). 0,15 mg/kg (máximo 3 mg) fue igual de eficaz que 0,6 mg/kg en crup moderado a grave. La vía oral es la preferida: eficacia equivalente a la IM, más fácil y barata. Una segunda dosis solo si los síntomas reaparecen. Estudios clínicos y revisión de PubMed; no figura en la etiqueta de la FDA.",
+   "i": "Crup (laringotraqueítis viral) (uso fuera de etiqueta)",
+   "p": "Dosis única de 0,6 mg/kg (máximo 8 mg VO o IM en el estudio ambulatorio; máximo 12 mg IV en el estudio hospitalario). 0,15 mg/kg (máximo 3 mg) fue igual de eficaz que 0,6 mg/kg en crup moderado a grave. La vía oral es la preferida: eficacia equivalente a la IM, más fácil y barata. Una segunda dosis solo si los síntomas reaparecen. Estudios clínicos y revisión de PubMed; no figura en la etiqueta de la FDA.\nAHFS: dosis única de 0,6 mg/kg IM.",
    "k": {
     "lo": 0.15,
     "hi": 0.6,
     "int": "VO, IM o IV, una sola vez (crup; estudios citados en PubMed)",
     "maxd": "8 mg VO o IM; 12 mg IV (estudios)"
-   }
+   },
+   "f": "Estudios en PubMed (Pediatrics 2000; Int J Pediatr ORL 2007); AHFS"
   },
   {
-   "i": "Náuseas por quimioterapia y náuseas y vómito posoperatorios (uso habitual, no figura en la etiqueta)",
-   "a": "4 a 8 mg IV o VO (otras fuentes; no contrastado aquí).",
-   "p": "—"
+   "i": "Náuseas y vómito por quimioterapia (uso fuera de etiqueta, según ASCO)",
+   "a": "Quimioterapia de riesgo emético bajo: 8 mg en dosis única antes del ciclo (ASCO, vía AHFS). Riesgo moderado: dexametasona el día 1 con un antagonista 5-HT3 (y días 2 a 3 si el agente da náusea tardía). Riesgo alto: esquema de 4 fármacos (antagonista NK1 + antagonista 5-HT3 + dexametasona + olanzapina) el día 1 y dexametasona con olanzapina los días 2 a 4. Dosis en mg de los esquemas moderado y alto: según el protocolo de oncología (no contrastado aquí).",
+   "f": "ASCO vía monografía AHFS (drugs.com)"
   },
   {
-   "i": "Maduración pulmonar fetal (uso obstétrico, no figura en la etiqueta)",
-   "a": "6 mg IM cada 12 h por 4 dosis (otras fuentes; no contrastado aquí).",
-   "p": "—"
+   "i": "Maduración pulmonar fetal en amenaza de parto pretérmino (24 a 34 semanas) (uso fuera de etiqueta)",
+   "a": "6 mg IM cada 12 h por 4 dosis; un solo ciclo.",
+   "f": "Monografía AHFS (drugs.com)"
   },
   {
-   "i": "Exacerbación de asma en niños (GINA 2026; no figura en la etiqueta)",
-   "a": "—",
+   "i": "Exacerbación de asma en niños (uso fuera de etiqueta, según GINA 2026)",
    "p": "Dexametasona oral 0,3 a 0,6 mg/kg (máximo 12 mg) durante 1 a 2 días en total; si hay recaída, pasa a prednisona o prednisolona. Opción válida también en niños de 5 años o menos (Box 12-4, p.220).",
    "k": {
     "lo": 0.3,
     "hi": 0.6,
     "int": "VO, durante 1 a 2 días (asma; GINA 2026)",
     "maxd": "12 mg"
-   }
+   },
+   "f": "GINA 2026"
+  },
+  {
+   "i": "Meningitis bacteriana aguda (uso fuera de etiqueta, según AHFS e IDSA), antes o con la primera dosis de antibiótico",
+   "a": "0,15 mg/kg IV cada 6 h, o 0,4 mg/kg IV cada 12 h, durante los primeros 2 a 4 días del antibiótico.",
+   "p": "Igual que en adultos: 0,15 mg/kg IV cada 6 h por 2 a 4 días (o 0,4 mg/kg cada 12 h).",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.15,
+    "int": "cada 6 h por 2 a 4 días",
+    "maxd": "0,6 mg/kg/día"
+   },
+   "f": "Monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "COVID-19 en hospitalizado con oxígeno suplementario, ventilación mecánica o ECMO (uso fuera de etiqueta, según NIH)",
+   "a": "6 mg IV o VO una vez al día hasta 10 días o hasta el alta, lo que ocurra primero. No se recomienda sin necesidad de oxígeno.",
+   "p": "0,15 mg/kg una vez al día (máximo 6 mg) hasta 10 días.",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.15,
+    "int": "una vez al día hasta 10 días",
+    "maxd": "6 mg al día"
+   },
+   "f": "NIH vía monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Choque que amenaza la vida, refractario (uso según etiqueta antigua y AHFS; hoy en choque séptico se prefiere hidrocortisona)",
+   "a": "1 a 6 mg/kg IV en dosis única, o 40 mg IV cada 2 a 6 h según necesidad; alternativa: 20 mg IV y luego infusión de 3 mg/kg en 24 h. Mantener solo hasta estabilizar, no más de 48 a 72 h.",
+   "f": "Monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Prueba de supresión con dexametasona para síndrome de Cushing",
+   "a": "Prueba nocturna: 1 mg VO a las 11 p. m. y cortisol plasmático a las 8 a. m. Dosis baja: 0,5 mg VO cada 6 h por 48 h. Dosis alta (diferenciar origen hipofisario): 2 mg VO cada 6 h por 48 h.",
+   "f": "Etiqueta FDA vía monografía AHFS (drugs.com)"
+  },
+  {
+   "i": "Prevención de náuseas y vómito posoperatorios (uso fuera de etiqueta)",
+   "a": "4 a 8 mg IV en la inducción anestésica (sin verificar).",
+   "p": "0,15 mg/kg IV (máximo 5 a 8 mg) (sin verificar).",
+   "f": "Sin fuente abierta en esta revisión"
   }
  ],
  "aj": {
@@ -172,7 +238,7 @@
   "Vigila la glucemia aunque la dosis sea única en un diabético."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -201,9 +267,14 @@
    "t": "GINA 2026 Strategy Report (PDF aportado por Esteban): Box 9-4 p.181, Box 9-6 p.186, texto pp.178-190, Box 12-4 p.220",
    "u": "https://ginasthma.org/reports/",
    "b": "dexametasona oral en asma pediátrica (p.177, Box 9-5, Box 12-4)"
+  },
+  {
+   "t": "Dexamethasone, monografía AHFS (drugs.com)",
+   "u": "https://www.drugs.com/monograph/dexamethasone.html",
+   "b": "meningitis, COVID-19, maduración pulmonar, crup, náuseas por quimioterapia, choque, supresión de Cushing, dosis generales y pediátricas, administración, farmacocinética"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H02AB02"
@@ -240,5 +311,6 @@
   ],
   "mas": 15,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Ampollas de fosfato sódico de dexametasona 4 mg/mL (también 8 mg/2 mL); la de 10 mg/mL es solo IV o IM, la de 4 mg/mL también para uso local (intraarticular, intralesional). Infusión: diluir en DAD o SSN y usar en 24 h. En neonatos, sobre todo prematuros, usar diluyente sin conservantes. Evitar IM en trastornos con sangrado (PTI)."
 }

@@ -44,18 +44,21 @@
  "ind": [
   {
    "i": "Estatus epiléptico",
-   "a": "AES 2016 (nivel A): 15 mg/kg IV en dosis única, alternativa de segunda línea (o primera, según la guía, si no hay benzodiacepina). Etiqueta FDA para adultos: crisis agudas 20 a 320 mg IM o IV, repetibles a las 6 h; la velocidad IV en adultos no debe superar 60 mg/min. Niveles terapéuticos de 10 a 25 mcg/mL.",
+   "a": "AES 2016 (nivel A): 15 mg/kg IV en dosis única, alternativa de segunda línea (o primera, según la guía, si no hay benzodiacepina). Etiqueta FDA para adultos: crisis agudas 20 a 320 mg IM o IV, repetibles a las 6 h; la velocidad IV en adultos no debe superar 60 mg/min. Niveles terapéuticos de 10 a 25 mcg/mL. Revisión de Curr Opin Crit Care 2019: carga de 20 mg/kg IV y mantenimiento de 1 a 3 mg/kg/día en 2 a 3 tomas.",
    "p": "Etiqueta FDA: estatus epiléptico 15 a 20 mg/kg IV en 10 a 15 min. Cargas de 15 a 20 mg/kg dan cerca de 20 mcg/mL. Espera el efecto antes de una segunda dosis: la depresión por barbitúrico se suma a la postictal. Esta presentación contiene alcohol bencílico y la etiqueta no la recomienda en neonatos (menores de 1 mes).",
    "k": {
     "lo": 15,
     "hi": 20,
     "int": "IV en 10 a 15 min (etiqueta FDA); no recomendado en menores de 1 mes por el alcohol bencílico"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed) y AES 2016",
+   "pr": "IV lenta, no más de 60 mg/min en adultos, en vena grande y con aspiración (riesgo grave si es intraarterial). IM: no más de 5 mL por sitio. No usar soluciones turbias o con precipitado."
   },
   {
    "i": "Sedación y premedicación",
    "a": "Sedación diurna: 30 a 120 mg al día en 2 a 3 dosis IM o IV. Hipnótico nocturno: 100 a 320 mg IM o IV. Premedicación: 100 a 200 mg IM, 60 a 90 min antes de la cirugía (etiqueta).",
-   "p": "Premedicación: 1 a 3 mg/kg IM o IV (etiqueta, guía de la Academia Americana de Pediatría)."
+   "p": "Premedicación: 1 a 3 mg/kg IM o IV (etiqueta, guía de la Academia Americana de Pediatría).",
+   "f": "Etiqueta FDA (DailyMed); dosis pediátrica de la etiqueta citando a la AAP"
   }
  ],
  "aj": {
@@ -156,7 +159,12 @@
    "t": "MediSearch (ficha de fenobarbital, origen no verificado)",
    "u": "https://medisearch.io/share/mMXqqzR5kisVhvBztkLtSz",
    "b": "dosis neonatales, series de dosis muy altas y niveles; no contrastados"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "fenobarbital carga 20 mg/kg IV, mantenimiento 1 a 3 mg/kg/día"
   }
  ],
- "rev": "2026-10-28"
+ "rev": "2026-12-30"
 }

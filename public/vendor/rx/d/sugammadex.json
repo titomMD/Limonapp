@@ -24,55 +24,110 @@
   "iv"
  ],
  "al": [
-  "alto_riesgo"
+  "alto_riesgo",
+  "bradicardia"
  ],
- "mech": "Ciclodextrina modificada que atrapa el rocuronio (y en menor grado el vecuronio) en el plasma y lo saca de la placa neuromuscular. No actúa sobre las benzoisoquinolinas (cisatracurio) ni sobre la succinilcolina.",
+ "mech": "Gamma-ciclodextrina modificada: un anillo de azúcares con una cavidad lipofílica que encapsula una molécula de rocuronio (o vecuronio, con menos afinidad) en el plasma, en proporción 1 a 1. Al bajar el relajante libre, este sale de la placa neuromuscular hacia el plasma por gradiente y se recupera la transmisión. El complejo se elimina por la orina. No actúa sobre la succinilcolina ni sobre las benzilisoquinolinas (atracurio, cisatracurio), y a diferencia de la neostigmina no necesita anticolinérgico.",
  "ind": [
   {
-   "i": "Reversión de rocuronio o vecuronio",
-   "a": "2 mg/kg IV si hay respuestas del tren de cuatro (T2 presente); 4 mg/kg si solo hay contajes postetánicos de 1 a 2; 16 mg/kg para reversión inmediata a los 3 min de 1,2 mg/kg de rocuronio.",
-   "p": "Mayores de 2 años: 2 a 4 mg/kg IV."
+   "i": "Reversión de rutina del bloqueo neuromuscular por rocuronio o vecuronio en cirugía (adultos y niños de 2 años o más)",
+   "a": "Según el monitoreo de la transmisión neuromuscular, por peso real:\nProfundidad del bloqueo | Dosis\nReaparece la segunda respuesta del tren de cuatro (T2) | 2 mg/kg\n1 a 2 cuentas postetánicas, sin respuestas al tren de cuatro | 4 mg/kg\nMantén soporte ventilatorio hasta que haya respiración espontánea adecuada y protección de la vía aérea.",
+   "p": "2 a 17 años: mismas dosis por kg (2 o 4 mg/kg según el monitoreo). Menores de 2 años: no aprobado (etiqueta).",
+   "pr": "Bolo IV único (puede darse en 10 s) por una vía que corra; lava la vía antes y después si se usaron otros fármacos. Viales de 100 mg/mL.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Reversión inmediata (de urgencia) del bloqueo por rocuronio, p. ej. en no intubo y no oxigeno",
+   "a": "16 mg/kg IV en bolo, unos 3 min después de una dosis de 1,2 mg/kg de rocuronio. No se ha estudiado con vecuronio.",
+   "p": "La reversión inmediata no se ha estudiado en niños (etiqueta).",
+   "pr": "Ten presente que la dosis es grande: un adulto de 70 kg necesita 1.120 mg (casi 3 viales de 500 mg). Ten atropina lista por bradicardia.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Volver a relajar después de sugammadex (tiempos de espera)",
+   "a": "Tras dosis de hasta 4 mg/kg: 5 min antes de rocuronio 1,2 mg/kg; 4 h antes de rocuronio 0,6 mg/kg o vecuronio 0,1 mg/kg. Con falla renal leve o moderada y después de 16 mg/kg: esperar 24 h. Si hace falta antes, usa un relajante no esteroideo (cisatracurio).",
+   "p": "Igual.",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "No se recomienda con depuración <30 mL/min.",
-  "e": "Dato limitado.",
-  "l": "Dato limitado.",
-  "g": "Sin ajuste."
+  "r": "Depuración <30 mL/min (incluida diálisis): no recomendado. Leve o moderada: sin ajuste de dosis, pero espera 24 h para volver a usar rocuronio o vecuronio (etiqueta).",
+  "h": "No se metaboliza en el hígado; usar con cautela en hepatopatía con coagulopatía (otras fuentes).",
+  "e": "Sin datos humanos adecuados; efectos en animales solo con exposiciones altas (etiqueta).",
+  "l": "Sin datos humanos adecuados (etiqueta).",
+  "g": "Sin ajuste; la recuperación puede ser algo más lenta."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al sugammadex o a sus componentes"
  ],
  "fr": [
   "Náuseas y vómito",
+  "Dolor",
   "Hipotensión",
-  "Dolor de cabeza"
+  "Cefalea"
  ],
  "gr": [
-  "Anafilaxia",
-  "Bradicardia grave y paro con dosis altas",
-  "Anticonceptivos hormonales: puede reducir su eficacia (usar método adicional por 7 días)"
+  "Anafilaxia, incluidos casos graves",
+  "Bradicardia marcada, a veces con paro cardíaco, a los pocos minutos de la dosis",
+  "Recurrencia del bloqueo con dosis menores de las recomendadas o con fármacos que lo desplazan",
+  "Aumento transitorio del TTPa y del INR (vigila en anticoagulados)",
+  "Broncoespasmo y movimientos o respuesta por anestesia superficial (otras fuentes)"
  ],
  "it": [
   [
-   "Anticonceptivos hormonales",
-   "se comporta como una dosis olvidada"
+   "Anticonceptivos hormonales (orales y no orales)",
+   "Se comporta como una dosis olvidada: usa un método no hormonal adicional por 7 días"
   ],
   [
-   "Toremifeno y ácido fusídico",
-   "pueden desplazar al sugammadex"
+   "Toremifeno",
+   "Desplaza al relajante del sugammadex y retrasa la recuperación"
+  ],
+  [
+   "Anticoagulantes",
+   "Suma prolongación transitoria del TTPa e INR"
   ]
  ],
  "pres": [
-  "Vial 200 mg/2 mL y 500 mg/5 mL"
+  "Vial 200 mg/2 mL",
+  "Vial 500 mg/5 mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Bridion (sugammadex inyectable) (FDA accessdata, NDA 022225 s012, revisada 11/2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf",
+   "b": "indicación en adultos y niños de 2 años o más, dosis según monitoreo, dosis de 16 mg/kg, tiempos de espera para repetir relajante, falla renal, contraindicación, advertencias, interacciones, anticonceptivos, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Sugammadex: «su-» de «sugar» (azúcar, porque es una gamma-ciclodextrina, un anillo de 8 glucosas) y «-gammadex» de gamma-ciclodextrina.",
+ "pk": {
+  "abs": "IV",
+  "vm": "≈2 h con función renal normal (etiqueta)",
+  "met": "No se metaboliza",
+  "el": "Renal: más del 90 % en 24 h, casi todo sin cambios (etiqueta)"
+ },
+ "mon": [
+  "Monitoreo de la transmisión neuromuscular (tren de cuatro) antes y después",
+  "Frecuencia cardíaca y presión arterial en los primeros minutos",
+  "Signos de anafilaxia",
+  "Ventilación hasta la recuperación completa"
+ ],
+ "pre": "Úsalo con monitoreo cuantitativo del bloqueo: subdosificar puede dejar bloqueo residual o recurrente. Ten atropina y manejo de anafilaxia a mano. Avisa a las pacientes que usan anticonceptivos hormonales.",
+ "prep": "Viales de un solo uso de 200 mg/2 mL y 500 mg/5 mL (100 mg/mL). Guarda a 25 °C protegido de la luz; desecha lo no usado.",
+ "com": [
+  "Bridion"
+ ],
+ "pe": [
+  "Solo revierte esteroideos (rocuronio y vecuronio).",
+  "La dosis depende de la profundidad del bloqueo: 2, 4 o 16 mg/kg.",
+  "Anticonceptivo hormonal: método extra por 7 días.",
+  "Si hay que volver a relajar pronto, usa cisatracurio."
+ ],
  "co": {
   "q": [
    "V03AB35"

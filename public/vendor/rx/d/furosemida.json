@@ -47,17 +47,26 @@
     "hi": 1,
     "int": "IV o IM, repetible subiendo 1 mg/kg tras 2 h (oral: 2 mg/kg)",
     "maxd": "6 mg/kg/día"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Edema pulmonar agudo (adyuvante)",
    "a": "40 mg IV lento (1 a 2 min). Si no hay respuesta satisfactoria en 1 h, sube a 80 mg IV lento (1 a 2 min). Añade otras medidas (oxígeno, digital) según el caso.",
-   "p": "Misma dosificación por peso que arriba."
+   "p": "Misma dosificación por peso que arriba.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Hipertensión (tabletas)",
    "a": "Inicio 80 mg al día, usualmente 40 mg dos veces al día; ajusta según la respuesta. Si no basta, añade otros antihipertensivos y reduce los otros agentes al menos un 50 % al agregar furosemida.",
-   "p": "—"
+   "p": "No establecida en la etiqueta para hipertensión.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Falla cardíaca aguda con congestión en paciente que ya toma diurético de asa (uso según guías ESC 2021 de falla cardíaca y estudio DOSE)",
+   "a": "Dosis IV inicial de 1 a 2,5 veces la dosis oral diaria que ya recibía (en bolos dos o tres veces al día o en infusión continua); si no lo tomaba, 20 a 40 mg IV. Evalúa la respuesta a las 2 a 6 h (sodio urinario >50 a 70 mEq/L o diuresis >100 a 150 mL/h); si no basta, duplica la dosis (sin verificar).",
+   "p": "Ver la indicación de edema.",
+   "f": "ESC 2021 (sin verificar)"
   }
  ],
  "aj": {
@@ -142,7 +151,7 @@
   "Revisa el potasio antes y después: la hipopotasemia precipita arritmias y encefalopatía."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -158,7 +167,7 @@
    "b": "dosis oral en edema, hipertensión y pediatría"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C03CA01"

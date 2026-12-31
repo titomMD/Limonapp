@@ -13,7 +13,8 @@
  "mc": "rescate_folato",
  "us": [
   "antidoto",
-  "cancer"
+  "cancer",
+  "anemia"
  ],
  "es": [
   "onco",
@@ -26,52 +27,106 @@
   "im"
  ],
  "al": [],
- "mech": "Forma reducida del folato que no necesita la dihidrofolato reductasa: rescata las células sanas de la toxicidad del metotrexato.",
+ "mech": "Es ácido 5-formil-tetrahidrofólico, una forma ya reducida del folato. El metotrexato bloquea la dihidrofolato reductasa e impide que el folato se reduzca a su forma activa; la leucovorina no necesita esa enzima, así que repone los cofactores de un carbono en las células sanas (médula, mucosas) y las rescata. Compite con el metotrexato por el transporte celular, por eso la dosis depende del nivel de metotrexato. Con 5-fluorouracilo hace lo contrario: estabiliza la unión del 5-FU a la timidilato sintasa y potencia su efecto (y su toxicidad).",
  "ind": [
   {
-   "i": "Rescate tras metotrexato en dosis altas o intoxicación",
-   "a": "15 mg (10 mg/m²) IV o VO cada 6 h, empezando 24 h después del metotrexato y hasta que el nivel baje a <0,05 µmol/L; en intoxicación grave puede requerir dosis mayores."
+   "i": "Rescate tras metotrexato en dosis altas (p. ej. osteosarcoma)",
+   "a": "15 mg (≈10 mg/m²) IV, IM o VO cada 6 h por 10 dosis, empezando 24 h después del inicio de la infusión de metotrexato. Ajusta dosis y duración según niveles de metotrexato y creatinina: con eliminación temprana retardada, 150 mg IV cada 3 h; con eliminación tardía retardada, sigue con 15 mg cada 6 h hasta que el nivel baje.",
+   "p": "Mismo esquema por m² (los protocolos de osteosarcoma incluyen niños); sigue el protocolo oncológico.",
+   "pr": "IV a no más de 160 mg/min por su contenido de calcio. Nunca intratecal.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Eliminación alterada de metotrexato o sobredosis accidental de un antagonista del folato (metotrexato, trimetrexato, pirimetamina)",
+   "a": "10 mg/m² IV, IM o VO cada 6 h hasta que el metotrexato sérico baje de 10⁻⁸ M (0,01 µmol/L). Si a las 24 h la creatinina subió ≈50 % sobre la basal, o el nivel de metotrexato está alto, sube a 100 mg/m² IV cada 3 h hasta que el nivel baje. Inicia lo antes posible tras la sobredosis.",
+   "p": "Misma dosis por m².",
+   "pr": "IV a no más de 160 mg/min. Hidrata y alcaliniza la orina según el protocolo.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Anemia megaloblástica por déficit de folato cuando la vía oral no es posible",
+   "a": "Hasta 1 mg al día IM o IV. Descarta antes déficit de vitamina B12.",
+   "p": "Hasta 1 mg al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Cáncer colorrectal avanzado (paliativo), combinado con 5-fluorouracilo",
+   "a": "Dos esquemas, por 5 días seguidos, repetidos cada 4 a 5 semanas:\n- Leucovorina 200 mg/m² IV y luego 5-FU 370 mg/m² IV.\n- Leucovorina 20 mg/m² IV y luego 5-FU 425 mg/m² IV.\nBaja el 5-FU tras toxicidad. Las dosis exactas de 5-FU quedaron sin contrastar (sin verificar).",
+   "p": "No aplica.",
+   "pr": "No las mezcles en la misma infusión: precipitan.",
+   "f": "Etiqueta FDA (DailyMed); dosis de 5-FU (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "La falla renal retrasa la eliminación del metotrexato: sube la leucovorina según niveles (etiqueta). Cuida la selección de dosis en ancianos por la función renal.",
+  "h": "Sin ajuste propio.",
+  "e": "Categoría C: úsala solo si es claramente necesaria (etiqueta).",
+  "l": "Se desconoce si pasa a la leche: precaución (etiqueta).",
+  "g": "Con 5-FU, ancianos y debilitados tienen más toxicidad digestiva grave (etiqueta)."
  },
  "ci": [
-  "Anemia perniciosa y megaloblástica por déficit de B12"
+  "Anemia perniciosa y otras anemias megaloblásticas por déficit de vitamina B12 (corrige la sangre mientras avanza el daño neurológico)"
  ],
  "fr": [
-  "Náuseas",
-  "Diarrea"
+  "Náuseas y vómito",
+  "Diarrea (con 5-FU)",
+  "Estomatitis (con 5-FU)"
  ],
  "gr": [
-  "Reacciones alérgicas",
-  "Convulsiones con dosis altas"
+  "Administración intratecal: puede ser dañina o mortal",
+  "Aumento de la toxicidad del 5-FU (estomatitis, diarrea grave), sobre todo en ancianos",
+  "Convulsiones y síncope (raros, casi siempre con fluoropirimidinas)",
+  "Reacciones alérgicas"
  ],
  "it": [
   [
-   "Fenitoína, fenobarbital",
-   "pueden bajar los niveles"
+   "5-fluorouracilo y capecitabina",
+   "Potencia el efecto y la toxicidad; no mezclar en la misma infusión"
   ],
   [
-   "Fluorouracilo",
-   "aumenta la toxicidad (cuando se combinan)"
+   "Trimetoprim-sulfametoxazol para neumonía por Pneumocystis en VIH",
+   "Más fracaso del tratamiento: no combinar"
+  ],
+  [
+   "Fenobarbital, fenitoína y primidona",
+   "Dosis altas de folato pueden bajar su efecto antiepiléptico (otras fuentes)"
   ]
  ],
  "pres": [
-  "Ampolla 50 mg",
-  "Tabletas 15 mg"
+  "Vial 500 mg/50 mL (10 mg/mL)",
+  "Polvo liofilizado 50 mg y 100 mg",
+  "Tabletas 5, 10, 15 y 25 mg"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de leucovorina cálcica inyectable 10 mg/mL (DailyMed, Fresenius Kabi, 21/10/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b72d1fd-f389-45d9-b43b-510b45c92263",
+   "b": "indicaciones, rescate tras metotrexato en dosis altas, ajuste por eliminación retardada, sobredosis de antagonistas del folato, anemia megaloblástica, cáncer colorrectal con 5-FU, velocidad máxima, advertencias, contraindicación, embarazo, lactancia, ancianos, presentación"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Leucovorina: de «leuco-» (blanco) y «vorina», porque se identificó como el «factor citrovorum» que necesitaba la bacteria Leuconostoc citrovorum para crecer. Ácido folínico: forma «formil» del ácido fólico (de «folium», hoja).",
+ "mon": [
+  "Niveles de metotrexato (24, 48 y 72 h) y creatinina diaria",
+  "Mucositis, diarrea y hemograma",
+  "Diuresis y pH urinario en dosis altas de metotrexato"
+ ],
+ "ant": "Es antídoto del metotrexato.",
+ "pre": "Nunca intratecal. La dosis depende de los niveles de metotrexato: no la suspendas antes de que bajen. No es antídoto del 5-FU, sino potenciador.",
+ "prep": "Vial de 500 mg/50 mL (10 mg/mL) para IV o IM; refrigerado (2 a 8 °C), protegido de la luz; desecha lo no usado. También hay polvo liofilizado para reconstituir.",
+ "com": [
+  "Leucovorina genérica"
+ ],
+ "pe": [
+  "Rescata del metotrexato porque salta la dihidrofolato reductasa.",
+  "Con 5-FU no rescata: potencia.",
+  "No la confundas con el ácido fólico, que no sirve como rescate."
+ ],
  "co": {
   "q": [
    "V03AF03"

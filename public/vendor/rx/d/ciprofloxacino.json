@@ -44,48 +44,92 @@
  "ind": [
   {
    "i": "Infección urinaria (complicada, pielonefritis, cistitis no complicada), prostatitis crónica",
-   "a": "Urinaria: 250 a 500 mg VO cada 12 h por 7 a 14 días. Cistitis aguda no complicada: 250 mg cada 12 h por 3 días. Prostatitis crónica: 500 mg cada 12 h por 28 días. IV 400 mg cada 12 h es la dosis de la etiqueta IV (no contrastada aquí).",
-   "p": "Infección urinaria complicada y pielonefritis (1 a 17 años): 10 a 20 mg/kg VO cada 12 h por 10 a 21 días, máximo 750 mg por dosis. Es de segunda línea en niños.",
+   "a": "VO: 250 a 500 mg cada 12 h por 7 a 14 días (complicada y pielonefritis 500 mg). Cistitis aguda no complicada: 250 mg cada 12 h por 3 días (resérvala para quien no tenga otra opción). Prostatitis bacteriana crónica: 500 mg VO cada 12 h o 400 mg IV cada 12 h por 28 días.\nIV: 200 a 400 mg cada 8 a 12 h por 7 a 14 días.",
+   "p": "IVU complicada y pielonefritis (1 a 17 años; segunda línea):\n- VO: 10 a 20 mg/kg cada 12 h por 10 a 21 días, máximo 750 mg por dosis.\n- IV: 6 a 10 mg/kg cada 8 h por 10 a 21 días, máximo 400 mg por dosis aun si pesa más de 51 kg.",
    "k": {
     "lo": 10,
     "hi": 20,
     "int": "cada 12 h",
     "maxd": "750 mg por dosis"
-   }
+   },
+   "pr": "IV: infunde en 60 min. La bolsa premezclada (2 mg/mL en DAD 5 %) no se diluye; el vial concentrado (10 mg/mL) se diluye a 1 a 2 mg/mL antes (otras fuentes).",
+   "f": "Etiqueta FDA (tabletas e IV)"
   },
   {
-   "i": "Piel y tejidos blandos, hueso y articulaciones, respiratorias bajas, intraabdominal complicada, diarrea infecciosa, fiebre tifoidea, sinusitis, gonorrea",
-   "a": "Piel y tejidos blandos 500 a 750 mg cada 12 h por 7 a 14 días. Hueso y articulaciones 500 a 750 mg cada 12 h por 4 a 8 semanas. Respiratoria baja 500 a 750 mg cada 12 h por 7 a 14 días. Intraabdominal complicada 500 mg cada 12 h por 7 a 14 días (con metronidazol). Diarrea infecciosa 500 mg cada 12 h por 5 a 7 días. Tifoidea 500 mg cada 12 h por 10 días. Sinusitis 500 mg cada 12 h por 10 días. Gonorrea uretral y cervical no complicada 250 mg dosis única.",
-   "p": "Solo antrax por inhalación (15 mg/kg cada 12 h por 60 días, máximo 500 mg) y peste (15 mg/kg cada 8 a 12 h por 14 días, máximo 500 mg).",
-   "k": {
-    "lo": 15,
-    "hi": 15,
-    "int": "cada 12 h (ántrax) o cada 8 a 12 h (peste)",
-    "maxd": "500 mg por dosis"
-   }
+   "i": "Infección de piel y tejidos blandos",
+   "a": "VO 500 a 750 mg cada 12 h, o IV 400 mg cada 8 a 12 h, por 7 a 14 días.",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "f": "Etiqueta FDA (tabletas e IV)"
   },
   {
-   "i": "Ántrax por inhalación (profilaxis posexposición) y peste",
-   "a": "Ántrax 500 mg cada 12 h por 60 días. Peste 500 a 750 mg cada 12 h por 14 días. Empezar lo antes posible tras la exposición.",
-   "p": "15 mg/kg cada 12 h (ántrax, 60 días) o cada 8 a 12 h (peste, 14 días), máximo 500 mg por dosis.",
+   "i": "Infección de hueso y articulaciones",
+   "a": "VO 500 a 750 mg cada 12 h, o IV 400 mg cada 8 a 12 h, por 4 a 8 semanas.",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "f": "Etiqueta FDA (tabletas e IV)"
+  },
+  {
+   "i": "Infección intraabdominal complicada (siempre con metronidazol)",
+   "a": "VO 500 mg cada 12 h, o IV 400 mg cada 12 h, por 7 a 14 días.",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "pr": "IV: infunde en 60 min. La bolsa premezclada (2 mg/mL en DAD 5 %) no se diluye; el vial concentrado (10 mg/mL) se diluye a 1 a 2 mg/mL antes (otras fuentes).",
+   "f": "Etiqueta FDA (tabletas e IV)"
+  },
+  {
+   "i": "Neumonía nosocomial",
+   "a": "400 mg IV cada 8 h por 10 a 14 días (no la uses sola si sospechas neumococo).",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "pr": "IV: infunde en 60 min. La bolsa premezclada (2 mg/mL en DAD 5 %) no se diluye; el vial concentrado (10 mg/mL) se diluye a 1 a 2 mg/mL antes (otras fuentes).",
+   "f": "Etiqueta FDA (IV)"
+  },
+  {
+   "i": "Neutropenia febril, tratamiento empírico (con un β-lactámico antipseudomónico)",
+   "a": "400 mg IV cada 8 h por 7 a 14 días (en la etiqueta, con piperacilina).",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "pr": "IV: infunde en 60 min. La bolsa premezclada (2 mg/mL en DAD 5 %) no se diluye; el vial concentrado (10 mg/mL) se diluye a 1 a 2 mg/mL antes (otras fuentes).",
+   "f": "Etiqueta FDA (IV)"
+  },
+  {
+   "i": "Infecciones de vías respiratorias bajas y sinusitis aguda",
+   "a": "Respiratoria baja: VO 500 a 750 mg cada 12 h o IV 400 mg cada 8 a 12 h por 7 a 14 días. Sinusitis: 500 mg VO o 400 mg IV cada 12 h por 10 días (solo si no hay otra opción).",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "f": "Etiqueta FDA (tabletas e IV)"
+  },
+  {
+   "i": "Diarrea infecciosa y fiebre tifoidea",
+   "a": "Diarrea infecciosa: 500 mg VO cada 12 h por 5 a 7 días. Tifoidea: 500 mg VO cada 12 h por 10 días.",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "f": "Etiqueta FDA (tabletas)"
+  },
+  {
+   "i": "Gonorrea uretral o cervical no complicada",
+   "a": "Etiqueta: 250 mg VO dosis única. Ya no se usa por la resistencia del gonococo a quinolonas: el tratamiento de elección es ceftriaxona 500 mg IM (CDC 2021).",
+   "p": "No aprobado en menores de 18 años para esta indicación (etiqueta).",
+   "f": "Etiqueta FDA; CDC 2021"
+  },
+  {
+   "i": "Ántrax por inhalación (posexposición) y peste",
+   "a": "Ántrax: 500 mg VO o 400 mg IV cada 12 h por 60 días. Peste: 500 a 750 mg VO cada 12 h, o 400 mg IV cada 8 a 12 h, por 14 días. Inicia lo antes posible.",
+   "p": "Ántrax: 15 mg/kg VO (máximo 500 mg) o 10 mg/kg IV (máximo 400 mg) cada 12 h por 60 días. Peste: 15 mg/kg VO (máximo 500 mg) o 10 mg/kg IV (máximo 400 mg) cada 8 a 12 h por 14 días.",
    "k": {
-    "lo": 15,
+    "lo": 10,
     "hi": 15,
-    "int": "cada 12 h (cada 8 a 12 h en peste)",
-    "maxd": "500 mg por dosis"
-   }
+    "int": "cada 12 h (10 mg/kg IV o 15 mg/kg VO)",
+    "maxd": "400 mg IV o 500 mg VO por dosis"
+   },
+   "f": "Etiqueta FDA (tabletas e IV)"
   }
  ],
  "aj": {
-  "r": "Adultos según la depuración de creatinina:\nDepuración (mL/min) | Dosis\n30 a 50 | 250 a 500 mg cada 12 h\n5 a 29 | 250 a 500 mg cada 18 h\nHemodiálisis o diálisis peritoneal | 250 a 500 mg cada 24 h, después de la diálisis",
+  "r": "Adultos según la depuración de creatinina:\nDepuración (mL/min) | VO | IV\n>50 | Dosis habitual | Dosis habitual\n30 a 50 | 250 a 500 mg cada 12 h | Dosis habitual (>30)\n5 a 29 | 250 a 500 mg cada 18 h | 200 a 400 mg cada 18 a 24 h\nHemodiálisis o diálisis peritoneal | 250 a 500 mg cada 24 h, después de la diálisis | Sin dato en la etiqueta IV",
   "h": "En cirrosis estable la farmacocinética no cambió de forma significativa. En insuficiencia hepática aguda no se ha estudiado.",
   "e": "Décadas de experiencia no han identificado riesgo de malformaciones ni de aborto. Aun así se prefieren otras alternativas cuando existen (criterio de otras fuentes).",
   "l": "Pasa a la leche. Para la mayoría de indicaciones se puede extraer y desechar la leche durante el tratamiento y 2 días después de la última dosis, o no amamantar en ese lapso.",
   "g": "Mayor riesgo de tendinopatía grave y rotura, sobre todo con corticoides; usa la dosis más baja eficaz y ajusta por función renal."
  },
  "ci": [
-  "Hipersensibilidad a ciprofloxacino o a cualquier quinolona",
-  "Uso simultáneo con tizanidina"
+  "Hipersensibilidad a ciprofloxacino, a cualquier quinolona o a los componentes",
+  "Uso con tizanidina",
+  "Evitar en miastenia gravis (recuadro de advertencia)"
  ],
  "fr": [
   "Náuseas",
@@ -185,9 +229,19 @@
    "t": "Etiqueta de ciprofloxacino tabletas (DailyMed, Pd-Rx Pharmaceuticals, Inc., Oct 19, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa32aafd-e3f5-4be6-9413-c7663c1c2cec",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, advertencia en recuadro, interacciones, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de Cipro IV (ciprofloxacino inyectable) (FDA accessdata, revisada 3/2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/019847Orig1s063lbl.pdf",
+   "b": "dosis IV por indicación y duración, dosis IV pediátricas, ajuste renal IV, infusión, contraindicaciones, interacciones"
+  },
+  {
+   "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
+   "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
+   "b": "tratamiento actual de gonococo (ceftriaxona)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01MA02"

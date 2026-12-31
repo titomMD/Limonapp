@@ -22,50 +22,94 @@
   "nasal"
  ],
  "al": [],
- "mech": "Corticoide intranasal de baja biodisponibilidad sistémica: reduce la inflamación y la rinorrea; el efecto completo tarda de 3 a 7 días.",
+ "mech": "Corticoide de alta potencia con muy baja biodisponibilidad sistémica (menos de 1 %). En la mucosa nasal reduce la llegada y activación de mastocitos, eosinófilos y linfocitos y la liberación de mediadores, con lo que bajan la congestión, la rinorrea, los estornudos y el prurito. El efecto empieza en horas pero es máximo en días; por eso se usa a diario y no a necesidad.",
  "ind": [
   {
-   "i": "Rinitis alérgica y rinosinusitis crónica",
-   "a": "2 puffs de 50 mcg en cada fosa una vez al día.",
-   "p": "2 a 11 años: 1 puff de 50 mcg por fosa al día."
+   "i": "Rinitis alérgica estacional o perenne (síntomas nasales y congestión)",
+   "a": "12 años o más: 2 disparos de 50 mcg en cada fosa una vez al día (200 mcg al día).",
+   "p": "2 a 11 años: 1 disparo de 50 mcg en cada fosa una vez al día (100 mcg al día). Menores de 2 años: no usar. Si se usa más de 2 meses al año, revisar con el médico (crecimiento).",
+   "pr": "Agitar antes de usar. Cebar con 10 disparos antes del primer uso; si no se usa por más de 1 semana, cebar con 2 disparos. Apuntar hacia afuera, lejos del tabique.",
+   "f": "Etiqueta FDA (Nasonex)"
+  },
+  {
+   "i": "Profilaxis de rinitis alérgica estacional",
+   "a": "12 años o más: 200 mcg una vez al día (2 disparos por fosa), iniciando 2 a 4 semanas antes de la temporada de polen si se conoce el alérgeno.",
+   "f": "Etiqueta FDA (Nasonex)"
+  },
+  {
+   "i": "Pólipos nasales",
+   "a": "18 años o más: 2 disparos en cada fosa cada 12 h (400 mcg al día); en algunos basta 200 mcg una vez al día.",
+   "p": "No aprobado en menores de 18 años para pólipos.",
+   "f": "Etiqueta FDA (Nasonex)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Preferido en rinitis del embarazo.",
-  "l": "Compatible.",
+  "h": "Sin ajuste fijo; metabolismo hepático por CYP3A4.",
+  "e": "Sin estudios adecuados en embarazo; malformaciones en roedores a dosis altas (más sensibles que humanos). En la práctica los corticoides nasales se usan en rinitis del embarazo valorando beneficio.",
+  "l": "Sin datos de paso a la leche; otros corticoides pasan. Valorar beneficio y riesgo.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Infección nasal sin tratar",
-  "Cirugía o trauma nasal reciente"
+  "Hipersensibilidad a mometasona o a sus componentes"
  ],
  "fr": [
   "Epistaxis leve",
-  "Irritación nasal",
-  "Cefalea"
+  "Irritación o ardor nasal",
+  "Cefalea",
+  "Faringitis"
  ],
  "gr": [
-  "Perforación del tabique (rara)",
-  "Retraso del crecimiento en niños con uso prolongado"
+  "Perforación del tabique nasal",
+  "Candidiasis nasal",
+  "Glaucoma y catarata",
+  "Supresión suprarrenal con dosis altas o inhibidores de CYP3A4",
+  "Menor velocidad de crecimiento en niños",
+  "Broncoespasmo o hipersensibilidad"
  ],
  "it": [
   [
-   "Ketoconazol y ritonavir",
-   "más exposición sistémica"
+   "Inhibidores fuertes de CYP3A4 (ritonavir, cobicistat, ketoconazol, itraconazol, claritromicina)",
+   "Más exposición sistémica y efectos corticoides; cautela"
+  ],
+  [
+   "Otros corticoides",
+   "Suman efecto sistémico"
   ]
  ],
  "pres": [
-  "Spray nasal 50 mcg/dosis"
+  "Spray nasal 50 mcg por disparo (frasco de 120 disparos)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Nasonex (mometasona furoato spray nasal 50 mcg) (FDA, 2020)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020762s055lbl.pdf",
+   "b": "indicaciones, dosis por edad, pólipos, cebado, advertencias, farmacocinética, interacciones, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Nasal; biodisponibilidad sistémica menor de 1 %",
+  "vm": "5,8 h (tras dosis IV)",
+  "met": "Hepático por CYP3A4; unión a proteínas 98 a 99 %",
+  "el": "Biliar principalmente"
+ },
+ "pre": "No usar si hay úlcera, cirugía o trauma nasal reciente hasta que cure. Consultar si hay glaucoma, catarata o infección ocular. Precaución en tuberculosis, infecciones no tratadas y herpes ocular; varicela y sarampión pueden ser más graves. Vigilar el crecimiento en niños.",
+ "mon": [
+  "Talla en niños",
+  "Mucosa y tabique si hay epistaxis",
+  "Síntomas oculares en uso prolongado"
+ ],
+ "pe": [
+  "Se usa todos los días: el efecto pleno tarda varios días, no sirve a necesidad.",
+  "Apuntar hacia la pared lateral reduce la epistaxis y el riesgo de perforación del tabique.",
+  "En pólipos nasales la dosis es el doble que en rinitis (cada 12 h)."
+ ],
  "co": {
   "q": [
    "R01AD09"

@@ -20,22 +20,25 @@
   "oftalmica"
  ],
  "al": [],
- "mech": "Análogo de PGF2α que aumenta el drenaje uveoescleral del humor acuoso y baja la presión intraocular; es de primera línea en glaucoma por su eficacia y su toma única diaria.",
+ "mech": "Profármaco (éster isopropílico) que las esterasas de la córnea convierten en ácido de latanoprost, agonista del receptor FP de prostaglandina F2-alfa. Remodela la matriz extracelular del músculo ciliar y aumenta la salida del humor acuoso por la vía uveoescleral, lo que baja la presión intraocular. El efecto empieza a las 3 a 4 h, es máximo a las 8 a 12 h y dura al menos 24 h, por eso basta una gota al día.",
  "ind": [
   {
-   "i": "Glaucoma de ángulo abierto e hipertensión ocular",
-   "a": "Una gota (0,005 %) una vez al día por la noche."
+   "i": "Presión intraocular elevada en glaucoma de ángulo abierto o hipertensión ocular",
+   "a": "1 gota en el ojo afectado una vez al día, en la noche. No más de una vez al día: dosis más frecuentes reducen el efecto y pueden subir la presión de forma paradójica. Si olvida una dosis, sigue con la siguiente normal.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Si usa otras gotas, sepáralas al menos 5 min. Retira los lentes de contacto antes y vuelve a ponerlos 15 min después (el conservante cloruro de benzalconio se absorbe en el lente). No toques el ojo con la punta del frasco.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Usar solo si es necesario.",
-  "l": "Compatible con vigilancia.",
+  "e": "Sin estudios adecuados en humanos; en animales, por vía IV y a dosis clínicamente relevantes, hubo malformaciones, muerte embriofetal y aborto (etiqueta). Úsalo solo si es necesario.",
+  "l": "Se desconoce si pasa a la leche: precaución (etiqueta).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad al latanoprost, al cloruro de benzalconio o a otro componente"
  ],
  "fr": [
   "Hiperemia conjuntival",
@@ -44,26 +47,60 @@
   "Irritación"
  ],
  "gr": [
-  "Cambio de color del iris (irreversible)",
-  "Edema macular quístico",
-  "Reactivación de queratitis herpética"
+  "Oscurecimiento del iris (probablemente permanente), de la piel del párpado y de las pestañas",
+  "Crecimiento, engrosamiento y aumento del número de pestañas (reversible)",
+  "Inflamación intraocular (iritis, uveítis): evítalo con inflamación activa",
+  "Edema macular, incluido edema macular quístico (más en afáquicos o pseudofáquicos con cápsula posterior rota)",
+  "Reactivación de queratitis herpética: evítalo con queratitis herpética activa",
+  "Queratitis bacteriana por frascos contaminados"
  ],
  "it": [
   [
-   "Otras prostaglandinas oculares",
-   "no combinar"
+   "Otras prostaglandinas oculares (bimatoprost, travoprost)",
+   "No combinarlas: dos análogos juntos pueden subir la presión (otras fuentes)"
+  ],
+  [
+   "Otras gotas oftálmicas",
+   "Separar al menos 5 min"
   ]
  ],
  "pres": [
-  "Gotas 0,005 %"
+  "Gotas oftálmicas 0,005 % (50 mcg/mL), frasco de 2,5 mL",
+  "Combinación fija con timolol 0,5 %"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de latanoprost solución oftálmica 0,005 % (DailyMed, Sandoz/Alcon, reempacado por A-S Medication Solutions, revisada 2/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8fb5edec-d94a-4aad-b42e-756267a3ae55",
+   "b": "indicación, dosis, lentes de contacto, pediatría, contraindicaciones, advertencias, embarazo, lactancia, farmacocinética, inicio y pico del efecto"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Latanoprost: el sufijo «-prost» identifica a los análogos de prostaglandinas (latanoprost, bimatoprost, misoprostol).",
+ "pk": {
+  "abs": "Se absorbe por la córnea, donde se activa",
+  "vm": "Ácido activo en plasma ≈17 min (etiqueta)",
+  "met": "Hepático (beta-oxidación) (otras fuentes)",
+  "el": "Renal (otras fuentes)"
+ },
+ "mon": [
+  "Presión intraocular",
+  "Color del iris (avisa al paciente antes de iniciar, sobre todo si se trata un solo ojo)",
+  "Signos de inflamación o edema macular"
+ ],
+ "pre": "Avisa que el iris puede oscurecerse de forma permanente y que puede haber diferencia de color entre ojos si se usa en uno solo. Precaución con antecedente de uveítis, queratitis herpética o riesgo de edema macular.",
+ "com": [
+  "Xalatan"
+ ],
+ "pe": [
+  "Una sola gota en la noche: más gotas no bajan más la presión, la pueden subir.",
+  "El cambio de color del iris es permanente: avisa antes de iniciar."
+ ],
  "co": {
   "q": [
    "S01EE01"

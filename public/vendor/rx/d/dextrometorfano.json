@@ -1,0 +1,158 @@
+{
+ "id": "dextrometorfano",
+ "n": "Dextrometorfano",
+ "g": [
+  "Dextrometorfano",
+  "Dextrometorfán",
+  "Bromhidrato de dextrometorfano",
+  "Romilar",
+  "Robitussin DM",
+  "Benylin DM",
+  "Auvelity (con bupropión)",
+  "Nuedexta (con quinidina)"
+ ],
+ "atc": [
+  "R05DA09"
+ ],
+ "cl": "Antitusivo de acción central no opioide (morfinano)",
+ "mc": "nmda",
+ "us": [
+  "tos",
+  "depresion"
+ ],
+ "es": [
+  "famil",
+  "medint",
+  "pediatria",
+  "neumo",
+  "psiq",
+  "neuro"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "serotoninergico",
+  "cyp",
+  "depresor_snc"
+ ],
+ "et": "«Dextro-» porque es el isómero dextrógiro (que gira la luz a la derecha) del levometorfano; «-metorfano» por ser el éster metílico (3-metoxi) de un morfinano.",
+ "mech": "Isómero dextrógiro de un opioide, pero sin acción sobre el receptor mu a dosis terapéuticas. Sube el umbral del reflejo de la tos en el bulbo. Es antagonista débil del receptor NMDA, agonista sigma-1 e inhibe la recaptación de serotonina, lo que explica el síndrome serotoninérgico, su uso recreativo a dosis altas (efecto disociativo) y su uso combinado en depresión y en afecto pseudobulbar. Se metaboliza por CYP2D6 a dextrorfano.",
+ "pk": {
+  "abs": "Oral rápida",
+  "vm": "2 a 3 h en metabolizadores rápidos de CYP2D6; 15 a 20 h en lentos (con mucha más exposición)",
+  "met": "CYP2D6 (O-desmetilación a dextrorfano) y CYP3A4",
+  "el": "Renal como conjugados"
+ },
+ "ind": [
+  {
+   "i": "Tos seca no productiva y molesta (resfriado, irritación faríngea)",
+   "a": "Adultos: 10 a 20 mg VO cada 4 h o 30 mg cada 6 a 8 h; máximo 120 mg en 24 h (jarabe de venta libre 15 mg/5 mL: 10 mL cada 4 h). Formas de liberación prolongada: 60 mg cada 12 h (sin verificar). No más de 7 días sin valoración (sin verificar).",
+   "p": "StatPearls da 0,5 mg/kg (máximo 30 mg) 3 a 4 veces al día, sin pauta por edad; no recomendado para la tos en menores de 2 años y seguridad no establecida en 4 años o menos. En mayores de 1 año la miel es una alternativa; nunca miel en menores de 1 año. Rotulado de venta libre en Estados Unidos por edad: 6 a 11 años 5 a 10 mg cada 4 h o 15 mg cada 6 a 8 h (máximo 60 mg/día); 4 a 5 años 2,5 a 5 mg cada 4 h o 7,5 mg cada 6 a 8 h (máximo 30 mg/día) (sin verificar).",
+   "f": "StatPearls (NBK538216, 12/2025); rotulado de venta libre sin verificar",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "3 a 4 veces al día",
+    "maxd": "30 mg por dosis (StatPearls)"
+   }
+  },
+  {
+   "i": "Trastorno depresivo mayor en adultos (dextrometorfano 45 mg + bupropión 105 mg, Auvelity)",
+   "a": "1 tableta (45 mg + 105 mg) una vez al día por 3 días y luego cada 12 h si se tolera; máximo 2 tabletas al día. Contraindicada en epilepsia, anorexia o bulimia y en retiro brusco de alcohol, benzodiacepinas, barbitúricos o antiepilépticos.",
+   "f": "StatPearls (NBK538216, 12/2025)"
+  },
+  {
+   "i": "Afecto pseudobulbar (dextrometorfano 20 mg + quinidina 10 mg, Nuedexta)",
+   "a": "1 cápsula (20 mg + 10 mg) una vez al día por 7 días y luego cada 12 h si se tolera. Contraindicada con quinidina, quinina o mefloquina, QT largo, insuficiencia cardíaca, riesgo de bloqueo completo, tioridazina o pimozida.",
+   "f": "StatPearls (NBK538216, 12/2025)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste específico; precaución.",
+  "h": "Sin ajuste específico; precaución.",
+  "e": "Uso ocasional aceptado; preferir medidas no farmacológicas (sin verificar)",
+  "l": "Probablemente compatible a dosis habituales (sin verificar)",
+  "g": "Más mareo; los criterios de Beers piden precaución con la combinación con quinidina."
+ },
+ "ci": [
+  "Hipersensibilidad",
+  "Uso de IMAO o dentro de los 14 días siguientes",
+  "No recomendado para la tos en menores de 2 años",
+  "Nuedexta: QT largo, insuficiencia cardíaca, quinidina, tioridazina o pimozida",
+  "Auvelity: epilepsia, trastornos de la conducta alimentaria, retiro brusco de alcohol o sedantes"
+ ],
+ "fr": [
+  "Mareo, somnolencia",
+  "Náuseas, molestias digestivas"
+ ],
+ "gr": [
+  "Síndrome serotoninérgico con IMAO, ISRS, IRSN, tricíclicos, trazodona, tramadol, litio, triptanes o hierba de San Juan",
+  "Dosis altas o uso recreativo: euforia, disartria, nistagmo, alucinaciones, agitación, psicosis, convulsiones, hipertermia, rabdomiólisis",
+  "Depresión respiratoria (rara), sobre todo con otros depresores"
+ ],
+ "it": [
+  [
+   "IMAO (incluidos linezolid y azul de metileno)",
+   "Contraindicado: síndrome serotoninérgico"
+  ],
+  [
+   "ISRS, IRSN, tricíclicos, trazodona, tramadol, litio, triptanes",
+   "Síndrome serotoninérgico; fluoxetina, paroxetina y duloxetina además inhiben CYP2D6 y suben su nivel"
+  ],
+  [
+   "Quinidina, bupropión y otros inhibidores de CYP2D6",
+   "Suben mucho su nivel (se aprovecha en Nuedexta y Auvelity)"
+  ],
+  [
+   "Alcohol y depresores del SNC",
+   "Más sedación"
+  ],
+  [
+   "Terbinafina, ritonavir",
+   "Inhiben CYP2D6: más toxicidad"
+  ]
+ ],
+ "mon": [
+  "Duración de la tos (si pasa de 3 semanas, estudiar)",
+  "Signos de síndrome serotoninérgico si hay antidepresivos",
+  "Señales de uso indebido en adolescentes"
+ ],
+ "pre": "Muchos productos combinados lo traen junto con antihistamínicos, descongestionantes o acetaminofén: suma las dosis y revisa la edad mínima de cada uno. La evidencia de eficacia en la tos aguda de los niños es pobre.",
+ "pres": [
+  "Jarabe 15 mg/5 mL (según marca)",
+  "Jarabe pediátrico 7,5 mg/5 mL (según marca)",
+  "Tabletas o cápsulas 15 mg y 30 mg",
+  "Combinaciones con guaifenesina, antihistamínicos o acetaminofén",
+  "Auvelity 45/105 mg, Nuedexta 20/10 mg (Estados Unidos)"
+ ],
+ "com": [
+  "Romilar",
+  "Robitussin DM",
+  "Benylin DM"
+ ],
+ "pe": [
+  "No es un opioide en el sentido clínico: no causa analgesia ni dependencia física típica a dosis habituales.",
+  "Pregunta siempre por antidepresivos antes de recomendarlo.",
+  "No combinar con mucolíticos o expectorantes en tos productiva."
+ ],
+ "v": {
+  "d": 0,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Dextromethorphan (StatPearls, NCBI Bookshelf, actualizado 12/2025)",
+   "u": "https://ncbi.nlm.nih.gov/books/NBK538216/",
+   "b": "indicaciones, dosis de adulto, pediatría y límites de edad, Nuedexta y Auvelity, mecanismo, farmacocinética, contraindicaciones, efectos adversos, interacciones, toxicidad"
+  },
+  {
+   "t": "Dextromethorphan dose table (Children's Hospital Colorado)",
+   "u": "https://www.childrenscolorado.org/conditions-and-advice/conditions-and-symptoms/dosagetables/pediatric/dextromethorphan-dose-table/",
+   "b": "dosis pediátricas por edad (no abierta)"
+  }
+ ],
+ "rev": "2026-12-30",
+ "ant": "No hay antídoto específico. Intoxicación: soporte, benzodiacepinas para agitación, convulsiones y síndrome serotoninérgico (ciproheptadina si hace falta), enfriamiento, líquidos isotónicos; naloxona si se sospecha coingesta de opioides. Ingesta mayor de 7,5 mg/kg amerita urgencias."
+}

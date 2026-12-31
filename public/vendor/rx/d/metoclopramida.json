@@ -41,42 +41,68 @@
   {
    "i": "Gastroparesia diabética aguda o recurrente",
    "a": "Inyectable si los síntomas son graves: 10 mg IM o IV en 1 a 2 min, hasta 10 días, y luego pasa a la vía oral. Oral: 10 mg cuatro veces al día, 30 min antes de cada comida y al acostarse (máximo 40 mg al día). Evita tratarlo más de 12 semanas.",
-   "p": "No recomendado en niños por el riesgo de discinesia tardía y otros síntomas extrapiramidales (etiqueta oral)."
+   "p": "No recomendado en niños por el riesgo de discinesia tardía y otros síntomas extrapiramidales (etiqueta oral).",
+   "f": "Etiqueta FDA inyectable (DailyMed); Etiqueta FDA tabletas (DailyMed)",
+   "pr": "IV directo sin diluir en 1 a 2 min (CIMA: bolo lento de al menos 3 min). Un bolo rápido da ansiedad e inquietud intensas seguidas de somnolencia."
   },
   {
    "i": "Reflujo gastroesofágico sintomático documentado que no responde al tratamiento convencional (solo vía oral)",
    "a": "10 a 15 mg VO cuatro veces al día, 30 min antes de cada comida y al acostarse (máximo 60 mg al día) durante 4 a 12 semanas. Intermitente: dosis única de hasta 20 mg antes de la situación que provoca el síntoma.",
-   "p": "—"
+   "p": "No recomendado en niños (etiqueta FDA).",
+   "f": "Etiqueta FDA tabletas (DailyMed)"
   },
   {
    "i": "Prevención de vómito por quimioterapia emetógena",
-   "a": "Inyectable: 2 mg/kg (muy emetógena, por ejemplo cisplatino) o 1 mg/kg (menos emetógena) en infusión IV de al menos 15 min, 30 min antes, repetida cada 2 h por dos dosis y luego cada 3 h por tres dosis. Si la dosis pasa de 10 mg, diluye en 50 mL, de preferencia solución salina.",
-   "p": "—"
+   "a": "Inyectable: 2 mg/kg (muy emetógena, por ejemplo cisplatino) o 1 mg/kg (menos emetógena) en infusión IV de al menos 15 min, 30 min antes, repetida cada 2 h por dos dosis y luego cada 3 h por tres dosis. Si la dosis pasa de 10 mg, diluye en 50 mL, de preferencia solución salina. Nota: la EMA (2013) retiró en Europa las dosis altas por el riesgo neurológico y cardiovascular; allí el máximo es 30 mg al día o 0,5 mg/kg al día. Las guías actuales de antieméticos usan antagonistas 5-HT3, NK1 y dexametasona como primera línea.",
+   "p": "FDA: no establecido en niños. CIMA (Europa), niños de 1 a 18 años, segunda línea para náuseas y vómito tardíos por quimioterapia: 0,1 a 0,15 mg/kg IV hasta 3 veces al día, máximo 0,5 mg/kg al día, por máximo 5 días.",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.15,
+    "int": "hasta cada 8 h (mínimo 6 h entre dosis)",
+    "maxd": "0,5 mg/kg al día; 10 mg por dosis"
+   },
+   "f": "Etiqueta FDA inyectable (DailyMed); AEMPS CIMA, Primperan inyectable (mar 2025)"
   },
   {
    "i": "Prevención de náuseas y vómito posoperatorios",
-   "a": "10 o 20 mg IM en dosis única cerca del final de la cirugía.",
-   "p": "—"
+   "a": "FDA: 10 o 20 mg IM en dosis única cerca del final de la cirugía. CIMA: 10 mg IV o IM en dosis única.",
+   "p": "FDA: no establecido. CIMA, niños de 1 a 18 años, segunda línea para tratar náuseas y vómito posoperatorios ya establecidos: 0,1 a 0,15 mg/kg IV hasta 3 veces al día (máximo 0,5 mg/kg al día) por máximo 48 h. Contraindicado en menores de 1 año.",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.15,
+    "int": "hasta cada 8 h (mínimo 6 h entre dosis)",
+    "maxd": "0,5 mg/kg al día; 10 mg por dosis"
+   },
+   "f": "Etiqueta FDA inyectable (DailyMed); AEMPS CIMA, Primperan inyectable (mar 2025)"
   },
   {
    "i": "Ayuda para pasar la sonda de intubación del intestino delgado",
    "a": "Dosis IV única sin diluir en 1 a 2 min si la sonda no pasa el píloro tras 10 min: mayores de 14 años, 10 mg.",
-   "p": "6 a 14 años, 2,5 a 5 mg; menores de 6 años, 0,1 mg/kg (dosis única).",
+   "p": "Etiqueta FDA, dosis única IV: 6 a 14 años, 2,5 a 5 mg; menores de 6 años, 0,1 mg/kg.",
    "k": {
     "lo": 0.1,
     "hi": 0.1,
     "int": "IV única, solo menores de 6 años (intubación del intestino delgado)",
     "maxd": "10 mg"
-   }
+   },
+   "f": "Etiqueta FDA inyectable (DailyMed)"
   },
   {
-   "i": "Náuseas y vómito en urgencias (uso habitual, no figura en la etiqueta)",
-   "a": "10 mg IV o VO cada 8 h (otras fuentes; no contrastado aquí).",
-   "p": "No se recomienda por los efectos extrapiramidales; si se usa, 0,1 a 0,15 mg/kg por dosis (otras fuentes; no contrastado aquí)."
+   "i": "Tratamiento sintomático de náuseas y vómito, incluidos los de la migraña aguda, y prevención de los inducidos por radioterapia (indicación europea, CIMA)",
+   "a": "10 mg IV lenta (al menos 3 min) o IM, hasta 3 veces al día, con al menos 6 h entre dosis. Máximo 30 mg al día o 0,5 mg/kg al día. Duración lo más corta posible (en Europa, máximo 5 días); pasa a la vía oral pronto. Ajuste: depuración 15 a 60 mL/min, reduce la dosis diaria 50 %; <15 mL/min, 75 %; hepatopatía grave, 50 %.",
+   "p": "Contraindicado en menores de 1 año. De 1 a 18 años solo segunda línea en vómito posoperatorio o por quimioterapia (ver esas indicaciones): por peso, 10 a 14 kg 1 mg; 15 a 19 kg 2 mg; 20 a 29 kg 2,5 mg; 30 a 60 kg 5 mg; más de 60 kg 10 mg, hasta 3 veces al día.",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.15,
+    "int": "hasta cada 8 h (mínimo 6 h)",
+    "maxd": "0,5 mg/kg al día; 10 mg por dosis"
+   },
+   "pr": "Bolo IV lento de al menos 3 min, o IM. Respeta 6 h entre dosis aunque vomite la dosis oral.",
+   "f": "AEMPS CIMA, Primperan inyectable (mar 2025)"
   }
  ],
  "aj": {
-  "r": "Depuración de creatinina ≤ 60 mL/min con más de una dosis: la mitad de la dosis; en enfermedad renal terminal (incluye diálisis): un cuarto de la dosis (inyectable). Vía oral en reflujo y gastroparesia: 5 mg cuatro veces al día o 10 mg dos veces al día, máximo 20 mg al día.",
+  "r": "Etiqueta FDA inyectable: depuración ≤60 mL/min con más de una dosis, la mitad de la dosis; enfermedad renal terminal (incluye diálisis), un cuarto de la dosis. Oral en reflujo y gastroparesia: 5 mg cuatro veces al día o 10 mg dos veces al día, máximo 20 mg al día. CIMA: 15 a 60 mL/min, reducir la dosis diaria 50 %; <15 mL/min, 75 %.",
   "h": "Child-Pugh A: sin ajuste en la forma inyectable (la oral pide 5 mg cuatro veces al día). Child-Pugh B o C: la mitad de la dosis. Vía oral en B o C: 5 mg cuatro veces al día o 10 mg tres veces al día, máximo 30 mg al día.",
   "e": "Los estudios publicados no muestran más resultados adversos del embarazo. Si se usa cerca del parto, vigila al neonato por síntomas extrapiramidales y metahemoglobinemia.",
   "l": "Pasa a la leche en cantidades variables; los lactantes tuvieron molestias intestinales y gas. Vigila signos extrapiramidales y metahemoglobinemia. Pondera los beneficios de amamantar.",
@@ -87,7 +113,10 @@
   "Cuando estimular la motilidad pueda ser peligroso: hemorragia digestiva, obstrucción mecánica o perforación",
   "Feocromocitoma u otros paragangliomas que liberan catecolaminas (crisis hipertensiva)",
   "Epilepsia (aumenta la frecuencia y gravedad de las convulsiones)",
-  "Hipersensibilidad a la metoclopramida (angioedema, broncoespasmo)"
+  "Hipersensibilidad a la metoclopramida (angioedema, broncoespasmo)",
+  "Enfermedad de Parkinson y uso con levodopa o agonistas dopaminérgicos (CIMA)",
+  "Antecedente de metahemoglobinemia por metoclopramida o déficit de NADH citocromo b5 reductasa (CIMA)",
+  "Menores de 1 año (CIMA)"
  ],
  "fr": [
   "Inquietud, somnolencia, fatiga",
@@ -173,9 +202,14 @@
    "t": "ACG: guía de hemorragia digestiva alta y úlcera, Am J Gastroenterol 2021;116:899 (PDF aportado por Esteban)",
    "u": "https://doi.org/10.14309/ajg.0000000000001245",
    "b": "procinético antes de endoscopia en HDA (rec. 3)"
+  },
+  {
+   "t": "Ficha técnica Primperan 10 mg/2 mL solución inyectable (AEMPS CIMA, Vi.Rel Pharma, rev. mar 2025)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/40256/FT_40256.html",
+   "b": "indicaciones europeas restringidas, dosis máxima 30 mg al día, tabla pediátrica por peso, duración máxima, ajuste renal y hepático, contraindicaciones"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "A03FA01"

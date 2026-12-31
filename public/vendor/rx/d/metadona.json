@@ -30,72 +30,117 @@
   "depresor_snc",
   "cyp"
  ],
- "mech": "Agonista opioide μ y antagonista débil del receptor NMDA, de vida media larga y muy variable (8 a 59 h). Por la acumulación, la depresión respiratoria puede aparecer días después de empezar o subir la dosis.",
+ "mech": "Agonista opioide μ sintético, además antagonista débil del receptor NMDA (útil en dolor neuropático y para frenar la tolerancia) e inhibidor de la recaptación de serotonina y noradrenalina. Su vida media es larga y muy variable, mucho más que su duración analgésica: la acumulación hace que la depresión respiratoria pueda aparecer días después de iniciar o subir la dosis. Bloquea canales de potasio hERG: prolonga el QT.",
  "ind": [
   {
-   "i": "Dolor crónico o neuropático grave",
-   "a": "Iniciar con 2,5 mg VO cada 8 a 12 h y no subir antes de 5 a 7 días. La conversión desde otros opioides no es lineal: la hace un servicio con experiencia.",
-   "p": "Solo con experiencia especializada."
+   "i": "Dolor intenso y persistente que requiere opioide diario por tiempo prolongado y no se controla con alternativas (no para uso a necesidad)",
+   "a": "Paciente sin opioides previos: 2,5 mg VO cada 8 a 12 h (sin verificar en la sección leída).\nSubir no más de cada 3 a 5 días (algunos necesitan hasta 12 días entre subidas).\nConversión desde otros opioides orales: dosis diaria de metadona como porcentaje de la dosis diaria equivalente de morfina oral:\nMorfina oral al día | Metadona al día\nMenos de 100 mg | 20 a 30 %\n100 a 300 mg | 10 a 20 %\n300 a 600 mg | 8 a 12 %\n600 a 1.000 mg | 5 a 10 %\nMás de 1.000 mg | Menos de 5 %\nDividir el total en las tomas (p. ej. cada 12 h) y redondear hacia abajo. Ejemplo de la etiqueta: 100 mg de morfina al día equivalen a 5 mg de metadona cada 12 h. Esta tabla no sirve para pasar de metadona a otro opioide.\nParenteral a oral: 1 a 2 (5 mg IV equivalen a 10 mg VO).\nSuspensión: bajar 10 a 25 % de la dosis total cada 2 a 4 semanas; no suspender de golpe.",
+   "p": "No establecida en niños; riesgo de muerte por ingestión accidental (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Tratamiento de la dependencia de opioides",
-   "a": "Inicio 20 a 30 mg VO el primer día en programa autorizado; ajustes cada varios días."
+   "i": "Desintoxicación del trastorno por uso de opioides (heroína u otros)",
+   "a": "Dosis inicial única supervisada de 20 a 30 mg VO (máximo 30 mg). Si persiste la abstinencia, a las 2 a 4 h dar 5 a 10 mg más. El primer día no debe pasar de 40 mg en total.\nDesintoxicación corta: titular a cerca de 40 mg al día en dosis divididas; tras 2 a 3 días bajar cada día o cada 2 días (en hospitalizados hasta 20 % al día).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Mantenimiento del trastorno por uso de opioides (en programa autorizado con apoyo psicosocial)",
+   "a": "Misma inducción (20 a 30 mg, máximo 40 mg el primer día) y ajustes graduales hasta estabilidad clínica, usualmente con 80 a 120 mg al día.\nRetiro supervisado tras mantenimiento: bajar menos de 10 % de la dosis cada 10 a 14 días.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo en insuficiencia renal leve a moderada; cautela en grave.",
-  "h": "Reducir y titular lentamente.",
-  "e": "Se usa en embarazo en programas de mantenimiento.",
-  "l": "Compatible a dosis habituales; vigilar al lactante.",
-  "g": "Iniciar con dosis bajas."
+  "r": "No leído en la etiqueta citada; usar con cautela y titular despacio en falla renal grave (sin verificar).",
+  "h": "No leído en la etiqueta citada; reducir y titular lentamente (sin verificar).",
+  "e": "Se usa en mantenimiento en embarazo. La depuración aumenta: puede requerir subir la dosis o acortar el intervalo. El síndrome de abstinencia neonatal es esperable y tratable, pero puede ser grave si no se reconoce.",
+  "l": "Vigilar al lactante por somnolencia y dificultad respiratoria.",
+  "g": "Iniciar con dosis bajas y titular lentamente."
  },
  "ci": [
   "Depresión respiratoria significativa",
-  "Asma grave aguda",
-  "Íleo paralítico",
-  "Uso de IMAO en 14 días"
+  "Asma bronquial aguda o grave sin monitoreo o equipo de reanimación",
+  "Obstrucción gastrointestinal o íleo paralítico conocido o sospechado",
+  "Hipersensibilidad"
  ],
  "fr": [
   "Estreñimiento",
   "Sedación",
   "Sudoración",
-  "Náuseas"
+  "Náuseas y vómito",
+  "Mareo"
  ],
  "gr": [
-  "Prolongación del QT y torsades de pointes",
+  "Prolongación del QT y torsades de pointes (más con dosis mayores de 200 mg al día)",
   "Depresión respiratoria tardía por acumulación",
-  "Dependencia"
+  "Adicción y dependencia",
+  "Hipotensión",
+  "Insuficiencia suprarrenal",
+  "Síndrome serotoninérgico con otros serotoninérgicos"
  ],
  "it": [
   [
-   "Fármacos que prolongan el QT (macrólidos, quinolonas, ondansetrón, haloperidol)",
-   "riesgo de torsades"
+   "Benzodiacepinas, alcohol y otros depresores del SNC",
+   "Depresión respiratoria, coma y muerte"
   ],
   [
-   "Inhibidores de CYP3A4 y CYP2B6",
-   "aumentan los niveles"
+   "Inhibidores de CYP3A4, 2B6, 2C19, 2C9 o 2D6 (macrólidos, azoles, ritonavir, fluconazol)",
+   "Suben los niveles: depresión respiratoria y QT"
   ],
   [
-   "Inductores (rifampicina, fenitoína, carbamazepina)",
-   "pueden precipitar abstinencia"
+   "Inductores (rifampicina, fenitoína, carbamazepina, efavirenz) o suspender un inhibidor",
+   "Bajan los niveles: abstinencia; al suspender el inductor, suben"
   ],
   [
-   "Benzodiacepinas",
-   "sumación"
+   "Fármacos que prolongan el QT (macrólidos, quinolonas, ondansetrón, haloperidol) o que bajan potasio y magnesio (diuréticos)",
+   "Riesgo de torsades"
+  ],
+  [
+   "Serotoninérgicos (ISRS, IRSN, triptanes)",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Agonistas parciales o mixtos (buprenorfina, nalbufina)",
+   "Pueden precipitar abstinencia"
   ]
  ],
  "pres": [
-  "Tabletas 5 y 10 mg",
+  "Tabletas 10 mg",
+  "Tabletas 5 mg",
   "Solución oral",
   "Ampolla 10 mg/mL"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de metadona clorhidrato tabletas (DailyMed, SpecGx / Mallinckrodt, abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb",
+   "b": "indicaciones, conversión desde morfina, titulación, desintoxicación y mantenimiento, suspensión, advertencias en recuadro, QT, metabolismo, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral buena; analgesia de 4 a 8 h con una dosis",
+  "vm": "Eliminación 8 a 59 h; estado estable y analgesia plena en al menos 3 a 5 días. La potencia aumenta con dosis repetidas",
+  "met": "Hepático por CYP3A4, CYP2B6, CYP2C19, CYP2C9 y CYP2D6: muchas interacciones",
+  "el": "Renal y fecal como metabolitos"
+ },
+ "pre": "Advertencias en recuadro: adicción, abuso y uso indebido; depresión respiratoria potencialmente mortal (sobre todo al iniciar y al subir); ingestión accidental mortal en niños; uso con benzodiacepinas u otros depresores; síndrome de abstinencia neonatal; prolongación del QT potencialmente mortal; interacciones por citocromo P450; programa REMS; para trastorno por uso de opioides solo en programas autorizados.",
+ "mon": [
+  "EKG basal y al subir la dosis (QTc), sobre todo con más de 100 a 200 mg al día o factores de riesgo",
+  "Potasio y magnesio",
+  "Sedación y frecuencia respiratoria en los primeros días tras cada cambio",
+  "Signos de abstinencia o sobredosis con cambios de otros fármacos"
+ ],
+ "pe": [
+  "Por la vida media larga, el pico de riesgo de sobredosis llega a los 3 a 5 días de iniciar o subir la dosis.",
+  "La tabla de conversión se vuelve más conservadora cuanto mayor es la dosis de morfina: la metadona es relativamente más potente en pacientes muy tolerantes.",
+  "El QT es un riesgo real: pide EKG antes y durante."
+ ],
+ "ant": "Naloxona; por la vida media larga de la metadona suele requerir dosis repetidas o infusión y observación prolongada.",
  "co": {
   "q": [
    "N07BC02"

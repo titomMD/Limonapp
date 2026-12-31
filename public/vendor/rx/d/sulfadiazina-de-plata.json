@@ -21,53 +21,88 @@
  "via": [
   "topica"
  ],
- "al": [],
- "mech": "Combina un sulfonamida con plata, que daña la membrana y la pared bacteriana; amplio espectro, incluida Pseudomonas. Se usa en quemaduras de segundo y tercer grado.",
+ "al": [
+  "emb_evitar"
+ ],
+ "et": "Une «sulfa-» (sulfonamida), «-diazina» (el anillo de pirimidina, una diazina, de su estructura) y «plata», el metal que se le une.",
+ "mech": "Combina plata con sulfadiazina. Según la etiqueta actúa sobre la membrana y la pared celular de las bacterias, de forma distinta al nitrato de plata y a la sulfadiazina sódica. Es bactericida de amplio espectro contra gramnegativos (incluida Pseudomonas) y grampositivos, y también activa contra levaduras. Se usa sobre quemaduras de segundo y tercer grado para prevenir y tratar la sepsis de la herida.",
+ "pk": {
+  "abs": "Variable según la superficie quemada y el daño tisular; en quemaduras extensas la sulfa sérica puede llegar a niveles terapéuticos",
+  "met": "La sulfadiazina absorbida sigue el metabolismo de las sulfonamidas",
+  "el": "Renal (vigila cristaluria en quemaduras extensas)"
+ },
  "ind": [
   {
-   "i": "Prevención y tratamiento de infección en quemaduras",
-   "a": "Aplicar crema al 1 % una a dos veces al día en capa de unos 2 mm, cubriendo toda la lesión.",
-   "p": "Evitar en prematuros y neonatos en las primeras semanas."
+   "i": "Coadyuvante para prevenir y tratar la sepsis de la herida en quemaduras de segundo y tercer grado",
+   "a": "Crema al 1 %: aplica 1 o 2 veces al día una capa de ≈1,6 mm (1/16 de pulgada) sobre la quemadura limpia y desbridada, con técnica estéril. Mantén la quemadura cubierta siempre: reaplica donde se haya retirado por el movimiento y justo después de la hidroterapia. Los apósitos no son obligatorios. Sigue hasta la curación o hasta que el lecho esté listo para injerto.",
+   "p": "Igual que en adultos. Contraindicada en prematuros y en recién nacidos durante los primeros 2 meses de vida (riesgo de kernícterus).",
+   "f": "Etiqueta FDA (DailyMed, Silvadene 2023)"
   }
  ],
  "aj": {
-  "r": "Absorción posible en quemaduras extensas; vigilar.",
-  "h": "Absorción posible en quemaduras extensas; vigilar.",
-  "e": "Evitar cerca del término.",
-  "l": "Evitar en quemaduras extensas.",
-  "g": "Sin ajuste."
+  "r": "En insuficiencia renal puede acumularse: en quemaduras extensas vigila la sulfa sérica, la función renal y los cristales en orina.",
+  "h": "En insuficiencia hepática puede acumularse; vigila.",
+  "e": "Contraindicada cerca del término o al término del embarazo (kernícterus). En otros momentos, solo si está claramente justificada.",
+  "l": "Las sulfonamidas pasan a la leche: decide entre suspender la lactancia o el fármaco (etiqueta).",
+  "g": "Sin ajuste; vigila la función renal en quemaduras extensas."
  },
  "ci": [
-  "Alergia a sulfonamidas",
-  "Prematuros y recién nacidos en las primeras 2 meses (kernicterus)",
-  "Embarazo cercano al término"
+  "Hipersensibilidad a la sulfadiazina de plata o a sus componentes",
+  "Embarazo cerca del término o al término",
+  "Prematuros y recién nacidos en los primeros 2 meses de vida (kernícterus)"
  ],
  "fr": [
-  "Ardor local",
-  "Rash",
+  "Ardor y dolor local",
+  "Rash y prurito",
   "Leucopenia transitoria"
  ],
  "gr": [
-  "Leucopenia",
-  "Argiria con uso prolongado",
-  "Reacciones por sulfonamidas"
+  "Leucopenia transitoria (sobre todo neutrófilos), con pico a los 2 a 4 días y recuperación en 2 a 3 días aunque se siga usando",
+  "Reacciones de tipo sulfonamida: discrasias sanguíneas, Stevens-Johnson y necrólisis epidérmica tóxica, hepatitis, toxicidad renal",
+  "Hemólisis en déficit de G6PD",
+  "Proliferación de hongos bajo la escara",
+  "Alteración de la osmolalidad sérica por absorción de propilenglicol"
  ],
  "it": [
   [
-   "Colagenasa y otros enzimas tópicos",
-   "la plata los inactiva"
+   "Enzimas proteolíticas tópicas (colagenasa)",
+   "La plata puede inactivarlas"
+  ],
+  [
+   "Cimetidina",
+   "Más leucopenia"
   ]
  ],
+ "mon": [
+  "Hemograma (leucopenia en los primeros días)",
+  "En quemaduras extensas: sulfa sérica, función renal y cristaluria",
+  "Signos de infección o de hongos en la escara"
+ ],
+ "ant": "No aplica.",
+ "pre": "Evita el contacto con los ojos. Posible sensibilidad cruzada con otras sulfas. Cuidado en déficit de G6PD.",
  "pres": [
   "Crema 1 %"
  ],
+ "com": [
+  "Silvadene"
+ ],
+ "pe": [
+  "La leucopenia transitoria de los primeros días no obliga a suspenderla: se recupera sola.",
+  "Contraindicada en los primeros 2 meses de vida y al término del embarazo por riesgo de kernícterus."
+ ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Silvadene, sulfadiazina de plata crema 1 % (DailyMed, A-S Medication Solutions, dic 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54b77a36-205b-4044-9ecb-c5130f0934b5",
+   "b": "indicación, aplicación, contraindicaciones, advertencias, embarazo, lactancia, interacciones, mecanismo, absorción"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "D06BA01"

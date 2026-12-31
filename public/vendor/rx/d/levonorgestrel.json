@@ -4,7 +4,10 @@
  "g": [
   "Levonorgestrel",
   "Plan B",
-  "Mirena"
+  "Postinor",
+  "Mirena",
+  "Jadelle",
+  "Píldora del día después"
  ],
  "atc": [
   "G03AC03",
@@ -25,56 +28,109 @@
   "dispositivo"
  ],
  "al": [],
- "mech": "Progestágeno que inhibe o retrasa la ovulación; en el dispositivo intrauterino de liberación local, además adelgaza el endometrio y espesa el moco cervical.",
+ "mech": "Progestágeno sintético derivado de la 19-nortestosterona. Por vía oral en dosis alta (anticoncepción de emergencia) inhibe o retrasa la ovulación si se toma antes del pico de LH; no interrumpe un embarazo ya implantado. En el sistema intrauterino (SIU) la liberación local adelgaza y vuelve inactivo el endometrio, espesa el moco cervical y dificulta el paso de los espermatozoides; la ovulación se conserva en la mayoría de las usuarias.",
  "ind": [
   {
-   "i": "Anticoncepción de emergencia",
-   "a": "1,5 mg VO en dosis única, lo antes posible y hasta 72 h (algo de eficacia hasta 120 h); menos eficaz con obesidad."
+   "i": "Anticoncepción de emergencia oral tras relación sin protección o falla del método",
+   "a": "1,5 mg VO en dosis única, lo antes posible y dentro de las 72 h (etiqueta). Entre 72 y 96 h es uso fuera de etiqueta según FSRH; después de 96 h probablemente no funciona. Si vomita dentro de las 2 h siguientes, consultar para repetir la dosis (etiqueta). Puede tomarse en cualquier momento del ciclo.\nPeso >70 kg o IMC >26 kg/m², o uso de inductores enzimáticos (rifampicina, carbamazepina, fenitoína, efavirenz): considerar 3 mg en dosis única (uso fuera de etiqueta, según FSRH 2017; eficacia no establecida) o preferir DIU de cobre o ulipristal.",
+   "p": "Adolescentes posmenarquia: misma dosis de 1,5 mg (la etiqueta actual de venta libre no pone límite de edad). No indicado antes de la menarquia.",
+   "pr": "Tableta oral con o sin comida. Puede iniciar de inmediato su anticonceptivo hormonal habitual (inicio rápido) con condón o abstinencia hasta que sea eficaz, y prueba de embarazo si el periodo se retrasa más de 1 semana.",
+   "f": "Etiqueta FDA (DailyMed) y FSRH 2017"
   },
   {
-   "i": "Anticoncepción de largo plazo",
-   "a": "SIU de 52 mg: duración de 5 años (hasta 8 en algunos usos)."
+   "i": "Anticoncepción de largo plazo con sistema intrauterino de levonorgestrel 52 mg (Mirena)",
+   "a": "1 SIU de 52 mg insertado en la cavidad uterina; eficaz hasta 7 años según la etiqueta FDA 2021 (las versiones más recientes amplían a 8 años). Reemplazar al final del plazo si desea seguir. Insertar en cualquier momento con certeza razonable de no embarazo; si no es en los primeros 7 días del ciclo, usar método de respaldo 7 días.",
+   "p": "Adolescentes posmenarquia: igual que adultas (eficacia esperada igual). No indicado antes de la menarquia.",
+   "pr": "Inserción con técnica aséptica estricta. Posparto: inmediato tras el alumbramiento o desde las 6 semanas (o con involución uterina completa). Tras aborto del primer trimestre: inmediato si no es séptico. Control a las 4 a 6 semanas y luego anual.",
+   "f": "Etiqueta FDA Mirena (2021)"
+  },
+  {
+   "i": "Sangrado menstrual abundante en mujeres que desean anticoncepción intrauterina (SIU 52 mg)",
+   "a": "1 SIU de 52 mg; tratamiento hasta 5 años; reemplazar al quinto año si persiste la indicación.",
+   "p": "Adolescentes posmenarquia: igual que adultas.",
+   "f": "Etiqueta FDA Mirena (2021)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Evitar en hepatopatía grave.",
-  "e": "No dañino si ya hay embarazo.",
-  "l": "Compatible.",
+  "r": "Sin ajuste (no hay estudios formales).",
+  "h": "Contraindicado el SIU en enfermedad hepática aguda o tumor hepático; la dosis oral de emergencia se evita en hepatopatía grave.",
+  "e": "Contraindicado si hay embarazo conocido o sospechado; la dosis oral no interrumpe un embarazo ya establecido. Si hay embarazo con SIU, descartar ectópico y retirar el dispositivo si es posible (más riesgo de aborto séptico y parto pretérmino).",
+  "l": "Compatible. Pasa a la leche cerca del 0,1 % de la dosis con el SIU sin efectos en el lactante; raros casos de menor producción de leche. Con la dosis oral de emergencia la ficha técnica sugiere tomarla tras amamantar y no lactar en 8 h (FSRH: puede seguir lactando).",
   "g": "No aplica."
  },
  "ci": [
-  "Embarazo confirmado (SIU)",
-  "Cáncer de mama actual",
-  "Sangrado vaginal sin diagnosticar"
+  "Embarazo conocido o sospechado",
+  "Hipersensibilidad al levonorgestrel",
+  "SIU: anomalía uterina que deforme la cavidad (incluidos miomas)",
+  "SIU: enfermedad pélvica inflamatoria aguda o antecedente sin embarazo intrauterino posterior; endometritis posparto o aborto infectado en los últimos 3 meses",
+  "SIU: cáncer de cérvix o útero conocido o sospechado; cáncer de mama actual o pasado u otro cáncer sensible a progestágenos",
+  "SIU: sangrado uterino sin causa aclarada; cervicitis o vaginitis aguda no tratada",
+  "SIU: enfermedad hepática aguda o tumor hepático; otro DIU no retirado",
+  "SIU: no se usa como anticoncepción de emergencia"
  ],
  "fr": [
-  "Náuseas",
-  "Cefalea",
-  "Manchado",
-  "Alteraciones menstruales"
+  "Náuseas y vómito (oral)",
+  "Cefalea, mareo, fatiga",
+  "Dolor mamario",
+  "Manchado y cambios del sangrado menstrual; amenorrea con el SIU",
+  "Dolor abdominal bajo",
+  "Quistes ováricos funcionales con el SIU (cerca del 8 %)"
  ],
  "gr": [
-  "Falla del método",
-  "Embarazo ectópico (si hay dolor pélvico tras la falla)"
+  "Embarazo ectópico ante falla del método (cerca de la mitad de los embarazos con SIU)",
+  "Sepsis grave tras inserción del SIU (incluido estreptococo del grupo A)",
+  "Enfermedad pélvica inflamatoria",
+  "Perforación uterina (más riesgo en posparto y lactancia)",
+  "Expulsión del dispositivo (cerca del 4,5 % a 5 años)"
  ],
  "it": [
   [
-   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
-   "bajan la eficacia"
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína, oxcarbazepina, topiramato, barbitúricos, efavirenz, hierba de San Juan)",
+   "Bajan la eficacia de la dosis oral; considerar 3 mg o DIU de cobre (FSRH). Con el SIU el efecto local no parece afectarse"
+  ],
+  [
+   "Ulipristal",
+   "El progestágeno puede reducir el efecto del ulipristal; no combinarlos en la misma ventana"
+  ],
+  [
+   "Inhibidores de proteasa del VIH",
+   "Pueden cambiar mucho los niveles de levonorgestrel"
   ]
  ],
  "pres": [
-  "Tabletas 1,5 mg",
-  "Dispositivo 52 mg"
+  "Tableta 1,5 mg (dosis única)",
+  "Tabletas 0,75 mg (esquema de 2 tabletas juntas)",
+  "Sistema intrauterino 52 mg",
+  "Implante subdérmico 2 varillas de 75 mg (Jadelle)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Plan B One-Step (DailyMed, A-S Medication Solutions, feb 2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b7f49c5-8271-476d-9cbb-9f13e8a51f1d",
+   "b": "dosis oral de emergencia, vómito, advertencias, interacciones"
+  },
+  {
+   "t": "Etiqueta de Plan B One-Step (DailyMed, Rebel Distributors, rev. ago 2009)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e17b3ec0-7739-4775-b7a2-a262f4f3a836",
+   "b": "72 h, ectópico, lista de inductores"
+  },
+  {
+   "t": "Etiqueta de Mirena (FDA, ago 2021)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/021225s042lbl.pdf",
+   "b": "indicaciones, duración, inserción, contraindicaciones, advertencias, lactancia"
+  },
+  {
+   "t": "FSRH Guideline Emergency Contraception (mar 2017, enmendada dic 2017)",
+   "u": "https://www.communitypharmacy.scot.nhs.uk/media/3132/fsrh-guideline-ec-dec-17.pdf",
+   "b": "72 a 96 h fuera de etiqueta, 3 mg con peso alto o inductores, DIU de cobre, lactancia, inicio rápido"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "G03AC03"
@@ -83,5 +139,29 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "Oral: biodisponibilidad cercana al 100 %; pico en 1 a 2 h. SIU: liberación local de unos 20 mcg/día al inicio, 10 mcg/día a los 5 años y 8 mcg/día a los 7 años",
+  "vm": "Unas 24 a 32 h tras la dosis oral",
+  "met": "Hígado: CYP3A4 (reducción y conjugación)",
+  "el": "Orina y heces como metabolitos conjugados"
+ },
+ "mon": [
+  "Prueba de embarazo si el periodo se retrasa más de 1 semana tras la dosis oral",
+  "Dolor pélvico intenso: descartar ectópico",
+  "SIU: control a las 4 a 6 semanas, revisar hilos"
+ ],
+ "pre": "La anticoncepción de emergencia oral no protege de ITS ni sirve como método habitual. El DIU de cobre es el método de emergencia más eficaz y debe ofrecerse primero si se puede insertar.",
+ "com": [
+  "Postinor",
+  "Plan B One-Step",
+  "Mirena",
+  "Jadelle"
+ ],
+ "pe": [
+  "Cuanto antes se tome, mejor funciona: no inhibe la ovulación si ya pasó el pico de LH.",
+  "El DIU de cobre es el único método de emergencia que funciona después de la ovulación.",
+  "Con peso alto o inductores enzimáticos la eficacia baja: considerar DIU de cobre, ulipristal o 3 mg (fuera de etiqueta)."
+ ],
+ "et": "Levo- (del latín laevus, izquierdo) indica el enantiómero levógiro, que es el activo; -norgestrel combina nor (falta de un metilo, de la 19-nortestosterona), gest- (de gestación, progestágeno) y -rel."
 }

@@ -24,59 +24,130 @@
  "al": [
   "serotoninergico"
  ],
- "mech": "Inhibe la recaptación de serotonina y, a dosis ≥150 mg, también de noradrenalina. Puede subir la presión arterial de forma dependiente de la dosis.",
+ "mech": "Inhibidor de la recaptación de serotonina y noradrenalina (IRSN). A dosis bajas actúa sobre todo como serotoninérgico; a dosis más altas (cerca de 150 mg o más) se suma la inhibición de la recaptación de noradrenalina, lo que explica la subida de la presión arterial dependiente de la dosis. Su metabolito activo es la O-desmetilvenlafaxina (desvenlafaxina).",
  "ind": [
   {
-   "i": "Depresión y ansiedad generalizada",
-   "a": "Liberación prolongada: 75 mg VO al día con comida; subir 75 mg cada 4 días o más hasta 150 a 225 mg al día."
+   "i": "Depresión mayor y trastorno de ansiedad generalizada",
+   "a": "Cápsulas de liberación prolongada: 75 mg VO una vez al día con comida (en algunos, 37,5 mg por 4 a 7 días antes). Subir hasta 75 mg al día con intervalos de al menos 4 días. Máximo 225 mg al día.\nAjuste renal:\nDepuración (mL/min) | Dosis total al día\n30 a 89 | Bajar 25 a 50 %\nMenor de 30 o hemodiálisis | Bajar 50 % o más\nHepatopatía leve a moderada: bajar 50 %; grave o cirrosis: bajar 50 % o más.",
+   "p": "No aprobada en niños (etiqueta): en estudios subió la presión y el colesterol y afectó peso y talla.",
+   "pr": "Tragar la cápsula entera o abrirla y espolvorear sobre compota de manzana; no masticar.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Trastorno de ansiedad social",
+   "a": "75 mg al día con comida; dosis mayores no mostraron más beneficio.\nAjuste renal:\nDepuración (mL/min) | Dosis total al día\n30 a 89 | Bajar 25 a 50 %\nMenor de 30 o hemodiálisis | Bajar 50 % o más\nHepatopatía leve a moderada: bajar 50 %; grave o cirrosis: bajar 50 % o más.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Trastorno de pánico",
+   "a": "37,5 mg al día por 7 días; subir hasta 75 mg al día con intervalos de al menos 7 días, hasta cerca de 225 mg al día.\nAjuste renal:\nDepuración (mL/min) | Dosis total al día\n30 a 89 | Bajar 25 a 50 %\nMenor de 30 o hemodiálisis | Bajar 50 % o más\nHepatopatía leve a moderada: bajar 50 %; grave o cirrosis: bajar 50 % o más.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Cambio desde tabletas de liberación inmediata",
+   "a": "Usar la dosis total diaria equivalente más cercana, p. ej. 37,5 mg cada 12 h pasa a 75 mg una vez al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Dolor neuropático (uso fuera de etiqueta, según NeuPSIG 2015)",
+   "a": "Liberación prolongada 150 a 225 mg una vez al día (primera línea, recomendación fuerte, junto con duloxetina, tricíclicos y gabapentinoides). Ajustar en falla renal igual que arriba.",
+   "f": "NeuPSIG 2015 (Lancet Neurol)"
   }
  ],
  "aj": {
-  "r": "Reducir 25 a 50 %.",
-  "h": "Reducir 50 % en hepatopatía moderada.",
-  "e": "Si es necesario.",
-  "l": "Pasa a la leche; vigilar.",
-  "g": "Iniciar bajo."
+  "r": "Depuración (mL/min) | Dosis total al día\n30 a 89 | Bajar 25 a 50 %\nMenor de 30 o hemodiálisis | Bajar 50 % o más",
+  "h": "Leve a moderada: bajar la dosis diaria 50 %. Grave o cirrosis: bajar 50 % o más.",
+  "e": "Posible más riesgo de preeclampsia con uso en la segunda mitad del embarazo; cerca del parto, algo más de hemorragia posparto; en el tercer trimestre, problemas de adaptación neonatal.",
+  "l": "Pasa a la leche con su metabolito (el lactante recibe 6 a 8 % de la dosis materna), sin efectos adversos en los estudios citados; vigilar al lactante.",
+  "g": "Sin ajuste solo por edad; iniciar bajo y vigilar sodio y presión arterial."
  },
  "ci": [
-  "IMAO",
-  "Hipersensibilidad",
-  "Hipertensión grave no controlada"
+  "Hipersensibilidad a venlafaxina o desvenlafaxina",
+  "IMAO a la vez o en los 14 días previos (incluye linezolid y azul de metileno IV); esperar 7 días tras suspender venlafaxina antes de un IMAO"
  ],
  "fr": [
   "Náuseas",
-  "Insomnio",
+  "Insomnio o somnolencia",
   "Sudoración",
   "Mareo",
+  "Boca seca",
   "Disfunción sexual",
   "Aumento de la presión arterial"
  ],
  "gr": [
-  "Hipertensión",
+  "Hipertensión sostenida (dependiente de la dosis)",
   "Síndrome serotoninérgico",
   "Síndrome de discontinuación intenso al suspender de golpe",
+  "Sangrado con aspirina, AINE o anticoagulantes",
+  "Hiponatremia",
+  "Convulsiones",
+  "Glaucoma de ángulo cerrado",
+  "Viraje a manía",
   "Ideación suicida en menores de 25 años"
  ],
  "it": [
   [
-   "IMAO, linezolid, tramadol",
-   "síndrome serotoninérgico"
+   "IMAO, linezolid, azul de metileno",
+   "Contraindicado: síndrome serotoninérgico"
   ],
   [
-   "AINE y anticoagulantes",
-   "sangrado"
+   "Tramadol, triptanes, ISRS, litio, fentanilo",
+   "Síndrome serotoninérgico"
+  ],
+  [
+   "Inhibidores de CYP3A",
+   "Suben venlafaxina y su metabolito; puede requerir bajar la dosis"
+  ],
+  [
+   "Sustratos de CYP2D6",
+   "Suben sus niveles; puede requerir bajar su dosis"
+  ],
+  [
+   "AINE, aspirina, warfarina y antiagregantes",
+   "Más sangrado"
   ]
  ],
  "pres": [
-  "Cápsulas de liberación prolongada 37,5, 75 y 150 mg"
+  "Cápsulas de liberación prolongada 75 mg",
+  "Cápsulas de liberación prolongada 150 mg",
+  "Cápsulas de liberación prolongada 37,5 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de venlafaxina cápsulas de liberación prolongada (DailyMed, Vangard Labs, jun 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c061460-3b80-41e1-a87a-1a25108ff740",
+   "b": "indicaciones, dosis por indicación, ajuste renal y hepático, contraindicaciones, advertencias, embarazo y lactancia"
+  },
+  {
+   "t": "Pharmacotherapy for neuropathic pain in adults: systematic review, meta-analysis and updated NeuPSIG recommendations (Lancet Neurol, Finnerup y col., 2015)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493167",
+   "b": "dosis de venlafaxina en dolor neuropático"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral; la cápsula de liberación prolongada se toma una vez al día con comida",
+  "vm": "Sin dato en la fuente citada",
+  "met": "Hepático por CYP2D6 a O-desmetilvenlafaxina (activa) y también por CYP3A. Inhibe débilmente CYP2D6",
+  "el": "Renal (venlafaxina y metabolito): de ahí el ajuste en falla renal"
+ },
+ "pre": "Advertencia en recuadro: más pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes. Controlar la hipertensión antes de iniciar y medir la presión con regularidad. Desmontar despacio (en estudios, bajar 75 mg por semana; algunos requieren meses).",
+ "mon": [
+  "Presión arterial al inicio y con cada aumento de dosis",
+  "Sodio en ancianos o con diuréticos",
+  "Ideación suicida al inicio",
+  "Síntomas de discontinuación al bajar"
+ ],
+ "pe": [
+  "Es el antidepresivo con síndrome de discontinuación más molesto por su vida media corta: no suspender de golpe.",
+  "Si el paciente es hipertenso, controla la presión antes y en cada aumento de dosis.",
+  "En dolor neuropático se necesitan 150 a 225 mg, dosis en las que ya actúa sobre noradrenalina."
+ ],
  "co": {
   "q": [
    "N06AX16"

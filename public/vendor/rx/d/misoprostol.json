@@ -29,55 +29,125 @@
  "al": [
   "teratogeno"
  ],
- "mech": "Análogo sintético de la prostaglandina E1: estimula la contracción uterina y el reblandecimiento cervical, y protege la mucosa gástrica. Se usa en maduración cervical, aborto médico y hemorragia posparto.",
+ "mech": "Análogo sintético de la prostaglandina E1 (éster metílico) que se desesterifica a ácido misoprostólico, la forma activa. En el estómago se une a receptores EP3 de la célula parietal: baja la secreción ácida y aumenta el moco y el bicarbonato, por eso protege del daño por AINE. En el útero contrae el miometrio y reblandece y dilata el cuello (degrada colágeno y aumenta el agua del estroma cervical), y eso explica su uso en aborto, inducción y hemorragia posparto.",
  "ind": [
   {
-   "i": "Hemorragia posparto y maduración cervical",
-   "a": "Posparto: 600 a 800 mcg SL o rectal en dosis única. Maduración cervical: 25 mcg vaginal cada 4 a 6 h (según protocolo)."
+   "i": "Reducción del riesgo de úlcera gástrica por AINE en pacientes de alto riesgo (ancianos, antecedente de úlcera)",
+   "a": "200 mcg VO cada 6 h con las comidas, la última al acostarse, mientras dure el AINE. Si no se tolera, 100 mcg cada 6 h. Sin ajuste renal de rutina; reduce a 100 mcg si no tolera 200 mcg. No reduce el riesgo de úlcera duodenal.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Aborto médico (con mifepristona o solo)",
-   "a": "Según protocolo (por ejemplo, 800 mcg SL o vaginal)."
+   "i": "Hemorragia posparto: prevención (si no hay oxitocina) y tratamiento (uso fuera de etiqueta, según FIGO 2023)",
+   "a": "Prevención: 600 mcg SL, dosis única. Tratamiento: 800 mcg SL, dosis única. La oxitocina sigue siendo el uterotónico de primera línea.",
+   "f": "FIGO 2023 (tabla de misoprostol solo)"
+  },
+  {
+   "i": "Inducción del trabajo de parto con feto vivo (uso fuera de etiqueta, según FIGO 2023)",
+   "a": "Vaginal: 25 a 50 mcg cada 4 h. Oral: 50 a 100 mcg cada 2 h. No uses vía bucal ni SL con feto viable (taquisistolia y sufrimiento fetal). No recomendado a las 28 semanas o más con cesárea previa. No des oxitocina en las 4 h siguientes a la última dosis (etiqueta).",
+   "pr": "Para 25 mcg con tabletas de 200 mcg se fracciona la tableta (en Colombia existen tabletas vaginales de 25 mcg; verificar disponibilidad).",
+   "f": "FIGO 2023 (tabla de misoprostol solo)"
+  },
+  {
+   "i": "Aborto inducido solo con misoprostol (cuando no hay mifepristona) (uso fuera de etiqueta, según FIGO 2023)",
+   "a": "≤12 semanas: 800 mcg bucal, SL o vaginal cada 3 h hasta la expulsión. 13 a 24 semanas: 400 mcg bucal, SL o vaginal cada 3 h hasta la expulsión. 25 a 27 semanas: 200 mcg cada 4 h. ≥28 semanas: 25 a 50 mcg vaginal cada 4 h o 50 a 100 mcg VO cada 2 h. No hay dosis máxima: si no hay expulsión tras 5 dosis, se pueden dar más o descansar 12 h y reiniciar. Seguro antes de las 28 semanas aun con cesárea previa.",
+   "f": "FIGO 2023 (tabla de misoprostol solo)"
+  },
+  {
+   "i": "Aborto retenido o embarazo anembrionado y muerte fetal intrauterina (uso fuera de etiqueta, según FIGO 2023)",
+   "a": "Aborto retenido ≤12 semanas: 800 mcg bucal, SL o vaginal cada 3 h hasta la expulsión; después, 400 mcg cada 3 h. Muerte fetal: 400 mcg cada 3 h (13 a 24 semanas), 200 mcg cada 4 h (25 a 27 semanas) o 25 a 50 mcg vaginal cada 4 h o 50 a 100 mcg VO cada 2 h (≥28 semanas). Las franjas de muerte fetal se infieren del diseño de la tabla (verifica en el original).",
+   "f": "FIGO 2023 (tabla de misoprostol solo)"
+  },
+  {
+   "i": "Aborto incompleto (uso fuera de etiqueta, según FIGO 2023)",
+   "a": "Dosis única: 400 mcg SL, o 600 mcg VO, u 800 mcg bucal. En embarazos más avanzados: 400 mcg bucal o SL cada 3 h.",
+   "f": "FIGO 2023 (tabla de misoprostol solo)"
+  },
+  {
+   "i": "Preparación cervical antes de aspiración o dilatación y evacuación (uso fuera de etiqueta, según FIGO 2023)",
+   "a": "Aspiración ≤12 semanas: no se requiere. Más de 12 semanas: 400 mcg bucal, SL o vaginal 1 a 2 h antes. Antes de dilatación y evacuación: dilatadores osmóticos 1 a 2 días antes más 400 mcg 1 a 2 h antes.",
+   "f": "FIGO 2023 (tabla de misoprostol solo)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Contraindicado salvo uso obstétrico indicado.",
-  "l": "Compatible (excreción mínima).",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste de rutina (la vida media y el AUC se duplican); reduce a 100 mcg si no tolera (etiqueta).",
+  "h": "Sin ajuste en la etiqueta.",
+  "e": "Advertencia en recuadro: causa aborto, parto prematuro, malformaciones (síndrome de Moebius, defectos de extremidades) y rotura uterina. Contraindicado en embarazo para prevenir úlcera por AINE. El uso obstétrico es hospitalario y según protocolo.",
+  "l": "El ácido misoprostólico pasa a la leche con pico a 1 h y cae por debajo de 1 pg/mL a las 5 h; sin efectos descritos en lactantes; precaución.",
+  "g": "Sin ajuste; si no tolera, 100 mcg."
  },
  "ci": [
-  "Embarazo deseado",
-  "Cesárea previa o cirugía uterina para uso en trabajo de parto (riesgo de rotura)",
-  "Alergia a prostaglandinas"
+  "Embarazo, cuando se usa para prevenir úlcera por AINE (advertencia en recuadro)",
+  "Alergia a prostaglandinas",
+  "Inducción con feto vivo a las 28 semanas o más con cesárea previa (FIGO 2023, no recomendado)"
  ],
  "fr": [
-  "Diarrea",
-  "Dolor abdominal",
-  "Fiebre y escalofríos"
+  "Diarrea (13 a 40 %) y dolor abdominal",
+  "Náuseas, flatulencia, cefalea, dispepsia",
+  "Fiebre y escalofríos (dosis obstétricas, sobre todo SL)",
+  "Sangrado vaginal y cólicos"
  ],
  "gr": [
-  "Rotura uterina",
-  "Hiperestimulación",
-  "Sangrado"
+  "Rotura uterina (mayor con edad gestacional alta y cirugía uterina previa)",
+  "Taquisistolia uterina y sufrimiento fetal",
+  "Aborto o malformaciones si se usa en embarazo no planeado",
+  "Deshidratación grave por diarrea (rara)",
+  "Anafilaxia (rara)"
  ],
  "it": [
   [
+   "Oxitocina y otros oxitócicos",
+   "Potencia el efecto; no des oxitocina en las 4 h siguientes al misoprostol"
+  ],
+  [
    "Antiácidos con magnesio",
-   "más diarrea"
+   "Más diarrea; evítalos. Los antiácidos bajan la disponibilidad del ácido misoprostólico"
   ]
  ],
  "pres": [
-  "Tabletas 100 y 200 mcg"
+  "Tabletas 200 mcg (y 100 mcg)",
+  "Tabletas vaginales 25 mcg (presentación local para inducción; verificar en INVIMA)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de misoprostol tabletas (DailyMed, Bryant Ranch Prepack / Lupin, rev. dic 2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b873139-24ea-41b9-aa93-9f3297d8c7da",
+   "b": "indicación y dosis en úlcera por AINE, advertencia en recuadro, contraindicaciones, farmacocinética, lactancia, interacciones"
+  },
+  {
+   "t": "FIGO: tabla de dosis de misoprostol solo (FIGO, nov 2023)",
+   "u": "https://www.figo.org/sites/default/files/2023-12/FIGO-Miso-Chart-11-2023%20FINAL.pdf",
+   "b": "dosis obstétricas: aborto, aborto retenido e incompleto, muerte fetal, preparación cervical, inducción, hemorragia posparto"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Contracción de «mis-» (inventado por la casa Searle) y «-prost-», la raíz que la OMS da a las prostaglandinas y sus análogos (alprostadil, dinoprostona, misoprostol).",
+ "pk": {
+  "abs": "Oral rápida (pico en ≈30 min); SL y bucal dan picos altos y rápidos; vaginal da niveles más sostenidos",
+  "vm": "Ácido misoprostólico 20 a 40 min; se duplica en falla renal",
+  "met": "Desesterificación rápida a ácido misoprostólico y luego oxidación",
+  "el": "Renal ≈80 %"
+ },
+ "mon": [
+  "En obstetricia: dinámica uterina y frecuencia cardiaca fetal",
+  "Sangrado y signos de rotura uterina",
+  "Temperatura (fiebre por dosis SL)",
+  "Hidratación si hay diarrea"
+ ],
+ "pre": "Advertencia en recuadro: no lo des a embarazadas para prevenir úlcera por AINE; puede causar aborto, parto prematuro, malformaciones o rotura uterina. Las mujeres en edad fértil deben tener prueba de embarazo negativa y anticoncepción eficaz si lo usan por AINE. El uso obstétrico es solo hospitalario.",
+ "com": [
+  "Cytotec"
+ ],
+ "pe": [
+  "Para inducción se usan dosis 10 a 30 veces menores que para aborto o hemorragia: la dosis depende de la edad gestacional.",
+  "La fiebre y los escalofríos tras dosis SL son esperables y no indican infección por sí solos.",
+  "Con feto viable evita las vías bucal y SL: dan picos altos y más taquisistolia."
+ ],
  "co": {
   "q": [
    "A02BB01"

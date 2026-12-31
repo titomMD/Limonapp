@@ -21,53 +21,122 @@
   "cirugia"
  ],
  "via": [
-  "sc"
+  "regional"
  ],
  "al": [
-  "alto_riesgo"
+  "alto_riesgo",
+  "cardiotox",
+  "cyp"
  ],
- "mech": "Anestésico local amídico similar a la bupivacaína, con menos cardiotoxicidad y menor bloqueo motor a concentraciones bajas, por lo que se prefiere en analgesia epidural del parto y en bloqueos de nervio periférico.",
+ "mech": "Anestésico local amídico, enantiómero S puro, pariente de la bupivacaína pero menos liposoluble. Bloquea los canales de sodio dependientes de voltaje. Da algo menos bloqueo motor a concentraciones bajas (separa mejor el bloqueo sensitivo del motor), por eso se usa en analgesia epidural del parto y posoperatoria, y su umbral de toxicidad cardíaca y del sistema nervioso es más alto que el de la bupivacaína. Unión a proteínas 94 % (alfa-1 glicoproteína ácida).",
  "ind": [
   {
-   "i": "Bloqueos, anestesia epidural y analgesia posoperatoria",
-   "a": "Dosis máxima 3 mg/kg (alrededor de 200 a 225 mg). Epidural 0,2 a 0,75 %; infiltración 0,2 a 0,5 %.",
-   "p": "Dosis máxima 2 a 3 mg/kg."
+   "i": "Anestesia quirúrgica: epidural lumbar para cirugía",
+   "a": "5 mg/mL (0,5 %): 15 a 30 mL (75 a 150 mg). 10 mg/mL (1 %): 15 a 20 mL (150 a 200 mg). Inicio mediano a T10 de 10 min y duración de unas 4 h con 100 a 200 mg. Dar en incrementos de 3 a 5 mL, después de una dosis de prueba con anestésico de acción corta y adrenalina.",
+   "p": "No indicada en menores de 18 años (etiquetas FDA y Health Canada).",
+   "f": "Monografía Health Canada (Naropin, 2025); Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Epidural para cesárea",
+   "a": "5 mg/mL: 20 a 30 mL (100 a 150 mg). La etiqueta FDA también describe 7,5 mg/mL hasta 187,5 mg (inicio a T6 en 4 a 15 min).",
+   "f": "Monografía Health Canada; Etiqueta FDA"
+  },
+  {
+   "i": "Epidural torácica para establecer el bloqueo de analgesia posoperatoria",
+   "a": "5 mg/mL: 5 a 15 mL (25 a 75 mg).",
+   "f": "Monografía Health Canada"
+  },
+  {
+   "i": "Bloqueo de nervio mayor (plexo braquial)",
+   "a": "5 mg/mL: 35 a 50 mL (175 a 250 mg). Etiqueta FDA: 7,5 mg/mL, 225 mg (30 mL) subclavio perivascular o 300 mg (40 mL) axilar, con anestesia de 11 a 14 h; 300 mg se acercan al umbral de toxicidad.",
+   "f": "Monografía Health Canada; Etiqueta FDA"
+  },
+  {
+   "i": "Infiltración local (bloqueo de campo), quirúrgica o para dolor posoperatorio",
+   "a": "2 mg/mL: 1 a 100 mL (2 a 200 mg). 5 mg/mL: 1 a 40 mL (5 a 200 mg). Con 100 a 200 mg el tiempo hasta pedir analgésico fue de 2 a 6 h.",
+   "f": "Monografía Health Canada; Etiqueta FDA"
+  },
+  {
+   "i": "Analgesia epidural del trabajo de parto",
+   "a": "Bolo inicial: 2 mg/mL, 10 a 20 mL (20 a 40 mg). Refuerzos: 2 mg/mL, 10 a 15 mL (20 a 30 mg) con intervalo mínimo de 30 min. Infusión continua: 2 mg/mL a 6 a 14 mL/h (12 a 28 mg/h). En estudios se usaron hasta 278 mg en total.",
+   "f": "Monografía Health Canada; Etiqueta FDA"
+  },
+  {
+   "i": "Analgesia posoperatoria por infusión epidural continua (lumbar o torácica)",
+   "a": "Tras un bloqueo de 5 a 7 mL, infusión de 2 mg/mL a 6 a 14 mL/h (12 a 28 mg/h) hasta 72 h. Dosis acumulada de hasta 770 mg en 24 h (bloqueo intraoperatorio más infusión) fue bien tolerada. Cautela con dosis prolongadas más de 70 h en pacientes debilitados.",
+   "pr": "Los frascos de infusión no deben permanecer más de 24 h conectados.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "h": "Reducir la dosis.",
-  "e": "Se usa en obstetricia.",
-  "l": "Compatible.",
-  "g": "Reducir la dosis."
+  "r": "La falla renal puede aumentar el riesgo de toxicidad: empezar por dosis bajas y considerar vigilar la función renal (etiqueta, sin cifras).",
+  "h": "Metabolismo hepático: cautela, sobre todo con dosis repetidas; mayor riesgo de niveles tóxicos en hepatopatía grave.",
+  "e": "Sin datos humanos de malformaciones; sin teratogenicidad en animales. Atraviesa la placenta: vigilar hipotensión materna y frecuencia cardíaca fetal. Aprobada para cesárea y analgesia del parto.",
+  "l": "Niveles bajos en leche tras cesárea, sin efectos reportados en el lactante.",
+  "g": "Empezar por el extremo bajo y considerar vigilar la función renal."
  },
  "ci": [
-  "Hipersensibilidad a anestésicos amídicos",
-  "Anestesia regional IV"
+  "Hipersensibilidad a la ropivacaína o a anestésicos amídicos",
+  "No recomendada: raquídea, bloqueo paracervical obstétrico, retrobulbar e IV regional (Bier)"
  ],
  "fr": [
   "Hipotensión",
-  "Náuseas",
-  "Bradicardia"
+  "Náuseas y vómito",
+  "Bradicardia",
+  "Parestesias",
+  "Fiebre y prurito (en analgesia de parto)"
  ],
  "gr": [
-  "Toxicidad sistémica (emulsión lipídica 20 %)"
+  "Toxicidad sistémica por anestésico local (convulsiones, arritmias, paro) con inyección intravascular accidental o dosis altas",
+  "Bloqueo raquídeo alto por inyección intratecal accidental",
+  "Metahemoglobinemia",
+  "Condrólisis con infusiones intraarticulares (uso no aprobado)"
  ],
  "it": [
   [
-   "Inhibidores de CYP1A2 (fluvoxamina)",
-   "aumentan los niveles"
+   "Fluvoxamina y otros inhibidores potentes de CYP1A2 (ciprofloxacino)",
+   "Bajan la depuración (fluvoxamina 70 %); evitar o reducir dosis"
+  ],
+  [
+   "Ketoconazol (CYP3A4)",
+   "Baja la depuración 15 %"
+  ],
+  [
+   "Antiarrítmicos clase III (amiodarona)",
+   "Efectos cardíacos aditivos: vigilar ECG"
+  ],
+  [
+   "Otros anestésicos locales",
+   "Toxicidad aditiva"
   ]
  ],
  "pres": [
-  "Solución 0,2 %, 0,75 % y 1 %"
+  "Solución 2 mg/mL (0,2 %): frascos de 10 y 20 mL; bolsas o frascos de infusión de 100 y 200 mL",
+  "Solución 5 mg/mL (0,5 %), 7,5 mg/mL (0,75 %) y 10 mg/mL (1 %)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Naropin (ropivacaína) (DailyMed, Fresenius Kabi/Henry Schein, actualizada jul 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a2f1f6d-026f-4f39-aee0-5b75b8eb5c02",
+   "b": "indicaciones, dosis descritas en el texto, infusión posoperatoria, máximo de 770 mg en 24 h, advertencias, poblaciones especiales, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Monografía de producto Naropin (Health Canada, Aspen Pharmacare, 22-sep-2025)",
+   "u": "https://pdf.hres.ca/dpd_pm/00081827.PDF",
+   "b": "tabla de dosis por bloqueo, parto y posoperatorio; no indicada en menores de 18 años"
+  },
+  {
+   "t": "Rescate lipídico para toxicidad sistémica por anestésicos locales (hoja clínica, Universidad del Sur de Alabama, actualizada 25-feb-2022)",
+   "u": "https://southalabama.edu/colleges/com/departments/surgery/resources/cardiovascular/lipid-rescue-for-local-anesthetic-systemic-toxicity.pdf",
+   "b": "dosis de emulsión lipídica al 20 % y medidas de reanimación en la toxicidad sistémica"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01BB09"
@@ -76,5 +145,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Ropi-» de propil-piperidina (es el enantiómero S de la propil-pipecoloxilidida) + «-caína», sufijo de los anestésicos locales tomado de «cocaína».",
+ "pk": {
+  "abs": "Epidural bifásica (semividas de 14 min y 4,2 h)",
+  "vm": "1,8 h tras IV; 4,2 h tras epidural",
+  "met": "Hepático, sobre todo CYP1A2 (a 3-hidroxi-ropivacaína); la fluvoxamina reduce la depuración 70 %",
+  "el": "Renal 86 % (alrededor de 1 % sin cambios)"
+ },
+ "prep": "Soluciones sin conservante de dosis única: desechar el sobrante. Aspirar antes de inyectar; dar la dosis principal a 25 a 50 mg/min en incrementos de 3 a 5 mL. No recomendada para raquídea, bloqueo paracervical, retrobulbar ni IV regional (Bier). Conservar a 20 a 25 °C.",
+ "mon": [
+  "Signos vitales y estado de conciencia tras cada dosis",
+  "Signos tempranos de toxicidad",
+  "Frecuencia cardíaca fetal en el parto",
+  "Bloqueo motor y sensitivo durante la infusión",
+  "Emulsión lipídica al 20 % disponible"
+ ],
+ "ant": "Toxicidad sistémica por anestésicos locales: emulsión lipídica al 20 %, bolo de 1,5 mL/kg de peso magro IV en 1 min (unos 100 mL en 70 kg), repetible 1 o 2 veces si persiste el colapso; infusión de 0,25 mL/kg/min (duplicar a 0,5 mL/kg/min si sigue la hipotensión) hasta al menos 10 min después de la estabilidad; máximo unos 10 a 12 mL/kg en los primeros 30 min. Evitar vasopresina, bloqueadores de calcio, betabloqueadores y más anestésico local; adrenalina en dosis bajas (menos de 1 mcg/kg); benzodiacepina para las convulsiones; RCP si hay paro.",
+ "pre": "Solo donde haya equipo de reanimación y emulsión lipídica. Fracciona la dosis y aspira. La dosis de 300 mg en plexo braquial se acerca al umbral de toxicidad del sistema nervioso.",
+ "pe": [
+  "Para el parto: 2 mg/mL dan analgesia con poco bloqueo motor.",
+  "Menos cardiotóxica que la bupivacaína, pero el paro sigue siendo posible: ten lípidos.",
+  "La fluvoxamina y el ciprofloxacino (CYP1A2) suben sus niveles."
+ ]
 }

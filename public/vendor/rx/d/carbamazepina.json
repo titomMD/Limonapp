@@ -30,32 +30,47 @@
   "convulsiones",
   "emb_evitar"
  ],
- "mech": "Bloquea los canales de sodio dependientes de voltaje en estado inactivo y reduce los disparos repetitivos. Es inductor potente de CYP3A4 y se autoinduce: a las 2 a 4 semanas baja sus propios niveles.",
+ "mech": "Bloquea los canales de sodio dependientes de voltaje en estado inactivo y reduce los disparos repetitivos de alta frecuencia, tanto en la neurona epiléptica como en las fibras del trigémino que generan la neuralgia. Es inductor potente de CYP3A4 y se autoinduce: entre la semana 3 y 5 acelera su propio metabolismo y los niveles bajan.",
  "ind": [
   {
-   "i": "Epilepsia focal y tónico-clónica generalizada",
-   "a": "Iniciar con 200 mg VO cada 12 h; subir 200 mg por semana hasta 800 a 1.200 mg al día en 2 a 3 tomas (máximo 1.600 a 2.000 mg).",
-   "p": "10 a 20 mg/kg al día en 2 a 3 tomas, ajustando poco a poco."
+   "i": "Epilepsia: crisis focales complejas (psicomotoras, del lóbulo temporal), tonicoclónicas generalizadas y patrones mixtos. No sirve para las ausencias.",
+   "a": "Adultos y mayores de 12 años: 200 mg VO cada 12 h (400 mg al día). Subir hasta 200 mg al día cada semana, repartido en 3 a 4 tomas (2 tomas con la forma de liberación prolongada). Mantenimiento habitual 800 a 1.200 mg al día. Máximo 1.000 mg al día de 12 a 15 años y 1.200 mg al día en mayores de 15 años; en adultos se han usado, rara vez, 1.600 mg al día. Retirar siempre de forma gradual.",
+   "p": "Menores de 6 años: 10 a 20 mg/kg/día en 2 a 3 tomas; subir cada semana; la respuesta óptima suele lograrse con menos de 35 mg/kg/día (no hay datos de seguridad por encima).\n6 a 12 años: 100 mg cada 12 h (200 mg al día); subir hasta 100 mg al día cada semana en 3 a 4 tomas; mantenimiento 400 a 800 mg al día; en general no pasar de 1.000 mg al día.\nCon la suspensión, empezar más bajo y titular despacio.",
+   "k": {
+    "lo": 3.3,
+    "hi": 10,
+    "int": "cada 8 a 12 h (menores de 6 años: inicio 10 a 20 mg/kg/día en 2 a 3 tomas)",
+    "maxd": "menos de 35 mg/kg/día en menores de 6 años; 1.000 mg/día de 6 a 15 años"
+   },
+   "pr": "Tomar con las comidas. No mezclar la suspensión con otros líquidos medicinales.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Neuralgia del trigémino",
-   "a": "100 a 200 mg cada 12 h; subir hasta 400 a 800 mg al día."
+   "i": "Neuralgia del trigémino (también se ha descrito beneficio en la del glosofaríngeo)",
+   "a": "Día 1: 100 mg VO cada 12 h (200 mg al día). Subir de a 100 mg cada 12 h, hasta 200 mg al día de aumento, según el dolor. Mantenimiento habitual 400 a 800 mg al día. Máximo 1.200 mg al día. Al menos cada 3 meses intentar bajar la dosis o suspender.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Episodios maníacos agudos o mixtos del trastorno bipolar I (cápsulas de liberación prolongada tipo Equetro)",
+   "a": "200 mg VO cada 12 h (400 mg al día); subir 200 mg al día hasta la respuesta. No se han estudiado dosis mayores de 1.600 mg al día.",
+   "p": "No establecido en niños para esta indicación.",
+   "f": "Etiqueta FDA de Equetro (vía Drugs.com, rev. oct 2022)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis con depuración <10 mL/min.",
-  "h": "Reducir en hepatopatía; evitar si es grave.",
-  "e": "Teratógeno (defectos del tubo neural); dar ácido fólico y evaluar alternativas.",
-  "l": "Compatible con vigilancia del lactante.",
-  "g": "Iniciar bajo."
+  "r": "La etiqueta no da ajuste renal específico.",
+  "h": "Metabolismo hepático: usar con cautela y vigilar en hepatopatía; suspender si hay disfunción hepática activa o empeora (etiqueta).",
+  "e": "Teratógeno: espina bífida y otras malformaciones. Preferir monoterapia, dar ácido fólico y no suspender de golpe. Registro de embarazo NAAED.",
+  "l": "Pasan a la leche la carbamazepina y su epóxido: decidir entre suspender la lactancia o el fármaco según su importancia para la madre (etiqueta).",
+  "g": "Iniciar bajo; más riesgo de hiponatremia y de confusión."
  },
  "ci": [
-  "Hipersensibilidad a tricíclicos",
-  "Bloqueo AV",
-  "Antecedente de depresión de médula ósea",
-  "Porfiria",
-  "Uso de IMAO",
-  "En asiáticos: tamizar HLA-B*1502 antes de empezar"
+  "Antecedente de depresión de la médula ósea",
+  "Hipersensibilidad a la carbamazepina o a tricíclicos (amitriptilina, imipramina, nortriptilina)",
+  "IMAO: no usar juntos; suspender el IMAO al menos 14 días antes",
+  "Nefazodona (queda en niveles subterapéuticos)",
+  "Bloqueo AV y porfiria (otras fuentes)",
+  "Portadores de HLA-B*1502 (asiáticos): no tratar salvo beneficio claro"
  ],
  "fr": [
   "Mareo",
@@ -65,36 +80,88 @@
   "Diplopía"
  ],
  "gr": [
-  "Síndrome de Stevens-Johnson y NET (HLA-B*1502 y HLA-A*3101)",
-  "Hiponatremia",
-  "Aplasia medular o agranulocitosis",
-  "Hepatotoxicidad"
+  "Síndrome de Stevens-Johnson y NET (recuadro; HLA-B*1502 en asiáticos, HLA-A*3101)",
+  "Anemia aplásica y agranulocitosis (recuadro; riesgo 5 a 8 veces mayor que en la población general)",
+  "DRESS e hipersensibilidad multiorgánica",
+  "Hiponatremia y SIADH",
+  "Hepatotoxicidad",
+  "Ideación suicida",
+  "Arritmias y bloqueo AV"
  ],
  "it": [
   [
-   "Anticoagulantes orales, anticonceptivos hormonales, antirretrovirales y muchos fármacos",
-   "bajan sus niveles por inducción"
+   "Inhibidores de CYP3A4: eritromicina, claritromicina, azoles, verapamilo, diltiazem, fluoxetina, jugo de toronja, inhibidores de proteasa",
+   "Suben la carbamazepina: toxicidad (ataxia, diplopía)"
   ],
   [
-   "Macrólidos, fluconazol y verapamilo",
-   "suben los niveles de carbamazepina"
+   "Inductores: rifampicina, fenobarbital, fenitoína, primidona",
+   "Bajan la carbamazepina"
   ],
   [
-   "Otros antiepilépticos",
-   "interacciones bidireccionales"
+   "Valproato, quetiapina, brivaracetam",
+   "Suben el epóxido activo"
+  ],
+  [
+   "Warfarina, anticoagulantes directos, anticonceptivos hormonales, lamotrigina, topiramato, tacrolimus y muchos más",
+   "La carbamazepina baja sus niveles: falla terapéutica"
+  ],
+  [
+   "Litio",
+   "Más riesgo de neurotoxicidad"
+  ],
+  [
+   "Isoniazida",
+   "Más hepatotoxicidad"
+  ],
+  [
+   "Relajantes no despolarizantes",
+   "Resistencia al bloqueo"
   ]
  ],
  "pres": [
-  "Tabletas 200 y 400 mg",
+  "Tabletas 200 mg",
+  "Tabletas de liberación prolongada 200 y 400 mg",
   "Suspensión oral 100 mg/5 mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de carbamazepina tabletas (DailyMed, Apotex, reempacado por Bryant Ranch Prepack, jul 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45b355e6-9c19-4138-a1f8-53508e88f5a9",
+   "b": "indicaciones, dosis por edad, neuralgia, recuadros, contraindicaciones, embarazo, lactancia, farmacocinética, niveles, interacciones"
+  },
+  {
+   "t": "Etiqueta de Equetro (carbamazepina de liberación prolongada) (Drugs.com, rev. oct 2022)",
+   "u": "https://drugs.com/pro/equetro.html",
+   "b": "dosis en manía aguda o mixta del trastorno bipolar I"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del nombre químico: «carbam-» por el grupo carbamoilo (amida) y «-azepina» por el anillo de dibenzazepina, el mismo esqueleto tricíclico de la imipramina (de ahí la sensibilidad cruzada con tricíclicos).",
+ "pk": {
+  "abs": "Oral lenta y algo errática; la suspensión da picos más altos que la tableta a la misma dosis",
+  "vm": "25 a 65 h al inicio; 12 a 17 h tras la autoinducción (3 a 5 semanas)",
+  "met": "Hepático por CYP3A4 hacia el 10,11-epóxido (activo), luego epóxido hidrolasa",
+  "el": "Renal como metabolitos"
+ },
+ "mon": [
+  "Hemograma antes de iniciar y luego de forma periódica",
+  "Sodio sérico",
+  "Transaminasas",
+  "Nivel sérico: rango habitual 4 a 12 mcg/mL",
+  "HLA-B*1502 antes de iniciar en pacientes de ascendencia asiática",
+  "Erupción en los primeros meses"
+ ],
+ "pre": "Advertencias en recuadro: reacciones cutáneas graves (tamizar HLA-B*1502 en ascendencia asiática) y anemia aplásica o agranulocitosis (hemograma previo y control). No es un analgésico simple: no usar para dolores triviales.",
+ "pe": [
+  "No controla las ausencias y puede empeorarlas.",
+  "Tras 3 a 5 semanas de uso los niveles bajan por autoinducción: puede requerir subir la dosis.",
+  "Es de los inductores más potentes: revisa todos los demás fármacos del paciente."
+ ],
  "co": {
   "q": [
    "N03AF01"

@@ -25,25 +25,33 @@
   "hipoglucemia",
   "ajuste_renal"
  ],
- "mech": "Cierra los canales de potasio sensibles al ATP de la célula β pancreática y estimula la liberación de insulina. Tiene metabolitos activos de eliminación renal: el riesgo de hipoglucemia prolongada es el mayor entre las sulfonilureas.",
+ "mech": "Sulfonilurea de segunda generación. Se une al receptor SUR1 del canal de potasio sensible a ATP de la célula beta pancreática y lo cierra; la célula se despolariza, entra calcio y se libera insulina aunque la glucosa esté baja. Por eso produce hipoglucemia. Necesita células beta funcionantes (no sirve en diabetes tipo 1). Sus metabolitos (4-trans-hidroxi y 3-cis-hidroxi) son débilmente activos; con falla renal se acumulan y la hipoglucemia puede durar días.",
  "ind": [
   {
-   "i": "Diabetes mellitus tipo 2",
-   "a": "Iniciar con 2,5 a 5 mg VO con el desayuno; subir cada semana; máximo 15 a 20 mg al día."
+   "i": "Diabetes mellitus tipo 2 en adultos (adyuvante de dieta y ejercicio). Glibenclamida no micronizada (tabletas de 5 mg, la de Colombia)",
+   "a": "Inicio: 2,5 a 5 mg VO una vez al día con el desayuno o la primera comida principal. Pacientes sensibles, adultos mayores, desnutridos o con falla renal o hepática: 1,25 mg al día.\nTitulación: subir no más de 2,5 mg por semana según glucemia.\nMantenimiento: 1,25 a 20 mg al día. Máximo 20 mg al día. Con más de 10 mg al día puede ir mejor en dos tomas.\nCambio desde insulina: menos de 20 U al día, 2,5 a 5 mg al día; 20 a 40 U al día, 5 mg al día; más de 40 U al día, bajar la insulina 50 % y empezar 5 mg, luego retirar la insulina y subir 1,25 a 2,5 mg cada 2 a 10 días.",
+   "p": "No establecida en niños; no recomendada (etiqueta).",
+   "f": "Etiqueta FDA Micronase (no micronizada), 2013"
+  },
+  {
+   "i": "Diabetes tipo 2: glibenclamida micronizada (tabletas de 1,5, 3 y 6 mg)",
+   "a": "Inicio: 1,5 a 3 mg una vez al día con el desayuno; pacientes sensibles 0,75 mg. Subir no más de 1,5 mg por semana. Mantenimiento 0,75 a 12 mg al día; máximo 12 mg al día. Con más de 6 mg al día puede ir mejor en dos tomas. La micronizada de 3 mg no es bioequivalente a la no micronizada de 5 mg: al cambiar, vuelve a titular.",
+   "p": "No recomendada en niños (etiqueta).",
+   "f": "Etiqueta FDA glibenclamida micronizada (DailyMed, 2013)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <60 mL/min.",
-  "h": "Evitar en hepatopatía.",
-  "e": "Evitar (se ha usado en diabetes gestacional).",
-  "l": "Evitar.",
-  "g": "Evitar (criterios de Beers)."
+  "r": "Dosis inicial y de mantenimiento conservadoras para evitar hipoglucemia (etiqueta). Sus metabolitos se acumulan cuando cae la función renal; otras fuentes (criterios de Beers y guías de enfermedad renal) recomiendan evitarla en enfermedad renal crónica y preferir glimepirida o un fármaco que no sea secretagogo.",
+  "h": "Dosis conservadoras; la hepatopatía reduce el metabolismo y aumenta la hipoglucemia (etiqueta).",
+  "e": "La etiqueta no la recomienda en el embarazo; si se usa, suspéndela al menos 2 semanas antes de la fecha probable de parto por riesgo de hipoglucemia neonatal prolongada. En diabetes gestacional la insulina es de elección.",
+  "l": "Se desconoce si pasa a la leche; otras sulfonilureas sí pasan. Decide entre suspender la lactancia o el fármaco; considera insulina (etiqueta).",
+  "g": "Más susceptibles a hipoglucemia difícil de reconocer; dosis inicial conservadora y evaluar la función renal antes (etiqueta). Los criterios de Beers recomiendan evitarla (otras fuentes)."
  },
  "ci": [
-  "Diabetes tipo 1",
-  "Cetoacidosis",
-  "Insuficiencia renal o hepática grave",
-  "Hipersensibilidad a sulfonamidas"
+  "Hipersensibilidad a la glibenclamida",
+  "Cetoacidosis diabética, con o sin coma (tratar con insulina)",
+  "Diabetes mellitus tipo 1",
+  "Uso junto con bosentán"
  ],
  "fr": [
   "Hipoglucemia",
@@ -51,33 +59,89 @@
   "Náuseas"
  ],
  "gr": [
-  "Hipoglucemia grave y prolongada (puede durar días)",
+  "Hipoglucemia grave y prolongada (puede durar días, sobre todo con falla renal)",
+  "Anemia hemolítica en déficit de G6PD (y casos sin déficit conocido)",
+  "Posible aumento de mortalidad cardiovascular (advertencia de clase por el estudio UGDP con tolbutamida)",
   "Hiponatremia"
  ],
  "it": [
   [
-   "Fluoroquinolonas, TMP-SMX, fluconazol",
-   "más hipoglucemia"
+   "AINE, salicilatos, sulfonamidas, cloranfenicol, probenecid, cumarínicos, IMAO, betabloqueadores",
+   "Potencian la hipoglucemia"
+  ],
+  [
+   "Ciprofloxacino y otras fluoroquinolonas",
+   "Potencian la hipoglucemia"
+  ],
+  [
+   "Miconazol oral",
+   "Hipoglucemia grave"
+  ],
+  [
+   "Tiazidas y otros diuréticos, corticoides, fenotiazinas, hormona tiroidea, estrógenos y anticonceptivos, fenitoína, ácido nicotínico, simpaticomiméticos, bloqueadores de calcio, isoniazida",
+   "Suben la glucemia y hacen perder control"
+  ],
+  [
+   "Bosentán",
+   "Contraindicado: más elevación de transaminasas"
   ],
   [
    "Betabloqueadores",
-   "enmascaran los síntomas"
+   "Además enmascaran los síntomas de hipoglucemia"
   ],
   [
    "Alcohol",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Más hipoglucemia"
   ]
  ],
  "pres": [
-  "Tabletas 5 mg"
+  "Tabletas 5 mg (no micronizada, la disponible en Colombia)",
+  "Tabletas 1,25 y 2,5 mg (no micronizada, en otros mercados)",
+  "Tabletas micronizadas 1,5, 3 y 6 mg (otros mercados)",
+  "Combinación fija con metformina"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Micronase, glibenclamida no micronizada (FDA, Pfizer, oct 2013)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/017498s031lbl.pdf",
+   "b": "dosis de la forma no micronizada, cambio desde insulina, contraindicaciones (incluido bosentán), embarazo, pediatría"
+  },
+  {
+   "t": "Etiqueta de glibenclamida micronizada (DailyMed, Teva/Dispensing Solutions, jun 2013)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad8c8c38-73d3-41c1-94d5-f7cf9e98e8e9",
+   "b": "dosis de la micronizada, advertencias (mortalidad cardiovascular, anemia hemolítica), interacciones, lactancia, geriatría, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del inglés glibenclamide: «gli-» por glucosa (prefijo de las sulfonilureas hipoglucemiantes), «-benz-» por el anillo bencénico y «-amida» por el grupo amida. En Estados Unidos se llama gliburida (glyburide).",
+ "pk": {
+  "abs": "Se absorbe en la primera hora; pico a las 2 a 3 h",
+  "vm": "Unas 4 h, pero el efecto dura unas 24 h",
+  "met": "Hepático, a 4-trans-hidroxi y 3-cis-hidroxi glibenclamida (débilmente activos)",
+  "el": "Mitad por bilis y mitad por orina como metabolitos; muy unida a proteínas (no iónica)"
+ },
+ "mon": [
+  "Glucometría y HbA1c",
+  "Función renal antes de iniciar y periódica",
+  "Signos de hipoglucemia, sobre todo en adultos mayores y con falla renal"
+ ],
+ "pre": "Advertencia especial de la etiqueta: posible aumento de mortalidad cardiovascular con sulfonilureas (estudio UGDP). La hipoglucemia por glibenclamida puede ser prolongada y recurrir después de corregirla: vigila al paciente varias horas o días (otras fuentes recomiendan observación hospitalaria).",
+ "com": [
+  "Daonil",
+  "Euglucon",
+  "Micronase",
+  "Glynase (micronizada)"
+ ],
+ "pe": [
+  "Es la sulfonilurea con mayor riesgo de hipoglucemia; en ancianos y en falla renal se prefiere glimepirida u otra familia.",
+  "Las presentaciones micronizada y no micronizada no son intercambiables mg a mg.",
+  "Una hipoglucemia por sulfonilurea puede volver después de corregirla: vigila al paciente."
+ ],
  "co": {
   "q": [
    "A10BB01"

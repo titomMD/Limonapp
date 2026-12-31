@@ -14,6 +14,8 @@
   "depresion",
   "neuropatico",
   "dolor",
+  "migrana",
+  "enuresis",
   "insomnio"
  ],
  "es": [
@@ -31,30 +33,42 @@
   "depresor_snc",
   "serotoninergico"
  ],
- "mech": "Inhibe la recaptación de noradrenalina y serotonina y bloquea receptores muscarínicos, histamínicos H1 y α1, lo que explica los efectos secundarios. Estrecho margen de seguridad en sobredosis (arritmias y convulsiones).",
+ "mech": "Antidepresivo tricíclico que inhibe por igual la recaptación de noradrenalina y de serotonina. Su metabolito activo, la nortriptilina, es más noradrenérgico. Además bloquea receptores muscarínicos (boca seca, estreñimiento, retención urinaria, confusión), H1 (sedación, peso) y α1 (hipotensión ortostática), y los canales de sodio cardíacos (ensancha el QRS en sobredosis). El efecto en dolor neuropático aparece a dosis menores que las antidepresivas, por refuerzo de las vías descendentes inhibitorias.",
  "ind": [
   {
-   "i": "Dolor neuropático y profilaxis de cefalea",
-   "a": "10 a 25 mg VO por la noche; subir de 10 a 25 mg cada 1 a 2 semanas hasta 50 a 75 mg."
+   "i": "Depresión mayor",
+   "a": "Etiqueta FDA:\n- Ambulatorio: 75 mg al día en dosis divididas, hasta 150 mg al día, de preferencia con las dosis de la tarde o de la noche. Alternativa: 50 a 100 mg en la noche, subiendo de 25 o 50 mg hasta 150 mg al día.\n- Hospitalizado: 100 mg al día, subir hasta 200 mg; pocos requieren hasta 300 mg al día.\n- Mantenimiento: 50 a 100 mg al día (a algunos les bastan 40 mg) en una toma nocturna, por 3 meses o más.\n- Ancianos y adolescentes: dosis bajas, p. ej. 10 mg cada 8 h y 20 mg en la noche.\nFicha técnica del Reino Unido (2025): iniciar 25 mg cada 12 h, subir 25 mg en días alternos hasta 150 mg al día; mayores de 65 años o cardiópatas, iniciar 10 a 25 mg al día y cuidado con más de 100 mg.\nEl efecto aparece a las 2 a 4 semanas; seguir hasta 6 meses después de la recuperación.",
+   "p": "No recomendado en menores de 12 años (etiqueta FDA); la ficha del Reino Unido no lo recomienda en menores de 18 años para depresión.",
+   "f": "Etiqueta FDA (DailyMed); ficha técnica Reino Unido (emc)"
   },
   {
-   "i": "Depresión",
-   "a": "25 a 75 mg por la noche; mantenimiento hasta 150 mg al día (máximo 300 mg en hospitalizados)."
+   "i": "Dolor neuropático, profilaxis de migraña y profilaxis de cefalea tensional crónica (aprobado en Reino Unido; fuera de etiqueta en EE. UU.)",
+   "a": "Iniciar 10 a 25 mg VO en la noche; subir 10 a 25 mg cada 3 a 7 días según tolerancia. Rango usual 25 a 75 mg al día en la noche (una toma o dividido). No se recomiendan dosis únicas mayores de 75 mg; cautela por encima de 100 mg al día.\nMayores de 65 años o cardiópatas: iniciar 10 a 25 mg en la noche; cautela por encima de 75 mg.\nEl efecto analgésico tarda 2 a 4 semanas. Reevaluar periódicamente.\nNeuPSIG 2015 (dolor neuropático): tricíclicos 25 a 150 mg al día en 1 o 2 tomas, primera línea con recomendación fuerte.",
+   "p": "No recomendado en menores de 18 años (ficha técnica Reino Unido).",
+   "f": "Ficha técnica Reino Unido (emc, 2025); NeuPSIG 2015"
+  },
+  {
+   "i": "Enuresis nocturna en niños de 6 años o más (aprobado en Reino Unido; solo si se descartaron causas orgánicas y fallaron otras medidas)",
+   "a": "No aplica.",
+   "p": "- 6 a 10 años: 10 a 20 mg al día\n- 11 años o más: 25 a 50 mg al día, subiendo de forma gradual\nDar 1 a 1,5 h antes de acostarse. Hacer EKG antes de iniciar para descartar QT largo. Cada curso máximo 3 meses; retirar de forma gradual. Contraindicada en menores de 6 años.",
+   "f": "Ficha técnica Reino Unido (emc, 2025)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo.",
-  "h": "Reducir la dosis.",
-  "e": "Evitar si es posible.",
-  "l": "Compatible con dosis bajas.",
-  "g": "Evitar (criterios de Beers): iniciar con 10 mg."
+  "r": "Sin ajuste: la falla renal no cambia su farmacocinética.",
+  "h": "Dosificar con cuidado y, si es posible, medir niveles. Contraindicada en hepatopatía grave (ficha Reino Unido).",
+  "e": "Atraviesa la placenta. Sin estudios adecuados en humanos; teratogénica en animales a dosis altas. Usar solo si el beneficio lo justifica; vigilar abstinencia y efectos anticolinérgicos en el neonato si se usa al final.",
+  "l": "Pasa a la leche (relación leche/plasma cerca de 1). La etiqueta FDA pide decidir entre suspender la lactancia o el fármaco; dosis bajas suelen considerarse aceptables con vigilancia de sedación del lactante.",
+  "g": "Ancianos son más sensibles a efectos anticolinérgicos, ortostatismo, caídas y delirium (lista de Beers: evitar). Si se usa, iniciar 10 a 25 mg en la noche."
  },
  "ci": [
-  "IMAO",
-  "Infarto de miocardio reciente",
-  "Arritmias o bloqueo de conducción",
-  "Glaucoma de ángulo cerrado",
-  "Retención urinaria"
+  "Uso de IMAO o en los 14 días después de suspenderlo (con moclobemida, 1 día)",
+  "Fase de recuperación de un infarto de miocardio reciente",
+  "Bloqueo cardíaco de cualquier grado, arritmias o insuficiencia coronaria (ficha Reino Unido)",
+  "Hepatopatía grave (ficha Reino Unido)",
+  "Cisaprida (QT)",
+  "Niños menores de 6 años",
+  "Hipersensibilidad"
  ],
  "fr": [
   "Boca seca",
@@ -62,43 +76,103 @@
   "Estreñimiento",
   "Visión borrosa",
   "Aumento de peso",
-  "Mareo ortostático"
+  "Mareo ortostático",
+  "Taquicardia"
  ],
  "gr": [
-  "Arritmias y prolongación del QT",
-  "Toxicidad por sobredosis (convulsiones y arritmias)",
+  "Arritmias, bloqueos de conducción y prolongación del QT",
+  "Sobredosis: QRS ancho, arritmias ventriculares, convulsiones, coma",
   "Síndrome serotoninérgico",
-  "Retención urinaria",
-  "Delirium en ancianos"
+  "Íleo paralítico y retención urinaria",
+  "Glaucoma agudo de ángulo cerrado",
+  "Hiponatremia por SIADH",
+  "Convulsiones",
+  "Delirium en ancianos",
+  "Viraje a manía"
  ],
  "it": [
   [
-   "IMAO, tramadol",
-   "síndrome serotoninérgico"
+   "IMAO",
+   "Contraindicado: crisis hiperpiréticas, convulsiones y muerte"
   ],
   [
-   "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Inhibidores de CYP2D6 (fluoxetina, paroxetina, sertralina, bupropión, quinidina, propafenona, flecainida, cimetidina)",
+   "Suben mucho los niveles; usar dosis menores. Esperar 5 semanas tras suspender fluoxetina"
   ],
   [
-   "Otros anticolinérgicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Tramadol, triptanes, ISRS, IRSN, litio",
+   "Riesgo de síndrome serotoninérgico"
   ],
   [
-   "Inhibidores de CYP2D6 (fluoxetina, paroxetina)",
-   "suben los niveles"
+   "Fármacos que prolongan el QT y cisaprida",
+   "Riesgo de torsades"
+  ],
+  [
+   "Topiramato",
+   "Puede subir mucho la amitriptilina"
+  ],
+  [
+   "Alcohol, barbitúricos y otros depresores",
+   "Sedación aditiva"
+  ],
+  [
+   "Anticolinérgicos y simpaticomiméticos",
+   "Efecto aditivo; vigilar"
+  ],
+  [
+   "Guanetidina y clonidina",
+   "Bloquea su efecto antihipertensivo"
   ]
  ],
  "pres": [
-  "Tabletas 10 y 25 mg"
+  "Tabletas 25 mg",
+  "Tabletas 10 mg",
+  "Tabletas 50 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de amitriptilina clorhidrato tabletas (DailyMed, AiPing Pharmaceutical / A-S Medication Solutions, oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=130d2f0a-b6d5-4f5b-9f97-63a3a470a658",
+   "b": "indicación en depresión, dosis ambulatoria y hospitalaria, pediatría, advertencia en recuadro, contraindicaciones, interacciones"
+  },
+  {
+   "t": "Ficha técnica de Amitriptyline 50 mg film-coated tablets (emc, Strides Pharma UK, sep 2025)",
+   "u": "https://www.medicines.org.uk/emc/product/14336/smpc",
+   "b": "depresión, dolor neuropático, cefalea tensional, migraña y enuresis con dosis; contraindicaciones; farmacocinética; ajuste renal y hepático"
+  },
+  {
+   "t": "Pharmacotherapy for neuropathic pain in adults: systematic review, meta-analysis and updated NeuPSIG recommendations (Lancet Neurol, Finnerup y col., 2015)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4493167",
+   "b": "dosis y recomendación de primera línea en dolor neuropático"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Lenta y completa; pico en 1 a 5 h (hasta 8 h). Biodisponibilidad oral cerca de 53 %",
+  "vm": "Cerca de 25 h (16 a 40 h); más larga en ancianos. Estado estable en una semana",
+  "met": "Hepático: desmetilación por CYP2C19 y CYP3A4 a nortriptilina (activa) e hidroxilación por CYP2D6; polimorfismo genético. Unión a proteínas 95 %",
+  "el": "Renal, casi todo como metabolitos (2 % sin cambios)"
+ },
+ "pre": "Advertencia en recuadro: los antidepresivos aumentan pensamientos y conductas suicidas en niños, adolescentes y adultos jóvenes; vigilar de cerca al inicio y con cambios de dosis. Precaución en glaucoma de ángulo estrecho, retención urinaria, hipertrofia prostática, epilepsia, hipertiroidismo y trastorno bipolar (descartarlo antes de iniciar). Muy tóxica en sobredosis: dar cantidades pequeñas a pacientes con riesgo suicida.",
+ "mon": [
+  "EKG basal en cardiópatas, ancianos y niños (QRS y QT)",
+  "Presión arterial ortostática",
+  "Ideación suicida al inicio",
+  "Sodio en ancianos",
+  "Niveles de amitriptilina más nortriptilina si hay duda (80 a 200 ng/mL en depresión; más de 300 a 400 ng/mL con riesgo cardíaco)"
+ ],
+ "pe": [
+  "En sobredosis el signo clave es el QRS mayor de 100 ms: se trata con bicarbonato de sodio IV.",
+  "Para dolor neuropático se usan dosis bajas (10 a 75 mg), muy por debajo de las antidepresivas.",
+  "Metabolizadores lentos de CYP2D6 o CYP2C19: la ficha del Reino Unido sugiere iniciar con la mitad de la dosis."
+ ],
+ "ant": "No hay antídoto específico. En intoxicación con QRS ancho o arritmias: bicarbonato de sodio IV para alcalinizar y cargar sodio; benzodiacepinas para convulsiones.",
+ "et": "El sufijo «-triptilina» es la raíz que la OMS usa para antidepresivos tricíclicos derivados del dibenzocicloheptano (amitriptilina, nortriptilina, protriptilina); «ami» alude a su grupo amino.",
  "co": {
   "q": [
    "N06AA09"

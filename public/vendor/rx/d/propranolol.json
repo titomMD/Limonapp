@@ -28,72 +28,180 @@
  "al": [
   "hipoglucemia"
  ],
- "mech": "Bloquea los receptores β1 y β2 y atraviesa la barrera hematoencefálica. Tiene usos en hipertensión, arritmias, temblor esencial, profilaxis de migraña, hipertensión portal e hipertiroidismo.",
+ "mech": "Betabloqueador no selectivo (β1 y β2), sin actividad simpaticomimética intrínseca, con efecto estabilizador de membrana y muy liposoluble (entra al SNC). Baja la frecuencia, la contractilidad, la conducción AV y la renina. Al bloquear β2 causa broncoconstricción y vasoconstricción esplácnica, que se aprovecha para bajar la presión portal. Bloquea además la conversión periférica de T4 a T3 y los síntomas adrenérgicos del hipertiroidismo, y su acción central explica su uso en temblor, migraña y ansiedad.",
  "ind": [
   {
-   "i": "Hipertensión y angina",
-   "a": "40 mg VO cada 12 h; subir hasta 120 a 240 mg al día."
+   "i": "Hipertensión arterial (no para emergencias hipertensivas)",
+   "a": "Inicio 40 mg VO dos veces al día, solo o con diurético; sube de forma gradual. Mantenimiento habitual 120 a 240 mg al día; algunos necesitan hasta 640 mg al día.",
+   "p": "La etiqueta no da dosis pediátrica (seguridad no establecida).",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Profilaxis de migraña y temblor",
-   "a": "40 mg cada 12 h; hasta 160 a 240 mg al día."
+   "i": "Angina de pecho por enfermedad coronaria",
+   "a": "80 a 320 mg al día VO divididos en 2, 3 o 4 tomas. Al suspender, baja en varias semanas.",
+   "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Hemangioma infantil (especialista)",
-   "p": "Iniciar con 0,5 a 1 mg/kg al día en 2 a 3 tomas y subir hasta 2 a 3 mg/kg al día, con monitoreo."
+   "i": "Fibrilación auricular (control de frecuencia)",
+   "a": "10 a 30 mg VO tres o cuatro veces al día, antes de las comidas y al acostarse.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Infarto de miocardio (prevención secundaria de mortalidad cardiovascular en sobrevivientes estables)",
+   "a": "180 a 240 mg al día VO en tomas divididas (en el estudio BHAT se empezó con 40 mg tres veces al día y se subió a 60 a 80 mg tres veces al día). No se ha establecido beneficio con más de 240 mg al día; dos tomas al día es razonable.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de migraña (no trata la crisis)",
+   "a": "Inicio 80 mg al día VO en tomas divididas; rango eficaz 160 a 240 mg al día. Si no hay respuesta en 4 a 6 semanas con la dosis máxima, suspende de forma gradual.",
+   "p": "No establecida en la etiqueta. En niños se usan 0,5 a 1 mg/kg/día en 2 o 3 tomas (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Temblor esencial",
+   "a": "Inicio 40 mg VO dos veces al día; dosis óptima habitual 120 mg al día; a veces 240 a 320 mg al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Estenosis subaórtica hipertrófica (miocardiopatía hipertrófica obstructiva)",
+   "a": "20 a 40 mg VO tres o cuatro veces al día, antes de las comidas y al acostarse.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Feocromocitoma, como coadyuvante y siempre después del alfabloqueo",
+   "a": "60 mg al día VO en tomas divididas durante 3 días antes de la cirugía, junto con el alfabloqueador. Tumor inoperable: 30 mg al día en tomas divididas.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hemangioma infantil proliferativo que requiere tratamiento sistémico (solución oral pediátrica, otra etiqueta)",
+   "a": "No aplica.",
+   "p": "De 5 semanas a 5 meses de edad al iniciar: 0,6 mg/kg cada 12 h la primera semana, 1,1 mg/kg cada 12 h la segunda y 1,7 mg/kg cada 12 h como mantenimiento durante 6 meses. Dar con o después de la toma de leche, con 9 h entre dosis; suspender si no come o vomita (riesgo de hipoglucemia). Vigila frecuencia y presión 2 h tras el inicio y cada aumento (sin verificar).",
+   "k": {
+    "lo": 0.6,
+    "hi": 1.7,
+    "int": "cada 12 h (subir de 0,6 a 1,1 y a 1,7 mg/kg en 2 semanas)",
+    "maxd": "1,7 mg/kg por dosis (3,4 mg/kg/día)"
+   },
+   "f": "Etiqueta FDA de Hemangeol (sin verificar)"
+  },
+  {
+   "i": "Profilaxis primaria y secundaria de sangrado por várices esofágicas en hipertensión portal (uso fuera de etiqueta, según Baveno VII y AASLD)",
+   "a": "20 a 40 mg VO cada 12 h; ajusta cada 2 a 3 días hasta frecuencia de 55 a 60 lpm sin hipotensión. Máximo 320 mg al día sin ascitis y 160 mg al día con ascitis. Suspende o reduce si la PAS baja de 90 mmHg, hay hiponatremia o lesión renal aguda (sin verificar).",
+   "f": "Baveno VII (sin verificar)"
+  },
+  {
+   "i": "Hipertiroidismo sintomático y tormenta tiroidea (uso fuera de etiqueta, según ATA 2016)",
+   "a": "Síntomas: 10 a 40 mg VO cada 6 a 8 h. Tormenta tiroidea: 60 a 80 mg VO cada 4 h; IV 1 mg lento cada pocos minutos con monitoreo (sin verificar).",
+   "p": "0,5 a 2 mg/kg/día VO en 2 a 4 tomas (sin verificar).",
+   "f": "ATA 2016 (sin verificar)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Reducir.",
-  "e": "Evitar si es posible.",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "Precaución; sin ajuste definido. En falla renal los picos son más altos y la semivida más corta. No es dializable.",
+  "h": "Precaución; sin ajuste definido. En cirrosis la semivida sube a ≈11 h: usa dosis menores.",
+  "e": "Categoría C: se han descrito restricción del crecimiento fetal y bradicardia, hipoglucemia y depresión respiratoria neonatal. Úsalo si el beneficio justifica el riesgo.",
+  "l": "Pasa a la leche; precaución.",
+  "g": "Inicia en la parte baja del rango; la semivida es ≈11 h en ancianos."
  },
  "ci": [
-  "Asma o broncoespasmo",
-  "Bradicardia",
-  "Bloqueo AV de 2.º o 3.º grado",
   "Choque cardiogénico",
-  "Insuficiencia cardíaca descompensada"
+  "Bradicardia sinusal y bloqueo AV mayor de primer grado",
+  "Asma bronquial",
+  "Hipersensibilidad al propranolol"
  ],
  "fr": [
-  "Fatiga",
+  "Fatiga y letargo",
   "Bradicardia",
-  "Mareo",
-  "Pesadillas",
-  "Extremidades frías"
+  "Extremidades frías y Raynaud",
+  "Insomnio, pesadillas, depresión",
+  "Náuseas, diarrea, estreñimiento"
  ],
  "gr": [
+  "Exacerbación de angina e infarto al suspender de golpe",
+  "Falla cardíaca",
   "Broncoespasmo",
-  "Bradicardia y bloqueo AV",
-  "Enmascara la hipoglucemia",
-  "Síndrome de retiro"
+  "Enmascara la hipoglucemia (y la provoca en lactantes) y la tirotoxicosis",
+  "Bradicardia grave en Wolff-Parkinson-White",
+  "Anafilaxia y reacciones cutáneas graves (Stevens-Johnson)"
  ],
  "it": [
   [
-   "Verapamilo y diltiazem",
-   "bradicardia y bloqueo"
+   "Inhibidores de CYP2D6 (amiodarona, fluoxetina, paroxetina, quinidina, ritonavir) y de CYP1A2/2C19 (ciprofloxacina, fluvoxamina, fluconazol)",
+   "Suben los niveles de propranolol"
   ],
   [
-   "Insulina",
-   "enmascara la hipoglucemia"
+   "Rifampicina, fenitoína, fenobarbital, tabaco",
+   "Bajan los niveles"
+  ],
+  [
+   "Digitálicos, verapamilo, diltiazem, antiarrítmicos",
+   "Bradicardia y bloqueo AV aditivos"
   ],
   [
    "Adrenalina",
-   "hipertensión paradójica con bradicardia"
+   "Hipertensión no controlada con bradicardia refleja; la anafilaxia responde menos"
+  ],
+  [
+   "AINE (indometacina)",
+   "Menor efecto antihipertensivo"
+  ],
+  [
+   "Warfarina",
+   "Aumenta su efecto: vigila el INR"
+  ],
+  [
+   "Tioridazina",
+   "Sube sus niveles"
+  ],
+  [
+   "Alcohol",
+   "Puede subir los niveles"
+  ],
+  [
+   "Insulina e hipoglucemiantes",
+   "Enmascara y prolonga la hipoglucemia"
   ]
  ],
  "pres": [
-  "Tabletas 10, 40 y 80 mg"
+  "Tabletas 10, 20, 40, 60 y 80 mg",
+  "Solución oral pediátrica 3,75 mg/mL (Hemangeol, otra etiqueta)",
+  "Ampolla 1 mg/mL (otra etiqueta)"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de propranolol clorhidrato tabletas (DailyMed, Aphena/Mylan, texto rev. 11/2017, publicado jul 2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c05ab1f-05b0-494a-b640-667e7cf517a1",
+   "b": "todas las indicaciones y dosis de adulto, renal, hepático, contraindicaciones, advertencias, interacciones, embarazo, lactancia, adulto mayor, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Propranolol» viene de su estructura química: un propanol unido a un naftol (isopropilamino-propanol con naftaleno); su sufijo «-olol» se volvió la marca de todos los betabloqueadores. James Black lo desarrolló en 1964 y recibió el Nobel de 1988.",
+ "pk": {
+  "abs": "Casi completa, pero solo ≈25 % llega a la circulación por primer paso; la comida rica en proteína la aumenta ≈50 %; pico a las 1 a 4 h",
+  "vm": "3 a 6 h (≈11 h en cirrosis y en ancianos)",
+  "met": "Hepático extenso (CYP2D6, CYP1A2, CYP2C19); unión a proteínas ≈90 %",
+  "el": "Renal (metabolitos); no dializable"
+ },
+ "mon": [
+  "Frecuencia cardíaca y presión arterial",
+  "Glucemia en diabéticos y lactantes",
+  "Síntomas respiratorios",
+  "En hipertensión portal: frecuencia 55 a 60 lpm y PAS >90 mmHg"
+ ],
+ "pre": "No lo suspendas de golpe: baja en al menos unas semanas. Evítalo en asma. En feocromocitoma solo después del alfabloqueo. No es para la crisis de migraña ni para la emergencia hipertensiva.",
+ "com": [
+  "Inderal",
+  "Hemangeol"
+ ],
+ "pe": [
+  "Es el betabloqueador de elección para la hipertensión portal, el temblor esencial y los síntomas del hipertiroidismo.",
+  "En el lactante con hemangioma, el riesgo real es la hipoglucemia: dar siempre con la toma y suspender si no come."
+ ],
  "co": {
   "q": [
    "C07AA05"

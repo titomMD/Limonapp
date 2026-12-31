@@ -37,14 +37,27 @@
  "ind": [
   {
    "i": "Cistitis aguda no complicada por E. coli o Staphylococcus saprophyticus (la forma monohidrato/macrocristales). La forma macrocristales también cubre enterococo, S. aureus y algunas Klebsiella y Enterobacter. No sirve para pielonefritis ni absceso perinefrítico.",
-   "a": "Monohidrato/macrocristales (Macrobid): 100 mg VO cada 12 h por 7 días, con comida. Macrocristales: 50 a 100 mg cuatro veces al día (50 mg en cistitis no complicada), hasta 3 días tras esterilizar la orina o una semana. Las guías suelen usar 5 días (otras fuentes). Supresión prolongada: 50 a 100 mg al acostarse.",
+   "a": "Monohidrato/macrocristales (Macrobid): 100 mg VO cada 12 h por 7 días, con comida. Macrocristales: 50 a 100 mg cuatro veces al día (50 mg en cistitis no complicada), hasta 3 días tras esterilizar la orina o una semana.\nGuía IDSA/ESCMID 2010 (cistitis no complicada en mujeres, primera línea): macrocristales 100 mg VO cada 12 h por 5 días.",
    "p": "Macrocristales: 5 a 7 mg/kg/día en 4 dosis; contraindicada en menores de 1 mes. La forma Macrobid no está establecida bajo 12 años. Supresión: 1 mg/kg/día en 1 o 2 dosis.",
    "k": {
     "lo": 1.25,
     "hi": 1.75,
     "int": "cada 6 h (5 a 7 mg/kg/día)",
     "maxd": "100 mg por dosis"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed); IDSA/ESCMID 2010"
+  },
+  {
+   "i": "Profilaxis o supresión prolongada de infección urinaria recurrente",
+   "a": "50 a 100 mg VO al acostarse (macrocristales, etiqueta). Evítala en tratamientos largos en adultos mayores por reacciones pulmonares y hepáticas.",
+   "p": "1 mg/kg/día VO en 1 o 2 dosis (etiqueta).",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "una vez al día (o dividido en 2)",
+    "maxd": "100 mg al día"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
@@ -128,9 +141,14 @@
    "t": "Etiqueta de nitrofurantoína monohidrato/macrocristales (Macrobid) (DailyMed, Alvogen Inc., Oct 22, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a86deef-0887-43b1-bb96-dbc222b15931",
    "b": "dosis de 100 mg cada 12 h y edad mínima"
+  },
+  {
+   "t": "Diagnosis and Treatment of Acute Uncomplicated Cystitis (Am Fam Physician 2011;84:771), resumen de la guía IDSA/ESCMID 2010",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/1001/p771.html",
+   "b": "esquemas de cistitis no complicada en mujeres: nitrofurantoína 5 días, TMP-SMX 3 días, fosfomicina 3 g, quinolonas de segunda línea"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01XE01"

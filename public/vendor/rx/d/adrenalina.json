@@ -49,28 +49,41 @@
     "hi": 0.01,
     "int": "IM o SC en el muslo, repetible cada 5 a 10 min (solo si pesa menos de 30 kg)",
     "maxd": "0,3 mg por inyección"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed) y GINA 2026",
+   "pr": "Usa la solución de 1 mg/mL sin diluir, IM en la cara anterolateral del muslo (vasto lateral), con jeringa de 1 mL. No la des IV directa a esa concentración."
   },
   {
    "i": "Hipotensión asociada con choque séptico (adultos)",
    "a": "Diluye 1 mg (1 mL) en 1.000 mL de dextrosa al 5 % (1 mcg/mL); la solución salina sola no se recomienda. Infusión IV a 0,05 a 2 mcg/kg/min en una vena grande, titulada a la presión arterial media buscada; ajusta cada 10 a 15 min en pasos de 0,05 a 0,2 mcg/kg/min. Retira de forma gradual (por ejemplo, bajando cada 10 min). SSC 2021: la noradrenalina es de primera línea; la adrenalina se agrega si la PAM sigue baja a pesar de noradrenalina y vasopresina (rec. 39), o se usa sola con disfunción cardiaca y mala perfusión (rec. 41).",
-   "p": "No se ha establecido seguridad ni eficacia en pediatría con choque séptico. Se usan 0,05 a 0,3 mcg/kg/min en la práctica (otras fuentes; no contrastado aquí)."
+   "p": "No se ha establecido seguridad ni eficacia en pediatría con choque séptico. Se usan 0,05 a 0,3 mcg/kg/min en la práctica (sin verificar).",
+   "f": "Etiqueta FDA (DailyMed) y SSC 2021",
+   "pr": "1 mg en 1.000 mL de dextrosa al 5 % (1 mcg/mL) o, en concentración mayor para restringir volumen, según protocolo local. Vena grande, idealmente catéter central. Bomba de infusión. Evita la solución salina sola como diluyente (etiqueta)."
   },
   {
    "i": "Paro cardiaco (uso de soporte vital, no figura en esta etiqueta)",
-   "a": "1 mg IV o IO cada 3 a 5 min (AHA; otras fuentes).",
-   "p": "0,01 mg/kg IV o IO (0,1 mL/kg de solución 0,1 mg/mL) cada 3 a 5 min, máximo 1 mg por dosis (AHA; otras fuentes).",
+   "a": "1 mg IV o IO cada 3 a 5 min (AHA; sin verificar).",
+   "p": "0,01 mg/kg IV o IO (0,1 mL/kg de solución 0,1 mg/mL) cada 3 a 5 min, máximo 1 mg por dosis (AHA PALS; sin verificar).",
    "k": {
     "lo": 0.01,
     "hi": 0.01,
     "int": "IV o IO cada 3 a 5 min en paro (AHA, otras fuentes)",
     "maxd": "1 mg por dosis"
-   }
+   },
+   "f": "AHA (sin verificar)",
+   "pr": "Solución de 0,1 mg/mL (jeringa prellenada o 1 mL de la ampolla de 1 mg/mL diluido en 9 mL de salina), seguida de un bolo de 20 mL de salina y elevación de la extremidad."
   },
   {
    "i": "Crup con dificultad respiratoria moderada a grave (adrenalina nebulizada; no figura en la etiqueta)",
-   "a": "—",
-   "p": "L-adrenalina (epinefrina 1:1.000): 5 mL nebulizados, o adrenalina racémica: 0,5 mL nebulizados. El efecto dura 30 a 120 min: observa al menos 2 a 4 h después por el riesgo de rebote. Dar junto con glucocorticoide (revisión de PubMed y MediSearch; no contrastado con una guía local)."
+   "a": "No aplica (uso pediátrico).",
+   "p": "L-adrenalina (epinefrina 1:1.000): 5 mL nebulizados, o adrenalina racémica: 0,5 mL nebulizados. El efecto dura 30 a 120 min: observa al menos 2 a 4 h después por el riesgo de rebote. Dar junto con glucocorticoide (revisión en Pediatr Clin North Am 1999).",
+   "f": "PubMed (revisión 1999)"
+  },
+  {
+   "i": "Bradicardia sintomática que no responde a atropina, o hipotensión tras el retorno de la circulación (uso de soporte vital, AHA)",
+   "a": "Infusión de 2 a 10 mcg/min, o 0,1 a 0,5 mcg/kg/min, titulada a la respuesta (AHA; sin verificar).",
+   "p": "Bradicardia con mala perfusión pese a oxigenación y ventilación: 0,01 mg/kg IV o IO (AHA PALS; sin verificar).",
+   "f": "AHA (sin verificar)"
   }
  ],
  "aj": {
@@ -142,7 +155,7 @@
   "Recuerda la diferencia: 1 mg/mL en anafilaxia (IM) y 0,1 mg/mL en paro (IV)."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -168,7 +181,7 @@
    "b": "adrenalina primero si hay anafilaxia y asma (pp.178, 185)"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C01CA24"

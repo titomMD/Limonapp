@@ -25,32 +25,61 @@
   "iv"
  ],
  "al": [
-  "cyp"
+  "cyp",
+  "bradicardia"
  ],
- "mech": "Bloquea los canales de calcio tipo L en el nodo AV y en el músculo liso vascular y cardíaco. Baja la frecuencia ventricular en fibrilación auricular y la presión arterial.",
+ "et": "Nombre de origen químico: es una benzotiazepina, y la sílaba «-tiazem» recuerda ese núcleo (tiazepina) (otras fuentes).",
+ "mech": "Benzotiazepina que bloquea los canales de calcio tipo L. En el nodo AV alarga la conducción y el periodo refractario: baja la frecuencia ventricular en fibrilación o flutter auricular y corta las taquicardias por reentrada nodal. En el músculo liso arterial y coronario produce vasodilatación (baja la presión y alivia el vasoespasmo). Su efecto inotrópico negativo es intermedio: menor que el del verapamilo, mayor que el de las dihidropiridinas.",
+ "pk": {
+  "abs": "Oral con biodisponibilidad ≈40 % por primer paso hepático",
+  "vm": "3 a 4,5 h oral; ≈3,4 h tras un bolo IV y 4,1 a 4,9 h durante infusiones de 24 h",
+  "met": "Hepático (CYP3A4); es sustrato e inhibidor de CYP3A4; el desacetildiltiazem tiene actividad parcial",
+  "el": "Renal y biliar como metabolitos (2 a 4 % sin cambios en orina); la diálisis no lo remueve"
+ },
  "ind": [
   {
-   "i": "Fibrilación o flutter auricular con respuesta rápida",
-   "a": "IV: 0,25 mg/kg (15 a 20 mg) en 2 min; si no responde, 0,35 mg/kg a los 15 min; luego infusión de 5 a 15 mg/h."
+   "i": "Fibrilación o flutter auricular con respuesta ventricular rápida (control temporal de la frecuencia; no si hay vía accesoria)",
+   "a": "Bolo IV: 0,25 mg/kg de peso real en 2 min (≈20 mg en un adulto promedio). Si a los 15 min no responde, segundo bolo de 0,35 mg/kg en 2 min (≈25 mg).\nInfusión: inicia a 10 mg/h (algunos responden a 5 mg/h); sube de 5 en 5 mg/h hasta máximo 15 mg/h. No pases de 24 h ni de 15 mg/h.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Bolo sin diluir (5 mg/mL) en 2 min con monitoreo ECG y de presión.\nInfusión: diluye en SSN 0,9 %, DAD 5 % o DAD 5 % con SS 0,45 %:\n125 mg (25 mL) en 100 mL = 125 mL a 1 mg/mL: 10 mL/h = 10 mg/h\n250 mg (50 mL) en 250 mL = 300 mL a 0,83 mg/mL: 12 mL/h = 10 mg/h; 18 mL/h = 15 mg/h\n250 mg (50 mL) en 500 mL = 550 mL a 0,45 mg/mL: 22 mL/h = 10 mg/h; 33 mL/h = 15 mg/h\nUsa la mezcla en 24 h (refrigerada).",
+   "f": "Etiqueta FDA (DailyMed, Hospira 2026)"
   },
   {
-   "i": "Hipertensión y angina",
-   "a": "30 a 60 mg VO cada 6 a 8 h o formas de liberación prolongada 120 a 360 mg al día."
+   "i": "Conversión de taquicardia supraventricular paroxística a ritmo sinusal (tras maniobras vagales)",
+   "a": "Mismo esquema de bolos IV: 0,25 mg/kg en 2 min y, si hace falta, 0,35 mg/kg a los 15 min.",
+   "p": "No establecido en niños (etiqueta).",
+   "pr": "Bolo IV sin diluir en 2 min con monitoreo.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Angina crónica estable y angina por vasoespasmo coronario",
+   "a": "Liberación inmediata: 30 mg VO cada 6 h (antes de las comidas y al acostarse). Sube cada 1 a 2 días, dividiendo en 3 o 4 tomas, hasta la respuesta; dosis óptima habitual 180 a 360 mg al día.\nCápsulas de liberación prolongada de una toma (tipo CD): inicia 120 o 180 mg una vez al día y titula en 7 a 14 días; algunos responden hasta 480 mg una vez al día.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, tabletas y cápsulas LP)"
+  },
+  {
+   "i": "Hipertensión arterial",
+   "a": "Cápsulas de liberación prolongada de una toma: inicia 180 a 240 mg una vez al día; rango habitual 240 a 360 mg una vez al día. El efecto máximo se ve a los 14 días, así que ajusta cada 2 semanas. Algunos pacientes responden hasta 480 mg al día. Para pasar de liberación inmediata usa la dosis total diaria más cercana.",
+   "p": "No establecido en niños (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, Cartia XT)"
   }
  ],
+ "prep": "Ampolla o vial 5 mg/mL (25 mg/5 mL y 50 mg/10 mL): guárdalo refrigerado (2 a 8 °C), no lo congeles; a temperatura ambiente dura hasta 1 mes. Existe polvo de 100 mg (ADD-Vantage) que se reconstituye en 100 mL de SSN o DAD 5 % (1 mg/mL), estable 24 h. Las cápsulas de liberación prolongada se tragan enteras.",
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Reducir en hepatopatía.",
-  "e": "Evitar en el primer trimestre.",
-  "l": "Compatible.",
-  "g": "Iniciar bajo."
+  "r": "La insuficiencia renal y la enfermedad renal terminal no parecen cambiar su disposición oral; la diálisis no lo remueve. Úsalo con cautela (etiqueta), sin cortes de dosis definidos.",
+  "h": "Metabolismo hepático extenso: la cirrosis reduce su depuración y alarga la vida media. Úsalo con cautela y dosis menores; vigila transaminasas (se han descrito lesiones hepáticas agudas).",
+  "e": "Sin estudios adecuados en embarazadas; en animales hubo toxicidad embriofetal. Úsalo solo si el beneficio justifica el riesgo fetal (etiqueta).",
+  "l": "Pasa a la leche materna. Si el fármaco es esencial, usa otra forma de alimentar al lactante (etiqueta).",
+  "g": "Inicia con dosis bajas y titula despacio; más riesgo de bradicardia, bloqueo e hipotensión."
  },
  "ci": [
-  "Bloqueo AV de 2.º o 3.º grado sin marcapasos",
-  "Síndrome del seno enfermo",
-  "Hipotensión grave o choque",
-  "Insuficiencia cardíaca con FEVI reducida",
-  "FA con vía accesoria (WPW)"
+  "Enfermedad del nodo sinusal o bloqueo AV de 2.º o 3.er grado sin marcapasos ventricular funcionando",
+  "Hipotensión grave o choque cardiogénico",
+  "Betabloqueador IV en las horas previas (forma IV)",
+  "Fibrilación o flutter auricular con vía accesoria (Wolff-Parkinson-White o PR corto)",
+  "Taquicardia ventricular o taquicardia de QRS ancho de origen incierto (forma IV)",
+  "Infarto agudo con congestión pulmonar (forma oral)",
+  "Hipersensibilidad al diltiazem"
  ],
  "fr": [
   "Edema periférico",
@@ -60,36 +89,87 @@
   "Estreñimiento"
  ],
  "gr": [
-  "Bradicardia y bloqueo AV",
-  "Descompensación de la IC",
-  "Hipotensión con el bolo IV"
+  "Bradicardia, bloqueo AV y asistolia",
+  "Insuficiencia cardiaca, sobre todo con FEVI baja",
+  "Hipotensión con el bolo IV",
+  "Lesión hepática aguda (rara)",
+  "Reacciones cutáneas graves (eritema multiforme, dermatitis exfoliativa; raras)"
  ],
  "it": [
   [
    "Betabloqueadores",
-   "bradicardia y bloqueo AV"
+   "Bradicardia y bloqueo AV aditivos; no des betabloqueador IV cerca del diltiazem IV"
   ],
   [
    "Simvastatina",
-   "limitar a 10 mg"
+   "No pasar de 10 mg de simvastatina ni de 240 mg de diltiazem al día cuando se combinan (etiqueta)"
   ],
   [
-   "Digoxina y ciclosporina",
-   "suben los niveles"
+   "Otros sustratos de CYP3A4 (ciclosporina, tacrolimus, carbamazepina, benzodiacepinas como midazolam)",
+   "El diltiazem sube sus niveles: vigila y ajusta"
+  ],
+  [
+   "Inhibidores potentes de CYP3A4",
+   "Suben el diltiazem"
+  ],
+  [
+   "Rifampicina y otros inductores",
+   "Bajan mucho el diltiazem: evita la combinación"
+  ],
+  [
+   "Digoxina",
+   "Puede subir sus niveles: mídelos"
+  ],
+  [
+   "Amiodarona",
+   "Más bradicardia y bloqueo AV"
   ]
  ],
+ "mon": [
+  "ECG continuo y presión durante el bolo y la infusión IV",
+  "Frecuencia cardiaca y PR",
+  "Signos de insuficiencia cardiaca",
+  "Transaminasas en uso prolongado"
+ ],
+ "ant": "No hay antídoto específico. En sobredosis: calcio IV, atropina, vasopresores y marcapasos (otras fuentes).",
+ "pre": "La infusión no debe pasar de 15 mg/h ni de 24 h. Antes del bolo descarta FA preexcitada y taquicardia ventricular. Vigila la presión al pasar el bolo.",
  "pres": [
-  "Tabletas 30 y 60 mg",
-  "Cápsulas de liberación prolongada",
-  "Vial 25 mg/5 mL"
+  "Tabletas 60 mg (liberación inmediata; existen también 30, 90 y 120 mg)",
+  "Cápsulas o tabletas de liberación prolongada 120, 180, 240 y 300 mg",
+  "Ampolla o vial 25 mg/5 mL (5 mg/mL)"
+ ],
+ "com": [
+  "Cardizem",
+  "Tilazem"
+ ],
+ "pe": [
+  "El bolo se calcula con el peso real.",
+  "Tras el bolo eficaz, la infusión mantiene el control mientras empieza el tratamiento oral.",
+  "En FA con insuficiencia cardiaca con FEVI reducida no se usa: prefiere betabloqueador, digoxina o amiodarona."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de diltiazem clorhidrato inyectable (DailyMed, Hospira, may 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bba03666-ff4f-4bf6-fa92-78e1ec2d9073",
+   "b": "bolo e infusión IV, diluciones, contraindicaciones, advertencias, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de diltiazem clorhidrato tabletas (DailyMed, feb 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13bfcfc6-deb9-439f-98ec-85a2b94b4a8a",
+   "b": "dosis oral en angina, farmacocinética, límite con simvastatina"
+  },
+  {
+   "t": "Etiqueta de Cartia XT, diltiazem cápsulas de liberación prolongada (DailyMed, A-S Medication Solutions, feb 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=795f516a-9fda-48ef-84a5-4e2e4ff7a756",
+   "b": "dosis en hipertensión y angina con la forma prolongada"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C08DB01"

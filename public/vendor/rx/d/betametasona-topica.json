@@ -9,7 +9,7 @@
  "atc": [
   "D07AC01"
  ],
- "cl": "Corticoide tópico de alta potencia",
+ "cl": "Corticoide tópico de potencia media a alta (según la sal y el vehículo)",
  "mc": "corticoide_top",
  "us": [
   "piel"
@@ -25,46 +25,80 @@
  "al": [
   "inmunosup"
  ],
- "mech": "Glucocorticoide tópico potente: reduce la inflamación y el prurito en dermatosis inflamatorias; la potencia, el sitio y la duración determinan el riesgo de atrofia y absorción sistémica.",
+ "et": "«Beta-» por la orientación beta del grupo metilo en el carbono 16, que la distingue de su isómero, la dexametasona (alfa); «-metasona» es la terminación de este grupo de corticoides fluorados.",
+ "mech": "Glucocorticoide que entra a la célula, se une al receptor de glucocorticoides y cambia la transcripción de genes: frena la producción de citocinas, prostaglandinas y leucotrienos, reduce la llegada de células inflamatorias y produce vasoconstricción local. Así baja la inflamación, el eritema y el prurito. La potencia depende de la sal (dipropionato o valerato), del vehículo (ungüento más que crema) y de si se ocluye; a más potencia, área y tiempo, más atrofia y más absorción sistémica.",
+ "pk": {
+  "abs": "Variable: aumenta con piel inflamada o rota, áreas grandes, pliegues, oclusión y uso prolongado",
+  "met": "Hepático lo absorbido",
+  "el": "Renal y biliar"
+ },
  "ind": [
   {
-   "i": "Dermatitis, psoriasis y eccema",
-   "a": "Capa fina una o dos veces al día por 1 a 2 semanas; evitar cara, pliegues y zona genital con potencias altas.",
-   "p": "Evitar en pañal y cara; usar potencias bajas."
+   "i": "Manifestaciones inflamatorias y pruriginosas de dermatosis que responden a corticoides (dermatitis, eccema, psoriasis), dipropionato de betametasona crema al 0,05 %",
+   "a": "Capa fina en el área afectada una vez al día; en algunos casos, dos veces al día. No uses vendaje oclusivo. La etiqueta no da un tope semanal ni duración máxima: usa el menor tiempo posible y suspende al controlar. Evita cara, pliegues y genitales.",
+   "p": "Indicado desde 13 años. En 12 años o menos no se recomienda: en niños de 2 a 12 años, 2 a 3 semanas de uso suprimieron el eje hipotálamo-hipófisis-suprarrenal en 23 % (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, Taro, revisión jun 2016)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
-  "h": "Sin ajuste.",
-  "e": "Usar el de menor potencia.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "h": "Sin ajuste; la absorción sistémica sube en hepatopatía con uso extenso (otras fuentes).",
+  "e": "Los corticoides sistémicos son teratógenos en conejos y no hay estudios adecuados en humanos: úsala solo si el beneficio lo justifica y evita áreas grandes, cantidades grandes o uso prolongado.",
+  "l": "No se sabe si llega a la leche en cantidades detectables: precaución. No la apliques en la areola.",
+  "g": "Piel más delgada: más riesgo de atrofia; usa el menor tiempo."
  },
  "ci": [
-  "Infecciones cutáneas virales, bacterianas o fúngicas no tratadas",
-  "Rosácea y acné",
-  "Hipersensibilidad"
+  "Hipersensibilidad a la betametasona, a otros corticoides o a algún componente"
  ],
  "fr": [
-  "Ardor",
+  "Ardor, prurito o irritación local",
   "Resequedad",
-  "Prurito"
+  "Foliculitis"
  ],
  "gr": [
-  "Atrofia cutánea y estrías",
-  "Supresión suprarrenal con uso extenso",
-  "Dermatitis perioral y acné esteroideo"
+  "Supresión del eje hipotálamo-hipófisis-suprarrenal, síndrome de Cushing, hiperglucemia y glucosuria por absorción sistémica",
+  "Síntomas de supresión al suspender",
+  "En niños: retraso del crecimiento e hipertensión intracraneal",
+  "Atrofia cutánea, estrías, telangiectasias, dermatitis perioral y acné esteroideo con uso prolongado (otras fuentes)",
+  "Empeoramiento de infecciones cutáneas no tratadas"
  ],
+ "it": [
+  [
+   "Otros corticoides tópicos o sistémicos",
+   "Suman absorción y riesgo de supresión suprarrenal"
+  ]
+ ],
+ "mon": [
+  "Respuesta y duración del tratamiento",
+  "Signos de atrofia o infección local",
+  "Eje suprarrenal si se usa en áreas grandes o por mucho tiempo"
+ ],
+ "ant": "No aplica.",
+ "pre": "No es de uso oftálmico. Sin oclusión. Si hay infección cutánea, trátala con el antifúngico o antibiótico adecuado y suspende el corticoide si no mejora pronto. Suspende si hay irritación.",
  "pres": [
-  "Crema y ungüento al 0,05 % y 0,1 %"
+  "Dipropionato de betametasona crema o ungüento 0,05 %",
+  "Valerato de betametasona crema 0,1 % (su potencia e inserto son propios)"
+ ],
+ "com": [
+  "Diprosone",
+  "Betnovate"
+ ],
+ "pe": [
+  "La potencia depende del vehículo: el mismo principio en ungüento penetra más que en crema."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de dipropionato de betametasona crema 0,05 % (DailyMed, A-S Medication Solutions, fabricado por Taro, revisión jun 2016)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5137f94e-6818-440b-a33e-228aa27de61d",
+   "b": "indicación, aplicación, uso pediátrico, contraindicaciones, advertencias, embarazo, lactancia, potencia"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "D07AC01"

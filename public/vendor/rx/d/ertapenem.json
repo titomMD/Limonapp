@@ -9,7 +9,7 @@
   "J01DH03"
  ],
  "cl": "Carbapenémico",
- "mc": "betalact",
+ "mc": "carbapenem",
  "us": [
   "itu",
   "abdominal",
@@ -45,22 +45,25 @@
   {
    "i": "Infección urinaria complicada incluida pielonefritis; intraabdominal complicada; piel y pie diabético; neumonía comunitaria; pélvica aguda",
    "a": "1 g IV o IM una vez al día. Duración IV hasta 14 días; IM hasta 7 días.",
-   "p": "3 meses a 12 años: 15 mg/kg cada 12 h (máximo 1 g al día). Desde 13 años: dosis del adulto.",
+   "p": "3 meses a 12 años: 15 mg/kg cada 12 h (máximo 1 g al día). Desde 13 años: dosis del adulto. Menores de 3 meses: no recomendado. No usar en meningitis pediátrica (poca penetración al LCR).",
    "k": {
     "lo": 15,
     "hi": 15,
     "int": "cada 12 h",
     "maxd": "1 g al día"
-   }
+   },
+   "f": "Etiqueta (Drugs.com, Invanz); IDSA 2014",
+   "pr": "IV: reconstituir 1 g con 10 mL de agua estéril, SSN 0,9 % o agua bacteriostática y pasar a 50 mL de SSN 0,9 %; en niños de 3 meses a 12 años, tomar 15 mg/kg y diluir en SSN a 20 mg/mL o menos. Infundir en 30 min y terminar dentro de 6 h tras reconstituir. No usar diluyentes con dextrosa ni mezclar con otros fármacos. IM: 1 g con 3,2 mL de lidocaína al 1 % sin adrenalina, usar en 1 h; nunca IV esa mezcla."
   },
   {
    "i": "Profilaxis en cirugía colorrectal electiva",
    "a": "1 g IV en dosis única 1 h antes de la incisión.",
-   "p": "No establecida."
+   "p": "No establecida.",
+   "f": "Etiqueta (Drugs.com, Invanz)"
   }
  ],
  "aj": {
-  "r": "Depuración ≤30 mL/min: 500 mg al día.\nHemodiálisis: 500 mg al día. Si se dio menos de 6 h antes de la sesión, añadir 150 mg después (verificar en la etiqueta).\nHay reportes de neurotoxicidad en hemodiálisis con 500 mg al día: vigilar el estado neurológico.",
+  "r": "Depuración ≤30 mL/min/1,73 m²: 500 mg al día.\nHemodiálisis: 500 mg al día; si la dosis se dio menos de 6 h antes de la sesión, añadir 150 mg después (si se dio 6 h o más antes, no hace falta suplemento).\nHay reportes de neurotoxicidad en hemodiálisis con 500 mg al día: vigilar el estado neurológico.",
   "h": "Sin ajuste.",
   "e": "Usar solo si es necesario.",
   "l": "Pasa a la leche; precaución.",
@@ -124,15 +127,20 @@
   {
    "t": "Etiqueta de Invanz (drugs.com)",
    "u": "https://www.drugs.com/pro/invanz.html",
-   "b": "dosis, farmacología, seguridad"
+   "b": "dosis adulto y pediátrica, ajuste renal y hemodiálisis, reconstitución IV e IM, farmacología, seguridad"
   },
   {
    "t": "MediSearch (consulta compartida, 28 oct 2026)",
    "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
    "b": "contraste de puntos específicos"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "ertapenem 1 g c/24 h; 15 mg/kg c/12 h de 3 meses a 12 años"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DH03"

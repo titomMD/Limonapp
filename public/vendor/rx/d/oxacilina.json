@@ -14,72 +14,163 @@
   "sepsis",
   "endocarditis",
   "piel",
-  "osea"
+  "osea",
+  "snc_inf",
+  "resp"
  ],
  "es": [
   "infecto",
   "medint",
   "pediatria",
+  "neonato",
   "uci",
-  "cirugia"
+  "cirugia",
+  "ortopedia"
  ],
  "via": [
-  "iv"
+  "iv",
+  "im"
  ],
  "al": [
   "hepatotox",
-  "hiponatremia"
+  "cdiff",
+  "convulsiones"
  ],
- "mech": "Penicilina resistente a las β-lactamasas estafilocócicas, de elección en bacteriemia y endocarditis por S. aureus sensible a meticilina (MSSA). Inactiva ante MRSA.",
+ "mech": "Penicilina isoxazolílica resistente a la penicilinasa: la cadena lateral voluminosa protege el anillo β-lactámico de la β-lactamasa estafilocócica. Inhibe las PBP y la síntesis de pared (bactericida dependiente del tiempo). Es, junto con la cefazolina, de elección en bacteriemia y endocarditis por S. aureus sensible a meticilina (MSSA). Inactiva frente a SAMR (PBP2a), enterococo y gramnegativos.",
  "ind": [
   {
-   "i": "Infección grave por MSSA (bacteriemia, endocarditis, osteomielitis)",
-   "a": "1 a 2 g IV cada 4 a 6 h; en bacteriemia o endocarditis, 2 g cada 4 h.",
-   "p": "100 a 200 mg/kg al día cada 4 a 6 h; máximo 12 g al día."
+   "i": "Infecciones por estafilococo productor de penicilinasa sensible a meticilina (MSSA), leves a moderadas",
+   "a": "250 a 500 mg IV o IM cada 4 a 6 h.",
+   "p": "Menores de 40 kg: 50 mg/kg/día en dosis iguales (12,5 mg/kg cada 6 h). Desde 40 kg, dosis de adulto. Prematuros y neonatos: 25 mg/kg/día (etiqueta); ver esquema neonatal AAP abajo.",
+   "k": {
+    "lo": 12.5,
+    "hi": 12.5,
+    "int": "cada 6 h (50 mg/kg/día)",
+    "maxd": "500 mg por dosis"
+   },
+   "f": "Etiqueta FDA (DrugCentral, Fresenius Kabi); Drugs.com (resumen de etiqueta y guías AHA, IDSA, AAP)"
+  },
+  {
+   "i": "Infecciones graves por MSSA (bacteriemia, neumonía, piel y tejidos blandos complicada)",
+   "a": "Etiqueta: 1 g IV o IM cada 4 a 6 h. En práctica (IDSA): 2 g IV cada 4 h en bacteriemia. Mínimo 14 días en infección estafilocócica grave y 48 h sin fiebre con cultivos negativos.",
+   "p": "Etiqueta: 100 mg/kg/día en dosis iguales cada 4 a 6 h. AAP (desde 1 mes): 100 a 200 mg/kg/día en 4 a 6 dosis; máximo 12 g/día. Piel y tejidos blandos (IDSA): 100 a 150 mg/kg/día en 4 dosis. Neonatos (AAP), 25 mg/kg por dosis: ≤34 semanas de edad gestacional, cada 12 h si ≤7 días de vida y cada 8 h si >7 días; >34 semanas, cada 8 h si ≤7 días y cada 6 h si >7 días.",
+   "k": {
+    "lo": 25,
+    "hi": 50,
+    "int": "cada 6 h (100 a 200 mg/kg/día)",
+    "maxd": "2 g por dosis; 12 g al día"
+   },
+   "f": "Etiqueta FDA; Drugs.com (resumen de etiqueta y guías AHA, IDSA, AAP)"
+  },
+  {
+   "i": "Endocarditis infecciosa por MSSA",
+   "a": "AHA: válvula nativa, 2 g IV cada 4 h o 3 g cada 6 h (12 g al día) por 6 semanas (2 semanas si es derecha no complicada); válvula protésica, 2 g IV cada 4 h por al menos 6 semanas, con rifampicina y gentamicina según la guía.",
+   "p": "AHA, desde 1 año: 200 mg/kg/día IV cada 4 a 6 h por al menos 4 a 6 semanas; máximo 12 g al día.",
+   "k": {
+    "lo": 33,
+    "hi": 50,
+    "int": "cada 4 a 6 h (200 mg/kg/día)",
+    "maxd": "2 g por dosis; 12 g al día"
+   },
+   "f": "AHA (vía Drugs.com (resumen de etiqueta y guías AHA, IDSA, AAP))"
+  },
+  {
+   "i": "Osteomielitis y artritis séptica por MSSA",
+   "a": "IDSA: 1,5 a 2 g IV cada 4 a 6 h por 6 semanas (osteomielitis); también en infusión continua de la dosis diaria.",
+   "p": "Se usan 150 a 200 mg/kg/día en 4 a 6 dosis (AAP, infección grave); máximo 12 g/día.",
+   "f": "IDSA (vía Drugs.com (resumen de etiqueta y guías AHA, IDSA, AAP))"
+  },
+  {
+   "i": "Meningitis por MSSA",
+   "a": "IDSA: 9 a 12 g al día IV divididos cada 4 h (2 g cada 4 h).",
+   "p": "IDSA: neonatos 0 a 7 días, 75 mg/kg/día cada 8 a 12 h; 8 a 28 días, 150 a 200 mg/kg/día cada 6 a 8 h; lactantes y niños, 200 mg/kg/día cada 6 h (máximo 12 g/día). En neonatos <2 kg, dosis menores e intervalos más largos.",
+   "f": "IDSA (vía Drugs.com (resumen de etiqueta y guías AHA, IDSA, AAP))"
+  },
+  {
+   "i": "Infección necrosante de piel y de sitio quirúrgico por MSSA",
+   "a": "IDSA 2014: necrosante 1 a 2 g IV cada 4 h; infección incisional 2 g IV cada 6 h.",
+   "p": "IDSA 2014: necrosante 50 mg/kg IV cada 6 h (desde 1 mes).",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "cada 6 h",
+    "maxd": "2 g por dosis"
+   },
+   "f": "IDSA 2014"
+  },
+  {
+   "i": "Neumonía por MSSA en niños",
+   "a": "Ver infección grave.",
+   "p": "PIDS/IDSA, mayores de 3 meses: 150 a 200 mg/kg/día IV o IM cada 6 a 8 h; máximo 12 g/día.",
+   "f": "PIDS/IDSA 2011 (vía Drugs.com (resumen de etiqueta y guías AHA, IDSA, AAP))"
   }
  ],
  "aj": {
-  "r": "Sin ajuste habitual; cautela si la depuración es muy baja.",
-  "h": "Cautela.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "La etiqueta no da tabla: con falla renal considera una dosis total menor y mide niveles para evitar neurotoxicidad. Uroanálisis, BUN y creatinina periódicos.",
+  "h": "Sin tabla de ajuste; vigila AST y ALT en tratamientos largos (hepatotoxicidad).",
+  "e": "Sin daño en ratón, rata ni conejo; no hay estudios adecuados en humanos. Usar si es claramente necesaria.",
+  "l": "Pasa a la leche; precaución.",
+  "g": "Empieza en el extremo bajo; más riesgo de tromboflebitis IV y de toxicidad renal. Vigila la carga de sodio."
  },
  "ci": [
-  "Alergia a penicilinas"
+  "Antecedente de hipersensibilidad anafiláctica a cualquier penicilina"
  ],
  "fr": [
   "Flebitis",
-  "Náuseas",
-  "Elevación de transaminasas"
+  "Náuseas y vómito",
+  "Elevación de transaminasas",
+  "Rash"
  ],
  "gr": [
-  "Hepatotoxicidad",
+  "Anafilaxia (0,015 a 0,04 %)",
+  "Hepatotoxicidad (hepatitis, elevación de transaminasas)",
   "Nefritis intersticial",
-  "Neutropenia con tratamiento prolongado",
-  "Hipopotasemia",
-  "Anafilaxia"
+  "Neutropenia y agranulocitosis en tratamientos prolongados",
+  "Neurotoxicidad con dosis IV altas en falla renal",
+  "Hipopotasemia (otras fuentes)",
+  "Colitis por Clostridioides difficile"
  ],
  "it": [
   [
-   "Warfarina",
-   "baja el INR"
+   "Tetraciclinas",
+   "Pueden antagonizar el efecto bactericida; evitar"
   ],
   [
    "Probenecid",
-   "sube los niveles"
+   "Sube y prolonga los niveles; solo si se buscan niveles muy altos"
+  ],
+  [
+   "Warfarina",
+   "Puede bajar el INR (otras fuentes)"
   ]
  ],
  "pres": [
-  "Vial 1 g y 2 g"
+  "Vial 500 mg, 1 g y 2 g (polvo para inyección)",
+  "Frasco de 10 g para farmacia (etiqueta FDA)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de oxacilina para inyección, frasco de 10 g (DrugCentral, Fresenius Kabi USA)",
+   "u": "https://drugcentral.org/label/9d37aae5-78d6-4b72-832a-7152c3a7068e/view",
+   "b": "indicaciones, dosis pediátrica y neonatal, preparación, contraindicaciones, advertencias, precauciones, interacciones, embarazo, farmacocinética, sodio"
+  },
+  {
+   "t": "Oxacillin dosage (Drugs.com, consultado dic 2026)",
+   "u": "https://drugs.com/dosage/oxacillin.html",
+   "b": "dosis adulto leve y grave, endocarditis (AHA), osteomielitis y meningitis (IDSA), esquema neonatal (AAP), neumonía pediátrica (PIDS/IDSA)"
+  },
+  {
+   "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis en infección necrosante y de sitio quirúrgico, piel por MSSA en niños"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01CF04"
@@ -88,5 +179,29 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Oxacilina» viene de su anillo isoxazol (oxígeno + nitrógeno) en la cadena lateral, más el sufijo «-cilina» de las penicilinas.",
+ "pk": {
+  "abs": "IV (o IM); no se usa oral",
+  "vm": "≈0,5 h (20 a 30 min)",
+  "met": "Inactivación hepática parcial",
+  "el": "Renal (filtración y secreción tubular) y biliar. Unión a proteínas ≈94 %. Penetra poco el LCR salvo meninges inflamadas"
+ },
+ "prep": "Frascos de polvo: reconstituir con agua estéril o SSN 0,9 %. Para infusión se diluye en las soluciones que indica la etiqueta (en la presentación de 10 g: 93 mL dan 100 mg/mL, que se debe diluir más). A 0,5 a 2 mg/mL pierde menos del 10 % de actividad en 6 h a temperatura ambiente. No mezclar con otros fármacos en el mismo frasco. Aporta 2,8 mEq de sodio por gramo (cuidado en falla cardíaca).",
+ "mon": [
+  "Hemograma con diferencial al inicio y al menos semanal",
+  "AST y ALT periódicas",
+  "Uroanálisis, BUN y creatinina",
+  "Hemocultivos de control en bacteriemia",
+  "Sodio y potasio"
+ ],
+ "pre": "No la uses si el germen es sensible a penicilina G o no es estafilococo. Con dosis altas vigila hígado, riñón y hemograma semanal. Aporta sodio.",
+ "com": [
+  "Bactocill"
+ ],
+ "pe": [
+  "En bacteriemia por MSSA, oxacilina o cefazolina son mejores que vancomicina.",
+  "La vida media es de 30 min: si se deja cada 6 h en infección grave, quedan baches sin antibiótico; por eso 2 g cada 4 h.",
+  "Hepatitis por oxacilina y neutropenia aparecen sobre todo después de 2 semanas: hemograma y transaminasas semanales."
+ ]
 }

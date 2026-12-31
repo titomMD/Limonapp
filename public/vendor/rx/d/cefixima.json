@@ -18,29 +18,45 @@
  "es": [
   "pediatria",
   "medint",
-  "infecto"
+  "infecto",
+  "urologia"
  ],
  "via": [
   "vo"
  ],
- "al": [],
- "mech": "Cefalosporina oral con buena actividad contra gramnegativos y estreptococos; poca actividad frente a estafilococos.",
+ "al": [
+  "cdiff",
+  "ajuste_renal"
+ ],
+ "mech": "Cefalosporina oral de tercera generación: inhibe las PBP y la síntesis de pared. Estable frente a muchas β-lactamasas, cubre E. coli, Proteus, H. influenzae, M. catarrhalis, gonococo y estreptococos; poca actividad contra S. aureus y neumococo resistente a penicilina, y ninguna contra Pseudomonas, enterococo ni anaerobios.",
  "ind": [
   {
-   "i": "Infecciones urinarias, respiratorias y otitis media",
-   "a": "400 mg VO al día o 200 mg cada 12 h.",
-   "p": "8 mg/kg al día en 1 a 2 tomas; máximo 400 mg al día."
+   "i": "Infección urinaria no complicada (E. coli, P. mirabilis), otitis media, faringoamigdalitis por S. pyogenes y exacerbación aguda de bronquitis crónica",
+   "a": "400 mg VO una vez al día o 200 mg cada 12 h. Estreptococo: al menos 10 días.",
+   "p": "Desde 6 meses: 8 mg/kg/día una vez al día o 4 mg/kg cada 12 h. Dosis diaria por peso: 5 a 7,5 kg, 50 mg; 7,6 a 10 kg, 80 mg; 10,1 a 12,5 kg, 100 mg; 12,6 a 20,5 kg, 150 mg; 20,6 a 28 kg, 200 mg; 28,1 a 33 kg, 250 mg; 33,1 a 40 kg, 300 mg; 40,1 a 45 kg, 350 mg. Más de 45 kg o mayores de 12 años: dosis de adulto. En otitis usa suspensión o tableta masticable (no la tableta ni la cápsula: no son intercambiables). No establecida en menores de 6 meses.",
+   "k": {
+    "lo": 4,
+    "hi": 8,
+    "int": "cada 12 h (4 mg/kg) o una vez al día (8 mg/kg)",
+    "maxd": "400 mg al día"
+   },
+   "f": "Etiqueta FDA (Suprax, accessdata.fda.gov, rev. oct 2026)"
+  },
+  {
+   "i": "Gonorrea no complicada de cérvix o uretra",
+   "a": "400 mg VO dosis única (etiqueta). La guía CDC actual prefiere ceftriaxona IM y deja la cefixima como alternativa cuando no hay ceftriaxona; la dosis de la guía no se copió aquí porque no se consultó en esta revisión.",
+   "f": "Etiqueta FDA (Suprax, accessdata.fda.gov, rev. oct 2026)"
   }
  ],
  "aj": {
-  "r": "Con depuración 21 a 60 mL/min: 75 % de la dosis; ≤20: 50 %.",
+  "r": "Etiqueta (adultos):\nDepuración (mL/min) | Dosis diaria\n60 o más | Normal (400 mg)\n21 a 59 o hemodiálisis | ≈65 % de la dosis: 13 mL de la suspensión de 100 mg/5 mL (260 mg); no sirven tabletas\n20 o menos o diálisis peritoneal | ≈45 % de la dosis: 8,6 mL de la suspensión de 100 mg/5 mL, media tableta de 400 mg o una masticable de 200 mg\nNi la hemodiálisis ni la diálisis peritoneal la remueven de forma importante.",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "e": "Sin riesgo establecido en humanos; sin daño fetal en ratón y rata (en conejo hubo abortos con dosis altas).",
+  "l": "Sin datos en leche humana; valorar riesgo y beneficio.",
+  "g": "Ajustar por función renal."
  },
  "ci": [
-  "Alergia grave a cefalosporinas"
+  "Alergia conocida a cefixima u otras cefalosporinas"
  ],
  "fr": [
   "Diarrea",
@@ -49,30 +65,38 @@
   "Flatulencia"
  ],
  "gr": [
-  "Anafilaxia",
-  "Colitis por C. difficile"
+  "Anafilaxia (reacción cruzada con penicilinas hasta en 10 % según la etiqueta)",
+  "Colitis por Clostridioides difficile",
+  "Disminución de la actividad de protrombina (sangrado)"
  ],
  "it": [
   [
-   "Warfarina",
-   "puede subir el INR"
+   "Carbamazepina",
+   "Sube sus niveles; vigilar"
   ],
   [
-   "Carbamazepina",
-   "sube sus niveles"
+   "Warfarina y anticoagulantes",
+   "Prolonga el tiempo de protrombina, con o sin sangrado; vigilar el INR"
   ]
  ],
  "pres": [
-  "Tabletas 400 mg",
-  "Suspensión 100 mg/5 mL"
+  "Tabletas y cápsulas 400 mg",
+  "Tabletas masticables 100, 150 y 200 mg (etiqueta FDA)",
+  "Suspensión 100 mg/5 mL, 200 mg/5 mL y 500 mg/5 mL (etiqueta FDA)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Suprax (cefixima) (FDA accessdata, rev. oct 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/202091s011lbl.pdf",
+   "b": "indicaciones, dosis adulto y pediátrica por peso, gonorrea, ajuste renal, contraindicaciones, advertencias, interacciones, embarazo, lactancia, vida media, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01DD08"
@@ -81,5 +105,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Cefixima» viene de cefalosporina (del hongo Cephalosporium) más un sufijo comercial.",
+ "pk": {
+  "abs": "Oral, con o sin comida (biodisponibilidad ≈40 a 50 %, otras fuentes)",
+  "vm": "3 a 4 h (hasta 9 h); 6,4 h con depuración 20 a 40 mL/min y 11,5 h con 5 a 20 mL/min",
+  "met": "No se metaboliza",
+  "el": "Renal y biliar; la diálisis casi no la remueve"
+ },
+ "mon": [
+  "INR en anticoagulados o con riesgo de sangrado",
+  "Diarrea",
+  "Función renal"
+ ],
+ "pre": "Las tabletas masticables tienen aspartamo (fenilcetonuria). Tableta, cápsula, masticable y suspensión no son intercambiables en otitis.",
+ "com": [
+  "Suprax"
+ ],
+ "pe": [
+  "Cubre mal S. aureus: no es buena opción para piel.",
+  "En insuficiencia renal la etiqueta da los ajustes en mL de suspensión porque la tableta no permite fraccionar bien.",
+  "Es una de las pocas cefalosporinas orales con buena actividad contra gonococo."
+ ]
 }

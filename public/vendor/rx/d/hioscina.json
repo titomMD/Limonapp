@@ -33,61 +33,55 @@
  "et": "«Hioscina» deriva de Hyoscyamus (beleño), planta de donde se aisló; «butilbromuro» indica el grupo butilo y el bromuro del amonio cuaternario que no cruza la barrera hematoencefálica.",
  "mech": "Antagonista de receptores muscarínicos M3 del músculo liso. Al bloquear la acetilcolina relaja el músculo liso del tubo digestivo, las vías biliares y urinarias y alivia el cólico. Al ser un amonio cuaternario casi no entra al sistema nervioso central, y por eso no produce sedación ni confusión.",
  "pk": {
-  "abs": "Oral: disponibilidad sistémica baja (<1 % estimada por excreción renal)",
+  "abs": "Oral muy baja (≈8 % de absorción; biodisponibilidad absoluta <1 %); es un amonio cuaternario y no cruza la barrera hematoencefálica",
   "vm": "≈5 h",
-  "met": "Hidrólisis del éster; alta afinidad tisular por los receptores muscarínicos del tubo digestivo (otras fuentes)",
-  "el": "Renal y fecal"
+  "met": "Hidrólisis de enlaces éster",
+  "el": "IV: 42 a 61 % renal (≈50 % sin cambios) y 28 a 37 % fecal"
  },
  "ind": [
   {
-   "i": "Cólico abdominal, biliar o renal; espasmo y dolor abdominal de origen digestivo, biliar y genitourinario",
-   "a": "Ficha de Sanofi México (Buscapina solución inyectable 20 mg/mL, registro mexicano; no es el insert INVIMA): adultos y mayores de 12 años, 20 a 40 mg (1 a 2 ampollas) IV o IM, lentamente, varias veces al día; máximo 100 mg al día. VO: 10 a 20 mg por dosis, 3 a 5 veces al día (otras fuentes). No debe usarse a diario ni por periodos largos sin investigar la causa del dolor. Con anticoagulantes, evita la vía IM por el riesgo de hematoma y usa la IV. Debe inyectarse lento; el INVIMA (2017) advierte por taquicardia y problemas cardiacos con la vía inyectable.",
-   "p": "Ficha de Sanofi México: lactantes y preescolares en casos graves, 0,3 a 0,6 mg/kg IV o IM, lentamente, varias veces al día; máximo 1,5 mg/kg al día. 8 a 17 años: 10 mg VO por dosis; en un ensayo aleatorizado (236 niños en urgencias) tuvo una eficacia analgésica igual a la del paracetamol de 15 mg/kg en dolor cólico abdominal inespecífico.",
+   "i": "Espasmo agudo digestivo, biliar y genitourinario, incluidos cólico biliar y cólico renal",
+   "a": "Inyectable: 20 a 40 mg (1 a 2 ampollas) IV lenta, IM o SC, varias veces al día; máximo 100 mg al día. Oral: 10 a 20 mg (1 a 2 tabletas) 3 a 5 veces al día; máximo 100 mg al día. Sin ajuste renal ni hepático. Tratamiento corto: no lo des de forma continuada sin conocer la causa del dolor. Con anticoagulantes no uses la vía IM (hematoma).",
+   "p": "Inyectable, lactantes y niños en casos graves: 0,3 a 0,6 mg/kg IV lenta, IM o SC, varias veces al día; máximo 1,5 mg/kg al día (CIMA). Oral: mayores de 12 años igual que el adulto; 6 a 12 años solo bajo supervisión médica sin dosis establecida en la ficha; menores de 6 años no indicado. En un ensayo con 236 niños de 8 a 17 años, 10 mg VO tuvo la misma eficacia que paracetamol 15 mg/kg en dolor abdominal cólico (CMAJ 2020).",
    "k": {
     "lo": 0.3,
     "hi": 0.6,
-    "int": "IV o IM lento, varias veces al día, solo en casos graves en lactantes y preescolares (ficha Sanofi México)"
-   }
+    "int": "IV lenta, IM o SC, varias veces al día (casos graves)",
+    "maxd": "1,5 mg/kg al día"
+   },
+   "pr": "IV lenta, IM o SC; la ficha no da dilución ni tiempo exacto de infusión. Vigila frecuencia cardiaca y presión en cardiópatas: la MHRA y el INVIMA (2017) alertaron por muertes tras la inyección en pacientes con cardiopatía.",
+   "f": "AEMPS CIMA, Buscopresc 20 mg inyectable (mar 2026); AEMPS CIMA, Buscapina 10 mg comprimidos (oct 2026); CMAJ 2020"
   },
   {
-   "i": "Premedicación en estudios diagnósticos (colonoscopia, enema de bario, resonancia abdominal)",
-   "a": "20 mg IV como dosis estándar; dosis de 5 a 10 mg dieron resultados subóptimos en enema de bario.",
-   "p": "—"
-  },
-  {
-   "i": "Prevención de bradicardia por succinilcolina en anestesia pediátrica (uso no estándar)",
-   "a": "—",
-   "p": "0,2 mg/kg IV fue eficaz en lactantes y niños, sin diferencia relevante con 0,4 mg/kg (estudio japonés de 1992)",
+   "i": "Coadyuvante en procedimientos diagnósticos y terapéuticos con espasmo (endoscopia gastroduodenal, radiología, enema de bario, resonancia abdominal)",
+   "a": "20 mg IV (dosis habitual dentro del rango de la ficha, 20 a 40 mg); en enema de bario, 5 a 10 mg dieron resultados subóptimos (Drugs 2007).",
+   "p": "Mismo rango pediátrico de la ficha: 0,3 a 0,6 mg/kg, máximo 1,5 mg/kg al día.",
    "k": {
-    "lo": 0.2,
-    "hi": 0.2,
-    "int": "IV, dosis única (anestesia pediátrica; otras fuentes)"
-   }
-  },
-  {
-   "i": "Obstrucción intestinal inoperable (cuidados paliativos) y acortamiento del trabajo de parto (según MediSearch)",
-   "a": "Según protocolo local.",
-   "p": "—"
+    "lo": 0.3,
+    "hi": 0.6,
+    "int": "dosis única antes del procedimiento",
+    "maxd": "1,5 mg/kg al día"
+   },
+   "f": "AEMPS CIMA, Buscopresc 20 mg inyectable (mar 2026)"
   }
  ],
  "aj": {
-  "r": "No hay guía estandarizada de ajuste. Hay un reporte de lesión renal aguda con medazepam más hioscina en una paciente anciana, que se normalizó al suspender: precaución en función renal comprometida.",
-  "h": "Sin datos sólidos de ajuste; precaución en hepatopatía grave.",
-  "e": "La ficha de Sanofi México dice que hay evidencia limitada en humanas y que, por precaución, se prefiere evitarla; en animales no mostró efectos reproductivos nocivos directos.",
-  "l": "No hay información suficiente sobre su paso a la leche; por precaución se prefiere evitarla (ficha Sanofi México).",
-  "g": "Mayor riesgo de retención urinaria y confusión (otras fuentes)."
+  "r": "Sin ajuste (ficha técnica CIMA). Hay un reporte de lesión renal aguda con medazepam más hioscina en una anciana.",
+  "h": "Sin ajuste (ficha técnica CIMA).",
+  "e": "Datos limitados en embarazadas; en animales sin toxicidad reproductiva. Por precaución es preferible evitarla (CIMA).",
+  "l": "No hay datos suficientes sobre su paso a la leche; por precaución es preferible evitarla (CIMA).",
+  "g": "Más riesgo de retención urinaria, confusión y taquicardia."
  },
  "ci": [
-  "Taquicardia (contraindicación para la vía inyectable según INVIMA 2017)",
-  "Glaucoma de ángulo cerrado",
+  "Hipersensibilidad a la butilescopolamina o a los excipientes",
+  "Glaucoma de ángulo estrecho no tratado",
+  "Hipertrofia prostática o retención urinaria por patología uretroprostática",
+  "Estenosis mecánica gastrointestinal o pilórica",
+  "Íleo paralítico u obstructivo",
+  "Megacolon",
+  "Taquicardia y taquiarritmias",
   "Miastenia gravis",
-  "Megacolon tóxico",
-  "Hipertrofia prostática con retención urinaria",
-  "Obstrucción mecánica gastrointestinal",
-  "Hipersensibilidad a la hioscina o a otros anticolinérgicos",
-  "Taquiarritmias previas",
-  "Vía intramuscular con anticoagulantes (riesgo de hematoma); usa la IV (ficha Sanofi México)",
-  "Íleo paralítico u obstructivo y megacolon (ficha Sanofi México)"
+  "Vía IM en pacientes anticoagulados (riesgo de hematoma)"
  ],
  "fr": [
   "Boca seca",
@@ -96,43 +90,31 @@
   "Estreñimiento"
  ],
  "gr": [
-  "Reacciones cardiovasculares graves con la vía inyectable: la MHRA recibió ocho notificaciones de muerte (la mayoría infarto agudo de miocardio o paro cardiaco), sobre todo en cardiopatía; también taquicardia, hipotensión y anafilaxia, que es más probable que sea mortal con enfermedad coronaria (INVIMA 2017). Además, reportes de caso de taquicardia supraventricular con hipotensión refractaria tras 20 mg IV.",
-  "Retención urinaria aguda",
-  "Glaucoma agudo",
-  "Psicosis (reporte de caso en una niña de 9 años)"
+  "Anafilaxia y choque anafiláctico (observa al paciente tras la inyección)",
+  "Taquicardia, arritmias e isquemia en cardiópatas con la vía inyectable (alerta MHRA e INVIMA 2017)",
+  "Retención urinaria",
+  "Glaucoma agudo"
  ],
  "it": [
   [
-   "Antihistamínicos, antidepresivos tricíclicos, antipsicóticos",
-   "Efecto anticolinérgico sumado (retención urinaria, íleo, confusión)"
+   "Antidepresivos tricíclicos y tetracíclicos, antihistamínicos, antipsicóticos, quinidina, amantadina, disopiramida, tiotropio, ipratropio",
+   "Suman el efecto anticolinérgico (retención, íleo, confusión)"
   ],
   [
    "Metoclopramida",
-   "La hioscina antagoniza su efecto procinético"
+   "Se oponen: puede disminuir el efecto de ambos en el tubo digestivo"
   ],
   [
-   "Quinidina y disopiramida",
-   "Más riesgo de taquiarritmias"
+   "Agonistas beta adrenérgicos",
+   "Potencia la taquicardia"
   ],
   [
-   "Betabloqueadores",
-   "Pueden atenuar la taquicardia"
+   "Digoxina",
+   "Puede alterar su efecto"
   ],
   [
-   "Medazepam (benzodiacepina)",
-   "Un caso de lesión renal aguda en combinación"
-  ],
-  [
-   "Antidepresivos tri y tetracíclicos, antihistamínicos, antipsicóticos, quinidina, amantadina, disopiramida, tiotropio, ipratropio",
-   "Suman el efecto anticolinérgico (ficha Sanofi México)"
-  ],
-  [
-   "Metoclopramida",
-   "Se oponen: pueden disminuir el efecto de ambos fármacos en el tubo digestivo (ficha Sanofi México)"
-  ],
-  [
-   "Agonistas beta",
-   "Puede potenciarse el efecto en la frecuencia cardiaca (ficha Sanofi México)"
+   "Fármacos colinérgicos",
+   "No administrar a la vez (incompatibilidad, CIMA 6.2)"
   ]
  ],
  "mon": [
@@ -147,8 +129,8 @@
  "pre": "Antes de usar la vía inyectable, el INVIMA pide revisar los antecedentes cardiacos (insuficiencia cardiaca, enfermedad coronaria, arritmia, síndrome coronario agudo, angina, insuficiencia ventricular izquierda no controlada, arritmias ventriculares recientes, hipertensión) y usarla con precaución en cardiopatía; está contraindicada en taquicardia (INVIMA 2017). La vía IV produce solo taquicardia (a diferencia de la atropina), con una curva dosis-respuesta más plana. No es lo mismo que la escopolamina base: el butilbromuro no cruza bien la barrera hematoencefálica y no sirve para náuseas posoperatorias ni cinetosis.",
  "pres": [
   "Ampolla 20 mg/mL",
-  "Tabletas 10 mg",
-  "Gotas"
+  "Tabletas recubiertas 10 mg",
+  "Solución oral (gotas) 10 mg"
  ],
  "com": [
   "Buscapina"
@@ -191,12 +173,17 @@
    "b": "Solo taquicardia con hioscina, curva más plana"
   },
   {
-   "t": "MediSearch: ficha clínica de hioscina butilbromuro (síntesis de fichas técnicas europeas y literatura, 28-oct-2026)",
-   "u": "https://medisearch.io/share/hECgGaV5w5L9quPe27FpTk",
-   "b": "dosis adulto y pediátrica, contraindicaciones, interacciones (documento original de la ficha técnica no revisado)"
+   "t": "Ficha técnica Buscopresc 20 mg solución inyectable (AEMPS CIMA, Opella Healthcare Spain, rev. mar 2026)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/18220/FT_18220.html",
+   "b": "indicaciones, dosis IV, IM y SC en adultos, niños y lactantes, máximo diario, contraindicaciones, advertencias cardiacas, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Ficha técnica Buscapina 10 mg comprimidos recubiertos (AEMPS CIMA, rev. oct 2026)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html",
+   "b": "dosis oral por edad, máximo diario, biodisponibilidad oral"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "A03BB01"

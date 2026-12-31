@@ -3,7 +3,7 @@
  "n": "Tetracaína oftálmica",
  "g": [
   "Tetracaína",
-  "Proparacaína",
+  "Tetracaína oftálmica",
   "Anestésico ocular"
  ],
  "atc": [
@@ -22,39 +22,72 @@
   "oftalmica"
  ],
  "al": [],
- "mech": "Anestésico local tipo éster: bloquea los canales de sodio de la córnea y la conjuntiva con inicio en segundos y duración de 15 a 20 min. Solo para exámenes y procedimientos; no se entrega al paciente para uso repetido (retarda la cicatrización y lesiona la córnea).",
+ "mech": "Anestésico local tipo éster. Bloquea los canales de sodio dependientes de voltaje de las terminaciones nerviosas de la córnea y la conjuntiva, e impide la despolarización y la conducción del dolor. El efecto máximo llega en 10 a 20 s y dura 10 a 20 min. El uso repetido es tóxico para el epitelio corneal y retrasa su cicatrización, por eso nunca se entrega al paciente.",
  "ind": [
   {
-   "i": "Exploración y retiro de cuerpo extraño corneal",
-   "a": "1 a 2 gotas antes del procedimiento."
+   "i": "Anestesia tópica ocular rápida y corta para procedimientos: tonometría, retiro de cuerpo extraño corneal o conjuntival, exploración del ojo doloroso, retiro de puntos, gonioscopia",
+   "a": "1 gota en el ojo según necesidad; repetir la dosis prolonga el efecto. Solo bajo supervisión directa del profesional; no es para que el paciente se la aplique.",
+   "p": "Seguridad demostrada en ensayos clínicos; la eficacia se extrapola de adultos (etiqueta). Misma dosis.",
+   "pr": "Tras aplicarla, el paciente no debe tocarse ni frotarse el ojo por al menos 10 a 20 min (está insensible y se puede lesionar). Considera ocluir el ojo hasta que pase el efecto (otras fuentes).",
+   "f": "Etiqueta FDA (texto en Drugs.com)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Usar si es necesario.",
-  "l": "Compatible.",
+  "e": "Sin estudios adecuados en embarazadas ni estudios en animales publicados (etiqueta).",
+  "l": "Sin datos de paso a la leche; valora riesgo y necesidad (etiqueta).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad a ésteres anestésicos"
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
-  "Escozor al instilar"
+  "Escozor o ardor transitorio al instilar",
+  "Enrojecimiento conjuntival",
+  "Irritación y molestia ocular"
  ],
  "gr": [
-  "Queratopatía y daño corneal con uso repetido"
+  "Toxicidad del epitelio corneal con uso prolongado o abuso, que puede progresar a daño corneal permanente (opacidad, úlcera y pérdida visual)",
+  "Daño del endotelio corneal si se usa dentro de la cámara anterior (intracameral)",
+  "Lesión del ojo por frotarlo mientras está anestesiado"
  ],
  "pres": [
-  "Gotas 0,5 %"
+  "Gotas oftálmicas 0,5 %"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de tetracaína clorhidrato solución oftálmica USP 0,5 % (Drugs.com, texto de la etiqueta FDA, ANDA 217227, Sportpharm, revisada 7/2026)",
+   "u": "https://drugs.com/pro/tetracaine-ophthalmic-solution.html",
+   "b": "indicación, dosis, pediatría, contraindicaciones, advertencias, efectos adversos, embarazo, lactancia, inicio y duración, almacenamiento"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Tetracaína: «tetra-» por los cuatro átomos de carbono de su cadena butilo y «-caína», sufijo de los anestésicos locales tomado de la cocaína, el primero que se usó.",
+ "pk": {
+  "abs": "Tópica ocular",
+  "vm": "Efecto: inicio en 10 a 20 s, duración 10 a 20 min (etiqueta)",
+  "met": "Ésteres: hidrólisis por colinesterasas plasmáticas (otras fuentes)",
+  "el": "Renal (otras fuentes)"
+ },
+ "it": [],
+ "mon": [
+  "Integridad corneal (fluoresceína) en el control"
+ ],
+ "pre": "Solo para uso en consulta o procedimiento: nunca se formula para casa. No la uses dentro del ojo (intracameral). No uses la solución si tiene cristales o está turbia o con cambio de color. Guarda a 15 a 25 °C, protegida de la luz.",
+ "com": [
+  "Tetracaína oftálmica genérica"
+ ],
+ "pe": [
+  "Un ojo que mejora con la gota anestésica orienta a dolor de superficie (abrasión, cuerpo extraño).",
+  "Nunca la mandes para la casa: el abuso destruye la córnea.",
+  "La proparacaína es otro anestésico ocular, de distinta estructura; no es sinónimo de tetracaína."
+ ],
  "co": {
   "q": [
    "S01HA03"

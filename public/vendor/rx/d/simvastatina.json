@@ -23,64 +23,120 @@
  ],
  "al": [
   "cyp",
-  "emb_evitar"
+  "emb_evitar",
+  "hepatotox"
  ],
- "mech": "Inhibe la HMG-CoA reductasa. Se metaboliza por CYP3A4, por lo que tiene más interacciones que otras estatinas.",
+ "et": "El sufijo «-statina» identifica a los inhibidores de la HMG-CoA reductasa.",
+ "mech": "Profármaco en forma de lactona que se hidroliza a su forma beta-hidroxiácido activa. Inhibe la HMG-CoA reductasa, la enzima limitante de la síntesis de colesterol hepático: el hepatocito aumenta sus receptores de LDL y retira más LDL de la sangre. Se metaboliza por CYP3A4, por eso tiene más interacciones y límites de dosis que otras estatinas. Su vida media corta explica que se tome en la noche, cuando la síntesis de colesterol es mayor.",
+ "pk": {
+  "abs": "Disponibilidad sistémica <5 % por extracción hepática de primer paso; pico ≈4 h; la comida baja en grasa no la cambia",
+  "vm": "Corta (los inhibidores activos tienen pico a las 1,3 a 2,4 h); la etiqueta consultada no da la cifra",
+  "met": "Hepático por CYP3A4; ≈95 % unida a proteínas",
+  "el": "≈60 % por heces y ≈13 % por orina"
+ },
  "ind": [
   {
-   "i": "Dislipidemia y prevención cardiovascular",
-   "a": "20 a 40 mg VO por la noche; máximo 40 mg (la dosis de 80 mg ya no se recomienda)."
+   "i": "Reducción del riesgo de muerte, muerte coronaria, infarto, ACV y revascularización en adultos con enfermedad coronaria, cerebrovascular o vascular periférica, o diabetes de alto riesgo",
+   "a": "20 a 40 mg VO una vez al día en la noche. Máximo 40 mg al día. La dosis de 80 mg solo se mantiene en quien la toma hace 12 meses o más sin toxicidad muscular; no se inicia.",
+   "f": "Etiqueta FDA (DailyMed, 2024)"
+  },
+  {
+   "i": "Hiperlipidemia primaria, disbetalipoproteinemia e hipertrigliceridemia en adultos (con dieta); hipercolesterolemia familiar homocigota (con otros hipolipemiantes)",
+   "a": "20 a 40 mg VO una vez al día en la noche; máximo 40 mg al día.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hipercolesterolemia familiar heterocigota en niños desde 10 años",
+   "p": "10 a 40 mg VO una vez al día en la noche (desde 10 años).",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: iniciar con 5 mg y vigilar.",
-  "h": "Contraindicada con enfermedad hepática activa.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Sin ajuste."
+  "r": "Depuración (mL/min) | Dosis\n≥30 (leve o moderada) | Sin ajuste\n15 a 29 (grave) | Inicia con 5 mg al día y vigila",
+  "h": "Contraindicada en falla hepática aguda o cirrosis descompensada.",
+  "e": "Suspéndela al reconocer el embarazo (puede causar daño fetal; los datos en humanos no mostraron teratogenicidad significativa pero son limitados).",
+  "l": "No se recomienda amamantar durante el tratamiento.",
+  "g": "Mayor riesgo de miopatía; sin ajuste fijo. En pacientes chinos no combinar con niacina ≥1 g/día."
  },
  "ci": [
-  "Enfermedad hepática activa",
-  "Embarazo y lactancia",
-  "Uso con inhibidores potentes de CYP3A4 (itraconazol, claritromicina, ritonavir), gemfibrozil o ciclosporina"
+  "Inhibidores potentes de CYP3A4 (itraconazol, ketoconazol, posaconazol, voriconazol, claritromicina, eritromicina, inhibidores de proteasa del VIH, nefazodona)",
+  "Ciclosporina, danazol o gemfibrozilo",
+  "Falla hepática aguda o cirrosis descompensada",
+  "Hipersensibilidad a la simvastatina o a sus excipientes"
  ],
  "fr": [
   "Mialgias",
-  "Dolor abdominal",
-  "Estreñimiento"
+  "Dolor abdominal y estreñimiento",
+  "Infección respiratoria alta",
+  "Cefalea",
+  "Aumento de transaminasas"
  ],
  "gr": [
-  "Miopatía y rabdomiólisis (más riesgo con dosis alta e interacciones)",
-  "Hepatotoxicidad"
+  "Miopatía y rabdomiólisis con insuficiencia renal aguda (más con dosis altas, edad avanzada, insuficiencia renal e interacciones)",
+  "Miopatía necrosante inmunomediada",
+  "Hepatotoxicidad",
+  "Aumento de HbA1c y glucemia"
  ],
  "it": [
   [
-   "Amlodipino",
-   "máximo 20 mg de simvastatina"
+   "Verapamilo, diltiazem o dronedarona",
+   "Máximo 10 mg al día de simvastatina"
   ],
   [
-   "Verapamilo y diltiazem",
-   "máximo 10 mg de simvastatina"
+   "Amiodarona, amlodipino o ranolazina",
+   "Máximo 20 mg al día"
   ],
   [
-   "Amiodarona",
-   "máximo 20 mg"
+   "Lomitapida",
+   "Reducir 50 %, máximo 20 mg al día"
   ],
   [
-   "Macrólidos y azoles",
-   "contraindicado"
+   "Itraconazol, claritromicina, inhibidores de proteasa, ciclosporina, gemfibrozilo",
+   "Contraindicados"
+  ],
+  [
+   "Jugo de toronja",
+   "Sube los niveles: evítalo en cantidad"
+  ],
+  [
+   "Colchicina, fibratos, niacina",
+   "Más riesgo de miopatía"
+  ],
+  [
+   "Warfarina",
+   "Puede subir el INR: mídelo al iniciar o cambiar la dosis"
   ]
  ],
+ "mon": [
+  "Perfil lipídico a las 4 a 12 semanas",
+  "CK si hay síntomas musculares",
+  "Transaminasas si hay síntomas hepáticos"
+ ],
+ "ant": "No hay; suspender y manejar la rabdomiólisis con hidratación.",
+ "pre": "No inicies 80 mg. Revisa siempre las interacciones con CYP3A4 y los topes de dosis. Investiga todo dolor o debilidad muscular inexplicada.",
  "pres": [
-  "Tabletas 10, 20, 40 y 80 mg"
+  "Tabletas 10, 20 y 40 mg (existen también 5 y 80 mg)"
+ ],
+ "com": [
+  "Zocor"
+ ],
+ "pe": [
+  "Es la estatina con más interacciones: con amlodipino no pases de 20 mg y con verapamilo o diltiazem de 10 mg.",
+  "Se toma en la noche, a diferencia de atorvastatina y rosuvastatina."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de simvastatina tabletas (DailyMed, Vangard Labs, sep 2024; revisión 3/2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ddc0230-24ab-4e69-9c6c-6776c354c82c",
+   "b": "indicaciones, dosis en adultos y niños, ajuste renal, límites por interacciones, contraindicaciones, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "C10AA01"

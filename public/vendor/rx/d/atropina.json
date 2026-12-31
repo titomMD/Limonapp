@@ -37,15 +37,50 @@
  },
  "ind": [
   {
-   "i": "Bloqueo de efectos muscarínicos graves: antisialagogo y antivagal, antídoto de organofosforados o setas muscarínicas, y paro bradiasistólico",
-   "a": "Antisialagogo o antivagal: 0,5 a 1 mg IV, repetible cada 1 a 2 h. Organofosforados o setas muscarínicas: 2 a 3 mg IV, repetible cada 20 a 30 min hasta controlar secreciones. Paro bradiasistólico: 1 mg IV, repetible cada 3 a 5 min, máximo 3 mg en total. Con coronariopatía limita el total a 0,03 a 0,04 mg/kg. Bradicardia sintomática: 1 mg IV cada 3 a 5 min hasta 3 mg (guías ACLS; otras fuentes). Titula según frecuencia cardiaca, intervalo PR, presión y síntomas.",
-   "p": "Dosis inicial habitual 0,01 a 0,03 mg/kg (la etiqueta aclara que no está bien estudiada en pediatría). En PALS se usa 0,02 mg/kg (mínimo 0,1 mg, máximo 0,5 mg por dosis) en bradicardia (otras fuentes; no contrastado aquí).",
+   "i": "Bradicardia sintomática (inestable) en adultos",
+   "a": "1 mg IV en bolo, repetir cada 3 a 5 min hasta un total de 3 mg. Si no responde: marcapaso transcutáneo, o infusión de dopamina 5 a 20 mcg/kg/min o de adrenalina 2 a 10 mcg/min. Con coronariopatía la etiqueta limita el total a 0,03 a 0,04 mg/kg. Poco útil en bloqueo AV de segundo grado Mobitz II o de tercer grado con QRS ancho (bloqueo infranodal).",
+   "f": "AHA 2025 (algoritmo de bradicardia del adulto); etiqueta FDA"
+  },
+  {
+   "i": "Bradicardia sintomática en niños por aumento del tono vagal o bloqueo AV primario",
+   "a": "Ver dosis de adulto.",
+   "p": "0,02 mg/kg IV o IO; se puede repetir una vez. Dosis mínima 0,1 mg y dosis única máxima 0,5 mg. Si la bradicardia se debe a hipoxia, primero oxigena y ventila; la primera línea con mala perfusión es la adrenalina 0,01 mg/kg (0,1 mg/mL), máximo 1 mg.",
+   "k": {
+    "lo": 0.02,
+    "hi": 0.02,
+    "int": "repetir una vez",
+    "maxd": "mínimo 0,1 mg y máximo 0,5 mg por dosis"
+   },
+   "f": "AHA 2025 (algoritmo PALS de bradicardia)"
+  },
+  {
+   "i": "Antisialagogo y antivagal (premedicación anestésica, bradicardia vagal intraoperatoria)",
+   "a": "0,5 a 1 mg IV, repetible cada 1 a 2 h según la respuesta (etiqueta). Titula con frecuencia cardiaca, PR, presión y síntomas.",
+   "p": "Dosis inicial 0,01 a 0,03 mg/kg IV (la etiqueta aclara que la dosis pediátrica no está bien estudiada).",
    "k": {
     "lo": 0.01,
     "hi": 0.03,
-    "int": "IV (rango de la etiqueta; PALS usa 0,02 mg/kg con mínimo 0,1 mg)",
-    "maxd": "dosis mínima 0,1 mg"
-   }
+    "int": "repetible según respuesta",
+    "maxd": "no definido en la etiqueta"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Intoxicación por organofosforados, carbamatos o setas muscarínicas",
+   "a": "2 a 3 mg IV y duplicar la dosis cada 3 a 5 min hasta secar las secreciones bronquiales y quitar el broncoespasmo (no busques normalizar pupilas ni frecuencia). En intoxicaciones graves pueden necesitarse gramos; no hay dosis máxima. Luego sigue con pralidoxima para los efectos nicotínicos (adultos 1 a 2 g IV en 15 a 30 min, luego 8 mg/kg/h). La etiqueta da 2 a 3 mg IV repetibles cada 20 a 30 min.",
+   "p": "0,05 mg/kg IV y duplicar cada 3 a 5 min con las mismas metas. Pralidoxima 20 a 40 mg/kg en 15 a 30 min y luego 10 a 20 mg/kg/h.",
+   "k": {
+    "lo": 0.05,
+    "hi": 0.05,
+    "int": "duplicar cada 3 a 5 min según secreciones",
+    "maxd": "sin dosis máxima"
+   },
+   "f": "Manual MSD (abr 2025); etiqueta FDA"
+  },
+  {
+   "i": "Paro en asistolia o actividad eléctrica sin pulso",
+   "a": "La etiqueta aún lista 1 mg IV cada 3 a 5 min (máximo 3 mg), pero el algoritmo de paro del adulto AHA 2025 no incluye atropina: en asistolia o AESP solo adrenalina 1 mg cada 3 a 5 min y tratar causas reversibles. No la uses de rutina en paro.",
+   "f": "AHA 2025 (algoritmo de paro del adulto); etiqueta FDA"
   }
  ],
  "aj": {
@@ -96,14 +131,16 @@
  "ant": "Fisostigmina en intoxicación grave con síntomas centrales.",
  "pre": "Puede precipitar glaucoma agudo, convertir una estenosis pilórica parcial en completa y causar retención urinaria completa. Con coronariopatía, limita la dosis total (0,03 a 0,04 mg/kg) para evitar taquicardia. Dos concentraciones en el mercado (0,4 y 1 mg/mL): verifica la ampolla.",
  "pres": [
-  "Ampolla 1 mg/mL y 0,4 mg/mL",
+  "Ampolla 1 mg/mL (la registrada en Colombia por INVIMA)",
+  "Ampolla 0,4 mg/mL y jeringa 0,1 mg/mL (presentaciones de EE. UU.)",
   "Solución oftálmica 1 %"
  ],
  "com": [],
  "pe": [
   "En organofosforados se titulan dosis altas hasta secar las secreciones bronquiales; el límite de 3 mg no aplica a ese uso.",
-  "Dosis muy bajas (menos de 0,5 mg) pueden causar bradicardia paradójica (otras fuentes).",
-  "No corrige el bloqueo AV de segundo grado tipo Mobitz II ni el de tercer grado de forma fiable (otras fuentes)."
+  "Dosis muy bajas o un bolo lento pueden causar bradicardia paradójica.",
+  "No corrige de forma fiable el bloqueo infranodal (Mobitz II o tercer grado con QRS ancho): ahí piensa en marcapaso.",
+  "Ya no está en el algoritmo de paro en asistolia o AESP de la AHA."
  ],
  "v": {
   "d": 1,
@@ -115,9 +152,30 @@
    "t": "Etiqueta de atropina sulfato inyectable (DailyMed, Accord Healthcare Inc., Oct 22, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821",
    "b": "dosis en bradicardia, paro, antivagal y organofosforados, advertencias, embarazo, lactancia"
+  },
+  {
+   "t": "AHA 2025: algoritmo de bradicardia del adulto con pulso (descripción accesible, jul 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf?sc_lang=en",
+   "b": "atropina 1 mg cada 3 a 5 min, máximo 3 mg; dopamina y adrenalina en infusión"
+  },
+  {
+   "t": "AHA 2025: algoritmo PALS de bradicardia con pulso (descripción accesible, jul 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-PALS-Bradycardia-LngDscrp-250729-Ed.pdf?sc_lang=en",
+   "b": "atropina 0,02 mg/kg, mínimo 0,1 mg, máximo 0,5 mg, repetir una vez; adrenalina 0,01 mg/kg"
+  },
+  {
+   "t": "AHA 2025: algoritmo de paro cardiaco del adulto",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en",
+   "b": "la atropina no figura en asistolia ni AESP"
+  },
+  {
+   "t": "Manual MSD para profesionales: intoxicación por organofosforados y carbamatos (O'Malley, abr 2025)",
+   "u": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/organophosphate-poisoning-and-carbamate-poisoning",
+   "b": "atropina 2 a 3 mg (niños 0,05 mg/kg) duplicando cada 3 a 5 min; metas; pralidoxima"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
+ "prep": "Hay ampollas de 1 mg/mL y de 0,4 mg/mL (y jeringas de 0,1 mg/mL): revisa la concentración. Se da sin diluir en bolo IV rápido (un bolo lento puede causar bradicardia paradójica). También IM, SC o IO.",
  "co": {
   "q": [
    "A03BA01"

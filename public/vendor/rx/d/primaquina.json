@@ -23,26 +23,40 @@
  "al": [
   "teratogeno"
  ],
- "mech": "Elimina los hipnozoitos hepáticos de P. vivax y P. ovale (cura radical) y los gametocitos de P. falciparum. Produce hemólisis grave en personas con déficit de G6PD: se debe descartar antes de empezar.",
+ "mech": "8-aminoquinolina que elimina los hipnozoitos hepáticos de P. vivax y P. ovale (cura radical, evita recaídas) y los gametocitos maduros de P. falciparum (corta la transmisión). Sus metabolitos generan estrés oxidativo: en déficit de G6PD el eritrocito no se defiende y hay hemólisis, que puede ser grave; también produce metahemoglobinemia.",
  "ind": [
   {
-   "i": "Cura radical de P. vivax y P. ovale",
-   "a": "0,25 a 0,5 mg/kg de base VO al día por 14 días (en Colombia, según el protocolo nacional: 0,25 mg/kg al día por 14 días o 0,5 mg/kg al día por 7 días).",
-   "p": "0,25 a 0,5 mg/kg al día por 14 días."
+   "i": "Cura radical de P. vivax y P. ovale (prevención de recaídas), junto con el esquema para la forma sanguínea",
+   "a": "Estándar: 0,25 mg/kg de base VO una vez al día por 14 días (total 3,5 mg/kg), con comida.\nCepas tropicales de P. vivax (según la guía): 0,5 mg/kg al día por 14 días (total 7 mg/kg).\nDéficit de G6PD: 0,75 mg/kg una vez por semana por 8 semanas (total 6 mg/kg), con vigilancia estrecha de hemólisis.\nNo dar en embarazo ni en lactancia de menores de 6 meses: usar cloroquina semanal hasta terminar, y luego primaquina.",
+   "p": "Mismas dosis por kg (0,25 mg/kg al día por 14 días). Contraindicada en menores de 6 meses. En Colombia hay tabletas de 5 mg para dosificar en niños.",
+   "k": {
+    "lo": 0.25,
+    "hi": 0.5,
+    "int": "una vez al día por 14 días",
+    "maxd": "Total 3,5 mg/kg (o 7 mg/kg con 0,5 mg/kg al día)"
+   },
+   "pr": "Dosis en mg de BASE. Tomar con comida para reducir molestias digestivas.",
+   "f": "GPC malaria MinSalud Colombia 2022"
+  },
+  {
+   "i": "Reducción de la transmisión de P. falciparum (dosis única gametocitocida, junto con la combinación con artemisinina)",
+   "a": "0,25 mg/kg de base VO en dosis única el día 1, sin necesidad de prueba de G6PD. En adulto de 36 kg o más: 1 tableta de 15 mg.",
+   "p": "Por peso, en dosis única:\n- 6 a menos de 8 kg: 1/4 de tableta de 5 mg\n- 8 a menos de 13 kg: 1/2 de tableta de 5 mg\n- 13 a menos de 21 kg: 1 tableta de 5 mg\n- 21 a menos de 36 kg: 1/2 de tableta de 15 mg\n- 36 kg o más: 1 tableta de 15 mg\nNo en menores de 6 meses.",
+   "f": "GPC malaria MinSalud Colombia 2022"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
+  "r": "Sin ajuste conocido.",
   "h": "Cautela.",
-  "e": "Contraindicada (el feto puede tener déficit de G6PD).",
-  "l": "Evitar si el lactante no tiene G6PD normal.",
+  "e": "Contraindicada: el feto puede tener déficit de G6PD. Dar cloroquina semanal hasta el parto y la lactancia.",
+  "l": "No dar si el lactante tiene menos de 6 meses (guía colombiana); en mayores, según G6PD.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Déficit de G6PD",
   "Embarazo",
+  "Lactancia de menores de 6 meses",
   "Menores de 6 meses",
-  "Lactancia (salvo lactante con G6PD normal)"
+  "Déficit grave de G6PD con el esquema diario (usar el semanal con vigilancia)"
  ],
  "fr": [
   "Dolor abdominal",
@@ -60,15 +74,28 @@
   ]
  ],
  "pres": [
-  "Tabletas 5 y 15 mg"
+  "Tabletas 5 mg",
+  "Tabletas 15 mg",
+  "Tabletas 7,5 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 0
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Guía de práctica clínica: diagnóstico y tratamiento de la malaria, GPC 67-2022 (Ministerio de Salud y Protección Social de Colombia, sep 2022; adaptación de la guía OMS 2022)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/ET/Guia-atencion-clinica-malaria.pdf",
+   "b": "esquemas y dosis nacionales de cloroquina, primaquina, artemeter-lumefantrina y artesunato; embarazo; déficit de G6PD"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pe": [
+  "El esquema de 14 días tiene mala adherencia: explica al paciente que evita las recaídas meses después.",
+  "La dosis única de 0,25 mg/kg para P. falciparum no requiere prueba de G6PD porque el riesgo de hemólisis con una sola dosis es bajo.",
+  "Orina oscura, palidez o ictericia durante el tratamiento: suspender y buscar hemólisis."
+ ],
  "co": {
   "q": [
    "P01BA03"

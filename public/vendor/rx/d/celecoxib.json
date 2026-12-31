@@ -29,23 +29,52 @@
  "mech": "Inhibe de forma selectiva la COX-2, por lo que da menos irritación gástrica y no inhibe la agregación plaquetaria, pero conserva el riesgo cardiovascular y renal de los AINE.",
  "ind": [
   {
-   "i": "Artrosis, artritis reumatoide y dolor agudo",
-   "a": "100 a 200 mg VO cada 12 a 24 h; máximo 400 mg al día. Dolor agudo: 400 mg al inicio y 200 mg si hace falta.",
-   "p": "Artritis juvenil (≥2 años): 50 mg cada 12 h si pesa 10 a 25 kg; 100 mg cada 12 h si pesa >25 kg."
+   "i": "Artrosis (osteoartritis)",
+   "a": "200 mg VO al día en una toma o 100 mg cada 12 h. Usa la menor dosis eficaz el menor tiempo posible.",
+   "p": "No aplica.",
+   "pr": "Cápsulas con o sin comida. Si no puede tragar: abrir la cápsula y mezclar el contenido con una cucharadita rasa de compota de manzana fría o a temperatura ambiente; tomar de inmediato con agua (la mezcla dura hasta 6 h refrigerada a 2 a 8 °C).",
+   "f": "Etiqueta FDA (DailyMed, Celebrex)"
+  },
+  {
+   "i": "Artritis reumatoide",
+   "a": "100 a 200 mg VO cada 12 h.",
+   "p": "No aplica (ver artritis idiopática juvenil).",
+   "pr": "Cápsulas con o sin comida. Si no puede tragar: abrir la cápsula y mezclar el contenido con una cucharadita rasa de compota de manzana fría o a temperatura ambiente; tomar de inmediato con agua (la mezcla dura hasta 6 h refrigerada a 2 a 8 °C).",
+   "f": "Etiqueta FDA (DailyMed, Celebrex)"
+  },
+  {
+   "i": "Artritis idiopática juvenil (artritis reumatoide juvenil), 2 años o más",
+   "a": "No aplica.",
+   "p": "≥2 años: 10 a 25 kg, 50 mg VO cada 12 h; >25 kg, 100 mg VO cada 12 h. En metabolizadores lentos de CYP2C9 considera otro tratamiento.",
+   "pr": "Cápsulas con o sin comida. Si no puede tragar: abrir la cápsula y mezclar el contenido con una cucharadita rasa de compota de manzana fría o a temperatura ambiente; tomar de inmediato con agua (la mezcla dura hasta 6 h refrigerada a 2 a 8 °C).",
+   "f": "Etiqueta FDA (DailyMed, Celebrex)"
+  },
+  {
+   "i": "Espondilitis anquilosante",
+   "a": "200 mg VO al día en una toma o dividida. Si no hay respuesta a las 6 semanas, se puede probar 400 mg al día; si a las 6 semanas con 400 mg no responde, es poco probable que lo haga.",
+   "pr": "Cápsulas con o sin comida. Si no puede tragar: abrir la cápsula y mezclar el contenido con una cucharadita rasa de compota de manzana fría o a temperatura ambiente; tomar de inmediato con agua (la mezcla dura hasta 6 h refrigerada a 2 a 8 °C).",
+   "f": "Etiqueta FDA (DailyMed, Celebrex)"
+  },
+  {
+   "i": "Dolor agudo y dismenorrea primaria (adultos)",
+   "a": "Día 1: 400 mg VO de inicio y, si hace falta, 200 mg más ese mismo día. Días siguientes: 200 mg VO cada 12 h según necesidad.",
+   "p": "No aprobado en menores de 18 años para dolor agudo (etiqueta).",
+   "pr": "Cápsulas con o sin comida. Si no puede tragar: abrir la cápsula y mezclar el contenido con una cucharadita rasa de compota de manzana fría o a temperatura ambiente; tomar de inmediato con agua (la mezcla dura hasta 6 h refrigerada a 2 a 8 °C).",
+   "f": "Etiqueta FDA (DailyMed, Celebrex)"
   }
  ],
  "aj": {
-  "r": "Evitar con depuración <30 mL/min.",
-  "h": "Reducir a la mitad en insuficiencia hepática moderada; evitar si es grave.",
-  "e": "Evitar desde las 20 semanas.",
-  "l": "Evitar si es posible.",
-  "g": "Usar la menor dosis eficaz."
+  "r": "No recomendado en enfermedad renal avanzada o grave; si hay que usarlo, vigila de cerca la función renal (etiqueta FDA). La etiqueta no da tabla de dosis por depuración.",
+  "h": "Child-Pugh B (moderada): reduce la dosis diaria a la mitad. Child-Pugh C (grave): no recomendado.",
+  "e": "Evítalo desde las 30 semanas (cierre prematuro del ductus). Las etiquetas FDA actuales de los AINE (p. ej. la de ketoprofeno, 2025) piden además limitar dosis y duración entre las 20 y 30 semanas por riesgo de oligohidramnios y daño renal fetal.",
+  "l": "Pasa poco a la leche (dosis del lactante <1 % de la dosis por peso); úsalo con precaución (etiqueta).",
+  "g": "No suele requerir ajuste; si pesa <50 kg, inicia con la menor dosis recomendada."
  },
  "ci": [
-  "Alergia a sulfonamidas",
-  "Hipersensibilidad a AINE",
-  "Dolor perioperatorio de bypass coronario",
-  "Enfermedad cardiovascular establecida o insuficiencia cardíaca grave (cautela mayor)"
+  "Hipersensibilidad a celecoxib, aspirina u otros AINE",
+  "Reacción alérgica a sulfonamidas",
+  "Asma, urticaria o reacción alérgica tras aspirina u otros AINE",
+  "Dolor perioperatorio de revascularización coronaria (CABG)"
  ],
  "fr": [
   "Dispepsia",
@@ -61,32 +90,64 @@
  ],
  "it": [
   [
-   "Fluconazol",
-   "aumenta los niveles (CYP2C9); reducir la dosis"
+   "Fluconazol (inhibidor de CYP2C9)",
+   "Duplica la concentración de celecoxib; empieza con la menor dosis"
   ],
   [
-   "Anticoagulantes",
-   "aumentan el sangrado"
-  ],
-  [
-   "IECA, ARA II y diuréticos",
-   "riesgo renal"
+   "Warfarina y otros anticoagulantes",
+   "Más sangrado; vigila el INR los primeros días"
   ],
   [
    "Litio",
-   "aumenta niveles"
+   "Sube el litio ≈17 %; vigila niveles al iniciar o suspender"
+  ],
+  [
+   "IECA, ARA II y diuréticos",
+   "Menor efecto antihipertensivo y natriurético; más riesgo renal"
+  ],
+  [
+   "Aspirina en dosis bajas",
+   "Se puede usar, pero aumenta el riesgo de úlcera; el celecoxib no la reemplaza como protección cardiovascular"
+  ],
+  [
+   "Otros AINE",
+   "Evitar la combinación"
   ]
  ],
  "pres": [
   "Cápsulas 100 y 200 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Celebrex (celecoxib cápsulas) (DailyMed, reempaque de la etiqueta de Pfizer, nov 2013)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dcc7017-31c2-4979-ad33-2dc7f7a53d43",
+   "b": "indicaciones y dosis por indicación, ajuste hepático, CYP2C9, renal, ancianos, embarazo, lactancia"
+  },
+  {
+   "t": "Etiqueta de Celebrex (DailyMed, reempaque, jul 2009)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e50e10-bbe0-4a2c-983a-19bfa79bdef7",
+   "b": "administración con compota, contraindicaciones, interacciones y farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "pk": {
+  "abs": "Oral, pico en ≈3 h",
+  "vm": "≈11 h",
+  "met": "Hepático por CYP2C9 a metabolitos inactivos",
+  "el": "Heces ≈57 % y orina ≈27 %, casi todo como metabolitos"
+ },
+ "pre": "Advertencias en recuadro (FDA): riesgo de eventos cardiovasculares trombóticos graves y de sangrado, úlcera y perforación digestiva. Contraindicado en el dolor de la cirugía de revascularización coronaria.",
+ "pe": [
+  "En metabolizadores lentos de CYP2C9 (p. ej. CYP2C9*3/*3) empieza con la mitad de la menor dosis.",
+  "Es el AINE de menor riesgo gastrointestinal, pero no de menor riesgo renal ni cardiovascular.",
+  "No inhibe la agregación plaquetaria, por eso no reemplaza a la aspirina."
+ ],
+ "et": "Celecoxib: el sufijo «-coxib» marca a los inhibidores selectivos de la COX-2 (ciclooxigenasa 2).",
  "co": {
   "q": [
    "M01AH01"

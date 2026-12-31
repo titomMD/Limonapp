@@ -26,58 +26,118 @@
  "al": [
   "ajuste_renal"
  ],
- "mech": "Se inserta en la membrana de grampositivos y la despolariza, con acción bactericida rápida. Inactivada por el surfactante pulmonar: no se usa en neumonía.",
+ "mech": "Lipopéptido cíclico que, unido a calcio, se inserta en la membrana de los grampositivos, la despolariza y detiene la síntesis de ADN, ARN y proteínas: bactericida dependiente de concentración. Activo contra SAMR, enterococo (incluido ERV) y estreptococos; sin actividad contra gramnegativos. El surfactante pulmonar lo inactiva.",
  "ind": [
   {
-   "i": "Infecciones de piel complicadas",
-   "a": "4 mg/kg IV una vez al día."
+   "i": "Infección complicada de piel y tejidos blandos (incluye SAMR)",
+   "a": "4 mg/kg IV cada 24 h por 7 a 14 días. Depuración <30 mL/min (incluye hemodiálisis y DPCA): 4 mg/kg cada 48 h.",
+   "p": "Una vez al día, hasta 14 días (sin ajuste renal establecido en niños):\nEdad | Dosis | Infusión\n12 a 17 años | 5 mg/kg | 30 min\n7 a 11 años | 7 mg/kg | 30 min\n2 a 6 años | 9 mg/kg | 60 min\n1 a <2 años | 10 mg/kg | 60 min\nNo recomendada en menores de 1 año (efectos musculares y neurológicos en perros recién nacidos).",
+   "k": {
+    "lo": 5,
+    "hi": 10,
+    "int": "una vez al día (dosis según edad: ver tabla)",
+    "maxd": "según edad"
+   },
+   "pr": "Adultos: inyección IV en 2 min o infusión en 30 min. Niños: solo infusión (30 a 60 min).",
+   "f": "Etiqueta FDA"
   },
   {
-   "i": "Bacteriemia y endocarditis por S. aureus",
-   "a": "6 mg/kg IV una vez al día (algunos expertos usan 8 a 10 mg/kg)."
+   "i": "Bacteriemia por S. aureus (SAMS o SAMR), incluida endocarditis derecha",
+   "a": "6 mg/kg IV cada 24 h por 2 a 6 semanas. Depuración <30 mL/min (incluye hemodiálisis y DPCA): 6 mg/kg cada 48 h, después de la diálisis los días que toque. Guía IDSA de SAMR 2011: bacteriemia no complicada al menos 2 semanas y endocarditis nativa 6 semanas; algunos expertos usan 8 a 10 mg/kg al día. Bacteriemia persistente: 10 mg/kg al día combinada con otro fármaco (gentamicina, rifampicina, linezolid, TMP-SMX o un β-lactámico).",
+   "p": "Una vez al día, hasta 42 días:\nEdad | Dosis | Infusión\n12 a 17 años | 7 mg/kg | 30 min\n7 a 11 años | 9 mg/kg | 30 min\n1 a 6 años | 12 mg/kg | 60 min\nGuía IDSA de SAMR 2011: 6 a 10 mg/kg IV al día en bacteriemia o endocarditis.",
+   "k": {
+    "lo": 7,
+    "hi": 12,
+    "int": "una vez al día (dosis según edad: ver tabla)",
+    "maxd": "según edad"
+   },
+   "pr": "Adultos: 2 min en bolo o 30 min en infusión. Niños: infusión.",
+   "f": "Etiqueta FDA; IDSA SAMR 2011"
+  },
+  {
+   "i": "Osteomielitis y artritis séptica por SAMR (uso fuera de etiqueta, según IDSA 2011)",
+   "a": "6 mg/kg IV una vez al día (cada 48 h si depuración <30 mL/min).",
+   "p": "6 mg/kg IV una vez al día como alternativa.",
+   "k": {
+    "lo": 6,
+    "hi": 6,
+    "int": "una vez al día",
+    "maxd": "según peso"
+   },
+   "f": "IDSA SAMR 2011"
+  },
+  {
+   "i": "Neumonía y endocarditis izquierda o protésica",
+   "a": "No indicada: el surfactante pulmonar la inactiva; no se estudió en endocarditis izquierda ni protésica.",
+   "p": "No indicada.",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: la misma dosis cada 48 h.",
-  "h": "Sin ajuste.",
-  "e": "Datos limitados.",
-  "l": "Compatible.",
-  "g": "Ajustar a la función renal."
+  "r": "Adultos con depuración <30 mL/min, hemodiálisis o DPCA: la misma dosis por kg cada 48 h; los días de hemodiálisis, después de la sesión. En adultos con depuración <50 mL/min la eficacia fue menor en los ensayos. En niños no hay ajuste renal establecido.",
+  "h": "Sin ajuste en Child-Pugh A o B (otras fuentes); C no estudiado.",
+  "e": "Datos limitados en humanos (otras fuentes).",
+  "l": "Pasa a la leche en poca cantidad y casi no se absorbe por vía oral (otras fuentes).",
+  "g": "Ajusta según la depuración."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad conocida a la daptomicina"
  ],
  "fr": [
-  "Náuseas",
   "Diarrea",
   "Cefalea",
-  "Elevación de CPK"
+  "Mareo",
+  "Rash",
+  "Alteración de pruebas hepáticas",
+  "Elevación de CPK",
+  "Infección urinaria"
  ],
  "gr": [
-  "Miopatía y rabdomiólisis (medir CPK cada semana; considerar suspender estatinas)",
+  "Miopatía y rabdomiólisis",
   "Neumonía eosinofílica",
-  "Nefropatía"
+  "DRESS",
+  "Nefritis tubulointersticial",
+  "Neuropatía periférica",
+  "Anafilaxia",
+  "Colitis por C. difficile",
+  "Bacteriemia persistente o recurrente (busca foco secuestrado y sensibilidad)"
  ],
  "it": [
   [
    "Estatinas",
-   "más riesgo de miopatía"
+   "Más miopatía; considera suspender la estatina durante el tratamiento y mide CPK con más frecuencia"
   ],
   [
-   "Warfarina",
-   "puede alterar el INR"
+   "Pruebas de TP/INR con algunos reactivos de tromboplastina recombinante",
+   "Prolongación falsa del TP/INR; toma la muestra justo antes de la siguiente dosis"
   ]
  ],
  "pres": [
-  "Vial 350 y 500 mg"
+  "Vial 350 mg y 500 mg (polvo liofilizado)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de daptomicina para inyección (FDA accessdata, NDA 217415, revisada 1/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/217415s000lbl.pdf",
+   "b": "indicaciones y limitaciones, dosis de adulto y pediátricas por edad, tiempos de infusión, ajuste renal y diálisis, reconstitución, advertencias"
+  },
+  {
+   "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "daptomicina 4 mg/kg en piel por SAMR"
+  },
+  {
+   "t": "IDSA Guidelines on the Treatment of MRSA Infections in Adults and Children (Liu y cols. 2011; resumen en Am Fam Physician 2011;84:455)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/0815/p455.html",
+   "b": "dosis de daptomicina, rifampicina adyuvante, gentamicina en endocarditis protésica, clindamicina y TMP-SMX en infección por SAMR"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01XX09"
@@ -86,5 +146,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Reconstituye solo con agua estéril o bacteriostática para inyección (no con SSN en este paso) hasta 50 mg/mL; deja reposar sin agitar fuerte para evitar espuma. Para infusión diluye en SSN 0,9 %. Incompatible con soluciones con dextrosa. No pases otros fármacos por la misma vía. La estabilidad depende del diluyente y del envase (consulta la tabla de la etiqueta).",
+ "mon": [
+  "CPK semanal (más seguido con falla renal o estatinas)",
+  "Síntomas musculares",
+  "Hemocultivos de control en bacteriemia",
+  "Disnea y fiebre (neumonía eosinofílica)"
+ ],
+ "pre": "No sirve para neumonía. Vigila CPK semanal y suspende si hay miopatía con CPK alta. Prefiere suspender estatinas mientras dure.",
+ "com": [
+  "Cubicin"
+ ],
+ "et": "«Daptomicina» viene de A21978C, un producto de Streptomyces roseosporus; el nombre une dapto- (prefijo distintivo) y -micina (sufijo de antibióticos de Streptomyces).",
+ "pe": [
+  "No la uses en neumonía: el surfactante la inactiva.",
+  "Con estatinas, el riesgo de rabdomiólisis sube.",
+  "Si la bacteriemia persiste, busca un foco (válvula, absceso, catéter) y repite la sensibilidad."
+ ]
 }

@@ -41,19 +41,22 @@
  "ind": [
   {
    "i": "Estatus epiléptico tonicoclónico generalizado y prevención y tratamiento de convulsiones en neurocirugía",
-   "a": "Carga de 10 a 15 mg/kg IV, a no más de 50 mg/min (unos 20 min en 70 kg), con monitoreo continuo de ECG y presión y vigilancia de la respiración. Luego mantenimiento de 100 mg VO o IV cada 6 a 8 h. En la práctica se usa carga de 15 a 20 mg/kg en estatus (otras fuentes; no contrastado aquí). Mide niveles séricos. AES 2016: en estatus que no cede con benzodiacepina (segunda línea, 20 a 40 min) la opción es la fosfenitoína, 20 mg PE/kg (máximo 1.500 mg PE), nivel U; la fenitoína es una alternativa aceptable si no hay fosfenitoína (nivel B). La fenitoína dio más dolor en el sitio de infusión que la fosfenitoína (17 % contra 2 %).",
-   "p": "Carga de 15 a 20 mg/kg IV, a no más de 1 a 3 mg/kg/min o 50 mg/min, la más lenta; da concentraciones totales de 10 a 20 mcg/mL. Mantenimiento 5 a 8 mg/kg al día (otras fuentes; no contrastado aquí).",
+   "a": "Carga de 10 a 15 mg/kg IV, a no más de 50 mg/min (unos 20 min en 70 kg), con monitoreo continuo de ECG y presión y vigilancia de la respiración. Luego mantenimiento de 100 mg VO o IV cada 6 a 8 h. En estatus, la revisión de Curr Opin Crit Care 2019 usa carga de 20 mg/kg IV y mantenimiento de 5 a 7 mg/kg/día en 2 a 3 tomas. Mide niveles séricos. AES 2016: en estatus que no cede con benzodiacepina (segunda línea, 20 a 40 min) la opción es la fosfenitoína, 20 mg PE/kg (máximo 1.500 mg PE), nivel U; la fenitoína es una alternativa aceptable si no hay fosfenitoína (nivel B). La fenitoína dio más dolor en el sitio de infusión que la fosfenitoína (17 % contra 2 %).",
+   "p": "Carga de 15 a 20 mg/kg IV, a no más de 1 a 3 mg/kg/min o 50 mg/min, la más lenta; da concentraciones totales de 10 a 20 mcg/mL. Mantenimiento 5 a 8 mg/kg al día (sin verificar).",
    "k": {
     "lo": 15,
     "hi": 20,
     "int": "carga IV única; 1 a 3 mg/kg/min o 50 mg/min, la más lenta",
-    "maxd": "según protocolo (otras fuentes)"
-   }
+    "maxd": "carga máxima no fijada en la etiqueta; la AES limita la fosfenitoína a 1.500 mg PE"
+   },
+   "pr": "Diluir en SSN 0,9 % (nunca en dextrosa: precipita) y lavar la vena con SSN antes y después. No más de 50 mg/min en adultos (25 mg/min o menos en ancianos o cardiópatas, otras fuentes) ni de 1 a 3 mg/kg/min en niños.",
+   "f": "Etiqueta FDA (DailyMed), AES 2016 y Curr Opin Crit Care 2019"
   },
   {
    "i": "Sustitución a corto plazo de la fenitoína oral cuando no se puede usar la vía oral",
    "a": "La etiqueta indica que la IV solo se usa si la vía oral no es posible y por poco tiempo. Evita la vía IM (absorción errática y toxicidad local).",
-   "p": "—"
+   "p": "Misma regla en niños: usar la vía IV solo mientras no se pueda la oral.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
@@ -132,7 +135,7 @@
   "Nunca la mezcles con dextrosa ni la pases por la misma línea sin lavar."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -151,9 +154,14 @@
    "t": "AES: guía de estatus epiléptico convulsivo, Epilepsy Curr 2016;16:48 (PDF aportado por Esteban), Figura 1 p.58",
    "u": "https://doi.org/10.5698/1535-7597-16.1.48",
    "b": "segunda línea: fosfenitoína 20 mg PE/kg (máx. 1.500 mg PE); fenitoína como alternativa"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "fenitoína carga 20 mg/kg IV y mantenimiento 5 a 7 mg/kg/día"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N03AB02"

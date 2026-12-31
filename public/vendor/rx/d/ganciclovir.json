@@ -19,70 +19,149 @@
   "hemato"
  ],
  "via": [
-  "iv",
-  "vo"
+  "iv"
  ],
  "al": [
   "ajuste_renal",
   "inmunosup",
   "teratogeno"
  ],
- "mech": "Análogo de la guanosina fosforilado por la quinasa UL97 del citomegalovirus; inhibe la ADN polimerasa viral. Es mielotóxico, teratógeno y carcinogénico en animales.",
+ "mech": "Análogo acíclico de la guanosina. En células infectadas por citomegalovirus la quinasa viral UL97 lo fosforila a monofosfato y las quinasas celulares a trifosfato, que inhibe la ADN polimerasa viral (UL54) y frena la elongación del ADN. También es activo contra herpes simple y varicela-zóster. Como afecta también la división de células humanas es mielotóxico, y en animales es teratógeno, carcinógeno y daña la fertilidad. La resistencia aparece por mutaciones de UL97 o UL54.",
  "ind": [
   {
-   "i": "Infección por citomegalovirus (retinitis, colitis, neumonitis; prevención en trasplante)",
-   "a": "Inducción: 5 mg/kg IV cada 12 h por 14 a 21 días; mantenimiento: 5 mg/kg IV al día. Dosis ajustada a la función renal."
+   "i": "Retinitis por citomegalovirus en inmunosuprimidos adultos (incluido sida)",
+   "a": "Inducción: 5 mg/kg IV cada 12 h por 14 a 21 días.\nMantenimiento: 5 mg/kg IV una vez al día los 7 días de la semana, o 6 mg/kg una vez al día 5 días por semana.\nAjustar a la depuración de creatinina (ver tabla renal).",
+   "p": "No establecido en niños (etiqueta).",
+   "pr": "Infusión IV en 1 hora; nunca en bolo, IM ni SC. Diluir a 10 mg/mL o menos (por lo general en 100 mL de SSN, dextrosa al 5 %, Ringer o lactato de Ringer). Hidratar bien.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Prevención de la enfermedad por citomegalovirus en receptores de trasplante con riesgo",
+   "a": "Inducción: 5 mg/kg IV cada 12 h por 7 a 14 días.\nMantenimiento: 5 mg/kg IV una vez al día los 7 días, o 6 mg/kg una vez al día 5 días por semana, hasta 100 a 120 días después del trasplante.\nAjustar a la depuración.",
+   "p": "No establecido en niños (etiqueta).",
+   "pr": "Infusión en 1 hora, ≤10 mg/mL.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Enfermedad por citomegalovirus en trasplantados u otros inmunosuprimidos (neumonitis, colitis, esofagitis, hepatitis, encefalitis) (uso fuera de etiqueta, según guías de trasplante)",
+   "a": "5 mg/kg IV cada 12 h (misma dosis de la inducción de etiqueta), ajustada a la función renal, hasta resolución clínica y negativización de la carga viral; mínimo unas 2 semanas, luego pasar a valganciclovir oral (duración sin verificar en la guía original).",
+   "pr": "Infusión en 1 hora, ≤10 mg/mL.",
+   "f": "Dosis de la etiqueta FDA; duración según guías de trasplante (sin verificar)"
+  },
+  {
+   "i": "Infección congénita sintomática por citomegalovirus en neonatos de 30 días o menos (uso fuera de etiqueta, según guía pediátrica)",
+   "p": "6 mg/kg IV cada 12 h, de preferencia solo si hay enfermedad grave del SNC o no tolera la vía oral; luego pasar a valganciclovir 16 mg/kg VO cada 12 h hasta completar 6 meses (la primera línea es el valganciclovir oral desde el inicio). Suspender si los neutrófilos bajan de 200/µL o las plaquetas de 50.000/µL.",
+   "k": {
+    "lo": 6,
+    "hi": 6,
+    "int": "cada 12 h IV",
+    "maxd": "6 mg/kg por dosis"
+   },
+   "pr": "Infusión en 1 hora; ajustar el intervalo si sube la creatinina.",
+   "f": "Children's Health Queensland, guía de CMV congénito (2025); NEJM 2015 (6 meses de valganciclovir)"
   }
  ],
  "aj": {
-  "r": "Ajustar obligatoriamente a la depuración (con 50 a 69 mL/min: 2,5 mg/kg cada 12 h).",
-  "h": "Sin ajuste.",
-  "e": "Evitar (teratógeno).",
-  "l": "Evitar.",
-  "g": "Ajustar a la función renal."
+  "r": "Depuración (mL/min) | Inducción | Mantenimiento\n≥70 | 5 mg/kg cada 12 h | 5 mg/kg cada 24 h\n50 a 69 | 2,5 mg/kg cada 12 h | 2,5 mg/kg cada 24 h\n25 a 49 | 2,5 mg/kg cada 24 h | 1,25 mg/kg cada 24 h\n10 a 24 | 1,25 mg/kg cada 24 h | 0,625 mg/kg cada 24 h\n<10 (hemodiálisis) | 1,25 mg/kg 3 veces por semana después de la diálisis | 0,625 mg/kg 3 veces por semana después de la diálisis\nEn hemodiálisis no pasar de esas dosis y darla justo después de la sesión (etiqueta).",
+  "h": "Sin datos ni ajuste específico.",
+  "e": "Evitar: teratógeno y embriotóxico en animales. Prueba de embarazo antes de iniciar. Mujeres en edad fértil: anticoncepción eficaz durante el tratamiento y al menos 30 días después; hombres: preservativo durante y al menos 90 días después.",
+  "l": "No se recomienda la lactancia durante el tratamiento.",
+  "g": "Ajustar a la depuración de creatinina."
  },
  "ci": [
-  "Neutropenia (<500) o plaquetas <25.000",
-  "Embarazo",
-  "Hipersensibilidad"
+  "Hipersensibilidad clínicamente importante (por ejemplo anafilaxia) a ganciclovir, valganciclovir o sus componentes",
+  "No se recomienda si neutrófilos <500/µL, hemoglobina <8 g/dL o plaquetas <25.000/µL"
  ],
  "fr": [
-  "Neutropenia",
-  "Anemia",
-  "Trombocitopenia",
+  "Neutropenia, anemia, trombocitopenia",
   "Fiebre",
-  "Diarrea"
+  "Diarrea, náuseas",
+  "Aumento de creatinina"
  ],
  "gr": [
-  "Mielosupresión grave",
-  "Nefrotoxicidad",
-  "Convulsiones",
-  "Efectos teratogénicos"
+  "Mielosupresión grave (neutropenia, anemia, trombocitopenia, pancitopenia, aplasia) (advertencia en recuadro)",
+  "Daño de la fertilidad, toxicidad fetal, mutagenicidad y carcinogenicidad (advertencia en recuadro)",
+  "Falla renal, sobre todo en ancianos y con nefrotóxicos",
+  "Convulsiones (más con imipenem)",
+  "Irritación grave o necrosis si se extravasa (pH 11)"
  ],
  "it": [
   [
-   "Micofenolato y zidovudina",
-   "más mielosupresión"
+   "Imipenem-cilastatina",
+   "Convulsiones; no se recomienda combinarlos."
   ],
   [
-   "Imipenem",
-   "convulsiones"
+   "Micofenolato",
+   "Más toxicidad hematológica y renal; vigilar hemograma y creatinina."
   ],
   [
-   "Fármacos nefrotóxicos",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Ciclosporina y anfotericina B",
+   "Más nefrotoxicidad; vigilar la función renal."
+  ],
+  [
+   "Zidovudina, dapsona, doxorrubicina, pentamidina, otros mielosupresores",
+   "Toxicidad sumada; usar solo si el beneficio supera el riesgo."
+  ],
+  [
+   "Probenecid",
+   "Sube los niveles de ganciclovir; puede requerir bajar la dosis."
+  ],
+  [
+   "Didanosina",
+   "Sube sus niveles; vigilar pancreatitis."
   ]
  ],
  "pres": [
-  "Vial 500 mg"
+  "Vial 500 mg (polvo liofilizado para reconstituir)",
+  "Solución lista para infusión en otros mercados"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de ganciclovir para inyección 500 mg (DailyMed, Hikma, feb 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f8219ca-6780-4131-8962-9c3fdd0a84dd",
+   "b": "indicaciones, dosis de inducción y mantenimiento, tabla renal y hemodiálisis, umbrales hematológicos, preparación, recuadro, contraindicaciones, interacciones, farmacocinética, embarazo y anticoncepción, lactancia"
+  },
+  {
+   "t": "Treatment Guideline for Infants with Congenital CMV Disease (Children's Health Queensland, versión 6.0, 2025)",
+   "u": "https://childrens.health.qld.gov.au/wp-content/uploads/PDF/ams/gdl-01005.pdf",
+   "b": "ganciclovir 6 mg/kg IV cada 12 h en neonatos, valganciclovir 16 mg/kg cada 12 h, umbrales para suspender"
+  },
+  {
+   "t": "Valganciclovir for Symptomatic Congenital Cytomegalovirus Disease (N Engl J Med, 2015)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4401811",
+   "b": "6 meses de valganciclovir mejoran la audición y el neurodesarrollo frente a 6 semanas"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Del nombre químico: «gan» de su cadena acíclica (glicerol) unida a guanina, más «ciclo» y «-vir» de antiviral. Es primo químico del aciclovir.",
+ "pk": {
+  "abs": "Solo IV (la forma oral se reemplazó por valganciclovir, su profármaco).",
+  "vm": "3,5 h con función renal normal; se alarga mucho en falla renal (etiqueta).",
+  "met": "Mínimo.",
+  "el": "Renal por filtración glomerular: cerca de 91 % sin cambios en orina. La hemodiálisis baja los niveles cerca de 50 %."
+ },
+ "mon": [
+  "Hemograma con diferencial y plaquetas frecuente, sobre todo si los neutrófilos basales son <1.000/µL (etiqueta)",
+  "Creatinina para recalcular la dosis",
+  "Carga viral de citomegalovirus semanal",
+  "Examen oftalmológico en retinitis"
+ ],
+ "pre": "Advertencia en recuadro: toxicidad hematológica, daño de la fertilidad, toxicidad fetal, mutagénesis y carcinogénesis. Manipular como citotóxico (guantes; si cae en piel lavar con agua y jabón, en ojos lavar con agua). No sustituir uno por otro el ganciclovir IV y el valganciclovir oral sin recalcular la dosis.",
+ "prep": "Vial de 500 mg de polvo: reconstituir con 10 mL de agua estéril sin conservantes (no usar agua bacteriostática con parabenos) para obtener 50 mg/mL. La solución reconstituida dura hasta 12 h a temperatura ambiente; no refrigerar ni congelar. Diluir hasta 10 mg/mL o menos en SSN, dextrosa al 5 %, Ringer o lactato de Ringer (habitual 100 mL) e infundir en 1 h. La dilución dura 24 h refrigerada (2 a 8 °C), sin congelar. Es muy alcalina (pH cercano a 11).",
+ "com": [
+  "Cytovene"
+ ],
+ "pe": [
+  "La dosis de mantenimiento es la mitad de la de inducción: 5 mg/kg una vez al día en lugar de cada 12 h.",
+  "El valganciclovir oral 900 mg cada 12 h logra exposición parecida a 5 mg/kg IV cada 12 h y permite pasar a la vía oral (según la etiqueta de valganciclovir, no abierta aquí).",
+  "La neutropenia es el efecto que más obliga a suspender; se puede apoyar con filgrastim.",
+  "En trasplante renal, recalcular la dosis cada vez que cambie la creatinina."
+ ],
  "co": {
   "q": [
    "J05AB06"

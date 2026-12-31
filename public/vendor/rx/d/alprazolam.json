@@ -3,16 +3,16 @@
  "n": "Alprazolam",
  "g": [
   "Alprazolam",
-  "Xanax"
+  "Xanax",
+  "Tafil"
  ],
  "atc": [
   "N05BA12"
  ],
- "cl": "Benzodiacepina de acción intermedia",
+ "cl": "Benzodiacepina de acción intermedia (triazolobenzodiacepina)",
  "mc": "gaba_a",
  "us": [
-  "sedacion",
-  "depresion"
+  "sedacion"
  ],
  "es": [
   "psiq",
@@ -25,56 +25,105 @@
   "depresor_snc",
   "cyp"
  ],
- "mech": "Potencia el receptor GABA-A. Inicio rápido y vida media de unas 11 h; alto potencial de dependencia y de abstinencia al suspender.",
+ "mech": "Modulador alostérico positivo del receptor GABA-A: al unirse entre las subunidades α y γ aumenta la frecuencia de apertura del canal de cloro cuando llega el GABA, y la neurona se hiperpolariza. Así reduce la ansiedad y las crisis de pánico, con sedación, relajación muscular y efecto anticonvulsivante. Inicio rápido y vida media corta a intermedia, lo que favorece la dependencia y la ansiedad de rebote entre dosis.",
  "ind": [
   {
-   "i": "Ansiedad y trastorno de pánico",
-   "a": "Ansiedad: 0,25 a 0,5 mg VO cada 8 h; máximo 4 mg al día. Pánico: 0,5 mg cada 8 h, subiendo cada 3 a 4 días."
+   "i": "Trastorno de ansiedad generalizada (tratamiento agudo, adultos)",
+   "a": "Iniciar 0,25 a 0,5 mg VO cada 8 h; ajustar cada 3 a 4 días hasta un máximo de 4 mg/día en tomas divididas. Ancianos o hepatopatía: iniciar 0,25 mg 2 o 3 veces al día. Usar la menor dosis eficaz y reevaluar la necesidad con frecuencia.",
+   "p": "No establecido en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (Xanax, 2021)"
+  },
+  {
+   "i": "Trastorno de pánico con o sin agorafobia (adultos)",
+   "a": "Iniciar 0,5 mg VO cada 8 h; subir cada 3 a 4 días no más de 1 mg/día. En los estudios se usaron 1 a 10 mg/día. Ancianos o hepatopatía: iniciar 0,25 mg 2 o 3 veces al día.",
+   "p": "No establecido en menores de 18 años (etiqueta).",
+   "pr": "Retiro: bajar no más de 0,5 mg cada 3 días (algunos requieren más lento). No suspender de golpe.",
+   "f": "Etiqueta FDA (Xanax, 2021)"
   }
  ],
  "aj": {
-  "r": "Iniciar bajo.",
-  "h": "Iniciar con 0,25 mg cada 8 a 12 h.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Iniciar con 0,25 mg cada 8 a 12 h."
+  "r": "Sin ajuste específico en la etiqueta.",
+  "h": "Iniciar 0,25 mg 2 o 3 veces al día; la vida media se alarga (≈20 h en hepatopatía alcohólica).",
+  "e": "El uso al final del embarazo puede causar sedación y síndrome de abstinencia en el recién nacido; vigilar al neonato.",
+  "l": "No se recomienda amamantar.",
+  "g": "Iniciar 0,25 mg 2 o 3 veces al día (vida media ≈16 h); más riesgo de caídas, sedación y confusión."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Glaucoma agudo de ángulo cerrado",
-  "Con ketoconazol o itraconazol"
+  "Hipersensibilidad al alprazolam o a otras benzodiacepinas",
+  "Uso con inhibidores potentes de CYP3A (ketoconazol, itraconazol), excepto ritonavir"
  ],
  "fr": [
-  "Somnolencia",
-  "Mareo",
-  "Amnesia",
-  "Fatiga"
+  "Somnolencia y sedación",
+  "Mareo, alteración de la coordinación",
+  "Amnesia y problemas de memoria",
+  "Fatiga",
+  "Disartria"
  ],
  "gr": [
-  "Dependencia y abstinencia con convulsiones",
-  "Depresión respiratoria con opioides",
-  "Caídas en ancianos"
+  "Sedación profunda, depresión respiratoria, coma y muerte con opioides (advertencia en recuadro)",
+  "Abuso, mal uso y adicción (advertencia en recuadro)",
+  "Dependencia física y abstinencia potencialmente mortal (convulsiones) al bajar rápido o suspender (advertencia en recuadro)",
+  "Depresión e ideación suicida; episodios de hipomanía o manía",
+  "Depresión respiratoria en enfermedad pulmonar"
  ],
  "it": [
   [
-   "Inhibidores potentes de CYP3A4 (azoles, ritonavir)",
-   "aumentan mucho los niveles"
+   "Opioides",
+   "Sedación profunda, depresión respiratoria y muerte: evitar la combinación; si es inevitable, dosis mínimas y vigilancia"
   ],
   [
-   "Opioides y alcohol",
-   "riesgo de depresión respiratoria"
+   "Ketoconazol, itraconazol (inhibidores potentes de CYP3A)",
+   "Contraindicados"
+  ],
+  [
+   "Ritonavir",
+   "Al iniciar juntos, dar la mitad de la dosis de alprazolam y volver a la dosis meta a los 10 a 14 días"
+  ],
+  [
+   "Otros inhibidores de CYP3A (claritromicina, fluvoxamina, diltiazem, eritromicina)",
+   "Suben los niveles: reducir la dosis"
+  ],
+  [
+   "Alcohol y otros depresores del SNC",
+   "Sumación"
   ]
  ],
  "pres": [
   "Tabletas 0,25, 0,5, 1 y 2 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Xanax (alprazolam tabletas) (FDA, Pfizer, revisión 3/2021)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018276s055lbl.pdf?",
+   "b": "advertencia en recuadro, indicaciones, dosis de ansiedad generalizada y pánico, geriatría y hepatopatía, retiro gradual, ritonavir, contraindicaciones, advertencias, embarazo, lactancia, pediatría, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Alpra-» es de fantasía y «-azolam» indica una triazolobenzodiacepina (alprazolam, triazolam, midazolam con anillo imidazol).",
+ "pk": {
+  "abs": "Oral, pico en 1 a 2 h",
+  "vm": "≈11 h en adultos sanos; ≈16 h en ancianos, ≈22 h en obesos y ≈20 h en hepatopatía alcohólica",
+  "met": "Hepático, sobre todo por CYP3A4",
+  "el": "Renal como metabolitos"
+ },
+ "mon": [
+  "Sedación y estado respiratorio, sobre todo con opioides",
+  "Señales de abuso o dependencia",
+  "Plan de retiro gradual",
+  "Ánimo e ideación suicida"
+ ],
+ "pre": "Advertencia en recuadro: riesgo con opioides (depresión respiratoria y muerte), abuso y adicción, y dependencia con abstinencia potencialmente mortal. Retira de forma gradual (no más de 0,5 mg cada 3 días). No conducir ni operar máquinas al inicio.",
+ "ant": "Flumazenil revierte la sedación de las benzodiacepinas, con riesgo de convulsiones en dependientes; no se usa de rutina en la sobredosis mixta.",
+ "pe": [
+  "Por su vida media corta da ansiedad de rebote entre dosis y abstinencia temprana: es de las benzodiacepinas más adictivas.",
+  "En el pánico se usan dosis altas, pero al suspender hay que bajar muy despacio.",
+  "Ojo con los azoles y el ritonavir: suben mucho sus niveles."
+ ],
  "co": {
   "q": [
    "N05BA12"

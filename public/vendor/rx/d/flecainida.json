@@ -1,0 +1,143 @@
+{
+ "id": "flecainida",
+ "n": "Flecainida",
+ "g": [
+  "Flecainida",
+  "flecainide",
+  "Tambocor",
+  "Apocard"
+ ],
+ "atc": [
+  "C01BC04"
+ ],
+ "cl": "Antiarrítmico clase IC (bloqueador potente de canales de sodio de disociación lenta)",
+ "mc": "antiarr_ic",
+ "us": [
+  "arritmia"
+ ],
+ "es": [
+  "cardio",
+  "medint",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "cardiotox",
+  "ajuste_renal",
+  "cyp",
+  "bradicardia"
+ ],
+ "et": "«Flecainida» deriva de su estructura: una benzamida con grupos trifluoroetoxi («fle-», de flúor) y un anillo de piperidina, con el sufijo «-ainida» que recuerda su parentesco con los anestésicos locales tipo amida (como la procainamida).",
+ "mech": "Bloquea los canales de sodio rápidos y se desprende de ellos muy lentamente, por lo que el bloqueo es más intenso a frecuencias altas (dependiente del uso). Enlentece la conducción en todo el corazón (PR y QRS más largos) con poco cambio de la repolarización. Así interrumpe las reentradas de la fibrilación auricular y de las vías accesorias. Deprime la contractilidad. En miocardio cicatrizado (posinfarto) favorece taquicardias ventriculares por reentrada: en el estudio CAST la mortalidad casi se triplicó.",
+ "pk": {
+  "abs": "Oral casi completa; la leche reduce la absorción en lactantes",
+  "vm": "≈20 h (12 a 27); más en falla renal; estado estable en 3 a 5 días",
+  "met": "Hepático, en parte por CYP2D6",
+  "el": "≈30 % sin cambio en orina; unión a proteínas ≈40 %"
+ },
+ "ind": [
+  {
+   "i": "Prevención de taquicardia supraventricular paroxística y de fibrilación o aleteo auricular paroxístico con síntomas incapacitantes, en pacientes sin cardiopatía estructural",
+   "a": "Empieza con 50 mg VO cada 12 h. Sube 50 mg dos veces al día no más de cada 4 días. Máximo 300 mg al día. En fibrilación auricular paroxística, 100 mg cada 12 h puede ser más eficaz. Asocia un bloqueador del nodo AV (betabloqueador o calcioantagonista no dihidropiridínico) por el riesgo de aleteo con conducción 1:1.\nDepuración ≤35 mL/min/1,73 m²: 100 mg una vez al día o 50 mg cada 12 h, con niveles frecuentes.",
+   "p": "Solo bajo supervisión de un cardiólogo pediatra electrofisiólogo, iniciando en hospital con monitoreo: menores de 6 meses ≈50 mg/m²/día repartidos; mayores de 6 meses hasta 100 mg/m²/día; máximo 200 mg/m²/día. Nivel valle usual de 200 a 500 ng/mL. Los cambios en la ingesta de leche alteran la absorción en lactantes.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Prevención de taquicardia ventricular sostenida que amenaza la vida (iniciar en hospital)",
+   "a": "Empieza con 100 mg VO cada 12 h, sin dosis de carga. Sube 50 mg dos veces al día cada 4 días. Máximo 400 mg al día. Falla renal leve: 100 mg cada 12 h; depuración ≤35 mL/min/1,73 m²: 100 mg una vez al día o 50 mg cada 12 h, con niveles frecuentes. Con amiodarona: reduce la dosis 50 %.",
+   "p": "Igual que en la indicación anterior, con cardiólogo pediatra.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Cardioversión farmacológica de fibrilación auricular de inicio reciente sin cardiopatía estructural, dosis única oral («pastilla en el bolsillo») (uso fuera de etiqueta, según guía ESC)",
+   "a": "200 mg VO si pesa menos de 70 kg o 300 mg si pesa 70 kg o más, en dosis única, con un bloqueador del nodo AV previo; la primera vez, bajo monitoreo en el hospital (sin verificar).",
+   "f": "Guía ESC 2024 de fibrilación auricular (sin verificar en esta revisión)"
+  }
+ ],
+ "aj": {
+  "r": "Depuración ≤35 mL/min/1,73 m²: 100 mg una vez al día o 50 mg cada 12 h; mide niveles con frecuencia y sube con cautela (la semivida se alarga). Falla renal menos grave: 100 mg cada 12 h como inicio.",
+  "h": "Evítala salvo que el beneficio supere claramente el riesgo; si se usa, mide niveles temprano y con frecuencia y sube con cautela.",
+  "e": "Úsala solo si el beneficio justifica el riesgo; se ha usado para taquiarritmias fetales bajo especialista (otras fuentes).",
+  "l": "Pasa a la leche (otras fuentes); evalúa riesgo y beneficio.",
+  "g": "Más riesgo por menor función renal; empieza bajo."
+ },
+ "ci": [
+  "Bloqueo AV de segundo o tercer grado, o bloqueo de rama derecha con hemibloqueo izquierdo, sin marcapasos",
+  "Choque cardiogénico",
+  "Hipersensibilidad a la flecainida",
+  "En la práctica: cardiopatía isquémica, infarto previo o disfunción ventricular (advertencia en recuadro, CAST)"
+ ],
+ "fr": [
+  "Mareo y visión borrosa",
+  "Disnea",
+  "Cefalea",
+  "Náuseas",
+  "Palpitaciones",
+  "Temblor"
+ ],
+ "gr": [
+  "Proarritmia ventricular mortal (sobre todo con cardiopatía estructural)",
+  "Aleteo auricular con conducción 1:1",
+  "Insuficiencia cardíaca nueva o empeorada",
+  "Bloqueo AV y disfunción sinusal",
+  "Aumento del umbral de marcapasos"
+ ],
+ "it": [
+  [
+   "Amiodarona",
+   "Sube los niveles de flecainida: reduce la dosis 50 % y mide niveles"
+  ],
+  [
+   "Digoxina",
+   "Sube modestamente la digoxina"
+  ],
+  [
+   "Propranolol y otros betabloqueadores",
+   "Suben ambos niveles; efecto inotrópico negativo aditivo"
+  ],
+  [
+   "Quinidina y otros inhibidores de CYP2D6",
+   "Suben los niveles de flecainida"
+  ],
+  [
+   "Disopiramida y verapamilo",
+   "Evítalos salvo beneficio claro (inotropismo negativo)"
+  ]
+ ],
+ "mon": [
+  "ECG al iniciar y en cada cambio: PR y QRS",
+  "Niveles valle: usual 0,2 a 1 mcg/mL (más efectos cardíacos por encima de 1 mcg/mL); obligatorios en falla renal o hepática y con amiodarona",
+  "Ecocardiograma o prueba de isquemia antes de iniciar",
+  "Creatinina y electrolitos (potasio, magnesio)"
+ ],
+ "ant": "No hay antídoto específico. Toxicidad con QRS ancho: soporte; el bicarbonato de sodio hipertónico es una medida de otras fuentes.",
+ "pre": "Advertencia en recuadro: en el estudio CAST aumentó la mortalidad en posinfarto con arritmias ventriculares asintomáticas; no la uses en arritmias que no amenazan la vida en ese grupo. No recomendada en fibrilación auricular crónica. Puede convertir la fibrilación en aleteo con conducción 1:1. Puede causar o empeorar insuficiencia cardíaca. Espera 4 días entre aumentos (estado estable).",
+ "pres": [
+  "Tabletas de 50 mg, 100 mg y 150 mg (etiqueta FDA)",
+  "En Colombia circula en tabletas de 100 mg (no verificado en INVIMA)"
+ ],
+ "com": [
+  "Tambocor",
+  "Apocard"
+ ],
+ "pe": [
+  "Solo en corazón estructuralmente sano: descarta infarto previo y fracción de eyección baja antes de iniciar.",
+  "Combínala con un betabloqueador para evitar el aleteo 1:1.",
+  "La semivida de 20 h obliga a esperar 4 días entre aumentos de dosis."
+ ],
+ "v": {
+  "d": 0,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de flecainida acetato tabletas (DailyMed, Hikma Pharmaceuticals USA, actualización 4/12/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6b78d4-8ac8-464b-bb78-ee70cbc97898",
+   "b": "indicaciones, dosis por indicación, ajuste renal y hepático, pediatría por m², niveles plasmáticos, contraindicaciones, advertencia en recuadro, interacciones, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "tobramicina",
+ "n": "Tobramicina",
+ "g": [
+  "Tobramicina",
+  "Tobramycin",
+  "Nebcina",
+  "Tobrex",
+  "TOBI"
+ ],
+ "atc": [
+  "J01GB01"
+ ],
+ "cl": "Aminoglucósido",
+ "mc": "aminoglucosido",
+ "us": [
+  "sepsis",
+  "resp",
+  "itu",
+  "abdominal",
+  "piel",
+  "osea",
+  "snc_inf"
+ ],
+ "es": [
+  "infecto",
+  "uci",
+  "medint",
+  "pediatria",
+  "neonato",
+  "neumo"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "nefrotox",
+  "ototox",
+  "ajuste_renal",
+  "alto_riesgo"
+ ],
+ "et": "La terminación «-micina» indica que viene de Streptomyces (del griego mykes, «hongo», por el aspecto de estas bacterias); se aisló de Streptomyces tenebrarius.",
+ "mech": "Se une a la subunidad 30S del ribosoma y provoca lectura errónea del ARNm: proteínas defectuosas que dañan la membrana. Es bactericida dependiente de concentración y con efecto postantibiótico, por eso se puede dar en dosis altas espaciadas. Es el aminoglucósido más activo contra Pseudomonas aeruginosa. Entra a la bacteria por un mecanismo que necesita oxígeno: no sirve contra anaerobios.",
+ "pk": {
+  "abs": "IM rápida (pico 30 a 90 min); no se absorbe por vía oral",
+  "vm": "≈2 h (sube con la falla renal)",
+  "met": "No se metaboliza",
+  "el": "Filtración glomerular casi total; la diálisis retira 25 a 70 %"
+ },
+ "ind": [
+  {
+   "i": "Infecciones graves por gérmenes sensibles: septicemia, respiratorias bajas, meningitis, intraabdominales (peritonitis), piel, huesos y tejidos blandos, IVU complicada o recurrente",
+   "a": "Infección grave: 3 mg/kg/día IV o IM en 3 dosis (1 mg/kg cada 8 h).\nQue amenaza la vida: hasta 5 mg/kg/día en 3 o 4 dosis (1,66 mg/kg cada 8 h), bajando a 3 mg/kg/día en cuanto se pueda; por encima de 5 mg/kg/día medir niveles.\nDuración habitual 7 a 10 días (más neurotoxicidad si >10 días).\nObesos: usar peso magro estimado más 40 % del exceso.\nFalla renal: carga de 1 mg/kg y luego reducir la dosis cada 8 h según depuración o alargar el intervalo (intervalo en horas ≈ creatinina sérica × 6).",
+   "p": ">1 semana de vida: 6 a 7,5 mg/kg/día en 3 o 4 dosis.\nNeonatos ≤1 semana: hasta 4 mg/kg/día en 2 dosis (cada 12 h).",
+   "k": {
+    "lo": 2,
+    "hi": 2.5,
+    "int": "cada 8 h (>1 semana de vida)",
+    "maxd": "según niveles; tope habitual de adulto 5 mg/kg/día"
+   },
+   "pr": "IV: diluir en 50 a 100 mL de salina 0,9 % o dextrosa 5 % (adulto; en niños volumen proporcional) e infundir en 20 a 60 minutos; no en menos de 20 minutos. IM: directo del frasco. No mezclar con otros fármacos (los β-lactámicos la inactivan in vitro).",
+   "f": "Etiqueta FDA (Pfizer)"
+  },
+  {
+   "i": "Fibrosis quística con infección grave (Pseudomonas)",
+   "a": "Inicio sugerido: 10 mg/kg/día IV en 4 dosis, ajustando con niveles medidos (la depuración está aumentada).",
+   "p": "Misma pauta inicial por kilo (10 mg/kg/día en 4 dosis) con niveles.",
+   "f": "Etiqueta FDA (Pfizer)"
+  }
+ ],
+ "aj": {
+  "r": "Carga de 1 mg/kg y luego:\n- Opción 1: dosis reducidas cada 8 h según depuración (≤70 mL/min) con el nomograma de la etiqueta.\n- Opción 2: dosis normal con intervalo alargado; si no hay depuración y la creatinina está estable, intervalo en horas ≈ creatinina sérica (mg/dL) × 6.\nNo usar estos métodos durante diálisis; guiar por niveles.",
+  "h": "Sin ajuste.",
+  "e": "Los aminoglucósidos pueden causar daño fetal, incluida sordera congénita; informar el riesgo.",
+  "l": "Pasa poco a la leche y casi no se absorbe por vía oral (otras fuentes).",
+  "g": "Más ototoxicidad y nefrotoxicidad; calcular depuración y medir niveles."
+ },
+ "ci": [
+  "Hipersensibilidad a cualquier aminoglucósido",
+  "Antecedente de reacción tóxica grave a aminoglucósidos (contraindicación relativa)"
+ ],
+ "fr": [
+  "Elevación de creatinina y BUN",
+  "Hipomagnesemia, hipocalcemia, hipopotasemia",
+  "Dolor en el sitio IM",
+  "Fiebre, exantema"
+ ],
+ "gr": [
+  "Ototoxicidad irreversible (coclear y vestibular), mayor con variantes mitocondriales MT-RNR1 como m.1555A>G",
+  "Nefrotoxicidad",
+  "Bloqueo neuromuscular y parálisis respiratoria (con anestésicos o relajantes)",
+  "Neurotoxicidad: parestesias, contracciones, convulsiones",
+  "Reacciones por metabisulfito en asmáticos",
+  "Diarrea por Clostridioides difficile"
+ ],
+ "it": [
+  [
+   "Otros aminoglucósidos, vancomicina, polimixina B, colistina, cisplatino",
+   "Suman nefro y neurotoxicidad; evitar"
+  ],
+  [
+   "Furosemida y ácido etacrínico",
+   "Más ototoxicidad; evitar"
+  ],
+  [
+   "Cefalosporinas",
+   "Más nefrotoxicidad"
+  ],
+  [
+   "Penicilinas y cefalosporinas en la misma solución o en falla renal grave",
+   "Inactivan la tobramicina"
+  ],
+  [
+   "Relajantes neuromusculares y anestésicos",
+   "Potencian el bloqueo neuromuscular"
+  ]
+ ],
+ "mon": [
+  "Pico ≈30 min después de la infusión IV o 1 h después de IM; valle a las 8 h o antes de la dosis",
+  "Medir tras 2 o 3 dosis y cada 3 a 4 días",
+  "Mantener niveles prolongados <12 mcg/mL; valle >2 mcg/mL sugiere acumulación; niveles terapéuticos habituales 4 a 6 mcg/mL",
+  "Creatinina, diuresis",
+  "Audición y equilibrio en tratamientos largos"
+ ],
+ "pre": "Advertencia en recuadro: ototoxicidad irreversible, nefrotoxicidad y neurotoxicidad; mayor riesgo con niveles altos, edad avanzada, dosis acumulada y falla renal previa. Precaución en neonatos, ancianos, deshidratación, miastenia gravis y parkinsonismo. Contiene metabisulfito de sodio.",
+ "ant": "No hay antídoto. Bloqueo neuromuscular: sales de calcio. Retirar con hemodiálisis en toxicidad grave.",
+ "pres": [
+  "Solución inyectable 40 mg/mL (80 mg/2 mL)",
+  "Solución inyectable 10 mg/mL (pediátrica)",
+  "Solución para nebulizar 300 mg/5 mL (TOBI)",
+  "Colirio 0,3 % (Tobrex)"
+ ],
+ "com": [
+  "Nebcina",
+  "Tobrex",
+  "TOBI"
+ ],
+ "pe": [
+  "Frente a la gentamicina, es más activa contra Pseudomonas y algo menos contra enterococo y Serratia.",
+  "Muchos hospitales usan dosis única diaria (intervalo extendido) guiada por niveles; esa pauta no se contrastó aquí.",
+  "La tobramicina nebulizada en fibrosis quística y el colirio tienen sus propias etiquetas; sus dosis no se contrastaron en esta revisión."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de tobramicina inyectable (Pfizer Labeling, Hospira, rev. may 2024)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4635",
+   "b": "advertencia en recuadro, indicaciones, dosis adulta, pediátrica, neonatal y en fibrosis quística, ajuste renal, niveles, administración, interacciones, embarazo, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30"
+}

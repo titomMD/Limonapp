@@ -46,22 +46,24 @@
  "ind": [
   {
    "i": "Dolor leve a moderado (solo, o con opioide si es moderado a grave) y fiebre",
-   "a": "≥50 kg: 1.000 mg IV (o VO) cada 6 h, o 650 mg cada 4 h. Dosis única máxima 1.000 mg, intervalo mínimo 4 h, máximo 4.000 mg al día sumando todas las vías y todos los productos. <50 kg: 15 mg/kg cada 6 h o 12,5 mg/kg cada 4 h (máximo 75 mg/kg al día).",
-   "p": "2 a 12 años: 15 mg/kg cada 6 h o 12,5 mg/kg cada 4 h; máximo 75 mg/kg al día. Fiebre en neonatos (≥32 semanas, hasta 28 días): 12,5 mg/kg cada 6 h, máximo 50 mg/kg al día. Lactantes de 29 días a 2 años: 15 mg/kg cada 6 h, máximo 60 mg/kg al día. Por vía oral las guías pediátricas usan 10 a 15 mg/kg cada 4 a 6 h (otras fuentes).",
+   "a": "≥50 kg: 1.000 mg IV o VO cada 6 h, o 650 mg cada 4 h. Dosis única máxima 1.000 mg, intervalo mínimo 4 h, máximo 4.000 mg al día sumando todas las vías y todos los productos (los fabricantes de productos de venta libre limitan a 3 a 3,25 g al día según la formulación). <50 kg: 15 mg/kg cada 6 h o 12,5 mg/kg cada 4 h (máximo 75 mg/kg al día, hasta 3.750 mg).\nAdulto mayor (StatPearls): 325 a 500 mg cada 4 h o 500 a 1.000 mg cada 6 h, máximo habitual 4 g al día; con hepatopatía o consumo de alcohol, bajar el máximo un 50 a 75 %.\nFalla renal grave (depuración ≤30 mL/min): alargar el intervalo y reducir la dosis total diaria (las fuentes no dan cifras).",
+   "p": "2 a 12 años (IV, etiqueta): 15 mg/kg cada 6 h o 12,5 mg/kg cada 4 h; dosis única máxima 15 mg/kg; máximo 75 mg/kg al día. Por vía oral StatPearls da las mismas dosis para 2 a 12 años.\nNeonatos (≥32 semanas de gestación, hasta 28 días): 12,5 mg/kg cada 6 h, máximo 50 mg/kg al día.\nLactantes de 29 días a 2 años: 15 mg/kg cada 6 h, máximo 60 mg/kg al día.\n≥13 años y <50 kg: 15 mg/kg cada 6 h o 12,5 mg/kg cada 4 h, máximo 75 mg/kg al día (hasta 3.750 mg).\nNo se encontró en las fuentes revisadas una dosis rectal específica.",
    "k": {
     "lo": 12.5,
     "hi": 15,
     "int": "cada 4 a 6 h (IV, de 2 a 12 años)",
     "maxd": "1 g por dosis y 75 mg/kg/día (4 g/día en adultos)"
-   }
+   },
+   "pr": "IV: infusión de 15 min, sin diluir (frasco de 10 mg/mL). Para dosis menores de 1.000 mg, retirar el volumen exacto calculado en mL y verificar mg frente a mL.",
+   "f": "Etiqueta FDA (Ofirmev, DailyMed) y StatPearls (ene 2024)"
   }
  ],
  "aj": {
-  "r": "En insuficiencia renal grave pueden ser necesarios intervalos más largos y menor dosis total diaria (la etiqueta no da cifras; guías: cada 6 a 8 h con depuración <10 a 30 mL/min).",
-  "h": "Contraindicado en insuficiencia hepática grave o enfermedad hepática activa grave. Con hepatopatía leve o moderada usa con precaución; muchas guías limitan a 2 a 3 g al día en hepatopatía crónica, alcoholismo o desnutrición (otras fuentes).",
-  "e": "Es el analgésico y antipirético de elección en cualquier trimestre a dosis habituales (otras fuentes; no extraído de esta etiqueta).",
-  "l": "Compatible con la lactancia (otras fuentes).",
-  "g": "Sin diferencias de seguridad; cuida la suma de productos combinados."
+  "r": "Insuficiencia renal grave (depuración ≤30 mL/min): pueden ser necesarios intervalos más largos y menor dosis total diaria; la etiqueta IV y StatPearls no dan cifras exactas.",
+  "h": "Contraindicado en insuficiencia hepática grave o enfermedad hepática activa grave. Hepatopatía leve: precaución, reducir la dosis total diaria y vigilar pruebas hepáticas (StatPearls). Con hepatopatía o consumo de alcohol, bajar el máximo diario un 50 a 75 % (StatPearls).",
+  "e": "ACOG lo considera seguro en el embarazo y es el analgésico y antipirético de elección; hay asociaciones observacionales con desenlaces del neurodesarrollo no confirmadas como causales, por eso usar la menor dosis eficaz el menor tiempo (StatPearls).",
+  "l": "Compatible con la lactancia: los niveles en la leche son mucho menores que las dosis infantiles y los efectos en el lactante son raros (StatPearls).",
+  "g": "325 a 500 mg cada 4 h o 500 a 1.000 mg cada 6 h, máximo habitual 4 g al día; cuida la suma de productos combinados (StatPearls)."
  },
  "ci": [
   "Hipersensibilidad al acetaminofén o a los excipientes de la formulación IV",
@@ -102,15 +104,17 @@
  "pre": "Advertencia en recuadro: errores de dosificación (confundir mg con mL) y hepatotoxicidad. Máximo 4 g al día en adultos (menos si hay hepatopatía, alcoholismo o desnutrición). En niños calcula por peso y revisa que no reciba otros productos con acetaminofén.",
  "pres": [
   "Solución IV 1 g/100 mL (10 mg/mL)",
-  "Tabletas 500 mg",
-  "Jarabe 120 mg/5 mL y 150 mg/5 mL; gotas 100 mg/mL; supositorios (otras fuentes)"
+  "Tabletas 500 mg (también recubiertas y cápsulas blandas de 500 mg)",
+  "Jarabe (frascos con 3 g y 3,2 g en total; concentraciones habituales 120 mg/5 mL y 150 mg/5 mL)",
+  "Solución oral (gotas) 100 mg/mL",
+  "Supositorios (no aparecen en el registro INVIMA consultado)"
  ],
  "com": [
   "Dolex",
   "Winadol"
  ],
  "pe": [
-  "La dosis tóxica de una sola toma ronda 150 mg/kg en niños y 7,5 a 10 g en adultos; el antídoto es N-acetilcisteína.",
+  "Toxicidad: rara con menos de 200 mg/kg en niños o 150 mg/kg en adultos en una sola ingesta (StatPearls); ingesta de alto riesgo ≥30 g o concentración sobre la línea de alto riesgo del nomograma. El antídoto es N-acetilcisteína.",
   "Pregunta siempre por productos gripales combinados, que también contienen acetaminofén.",
   "Para fiebre y dolor en niños, el acetaminofén y el ibuprofeno tienen eficacia parecida."
  ],
@@ -124,9 +128,14 @@
    "t": "Etiqueta de Ofirmev (acetaminofén IV) (DailyMed, Hf Acquisition Co Llc, Dba Healthfirst, Feb 24, 2020)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9a38f63a-8852-6dab-e053-2a95a90a90d6",
    "b": "dosis IV adulto, pediátrica y neonatal, contraindicaciones, advertencia de hepatotoxicidad, interacciones"
+  },
+  {
+   "t": "Acetaminophen (StatPearls, point of care, actualizado 11 ene 2024)",
+   "u": "https://www.statpearls.com/point-of-care/17074",
+   "b": "dosis orales adulto, menos de 50 kg, pediátricas, neonatales y de adulto mayor, ajuste renal y hepático, embarazo, lactancia, umbrales de toxicidad"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N02BE01"

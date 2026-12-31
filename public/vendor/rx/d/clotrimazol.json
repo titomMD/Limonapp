@@ -26,46 +26,108 @@
   "vaginal"
  ],
  "al": [],
- "mech": "Inhibe la 14α-desmetilasa de los hongos y bloquea la síntesis de ergosterol; trata micosis cutáneas y candidiasis vulvovaginal.",
+ "et": "Nombre de origen químico: el sufijo «-azol» marca a los antifúngicos azólicos (imidazoles y triazoles).",
+ "mech": "Imidazol que inhibe la 14-alfa-desmetilasa (CYP51) del hongo y bloquea la síntesis de ergosterol, componente esencial de su membrana; la membrana se vuelve permeable y el hongo deja de crecer. Activo contra dermatofitos y Candida. Por vía tópica o vaginal casi no se absorbe.",
+ "pk": {
+  "abs": "Mínima por piel y mucosa vaginal",
+  "met": "Hepático lo poco absorbido",
+  "el": "No relevante en uso tópico"
+ },
  "ind": [
   {
-   "i": "Tiña y candidiasis cutánea",
-   "a": "Aplicar crema al 1 % dos veces al día por 2 a 4 semanas."
+   "i": "Tiña de los pies y tiña del cuerpo (crema al 1 %)",
+   "a": "Lava y seca bien la zona; aplica una capa fina cada 12 h (mañana y noche) por 4 semanas. Consulta si no mejora en 4 semanas. No sirve en cuero cabelludo ni uñas.",
+   "p": "Igual desde 2 años, con supervisión de un adulto. En menores de 2 años solo por indicación médica (etiqueta de venta libre).",
+   "f": "Etiqueta OTC (DailyMed, Mohnark 2025)"
   },
   {
-   "i": "Candidiasis vulvovaginal",
-   "a": "Crema al 1 % 5 g por 7 días o óvulo de 500 mg en dosis única."
+   "i": "Tiña inguinal (crema al 1 %)",
+   "a": "Capa fina cada 12 h por 2 semanas. Consulta si no mejora en 2 semanas.",
+   "p": "Igual desde 2 años; en menores de 2 años solo por indicación médica.",
+   "f": "Etiqueta OTC (DailyMed, Bayer 2025 y Mohnark 2025)"
+  },
+  {
+   "i": "Candidiasis vulvovaginal no complicada",
+   "a": "Crema vaginal al 1 % (50 mg por aplicador): un aplicador lleno al acostarse por 7 noches seguidas. Para el prurito externo, una capa fina en la vulva hasta 2 veces al día por hasta 7 días.\nTableta vaginal de 500 mg: una sola tableta en la noche, introducida profundo en la vagina en decúbito supino con las rodillas algo flexionadas. Si no se disuelve, considera la crema vaginal.\nConsulta si no mejora en 3 días, si dura más de 7 días o si recae en menos de 2 meses. Las presentaciones de 100 y 200 mg siguen su propio inserto.",
+   "p": "Desde 12 años; en menores de 12 años según el médico (etiquetas).",
+   "pr": "Evita tampones, duchas vaginales, espermicidas y relaciones vaginales durante el tratamiento. En las últimas 4 a 6 semanas del embarazo no uses el aplicador: introduce la tableta con el dedo tras lavarte las manos.",
+   "f": "Etiqueta OTC (DailyMed, Walgreens 2026); ficha técnica Gine-Canestén 500 mg (CIMA, Bayer 2022)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
+  "r": "Sin ajuste (absorción mínima).",
   "h": "Sin ajuste.",
-  "e": "Seguro de uso tópico.",
-  "l": "Compatible.",
+  "e": "Se puede usar en el embarazo bajo supervisión del profesional de salud; en las últimas 4 a 6 semanas, sin aplicador (ficha técnica).",
+  "l": "Compatible con la lactancia: la absorción sistémica es mínima (ficha técnica).",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad a azoles"
+  "Hipersensibilidad al clotrimazol, a otros imidazoles o a algún excipiente"
  ],
  "fr": [
-  "Ardor",
-  "Eritema",
-  "Prurito"
+  "Ardor leve, prurito o irritación local",
+  "Eritema"
  ],
  "gr": [
-  "Irritación local"
+  "Reacción alérgica local o generalizada (rara)"
  ],
+ "it": [
+  [
+   "Condones y diafragmas de látex",
+   "La crema o tableta vaginal puede reducir su eficacia y seguridad durante el tratamiento"
+  ],
+  [
+   "Tacrolimus o sirolimus orales",
+   "Con clotrimazol vaginal se han descrito aumentos de sus niveles (otras fuentes)"
+  ]
+ ],
+ "mon": [
+  "Mejoría a los 3 días (vaginal), 2 semanas (tiña inguinal) o 4 semanas (pies y cuerpo)"
+ ],
+ "ant": "No aplica.",
+ "pre": "Antes de tratar por primera vez un flujo vaginal confirma el diagnóstico: dolor pélvico, fiebre, flujo fétido, recurrencias frecuentes, diabetes, inmunosupresión o VIH requieren valoración médica.",
  "pres": [
   "Crema 1 %",
-  "Óvulos 100, 200 y 500 mg"
+  "Crema vaginal 1 %",
+  "Tabletas u óvulos vaginales 100, 200 y 500 mg"
+ ],
+ "com": [
+  "Canesten",
+  "Gine-Canestén",
+  "Lotrimin"
+ ],
+ "pe": [
+  "El tratamiento de la tiña debe seguir aunque los síntomas mejoren antes: la duración completa evita recaídas.",
+  "Si la pareja tiene síntomas, también debe tratarse (ficha técnica)."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Clotrimazol crema 1 %, información de venta libre (DailyMed, Mohnark Pharmaceuticals, jul 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3b83f3f-9349-fb75-e053-2995a90acb65",
+   "b": "aplicación y duración en tiña de los pies, del cuerpo e inguinal; edad"
+  },
+  {
+   "t": "Lotrimin AF crema para tiña inguinal (DailyMed, Bayer HealthCare, dic 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9536683-3f32-4c71-9b6a-70f8611e3dcf",
+   "b": "tiña inguinal 2 semanas"
+  },
+  {
+   "t": "Clotrimazol crema vaginal 1 % de 7 días (DailyMed, Walgreens, jun 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ca79361-6608-4eda-ba5b-16c28eb6c019",
+   "b": "dosis vaginal y externa, advertencias, edad"
+  },
+  {
+   "t": "Ficha técnica Gine-Canestén 500 mg comprimido vaginal (CIMA AEMPS, Bayer Hispania, feb 2022)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/56755/FT_56755.html",
+   "b": "dosis única de 500 mg, contraindicaciones, látex, embarazo, lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "D01AC01"

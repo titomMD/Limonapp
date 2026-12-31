@@ -35,24 +35,38 @@
  "et": "«Opioide» viene de «opio» (griego opion, «jugo de amapola») + «-oide», «parecido a»: cualquier sustancia que actúe sobre los receptores que activa la morfina.",
  "mech": "Doble acción: es un agonista débil del receptor opioide μ (sobre todo por su metabolito O-desmetil-tramadol, formado por CYP2D6) y además inhibe la recaptación de noradrenalina y serotonina, dos vías que modulan el dolor descendente. Por eso aguanta dolor moderado, pero baja el umbral convulsivo y puede causar síndrome serotoninérgico.",
  "pk": {
-  "abs": "Oral ≈75 % (otras fuentes)",
-  "vm": "5 a 6 h; metabolito activo M1 ≈7 h (otras fuentes)",
+  "abs": "Oral alrededor de 75 % (sin verificar en las fichas leídas)",
+  "vm": "5 a 6 h; metabolito activo M1 alrededor de 7 h; 11 h con depuración de creatinina menor de 5 mL/min (AEMPS)",
   "met": "Hepático: CYP2D6 forma M1 (activo) y CYP3A4",
   "el": "Renal"
  },
  "ind": [
   {
-   "i": "Dolor lo bastante intenso como para requerir un opioide y en el que otras opciones no bastan (solo adultos según la etiqueta)",
-   "a": "Etiqueta (oral): para evitar efectos adversos puede empezarse con 25 mg al día y subir 25 mg cada 3 días hasta 100 mg al día (25 mg cuatro veces al día); luego subir 50 mg al día cada 3 días hasta 200 mg al día (50 mg cuatro veces al día). Después, 50 a 100 mg cada 4 a 6 h según el dolor, máximo 400 mg al día. IV o IM: no figura en esta etiqueta; en Colombia se usa 50 a 100 mg cada 6 a 8 h (otras fuentes; no contrastado aquí).",
-   "p": "Contraindicado en menores de 12 años y, en menores de 18, después de amigdalectomía o adenoidectomía. La etiqueta desaconseja su uso entre 12 y 18 años con obesidad, apnea del sueño o enfermedad pulmonar grave."
+   "i": "Dolor moderado a intenso que requiere opioide por vía oral (adultos según la etiqueta FDA)",
+   "a": "Etiqueta FDA (tabletas): para mejorar la tolerancia puede empezarse con 25 mg al día y subir 25 mg cada 3 días hasta 100 mg al día (25 mg cuatro veces al día); luego subir 50 mg al día cada 3 días hasta 200 mg al día (50 mg cuatro veces al día). Después, 50 a 100 mg cada 4 a 6 h según el dolor; máximo 400 mg al día. Depuración de creatinina menor de 30 mL/min: cada 12 h y máximo 200 mg al día. Cirrosis: 50 mg cada 12 h.",
+   "p": "Etiqueta FDA: contraindicado en menores de 12 años y en menores de 18 después de amigdalectomía o adenoidectomía; desaconsejado entre 12 y 18 años con obesidad, apnea obstructiva del sueño o enfermedad pulmonar grave (riesgo de metabolismo ultrarrápido por CYP2D6). La ficha AEMPS de las gotas y la ampolla sí lo autoriza desde 1 año (ver la indicación parenteral).",
+   "f": "Etiqueta FDA (DailyMed, Rising, oct 2026)"
+  },
+  {
+   "i": "Dolor moderado a intenso por vía IV, IM o SC (posoperatorio, trauma, cólico)",
+   "a": "Adultos y mayores de 12 años: 50 a 100 mg cada 6 a 8 h, ajustando según la respuesta; máximo 400 mg al día salvo circunstancias especiales (la ficha menciona que se han tolerado 800 mg al día en el posoperatorio). Mayores de 75 años: puede alargarse el intervalo. Falla renal o hepática grave: no se recomienda la forma inyectable; en grados menores, alargar el intervalo. No darlo más tiempo del necesario.",
+   "p": "Ficha AEMPS: niños mayores de 1 año, dosis única de 1 a 2 mg/kg; máximo 8 mg/kg al día o 400 mg al día, lo que sea menor. La etiqueta FDA lo contraindica en menores de 12 años: elegir otra opción si se puede.",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "cada 6 a 8 h (mayores de 1 año, ficha AEMPS)",
+    "maxd": "Máximo 8 mg/kg al día o 400 mg al día, lo que sea menor"
+   },
+   "pr": "Inyectar IV lentamente o diluir para infusión: de 25 mg/mL (ampolla de 100 mg en 2 mL más 2 mL) a 5 mg/mL (2 mL más 18 mL). Compatible 5 días con NaCl 0,9 % o 0,18 %, DAD 5 %, glucosa 4 % y lactato de Ringer (lactato sódico compuesto); 24 h con bicarbonato 4,2 % y Ringer. Incompatible en la misma jeringa o línea con diazepam, diclofenaco, indometacina, midazolam, piroxicam y fenilbutazona.",
+   "f": "Ficha técnica AEMPS (Mabron inyectable, 05/2024)"
   }
  ],
  "aj": {
-  "r": "Insuficiencia renal grave (depuración de creatinina <30 mL/min): intervalo cada 12 h y máximo 200 mg al día.",
-  "h": "Insuficiencia hepática grave: 50 mg cada 12 h.",
-  "e": "Evítalo si puedes: el uso prolongado produce síndrome de abstinencia neonatal.",
-  "l": "Pasa a la leche; se desaconseja en lactancia por riesgo de depresión respiratoria en el lactante (otras fuentes).",
-  "g": "Mayores de 75 años: máximo 300 mg al día (otras fuentes, de etiquetas anteriores)."
+  "r": "Etiqueta FDA (oral): depuración de creatinina menor de 30 mL/min, intervalo cada 12 h y máximo 200 mg al día. Ficha AEMPS (inyectable): alargar el intervalo en falla renal; no recomendado en falla renal grave. Se elimina muy poco por hemodiálisis.",
+  "h": "Etiqueta FDA: cirrosis, 50 mg cada 12 h. Ficha AEMPS: no recomendado el inyectable en falla hepática grave.",
+  "e": "Evítalo si puedes: el uso prolongado produce síndrome de abstinencia neonatal; la ficha AEMPS dice que no debe usarse en el embarazo por falta de datos.",
+  "l": "Ficha AEMPS: no usar durante la lactancia o suspenderla durante el tratamiento; tras una dosis única en general no hace falta interrumpirla. La etiqueta FDA desaconseja la lactancia por riesgo de sedación y depresión respiratoria en el lactante.",
+  "g": "Ficha AEMPS: hasta los 75 años sin falla renal o hepática no suele hacer falta ajuste; por encima de 75 años la eliminación se prolonga y puede alargarse el intervalo."
  },
  "ci": [
   "Menores de 12 años",
@@ -61,7 +75,10 @@
   "Asma aguda o grave sin monitoreo ni equipo de reanimación",
   "Obstrucción digestiva conocida o sospechada, incluido el íleo paralítico",
   "Hipersensibilidad al tramadol o a opioides",
-  "Uso de IMAO o dentro de los 14 días previos"
+  "Uso de IMAO o dentro de los 14 días previos",
+  "Intoxicación aguda por alcohol, hipnóticos, analgésicos centrales, opioides o psicotrópicos (AEMPS)",
+  "Epilepsia no controlada (AEMPS)",
+  "Tratamiento de la abstinencia de opioides (AEMPS)"
  ],
  "fr": [
   "Mareo",
@@ -130,7 +147,7 @@
  ],
  "v": {
   "d": 1,
-  "f": 1,
+  "f": 0,
   "s": 1
  },
  "src": [
@@ -138,9 +155,14 @@
    "t": "Etiqueta de tramadol clorhidrato (tabletas) (DailyMed, Rising Pharma Holdings, Inc., Oct 23, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5852b90-e415-47ef-8f73-87266b58e033",
    "b": "dosis oral, titulación, ajuste renal y hepático, contraindicaciones, interacciones"
+  },
+  {
+   "t": "Ficha técnica Mabron 100 mg/2 mL solución inyectable y para perfusión (tramadol; AEMPS CIMA, revisión 05/2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/88746/FT_88746.html",
+   "b": "dosis IV, IM y SC en adultos y niños mayores de 1 año, ancianos, falla renal y hepática, dilución, compatibilidades, contraindicaciones, embarazo y lactancia"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N02AX02"

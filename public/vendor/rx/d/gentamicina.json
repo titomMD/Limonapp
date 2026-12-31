@@ -48,7 +48,27 @@
     "lo": 2,
     "hi": 2.5,
     "int": "cada 8 h (lactantes y niños; pico objetivo 4 a 6 mcg/mL)"
-   }
+   },
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "IV: diluye en 50 a 200 mL de SSN 0,9 % o DAD 5 % e infunde en 30 min a 2 h (etiqueta de la forma en ampolla; otras fuentes). También IM."
+  },
+  {
+   "i": "Enfermedad pélvica inflamatoria hospitalizada (con clindamicina) (uso según CDC 2021)",
+   "a": "2 mg/kg IV o IM de carga y luego 1,5 mg/kg cada 8 h; se puede sustituir por 3 a 5 mg/kg una vez al día. Con clindamicina 900 mg IV cada 8 h.",
+   "p": "Adolescentes: igual que adultos.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Gonorrea no complicada en alergia a cefalosporinas (uso fuera de etiqueta, según CDC 2021)",
+   "a": "240 mg IM dosis única más azitromicina 2 g VO dosis única.",
+   "p": "No aplica.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Endocarditis de válvula protésica por S. aureus (sinergia, con vancomicina y rifampicina) (uso fuera de etiqueta, según IDSA SAMR 2011)",
+   "a": "1 mg/kg IV cada 8 h por 2 semanas, junto con vancomicina y rifampicina 300 mg cada 8 h por al menos 6 semanas. Ajusta por función renal y niveles.",
+   "p": "No aplica en esta guía.",
+   "f": "IDSA SAMR 2011"
   }
  ],
  "aj": {
@@ -128,9 +148,19 @@
    "t": "Etiqueta de gentamicina en cloruro de sodio 0,9 % (IV) (DailyMed, Baxter Healthcare Corporation, Oct 09, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=449c9a41-d61e-49fd-b5e3-d76f74b92acf",
    "b": "dosis adulto y pediátrica, ajuste renal, advertencias, interacciones, embarazo"
+  },
+  {
+   "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
+   "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
+   "b": "gentamicina en EPI hospitalizada y en gonorrea con alergia a cefalosporinas"
+  },
+  {
+   "t": "IDSA Guidelines on the Treatment of MRSA Infections in Adults and Children (Liu y cols. 2011; resumen en Am Fam Physician 2011;84:455)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/0815/p455.html",
+   "b": "dosis de daptomicina, rifampicina adyuvante, gentamicina en endocarditis protésica, clindamicina y TMP-SMX en infección por SAMR"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01GB03"

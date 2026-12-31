@@ -32,22 +32,62 @@
  "mech": "Inhibe la ADN girasa y la topoisomerasa IV. Muy activo contra neumococo, atípicos y anaerobios; poca actividad contra Pseudomonas. No alcanza concentraciones útiles en la orina.",
  "ind": [
   {
-   "i": "Neumonía adquirida en la comunidad, sinusitis y piel complicada",
-   "a": "400 mg VO o IV cada 24 h."
+   "i": "Neumonía adquirida en la comunidad (incluye neumococo multirresistente y atípicos)",
+   "a": "400 mg VO o IV cada 24 h (no cambia al pasar de IV a VO). Por 7 a 14 días.",
+   "p": "No aprobado en menores de 18 años (etiqueta): artropatía en animales jóvenes; en un ensayo pediátrico de infección intraabdominal la curación fue menor que con el comparador y el efecto adverso más frecuente fue la prolongación del QT.",
+   "pr": "IV: infunde en 60 min; nunca en bolo ni infusión rápida. Solo IV (no IM, intratecal ni subcutáneo).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección de piel y tejidos blandos no complicada (SAMS, S. pyogenes)",
+   "a": "400 mg VO o IV cada 24 h (no cambia al pasar de IV a VO). Por 7 días.",
+   "p": "No aprobado en menores de 18 años (etiqueta): artropatía en animales jóvenes; en un ensayo pediátrico de infección intraabdominal la curación fue menor que con el comparador y el efecto adverso más frecuente fue la prolongación del QT.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección de piel y tejidos blandos complicada (incluye SAMS, E. coli, Klebsiella, Enterobacter)",
+   "a": "400 mg VO o IV cada 24 h (no cambia al pasar de IV a VO). Por 7 a 21 días.",
+   "p": "No aprobado en menores de 18 años (etiqueta): artropatía en animales jóvenes; en un ensayo pediátrico de infección intraabdominal la curación fue menor que con el comparador y el efecto adverso más frecuente fue la prolongación del QT.",
+   "pr": "IV: infunde en 60 min; nunca en bolo ni infusión rápida. Solo IV (no IM, intratecal ni subcutáneo).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Infección intraabdominal complicada (incluye abscesos)",
+   "a": "400 mg VO o IV cada 24 h (no cambia al pasar de IV a VO). Por 5 a 14 días.",
+   "p": "No aprobado en menores de 18 años (etiqueta): artropatía en animales jóvenes; en un ensayo pediátrico de infección intraabdominal la curación fue menor que con el comparador y el efecto adverso más frecuente fue la prolongación del QT.",
+   "pr": "IV: infunde en 60 min; nunca en bolo ni infusión rápida. Solo IV (no IM, intratecal ni subcutáneo).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Peste (Yersinia pestis) neumónica o septicémica: tratamiento y profilaxis",
+   "a": "400 mg VO o IV cada 24 h (no cambia al pasar de IV a VO). Por 10 a 14 días; inicia lo antes posible tras la exposición sospechada o confirmada.",
+   "p": "No aprobado en menores de 18 años (etiqueta): artropatía en animales jóvenes; en un ensayo pediátrico de infección intraabdominal la curación fue menor que con el comparador y el efecto adverso más frecuente fue la prolongación del QT.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Sinusitis bacteriana aguda y exacerbación bacteriana aguda de bronquitis crónica (solo si no hay otra opción)",
+   "a": "400 mg VO o IV cada 24 h (no cambia al pasar de IV a VO). Sinusitis 10 días; bronquitis 5 días.",
+   "p": "No aprobado en menores de 18 años (etiqueta): artropatía en animales jóvenes; en un ensayo pediátrico de infección intraabdominal la curación fue menor que con el comparador y el efecto adverso más frecuente fue la prolongación del QT.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Tuberculosis resistente (esquema BPaLM) y tuberculosis sensible en esquema de 4 meses (uso fuera de etiqueta, según OMS)",
+   "a": "BPaLM (TB resistente a rifampicina): moxifloxacino 400 mg VO al día con bedaquilina, pretomanid 200 mg al día y linezolid 600 mg al día; no se ajusta la dosis de moxifloxacino ni se cambia por levofloxacino.\nTB pulmonar sensible desde 12 años: esquema de 4 meses 2HPMZ/2HPM (isoniazida, rifapentina, moxifloxacino y pirazinamida); las dosis exactas están en la guía OMS (sin verificar en esta ficha).",
+   "p": "Esquema de 4 meses de la OMS desde 12 años; en menores se usa en TB resistente con dosis por peso según la OMS (sin verificar).",
+   "f": "OMS (manual operativo de TB)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Evitar en Child-Pugh C.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Más riesgo de tendinopatía y QT."
+  "r": "Sin ajuste, ni en hemodiálisis ni en diálisis peritoneal.",
+  "h": "Sin ajuste de dosis en la etiqueta, pero usa con precaución: la hepatopatía produce alteraciones metabólicas que prolongan el QT.",
+  "e": "Evítalo si hay alternativa: datos limitados en humanos y toxicidad en animales (otras fuentes).",
+  "l": "Evítalo durante la lactancia si hay alternativa (otras fuentes).",
+  "g": "Más riesgo de rotura de tendón (sobre todo con corticoides) y de QT largo; sin ajuste de dosis."
  },
  "ci": [
-  "Hipersensibilidad a quinolonas",
-  "QT largo",
-  "Antecedente de tendinopatía por quinolonas",
-  "Miastenia gravis (relativa)"
+  "Hipersensibilidad al moxifloxacino o a cualquier quinolona",
+  "Evitar en miastenia gravis (empeora la debilidad; recuadro de advertencia)",
+  "Evitar con QT largo, hipopotasemia no corregida o antiarrítmicos IA o III"
  ],
  "fr": [
   "Náuseas",
@@ -56,38 +96,85 @@
   "Cefalea"
  ],
  "gr": [
-  "Prolongación del QT",
-  "Rotura de tendón",
-  "Neuropatía periférica y efectos en el SNC",
-  "Aneurisma o disección de aorta",
+  "Reacciones incapacitantes y potencialmente irreversibles: tendinitis y rotura de tendón, neuropatía periférica, efectos en el SNC (recuadro de advertencia)",
+  "Exacerbación de miastenia gravis (recuadro)",
+  "Prolongación del QT y torsades de pointes",
+  "Convulsiones, psicosis, hipertensión intracraneal",
+  "Reacciones cutáneas graves, falla hepática, alteraciones hematológicas",
+  "Anafilaxia",
+  "Aneurisma y disección de aorta",
   "Colitis por C. difficile",
-  "Disglucemia"
+  "Hipoglucemia e hiperglucemia",
+  "Fotosensibilidad"
  ],
  "it": [
   [
-   "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Antiácidos, sucralfato, multivitamínicos con hierro, zinc, magnesio o aluminio",
+   "Bajan la absorción: da el moxifloxacino 4 h antes u 8 h después"
   ],
   [
-   "Antiácidos, hierro y zinc",
-   "bajan la absorción"
+   "Warfarina",
+   "Sube el efecto anticoagulante; vigila INR"
+  ],
+  [
+   "Antidiabéticos (sulfonilureas, insulina)",
+   "Hipo o hiperglucemia; vigila glucemia"
+  ],
+  [
+   "Antiarrítmicos IA y III y otros que prolongan el QT",
+   "Efecto aditivo; evita"
+  ],
+  [
+   "AINE",
+   "Más estimulación del SNC y convulsiones"
   ],
   [
    "Corticoides",
-   "más riesgo de tendinopatía"
+   "Más riesgo de rotura de tendón"
   ]
  ],
  "pres": [
   "Tabletas 400 mg",
-  "Bolsa IV 400 mg/250 mL"
+  "Bolsa IV 400 mg/250 mL (1,6 mg/mL)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Avelox (moxifloxacino tabletas e inyección) (FDA accessdata, revisada 7/2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021085s069%2C021277s065lbl.pdf",
+   "b": "indicaciones, dosis y duración por infección, infusión, compatibilidad, ajuste renal y hepático, contraindicación, recuadro de advertencia, interacciones, uso pediátrico"
+  },
+  {
+   "t": "OMS, manual operativo de TB: 4.2.1 BPaLM regimen (TB Knowledge Sharing Platform)",
+   "u": "https://tbksp.who.int/en/node/2483",
+   "b": "dosis de moxifloxacino y del resto del esquema BPaLM"
+  },
+  {
+   "t": "OMS: Treatment of DS-TB using 4-month regimens (TB Knowledge Sharing Platform)",
+   "u": "https://tbksp.who.int/en/node/1926",
+   "b": "esquema 2HPMZ/2HPM para TB sensible desde 12 años"
+  },
+  {
+   "t": "Etiqueta de Avelox (moxifloxacino tabletas e inyección) (FDA accessdata, revisada 7/2025)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021085s069%2C021277s065lbl.pdf",
+   "b": "indicaciones, dosis y duración por infección, infusión, compatibilidad, ajuste renal y hepático, contraindicación, recuadro de advertencia, interacciones, uso pediátrico"
+  },
+  {
+   "t": "OMS, manual operativo de TB: 4.2.1 BPaLM regimen (TB Knowledge Sharing Platform)",
+   "u": "https://tbksp.who.int/en/node/2483",
+   "b": "dosis de moxifloxacino y del resto del esquema BPaLM"
+  },
+  {
+   "t": "OMS: Treatment of DS-TB using 4-month regimens (TB Knowledge Sharing Platform)",
+   "u": "https://tbksp.who.int/en/node/1926",
+   "b": "esquema 2HPMZ/2HPM para TB sensible desde 12 años"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J01MA14"
@@ -96,5 +183,18 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Bolsa premezclada 400 mg/250 mL lista para usar; un solo uso, desecha el sobrante. No agregues otros fármacos a la bolsa ni por la misma vía; si compartes la línea, lávala antes y después. Compatible con SSN 0,9 %, DAD 5 % y 10 %, agua estéril y lactato de Ringer.",
+ "pre": "Recuadro de advertencia de la FDA: tendinitis y rotura de tendón, neuropatía periférica, efectos en el SNC y exacerbación de miastenia gravis. Resérvalo en sinusitis y bronquitis para quien no tenga otra opción. No sirve para infecciones urinarias (poca concentración en orina).",
+ "mon": [
+  "EKG (QT) si hay cardiopatía, hipopotasemia o fármacos que prolongan el QT",
+  "Glucemia en diabéticos",
+  "Dolor tendinoso, parestesias o síntomas neuropsiquiátricos (suspender)"
+ ],
+ "et": "«Moxifloxacino» une -floxacino (sufijo de las fluoroquinolonas: flúor + ácido oxolínico, la quinolona de la que derivan) y un prefijo distintivo (moxi-) que lo diferencia de las demás de la familia.",
+ "pe": [
+  "Es la quinolona con mejor cobertura de anaerobios y la que más prolonga el QT.",
+  "No la uses para infección urinaria: casi no se elimina por orina.",
+  "No necesita ajuste renal, a diferencia de cipro y levofloxacino."
+ ]
 }

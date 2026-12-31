@@ -26,23 +26,42 @@
   "hiponatremia",
   "ajuste_renal"
  ],
- "mech": "Profármaco que se convierte en un metabolito activo (monohidroxi). Bloquea los canales de sodio con menos inducción enzimática y menos reacciones adversas que la carbamazepina.",
+ "mech": "Profármaco: se reduce casi por completo a su metabolito activo 10-monohidroxi (MHD, licarbazepina), que bloquea los canales de sodio dependientes de voltaje y limita los disparos repetitivos. Comparada con la carbamazepina, no forma epóxido y es un inductor enzimático más débil (sobre todo de CYP3A4, relevante para anticonceptivos).",
  "ind": [
   {
-   "i": "Epilepsia focal",
-   "a": "Iniciar con 300 mg VO cada 12 h; subir 300 mg por semana hasta 600 a 1.200 mg cada 12 h (máximo 2.400 mg al día).",
-   "p": "Mayores de 4 años: 8 a 10 mg/kg al día en 2 tomas; mantenimiento según el peso."
+   "i": "Crisis de inicio focal: tratamiento adyuvante (adultos y niños de 2 a 16 años)",
+   "a": "600 mg al día VO en 2 tomas (300 mg cada 12 h). Subir hasta 600 mg al día cada semana. Dosis recomendada 1.200 mg al día; dosis mayores fueron algo más eficaces pero mal toleradas (efectos en SNC). Máximo 2.400 mg al día.",
+   "p": "4 a 16 años: inicio 8 a 10 mg/kg/día en 2 tomas, en general sin pasar de 600 mg al día; meta en 2 semanas según peso: 20 a 29 kg 900 mg al día; 29,1 a 39 kg 1.200 mg al día; más de 39 kg 1.800 mg al día.\n2 a menos de 4 años: inicio 8 a 10 mg/kg/día en 2 tomas (sin pasar de 600 mg al día); con menos de 20 kg se puede iniciar con 16 a 20 mg/kg/día; llegar al mantenimiento en 2 a 4 semanas, máximo 60 mg/kg/día.",
+   "k": {
+    "lo": 4,
+    "hi": 5,
+    "int": "cada 12 h (inicio 8 a 10 mg/kg/día)",
+    "maxd": "inicio máximo 600 mg/día; mantenimiento según peso (máximo 60 mg/kg/día de 2 a 4 años)"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Crisis de inicio focal: monoterapia (adultos y niños de 4 a 16 años)",
+   "a": "Inicio de monoterapia: 300 mg cada 12 h; subir 300 mg al día cada 3 días hasta 1.200 mg al día.\nConversión a monoterapia: 600 mg al día en 2 tomas mientras se retira el otro antiepiléptico en 3 a 6 semanas; subir 600 mg al día cada semana hasta máximo 2.400 mg al día (1.200 mg al día fue eficaz en un estudio).",
+   "p": "4 a 16 años: inicio 8 a 10 mg/kg/día en 2 tomas; subir 5 mg/kg/día cada 3 días hasta la meta por peso, por ejemplo: 20 kg 600 a 900 mg al día; 40 kg 900 a 1.500 mg al día; 60 kg 1.200 a 2.100 mg al día; 70 kg 1.500 a 2.100 mg al día. En conversión: subir hasta 10 mg/kg/día cada semana y retirar el otro fármaco en 3 a 6 semanas.",
+   "k": {
+    "lo": 4,
+    "hi": 5,
+    "int": "cada 12 h (inicio 8 a 10 mg/kg/día)",
+    "maxd": "según la tabla por peso de la etiqueta"
+   },
+   "f": "Etiqueta FDA (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Con depuración <30 mL/min: iniciar con la mitad de la dosis.",
-  "h": "Sin ajuste en hepatopatía leve a moderada.",
-  "e": "Datos limitados; riesgo de malformaciones.",
-  "l": "Evitar o vigilar.",
-  "g": "Iniciar bajo."
+  "r": "Depuración menor de 30 mL/min: iniciar con la mitad, 300 mg al día en 2 tomas, y subir despacio (etiqueta).",
+  "h": "Sin ajuste en hepatopatía leve a moderada; no estudiada en la grave (otras fuentes; no contrastado aquí).",
+  "e": "Los datos en humanos (cohorte nórdica y registro internacional) no muestran más malformaciones mayores con la exposición en el primer trimestre, con limitaciones. El MHD baja en el embarazo: vigilar hasta el posparto.",
+  "l": "La oxcarbazepina y el MHD pasan a la leche; efectos en el lactante desconocidos: ponderar riesgo y beneficio.",
+  "g": "Más riesgo de hiponatremia; ajustar por función renal."
  },
  "ci": [
-  "Hipersensibilidad a oxcarbazepina o eslicarbazepina"
+  "Hipersensibilidad a la oxcarbazepina, a sus componentes o a la eslicarbazepina"
  ],
  "fr": [
   "Mareo",
@@ -52,35 +71,66 @@
   "Cefalea"
  ],
  "gr": [
-  "Hiponatremia",
-  "Reacciones cutáneas graves",
-  "Reacción cruzada con carbamazepina en cerca de 25 a 30 %"
+  "Hiponatremia (sodio menor de 125 mmol/L en 2,5 %, sobre todo en los 3 primeros meses)",
+  "Stevens-Johnson y NET (más riesgo con HLA-B*1502)",
+  "DRESS e hipersensibilidad multiorgánica",
+  "Reacción cruzada en 25 a 30 % de los alérgicos a la carbamazepina",
+  "Ideación suicida",
+  "Convulsiones por retiro brusco"
  ],
  "it": [
   [
-   "Anticonceptivos hormonales",
-   "pueden fallar"
+   "Anticonceptivos con etinilestradiol o levonorgestrel",
+   "Menor eficacia: agregar o cambiar a un método no hormonal"
   ],
   [
    "Fenitoína",
-   "aumenta sus niveles"
+   "Sube con dosis de oxcarbazepina mayores de 1.200 mg al día; medir niveles y bajar fenitoína"
   ],
   [
-   "Inductores (carbamazepina, fenobarbital)",
-   "bajan los niveles"
+   "Inductores (rifampicina, carbamazepina, fenitoína, fenobarbital)",
+   "Bajan el MHD 25 a 49 %"
+  ],
+  [
+   "Otros fármacos que bajan el sodio (diuréticos, ISRS, desmopresina)",
+   "Más hiponatremia"
   ]
  ],
  "pres": [
-  "Tabletas 300 y 600 mg",
+  "Tabletas 300 y 600 mg (también hay 150 mg)",
   "Suspensión oral 60 mg/mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de oxcarbazepina tabletas (DailyMed, Breckenridge, reempacado por Major Pharmaceuticals, abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=567c0777-9bc5-45a9-ba25-959dd76d0e05",
+   "b": "indicaciones, dosis de adulto y pediátricas por peso, ajuste renal, advertencias, embarazo, lactancia, interacciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Oxcarbazepina» es la carbamazepina con un grupo «oxo» (cetona) en la posición 10: oxo + carbazepina.",
+ "pk": {
+  "abs": "Oral completa, con o sin comida",
+  "vm": "Oxcarbazepina ≈2 h; MHD ≈9 h (otras fuentes)",
+  "met": "Reducción citosólica hepática a MHD; glucuronidación",
+  "el": "Renal (por eso se ajusta en insuficiencia renal)"
+ },
+ "mon": [
+  "Sodio sérico, sobre todo en los 3 primeros meses y con otros fármacos hiponatremiantes",
+  "Erupción y síntomas de hipersensibilidad",
+  "HLA-B*1502 en ascendencia asiática antes de iniciar",
+  "Estado de ánimo"
+ ],
+ "pe": [
+  "Si el paciente fue alérgico a la carbamazepina, 1 de cada 4 reacciona también a la oxcarbazepina.",
+  "La hiponatremia es su efecto adverso de laboratorio más típico: pide sodio si hay confusión, cefalea o más crisis.",
+  "Puede tomarse con o sin comida."
+ ],
  "co": {
   "q": [
    "N03AF02"

@@ -29,79 +29,166 @@
   "hepatotox",
   "emb_evitar"
  ],
- "mech": "Bloquea los canales de potasio (prolonga el potencial de acción y el QT) y también los de sodio y calcio y los receptores β. Vida media muy larga (semanas a meses) y acumulación en tejidos: la toxicidad aparece de forma tardía.",
+ "mech": "Antiarrítmico clase III con acciones de todas las clases: bloquea canales de potasio (prolonga la repolarización, el período refractario y el QT), canales de sodio (clase I), canales de calcio (clase IV) y receptores α y β de forma no competitiva (clase II). Por vía IV predominan el bloqueo β y del nodo AV (por eso hipotensión y bradicardia); el efecto clase III pleno tarda días. Es muy lipofílica, se acumula en tejidos y tiene vida media de semanas: la toxicidad (pulmón, tiroides por su yodo, hígado, ojo, piel) aparece tarde.",
  "ind": [
   {
-   "i": "Fibrilación o taquicardia ventricular sin pulso",
-   "a": "300 mg IV en bolo; segunda dosis de 150 mg si persiste.",
-   "p": "5 mg/kg IV en bolo (máximo 300 mg)."
+   "i": "Paro cardíaco con fibrilación ventricular o taquicardia ventricular sin pulso refractarias a desfibrilación (uso según guías de reanimación AHA)",
+   "a": "300 mg IV o intraóseo en bolo (en 2 min según el Manual MSD); si persiste, una segunda dosis de 150 mg.",
+   "p": "5 mg/kg IV o intraóseo en bolo; puede repetirse hasta 3 dosis en total (Manual MSD). La etiqueta no recomienda su uso en niños (seguridad no establecida).",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "bolo, repetir hasta 3 dosis en total",
+    "maxd": "300 mg por dosis (tope usual de adulto)"
+   },
+   "pr": "Bolo sin diluir o diluido en 20 a 30 mL de DAD 5 % (práctica habitual, sin verificar la dilución).",
+   "f": "Manual MSD (guías de reanimación)"
   },
   {
-   "i": "Taquiarritmias (TV con pulso, FA)",
-   "a": "IV: 150 mg en 10 min, luego 1 mg/min por 6 h y 0,5 mg/min por 18 h. VO: carga 400 a 600 mg al día por 2 a 4 semanas y mantenimiento 100 a 200 mg al día."
+   "i": "Fibrilación ventricular recurrente y taquicardia ventricular hemodinámicamente inestable refractarias a otro tratamiento (inicio y profilaxis; etiqueta IV, uso usual 48 a 96 h); taquicardia ventricular con pulso",
+   "a": "Primeras 24 h (≈1.000 mg):\n- 150 mg en 100 mL de DAD 5 % en 10 min (15 mg/min).\n- Luego 360 mg en 6 h (1 mg/min): 900 mg en 500 mL de DAD 5 % (1,8 mg/mL).\n- Luego 540 mg en 18 h (0,5 mg/min).\nMantenimiento: 0,5 mg/min (720 mg/24 h), se puede subir para controlar la arritmia; hasta 2 a 3 semanas. Rescate por FV o TV inestable: bolos adicionales de 150 mg en 100 mL de DAD 5 % en 10 min. Dosis promedio >2.100 mg al día se asociaron a más hipotensión.",
+   "p": "No recomendada en la etiqueta (seguridad no establecida; contiene alcohol bencílico). TV con pulso en reanimación pediátrica: 5 mg/kg en 20 a 60 min, puede repetirse 2 veces, máximo 15 mg/kg al día (Manual MSD).",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "en 20 a 60 min, repetir hasta 2 veces",
+    "maxd": "15 mg/kg al día"
+   },
+   "f": "Etiqueta FDA (DailyMed); pediatría: Manual MSD"
+  },
+  {
+   "i": "Paso de amiodarona IV a oral (arritmias ventriculares)",
+   "a": "Según el tiempo que llevaba IV: <1 semana, 800 a 1.600 mg VO al día; 1 a 3 semanas, 600 a 800 mg al día; >3 semanas, 400 mg al día. Mantenimiento oral habitual 200 a 400 mg al día (sin verificar en la etiqueta de tabletas). Evita el jugo de toronja.",
+   "f": "Etiqueta FDA del inyectable; mantenimiento oral sin verificar"
+  },
+  {
+   "i": "Fibrilación auricular: control del ritmo o de la frecuencia en inestables o con falla cardíaca, y cardioversión farmacológica (uso fuera de etiqueta, según guías de FA)",
+   "a": "IV: 150 mg en 10 min, luego 1 mg/min por 6 h y 0,5 mg/min por 18 h (mismo esquema). VO: carga de 400 a 600 mg al día en dosis divididas por 2 a 4 semanas y luego 100 a 200 mg al día (sin verificar).",
+   "f": "Sin verificar"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Reducir; vigilar enzimas.",
-  "e": "Evitar (hipotiroidismo fetal).",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "Sin ajuste (excreción renal despreciable); no se dializa.",
+  "h": "Las elevaciones de enzimas son frecuentes y un valor basal alterado no la contraindica, pero cargas muy rápidas o concentradas han causado necrosis hepática mortal. Vigila transaminasas; reduce o suspende si suben más de 3 veces y hay síntomas (criterio de práctica, sin verificar).",
+  "e": "Úsala solo si el beneficio materno justifica el riesgo fetal (categoría D): hipotiroidismo o bocio fetal, bradicardia y prolongación del QT neonatal.",
+  "l": "Pasa a la leche (también su metabolito): la etiqueta aconseja suspender la lactancia.",
+  "g": "Inicia en el extremo bajo del rango."
  },
  "ci": [
-  "Bradicardia sinusal o bloqueo AV sin marcapasos",
-  "Disfunción tiroidea no controlada (relativa)",
-  "Hipersensibilidad al yodo",
-  "Choque cardiogénico"
+  "Hipersensibilidad a la amiodarona o al yodo",
+  "Choque cardiogénico",
+  "Bradicardia sinusal marcada",
+  "Bloqueo AV de 2.º o 3.er grado sin marcapasos funcionante"
  ],
  "fr": [
-  "Náuseas",
-  "Fotosensibilidad",
+  "Hipotensión (IV)",
+  "Náuseas y vómito",
   "Bradicardia",
   "Flebitis (IV)",
-  "Temblor"
+  "Fotosensibilidad y temblor (oral, crónico)",
+  "Elevación de transaminasas"
  ],
  "gr": [
-  "Toxicidad pulmonar (fibrosis)",
-  "Disfunción tiroidea (hipo o hipertiroidismo)",
-  "Hepatotoxicidad",
-  "Neuropatía óptica y depósitos corneales",
-  "Prolongación del QT y torsades",
-  "Pigmentación azul-grisácea de la piel"
+  "Hipotensión y bradicardia o bloqueo AV (IV)",
+  "Prolongación del QT y torsades de pointes",
+  "Toxicidad pulmonar: neumonitis, SDRA, fibrosis",
+  "Hipotiroidismo o tirotoxicosis",
+  "Hepatotoxicidad, incluida necrosis hepática con cargas rápidas",
+  "Neuropatía óptica y microdepósitos corneales",
+  "Pigmentación azul grisácea de la piel y fotosensibilidad",
+  "Flebitis grave con concentraciones altas por vena periférica"
  ],
  "it": [
   [
    "Warfarina",
-   "sube el INR (reducir 30 a 50 %)"
+   "Sube el INR: reduce la warfarina un tercio a la mitad y mide INR"
   ],
   [
    "Digoxina",
-   "sube los niveles (reducir 50 %)"
+   "Sube la digoxina: reduce la dosis cerca de 50 % o suspende"
   ],
   [
-   "Simvastatina",
-   "máximo 20 mg"
+   "Simvastatina y otras estatinas por CYP3A4",
+   "Miopatía y rabdomiólisis (las guías limitan simvastatina a 20 mg; no figura en esta etiqueta)"
   ],
   [
-   "Fármacos que prolongan el QT",
-   "riesgo de torsades"
+   "Otros antiarrítmicos (quinidina, procainamida, flecainida)",
+   "Ajusta dosis y vigila"
   ],
   [
-   "Betabloqueadores, verapamilo y diltiazem",
-   "bradicardia y bloqueo"
+   "Betabloqueadores, verapamilo, diltiazem, fentanilo, lidocaína",
+   "Bradicardia, hipotensión o convulsiones (lidocaína)"
+  ],
+  [
+   "Fluoroquinolonas, macrólidos, azoles, loratadina, trazodona y otros que alargan el QT",
+   "Torsades"
+  ],
+  [
+   "Inductores de CYP3A (rifampicina, hierba de San Juan)",
+   "Bajan la amiodarona"
+  ],
+  [
+   "Ciclosporina, fenitoína, metotrexato, dextrometorfano",
+   "Suben sus niveles"
+  ],
+  [
+   "Clopidogrel",
+   "Puede reducir su efecto antiagregante"
+  ],
+  [
+   "Sofosbuvir (hepatitis C)",
+   "Bradicardia grave sintomática (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 200 mg",
-  "Ampolla 150 mg/3 mL"
+  "Ampolla 150 mg/3 mL (50 mg/mL)",
+  "Tabletas 200 mg"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de amiodarona HCl inyectable 50 mg/mL (DailyMed, Hikma, abr 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51772745-9ea9-42cd-97e6-7266f41ae3ca",
+   "b": "indicación IV, esquema de las primeras 24 h, mantenimiento, bolos de rescate, concentraciones, filtro y PVC, paso a vía oral, contraindicaciones, advertencias, embarazo, lactancia, pediatría, interacciones, farmacocinética, presentación"
+  },
+  {
+   "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
+   "b": "amiodarona en FV/TV sin pulso y TV con pulso, adultos y niños"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Se sintetizó en Bélgica en 1961 como antianginoso; el nombre alude a su estructura química: un benzofurano con yodo y un grupo amino.",
+ "pk": {
+  "abs": "Oral lenta y variable (30 a 65 %, otras fuentes); IV inmediata",
+  "vm": "Terminal 9 a 36 días (metabolito DEA 9 a 30 días)",
+  "met": "Hepático por CYP3A4 a desetilamiodarona (activa); inhibe CYP3A4, 2C9, 2D6 y P-gp",
+  "el": "Hepática y biliar; excreción urinaria despreciable; no se dializa; unión a proteínas >96 %"
+ },
+ "prep": "Ampolla 150 mg/3 mL (50 mg/mL). Diluye en DAD 5 %. Concentraciones >2 mg/mL requieren vía central; >3 mg/mL en DAD 5 % se asocian a flebitis. Usa bomba volumétrica (los goteros pueden subdosificar hasta 30 %), filtro en línea y, si la infusión dura más de 2 h, frasco de vidrio o poliolefina (se adsorbe al PVC y extrae DEHP). Incompatible en Y con aminofilina, cefazolina, heparina y bicarbonato de sodio. Velocidad inicial máxima 30 mg/min.",
+ "pre": "Hipotensión en ≈16 % con la vía IV: primero baja la velocidad. Bradicardia y bloqueo AV: baja o suspende la infusión. Corrige hipopotasemia e hipomagnesemia antes (QT y torsades). Toxicidad pulmonar aguda (SDRA) y crónica, disfunción tiroidea (hipo e hipertiroidismo, este último con riesgo de arritmia), neuropatía óptica (oral), sensibilidad aumentada a la anestesia. Contiene alcohol bencílico (síndrome de jadeo en neonatos).",
+ "mon": [
+  "Presión arterial y frecuencia cardíaca durante la infusión",
+  "EKG (QTc, PR, QRS)",
+  "Potasio y magnesio",
+  "TSH y T4 libre, transaminasas y radiografía de tórax basales y periódicas (cada 6 meses en uso crónico)",
+  "Examen oftalmológico si hay síntomas visuales",
+  "Sitio de infusión"
+ ],
+ "ant": "No hay antídoto. No se dializa.",
+ "com": [
+  "Cordarone",
+  "Nexterone (premezcla, otros mercados)"
+ ],
+ "pe": [
+  "Paro: 300 mg y luego 150 mg; con pulso: 150 mg en 10 min y después la infusión de 24 h.",
+  "Más de 2 mg/mL por vena central; usa filtro y bomba.",
+  "Su vida media de semanas hace que las interacciones y la toxicidad persistan mucho después de suspenderla."
+ ],
  "co": {
   "q": [
    "C01BD01"

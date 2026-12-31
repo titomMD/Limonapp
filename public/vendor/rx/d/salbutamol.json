@@ -11,7 +11,9 @@
  "cl": "Agonista beta-2 de acción corta",
  "mc": "beta2",
  "us": [
-  "asma"
+  "asma",
+  "resp",
+  "electrolitos"
  ],
  "es": [
   "neumo",
@@ -20,13 +22,16 @@
   "uci"
  ],
  "via": [
-  "inh"
+  "inh",
+  "vo"
  ],
- "al": [],
+ "al": [
+  "hipopotasemia"
+ ],
  "mech": "Agonista selectivo de los receptores β2 del músculo liso bronquial. Activa la adenilato ciclasa, sube el AMP cíclico y relaja el músculo liso: el bronquio se dilata en minutos. También baja el potasio sérico porque lo introduce a la célula (efecto usado en hiperpotasemia). El efecto dura 4 a 6 h.",
  "pk": {
-  "abs": "Inhalado: acción local; el inicio es en minutos (otras fuentes)",
-  "vm": "≈4 a 6 h (otras fuentes)",
+  "abs": "Inhalado: acción local; inicio en minutos (otras fuentes)",
+  "vm": "≈4,6 h, vida media terminal aparente (etiqueta de Ventolin HFA)",
   "met": "Hepático (sulfatación) (otras fuentes)",
   "el": "Renal"
  },
@@ -34,17 +39,36 @@
   {
    "i": "Broncoespasmo en enfermedad obstructiva reversible de las vías aéreas (ataques agudos)",
    "a": "Nebulizado: 2,5 mg (un vial de 3 mL al 0,083 %) tres o cuatro veces al día, durante 5 a 15 min. Más dosis o más frecuencia no se recomiendan en la etiqueta.",
-   "p": "2 a 12 años: 2,5 mg tres o cuatro veces al día si pesan 15 kg o más. Si pesan menos de 15 kg y necesitan menos de 2,5 mg, usa la solución al 0,5 % diluida (no el vial de 0,083 %). Menores de 2 años: seguridad y eficacia no establecidas en la etiqueta."
+   "p": "2 a 12 años: 2,5 mg tres o cuatro veces al día si pesan 15 kg o más. Si pesan menos de 15 kg y necesitan menos de 2,5 mg, usa la solución al 0,5 % diluida (no el vial de 0,083 %). Menores de 2 años: seguridad y eficacia no establecidas en la etiqueta.",
+   "f": "Etiqueta FDA (DailyMed)",
+   "pr": "Vial de 2,5 mg/3 mL al 0,083 %: se nebuliza sin diluir en 5 a 15 min con nebulizador de chorro y flujo de 6 a 8 L/min (otras fuentes). La solución al 0,5 % (5 mg/mL) se diluye en solución salina 0,9 % hasta 3 a 4 mL antes de nebulizar (otras fuentes)."
   },
   {
-   "i": "Crisis asmática (esquema GINA 2026; no figura en la etiqueta)",
+   "i": "Crisis asmática (uso fuera de etiqueta en estas dosis, según GINA 2026)",
    "a": "Mayores de 5 años (GINA 2026, Box 9-4 y 9-6): leve, 4 inhalaciones de 100 mcg con aerocámara, repetible una vez a los 30 a 60 min. Moderada, 4 a 6 inhalaciones, o 2,5 mg nebulizados, hasta 3 veces cada 20 a 30 min. Grave, 6 a 10 inhalaciones, o 5 mg nebulizados, hasta 3 veces cada 20 a 30 min. Aerocámara con una inhalación a la vez; el inhalador con aerocámara es tan eficaz como el nebulizador y se prefiere. En moderada y grave se agrega ipratropio. Si hay anafilaxia además del asma, da primero adrenalina IM. No uses salbutamol IV de rutina. Vigila toxicidad por SABA (taquicardia, temblor, hipopotasemia, acidosis láctica).",
-   "p": "Hasta 5 años (GINA 2026, Box 12-4 p.220): 4 o más inhalaciones de 100 mcg con aerocámara (con mascarilla si hace falta; una inhalación a la vez, 5 a 6 respiraciones por cada una), o 2,5 mg nebulizados. En crisis moderada o grave se repite cada 20 min hasta 3 veces y luego se reevalúa. En 6 a 11 años usa el esquema de los mayores."
+   "p": "Hasta 5 años (GINA 2026, Box 12-4 p.220): 4 o más inhalaciones de 100 mcg con aerocámara (con mascarilla si hace falta; una inhalación a la vez, 5 a 6 respiraciones por cada una), o 2,5 mg nebulizados. En crisis moderada o grave se repite cada 20 min hasta 3 veces y luego se reevalúa. En 6 a 11 años usa el esquema de los mayores.",
+   "f": "GINA 2026",
+   "pr": "Inhalador con aerocámara: 1 disparo a la vez, con 5 a 6 respiraciones (o 10 s de apnea) por cada disparo. Si se nebuliza, usa oxígeno a 6 a 8 L/min cuando haya hipoxemia."
   },
   {
-   "i": "Mantenimiento o alivio de síntomas con inhalador (esquema habitual)",
-   "a": "2 a 4 inhalaciones de 100 mcg con aerocámara cada 4 a 6 h según necesidad (otras fuentes; no contrastado aquí).",
-   "p": "—"
+   "i": "Broncoespasmo en enfermedad obstructiva reversible (tratamiento o prevención) con inhalador de dosis medida, en 4 años o más",
+   "a": "2 inhalaciones cada 4 a 6 h (en la etiqueta FDA cada disparo libera 90 mcg de salbutamol base; en Colombia los inhaladores son de 100 mcg por disparo) según necesidad; a algunos les basta 1 inhalación cada 4 h. La etiqueta no recomienda más inhalaciones ni más frecuencia (las dosis repetidas de la crisis son de GINA).",
+   "p": "4 años o más: igual que el adulto. Menores de 4 años: no establecido en la etiqueta (en la crisis GINA lo usa con aerocámara y mascarilla, ver arriba).",
+   "pr": "Agita antes de cada disparo. Purga con 4 disparos al aire antes del primer uso, si lleva más de 2 semanas sin usarse o si se cayó. En niños y en crisis, siempre con aerocámara.",
+   "f": "Etiqueta FDA (DailyMed, Ventolin HFA)"
+  },
+  {
+   "i": "Prevención del broncoespasmo inducido por el ejercicio, en 4 años o más",
+   "a": "2 inhalaciones 15 a 30 min antes del ejercicio.",
+   "p": "4 años o más: igual.",
+   "f": "Etiqueta FDA (DailyMed, Ventolin HFA)"
+  },
+  {
+   "i": "Hiperpotasemia aguda, como medida de redistribución del potasio hacia la célula (uso fuera de etiqueta, según revisión Cochrane resumida en AAFP)",
+   "a": "10 a 20 mg nebulizados (4 a 8 viales de 2,5 mg, o 2 a 4 mL de la solución al 0,5 %); 20 mg bajan el potasio más que 10 mg. Es puente: no saca el potasio del cuerpo. Se combina con insulina y dextrosa; el calcio IV va primero si hay cambios en el EKG.",
+   "p": "Dosis pediátrica no contrastada aquí (sin verificar).",
+   "pr": "Nebuliza sin diluir los viales de 0,083 % o diluye la solución al 0,5 % en solución salina 0,9 %. Vigila taquicardia.",
+   "f": "AAFP 2005 (Cochrane)"
   }
  ],
  "aj": {
@@ -116,7 +140,7 @@
   "Vigila el potasio y la frecuencia cardíaca si se usan dosis repetidas."
  ],
  "v": {
-  "d": 1,
+  "d": 0,
   "f": 1,
   "s": 1
  },
@@ -130,9 +154,20 @@
    "t": "GINA 2026 Strategy Report (PDF aportado por Esteban): Box 9-4 p.181, Box 9-6 p.186, texto pp.178-190, Box 12-4 p.220",
    "u": "https://ginasthma.org/reports/",
    "b": "dosis de salbutamol por gravedad en adultos, adolescentes y niños de 6 a 11 años (Box 9-4, 9-6) y de 5 años o menos (Box 12-4)"
+  },
+  {
+   "t": "Etiqueta de Ventolin HFA (salbutamol aerosol para inhalar) (DailyMed, GlaxoSmithKline, revisada 5/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ed73618-be3a-4331-9509-6401258f791f",
+   "b": "dosis con inhalador, prevención por ejercicio, purga, edad mínima, advertencias, vida media"
+  },
+  {
+   "t": "Acute Treatment of Hyperkalemia (American Family Physician, 1/11/2005; resumen de revisión Cochrane)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2005/1101/p1703.html",
+   "b": "salbutamol nebulizado 10 y 20 mg en hiperpotasemia"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
+ "et": "Salbutamol: de «saligenina» (alcohol salicílico, su núcleo químico), «butil» (el grupo terbutilo que le da selectividad beta-2) y «-amol» de amina-alcohol. En EE. UU. se llama albuterol.",
  "co": {
   "q": [
    "R03AC02"

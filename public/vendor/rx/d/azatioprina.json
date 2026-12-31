@@ -28,65 +28,139 @@
   "hepatotox",
   "inmunosup"
  ],
- "mech": "Se convierte en 6-mercaptopurina y en nucleótidos que se incorporan al ADN e inhiben la síntesis de purinas en linfocitos. Medir la actividad de TPMT (o NUDT15) antes de iniciar: su déficit aumenta el riesgo de mielosupresión grave.",
+ "mech": "Profármaco de la 6-mercaptopurina. Se convierte en nucleótidos de tioguanina que se incorporan al ADN y al ARN e inhiben la síntesis de novo de purinas, lo que frena la proliferación de linfocitos T y B (efecto inmunosupresor lento, de 2 a 3 meses). La enzima TPMT (y también NUDT15) inactiva la vía: las personas con poca actividad acumulan nucleótidos de tioguanina y hacen mielosupresión grave. La xantina oxidasa también la degrada, por eso el alopurinol multiplica su toxicidad.",
  "ind": [
   {
-   "i": "Enfermedades autoinmunes y prevención del rechazo",
-   "a": "1 a 3 mg/kg VO al día; en enfermedades autoinmunes iniciar con 50 mg al día y subir (máximo 2,5 mg/kg al día)."
+   "i": "Prevención del rechazo en trasplante renal (coadyuvante)",
+   "a": "Inicial: 3 a 5 mg/kg al día VO o IV, desde el día del trasplante. Mantenimiento: 1 a 3 mg/kg al día. En pacientes con oliguria (por ejemplo, necrosis tubular postrasplante) se usan dosis más bajas.",
+   "p": "Mismas dosis por kg (la etiqueta no da pauta pediátrica separada).",
+   "pr": "IV si no tolera la VO: reconstituir el vial de 100 mg con 10 mL de agua estéril, diluir en SSN o dextrosa e infundir en 30 a 60 minutos (rango 5 minutos a 8 h). Pasar a VO en cuanto se pueda.",
+   "f": "Etiqueta FDA (Imuran IV, 07/2024)"
+  },
+  {
+   "i": "Artritis reumatoide activa",
+   "a": "Inicial cerca de 1 mg/kg al día (50 a 100 mg) VO en 1 o 2 tomas. Si no hay respuesta ni toxicidad, subir 0,5 mg/kg al día desde la semana 6 a 8 y luego cada 4 semanas; máximo 2,5 mg/kg al día. La prueba es suficiente a las 12 semanas.\nMantenimiento: bajar 0,5 mg/kg (unos 25 mg) al día cada 4 semanas hasta la menor dosis eficaz.",
+   "f": "Etiqueta FDA (Imuran, 07/2024)"
+  },
+  {
+   "i": "Enfermedad inflamatoria intestinal (enfermedad de Crohn y colitis ulcerativa): mantenimiento de la remisión y ahorrador de corticoides (uso fuera de etiqueta, según ECCO y ACG)",
+   "a": "2 a 2,5 mg/kg al día VO, con TPMT normal; dosis menores si la actividad de TPMT es intermedia (sin verificar en la guía original).",
+   "p": "2 a 2,5 mg/kg al día (sin verificar).",
+   "f": "ECCO y ACG (sin abrir aquí; sin verificar)"
+  },
+  {
+   "i": "Otras enfermedades autoinmunes como ahorrador de corticoides o mantenimiento: hepatitis autoinmune, nefritis lúpica y lupus sistémico, vasculitis ANCA (mantenimiento), miastenia gravis, dermatomiositis, pénfigo (uso fuera de etiqueta)",
+   "a": "Habitualmente 1 a 2,5 mg/kg al día VO; hepatitis autoinmune 1 a 2 mg/kg al día (o 50 mg al día) con prednisona; vasculitis y lupus 2 mg/kg al día (sin verificar).",
+   "f": "Guías de reumatología y hepatología (sin abrir aquí; sin verificar)"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis.",
-  "h": "Cautela.",
-  "e": "Se usa si es necesario.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo."
+  "r": "En falla renal y oliguria se usan dosis más bajas (etiqueta, sin cifra). Muchos protocolos usan 75 % de la dosis con depuración 10 a 50 mL/min y 50 % con <10 mL/min (sin verificar).",
+  "h": "Vigilar transaminasas, fosfatasa alcalina y bilirrubina; suspender para siempre si aparece enfermedad venooclusiva hepática.",
+  "e": "Puede causar daño fetal: evitarla si es posible. Contraindicada para artritis reumatoide en el embarazo. En enfermedad inflamatoria intestinal, lupus y trasplante suele continuarse si es necesaria porque el feto carece de la enzima que la activa (dato de guías, sin verificar). Suspender si aparece colestasis intrahepática del embarazo.",
+  "l": "La etiqueta no la recomienda; pasa a la leche en niveles bajos. Muchas guías la consideran compatible (sin verificar).",
+  "g": "Iniciar con dosis bajas y vigilar el hemograma."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Mielosupresión previa",
-  "Uso con alopurinol sin reducir la dosis"
+  "Hipersensibilidad a la azatioprina",
+  "Artritis reumatoide en el embarazo",
+  "Artritis reumatoide tratada antes con alquilantes (ciclofosfamida, clorambucilo, melfalán), por riesgo prohibitivo de neoplasia",
+  "Déficit homocigoto de TPMT o NUDT15: considerar otra terapia (precaución de la etiqueta)"
  ],
  "fr": [
-  "Náuseas",
-  "Leucopenia",
-  "Aumento de transaminasas"
+  "Náuseas y vómito (mejoran tomándola con comida o en dosis divididas)",
+  "Leucopenia y trombocitopenia",
+  "Aumento de transaminasas",
+  "Infecciones",
+  "Malestar, fiebre y mialgias (reacción de hipersensibilidad)"
  ],
  "gr": [
-  "Mielosupresión (hemograma frecuente)",
-  "Infecciones",
-  "Linfomas y cáncer de piel a largo plazo",
+  "Neoplasias: linfoma postrasplante, linfoma hepatoesplénico de células T en jóvenes con enfermedad inflamatoria intestinal, cáncer de piel (advertencia en recuadro)",
+  "Mielosupresión grave, sobre todo con déficit de TPMT o NUDT15 o con alopurinol",
+  "Infecciones graves y oportunistas; leucoencefalopatía multifocal progresiva",
   "Pancreatitis",
-  "Hepatotoxicidad"
+  "Hepatotoxicidad y enfermedad venooclusiva hepática"
  ],
  "it": [
   [
-   "Alopurinol y febuxostat",
-   "reducir la dosis de azatioprina a un tercio o un cuarto"
+   "Alopurinol",
+   "Bloquea su degradación: reducir la azatioprina a un tercio o un cuarto de la dosis y vigilar hemograma."
   ],
   [
-   "IECA y cotrimoxazol",
-   "más mielosupresión"
+   "Febuxostat",
+   "No se recomienda combinarlos."
+  ],
+  [
+   "IECA",
+   "Anemia y leucopenia grave."
+  ],
+  [
+   "Trimetoprim-sulfametoxazol",
+   "Leucopenia exagerada, sobre todo en trasplante renal."
+  ],
+  [
+   "Ribavirina",
+   "Pancitopenia grave."
+  ],
+  [
+   "Aminosalicilatos (sulfasalazina, mesalazina)",
+   "Pueden inhibir la TPMT: vigilar."
   ],
   [
    "Warfarina",
-   "baja el efecto"
+   "Puede bajar su efecto: vigilar INR."
+  ],
+  [
+   "Micofenolato",
+   "No combinarlos (dos antimetabolitos) (sin verificar en la etiqueta abierta)."
   ],
   [
    "Vacunas vivas",
-   "evitar"
+   "Evitar."
   ]
  ],
  "pres": [
-  "Tabletas 50 mg"
+  "Tabletas 50 mg",
+  "Vial IV 100 mg (en otros mercados)"
  ],
  "v": {
   "d": 0,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Imuran (azatioprina) inyectable, información de prescripción (FDA, revisada 07/2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/017391s018lbl.pdf",
+   "b": "indicaciones, dosis en trasplante renal y artritis reumatoide, TPMT y NUDT15, falla renal, alopurinol y febuxostat, preparación IV, contraindicaciones, recuadro, advertencias, interacciones, embarazo, lactancia"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Aza» (nitrógeno extra en el anillo) y «tioprina» de tiopurina: es un derivado imidazólico de la 6-mercaptopurina, una purina con azufre (tio).",
+ "pk": {
+  "abs": "Oral buena.",
+  "vm": "Corta para el fármaco (menos de 1 h, sin verificar); los nucleótidos activos duran días a semanas dentro de las células.",
+  "met": "Se convierte en 6-mercaptopurina y luego por tres vías: TPMT (inactiva), xantina oxidasa (inactiva) y HGPRT (activa, nucleótidos de tioguanina).",
+  "el": "Renal como metabolitos."
+ },
+ "mon": [
+  "Genotipo o actividad de TPMT (y NUDT15) antes de iniciar",
+  "Hemograma con plaquetas semanal el primer mes, cada 2 semanas en los meses 2 y 3 y luego mensual",
+  "Transaminasas, fosfatasa alcalina y bilirrubina periódicas",
+  "Piel (cáncer) y protección solar",
+  "Amilasa o lipasa si hay dolor abdominal"
+ ],
+ "pre": "Advertencia en recuadro: la inmunosupresión crónica aumenta el riesgo de neoplasias, incluido el linfoma hepatoesplénico de células T. El efecto tarda 6 a 12 semanas en aparecer.",
+ "prep": "Vial IV de 100 mg (sal sódica): reconstituir con 10 mL de agua estéril (pH cercano a 9,6, irritante); usar en 24 h; diluir en SSN o dextrosa e infundir en 30 a 60 minutos (etiqueta).",
+ "com": [
+  "Imuran"
+ ],
+ "pe": [
+  "Pide la TPMT antes de iniciar: con déficit intermedio se reduce la dosis y con déficit grave se usa otra opción.",
+  "La interacción con alopurinol es la más peligrosa: una dosis completa con alopurinol puede causar aplasia medular.",
+  "Es lenta: el beneficio se juzga a los 3 meses; por eso en brotes se cubre con corticoides.",
+  "La leucopenia leve (por encima de 3.000/mm³) suele indicar que la dosis es adecuada en enfermedad inflamatoria intestinal (sin verificar)."
+ ],
  "co": {
   "q": [
    "L04AX01"

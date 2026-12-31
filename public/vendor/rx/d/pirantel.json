@@ -1,0 +1,124 @@
+{
+ "id": "pirantel",
+ "n": "Pamoato de pirantel",
+ "g": [
+  "Pirantel",
+  "Pamoato de pirantel",
+  "Pyrantel pamoate",
+  "Combantrin",
+  "Pin-X"
+ ],
+ "atc": [
+  "P02CC01"
+ ],
+ "cl": "Antihelmíntico derivado de la tetrahidropirimidina",
+ "mc": "agon_nic_helminto",
+ "us": [
+  "parasitos"
+ ],
+ "es": [
+  "pediatria",
+  "famil",
+  "medint"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [],
+ "et": "La terminación «-antel» es la raíz de varios antihelmínticos (pirantel, oxantel, praziquantel); el pamoato es la sal poco soluble que lo mantiene en el intestino.",
+ "mech": "Agonista de los receptores nicotínicos de acetilcolina del músculo del gusano: produce despolarización sostenida y parálisis espástica, y el parásito se expulsa vivo con las heces. Casi no se absorbe. Su acción se antagoniza con la piperazina.",
+ "pk": {
+  "abs": "Mínima (la sal pamoato es poco soluble)",
+  "vm": "No aplica por su baja absorción",
+  "met": "Hepático parcial de lo poco absorbido",
+  "el": "Heces en su mayoría"
+ },
+ "ind": [
+  {
+   "i": "Oxiuriasis (Enterobius vermicularis)",
+   "a": "11 mg/kg de pirantel base VO en dosis única, máximo 1 g. No repetir salvo indicación médica. Tratar a todo el grupo familiar.",
+   "p": "≥2 años y ≥11,3 kg (25 libras): 11 mg/kg en dosis única (máximo 1 g). Tabla de la norma, convertida de libras (dosis única):\nPeso | Dosis\n11,3 a 16,8 kg | 125 mg\n17,2 a 28,1 kg | 250 mg\n28,6 a 39,5 kg | 375 mg\n39,9 a 50,8 kg | 500 mg\n51,3 a 62,1 kg | 625 mg\n62,6 a 73,5 kg | 750 mg\n73,9 a 84,8 kg | 875 mg\n≥85,3 kg | 1.000 mg\nMenores de 2 años o de 11,3 kg: solo por indicación médica.",
+   "k": {
+    "lo": 11,
+    "hi": 11,
+    "int": "dosis única",
+    "maxd": "1 g"
+   },
+   "f": "21 CFR 357.150 (FDA)"
+  },
+  {
+   "i": "Uncinariasis (Ancylostoma, Necator)",
+   "a": "11 mg/kg VO al día por 3 días (máximo 1 g por dosis).",
+   "p": "Misma dosis por kilo. La OMS lo permite desde 1 año en programas masivos (CDC).",
+   "k": {
+    "lo": 11,
+    "hi": 11,
+    "int": "una vez al día por 3 días",
+    "maxd": "1 g por dosis"
+   },
+   "f": "CDC 2024"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste.",
+  "h": "Si hay enfermedad hepática, usar solo por indicación médica (norma FDA).",
+  "e": "Usar solo por indicación médica; la OMS lo permite en segundo y tercer trimestre en programas masivos (CDC).",
+  "l": "Absorción mínima; sin datos de riesgo (otras fuentes).",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "Hipersensibilidad al pirantel",
+  "Uso conjunto con piperazina (antagonismo)"
+ ],
+ "fr": [
+  "Cólicos abdominales",
+  "Náuseas, vómito",
+  "Diarrea",
+  "Cefalea",
+  "Mareo"
+ ],
+ "gr": [
+  "Elevación transitoria de transaminasas (rara)"
+ ],
+ "it": [
+  [
+   "Piperazina",
+   "Antagonismo mutuo; no combinar"
+  ]
+ ],
+ "mon": [
+  "Control de oxiuros en convivientes"
+ ],
+ "pre": "Consultar si hay embarazo o enfermedad hepática. Si los síntomas persisten o aparecen otros parásitos, revaluar.",
+ "pres": [
+  "Suspensión oral 250 mg/5 mL (de pirantel base)",
+  "Tabletas 250 mg"
+ ],
+ "com": [
+  "Combantrin",
+  "Pin-X"
+ ],
+ "pe": [
+  "La dosis se calcula como pirantel base, no como sal pamoato.",
+  "Se puede tomar a cualquier hora, con o sin comida, con leche o jugo; no necesita laxante.",
+  "En ascariasis se usa también en dosis única; esa pauta no se contrastó aquí."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "21 CFR 357.150: etiquetado de productos con pirantel para oxiuros (eCFR, FDA, vigente)",
+   "u": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-357/subpart-B/section-357.150",
+   "b": "dosis de 11 mg/kg de pirantel base en dosis única, máximo 1 g, edades, tabla por peso, advertencias"
+  },
+  {
+   "t": "Clinical Care of Soil-transmitted Helminths (CDC, 3 jun 2024)",
+   "u": "https://www.cdc.gov/sth/hcp/clinical-care/index.html",
+   "b": "esquemas de albendazol, mebendazol (incluida dosis única de 500 mg), pirantel e ivermectina; notas pediátricas y de embarazo según OMS"
+  }
+ ],
+ "rev": "2026-12-30"
+}

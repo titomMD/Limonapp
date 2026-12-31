@@ -11,12 +11,14 @@
  "cl": "Opioide agonista-antagonista",
  "mc": "agon_kappa",
  "us": [
-  "dolor"
+  "dolor",
+  "anestesia"
  ],
  "es": [
   "anest",
   "cirugia",
-  "gineco"
+  "gineco",
+  "uci"
  ],
  "via": [
   "iv",
@@ -26,23 +28,37 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "Agonista del receptor κ y antagonista parcial del μ: analgesia con techo para la depresión respiratoria y menos euforia, pero puede precipitar abstinencia en pacientes que reciben opioides μ de forma crónica.",
+ "mech": "Agonista del receptor κ y antagonista parcial del μ. Da analgesia con techo para la depresión respiratoria, menos euforia y menos estreñimiento que los agonistas μ puros. Por su efecto antagonista μ puede precipitar abstinencia en quien recibe opioides μ crónicos y revertir en parte su analgesia.",
  "ind": [
   {
-   "i": "Dolor moderado a grave",
-   "a": "10 mg (0,1 a 0,2 mg/kg) IV, IM o SC cada 3 a 6 h; máximo 160 mg al día.",
-   "p": "0,1 a 0,2 mg/kg IV, IM o SC cada 3 a 6 h."
+   "i": "Dolor lo bastante intenso como para requerir un opioide cuando otras opciones no bastan",
+   "a": "10 mg por cada 70 kg SC, IM o IV, repetible cada 3 a 6 h según necesidad. Pacientes sin tolerancia: dosis única máxima de 20 mg y diaria de 160 mg. Ajustar según intensidad, estado físico y otros fármacos.",
+   "p": "Seguridad y eficacia no establecidas en menores de 18 años (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed, Hospira, rev 12/2025)"
+  },
+  {
+   "i": "Complemento de la anestesia balanceada; analgesia preoperatoria y posoperatoria",
+   "a": "Inducción: 0,3 a 3 mg/kg IV en 10 a 15 min. Mantenimiento: 0,25 a 0,5 mg/kg IV en dosis únicas según necesidad. Analgesia pre y posoperatoria: dosis analgésicas habituales (10 mg por 70 kg).",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Analgesia obstétrica durante el trabajo de parto y el parto",
+   "a": "Dosis analgésicas habituales (10 mg por 70 kg). Se ha descrito bradicardia fetal grave: usar solo si el beneficio supera el riesgo, vigilar la frecuencia cardíaca fetal y al recién nacido (depresión respiratoria, apnea, bradicardia).",
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis en insuficiencia renal.",
-  "h": "Reducir la dosis.",
-  "l": "Pasa a la leche en baja cantidad.",
-  "g": "Reducir la dosis."
+  "r": "Usar con cautela y en dosis menores (etiqueta, sin cifras).",
+  "h": "Usar con cautela y en dosis menores (etiqueta, sin cifras).",
+  "e": "Bradicardia fetal grave descrita en el parto; el uso prolongado puede causar abstinencia neonatal. Vigilar al recién nacido.",
+  "l": "Menos de 1 % de la dosis pasa a la leche; vigila sedación y respiración del lactante.",
+  "g": "Empezar por el extremo bajo y titular despacio."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Depresión respiratoria grave"
+  "Depresión respiratoria significativa",
+  "Asma bronquial aguda o grave en un entorno sin monitoreo ni equipo de reanimación",
+  "Obstrucción digestiva conocida o sospechada, incluido el íleo paralítico",
+  "Hipersensibilidad a la nalbufina"
  ],
  "fr": [
   "Sedación",
@@ -51,29 +67,44 @@
   "Mareo"
  ],
  "gr": [
-  "Depresión respiratoria",
-  "Abstinencia precipitada en dependientes de opioides"
+  "Depresión respiratoria, sobre todo al inicio o al subir la dosis",
+  "Sedación profunda y muerte con benzodiacepinas u otros depresores",
+  "Abstinencia precipitada en pacientes con opioides μ crónicos",
+  "Hipotensión grave",
+  "Más convulsiones en pacientes con epilepsia",
+  "Bradicardia fetal en el parto"
  ],
  "it": [
   [
-   "Depresores del SNC",
-   "sumación"
+   "Benzodiacepinas y otros depresores del SNC",
+   "Sedación profunda, depresión respiratoria, coma y muerte"
   ],
   [
-   "Opioides agonistas μ",
-   "efecto antagonista parcial"
+   "Agonistas μ puros (morfina, fentanilo)",
+   "Puede bloquear su analgesia o precipitar abstinencia; no combinar de rutina"
+  ],
+  [
+   "Buprenorfina, butorfanol, pentazocina",
+   "Evitar la combinación"
   ]
  ],
  "pres": [
-  "Ampolla 10 mg/mL"
+  "Solución inyectable 10 mg/mL (ampolla de 1 mL)",
+  "Solución 20 mg/mL y frascos multidosis de 10 y 20 mL en otros mercados"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de nalbufina clorhidrato inyectable (DailyMed, Hospira, rev 12/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6025e8d4-5083-4c3a-58a0-050e7b0b6150",
+   "b": "indicaciones, dosis analgésica y anestésica, poblaciones especiales, contraindicaciones, advertencias, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N02AF02"
@@ -82,5 +113,24 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "Del nombre químico: «nal-» por el grupo N-alilo de los antagonistas opioides (naloxona, nalorfina), aquí un ciclobutilmetilo, y «-bufina» de la estructura de oximorfona con un anillo ciclobutilo (bu-).",
+ "pk": {
+  "abs": "IV: inicio en 2 a 3 min; SC o IM: en menos de 15 min",
+  "vm": "Alrededor de 5 h; analgesia de 3 a 6 h",
+  "met": "Probablemente hepático (no bien definido)",
+  "el": "Heces y orina como metabolitos"
+ },
+ "mon": [
+  "Frecuencia respiratoria y sedación",
+  "Dolor",
+  "Signos de abstinencia si recibía opioides μ",
+  "Frecuencia cardíaca fetal en el parto"
+ ],
+ "ant": "Naloxona.",
+ "pre": "Advertencias principales de la etiqueta: depresión respiratoria potencialmente mortal y riesgo con benzodiacepinas y otros depresores. Aunque tiene techo respiratorio, puede causar apnea combinada con otros depresores.",
+ "pe": [
+  "Tiene techo para la depresión respiratoria, pero también para la analgesia.",
+  "No la mezcles con morfina o fentanilo de rutina: compite con ellos."
+ ]
 }

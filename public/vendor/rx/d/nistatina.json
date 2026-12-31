@@ -24,43 +24,82 @@
   "topica"
  ],
  "al": [],
- "mech": "Poliénico que se une al ergosterol; no se absorbe por el tubo digestivo, por lo que actúa solo localmente sobre Candida en boca, esófago, intestino y piel.",
+ "mech": "Antifúngico poliénico. Se une al ergosterol de la membrana del hongo y forma poros por los que salen potasio y otros componentes celulares, lo que mata la levadura. Tiene más afinidad por el ergosterol que por el colesterol humano, pero es demasiado tóxica para uso sistémico; como casi no se absorbe, solo actúa por contacto en piel y mucosas.",
  "ind": [
   {
-   "i": "Candidiasis oral o intestinal",
-   "a": "Suspensión 100.000 U/mL: 4 a 6 mL (400.000 a 600.000 U) cada 6 h, retener en la boca antes de tragar, por 7 a 14 días.",
-   "p": "Lactantes: 1 a 2 mL cada 6 h; niños: 4 a 6 mL cada 6 h."
+   "i": "Candidiasis oral (muguet)",
+   "a": "Suspensión 100.000 U/mL: 4 a 6 mL (400.000 a 600.000 U) cada 6 h, la mitad en cada lado de la boca; mantenla en la boca el mayor tiempo posible antes de tragar. Sigue al menos 48 h después de que desaparezcan los síntomas y el cultivo sea negativo.",
+   "p": "Prematuros y bajo peso al nacer: 1 mL cada 6 h (estudios limitados). Lactantes: 2 mL (200.000 U) cada 6 h, la mitad en cada lado de la boca con gotero; no lo alimentes por 5 a 10 min. Niños: igual que el adulto (4 a 6 mL cada 6 h).",
+   "pr": "Agita antes de usar. Aplica con gotero en cada carrillo; en lactantes puedes untar las lesiones con un aplicador. Retira prótesis dentales y desinféctalas.",
+   "f": "Etiqueta FDA suspensión oral (DailyMed)"
+  },
+  {
+   "i": "Candidiasis cutánea y mucocutánea por Candida albicans y otras Candida (crema 100.000 U/g)",
+   "a": "Aplica en abundancia sobre la zona afectada 2 veces al día hasta la curación completa. No es para uso oral, intravaginal ni oftálmico.",
+   "p": "Igual que el adulto; seguridad y eficacia establecidas desde el nacimiento hasta los 16 años.",
+   "f": "Etiqueta FDA crema (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste (no se absorbe).",
+  "r": "Sin ajuste; en falla renal rara vez hay niveles plasmáticos.",
   "h": "Sin ajuste.",
-  "e": "Compatible.",
-  "l": "Compatible.",
+  "e": "Sin estudios en animales ni humanos (antigua categoría C); casi no se absorbe, úsala si hace falta.",
+  "l": "Se desconoce si pasa a la leche; su absorción es mínima. Precaución.",
   "g": "Sin ajuste."
  },
  "ci": [
-  "Hipersensibilidad"
+  "Hipersensibilidad a cualquier componente"
  ],
  "fr": [
-  "Náuseas",
-  "Diarrea",
-  "Sabor desagradable"
+  "Irritación oral",
+  "Náuseas, vómito, diarrea"
  ],
  "gr": [
-  "Reacciones de hipersensibilidad (raras)"
+  "Stevens-Johnson (muy raro)",
+  "Urticaria, broncoespasmo, edema facial (raros)"
  ],
  "pres": [
   "Suspensión oral 100.000 U/mL",
   "Crema y ungüento 100.000 U/g"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de nistatina suspensión oral 100.000 U/mL (DailyMed, Cardinal Health 107, rev. 27 oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56aca0e2-8691-4701-beba-e2315524709f",
+   "b": "indicación, dosis por edad, forma de aplicar, duración, contraindicaciones, absorción, embarazo, lactancia, efectos adversos"
+  },
+  {
+   "t": "Etiqueta de nistatina crema 100.000 U/g (DailyMed, Preferred Pharmaceuticals / Torrent, actualizada 4 ago 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d92f67a7-dcae-41c0-9a35-dbafa2361170",
+   "b": "indicación tópica, frecuencia, pediatría, restricciones de vía"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «NY State», el Departamento de Salud del Estado de Nueva York, donde Elizabeth Hazen y Rachel Brown la aislaron de Streptomyces noursei en 1950, más el sufijo «-ina».",
+ "pk": {
+  "abs": "Digestiva despreciable; puede alcanzar niveles plasmáticos en falla renal (rara vez)",
+  "vm": "No aplica (acción local)",
+  "met": "No se metaboliza",
+  "el": "Heces sin cambios"
+ },
+ "it": [],
+ "mon": [
+  "Lesiones orales; si no mejora, piensa en candidiasis esofágica o inmunosupresión y en un azol sistémico"
+ ],
+ "pre": "No sirve para infecciones sistémicas. La suspensión tiene sacarosa: higiene oral para evitar caries con uso prolongado.",
+ "com": [
+  "Mycostatin"
+ ],
+ "pe": [
+  "U son unidades internacionales de actividad biológica, no de masa: se definen frente a un patrón de referencia de potencia antifúngica.",
+  "Sigue 48 h después de que desaparezcan las placas: si paras antes, recae.",
+  "Sin absorción, casi no tiene interacciones (a diferencia del fluconazol)."
+ ],
  "co": {
   "q": [
    "A07AA02"

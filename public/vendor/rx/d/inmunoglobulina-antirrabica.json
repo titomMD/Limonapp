@@ -1,0 +1,110 @@
+{
+ "id": "inmunoglobulina-antirrabica",
+ "n": "Inmunoglobulina antirrábica humana",
+ "g": [
+  "Inmunoglobulina antirrábica",
+  "HRIG",
+  "suero antirrábico",
+  "HyperRAB",
+  "inmunoglobulina antirrábica equina",
+  "ERIG"
+ ],
+ "atc": [
+  "J06BB05"
+ ],
+ "cl": "Inmunoglobulina específica antirrábica (inmunización pasiva)",
+ "mc": "inmunizacion_pasiva",
+ "us": [
+  "inmunizacion"
+ ],
+ "es": [
+  "medint",
+  "pediatria",
+  "famil",
+  "cirugia",
+  "plastica",
+  "infecto"
+ ],
+ "via": [
+  "im"
+ ],
+ "al": [
+  "hemoderivado",
+  "anafilaxia"
+ ],
+ "et": "Inmunoglobulina (del latín immunis, exento, y globulina) contra el virus de la rabia (del latín rabies, furia).",
+ "mech": "Anticuerpos neutralizantes ya formados que, infiltrados en la herida, bloquean el virus en el sitio de entrada durante los días en que la vacuna todavía no ha generado anticuerpos propios.",
+ "pk": {
+  "abs": "Infiltración local e IM; anticuerpo pasivo detectable a las 24 h y hasta el día 21"
+ },
+ "ind": [
+  {
+   "i": "Profilaxis posexposición grave en personas no vacunadas previamente, siempre junto con la vacuna",
+   "a": "Humana: 20 UI/kg. Equina purificada: 40 UI/kg (MinSalud). Infiltra toda la dosis que sea posible dentro y alrededor de las heridas; lo que sobre, IM lejos del sitio de la vacuna. Dala lo antes posible, idealmente el día 0 con la primera dosis de vacuna, y nunca después del día 7. No pases la dosis calculada: suprime en parte la respuesta a la vacuna. No se da a personas con vacunación previa completa.",
+   "p": "Misma dosis por kg (humana 20 UI/kg; equina 40 UI/kg).",
+   "pr": "Si el volumen no alcanza para infiltrar todas las heridas, diluye con igual volumen de dextrosa 5 % (HyperRAB; no usar SSN). Evita la sobrepresión del tejido (síndrome compartimental), sobre todo en dedos. Jeringas y sitios distintos de la vacuna. Con la equina y antecedente de anafilaxia, el médico decide si hace prueba de sensibilidad.",
+   "f": "Etiqueta FDA HyperRAB (ago 2022); MinSalud Colombia"
+  }
+ ],
+ "prep": "Nevera (2 a 8 °C), sin congelar. Puede estar hasta 6 meses a 25 °C o menos, sin volver a la nevera.",
+ "aj": {
+  "e": "Sin datos en humanos; solo si es claramente necesaria.",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "La etiqueta no lista contraindicaciones"
+ ],
+ "fr": [
+  "Dolor local y febrícula (otras fuentes)"
+ ],
+ "gr": [
+  "Anafilaxia (ten adrenalina)",
+  "Reacciones graves en déficit de IgA",
+  "Transmisión teórica de agentes infecciosos (derivado de plasma)",
+  "Enfermedad del suero con la inmunoglobulina equina (otras fuentes)"
+ ],
+ "it": [
+  [
+   "Vacuna antirrábica",
+   "Nunca en la misma jeringa ni en el mismo sitio"
+  ]
+ ],
+ "mon": [
+  "Cumplimiento del esquema de vacuna"
+ ],
+ "pre": "Calcula por peso y no pases de la dosis. Si ya pasaron más de 7 días desde la primera dosis de vacuna, ya no se aplica. Revisa la concentración del producto antes de calcular el volumen.",
+ "pres": [
+  "HyperRAB 300 UI/mL: frascos de 1 mL (≈15 kg), 3 mL (≈45 kg) y 5 mL (≈75 kg)",
+  "HyperRAB S/D 150 UI/mL (presentación anterior)",
+  "Inmunoglobulina antirrábica equina purificada (según disponibilidad del MinSalud)"
+ ],
+ "com": [
+  "HyperRAB (Grifols)"
+ ],
+ "pe": [
+  "Con HyperRAB de 300 UI/mL el volumen es 0,0665 mL/kg; con la de 150 UI/mL es el doble."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "HyperRAB (rabies immune globulin, human) 300 IU/mL, prescribing information (Grifols, FDA, rev. ago 2022)",
+   "u": "https://www.fda.gov/media/191523/download",
+   "b": "dosis 20 UI/kg, infiltración, dilución con dextrosa, momento hasta el día 7, previamente vacunados, advertencias, presentación, conservación"
+  },
+  {
+   "t": "Escenarios y conductas pos exposición ante el virus de la rabia (Ministerio de Salud y Protección Social de Colombia, PAI)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/escenerarios-conductas-pos-exposicion-virus-rabia.pdf",
+   "b": "clasificación de la exposición, lavado, esquema de 4 dosis, sitio de aplicación, inmunoglobulina humana 20 UI/kg y equina 40 UI/kg, infiltración"
+  },
+  {
+   "t": "Verorab, ficha técnica (Sanofi, AEMPS CIMA, revisión dic 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/88990/FT_88990.html",
+   "b": "esquemas pre y posexposición (Essen, Zagreb, intradérmicos), previamente vacunados, inmunocomprometidos, sitio, contraindicaciones, embarazo, conservación"
+  }
+ ],
+ "rev": "2026-12-30"
+}

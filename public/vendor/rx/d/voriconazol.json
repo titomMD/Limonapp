@@ -30,21 +30,58 @@
  "mech": "Inhibe la 14-α-desmetilasa del citocromo P450 fúngico y bloquea la síntesis de ergosterol. Tratamiento de elección de la aspergilosis invasiva. Se metaboliza por CYP2C19 con gran variabilidad entre personas: se recomienda medir niveles.",
  "ind": [
   {
-   "i": "Aspergilosis invasiva y otras micosis graves",
-   "a": "IV: 6 mg/kg cada 12 h el primer día y luego 4 mg/kg cada 12 h. VO: 200 mg cada 12 h (300 mg cada 12 h si no hay respuesta).",
-   "p": "Mayores de 2 años: 9 mg/kg cada 12 h el primer día y luego 8 mg/kg cada 12 h IV, o VO 9 mg/kg cada 12 h (máximo 350 mg)."
+   "i": "Aspergilosis invasiva (de elección); también escedosporiosis (Scedosporium apiospermum) y fusariosis graves refractarias o en intolerancia a otros",
+   "a": "Carga: 6 mg/kg IV cada 12 h por 24 h (2 dosis). Mantenimiento: 4 mg/kg IV cada 12 h por al menos 7 días, luego VO 200 mg cada 12 h (100 mg cada 12 h si pesa <40 kg).",
+   "p": "2 a <12 años, y 12 a 14 años con <50 kg: carga 9 mg/kg IV cada 12 h por 24 h; mantenimiento 8 mg/kg IV cada 12 h; VO 9 mg/kg cada 12 h (máximo 350 mg por dosis). 12 a 14 años con ≥50 kg y ≥15 años: dosis de adulto. En niños pequeños con malabsorción o muy bajo peso prefiere la IV. No aprobado en menores de 2 años.",
+   "k": {
+    "lo": 8,
+    "hi": 9,
+    "int": "cada 12 h (carga 9 mg/kg IV; mantenimiento 8 mg/kg IV o 9 mg/kg VO)",
+    "maxd": "350 mg por dosis VO"
+   },
+   "pr": "IV: máximo 3 mg/kg por hora (en 1 a 3 h según la etiqueta); no la infundas con hemoderivados ni electrolitos concentrados. VO: 1 h antes o 1 h después de comer.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Candidemia en no neutropénicos y candidiasis profunda (abdominal, renal, vesical, piel, heridas)",
+   "a": "Carga: 6 mg/kg IV cada 12 h por 24 h (2 dosis). Mantenimiento: 3 a 4 mg/kg IV cada 12 h o 200 mg VO cada 12 h (100 mg si <40 kg). Duración: al menos 14 días tras la resolución de los síntomas o el último cultivo positivo, lo que sea más largo.",
+   "p": "2 a <12 años (y 12 a 14 con <50 kg): carga 9 mg/kg IV cada 12 h por 24 h, mantenimiento 4 mg/kg IV cada 12 h o 9 mg/kg VO cada 12 h (máximo 350 mg).",
+   "k": {
+    "lo": 4,
+    "hi": 9,
+    "int": "cada 12 h (4 mg/kg IV o 9 mg/kg VO de mantenimiento)",
+    "maxd": "350 mg por dosis VO"
+   },
+   "pr": "IV: máximo 3 mg/kg por hora (en 1 a 3 h según la etiqueta); no la infundas con hemoderivados ni electrolitos concentrados. VO: 1 h antes o 1 h después de comer.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Candidiasis esofágica",
+   "a": "200 mg VO cada 12 h (100 mg si <40 kg), al menos 14 días y al menos 7 días tras resolver los síntomas. La IV no se evaluó.",
+   "p": "9 mg/kg VO cada 12 h (máximo 350 mg) en 2 a <12 años.",
+   "k": {
+    "lo": 9,
+    "hi": 9,
+    "int": "cada 12 h VO",
+    "maxd": "350 mg por dosis"
+   },
+   "f": "Etiqueta FDA"
   }
  ],
  "aj": {
-  "r": "Con depuración <50 mL/min la vía IV acumula el vehículo (ciclodextrina); preferir la VO.",
-  "h": "Reducir la dosis de mantenimiento a la mitad en Child-Pugh A o B.",
-  "e": "Evitar.",
-  "l": "Evitar.",
-  "g": "Sin ajuste fijo."
+  "r": "Depuración <50 mL/min: evita la IV (se acumula el vehículo SBECD) salvo que el beneficio lo justifique; vigila creatinina. La VO no requiere ajuste. En niños no hay ajuste establecido.",
+  "h": "Child-Pugh A o B: misma carga y la mitad de la dosis de mantenimiento. Child-Pugh C: sin datos; úsalo solo si el beneficio claramente supera el riesgo.",
+  "e": "Puede causar daño fetal (teratogénico en animales); evítalo salvo que el beneficio lo justifique (otras fuentes).",
+  "l": "Se desconoce si pasa a la leche; suele evitarse (otras fuentes).",
+  "g": "Sin ajuste por edad."
  },
  "ci": [
-  "Uso con rifampicina, carbamazepina, fenobarbital, ritonavir, ergotamínicos, sirolimus",
-  "Hipersensibilidad a azoles"
+  "Hipersensibilidad al voriconazol o a los excipientes",
+  "Uso con cisaprida, pimozida o quinidina (QT largo y torsades)",
+  "Uso con sirolimus",
+  "Uso con rifampicina, rifabutina, carbamazepina, barbitúricos de acción larga o hierba de San Juan (pierde eficacia)",
+  "Uso con efavirenz ≥400 mg al día o ritonavir a dosis altas (400 mg cada 12 h)",
+  "Uso con alcaloides del cornezuelo (ergotamina)"
  ],
  "fr": [
   "Alteraciones visuales",
@@ -60,16 +97,28 @@
  ],
  "it": [
   [
-   "Inductores potentes de CYP",
-   "contraindicados"
+   "Fenitoína",
+   "Baja el voriconazol: sube la VO de 200 a 400 mg cada 12 h (de 100 a 200 mg si <40 kg) y vigila niveles de fenitoína"
   ],
   [
-   "Warfarina, tacrolimus, ciclosporina y estatinas",
-   "suben los niveles"
+   "Efavirenz",
+   "Voriconazol 400 mg cada 12 h con efavirenz bajado a 300 mg al día"
+  ],
+  [
+   "Tacrolimus, ciclosporina",
+   "Sube sus niveles: reduce la dosis del inmunosupresor (otras fuentes: tacrolimus a un tercio, ciclosporina a la mitad) y mide niveles"
+  ],
+  [
+   "Rifampicina, carbamazepina, barbitúricos",
+   "Contraindicados (bajan el voriconazol)"
   ],
   [
    "Fármacos que prolongan el QT",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Efecto aditivo"
+  ],
+  [
+   "Warfarina, benzodiacepinas, estatinas, bloqueantes de calcio, opioides",
+   "Suben sus niveles; ajusta"
   ]
  ],
  "pres": [
@@ -77,12 +126,23 @@
   "Vial 200 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Vfend (voriconazol tabletas, suspensión e inyección) (FDA accessdata, revisada 1/2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021630s034,021266s045,021267s055lbl.pdf",
+   "b": "indicaciones, dosis de carga y mantenimiento por indicación en adultos y niños, peso <40 kg, ajuste hepático y renal, preparación e infusión, contraindicaciones, ajustes con fenitoína y efavirenz"
+  },
+  {
+   "t": "Etiqueta de Vfend (voriconazol tabletas, suspensión e inyección) (FDA accessdata, revisada 1/2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021630s034,021266s045,021267s055lbl.pdf",
+   "b": "indicaciones, dosis de carga y mantenimiento por indicación en adultos y niños, peso <40 kg, ajuste hepático y renal, preparación e infusión, contraindicaciones, ajustes con fenitoína y efavirenz"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J02AC03"
@@ -91,5 +151,13 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Vial de 200 mg: reconstituye con 19 mL de agua para inyección (10 mg/mL) y diluye a 0,5 a 5 mg/mL en SSN 0,9 %, lactato de Ringer o DAD 5 % (otras fuentes para los diluyentes). Contiene ciclodextrina (SBECD), que se acumula en falla renal. Suspensión oral: agitar; tomar lejos de las comidas.",
+ "mon": [
+  "Pruebas hepáticas al inicio y durante el tratamiento",
+  "Niveles valle de voriconazol (meta habitual 1 a 5,5 mg/L; otras fuentes)",
+  "EKG y electrolitos (potasio, magnesio, calcio)",
+  "Visión si dura más de 28 días; piel (fotosensibilidad)",
+  "Creatinina si se usa la IV con falla renal"
+ ]
 }

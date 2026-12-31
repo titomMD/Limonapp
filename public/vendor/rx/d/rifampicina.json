@@ -12,7 +12,9 @@
  "mc": "rifamicina",
  "us": [
   "tb",
-  "snc_inf"
+  "snc_inf",
+  "profilaxis",
+  "osea"
  ],
  "es": [
   "neumo",
@@ -30,22 +32,49 @@
  "mech": "Inhibe la ARN polimerasa dependiente de ADN bacteriana. Es bactericida contra Mycobacterium tuberculosis y potente inductor de CYP3A4, CYP2C9 y P-gp: baja los niveles de muchos fármacos. Colorea de naranja los fluidos corporales.",
  "ind": [
   {
-   "i": "Tuberculosis (con isoniazida, pirazinamida y etambutol)",
-   "a": "10 mg/kg (600 mg) VO al día, en ayunas.",
-   "p": "10 a 20 mg/kg al día (máximo 600 mg)."
+   "i": "Tuberculosis, todas las formas (siempre combinada: con isoniazida y pirazinamida, más etambutol según guía, en la fase inicial de 2 meses y luego con isoniazida al menos 4 meses)",
+   "a": "10 mg/kg VO o IV una vez al día, máximo 600 mg al día, en ayunas (1 h antes o 2 h después de comer). No se recomiendan esquemas intermitentes con más de 600 mg (más reacciones).",
+   "p": "10 a 20 mg/kg VO o IV una vez al día, máximo 600 mg al día.",
+   "k": {
+    "lo": 10,
+    "hi": 20,
+    "int": "una vez al día",
+    "maxd": "600 mg al día"
+   },
+   "pr": "IV: reconstituye el vial de 600 mg con 10 mL de agua estéril (60 mg/mL) y diluye la dosis en 500 mL (infusión en 3 h) o en 100 mL (en 30 min) de DAD 5 % (estable 8 h) o SSN 0,9 % (estable 6 h). Precipita con diltiazem.",
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Portadores asintomáticos de Neisseria meningitidis (profilaxis de contactos); no sirve para tratar la enfermedad meningocócica",
+   "a": "600 mg VO cada 12 h por 2 días.",
+   "p": "- ≥1 mes: 10 mg/kg cada 12 h por 2 días (máximo 600 mg por dosis).\n- <1 mes: 5 mg/kg cada 12 h por 2 días.",
+   "k": {
+    "lo": 10,
+    "hi": 10,
+    "int": "cada 12 h por 2 días (≥1 mes)",
+    "maxd": "600 mg por dosis"
+   },
+   "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Adyuvante en infección por S. aureus (SAMR) con material protésico o hueso: osteomielitis, infección de prótesis articular, endocarditis protésica, meningitis (uso fuera de etiqueta, según IDSA 2011)",
+   "a": "Nunca sola (resistencia rápida).\n- Osteomielitis, prótesis articular y meningitis: 600 mg al día o 300 a 450 mg cada 12 h (en prótesis articular, 2 semanas con el antibiótico IV y luego con otro oral). En bacteriemia, empieza cuando se negativicen los hemocultivos.\n- Endocarditis de válvula protésica: 300 mg VO o IV cada 8 h por al menos 6 semanas, con vancomicina y gentamicina.",
+   "p": "Según guía pediátrica (sin dosis en esta revisión).",
+   "f": "IDSA SAMR 2011"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Cautela y monitoreo de enzimas.",
-  "e": "Se usa; dar vitamina K al recién nacido.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "r": "Sin ajuste hasta 600 mg al día (la vida media no cambia).",
+  "h": "Úsala en hepatopatía solo si es necesaria y bajo vigilancia estricta: pruebas hepáticas antes y cada 2 a 4 semanas.",
+  "e": "Úsala en TB si está indicada; en las últimas semanas puede causar hemorragia posparto en la madre y en el recién nacido: da vitamina K (etiqueta y otras fuentes).",
+  "l": "Pasa a la leche en poca cantidad; compatible con la lactancia (otras fuentes).",
+  "g": "Sin ajuste; vigila interacciones (polifarmacia)."
  },
  "ci": [
-  "Hepatopatía grave",
-  "Hipersensibilidad a rifamicinas",
-  "Uso con inhibidores de proteasa del VIH (algunos)"
+  "Hipersensibilidad a rifampicina u otras rifamicinas",
+  "Uso con atazanavir, darunavir, fosamprenavir, saquinavir (con o sin ritonavir) o tipranavir",
+  "Uso con praziquantel",
+  "Uso con lurasidona"
  ],
  "fr": [
   "Orina y secreciones anaranjadas",
@@ -54,32 +83,64 @@
   "Prurito"
  ],
  "gr": [
-  "Hepatotoxicidad",
-  "Reacciones por hipersensibilidad (síndrome gripal)",
-  "Trombocitopenia",
-  "Inducción de enzimas con múltiples interacciones"
+  "Hepatotoxicidad (más con isoniazida o alcohol)",
+  "Reacciones de hipersensibilidad y síndrome seudogripal (más con esquemas intermitentes)",
+  "Reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica, PEGA, DRESS)",
+  "Alteración de la coagulación dependiente de vitamina K y sangrado",
+  "Toxicidad pulmonar",
+  "Microangiopatía trombótica",
+  "Reacción paradójica",
+  "Exacerbación de porfiria"
  ],
  "it": [
   [
-   "Anticonceptivos hormonales, warfarina, anticonvulsivantes, ARV, DOACs, tacrolimus, azoles y corticoides",
-   "bajan sus niveles"
+   "Anticonceptivos hormonales",
+   "Fallan: usa método no hormonal"
   ],
   [
-   "Isoniazida",
-   "más hepatotoxicidad"
+   "Warfarina, anticoagulantes directos",
+   "Bajan mucho su efecto; ajusta o cambia"
+  ],
+  [
+   "Antirretrovirales (inhibidores de proteasa y otros)",
+   "Bajan sus niveles; varios están contraindicados"
+  ],
+  [
+   "Azoles (voriconazol, itraconazol), tacrolimus, ciclosporina, corticoides, metadona, opioides, benzodiacepinas, bloqueantes de calcio, sulfonilureas, levotiroxina, digoxina",
+   "Baja sus niveles (inductor potente de CYP3A4, CYP2C y glicoproteína P); vigila y ajusta"
+  ],
+  [
+   "Isoniazida y otros hepatotóxicos",
+   "Más hepatotoxicidad"
+  ],
+  [
+   "Cefazolina",
+   "Más alteración de la coagulación (etiqueta)"
   ]
  ],
  "pres": [
-  "Cápsulas 300 y 600 mg",
-  "Suspensión oral"
+  "Cápsulas 300 mg",
+  "Vial IV 600 mg (Rifadin IV)",
+  "Combinaciones a dosis fijas para TB (con isoniazida, pirazinamida, etambutol)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Rifadin y Rifadin IV (rifampicina) (FDA accessdata, revisada 10/2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/050420s092%2C050627s037lbl.pdf",
+   "b": "indicaciones, dosis de TB y portadores de meningococo en adultos y niños, preparación IV, renal, hepático, contraindicaciones, advertencias"
+  },
+  {
+   "t": "IDSA Guidelines on the Treatment of MRSA Infections in Adults and Children (Liu y cols. 2011; resumen en Am Fam Physician 2011;84:455)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/0815/p455.html",
+   "b": "rifampicina adyuvante en osteomielitis, prótesis articular, endocarditis protésica y meningitis por SAMR"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J04AB02"
@@ -88,5 +149,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "prep": "Vial IV de 600 mg: reconstituir con 10 mL de agua estéril (60 mg/mL), estable 30 h a temperatura ambiente; diluir en DAD 5 % o SSN 0,9 % (no otras soluciones). Cápsulas: si el niño no traga, la farmacia puede preparar suspensión (otras fuentes).",
+ "mon": [
+  "Pruebas hepáticas basales y cada 2 a 4 semanas si hay hepatopatía o síntomas",
+  "Hemograma y plaquetas",
+  "Revisión de interacciones al iniciar y al suspender"
+ ],
+ "pre": "Inductor enzimático potente: revisa TODA la medicación (anticonceptivos, anticoagulantes, antirretrovirales). Tiñe de naranja orina, sudor, lágrimas y lentes de contacto. Nunca en monoterapia.",
+ "com": [
+  "Rifadin"
+ ],
+ "et": "Las rifamicinas deben su nombre a la película francesa «Rififi» (Du rififi chez les hommes, 1955), que gustaba a los investigadores del laboratorio Lepetit de Milán donde se descubrieron; la rifampicina es un derivado semisintético de la rifamicina SV (otras fuentes).",
+ "pe": [
+  "La orina, el sudor y las lágrimas salen naranjas: avisa al paciente (mancha lentes de contacto).",
+  "Es el mayor inductor enzimático de uso común: antes de iniciarla revisa anticonceptivos, anticoagulantes y antirretrovirales.",
+  "En SAMR se usa solo como adyuvante cuando hay material protésico, nunca sola."
+ ]
 }

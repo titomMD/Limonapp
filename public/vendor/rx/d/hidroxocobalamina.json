@@ -1,0 +1,113 @@
+{
+ "id": "hidroxocobalamina",
+ "n": "Hidroxocobalamina (antídoto de cianuro)",
+ "g": [
+  "Hidroxocobalamina",
+  "vitamina B12a",
+  "Cyanokit",
+  "antídoto de cianuro"
+ ],
+ "atc": [
+  "V03AB33",
+  "B03BA03"
+ ],
+ "cl": "Antídoto del cianuro (forma de vitamina B12)",
+ "mc": "quelante_cianuro",
+ "us": [
+  "antidoto"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "pediatria",
+  "plastica",
+  "neumo"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "nefrotox"
+ ],
+ "et": "«Hidroxo-» por el grupo hidroxilo unido al cobalto; «cobalamina» de cobalto más amina. Cuando el hidroxilo se cambia por cianuro, la molécula se vuelve cianocobalamina.",
+ "mech": "El cobalto de cada molécula de hidroxocobalamina se une a un ion cianuro y forma cianocobalamina (vitamina B12), estable y no tóxica, que sale por la orina. Al sacar el cianuro libera la citocromo oxidasa mitocondrial y la célula vuelve a usar oxígeno.",
+ "pk": {
+  "abs": "IV",
+  "vm": "≈26 a 31 h",
+  "met": "Se une a proteínas plasmáticas y forma cianocobalamina",
+  "el": "Orina, 60 a 70 % de la dosis, sobre todo en las primeras 24 h"
+ },
+ "ind": [
+  {
+   "i": "Intoxicación conocida o sospechada por cianuro (humo de incendio en espacio cerrado, nitroprusiato, ingestión de cianuro o glucósidos cianogénicos), en todas las edades, junto con descontaminación y soporte",
+   "a": "5 g IV en 15 min. Según la gravedad y la respuesta, segunda dosis de 5 g en 15 min (paciente muy inestable) a 2 h. Máximo total 10 g. Sin ajuste renal ni hepático.",
+   "p": "0 a 18 años: 70 mg/kg por dosis (máximo 5 g); máximo total 140 mg/kg, sin pasar de 10 g.",
+   "k": {
+    "lo": 70,
+    "hi": 70,
+    "int": "dosis inicial; puede repetirse una vez",
+    "maxd": "5 g por dosis; 140 mg/kg (máximo 10 g) en total"
+   },
+   "pr": "Reconstituir el frasco de 5 g con 200 mL de SSN 0,9 % (si no hay, lactato de Ringer o dextrosa 5 %); balancear o invertir al menos 1 min, sin agitar (25 mg/mL). Por vía propia: es incompatible con diazepam, dobutamina, dopamina, fentanilo, nitroglicerina, propofol, tiopental, fenitoína, adrenalina, lidocaína, adenosina, atropina, midazolam, ketamina, succinilcolina, amiodarona, bicarbonato, tiosulfato y nitrito de sodio, entre otros; no pasar sangre por la misma vía.",
+   "f": "Ficha técnica Cyanokit (MHRA/EMA)"
+  }
+ ],
+ "prep": "Conservar por debajo de 25 °C.",
+ "aj": {
+  "r": "Sin ajuste; vigila BUN y creatinina 7 días (falla renal aguda con cristales de oxalato reportada).",
+  "h": "Sin ajuste.",
+  "e": "Teratogénico en animales a dosis altas, pero por ser una intoxicación mortal sin alternativa puede darse en el embarazo.",
+  "l": "No contraindica la lactancia, pero se recomienda suspenderla después del tratamiento.",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "La ficha técnica no lista contraindicaciones (con hipersensibilidad conocida a hidroxocobalamina o vitamina B12, sopesa beneficio y riesgo)"
+ ],
+ "fr": [
+  "Piel y mucosas rojas; orina roja hasta 35 días",
+  "Hipertensión transitoria, con pico al final de la infusión"
+ ],
+ "gr": [
+  "Falla renal aguda con necrosis tubular y cristales de oxalato de calcio",
+  "Hipersensibilidad",
+  "Interferencia con laboratorios colorimétricos y falsa alarma de «fuga de sangre» en máquinas de hemodiálisis"
+ ],
+ "it": [
+  [
+   "Tiosulfato y nitrito de sodio",
+   "Incompatibles en la misma vía; si se usan, vías separadas"
+  ],
+  [
+   "Fármacos de reanimación (adrenalina, midazolam, amiodarona, bicarbonato)",
+   "Incompatibles en la misma vía"
+  ]
+ ],
+ "mon": [
+  "Lactato, gases, presión arterial y estado neurológico",
+  "BUN y creatinina por 7 días"
+ ],
+ "pre": "Toma la muestra de cianuro y los demás laboratorios antes de iniciar: el color rojo interfiere con muchas pruebas y el fármaco baja el cianuro en sangre. No esperes el resultado para tratar. El color rojo también dificulta valorar las quemaduras.",
+ "pres": [
+  "Polvo liofilizado 5 g por frasco, con dispositivo de transferencia y equipo de infusión"
+ ],
+ "com": [
+  "Cyanokit (SERB)"
+ ],
+ "pe": [
+  "En el humo de incendio sospecha cianuro si hay alteración neurológica, choque o lactato muy alto (otras fuentes).",
+  "La hidroxocobalamina para déficit de B12 (1 mg IM) no sirve como antídoto: la dosis es miles de veces menor."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Cyanokit 5 g, ficha técnica (SmPC) (SERB, emc/MHRA, revisión ene 2021, consultada dic 2026)",
+   "u": "https://www.medicines.org.uk/emc/product/4786/smpc",
+   "b": "indicación, dosis adulto y pediátrica, reconstitución, incompatibilidades, advertencias, embarazo, lactancia, farmacocinética, mecanismo, presentación"
+  }
+ ],
+ "rev": "2026-12-30"
+}

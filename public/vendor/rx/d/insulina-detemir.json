@@ -1,0 +1,150 @@
+{
+ "id": "insulina-detemir",
+ "n": "Insulina detemir",
+ "g": [
+  "Insulina detemir",
+  "Detemir",
+  "Levemir",
+  "Levemir FlexPen"
+ ],
+ "atc": [
+  "A10AE05"
+ ],
+ "cl": "Insulina basal, análogo de acción prolongada",
+ "mc": "insulina",
+ "us": [
+  "dm"
+ ],
+ "es": [
+  "endo",
+  "medint",
+  "pediatria",
+  "gineco",
+  "famil"
+ ],
+ "via": [
+  "sc"
+ ],
+ "al": [
+  "hipoglucemia",
+  "alto_riesgo"
+ ],
+ "et": "«Detemir» es nombre de la OMS (DCI) formado con «de-» por la treonina B30 que se le quita (des-treonina) y «-temir» por el ácido graso miristoil (tetradecanoílo) que se le une a la lisina B29.",
+ "mech": "Análogo de insulina humana al que se le quitó la treonina B30 y se le unió una cadena de ácido mirístico en la lisina B29. Esa cadena hace que se una a la albúmina en el tejido subcutáneo y en la sangre, así que se absorbe y actúa despacio. Como toda insulina, activa el receptor de insulina: más captación de glucosa en músculo y grasa, menos producción hepática de glucosa, menos lipólisis y proteólisis. Su efecto es más corto que el de glargina o degludec y depende de la dosis, por eso muchos pacientes (sobre todo con diabetes tipo 1) la necesitan dos veces al día.",
+ "pk": {
+  "abs": "Subcutánea; biodisponibilidad absoluta cerca de 60 %; concentración máxima a las 6 a 8 h",
+  "vm": "5 a 7 h (según la dosis); efecto de hasta 24 h, relativamente plano",
+  "met": "Degradación como la insulina humana; más de 98 % unida a albúmina",
+  "el": "Degradación tisular y renal de la insulina"
+ },
+ "ind": [
+  {
+   "i": "Diabetes mellitus tipo 1 (insulina basal dentro de esquema basal-bolo)",
+   "a": "Sin insulina previa: la dosis total diaria inicial suele ser 0,2 a 0,4 U/kg; la detemir es un tercio a la mitad de ese total y el resto es insulina rápida o regular antes de las comidas. Siempre con insulina prandial. Una vez al día con la cena o al acostarse, o dos veces al día (la dosis de la noche con la cena, al acostarse o 12 h después de la de la mañana). Ajustar según glucemias.",
+   "p": "Aprobada en niños con diabetes (etiqueta); eficacia y seguridad demostradas de 2 a 17 años con diabetes tipo 1. Misma lógica que en adultos: un tercio a la mitad de la dosis total diaria como basal, con insulina prandial; dosis individual.",
+   "pr": "Subcutánea en muslo, brazo o abdomen, rotando el sitio dentro de la misma región. No IV, no en bomba de infusión, no diluir ni mezclar con otras insulinas.",
+   "f": "Etiqueta FDA de Levemir (rev. 12/2022)"
+  },
+  {
+   "i": "Diabetes mellitus tipo 2 mal controlada con antidiabéticos orales o agonista de GLP-1",
+   "a": "Sin insulina previa: 10 U (o 0,1 a 0,2 U/kg) una vez al día en la noche, o repartidas en dos dosis. Titular según la glucemia en ayunas.",
+   "p": "No tiene estudios propios en diabetes tipo 2 pediátrica en la etiqueta; dosis individual.",
+   "f": "Etiqueta FDA de Levemir (rev. 12/2022)"
+  },
+  {
+   "i": "Cambio desde otra insulina basal (glargina o NPH)",
+   "a": "Unidad por unidad desde glargina o NPH. Algunos pacientes con diabetes tipo 2 necesitan más unidades de detemir que de NPH. Vigilar glucemia de cerca durante el cambio y en las semanas siguientes.",
+   "p": "Igual que en adultos, con vigilancia estrecha.",
+   "f": "Etiqueta FDA de Levemir (rev. 12/2022)"
+  },
+  {
+   "i": "Diabetes en el embarazo (pregestacional o gestacional que requiere insulina)",
+   "a": "Dosis individual como insulina basal. Según la etiqueta, los datos disponibles no muestran riesgo de malformaciones, aborto ni malos desenlaces maternos o fetales; la diabetes mal controlada sí es un riesgo.",
+   "f": "Etiqueta FDA de Levemir (rev. 12/2022), sección 8.1"
+  }
+ ],
+ "aj": {
+  "r": "La farmacocinética no cambia en falla renal sin diabetes, pero la necesidad de insulina puede bajar: glucemias más seguidas y ajuste individual.",
+  "h": "Con hepatopatía grave la exposición fue menor; vigilar glucemia y ajustar.",
+  "e": "Los datos disponibles no muestran riesgo de malformaciones, aborto ni malos desenlaces; la diabetes mal controlada sí es un riesgo. Se puede usar.",
+  "l": "Pasa a la leche, sin reportes de efectos en el lactante (hipoglucemia incluida). Compatible.",
+  "g": "Iniciar, subir y mantener con dosis conservadoras: la hipoglucemia es más difícil de reconocer."
+ },
+ "ci": [
+  "Durante una hipoglucemia",
+  "Hipersensibilidad a la insulina detemir o a sus excipientes (incluida anafilaxia)"
+ ],
+ "fr": [
+  "Hipoglucemia",
+  "Reacción en el sitio de inyección",
+  "Lipodistrofia y amiloidosis cutánea localizada si no se rota el sitio",
+  "Aumento de peso (menor que con NPH)",
+  "Edema"
+ ],
+ "gr": [
+  "Hipoglucemia grave o que pone en riesgo la vida",
+  "Hipopotasemia",
+  "Anafilaxia y reacciones alérgicas generalizadas",
+  "Retención de líquidos e insuficiencia cardíaca si se combina con tiazolidinedionas",
+  "Errores de medicación al confundir insulinas"
+ ],
+ "it": [
+  [
+   "Pioglitazona y otras tiazolidinedionas",
+   "Retención de líquidos e insuficiencia cardíaca; vigilar edema y peso, considerar suspender la tiazolidinediona"
+  ],
+  [
+   "Sulfonilureas, otros antidiabéticos, IECA, salicilatos, fluoxetina",
+   "Más riesgo de hipoglucemia; puede requerir bajar la insulina"
+  ],
+  [
+   "Corticoides, diuréticos tiazídicos, simpaticomiméticos, antipsicóticos atípicos, hormonas tiroideas",
+   "Suben la glucemia; puede requerir subir la insulina"
+  ],
+  [
+   "Betabloqueadores, clonidina",
+   "Enmascaran los síntomas de hipoglucemia"
+  ],
+  [
+   "Alcohol",
+   "Puede causar hipoglucemia o hiperglucemia"
+  ]
+ ],
+ "mon": [
+  "Glucemia capilar (ayunas y antes de comidas) y HbA1c",
+  "Potasio si hay riesgo de hipopotasemia",
+  "Sitios de inyección (lipodistrofia)",
+  "Peso y edema si se usa con pioglitazona"
+ ],
+ "ant": "Hipoglucemia: glucosa oral 15 a 20 g si está consciente; dextrosa IV o glucagón si no puede tragar.",
+ "pre": "No usar en cetoacidosis diabética (allí va insulina regular IV). Nunca compartir plumas ni agujas, aunque se cambie la aguja. No darla IV ni mezclarla. Cualquier cambio de insulina, de dosis o de horario se hace con vigilancia estrecha.",
+ "pres": [
+  "Pluma prellenada FlexPen 100 U/mL de 3 mL",
+  "Frasco 100 U/mL de 10 mL (según país)"
+ ],
+ "com": [
+  "Levemir"
+ ],
+ "pe": [
+  "Su efecto depende de la dosis: con dosis bajas dura menos y por eso en diabetes tipo 1 suele quedar en dos aplicaciones al día.",
+  "Sube menos de peso que con NPH."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Levemir (insulina detemir) (Novo Nordisk; reproducida en Drugs.com, rev. 12/2022)",
+   "u": "https://drugs.com/pro/levemir.html",
+   "b": "indicaciones, dosis de inicio en diabetes tipo 1 y 2, cambio de insulina, uso pediátrico, contraindicaciones, advertencias, embarazo, lactancia, falla renal y hepática, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Etiqueta de Levemir (FDA, accessdata, 2012)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/021536s028lbl.pdf",
+   "b": "etiqueta oficial anterior de referencia"
+  }
+ ],
+ "rev": "2026-12-30"
+}

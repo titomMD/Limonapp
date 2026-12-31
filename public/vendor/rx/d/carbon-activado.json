@@ -25,54 +25,101 @@
  "al": [
   "alto_riesgo"
  ],
- "mech": "Material de gran superficie que adsorbe muchos fármacos y toxinas en el tubo digestivo e impide su absorción. Es más útil dentro de la primera hora de la ingesta (a veces hasta 2 a 4 h con formulaciones de liberación prolongada o con retraso del vaciamiento gástrico).",
+ "mech": "No es un fármaco con receptor: adsorbe (pega en su superficie, sin reacción química) moléculas orgánicas en la luz intestinal y así impide su absorción. En dosis múltiples además interrumpe la circulación enterohepática y crea un gradiente que saca el tóxico de la sangre hacia la luz intestinal («diálisis intestinal»). No adsorbe bien metales (hierro, litio), alcoholes, ácidos, álcalis ni electrolitos.",
  "ind": [
   {
-   "i": "Intoxicación por ingesta reciente de una sustancia que se adsorbe",
-   "a": "1 g/kg (50 a 100 g) VO o por sonda, solo con vía aérea protegida y tras consultar al centro de toxicología; dosis repetidas (25 a 50 g cada 4 h) en carbamazepina, fenobarbital, teofilina, quinina y dapsona.",
-   "p": "1 g/kg (máximo 50 g)."
+   "i": "Intoxicación oral con una cantidad potencialmente tóxica de una sustancia adsorbible, en la primera hora (dosis única)",
+   "a": "25 a 100 g VO o por sonda, en dosis única. No es rutinario: el beneficio es mayor en la primera hora; después de 1 h los datos no permiten recomendarlo ni descartarlo. La dosis óptima no se conoce; los datos sugieren que dosis mayores funcionan mejor. Solo con vía aérea protegida.",
+   "p": "1 a 12 años: 25 a 50 g. Hasta 1 año: 1 g/kg.",
+   "k": {
+    "lo": 1000,
+    "hi": 1000,
+    "int": "dosis única (menores de 1 año; 1 g/kg)",
+    "maxd": "25 a 50 g en 1 a 12 años"
+   },
+   "pr": "Suspensión acuosa; mejor sin sorbitol (más vómito). Por sonda nasogástrica confirma la posición antes: si cae en el pulmón es grave.",
+   "f": "AACT y EAPCCT (dosis única, 2005)"
+  },
+  {
+   "i": "Dosis múltiples tras ingesta potencialmente mortal de carbamazepina, dapsona, fenobarbital, quinina o teofilina",
+   "a": "Dosis inicial 50 a 100 g y luego al menos 12,5 g/h o su equivalente (por ejemplo, 25 g cada 2 h o 50 g cada 4 h), hasta que mejoren la clínica y los niveles del fármaco. No uses catárticos de rutina.",
+   "p": "En menores de 5 años, dosis inicial menor de 10 a 25 g; la guía no da dosis de mantenimiento pediátrica. No des catárticos a niños pequeños (desequilibrio hidroelectrolítico).",
+   "f": "AACT y EAPCCT (dosis múltiples, 1999)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Si es necesario.",
-  "l": "Compatible.",
-  "g": "Sin ajuste."
+  "e": "No se absorbe; se usa si está indicado.",
+  "l": "No se absorbe; compatible.",
+  "g": "Más riesgo de aspiración y estreñimiento si hay compromiso de conciencia."
  },
  "ci": [
-  "Vía aérea desprotegida o nivel de conciencia disminuido sin intubación",
-  "Íleo u obstrucción intestinal",
-  "Cáusticos y ácidos o álcalis fuertes",
-  "Hidrocarburos (riesgo de aspiración)",
-  "Metales (litio, hierro), alcoholes y electrolitos: no se adsorben"
+  "Vía aérea no protegida (conciencia disminuida sin intubación)",
+  "Tubo digestivo no íntegro anatómicamente (perforación) u obstrucción intestinal",
+  "Riesgo de aspiración aumentado (por ejemplo, hidrocarburos)",
+  "Riesgo de sangrado o perforación digestiva (cáusticos)",
+  "Dosis múltiples: relativa si el peristaltismo está disminuido (opioides, anticolinérgicos)",
+  "Poco útil: metales (hierro, litio), alcoholes, ácidos, álcalis y electrolitos (no se adsorben)"
  ],
  "fr": [
   "Heces negras",
   "Estreñimiento",
-  "Vómito"
+  "Vómito (más con sorbitol)"
  ],
  "gr": [
-  "Aspiración pulmonar",
-  "Obstrucción intestinal con dosis repetidas"
+  "Aspiración pulmonar (neumonitis grave o muerte)",
+  "Obstrucción intestinal con dosis múltiples",
+  "Hipernatremia, hipopotasemia, hipermagnesemia y acidosis si se dan catárticos, sobre todo en lactantes",
+  "Abrasión corneal por contacto ocular"
  ],
  "it": [
   [
-   "Reduce la absorción de otros fármacos orales y de la acetilcisteína oral",
-   "Efecto aditivo o interacción relevante; vigila."
+   "Antídotos orales (acetilcisteína oral, metionina) y otros medicamentos orales",
+   "El carbón los adsorbe; sepáralos o usa vía IV"
   ]
  ],
  "pres": [
-  "Polvo 50 g",
+  "Polvo 50 g para suspensión",
   "Suspensión 50 g/250 mL"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "AACT y EAPCCT: declaración de posición, carbón activado en dosis única (Clin Toxicol 2005, vía clintox.org)",
+   "u": "https://www.clintox.org/wp-content/uploads/2016/04/Position-Statement-Single-Dose-Activated-Charcoal.pdf",
+   "b": "cuándo dar dosis única, dosis por edad, contraindicaciones, complicaciones"
+  },
+  {
+   "t": "AACT y EAPCCT: declaración de posición, carbón activado en dosis múltiples (J Toxicol Clin Toxicol 1999;37(6):731)",
+   "u": "https://www.clintox.org/wp-content/uploads/2016/04/Position-Statement-Multi-Dose-Activated-Charcoal.pdf",
+   "b": "fármacos en que se considera, esquema de dosis, contraindicaciones, complicaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Carbón» del latín carbo; «activado» porque se trata con vapor o gases oxidantes a alta temperatura para abrirle una red de poros finísimos, con una superficie de cientos a miles de m² por gramo.",
+ "pk": {
+  "abs": "No se absorbe",
+  "vm": "No aplica",
+  "met": "No se metaboliza",
+  "el": "Heces (negras)"
+ },
+ "mon": [
+  "Vía aérea y nivel de conciencia",
+  "Ruidos intestinales y distensión con dosis múltiples",
+  "Niveles del tóxico (dosis múltiples)"
+ ],
+ "pre": "Consulta al centro de toxicología (en Colombia, línea nacional de toxicología). No lo des de rutina: solo en la primera hora, con vía aérea protegida y si el tóxico se adsorbe.",
+ "com": [],
+ "pe": [
+  "Recuerda lo que NO adsorbe con la regla de los metales, alcoholes, cáusticos e hidrocarburos.",
+  "La dosis múltiple no es para todo: la evidencia la apoya para carbamazepina, dapsona, fenobarbital, quinina y teofilina.",
+  "Dalo como suspensión acuosa: el sorbitol añade vómito y alteraciones electrolíticas sin beneficio claro."
+ ],
  "co": {
   "q": [
    "A07BA01"

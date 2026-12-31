@@ -1,0 +1,162 @@
+{
+ "id": "secnidazol",
+ "n": "Secnidazol",
+ "g": [
+  "Secnidazol",
+  "Secnidazole",
+  "Solosec",
+  "Flagentyl",
+  "Secnidal"
+ ],
+ "atc": [
+  "P01AB07"
+ ],
+ "cl": "Nitroimidazol de vida media larga (antiprotozoario y antianaerobio)",
+ "mc": "nitroimidazol",
+ "us": [
+  "parasitos",
+  "ets",
+  "diarrea"
+ ],
+ "es": [
+  "gineco",
+  "famil",
+  "pediatria",
+  "medint",
+  "gastro",
+  "infecto"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "emb_evitar"
+ ],
+ "et": "La terminación «-nidazol» es la raíz de los antiprotozoarios nitroimidazólicos (metronidazol, tinidazol, secnidazol).",
+ "mech": "Es un profármaco: en anaerobios y protozoos se reduce su grupo nitro y se forman radicales que rompen el ADN. Su vida media de ≈17 h permite tratar en una sola dosis lo que el metronidazol trata en 7 días.",
+ "pk": {
+  "abs": "Oral buena; pico ≈4 h",
+  "vm": "≈17 h",
+  "met": "Hepático por CYP450, mínimo (≤1 % a metabolitos)",
+  "el": "Renal ≈15 % sin cambios"
+ },
+ "ind": [
+  {
+   "i": "Vaginosis bacteriana",
+   "a": "2 g VO en dosis única (un sobre de gránulos), con o sin comida.",
+   "p": "No establecido en menores de 18 años (etiqueta FDA).",
+   "pr": "Esparcir todo el sobre sobre compota de manzana, yogur o pudín y comerlo en 30 minutos sin masticar los gránulos; luego se puede tomar agua. No disolver en líquidos.",
+   "f": "Etiqueta FDA (Solosec)"
+  },
+  {
+   "i": "Tricomoniasis vaginal y giardiasis",
+   "a": "2 g VO en dosis única (4 tabletas de 500 mg) o 1 g cada 12 h por un día.",
+   "p": "La ficha consultada da esta pauta para adultos y mayores de 12 años; la dosis pediátrica de giardiasis no se contrastó.",
+   "f": "Ficha IGSS (QUIMEFA/CECMED)"
+  },
+  {
+   "i": "Amebiasis intestinal",
+   "a": "Sintomática: 2 g VO en dosis única al inicio de una comida. Asintomática (quistes): la misma dosis diaria por 3 días.",
+   "p": "Sintomática: 30 mg/kg en dosis única, un solo día.",
+   "k": {
+    "lo": 30,
+    "hi": 30,
+    "int": "dosis única",
+    "maxd": "2 g"
+   },
+   "f": "Ficha IGSS (QUIMEFA/CECMED)"
+  },
+  {
+   "i": "Amebiasis hepática",
+   "a": "1,5 g/día VO en una toma o repartida al inicio de las comidas, por 5 días.",
+   "p": "30 mg/kg/día en una toma o repartida, por 5 días.",
+   "k": {
+    "lo": 30,
+    "hi": 30,
+    "int": "una vez al día por 5 días",
+    "maxd": "1,5 g/día"
+   },
+   "f": "Ficha IGSS (QUIMEFA/CECMED)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste descrito en las fuentes.",
+  "h": "En daño hepático grave reducir la dosis diaria a la mitad o a un tercio (ficha IGSS); la ficha lo contraindica en insuficiencia hepática grave.",
+  "e": "Datos humanos insuficientes; sin daño en animales (FDA). La ficha IGSS lo contraindica en el primer trimestre.",
+  "l": "No amamantar durante el tratamiento ni por 96 h después de la dosis (FDA); se puede extraer y desechar la leche.",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "Hipersensibilidad a secnidazol u otros nitroimidazoles",
+  "Primer trimestre del embarazo (ficha IGSS)",
+  "Discrasias sanguíneas, enfermedad del sistema nervioso central, insuficiencia hepática grave y porfiria (ficha IGSS)"
+ ],
+ "fr": [
+  "Candidiasis vulvovaginal (9,6 %)",
+  "Náuseas, gastralgia, sabor metálico",
+  "Cefalea",
+  "Diarrea",
+  "Glositis y estomatitis"
+ ],
+ "gr": [
+  "Leucopenia moderada reversible",
+  "Vértigo, incoordinación, parestesias y polineuritis",
+  "Reacción tipo disulfiram con alcohol"
+ ],
+ "it": [
+  [
+   "Alcohol y productos con etanol o propilenglicol",
+   "Náuseas, vómito, dolor abdominal, rubor; evitar durante el tratamiento y al menos 2 días después"
+  ],
+  [
+   "Disulfiram",
+   "Interacción listada en la ficha IGSS; evitar la combinación"
+  ],
+  [
+   "Warfarina",
+   "Interacción listada en la ficha IGSS; vigilar INR"
+  ],
+  [
+   "Litio, fenobarbital, cimetidina, rifampicina",
+   "Interacciones listadas en la ficha IGSS; vigilar"
+  ]
+ ],
+ "mon": [
+  "Síntomas de candidiasis tras el tratamiento",
+  "Hemograma si el tratamiento se prolonga (>10 días)"
+ ],
+ "pre": "Evitar alcohol durante el tratamiento y 2 días después. Evitar el uso crónico (en roedores, nitroimidazoles relacionados dieron tumores). Precaución en antecedentes neurológicos.",
+ "pres": [
+  "Tabletas 500 mg",
+  "Tabletas 1 g",
+  "Gránulos orales 2 g (sobre)"
+ ],
+ "com": [
+  "Flagentyl",
+  "Secnidal",
+  "Solosec"
+ ],
+ "pe": [
+  "Ventaja clave: una sola dosis mejora la adherencia frente al metronidazol de 7 días.",
+  "En tricomoniasis se trata también a la pareja sexual.",
+  "Las fuentes difieren en el embarazo: la FDA no lo contraindica (datos insuficientes) y la ficha IGSS lo contraindica en el primer trimestre."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Solosec (secnidazol) gránulos orales, información de prescripción (FDA, Lupin, rev. jun 2021)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/209363s015lbl.pdf",
+   "b": "vaginosis bacteriana, dosis única de 2 g, administración, alcohol, candidiasis vulvovaginal, embarazo, lactancia (96 h), farmacocinética"
+  },
+  {
+   "t": "Ficha del Formulario Terapéutico Institucional: Secnidazol 500 mg (IGSS Guatemala; basada en QUIMEFA/CECMED Cuba 2014)",
+   "u": "https://www.igssgt.org/wp-content/uploads/2025/06/70-FT-Secnidazol-1112.pdf",
+   "b": "amebiasis intestinal y hepática, giardiasis, tricomoniasis, dosis pediátricas, contraindicaciones, embarazo y lactancia"
+  }
+ ],
+ "rev": "2026-12-30"
+}

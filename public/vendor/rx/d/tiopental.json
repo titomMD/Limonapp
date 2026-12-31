@@ -9,10 +9,11 @@
   "N01AF03"
  ],
  "cl": "Barbitúrico de acción ultracorta",
- "mc": "anest_gaba",
+ "mc": "barbiturico",
  "us": [
   "anestesia",
-  "conv"
+  "conv",
+  "hic"
  ],
  "es": [
   "anest",
@@ -24,62 +25,129 @@
  ],
  "al": [
   "depresor_snc",
-  "alto_riesgo"
+  "alto_riesgo",
+  "hipotension",
+  "extravasacion",
+  "abuso"
  ],
- "mech": "Barbitúrico que potencia el GABA-A. Inicio en 30 a 60 s y duración corta por redistribución; baja el consumo de oxígeno y la presión intracraneal, pero produce vasodilatación e hipotensión. Disponibilidad variable según el país.",
+ "mech": "Barbitúrico de acción ultracorta. Se une al receptor GABA-A y prolonga la apertura del canal de cloro (y a dosis altas lo abre directamente), lo que hiperpolariza la neurona. Inicio en menos de 30 a 60 s y despertar a los 5 a 10 min por redistribución desde el cerebro a músculo y grasa, no por eliminación: con dosis repetidas o infusión se acumula y el despertar se prolonga mucho. Reduce el consumo cerebral de oxígeno, el flujo sanguíneo cerebral y la presión intracraneal; deprime el miocardio y produce venodilatación, de ahí la hipotensión. No es analgésico.",
  "ind": [
   {
-   "i": "Inducción de anestesia",
-   "a": "3 a 5 mg/kg IV, reducida en ancianos, hipovolémicos o inestables.",
-   "p": "5 a 8 mg/kg IV en niños."
+   "i": "Inducción de anestesia general y anestesia de corta duración como agente único",
+   "a": "Dosis de prueba: 25 a 75 mg (1 a 3 mL de la solución al 2,5 %) y observar al menos 60 s. Inducción en adulto sano de 60 a 80 kg: 50 a 75 mg IV cada 20 a 40 s según la respuesta. Mantenimiento: 25 a 50 mg adicionales según necesidad, o infusión continua al 0,2 % o 0,4 %. En la práctica la dosis total de inducción suele ser de 3 a 5 mg/kg (textos de anestesia; sin verificar). Reduce la dosis en choque, deshidratación, anemia grave y ancianos; puede requerirse más en alcohólicos o consumidores de drogas.",
+   "p": "Ficha AEMPS: inducción 3 a 6 mg/kg IV; mantenimiento alrededor de 1 mg/kg IV intermitente (orientativas, individualizar). Pediamécum (AEP, ene 2021; uso fuera de ficha por edad): neonatos 3 a 4 mg/kg; lactantes de 1 a 6 meses 5 a 8 mg/kg; niños de 1 a 15 años 5 a 6 mg/kg IV.",
+   "k": {
+    "lo": 3,
+    "hi": 6,
+    "int": "dosis única de inducción IV lenta",
+    "maxd": "Individualizar; dosis menores en hipovolemia"
+   },
+   "pr": "Reconstituir con agua estéril, NaCl 0,9 % o DAD 5 %: 0,5 g en 20 mL da 2,5 % (25 mg/mL). No preparar en agua estéril a menos de 2 % (hemólisis). Inyección IV lenta.",
+   "f": "Ficha técnica AEMPS (Tiobarbital B. Braun, 04/2021); Pediamécum AEP (2021)"
   },
   {
-   "i": "Hipertensión intracraneal o estado epiléptico refractario (UCI, bajo monitoreo)",
-   "a": "Bolo de 1 a 5 mg/kg IV y luego infusión; solo con ventilación y monitoreo hemodinámico."
+   "i": "Control coadyuvante de convulsiones",
+   "a": "50 a 125 mg IV lo antes posible tras la crisis.",
+   "p": "Inicial 2 mg/kg IV y luego titular; máximo 5 mg/kg/h (ficha AEMPS). Pediamécum: bolo de 2 a 3 mg/kg, repetible.",
+   "k": {
+    "lo": 2,
+    "hi": 3,
+    "int": "bolo IV, repetible según respuesta",
+    "maxd": "Infusión máximo 5 mg/kg/h"
+   },
+   "f": "Ficha técnica AEMPS; Pediamécum AEP"
+  },
+  {
+   "i": "Coma anestésico en estado epiléptico refractario (UCI, con intubación y monitoreo EEG)",
+   "a": "Bolo de 3 a 5 mg/kg IV en 3 a 5 min; si hace falta, otro bolo de 1 a 2 mg/kg a los 3 min; luego infusión de 3 a 7 mg/kg/h, titulada por EEG (supresión de brotes).",
+   "p": "Pediamécum: bolo de 2 a 3 mg/kg y luego infusión de 1 a 5 mg/kg/h. Ficha AEMPS: máximo 5 mg/kg/h.",
+   "pr": "Infusión al 0,2 % o 0,4 % (2 o 4 mg/mL) en DAD 5 % o NaCl 0,9 %. Casi siempre requiere vasopresor; vigila potasio (hipopotasemia durante la infusión e hiperpotasemia de rebote al suspender).",
+   "f": "Ficha técnica AEMPS; Pediamécum AEP"
+  },
+  {
+   "i": "Coma barbitúrico para hipertensión intracraneal refractaria a las medidas iniciales",
+   "a": "1,5 a 3,5 mg/kg IV intermitente, repetible según necesidad, con ventilación adecuada.",
+   "p": "Ficha AEMPS: seguridad y eficacia no establecidas en niños para esta indicación. Pediamécum (fuera de ficha): bolos de 1 a 2 mg/kg y infusión de 1 a 6 mg/kg/h.",
+   "f": "Ficha técnica AEMPS; Pediamécum AEP"
   }
  ],
  "aj": {
-  "r": "Reducir la dosis.",
-  "h": "Reducir la dosis.",
-  "l": "Esperar antes de amamantar.",
-  "g": "Reducir la dosis."
+  "r": "Usar con precaución en insuficiencia renal (la ficha no da cifras de ajuste).",
+  "h": "En hepatitis o insuficiencia hepática reducir la dosis porque baja su eliminación.",
+  "e": "Atraviesa la placenta; evitar en el embarazo salvo que el beneficio supere claramente el riesgo.",
+  "l": "Pasa a la leche: suspender la lactancia al menos 12 h o extraer leche antes de la inducción.",
+  "g": "Efecto mayor por metabolismo más lento: reducir la dosis."
  },
  "ci": [
-  "Porfiria",
-  "Alergia a barbitúricos",
-  "Estado asmático",
-  "Hipotensión grave o choque no corregido"
+  "Hipersensibilidad a barbitúricos",
+  "Obstrucción de la vía aérea",
+  "Asma aguda (estado asmático)",
+  "Choque grave",
+  "Distrofia miotónica",
+  "Porfiria"
  ],
  "fr": [
   "Hipotensión",
-  "Depresión respiratoria",
-  "Somnolencia prolongada"
+  "Depresión respiratoria y apnea",
+  "Somnolencia prolongada",
+  "Tos e hipo"
  ],
  "gr": [
-  "Necrosis tisular por extravasación o inyección intraarterial",
-  "Broncoespasmo y laringoespasmo",
-  "Crisis de porfiria"
+  "Apnea, laringoespasmo y broncoespasmo",
+  "Depresión miocárdica, arritmias y colapso circulatorio",
+  "Anafilaxia",
+  "Necrosis tisular por extravasación; gangrena por inyección intraarterial",
+  "Hipopotasemia grave durante infusión e hiperpotasemia de rebote al suspender",
+  "Crisis de porfiria",
+  "Anemia hemolítica inmune con falla renal (rara)"
  ],
  "it": [
   [
-   "Depresores del SNC",
-   "sumación"
+   "Midazolam, opioides, alcohol y otros depresores del SNC",
+   "Suman depresión respiratoria y cardiovascular; con fentanilo se ha descrito bradicardia"
   ],
   [
-   "Sulfonamidas",
-   "pueden desplazar y prolongar el efecto"
+   "Metoclopramida y droperidol",
+   "Reducen la dosis necesaria"
+  ],
+  [
+   "Sulfafurazol y probenecid",
+   "Potencian el efecto"
+  ],
+  [
+   "Antihipertensivos",
+   "Más hipotensión"
+  ],
+  [
+   "Anticoagulantes orales, estrógenos y otros de metabolismo hepático (uso crónico del barbitúrico)",
+   "Puede requerir ajustes por inducción enzimática"
+  ],
+  [
+   "Hierba de San Juan y valeriana",
+   "Pueden prolongar el efecto"
   ]
  ],
  "pres": [
-  "Polvo para reconstituir 500 mg y 1 g"
+  "Polvo para solución inyectable 0,5 g (frasco); en otros mercados también 1 g"
  ],
  "v": {
   "d": 0,
-  "f": 0,
-  "s": 0
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Ficha técnica Tiobarbital B. Braun 0,5 g polvo para solución inyectable (AEMPS CIMA, revisión 04/2021)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/49591/FT_49591.html",
+   "b": "indicaciones, dosis de adultos y niños, reconstitución, contraindicaciones, embarazo, lactancia, interacciones, farmacocinética"
+  },
+  {
+   "t": "Pediamécum: tiopental (Asociación Española de Pediatría, ene 2021)",
+   "u": "https://aeped.es/pediamecum/generatepdf/api?n=83503",
+   "b": "dosis pediátricas por edad, estado epiléptico e hipertensión intracraneal"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "N01AF03"
@@ -88,5 +156,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "et": "«Tio-» (del griego theion, «azufre») porque es el análogo azufrado del pentobarbital; «-pental» viene de pentobarbital. «Barbitúrico» deriva del ácido barbitúrico, bautizado por Adolf von Baeyer en 1864 (se discute si por santa Bárbara o por una mujer llamada Bárbara).",
+ "pk": {
+  "abs": "IV: biodisponibilidad 100 %",
+  "vm": "Distribución 2 a 4 h; eliminación 9 a 11 h (se prolonga con infusiones)",
+  "met": "Hepático casi completo; unión a proteínas 80 a 90 %",
+  "el": "Renal como metabolitos; solo 0,3 % sin cambios"
+ },
+ "prep": "Frasco de 0,5 g de polvo (con carbonato de sodio; 46 mg de sodio por frasco). Preparar justo antes de usar y con técnica aséptica. Concentración habitual en bolo 2 a 2,5 % (20 a 25 mg/mL); infusión 0,2 a 0,4 %. Estable 9 h por debajo de 25 °C y 24 h entre 2 y 8 °C; desechar lo que sobre. Usar solo si la solución es transparente. Proteger de la luz. Es muy alcalina: la extravasación y la inyección intraarterial causan necrosis.",
+ "mon": [
+  "Presión arterial continua (invasiva en infusión), ECG y SpO2",
+  "Ventilación y capnografía",
+  "EEG en estado epiléptico o coma barbitúrico",
+  "Potasio sérico durante la infusión y al suspender",
+  "Sitio de inyección (extravasación)"
+ ],
+ "ant": "No tiene antídoto; soporte ventilatorio y hemodinámico.",
+ "pre": "Tener listo equipo de intubación, oxígeno y reanimación. Inyección intraarterial o extravasación: dolor intenso, palidez y riesgo de gangrena; detener la inyección. Puede causar dependencia.",
+ "pe": [
+  "Despierta rápido por redistribución, no por eliminación: en infusión el despertar puede tardar días.",
+  "Su gran efecto en la PIC tiene el costo de la hipotensión, que baja la presión de perfusión cerebral.",
+  "Disponibilidad irregular en Colombia: confirma existencia en la farmacia del hospital."
+ ]
 }

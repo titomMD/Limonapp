@@ -27,26 +27,48 @@
   "cyp",
   "emb_evitar"
  ],
- "mech": "Inhibe la vitamina K epóxido reductasa y con ello la formación de los factores II, VII, IX y X y de las proteínas C y S. El efecto aparece a los 2 a 3 días y se mide con el INR. Estrecho margen terapéutico e interacciones numerosas.",
+ "mech": "Inhibe la vitamina K epóxido reductasa (VKORC1), la enzima que recicla la vitamina K a su forma reducida. Sin ella no se gamma-carboxilan los factores II, VII, IX y X ni las proteínas C y S, que quedan inactivos. El efecto depende de la vida media de cada factor: el VII cae primero (INR sube en 24 h), pero la protrombina (factor II) tarda días; por eso el efecto antitrombótico real llega a las 72 a 96 h y hay que solapar con heparina. La proteína C también cae temprano: estado procoagulante transitorio que explica la necrosis cutánea.",
  "ind": [
   {
-   "i": "Anticoagulación (FA, TVP/TEP, válvulas mecánicas)",
-   "a": "Iniciar con 2 a 5 mg VO al día (menos en ancianos o hepatopatía); ajustar por INR cada pocos días. Meta de INR: 2 a 3 en la mayoría; 2,5 a 3,5 con válvula mecánica mitral o de alto riesgo. En trombosis aguda, solapar con heparina al menos 5 días y hasta INR ≥2 por 24 h."
+   "i": "Profilaxis y tratamiento de trombosis venosa profunda y embolia pulmonar",
+   "a": "Inicio 2 a 5 mg VO al día (sin genotipo); mantenimiento usual 2 a 10 mg al día, ajustado por INR. Sin dosis de carga rutinaria. INR meta 2,5 (rango 2 a 3).\nDuración: 3 meses si hubo un factor de riesgo transitorio; al menos 3 meses si no fue provocada; indefinida tras dos episodios no provocados.\nPaso desde heparina: solapar 4 a 5 días hasta INR terapéutico.",
+   "p": "La etiqueta no tiene estudios controlados en niños: la dosis se basa en datos de adultos y estudios observacionales, con INR más frecuente. Lo define hematología pediátrica.",
+   "f": "Etiqueta FDA (DailyMed, Teva, 2024)"
+  },
+  {
+   "i": "Fibrilación auricular no valvular (prevención de embolia)",
+   "a": "Misma dosis inicial (2 a 5 mg al día) ajustada por INR. INR meta 2,5 (rango 2 a 3), de forma indefinida en riesgo de ACV alto o intermedio.",
+   "f": "Etiqueta FDA (DailyMed, Teva, 2024)"
+  },
+  {
+   "i": "Prótesis valvulares cardiacas",
+   "a": "Mecánica aórtica bivalva o Medtronic Hall en ritmo sinusal sin dilatación auricular izquierda: INR 2,5 (2 a 3).\nMecánica mitral y válvulas de bola o disco enjaulado: INR 3 (2,5 a 3,5).\nBiológica mitral: INR 2,5 (2 a 3) los primeros 3 meses.",
+   "p": "La etiqueta no tiene estudios controlados en niños: la dosis se basa en datos de adultos y estudios observacionales, con INR más frecuente. Lo define hematología pediátrica.",
+   "f": "Etiqueta FDA (DailyMed, Teva, 2024)"
+  },
+  {
+   "i": "Después de un infarto en pacientes de alto riesgo (reduce muerte, reinfarto y ACV)",
+   "a": "Intensidad moderada (INR 2 a 3) más aspirina 100 mg al día o menos, por al menos 3 meses.",
+   "f": "Etiqueta FDA (DailyMed, Teva, 2024)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste fijo; mayor sensibilidad si hay insuficiencia renal.",
-  "h": "Mayor sensibilidad: dosis menor.",
-  "e": "Contraindicada (embriopatía); usar heparina de bajo peso.",
-  "l": "Compatible.",
-  "g": "Iniciar con dosis menores."
+  "r": "Sin cambio de dosis; vigila el INR con más frecuencia (etiqueta).",
+  "h": "La hepatopatía potencia el efecto (menos síntesis de factores): vigila de cerca el sangrado y usa dosis menores (etiqueta).",
+  "e": "Contraindicada en el embarazo, salvo prótesis valvular mecánica con alto riesgo tromboembólico. La exposición en el primer trimestre causó malformaciones en un 5 % (embriopatía por warfarina) (etiqueta). Usa heparina de bajo peso molecular en su lugar.",
+  "l": "No se detectó en la leche de 15 madres; vigila al lactante por equimosis o sangrado (etiqueta).",
+  "g": "Dosis inicial y de mantenimiento menores en adultos mayores, debilitados y pacientes asiáticos (etiqueta)."
  },
  "ci": [
-  "Sangrado activo",
-  "Embarazo (excepto válvulas mecánicas, con especialista)",
-  "Hipertensión grave no controlada",
-  "Cirugía neurológica u ocular reciente",
-  "Hipersensibilidad"
+  "Embarazo (salvo prótesis valvular mecánica)",
+  "Tendencia hemorrágica o discrasias sanguíneas",
+  "Cirugía reciente o planeada del sistema nervioso central u ojo, o cirugía traumática mayor con superficies abiertas",
+  "Sangrado activo (digestivo, genitourinario, respiratorio, cerebrovascular, aneurisma, pericarditis o derrame pericárdico, endocarditis bacteriana)",
+  "Amenaza de aborto, eclampsia y preeclampsia",
+  "Paciente sin supervisión con riesgo de no adherencia (demencia, alcoholismo, psicosis)",
+  "Punción lumbar u otros procedimientos con riesgo de sangrado incontrolable; anestesia regional mayor o lumbar",
+  "Hipertensión maligna",
+  "Hipersensibilidad a la warfarina"
  ],
  "fr": [
   "Sangrado",
@@ -54,38 +76,76 @@
   "Caída del cabello (rara)"
  ],
  "gr": [
-  "Hemorragia mayor (intracraneal, digestiva)",
-  "Necrosis cutánea (déficit de proteína C)",
-  "Síndrome del dedo morado"
+  "Hemorragia mayor o mortal (advertencia en recuadro)",
+  "Necrosis de piel y tejidos (menos de 0,1 %, asociada a déficit de proteína C o S)",
+  "Calcifilaxis (puede ser mortal)",
+  "Lesión renal aguda con anticoagulación excesiva y hematuria",
+  "Ateroembolia y síndrome del dedo morado",
+  "Gangrena venosa de extremidades si se inicia en trombocitopenia inducida por heparina"
  ],
  "it": [
   [
-   "Antibióticos (metronidazol, TMP-SMX, quinolonas, macrólidos) y azoles",
-   "suben el INR"
+   "Inhibidores de CYP2C9, 1A2 o 3A4 (amiodarona, fluconazol, metronidazol, TMP-SMX, ciprofloxacino, macrólidos)",
+   "Suben el INR: medir INR al iniciar o suspender"
   ],
   [
-   "AINE, ASA, ISRS y amiodarona",
-   "más sangrado o INR más alto"
+   "Inductores (rifampicina, carbamazepina, fenitoína, fenobarbital)",
+   "Bajan el INR"
   ],
   [
-   "Rifampicina, carbamazepina y fenitoína",
-   "bajan el INR"
+   "AINE, aspirina, antiagregantes, ISRS e IRSN",
+   "Más sangrado sin cambiar el INR"
   ],
   [
-   "Dieta con mucha vitamina K",
-   "baja el INR"
+   "Alimentos ricos en vitamina K y suplementos herbales (ginkgo, ajo, hierba de San Juan)",
+   "Cambian el INR: dieta estable"
+  ],
+  [
+   "Paracetamol a dosis altas sostenidas",
+   "Puede subir el INR (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 1, 2, 2,5, 3, 4, 5 y 10 mg"
+  "Tabletas ranuradas 1, 2, 2,5, 3, 4, 5, 6, 7,5 y 10 mg (cada concentración con color propio; en Colombia suelen circular 5 mg y otras)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de warfarina sódica tabletas (DailyMed, Teva/A-S Medication, ago 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a7d347b-391e-4e9b-a691-1962c7da4fc7",
+   "b": "indicaciones, INR meta por indicación, duración, dosis inicial, monitoreo, solapamiento con heparina, contraindicaciones, advertencias, embarazo, lactancia, reversión, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "Acrónimo de Wisconsin Alumni Research Foundation (WARF), que financió su desarrollo, más «-arina» de cumarina. Primero se usó como raticida.",
+ "pk": {
+  "abs": "Oral casi completa",
+  "vm": "Vida media efectiva de 20 a 60 h (media de unas 40 h); inicio de efecto en 24 h y pico a las 72 a 96 h",
+  "met": "Hepático, sobre todo CYP2C9 (S-warfarina, la más potente), además CYP1A2 y CYP3A4; unión a proteínas 99 %",
+  "el": "Hasta 92 % en orina como metabolitos"
+ },
+ "prep": "Dosis olvidada: tomarla el mismo día lo antes posible; no duplicar al día siguiente. INR diario al iniciar hasta estabilizar, luego cada 1 a 4 semanas, y con más frecuencia al empezar o suspender otros fármacos o cambiar de marca. INR mayor de 4 no da más beneficio y sí más sangrado.",
+ "mon": [
+  "INR diario al iniciar, luego cada 1 a 4 semanas",
+  "Hemoglobina y signos de sangrado",
+  "Interacciones con cada fármaco nuevo",
+  "Adherencia y dieta"
+ ],
+ "ant": "Vitamina K1 (fitomenadiona) si hace falta; puede reducir la respuesta posterior. En sangrado grave o que amenaza la vida: concentrado de complejo protrombínico, plasma fresco congelado o factor VII activado (etiqueta).",
+ "pre": "Advertencia en recuadro: puede causar sangrado mayor o mortal. Mide el INR con regularidad. No la inicies sola en trombosis aguda ni en trombocitopenia inducida por heparina: solapa con heparina 4 a 5 días hasta INR terapéutico (y en TIH espera la recuperación de las plaquetas). Antes de procedimientos, mide el INR.",
+ "com": [
+  "Coumadin",
+  "Jantoven"
+ ],
+ "pe": [
+  "El INR sube en 24 h por el factor VII, pero el paciente no está anticoagulado de verdad hasta que cae la protrombina: por eso se solapa con heparina.",
+  "Antes de cualquier antibiótico nuevo, piensa en el INR.",
+  "El color de la tableta indica la dosis: útil para revisar con el paciente."
+ ],
  "co": {
   "q": [
    "B01AA03"

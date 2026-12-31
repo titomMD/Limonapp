@@ -1,0 +1,161 @@
+{
+ "id": "sotalol",
+ "n": "Sotalol",
+ "g": [
+  "Sotalol",
+  "Clorhidrato de sotalol",
+  "Betapace",
+  "Betapace AF",
+  "Sotalex"
+ ],
+ "atc": [
+  "C07AA07"
+ ],
+ "cl": "Betabloqueador no selectivo con acción antiarrítmica de clase III",
+ "mc": "antiarr_iii",
+ "us": [
+  "arritmia"
+ ],
+ "es": [
+  "cardio",
+  "medint",
+  "uci",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "qt",
+  "bradicardia",
+  "ajuste_renal",
+  "broncoespasmo",
+  "alto_riesgo"
+ ],
+ "et": "El sufijo «-olol» es la raíz internacional de los betabloqueadores; sotalol es una metanosulfonanilida, de ahí su perfil doble: betabloqueo y bloqueo de canales de potasio.",
+ "mech": "Mezcla racémica: el isómero l bloquea receptores β1 y β2 (clase II) y ambos isómeros bloquean la corriente rectificadora tardía de potasio IKr (clase III). Eso alarga el potencial de acción y el período refractario en aurículas, ventrículos y vías accesorias, y se ve en el ECG como un QT más largo. El efecto de clase III depende de la dosis y es el responsable de las torsades.",
+ "pk": {
+  "abs": "Oral 90 a 100 %; pico 2,5 a 4 h; la comida baja la absorción ≈20 %",
+  "vm": "≈12 h (hasta 69 h en anuria); en niños ≈9,5 h",
+  "met": "No se metaboliza; no se une a proteínas",
+  "el": "Renal sin cambios (filtración glomerular); se dializa"
+ },
+ "ind": [
+  {
+   "i": "Arritmias ventriculares documentadas que amenazan la vida (taquicardia ventricular sostenida)",
+   "a": "Inicio y reinicio SIEMPRE hospitalizado con monitoreo ECG continuo por al menos 3 días (o hasta estado estable). Antes: ECG con QTc basal, K y Mg normales, depuración de creatinina.\nDosis inicial: 80 mg VO cada 12 h.\nTitulación: subir 80 mg/día cada 3 días solo si el QTc sigue <500 ms; QTc 2 a 4 h después de cada dosis.\nDosis eficaz habitual: 160 a 320 mg/día en 2 o 3 tomas. La etiqueta menciona 480 a 640 mg/día en arritmias refractorias.\nSi el QT llega a ≥500 ms: reducir dosis, alargar intervalo o suspender.\nIntervalo por función renal (subir dosis solo tras ≥5 dosis al intervalo correcto):\nDepuración (mL/min) | Intervalo\n>60 | cada 12 h\n30 a 59 | cada 24 h\n10 a 29 | cada 36 a 48 h\n<10 | individualizar",
+   "p": "Desde ≈2 años con función renal normal: 30 mg/m² cada 8 h (90 mg/m²/día); titular hasta máximo 60 mg/m² por dosis (≈360 mg/día de adulto), con al menos 36 h entre aumentos, idealmente hospitalizado.\nMenores de ≈2 años: multiplicar la dosis por un factor según edad (etiqueta): 20 meses ×0,97 (≈29 mg/m² cada 8 h); 1 mes ×0,68 (≈20 mg/m² cada 8 h); ≈1 semana ×0,3 (≈9 mg/m²). En neonatos el estado estable puede tardar una semana o más.",
+   "pr": "Para niños se puede preparar jarabe de 5 mg/mL con tabletas de 120 mg en jarabe simple con benzoato de sodio 0,1 %; estable 3 meses a 15 a 30 °C (etiqueta).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Mantenimiento del ritmo sinusal en fibrilación o aleteo auricular sintomático (paciente ya en ritmo sinusal); reservar para pacientes muy sintomáticos",
+   "a": "Requisitos: QT basal ≤450 ms y depuración ≥40 mL/min (si no, contraindicado). Inicio hospitalizado ≥3 días con monitoreo; no dar de alta en las 12 h siguientes a la conversión.\nDepuración (mL/min) | Dosis inicial | Intervalo\n>60 | 80 mg | cada 12 h\n40 a 60 | 80 mg | cada 24 h\n<40 | contraindicado | \nQT 2 a 4 h tras cada dosis. Si con 80 mg el QT queda <500 ms 3 días, alta; si recurre la FA y el QT <520 ms, subir a 120 mg (mismo intervalo) y luego 160 mg, repitiendo el inicio hospitalario. Máximo 160 mg cada 12 h (dosis mayores más torsades).\nMantenimiento: si QT ≥520 ms, bajar dosis; si QT ≥520 ms con 80 mg, suspender. Si empeora la función renal, pasar a una toma diaria (media dosis).",
+   "p": "Igual que en arritmias ventriculares (dosis por superficie corporal y factor por edad); seguridad y eficacia en niños no establecidas (etiqueta). En niños, precaución si QTc >500 ms y considerar bajar o suspender si QTc >550 ms.",
+   "f": "Etiqueta FDA de sotalol AF (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Es la clave del fármaco: se elimina por riñón sin cambios.\nArritmia ventricular:\nDepuración (mL/min) | Intervalo\n>60 | cada 12 h\n30 a 59 | cada 24 h\n10 a 29 | cada 36 a 48 h\n<10 | individualizar\nFA/aleteo: >60 mL/min cada 12 h; 40 a 60 mL/min cada 24 h; <40 mL/min contraindicado.\nSe dializa parcialmente (no se une a proteínas); la etiqueta no da pauta de diálisis.",
+  "h": "Sin cambio en la depuración; no requiere ajuste.",
+  "e": "Cruza la placenta y aparece en líquido amniótico. Sin teratogenicidad en animales a las dosis probadas; usar solo si el beneficio lo justifica (antes categoría B).",
+  "l": "Pasa a la leche en concentración alta; la etiqueta indica suspender la lactancia durante el tratamiento.",
+  "g": "Calcula siempre la depuración: en el anciano suele estar baja aunque la creatinina parezca normal."
+ },
+ "ci": [
+  "Bradicardia sinusal, enfermedad del nodo sinusal, bloqueo AV de segundo o tercer grado sin marcapasos funcional",
+  "QT largo congénito o adquirido; en FA, QT basal >450 ms",
+  "Choque cardiogénico o falla cardíaca descompensada",
+  "Potasio sérico <4 mEq/L",
+  "Asma bronquial o broncoespasmo",
+  "En FA/aleteo: depuración de creatinina <40 mL/min",
+  "Hipersensibilidad al sotalol"
+ ],
+ "fr": [
+  "Fatiga y astenia",
+  "Bradicardia",
+  "Disnea",
+  "Mareo",
+  "Proarritmia leve"
+ ],
+ "gr": [
+  "Torsades de pointes y taquicardia o fibrilación ventricular (1,5 a 2 %)",
+  "Bradicardia grave y bloqueo AV",
+  "Falla cardíaca nueva o empeorada",
+  "Hipotensión",
+  "Broncoespasmo",
+  "Angina o infarto por suspensión brusca"
+ ],
+ "it": [
+  [
+   "Antiarrítmicos clase Ia (quinidina, procainamida, disopiramida), amiodarona y otros clase III",
+   "No recomendados en conjunto; suspender los clase I o III al menos 3 vidas medias antes de iniciar sotalol"
+  ],
+  [
+   "Otros fármacos que alargan el QT (macrólidos, quinolonas, antipsicóticos, antidepresivos tricíclicos)",
+   "Más riesgo de torsades; evitar"
+  ],
+  [
+   "Digoxina",
+   "Más bradicardia y proarritmia"
+  ],
+  [
+   "Verapamilo y diltiazem",
+   "Suman efecto sobre el nodo AV y la contractilidad; vigilar bradicardia e hipotensión"
+  ],
+  [
+   "Clonidina",
+   "Más bradicardia; al retirar, suspender primero el sotalol varios días antes de bajar la clonidina"
+  ],
+  [
+   "Insulina y antidiabéticos orales",
+   "Puede enmascarar la taquicardia de la hipoglucemia; ajustar dosis"
+  ],
+  [
+   "Antiácidos con aluminio o magnesio",
+   "Bajan la absorción; separar 2 h"
+  ]
+ ],
+ "mon": [
+  "ECG basal y QT 2 a 4 h después de cada dosis durante el inicio y cada aumento",
+  "Depuración de creatinina antes de empezar y si cambia la función renal",
+  "Potasio y magnesio (mantener K ≥4 mEq/L)",
+  "Frecuencia cardíaca y presión arterial",
+  "Signos de falla cardíaca"
+ ],
+ "pre": "Advertencia en recuadro: proarritmia que amenaza la vida. Iniciar o reiniciar en un lugar con monitoreo ECG continuo y capacidad de reanimación por al menos 3 días. Calcula la depuración de creatinina para elegir la dosis. Si el QT llega a ≥500 ms reduce la dosis, alarga el intervalo o suspende. No suspender de forma brusca (retirar en 1 a 2 semanas).",
+ "ant": "No hay antídoto. En bradicardia o hipotensión: atropina, isoproterenol o marcapasos; en torsades: sulfato de magnesio, corregir potasio y estimulación eléctrica. Es dializable.",
+ "pres": [
+  "Tabletas 80 mg",
+  "Tabletas 120 mg",
+  "Tabletas 160 mg"
+ ],
+ "com": [
+  "Betapace",
+  "Betapace AF",
+  "Sotalex"
+ ],
+ "pe": [
+  "Funciona como betabloqueador a dosis bajas y como clase III a dosis altas: el riesgo de torsades sube con la dosis, el sexo femenino, la bradicardia y la falla renal.",
+  "La tableta para FA (AF) y la de arritmia ventricular no se intercambian sin revisar la pauta: cambian el QT de corte y la tabla renal.",
+  "Una dosis olvidada no se duplica: se toma la siguiente a la hora habitual."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de sotalol tabletas (arritmias ventriculares) (DailyMed, Marlex Pharmaceuticals, rev. nov 2019, actualizada dic 2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c24cdf0-4648-4e5d-993c-1f428ce56a65",
+   "b": "indicación ventricular, inicio hospitalario, titulación, intervalos por depuración, dosis pediátrica por superficie corporal, contraindicaciones, interacciones, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de sotalol AF tabletas (fibrilación y aleteo auricular) (DailyMed, Beximco Pharmaceuticals USA, ene 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2577dd8d-ab1b-4a55-990a-18c69395edfe",
+   "b": "dosis en FA/aleteo, QT basal, tabla por depuración (>60 y 40 a 60 mL/min), reducción por QT, pediatría"
+  }
+ ],
+ "rev": "2026-12-30"
+}

@@ -1,0 +1,156 @@
+{
+ "id": "valganciclovir",
+ "n": "Valganciclovir",
+ "g": [
+  "Valganciclovir",
+  "Valcyte",
+  "Clorhidrato de valganciclovir"
+ ],
+ "atc": [
+  "J05AB14"
+ ],
+ "cl": "Antiviral anti-CMV oral (profármaco del ganciclovir)",
+ "mc": "antiviral_nuc",
+ "us": [
+  "virus",
+  "inmunosupresion",
+  "profilaxis"
+ ],
+ "es": [
+  "infecto",
+  "nefro",
+  "cardio",
+  "hemato",
+  "neonato",
+  "pediatria",
+  "oft"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "ajuste_renal",
+  "teratogeno",
+  "inmunosup",
+  "alto_riesgo"
+ ],
+ "et": "«Val-» porque es el éster del aminoácido L-valina unido al ganciclovir; ese éster lo hace absorbible por vía oral.",
+ "mech": "En el intestino y el hígado se hidroliza a ganciclovir. La quinasa viral UL97 del citomegalovirus lo fosforila primero y las quinasas celulares lo convierten en trifosfato, que inhibe la ADN polimerasa viral y termina la cadena. Por eso actúa sobre todo en células infectadas, aunque también daña la médula ósea.",
+ "pk": {
+  "abs": "Biodisponibilidad del ganciclovir ≈59 % (con comida)",
+  "vm": "Ganciclovir ≈4 h con función renal normal",
+  "met": "Hidrólisis rápida a ganciclovir",
+  "el": "Renal (filtración y secreción); la hemodiálisis retira ≈50 %"
+ },
+ "ind": [
+  {
+   "i": "Retinitis por citomegalovirus en pacientes con sida",
+   "a": "Inducción: 900 mg VO cada 12 h con comida por 21 días. Mantenimiento: 900 mg una vez al día. Ajuste renal en la sección de ajustes.",
+   "f": "Etiqueta FDA (Genentech)"
+  },
+  {
+   "i": "Prevención de enfermedad por CMV en trasplante de riñón, corazón o riñón páncreas de alto riesgo (donante positivo, receptor negativo)",
+   "a": "900 mg VO una vez al día con comida, iniciando en los 10 días siguientes al trasplante y hasta el día 100 (corazón, riñón páncreas) o el día 200 (riñón).",
+   "p": "Riñón (4 meses a 16 años) y corazón (1 mes a 16 años): dosis en mg = 7 × superficie corporal × depuración de creatinina (Schwartz modificada), con depuración tope de 150 mL/min/1,73 m²; máximo 900 mg, redondeado a 25 mg. Iniciar en 10 días y seguir hasta el día 200 (riñón) o 100 (corazón). Tabletas solo si la dosis calculada está a ±10 % de 450 mg; si no, solución oral.",
+   "f": "Etiqueta FDA (Genentech)"
+  },
+  {
+   "i": "Infección congénita por CMV sintomática moderada a grave en neonatos (≥32 semanas)",
+   "p": "16 mg/kg por dosis VO cada 12 h, con la leche, por 6 meses, iniciando en el primer mes de vida. No tratar la infección asintomática, la hipoacusia aislada ni la enfermedad leve. Si neutrófilos <0,5 × 10⁹/L (no por CMV): suspender hasta >0,75 × 10⁹/L y reiniciar a media dosis; suspender si plaquetas <25 × 10⁹/L o hemoglobina <80 g/L (uso fuera de etiqueta, según consenso ANMF 2021 basado en Kimberlin 2015).",
+   "k": {
+    "lo": 16,
+    "hi": 16,
+    "int": "cada 12 h por 6 meses",
+    "maxd": "ajustar por función renal"
+   },
+   "f": "Consenso ANMF 2021 (Kimberlin, NEJM 2015)"
+  }
+ ],
+ "aj": {
+  "r": "Depuración (mL/min) | Inducción | Mantenimiento o prevención\n≥60 | 900 mg cada 12 h | 900 mg cada 24 h\n40 a 59 | 450 mg cada 12 h | 450 mg cada 24 h\n25 a 39 | 450 mg cada 24 h | 450 mg cada 2 días\n10 a 24 | 450 mg cada 2 días | 450 mg dos veces por semana\n<10 o hemodiálisis | no recomendado | no recomendado",
+  "h": "Sin estudios específicos.",
+  "e": "Teratogénico y embriotóxico en animales. Mujeres: anticoncepción durante el tratamiento y 30 días después. Hombres: condón durante el tratamiento y 90 días después.",
+  "l": "No se recomienda amamantar.",
+  "g": "Más riesgo de falla renal; calcular depuración."
+ },
+ "ci": [
+  "Hipersensibilidad clínicamente importante a valganciclovir, ganciclovir o componentes"
+ ],
+ "fr": [
+  "Diarrea, náuseas, vómito",
+  "Fiebre",
+  "Cefalea",
+  "Temblor",
+  "Insomnio"
+ ],
+ "gr": [
+  "Leucopenia, neutropenia, anemia, trombocitopenia, pancitopenia y aplasia medular (advertencia en recuadro)",
+  "Falla renal aguda",
+  "Alteración de la fertilidad",
+  "Toxicidad fetal; potencial carcinogénico y mutagénico",
+  "Convulsiones con imipenem"
+ ],
+ "it": [
+  [
+   "Micofenolato",
+   "Más toxicidad hematológica y renal; vigilar"
+  ],
+  [
+   "Zidovudina, dapsona, tacrolimus, trimetoprim sulfametoxazol y otros mielotóxicos o nefrotóxicos",
+   "Más toxicidad; usar solo si el beneficio lo justifica"
+  ],
+  [
+   "Imipenem cilastatina",
+   "Convulsiones; evitar"
+  ],
+  [
+   "Ciclosporina, anfotericina B",
+   "Más nefrotoxicidad"
+  ],
+  [
+   "Probenecid",
+   "Sube el ganciclovir"
+  ],
+  [
+   "Didanosina",
+   "Sube su nivel; vigilar pancreatitis"
+  ]
+ ],
+ "mon": [
+  "Hemograma frecuente (no iniciar si neutrófilos <500/mm³, plaquetas <25.000/mm³ o hemoglobina <8 g/dL)",
+  "Creatinina y depuración",
+  "Carga viral de CMV",
+  "En neonatos: hemograma semanal 6 semanas, luego a la semana 8 y mensual; pruebas hepáticas mensuales"
+ ],
+ "pre": "Advertencia en recuadro: toxicidad hematológica, alteración de la fertilidad, toxicidad fetal, mutagenicidad y carcinogenicidad. Manejar como citotóxico: no partir ni triturar tabletas. No equivale mg por mg al ganciclovir oral; siempre con comida.",
+ "pres": [
+  "Tabletas 450 mg",
+  "Polvo para solución oral 50 mg/mL"
+ ],
+ "com": [
+  "Valcyte"
+ ],
+ "pe": [
+  "900 mg de valganciclovir oral dan una exposición parecida a 5 mg/kg de ganciclovir IV: permite tratar CMV en casa.",
+  "El error más peligroso es no ajustar por función renal: la mielotoxicidad depende del nivel.",
+  "El tratamiento anticipado (preemptive) de la viremia por CMV en trasplante usa la dosis de inducción; esa indicación no se contrastó como tal aquí."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Valcyte (valganciclovir) información de prescripción (Genentech, rev. dic 2021)",
+   "u": "https://www.gene.com/download/pdf/valcyte_prescribing.pdf",
+   "b": "advertencia en recuadro, indicaciones, dosis adulta y pediátrica (fórmula), tabla renal, advertencias, interacciones, farmacocinética, presentaciones"
+  },
+  {
+   "t": "ValGANciclovir, Newborn use only (ANMF consensus group, Australia, v2.0 mayo 2021)",
+   "u": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neomed21valganciclovir.pdf",
+   "b": "dosis en CMV congénito sintomático (16 mg/kg cada 12 h por 6 meses), monitoreo y manejo de neutropenia; referencia Kimberlin NEJM 2015"
+  }
+ ],
+ "rev": "2026-12-30"
+}

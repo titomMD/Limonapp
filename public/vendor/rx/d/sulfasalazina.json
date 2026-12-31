@@ -21,56 +21,113 @@
   "vo"
  ],
  "al": [
-  "hepatotox"
+  "hepatotox",
+  "nefrotox"
  ],
- "mech": "Se divide en el colon en sulfapiridina y 5-ASA (mesalazina), que actúa de forma tópica sobre la mucosa; se usa en colitis ulcerosa y artritis reumatoide.",
+ "mech": "Profármaco: las bacterias del colon rompen el enlace azo y liberan 5-ASA (mesalazina), que actúa localmente en la mucosa del colon (inhibe la producción de prostaglandinas y leucotrienos, capta radicales libres y modula NF-kB), y sulfapiridina, que se absorbe y aporta el efecto inmunomodulador en la artritis pero también la mayoría de los efectos adversos (dependientes del acetilador). La molécula intacta casi no se absorbe, lo que la lleva hasta el colon.",
  "ind": [
   {
-   "i": "Colitis ulcerosa leve a moderada y artritis reumatoide",
-   "a": "Iniciar con 500 mg VO cada 8 a 12 h y subir hasta 1 a 2 g cada 12 h (colitis) o 1 g cada 12 h (artritis); con ácido fólico.",
-   "p": "6 años o más: 30 a 60 mg/kg al día en 3 a 6 tomas."
+   "i": "Colitis ulcerosa leve a moderada, coadyuvante en la grave, y mantenimiento de la remisión",
+   "a": "Inicio: 3 a 4 g al día VO en dosis divididas, con intervalos no mayores de 8 h (empezar con 1 a 2 g al día puede reducir la intolerancia digestiva). Mantenimiento: 2 g al día. Más de 4 g al día aumenta la toxicidad. Con intolerancia digestiva: baja la dosis a la mitad y sube en varios días; si persiste, suspende 5 a 7 días y reinicia más bajo.",
+   "p": "6 años o más: inicio 40 a 60 mg/kg al día en 3 a 6 tomas; mantenimiento 30 mg/kg al día en 4 tomas.",
+   "f": "Etiqueta FDA Azulfidine y EN-tabs (rev. 10/2026)"
+  },
+  {
+   "i": "Artritis reumatoide del adulto con respuesta insuficiente a salicilatos o AINE (tabletas con cubierta entérica EN-tabs)",
+   "a": "2 g al día en 2 tomas. Inicio 0,5 a 1 g al día con escalada semanal: semana 1, 500 mg en la mañana; semana 2, 500 mg cada 12 h; semana 3, 500 mg en la mañana y 1 g en la noche; semana 4, 1 g cada 12 h. Si a las 12 semanas la respuesta es insuficiente, considera 3 g al día con vigilancia estricta.",
+   "p": "Ver artritis idiopática juvenil.",
+   "f": "Etiqueta FDA Azulfidine y EN-tabs (rev. 10/2026)"
+  },
+  {
+   "i": "Artritis idiopática juvenil de curso poliarticular (EN-tabs)",
+   "a": "No aplica (indicación pediátrica).",
+   "p": "6 a 16 años: 30 a 50 mg/kg al día en 2 tomas, en general máximo 2 g al día. Inicia con un cuarto a un tercio de la dosis de mantenimiento y sube cada semana hasta llegar al mantenimiento en 1 mes.",
+   "f": "Etiqueta FDA Azulfidine y EN-tabs (rev. 10/2026)"
+  },
+  {
+   "i": "Desensibilización tras reacción cutánea no grave (rash, fiebre)",
+   "a": "Dosis total diaria inicial de 50 a 250 mg y duplicar cada 4 a 7 días hasta la dosis meta; suspende si reaparecen los síntomas. No la intentes si hubo agranulocitosis o reacción anafilactoide.",
+   "f": "Etiqueta FDA Azulfidine y EN-tabs (rev. 10/2026)"
   }
  ],
  "aj": {
-  "r": "Cautela.",
-  "h": "Cautela.",
-  "e": "Se usa con ácido fólico.",
-  "l": "Compatible con vigilancia.",
-  "g": "Sin ajuste."
+  "r": "Úsala solo tras valorar el riesgo si hay daño renal; suspende si empeora la función renal. Vigila el uroanálisis.",
+  "h": "Úsala solo tras valorar el riesgo si hay daño hepático; suspende si hay hepatitis.",
+  "e": "Sin estudios controlados; cruza la placenta (vigila kernícterus en el neonato). Hay reportes de defectos del tubo neural sin causalidad establecida; reduce la absorción de folato: suplementa ácido fólico.",
+  "l": "La sulfapiridina en leche llega al 30 a 60 % del nivel materno; precaución y vigila diarrea o heces con sangre en el lactante.",
+  "g": "Vidas medias prolongadas; vigila hemograma y función renal."
  },
  "ci": [
-  "Alergia a sulfonamidas o salicilatos",
   "Obstrucción intestinal o urinaria",
-  "Porfiria"
+  "Porfiria",
+  "Hipersensibilidad a la sulfasalazina, sus metabolitos, sulfonamidas o salicilatos"
  ],
  "fr": [
-  "Náuseas",
+  "Anorexia, náuseas, vómito, dispepsia",
   "Cefalea",
-  "Rash",
-  "Disminución del esperma (reversible)"
+  "Oligospermia reversible",
+  "Orina y piel de color naranja amarillento"
  ],
  "gr": [
-  "Agranulocitosis",
-  "Anemia hemolítica con déficit de G6PD",
-  "Reacciones cutáneas graves",
-  "Déficit de folato"
+  "Discrasias sanguíneas (agranulocitosis, anemia aplásica, hemolisis), con muertes",
+  "DRESS, Stevens-Johnson, necrólisis epidérmica tóxica y PEGA (más en el primer mes)",
+  "Hepatotoxicidad y nefrotoxicidad",
+  "Infecciones graves (sepsis, neumonía)",
+  "Infertilidad masculina reversible"
  ],
  "it": [
   [
-   "Digoxina y ácido fólico",
-   "baja la absorción"
+   "Ácido fólico",
+   "Reduce su absorción: suplementa, sobre todo antes y durante el embarazo"
+  ],
+  [
+   "Digoxina",
+   "Puede bajar su absorción"
+  ],
+  [
+   "Metotrexato (artritis reumatoide)",
+   "Más náuseas e intolerancia digestiva (otras fuentes)"
   ]
  ],
  "pres": [
-  "Tabletas 500 mg"
+  "Tabletas 500 mg",
+  "Tabletas de cubierta entérica 500 mg"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Azulfidine y Azulfidine EN-tabs (sulfasalazina), etiqueta FDA (accessdata.fda.gov, rev. 10/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/007073s139lbl.pdf",
+   "b": "indicaciones, dosis de adulto y pediátricas, escalada, desensibilización, contraindicaciones, advertencias, monitoreo, embarazo, lactancia, farmacocinética"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "De «sulfa-» (sulfapiridina) y «salazina», contracción de salicil-azo: es una molécula de sulfapiridina unida por un enlace azo al ácido 5-aminosalicílico.",
+ "pk": {
+  "abs": "Molécula intacta <15 %; sulfapiridina ≈60 %; 5-ASA 10 a 30 %. Picos a las 3 a 12 h (≈10 h los metabolitos)",
+  "vm": "Sulfasalazina ≈7,6 h; sulfapiridina 10,4 h en acetiladores rápidos y 14,8 h en lentos",
+  "met": "Bacterias del colon (rompen el enlace azo); la sulfapiridina se acetila en el hígado (NAT2)",
+  "el": "Orina la sulfapiridina y sus metabolitos; heces la mayor parte del 5-ASA"
+ },
+ "mon": [
+  "Hemograma con diferencial y pruebas hepáticas antes, cada 2 semanas los primeros 3 meses, mensual los meses 4 a 6 y luego cada 3 meses",
+  "Uroanálisis y función renal periódicos",
+  "Signos de alarma: dolor de garganta, fiebre, palidez, púrpura, ictericia",
+  "Sulfapiridina sérica >50 mcg/mL se asocia con más efectos adversos"
+ ],
+ "pre": "Puede causar discrasias sanguíneas mortales y reacciones cutáneas graves: suspende ante la primera señal. Los acetiladores lentos tienen más efectos adversos.",
+ "com": [
+  "Azulfidine"
+ ],
+ "pe": [
+  "Es mesalazina unida a una sulfa: la sulfa la transporta al colon y causa casi toda la toxicidad.",
+  "Tiñe la orina y la piel de naranja; puede manchar lentes de contacto blandas.",
+  "Pide ácido fólico de rutina en mujeres en edad fértil."
+ ],
  "co": {
   "q": [
    "A07EC01"

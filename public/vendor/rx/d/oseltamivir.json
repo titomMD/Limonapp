@@ -34,26 +34,41 @@
  },
  "ind": [
   {
-   "i": "Tratamiento de influenza A y B no complicada en quienes llevan 48 h o menos de síntomas (desde 2 semanas de edad)",
+   "i": "Tratamiento de influenza A y B no complicada en pacientes con 48 h o menos de síntomas (etiqueta, desde 2 semanas de edad)",
    "a": "Adultos y adolescentes (13 años o más): 75 mg VO cada 12 h por 5 días.",
-   "p": "Menores de 1 año (desde 2 semanas): 3 mg/kg cada 12 h por 5 días. De 1 a 12 años por peso, cada 12 h: hasta 15 kg, 30 mg; 15,1 a 23 kg, 45 mg; 23,1 a 40 kg, 60 mg; más de 40 kg, 75 mg.",
+   "p": "Etiqueta: de 2 semanas a menos de 1 año, 3 mg/kg cada 12 h por 5 días. De 1 a 12 años por peso, cada 12 h por 5 días: hasta 15 kg, 30 mg; 15,1 a 23 kg, 45 mg; 23,1 a 40 kg, 60 mg; más de 40 kg, 75 mg.\nCDC y AAP (fuera de etiqueta): recién nacidos a término de 0 a 8 meses, 3 mg/kg cada 12 h (incluye menores de 14 días); de 9 a 11 meses la AAP sugiere 3,5 mg/kg cada 12 h.\nPrematuros, por edad posmenstrual (CDC): <38 semanas, 1 mg/kg cada 12 h; 38 a 40 semanas, 1,5 mg/kg cada 12 h; >40 semanas, 3 mg/kg cada 12 h.",
+   "k": {
+    "lo": 3,
+    "hi": 3.5,
+    "int": "cada 12 h (menores de 1 año)",
+    "maxd": "75 mg por dosis"
+   },
+   "pr": "Tomar con o sin comida (con comida da menos náuseas). Suspensión de 6 mg/mL: medir la dosis en mL con la jeringa oral (por ejemplo 30 mg = 5 mL).",
+   "f": "Etiqueta FDA (DailyMed); CDC 2026"
+  },
+  {
+   "i": "Profilaxis de influenza tras exposición o en brotes (etiqueta desde 1 año)",
+   "a": "75 mg VO una vez al día. Etiqueta: al menos 10 días tras el contacto, hasta 6 semanas en brote comunitario (hasta 12 semanas en inmunosuprimidos). CDC: 7 días desde la última exposición; en brotes institucionales (hogares geriátricos, hospitales) mínimo 2 semanas y hasta 1 semana después del último caso, también en vacunados.",
+   "p": "1 a 12 años por peso, una vez al día: hasta 15 kg, 30 mg; 15,1 a 23 kg, 45 mg; 23,1 a 40 kg, 60 mg; más de 40 kg, 75 mg (etiqueta).\nDe 3 meses a menos de 1 año: 3 mg/kg una vez al día (CDC, fuera de etiqueta). Menores de 3 meses: no se recomienda salvo situación crítica (CDC).",
    "k": {
     "lo": 3,
     "hi": 3,
-    "int": "cada 12 h (menores de 1 año)",
-    "maxd": "75 mg por dosis"
-   }
+    "int": "una vez al día (3 a 11 meses)",
+    "maxd": "75 mg al día"
+   },
+   "f": "Etiqueta FDA (DailyMed); CDC 2026"
   },
   {
-   "i": "Profilaxis de influenza (desde 1 año)",
-   "a": "75 mg VO una vez al día por al menos 10 días tras el contacto; hasta 6 semanas en brote comunitario (hasta 12 semanas en inmunodeprimidos).",
-   "p": "1 a 12 años por peso, una vez al día por 10 días (hasta 6 semanas en brote): hasta 15 kg, 30 mg; 15,1 a 23 kg, 45 mg; 23,1 a 40 kg, 60 mg; más de 40 kg, 75 mg."
+   "i": "Influenza en pacientes hospitalizados, con enfermedad grave, complicada o progresiva, o con alto riesgo de complicaciones (embarazo y hasta 2 semanas posparto, menores de 2 años, mayores de 65, inmunosupresión, enfermedad crónica) (uso fuera de etiqueta más allá de las 48 h, según CDC e IDSA)",
+   "a": "75 mg VO cada 12 h (misma dosis), iniciado lo antes posible sin esperar la confirmación y aunque hayan pasado más de 48 h desde el inicio de síntomas. Duración habitual 5 días; puede prolongarse en enfermedad grave o inmunosupresión según evolución (y PCR de vía aérea baja). Algunos expertos usan 150 mg cada 12 h en inmunosuprimidos o graves, sin beneficio clínico demostrado. Ajustar a la función renal. Si no tolera la vía oral se puede dar por sonda nasogástrica (cápsula abierta o suspensión). En embarazo, la misma dosis.",
+   "p": "Las mismas dosis por peso o mg/kg de la indicación de tratamiento, iniciadas aunque hayan pasado más de 48 h.",
+   "f": "CDC, Influenza Antiviral Medications: Summary for Clinicians (dic 2026)"
   }
  ],
  "aj": {
-  "r": "Adultos con función renal reducida:\nDepuración (mL/min) | Tratamiento (5 días) | Profilaxis\n30 a 60 | 30 mg cada 12 h | 30 mg una vez al día\n10 a 30 | 30 mg una vez al día | 30 mg cada 2 días\nHemodiálisis (ERT) | 30 mg inmediato y 30 mg tras cada sesión (máx. 5 días) | 30 mg inmediato y tras sesiones alternas\nDiálisis peritoneal continua | 30 mg dosis única inmediata | 30 mg inmediato y 30 mg una vez por semana\nNo se recomienda en enfermedad renal terminal sin diálisis.",
+  "r": "Adultos con función renal reducida:\nDepuración (mL/min) | Tratamiento (5 días) | Profilaxis\n30 a 60 | 30 mg cada 12 h | 30 mg una vez al día\n10 a 30 | 30 mg una vez al día | 30 mg cada 2 días\nHemodiálisis (ERT) | 30 mg inmediato y 30 mg tras cada sesión (máx. 5 días) | 30 mg inmediato y tras sesiones alternas\nDiálisis peritoneal continua | 30 mg dosis única inmediata | 30 mg inmediato y 30 mg una vez por semana\nNo se recomienda en enfermedad renal terminal sin diálisis.\nCDC da cortes casi iguales: 31 a 60 mL/min, 30 mg cada 12 h; 11 a 30 mL/min, 30 mg una vez al día.",
   "h": "Sin ajuste.",
-  "e": "Los datos publicados no asocian su uso en ningún trimestre con más malformaciones. La influenza grave en el embarazo es una indicación (otras fuentes).",
+  "e": "Es el antiviral preferido en el embarazo, a la misma dosis (CDC). Los datos publicados no asocian su uso con más malformaciones. El embarazo y las 2 semanas posparto son grupo de alto riesgo: tratar sin esperar.",
   "l": "Pasa a la leche en niveles bajos que no se esperan tóxicos para el lactante.",
   "g": "Ajusta por función renal."
  },
@@ -90,7 +105,7 @@
   "Reacciones cutáneas"
  ],
  "ant": "No hay.",
- "pre": "Empieza en las primeras 48 h del inicio de síntomas. Con influenza grave o con riesgo de complicaciones se trata aun pasado ese plazo (guías). No sustituye la vacuna anual. Ajusta en insuficiencia renal. Tómalo con comida para reducir las náuseas.",
+ "pre": "Empieza en las primeras 48 h del inicio de síntomas. Con influenza grave o con riesgo de complicaciones se trata aun pasado ese plazo (guías). No sustituye la vacuna anual. Ajusta en insuficiencia renal. Tómalo con comida para reducir las náuseas. Nota de CDC (dic 2026): un ensayo reciente en pacientes críticos no mostró beneficio en mortalidad; las recomendaciones para ambulatorios y hospitalizados no críticos siguen igual mientras se revisa.",
  "pres": [
   "Cápsulas 30, 45 y 75 mg",
   "Polvo para suspensión oral 6 mg/mL (preferida en quienes no tragan cápsulas)"
@@ -113,9 +128,14 @@
    "t": "Etiqueta de oseltamivir cápsulas (DailyMed, Remedyrepack Inc., Oct 14, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b015d73a-f3b6-4258-8972-6fc4a043aed8",
    "b": "dosis adulto y pediátrica, ajuste renal, contraindicaciones, interacciones, embarazo, lactancia"
+  },
+  {
+   "t": "Influenza Antiviral Medications: Summary for Clinicians (CDC, actualizado 18 dic 2026)",
+   "u": "https://cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+   "b": "dosis en prematuros y menores de 1 año, profilaxis en 3 a 11 meses, a quién tratar más allá de 48 h, duración de profilaxis, embarazo, ajuste renal, nota sobre críticos"
   }
  ],
- "rev": "2026-10-28",
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "J05AH02"

@@ -3,8 +3,11 @@
  "n": "Levotiroxina",
  "g": [
   "Levotiroxina",
+  "Levothyroxine",
+  "L-tiroxina",
   "Synthroid",
-  "Eutirox"
+  "Eutirox",
+  "Euthyrox"
  ],
  "atc": [
   "H03AA01"
@@ -12,42 +15,61 @@
  "cl": "Hormona tiroidea",
  "mc": "hormona_tiroidea",
  "us": [
-  "tiroides"
+  "tiroides",
+  "cancer"
  ],
  "es": [
   "endo",
   "medint",
   "gineco",
-  "pediatria"
+  "pediatria",
+  "neonato",
+  "uci",
+  "geria"
  ],
  "via": [
   "vo",
   "iv"
  ],
- "al": [],
- "mech": "Tiroxina sintética (T4); se convierte en T3 en los tejidos. Vida media de unos 7 días. Se toma en ayunas y separada de calcio, hierro, antiácidos e inhibidores de bomba.",
+ "al": [
+  "cardiotox"
+ ],
+ "mech": "Levotiroxina sódica sintética, idéntica a la T4 endógena. En los tejidos las desyodasas la convierten en T3, que entra al núcleo, se une a los receptores de hormona tiroidea y regula genes del metabolismo basal, la termogénesis, el crecimiento y el desarrollo del sistema nervioso. Su vida media larga permite una toma diaria y hace que los cambios de dosis tarden semanas en reflejarse en la TSH.",
  "ind": [
   {
-   "i": "Hipotiroidismo",
-   "a": "1,6 mcg/kg al día VO en ayunas, 30 a 60 min antes del desayuno. En mayores de 60 años o con cardiopatía: 25 a 50 mcg al día y subir cada 6 a 8 semanas. Controlar TSH a las 6 a 8 semanas.",
-   "p": "Recién nacidos: 10 a 15 mcg/kg al día; niños mayores según la edad."
+   "i": "Hipotiroidismo primario, secundario o terciario, congénito o adquirido (reemplazo)",
+   "a": "Reemplazo completo: 1,6 mcg/kg/día VO en ayunas, 30 a 60 min antes del desayuno. Ancianos, riesgo de fibrilación auricular o cardiopatía: iniciar por debajo de 1,6 mcg/kg/día (habitual 12,5 a 50 mcg) y titular cada 6 a 8 semanas. Ajustes de 12,5 a 25 mcg cada 4 a 6 semanas; rara vez se necesitan más de 200 mcg al día. TSH a las 6 a 8 semanas de cada cambio. En hipotiroidismo central, titular a T4 libre en la mitad alta del rango (la TSH no sirve).",
+   "p": "Dosis inicial por edad (mcg/kg/día, una toma):\nEdad | Dosis\n0 a 3 meses | 10 a 15\n3 a 6 meses | 8 a 10\n6 a 12 meses | 6 a 8\n1 a 5 años | 5 a 6\n6 a 12 años | 4 a 5\nMayor de 12 años sin terminar crecimiento | 2 a 3\nCrecimiento completo | 1,6\nRecién nacido con riesgo de falla cardiaca: empezar más bajo y subir cada 4 a 6 semanas.",
+   "pr": "Tableta en ayunas con un vaso de agua; separar al menos 4 h de calcio, hierro, antiácidos, sucralfato y resinas. En lactantes, triturar la tableta y mezclar con 5 a 10 mL de agua o leche materna y dar de inmediato, sin fórmula de soya (práctica habitual de etiqueta, no contrastada en esta revisión).",
+   "f": "Etiqueta FDA (Levo-T, may 2026)"
   },
   {
-   "i": "Coma mixedematoso",
-   "a": "200 a 400 mcg IV de carga y luego 1,6 mcg/kg al día IV, con hidrocortisona."
+   "i": "Hipotiroidismo previo en el embarazo",
+   "a": "Si la TSH supera el rango del trimestre, subir 12,5 a 25 mcg al día y controlar TSH cada 4 semanas hasta estabilizar; volver a la dosis previa al embarazo justo después del parto.",
+   "f": "Etiqueta FDA (Levo-T, may 2026)"
+  },
+  {
+   "i": "Supresión de TSH en cáncer diferenciado de tiroides (con cirugía y yodo radiactivo)",
+   "a": "Dosis según la TSH objetivo definida por el estadio y el riesgo (la etiqueta no fija un objetivo único; seguir la guía de oncología o endocrinología).",
+   "f": "Etiqueta FDA (Levo-T, may 2026)"
+  },
+  {
+   "i": "Coma mixedematoso (vía IV)",
+   "a": "Carga: 300 a 500 mcg IV una vez; luego 50 a 100 mcg IV una vez al día hasta tolerar la vía oral. En ancianos y cardiópatas, extremo bajo del rango (arritmias, isquemia, falla cardiaca). Dar hidrocortisona antes o junto, hasta descartar insuficiencia suprarrenal.",
+   "p": "No indicada en niños por esta vía (el coma mixedematoso es enfermedad del anciano); en niños usar la oral.",
+   "pr": "Reconstituir el vial solo con 5 mL de SSN 0,9 % (100 mcg = 20 mcg/mL; 200 mcg = 40 mcg/mL; 500 mcg = 100 mcg/mL); no añadir a otros líquidos IV. Sin conservantes: usar de inmediato (estable 4 h) y desechar el sobrante.",
+   "f": "Etiqueta FDA levotiroxina inyectable (drugs.com, jul 2026)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Aumenta la necesidad: subir 25 a 30 % y vigilar la TSH.",
+  "e": "Aumenta la necesidad: subir 12,5 a 25 mcg al día si la TSH sube y controlar cada 4 semanas (etiqueta). Esencial para el neurodesarrollo fetal.",
   "l": "Compatible.",
-  "g": "Iniciar con dosis menores."
+  "g": "Iniciar con dosis menor y titular cada 6 a 8 semanas; más riesgo de fibrilación auricular y pérdida ósea con exceso."
  },
  "ci": [
-  "Insuficiencia suprarrenal no tratada",
-  "Tirotoxicosis",
-  "Infarto agudo de miocardio reciente"
+  "Insuficiencia suprarrenal no corregida (iniciar primero el glucocorticoide)"
  ],
  "fr": [
   "Palpitaciones",
@@ -56,35 +78,64 @@
   "Pérdida de peso (si es exceso)"
  ],
  "gr": [
-  "Arritmias, angina e infarto con sobredosis o inicio rápido en cardiópatas",
+  "Advertencia en recuadro: no usar para obesidad ni bajar de peso; dosis altas causan toxicidad grave, más con simpaticomiméticos",
+  "Arritmias, angina, infarto y falla cardiaca con sobredosis o inicio rápido en cardiópatas y ancianos",
+  "Crisis suprarrenal si se inicia sin reponer cortisol",
   "Pérdida ósea con exceso de dosis",
-  "Crisis suprarrenal si se inicia sin reponer cortisol"
+  "Craneosinostosis y cierre epifisario precoz con exceso en niños"
  ],
  "it": [
   [
-   "Calcio, hierro, sucralfato, resinas y IBP",
-   "bajan la absorción; separar 4 h"
+   "Calcio, hierro, antiácidos, sucralfato, resinas, soya, fibra, jugo de toronja",
+   "Bajan la absorción: separar al menos 4 h"
+  ],
+  [
+   "Inhibidores de bomba de protones",
+   "Menor absorción; puede requerir más dosis"
+  ],
+  [
+   "Fenobarbital, rifampicina, carbamazepina, fenitoína",
+   "Aumentan el metabolismo: más dosis"
   ],
   [
    "Warfarina",
-   "aumenta el efecto anticoagulante"
+   "Aumenta el efecto anticoagulante: vigilar INR"
   ],
   [
-   "Rifampicina y carbamazepina",
-   "aumentan el metabolismo"
+   "Digoxina",
+   "Puede bajar su efecto"
+  ],
+  [
+   "Antidepresivos tricíclicos y simpaticomiméticos (ketamina)",
+   "Más riesgo cardiaco"
+  ],
+  [
+   "Biotina",
+   "Altera los inmunoensayos tiroideos: suspender 2 días antes del examen"
   ]
  ],
  "pres": [
-  "Tabletas 25, 50, 75, 100, 125 y 150 mcg",
-  "Vial 100 y 500 mcg"
+  "Tabletas 25, 50, 75, 88, 100, 112, 125, 137, 150, 175 y 200 mcg",
+  "Vial liofilizado 100, 200 y 500 mcg (IV)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de Levo-T tabletas (FDA, Neolpharma, rev. may 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021342s028lbl.pdf",
+   "b": "indicaciones, dosis adulto y pediátrica por edad, embarazo, contraindicaciones, recuadro, interacciones, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de levotiroxina inyectable (drugs.com, rev. jul 2026)",
+   "u": "https://www.drugs.com/pro/levothyroxine-injection.html",
+   "b": "coma mixedematoso: carga, mantenimiento, reconstitución, paso a vía oral"
+  }
+ ],
+ "rev": "2026-12-30",
  "co": {
   "q": [
    "H03AA01"
@@ -93,5 +144,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+ },
+ "pk": {
+  "abs": "Oral 40 a 80 %, en yeyuno e íleon alto; mayor en ayunas. IV: biodisponibilidad oral frente a IV estimada en 48 a 74 %",
+  "vm": "6 a 7 días en eutiroideo; 9 a 10 días en hipotiroidismo; 3 a 4 días en hipertiroidismo",
+  "met": "Desyodación periférica (hígado, riñón, músculo) a T3 activa y T3 reversa",
+  "el": "Renal; cerca del 20 % por heces"
+ },
+ "mon": [
+  "TSH a las 6 a 8 semanas de cada cambio y luego cada 6 a 12 meses",
+  "T4 libre en hipotiroidismo central",
+  "En el embarazo, TSH cada 4 semanas",
+  "Frecuencia cardiaca y síntomas de angina en cardiópatas",
+  "Crecimiento y desarrollo en niños"
+ ],
+ "pre": "No sirve para bajar de peso. En el anciano o cardiópata empezar bajo. Antes de iniciarla en hipotiroidismo central o coma mixedematoso, cubrir con hidrocortisona.",
+ "com": [
+  "Eutirox",
+  "Euthyrox",
+  "Synthroid",
+  "Levoxyl"
+ ],
+ "et": "Levo- (del latín laevus, izquierdo) por el isómero levógiro activo; tiroxina de tiroides (del griego thyreós, escudo, por la forma del cartílago tiroides) + oxina (oxígeno y la base indol de su primera descripción química)."
 }

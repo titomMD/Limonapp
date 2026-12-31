@@ -26,26 +26,49 @@
  "al": [
   "depresor_snc"
  ],
- "mech": "Potencia el receptor GABA-A (aumenta la frecuencia de apertura del canal de cloro). De vida media larga (30 a 40 h); se usa en epilepsia, trastorno de pánico y mioclonías.",
+ "mech": "Benzodiacepina: se une al receptor GABA-A y aumenta la frecuencia de apertura del canal de cloro cuando hay GABA; la neurona se hiperpolariza y dispara menos. Tiene vida media larga (30 a 40 h), lo que permite 2 a 3 tomas al día y da menos rebote entre dosis que el alprazolam.",
  "ind": [
   {
-   "i": "Epilepsia y trastorno de pánico",
-   "a": "Iniciar con 0,25 a 0,5 mg VO cada 8 a 12 h; epilepsia hasta 4 a 8 mg al día en 3 tomas (máximo 20 mg al día).",
-   "p": "0,01 a 0,03 mg/kg al día en 2 a 3 tomas; máximo 0,05 mg/kg al día."
+   "i": "Epilepsia: síndrome de Lennox-Gastaut, crisis acinéticas y mioclónicas, ausencias que no responden a succinimidas (etiqueta FDA); en España también crisis focales y tonicoclónicas del niño y del adulto",
+   "a": "VO: inicio no mayor de 1,5 mg al día en 3 tomas. Subir 0,5 a 1 mg cada 3 días hasta controlar las crisis o hasta que los efectos adversos lo impidan. Mantenimiento habitual 3 a 6 mg al día (ficha española). Máximo 20 mg al día. Si las dosis no son iguales, la mayor al acostarse.",
+   "p": "Lactantes y niños hasta 10 años o 30 kg: inicio 0,01 a 0,03 mg/kg/día (sin pasar de 0,05 mg/kg/día) en 2 a 3 tomas; subir no más de 0,25 a 0,5 mg cada 3 días; mantenimiento 0,1 a 0,2 mg/kg/día (FDA) o ≈0,1 mg/kg/día con máximo 0,2 mg/kg/día (ficha española).\n10 a 16 años: inicio 1 a 1,5 mg al día en 2 a 3 tomas; subir 0,25 a 0,5 mg cada 3 días; mantenimiento habitual 3 a 6 mg al día (ficha española).",
+   "k": {
+    "lo": 0.003,
+    "hi": 0.015,
+    "int": "cada 8 a 12 h (inicio 0,01 a 0,03 mg/kg/día en 2 a 3 tomas)",
+    "maxd": "inicio máximo 0,05 mg/kg/día; mantenimiento hasta 0,2 mg/kg/día"
+   },
+   "pr": "Gotas 2,5 mg/mL: 1 gota = 0,1 mg. Mezclar con agua, té o jugo y dar con cuchara; nunca directo del frasco a la boca.",
+   "f": "Etiqueta FDA (DailyMed) y ficha técnica AEMPS de Rivotril"
+  },
+  {
+   "i": "Trastorno de pánico con o sin agorafobia (adultos)",
+   "a": "VO: 0,25 mg cada 12 h; a los 3 días subir a la meta de 1 mg al día. Si hace falta, subir 0,125 a 0,25 mg cada 12 h cada 3 días hasta máximo 4 mg al día. Una sola dosis al acostarse reduce la somnolencia. Retiro: bajar 0,125 mg cada 12 h cada 3 días.",
+   "p": "No estudiado en menores de 18 años para pánico (etiqueta FDA).",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Estado epiléptico (ampolla IV 1 mg/mL; indicación en ficha española, no en la etiqueta FDA)",
+   "a": "1 mg IV lento (máximo 0,25 a 0,5 mg/min), repetible; en general 1 a 4 mg bastan para cortar el estado. Dosis total máxima 10 mg. Vigilar respiración, presión arterial y, si es posible, EEG. La IM solo en casos excepcionales (pico a las 3 h).",
+   "p": "Lactantes y niños: 0,5 mg IV lento (media ampolla) o en infusión lenta. En menores de 5 años no repetir la dosis máxima antes de 24 h (acumulación de excipientes). Contraindicado en menores de 27 días y prematuros (alcohol bencílico).",
+   "pr": "Agregar 1 mL de diluyente a la ampolla antes de inyectar (reduce la irritación venosa) y usar enseguida. Infusión: al menos 85 mL por cada mg (p. ej., 3 ampollas en 250 mL) de SSN 0,9 %, DAD 5 % o 10 % o SSN 0,45 % con dextrosa 2,5 %. Evitar bolsas y equipos de PVC, poliuretano o silicona: se adsorbe y la concentración puede caer 50 % o más. Mezcla estable 24 h a 30 °C, protegida de la luz.",
+   "f": "Ficha técnica AEMPS de Rivotril 1 mg/mL inyectable (abr 2025)"
   }
  ],
  "aj": {
-  "r": "Iniciar bajo.",
-  "h": "Evitar si es grave.",
-  "e": "Evitar si es posible; riesgo de síndrome del lactante flácido.",
-  "l": "Evitar.",
-  "g": "Iniciar bajo; riesgo de caídas."
+  "r": "Sin ajuste según la farmacocinética (ficha española); los metabolitos se eliminan por riñón, usar con cautela (etiqueta FDA).",
+  "h": "Leve a moderada: la menor dosis posible. Grave o enfermedad hepática significativa: contraindicado.",
+  "e": "Su uso al final del embarazo puede causar sedación y abstinencia en el recién nacido; vigilar al neonato. No suspender de golpe un antiepiléptico.",
+  "l": "Pasa a la leche: vigilar sedación, mala succión y poca ganancia de peso en el lactante.",
+  "g": "Más sensibles: inicio no mayor de 0,5 mg al día y subir con cuidado; riesgo de caídas."
  },
  "ci": [
-  "Hipersensibilidad",
-  "Insuficiencia hepática grave",
-  "Insuficiencia respiratoria grave",
-  "Glaucoma de ángulo cerrado"
+  "Hipersensibilidad a las benzodiacepinas",
+  "Enfermedad hepática significativa o insuficiencia hepática grave",
+  "Glaucoma agudo de ángulo cerrado (el de ángulo abierto tratado no la contraindica)",
+  "Insuficiencia respiratoria grave y coma (ficha española)",
+  "Dependencia de alcohol u otras sustancias (ficha española)",
+  "Inyectable: neonatos y prematuros (alcohol bencílico)"
  ],
  "fr": [
   "Somnolencia",
@@ -54,31 +77,84 @@
   "Cambios de conducta"
  ],
  "gr": [
-  "Depresión respiratoria con opioides",
-  "Dependencia y abstinencia al suspender",
-  "Deterioro cognitivo y caídas"
+  "Depresión respiratoria profunda, coma y muerte al combinar con opioides (recuadro)",
+  "Abuso, mal uso y adicción (recuadro)",
+  "Dependencia física; abstinencia que puede ser mortal si se suspende de golpe (recuadro)",
+  "Ideación suicida (como todos los antiepilépticos)",
+  "Aumento de crisis tonicoclónicas en pacientes con varios tipos de crisis",
+  "Hipersecreción salival en niños (puede comprometer la vía aérea)"
  ],
  "it": [
   [
-   "Opioides, alcohol y otros depresores",
-   "sumación"
+   "Opioides, alcohol y otros depresores del SNC",
+   "Sedación y depresión respiratoria aditivas; combinación reservada y a dosis mínima (recuadro)"
   ],
   [
-   "Inhibidores de CYP3A4",
-   "suben el efecto"
+   "Inductores (fenitoína, carbamazepina, fenobarbital, lamotrigina)",
+   "Bajan el clonazepam cerca de 38 %"
+  ],
+  [
+   "Inhibidores de CYP3A (fluconazol y otros)",
+   "Pueden subir el clonazepam"
+  ],
+  [
+   "Valproato",
+   "Puede causar estado de ausencia"
+  ],
+  [
+   "Fenitoína",
+   "Niveles de fenitoína variables; medirlos"
   ]
  ],
  "pres": [
   "Tabletas 0,5 y 2 mg",
-  "Gotas 2,5 mg/mL"
+  "Gotas orales 2,5 mg/mL (1 gota = 0,1 mg)",
+  "Ampolla 1 mg/mL (concentrado con disolvente; según disponibilidad)"
  ],
  "v": {
-  "d": 0,
-  "f": 0,
-  "s": 0
+  "d": 1,
+  "f": 1,
+  "s": 1
  },
- "src": [],
- "rev": "2026-12-10",
+ "src": [
+  {
+   "t": "Etiqueta de clonazepam tabletas (DailyMed, Solco/Prinston, reempacado por Cardinal Health, abr 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ad315f2-fa09-4956-b931-f9966fb73e4e",
+   "b": "indicaciones FDA, dosis en epilepsia y pánico, pediatría, recuadro, contraindicaciones, farmacocinética, interacciones"
+  },
+  {
+   "t": "Ficha técnica de Rivotril comprimidos y gotas (AEMPS CIMA, jun 2019)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/52401/FichaTecnica_52401.html",
+   "b": "posología por edades, equivalencia de gotas, ancianos, renal y hepática"
+  },
+  {
+   "t": "Ficha técnica de Rivotril 1 mg/mL inyectable (AEMPS CIMA, abr 2025)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/52332/FT_52332.html",
+   "b": "estado epiléptico IV, velocidad, dilución, PVC, contraindicaciones"
+  }
+ ],
+ "rev": "2026-12-30",
+ "et": "«Clonazepam» combina «clo-» (cloro en el anillo fenilo), «-naz-» (grupo nitro, como en nitrazepam) y «-azepam», sufijo de las benzodiacepinas (anillo de diazepina).",
+ "pk": {
+  "abs": "Oral ≈90 %, pico en 1 a 4 h",
+  "vm": "30 a 40 h",
+  "met": "Hepático: reducción del grupo 7-nitro y acetilación; participa CYP3A",
+  "el": "Renal como metabolitos; menos de 2 % sin cambios"
+ },
+ "mon": [
+  "Sedación, ataxia y caídas",
+  "Frecuencia respiratoria si se usa con opioides o por vía IV",
+  "Estado de ánimo e ideación suicida",
+  "Tolerancia: pérdida de eficacia antiepiléptica con el tiempo",
+  "Plan de retiro gradual"
+ ],
+ "ant": "Flumazenil revierte la sedación, pero en un paciente epiléptico o con uso crónico puede precipitar convulsiones; prioriza el soporte ventilatorio.",
+ "pre": "Advertencia en recuadro (FDA): riesgo con opioides, abuso y adicción, dependencia y abstinencia. Retirar siempre de forma gradual.",
+ "pe": [
+  "Gotas: 1 gota = 0,1 mg; útil para titular en niños y ancianos.",
+  "En la ampolla, nunca inyectes sin agregar el mililitro de diluyente.",
+  "Con el tiempo aparece tolerancia al efecto antiepiléptico en una parte de los pacientes."
+ ],
  "co": {
   "q": [
    "N03AE01"
