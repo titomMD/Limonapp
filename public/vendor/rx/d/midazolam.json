@@ -68,32 +68,40 @@
   {
    "i": "Inducción de anestesia general",
    "a": "Sin premedicación y <55 años: 0,3 a 0,35 mg/kg en 20 a 30 s; hasta 0,6 mg/kg en casos resistentes. Con premedicación: 0,15 a 0,35 mg/kg (0,25 mg/kg en promedio). Mayores de 55 años o enfermos graves: dosis menores (0,15 a 0,3 mg/kg).",
-   "p": "La etiqueta no da dosis pediátrica de inducción en este resumen (sin verificar).",
+   "p": "La etiqueta no trae dosis de inducción anestésica pediátrica; en niños la etiqueta cubre sedación para procedimientos, premedicación IM e infusión en intubados.",
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
    "i": "Sedación continua en cuidados intensivos (paciente intubado)",
-   "a": "Dosis de carga IV lenta (en al menos 2 a 3 min) y luego infusión; la velocidad se ajusta en pasos de 25 %. Dosis de adulto: carga 0,01 a 0,05 mg/kg y infusión 0,02 a 0,1 mg/kg/h (sin verificar).",
+   "a": "Etiqueta y guía SCCM PAD 2013: carga de 0,01 a 0,05 mg/kg IV en varios minutos (en al menos 2 a 3 min) y luego infusión de 0,02 a 0,1 mg/kg/h, titulada a la meta; ajusta la velocidad en pasos de alrededor de 25 %.\nInicio en 2 a 5 min; vida media de 3 a 11 h, que se alarga en infusión prolongada, obesidad, falla hepática y falla renal (metabolito activo).\nMeta (PAD 2013): sedación ligera o interrupción diaria de la sedación, salvo contraindicación; reevalúa con RASS.",
    "p": "No neonatos: carga 0,05 a 0,2 mg/kg en al menos 2 a 3 min y luego 0,06 a 0,12 mg/kg/h (1 a 2 mcg/kg/min). Neonatos intubados: sin dosis de carga; 0,03 mg/kg/h (0,5 mcg/kg/min) si <32 semanas y 0,06 mg/kg/h (1 mcg/kg/min) si >32 semanas. Nunca en bolo rápido en neonatos.",
    "k": {
     "lo": 0.05,
     "hi": 0.2,
     "int": "IV de carga lenta en intubado (no neonatos); luego infusión de 0,06 a 0,12 mg/kg/h"
    },
-   "f": "Etiqueta FDA (DailyMed)",
+   "f": "Etiqueta FDA (DailyMed); guía SCCM PAD 2013 (tabla 6)",
    "pr": "Evitar bolos rápidos, sobre todo en neonatos."
   },
   {
-   "i": "Estatus epiléptico convulsivo, primera línea IM (AES 2016; no figura en la etiqueta)",
-   "a": "AES 2016 (nivel A): 10 mg IM en dosis única si pesa más de 40 kg. Es una de las tres primeras opciones equivalentes (con lorazepam IV y diazepam IV); se da cuando la crisis llega a 5 minutos. Se da como una sola dosis completa, no fraccionada, y no se repite. Si no hay otra opción, midazolam intranasal o bucal (nivel B).",
-   "p": "AES 2016 (nivel A): 5 mg IM en dosis única si pesa de 13 a 40 kg (10 mg si pesa más de 40 kg). La guía no da una dosis por kg para la vía IM; los estudios de midazolam intranasal o bucal usaron 0,2 mg/kg (máximo 10 mg).",
-   "f": "AES 2016"
+   "i": "Estatus epiléptico convulsivo, primera línea (IM, IV, intranasal o bucal)",
+   "a": "AES 2016 (nivel A): 10 mg IM en dosis única si pesa más de 40 kg, cuando la crisis llega a 5 min; es una de las tres primeras opciones equivalentes (con lorazepam IV y diazepam IV) y la preferida si no hay vía IV. No se repite.\nNCS 2012: 0,2 mg/kg IM, máximo 10 mg.\nSin vía IV ni IM: intranasal o bucal (nivel B; dosis en pediatría).\nESETT consideró adecuada una dosis acumulada de 10 mg IV o IM en adultos antes de pasar a la segunda línea.\nSi la crisis sigue a los 5 a 10 min de una dosis adecuada, pasa a la segunda línea (fosfenitoína, valproato o levetiracetam).",
+   "p": "AES 2016: IM 5 mg si pesa 13 a 40 kg y 10 mg si pesa más de 40 kg.\nNCS 2012: IM 10 mg si pesa más de 40 kg y 5 mg si 13 a 40 kg; intranasal 0,2 mg/kg; bucal 0,5 mg/kg.\nRevisión pediátrica Rev Neurol 2022 (máximo 10 mg por dosis):\n- IV o IM: 0,15 a 0,2 mg/kg.\n- Intranasal con atomizador: 0,3 mg/kg.\n- Bucal: 0,5 mg/kg, o por edad si no se conoce el peso: 3 a 12 meses 2,5 mg; 1 a 5 años 5 mg; 5 a 10 años 7,5 mg; 10 a 18 años 10 mg.\nESETT, en menores de 32 kg: dosis adecuada 0,3 mg/kg IM o 0,2 mg/kg IV.",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.2,
+    "int": "IV o IM, dosis única (intranasal 0,2 a 0,3 mg/kg; bucal 0,5 mg/kg)",
+    "maxd": "10 mg por dosis"
+   },
+   "pr": "Intranasal con atomizador para reducir lo que se deglute (Rev Neurol 2022). Bucal: entre la encía y la mejilla.",
+   "f": "AES 2016; NCS 2012; Rev Neurol 2022; ESETT 2019"
   },
   {
-   "i": "Estado epiléptico refractario, infusión continua en paciente intubado (uso fuera de etiqueta, según Curr Opin Crit Care 2019)",
-   "a": "Carga 0,2 mg/kg IV; mantenimiento 0,05 a 2 mg/kg/h, titulando según el control clínico y electroencefalográfico.",
-   "pr": "Requiere intubación, monitoreo continuo y, en lo posible, EEG continuo.",
-   "f": "Curr Opin Crit Care 2019;25:638 (tabla 1)"
+   "i": "Estado epiléptico refractario: infusión continua en paciente intubado (adulto, niño y neonato; uso fuera de etiqueta)",
+   "a": "NCS 2012:\n- Carga: 0,2 mg/kg IV a 2 mg/min.\n- Infusión: 0,05 a 2 mg/kg/h.\n- Crisis de escape: bolo de 0,1 a 0,2 mg/kg y subir la infusión 0,05 a 0,1 mg/kg/h cada 3 a 4 h.\n- Meta: control de crisis en el EEG o brote-supresión por 24 a 48 h con EEG continuo; luego retiro lento, optimizando antes los antiepilépticos de mantenimiento.\nCurr Opin Crit Care 2019: un protocolo con dosis altas (hasta 2,9 mg/kg/h) tuvo menos crisis al retirar y mejor mortalidad al alta, a costa de más hipotensión. Aparece taquifilaxia con el uso prolongado.",
+   "p": "Revisión pediátrica Rev Neurol 2022: 0,2 mg/kg (máximo 10 mg) y luego perfusión de 0,05 a 2 mg/kg/h; aumentos de 0,2 mg/kg/h cada 15 a 20 min según la tabla IX del artículo (la NCS 2012, en adultos, sube de 0,05 a 0,1 mg/kg/h cada 3 a 4 h: titula con prudencia); dosis habitual 0,05 a 0,2 mg/kg/h; máximo 100 mg/h.\nNeonatos (ICMR 2020): bolo de 0,1 mg/kg IV y luego 1 mcg/kg/min, subiendo 0,5 a 1 mcg/kg/min cada 2 min hasta la respuesta; máximo 18 mcg/kg/min.",
+   "pr": "Requiere intubación, monitoreo hemodinámico y, en lo posible, EEG continuo. Ten vasopresor a mano.",
+   "f": "NCS 2012; Curr Opin Crit Care 2019; Rev Neurol 2022; ICMR 2020"
   }
  ],
  "aj": {
@@ -161,7 +169,7 @@
   "Con un opioide asociado, reduce la dosis de ambos."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -180,9 +188,34 @@
    "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
    "b": "midazolam en estado epiléptico: carga 0,2 mg/kg, infusión 0,05 a 2 mg/kg/h"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Kapur J y col. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT, N Engl J Med 2019;381:2103-2113)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "b": "levetiracetam 60 mg/kg (máx. 4.500 mg), fosfenitoína 20 mg EF/kg (máx. 1.500 mg EF) y valproato 40 mg/kg (máx. 3.000 mg) en 10 min; eficacia similar (45 a 47 %); dosis adecuadas de benzodiacepina previas"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
+   "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+   "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the ICU (SCCM, Crit Care Med 2013;41:263-306)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "tabla 6 de sedantes: carga, mantenimiento, inicio y vida media; meta de sedación ligera o interrupción diaria"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N05CD08"

@@ -1,0 +1,147 @@
+{
+ "id": "levobupivacaina",
+ "n": "Levobupivacaína",
+ "g": [
+  "Levobupivacaína",
+  "Levobupivacaina",
+  "Chirocaine",
+  "Chirocane"
+ ],
+ "atc": [
+  "N01BB10"
+ ],
+ "cl": "Anestésico local tipo amida de acción larga (enantiómero S de la bupivacaína)",
+ "mc": "anest_local",
+ "us": [
+  "anestesia_local",
+  "dolor",
+  "obstetricia"
+ ],
+ "es": [
+  "anest",
+  "cirugia",
+  "gineco",
+  "ortopedia",
+  "cxped",
+  "oft"
+ ],
+ "via": [
+  "regional"
+ ],
+ "al": [
+  "cardiotox",
+  "convulsiones",
+  "hipotension"
+ ],
+ "et": "«Levo-» (del latín laevus, izquierdo) porque es el isómero levógiro (S) de la bupivacaína; «-caína» por la cocaína, el primer anestésico local.",
+ "mech": "Bloquea los canales de sodio dependientes de voltaje de la membrana neuronal e impide la conducción del impulso nervioso. Al ser solo el enantiómero S, tiene algo menos de toxicidad cardíaca que la mezcla racémica de bupivacaína.",
+ "pk": {
+  "abs": "Depende del sitio de inyección; la toxicidad puede retrasarse porque el pico plasmático puede tardar hasta 2 h",
+  "vm": "≈1,3 h tras infusión IV (≈80 min tras 40 mg IV)",
+  "met": "Hepático extenso: CYP3A4 (desbutil-levobupivacaína) y CYP1A2 (3-hidroxi-levobupivacaína)",
+  "el": "Orina 71 % y heces 24 % como metabolitos; unión a proteínas >97 %; Vd 67 L"
+ },
+ "ind": [
+  {
+   "i": "Anestesia epidural quirúrgica, incluida la cesárea (adultos)",
+   "a": "Cirugía: 5 a 7,5 mg/mL, 10 a 20 mL (50 a 150 mg) en bolo lento e incremental; inicio en 10 a 15 min, regresión en 6 a 9 h. Bloqueo motor moderado a completo.\nCesárea: 5 mg/mL, 15 a 30 mL (75 a 150 mg) en inyección lenta; no uses concentraciones mayores de 5 mg/mL.\nMáximo 150 mg por dosis y 400 mg en 24 h.",
+   "pr": "Dosis de prueba epidural con 3 a 5 mL de lidocaína con adrenalina. Inyecta lento y en incrementos, 7,5 a 30 mg/min, aspirando antes y durante (la aspiración negativa no descarta la inyección intravascular). Ten una vía IV antes de empezar.",
+   "f": "Ficha técnica Chirocaine (HPRA, AbbVie, ene 2021)"
+  },
+  {
+   "i": "Anestesia intratecal (espinal)",
+   "a": "5 mg/mL, 3 mL (15 mg). Bloqueo motor moderado a completo.",
+   "f": "Ficha técnica Chirocaine (HPRA, AbbVie, ene 2021)"
+  },
+  {
+   "i": "Bloqueo de nervio periférico, bloqueo peribulbar e infiltración local (adultos)",
+   "a": "Nervio periférico: 2,5 a 5 mg/mL, 1 a 40 mL (máximo 150 mg).\nPeribulbar (cirugía oftálmica): 7,5 mg/mL, 5 a 15 mL (37,5 a 112,5 mg).\nInfiltración local: 2,5 mg/mL, 1 a 60 mL (máximo 150 mg).\nMáximo 150 mg por dosis y 400 mg en 24 h.",
+   "f": "Ficha técnica Chirocaine (HPRA, AbbVie, ene 2021)"
+  },
+  {
+   "i": "Analgesia epidural del trabajo de parto",
+   "a": "Bolo epidural: 2,5 mg/mL, 6 a 10 mL (15 a 25 mg); al menos 15 min entre bolos intermitentes.\nInfusión epidural: 1,25 mg/mL a 4 a 10 mL/h (5 a 12,5 mg/h). Máximo 12,5 mg/h. Bloqueo motor mínimo a moderado.",
+   "pr": "Compatible en SSN con fentanilo 4 mcg/mL, morfina 0,05 mg/mL o clonidina 8,4 mcg/mL (40 h a 20 a 22 °C). Contraindicado el bloqueo paracervical.",
+   "f": "Ficha técnica Chirocaine (HPRA, AbbVie, ene 2021)"
+  },
+  {
+   "i": "Dolor posoperatorio, infusión epidural continua",
+   "a": "1,25 mg/mL a 10 a 15 mL/h o 2,5 mg/mL a 5 a 7,5 mL/h (12,5 a 18,75 mg/h). Máximo 18,75 mg/h. Suma la dosis que recibió durante la cirugía para no pasar 400 mg en 24 h. Las infusiones de más de 24 h se han asociado con síndrome de cauda equina y neurotoxicidad.",
+   "f": "Ficha técnica Chirocaine (HPRA, AbbVie, ene 2021)"
+  },
+  {
+   "i": "Analgesia en niños: bloqueo ilioinguinal e iliohipogástrico (menores de 12 años)",
+   "a": "No aplica.",
+   "p": "1,25 mg/kg por lado: 0,5 mL/kg por lado de la solución de 2,5 mg/mL o 0,25 mL/kg por lado de la de 5 mg/mL. Sin datos en menores de 6 meses; para otras indicaciones pediátricas no hay seguridad ni eficacia establecidas.",
+   "k": {
+    "lo": 1.25,
+    "hi": 1.25,
+    "int": "dosis única por cada lado (bloqueo ilioinguinal/iliohipogástrico)",
+    "maxd": "1,25 mg/kg por lado"
+   },
+   "f": "Ficha técnica Chirocaine (HPRA, AbbVie, ene 2021)"
+  }
+ ],
+ "prep": "Diluye solo con cloruro de sodio 0,9 % en técnica aséptica. Estable 7 días a 20 a 22 °C en SSN; con clonidina, morfina o fentanilo, 40 h. Úsala enseguida tras abrir o diluir. Precipita con soluciones alcalinas: no la mezcles con bicarbonato de sodio. Uso único; desecha el sobrante.",
+ "aj": {
+  "h": "Sin datos; úsala con precaución en hepatopatía o flujo hepático reducido (alcoholismo, cirrosis).",
+  "r": "Sin datos.",
+  "e": "Aprobada para cesárea (hasta 150 mg, no más de 5 mg/mL) y analgesia del parto; contraindicado el bloqueo paracervical.",
+  "g": "Dosis reducidas en ancianos, pacientes debilitados o agudamente enfermos, según su estado físico."
+ },
+ "ci": [
+  "Hipersensibilidad a la levobupivacaína o a otros anestésicos locales tipo amida",
+  "Anestesia regional intravenosa (bloqueo de Bier)",
+  "Hipotensión grave (choque cardiogénico o hipovolémico)",
+  "Bloqueo paracervical en obstetricia"
+ ],
+ "fr": [
+  "Hipotensión, sobre todo con bloqueos neuroaxiales"
+ ],
+ "gr": [
+  "Toxicidad sistémica por anestésico local: convulsiones, arritmias ventriculares, fibrilación ventricular",
+  "Síndrome de cauda equina y neurotoxicidad con infusiones de más de 24 h",
+  "Condrólisis con infusión intraarticular (uso no aprobado)",
+  "Reacciones alérgicas agudas"
+ ],
+ "it": [
+  [
+   "Otros anestésicos locales tipo amida",
+   "Toxicidad sistémica aditiva: suma las dosis"
+  ],
+  [
+   "Inhibidores de CYP3A4 y CYP1A2",
+   "Pueden subir sus niveles"
+  ]
+ ],
+ "mon": [
+  "Signos tempranos de toxicidad (sabor metálico, tinnitus, parestesias peribucales, agitación)",
+  "Presión arterial y ECG durante bloqueos mayores",
+  "Bloqueo motor y sensitivo en infusiones epidurales"
+ ],
+ "ant": "Ficha técnica: convulsiones con tiopental o diazepam IV titulados; hipotensión con cristaloides o coloides y efedrina 5 a 10 mg IV en incrementos; bradicardia grave con atropina 0,3 a 1 mg; fibrilación ventricular con cardioversión. Las guías de toxicidad sistémica por anestésicos locales agregan la emulsión lipídica al 20 % (ver su ficha).",
+ "pre": "Úsala solo donde haya personal entrenado y equipo de reanimación. Aspira antes y durante cada inyección. Contiene 3,5 mg/mL de sodio.",
+ "pres": [
+  "Ampollas 2,5, 5 y 7,5 mg/mL de 10 mL",
+  "Bolsas para infusión 0,625 y 1,25 mg/mL"
+ ],
+ "com": [
+  "Chirocaine"
+ ],
+ "pe": [
+  "Los topes son 150 mg por dosis y 400 mg en 24 h, sumando todas las vías."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Ficha técnica Chirocaine 2,5 mg/mL solución inyectable (HPRA Irlanda, AbbVie, revisión ene 2021)",
+   "u": "https://assets.hpra.ie/products/Human/29481/Licence_PA1824-003-001_13012021111510.pdf",
+   "b": "indicaciones, tabla de dosis por técnica, máximos, pediatría, contraindicaciones, advertencias, sobredosis, farmacocinética, diluciones y estabilidad"
+  }
+ ],
+ "rev": "2027-01-01"
+}

@@ -32,9 +32,9 @@
  "ind": [
   {
    "i": "Dolor lo bastante intenso como para requerir un opioide cuando otras opciones no bastan",
-   "a": "10 mg por cada 70 kg SC, IM o IV, repetible cada 3 a 6 h según necesidad. Pacientes sin tolerancia: dosis única máxima de 20 mg y diaria de 160 mg. Ajustar según intensidad, estado físico y otros fármacos.",
+   "a": "10 mg por cada 70 kg SC, IM o IV, repetible cada 3 a 6 h según necesidad. Pacientes sin tolerancia: dosis única máxima de 20 mg y diaria de 160 mg. Ajustar según intensidad, estado físico y otros fármacos.\nEquivalencia: 10 mg parenteral ≈ 10 mg de morfina parenteral (Manual MSD). Tiene techo analgésico y respiratorio como agonista-antagonista.",
    "p": "Seguridad y eficacia no establecidas en menores de 18 años (etiqueta).",
-   "f": "Etiqueta FDA (DailyMed, Hospira, rev 12/2025)"
+   "f": "Etiqueta FDA (DailyMed, Hospira, rev 12/2025); Manual MSD"
   },
   {
    "i": "Complemento de la anestesia balanceada; analgesia preoperatoria y posoperatoria",
@@ -45,6 +45,12 @@
    "i": "Analgesia obstétrica durante el trabajo de parto y el parto",
    "a": "Dosis analgésicas habituales (10 mg por 70 kg). Se ha descrito bradicardia fetal grave: usar solo si el beneficio supera el riesgo, vigilar la frecuencia cardíaca fetal y al recién nacido (depresión respiratoria, apnea, bradicardia).",
    "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Prurito inducido por opioides (uso fuera de etiqueta)",
+   "a": "Dosis baja de 2,5 a 5 mg IV (Manual MSD).",
+   "p": "No establecido en las fuentes revisadas.",
+   "f": "Manual MSD (tabla de analgésicos opioides)"
   }
  ],
  "aj": {
@@ -102,9 +108,19 @@
    "t": "Etiqueta de nalbufina clorhidrato inyectable (DailyMed, Hospira, rev 12/2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6025e8d4-5083-4c3a-58a0-050e7b0b6150",
    "b": "indicaciones, dosis analgésica y anestésica, poblaciones especiales, contraindicaciones, advertencias, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://msdmanuals.com/professional/multimedia/table/opioid-analgesics",
+   "b": "vías y comentarios por opioide; nalbufina en dosis baja para prurito; reversión de buprenorfina"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N02AF02"

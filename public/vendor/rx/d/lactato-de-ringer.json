@@ -32,16 +32,17 @@
  "ind": [
   {
    "i": "Fuente de agua y electrolitos o agente alcalinizante en adultos y niños: reposición de volumen en hipovolemia, cirugía, trauma y sepsis",
-   "a": "Etiqueta: volumen y duración según edad, peso, estado clínico y necesidades de mantenimiento o reposición. Choque séptico o hipoperfusión por sepsis: al menos 30 mL/kg en las primeras 3 h, prefiriendo cristaloide balanceado (lactato de Ringer) sobre la SSN; luego guía el volumen con medidas dinámicas de respuesta (Surviving Sepsis 2021). Hipovolemia en general: bolos de 500 a 1.000 mL según respuesta (práctica habitual, sin verificar).",
-   "p": "Seguridad y eficacia establecidas en todas las edades, incluidos neonatos (etiqueta), con vigilancia estrecha de electrolitos en lactantes pequeños. Bolos usuales de 10 a 20 mL/kg en 15 a 30 min (sin verificar).",
+   "a": "Etiqueta: volumen y duración según edad, peso, estado clínico y necesidades de mantenimiento o reposición. Choque séptico o hipoperfusión por sepsis: al menos 30 mL/kg en las primeras 3 h, prefiriendo cristaloide balanceado (lactato de Ringer) sobre la SSN; luego guía el volumen con medidas dinámicas de respuesta (Surviving Sepsis 2021). Choque hipovolémico o hemorrágico: 1 L de cristaloide (un bolo de 1 L pasa en 10 a 15 min con bomba) y reevaluar; en hemorragia, pasar pronto a glóbulos rojos (5 a 10 mL/kg) en vez de más cristaloide. Los cristaloides balanceados se prefieren en choque hemorrágico (menos acidosis e hipercloremia); en trauma craneoencefálico se prefiere la SSN 0,9 % porque el lactato de Ringer es levemente hipotónico (Manual MSD).",
+   "p": "Seguridad y eficacia establecidas en todas las edades, incluidos neonatos (etiqueta), con vigilancia estrecha de electrolitos en lactantes pequeños.\nChoque hipovolémico o hemorrágico: 20 mL/kg y reevaluar (Manual MSD).\nChoque séptico (Surviving Sepsis pediátrica 2020, algoritmo inicial): sin signos de sobrecarga, bolos de 10 a 20 mL/kg por peso ideal. Con UCI disponible, repetir hasta que resuelva el choque o aparezca sobrecarga, y considerar adrenalina o noradrenalina si persiste tras 40 a 60 mL/kg. Sin UCI: solo si hay hipotensión (sistólica <50 mmHg en <12 meses, <60 de 1 a 5 años, <70 en >5 años), hasta 40 mL/kg; sin hipotensión, no dar bolos salvo deshidratación con pérdidas y usar mantenimiento.",
    "pr": "Solo IV. Usa equipo sin ventilación (o cierra la ventilación) y línea dedicada; no infundas a presión sin sacar el aire de la bolsa (embolia aérea). Úsala apenas se abre y descarta el sobrante.",
-   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021"
+   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021 (adulto) y 2020 (pediátrica); Manual MSD"
   },
   {
-   "i": "Reanimación inicial del gran quemado (≥20 % de superficie corporal quemada)",
-   "a": "Fórmula de Parkland: 4 mL × kg × % de superficie quemada en 24 h, la mitad en las primeras 8 h desde la quemadura y el resto en 16 h; muchas guías actuales empiezan con 2 mL × kg × % y titulan por diuresis de 0,5 mL/kg/h en adultos (sin verificar).",
-   "p": "Fórmula por peso igual más líquido de mantenimiento con dextrosa; meta de diuresis ≈1 mL/kg/h (sin verificar).",
-   "f": "Sin verificar"
+   "i": "Reanimación inicial del gran quemado (adultos ≥20 % de superficie corporal quemada; niños ≥15 % en protocolos pediátricos)",
+   "a": "Guía de la American Burn Association (resumen AAFP 2025): iniciar con 2 mL × kg × % de superficie quemada en 24 h, en lugar de los 4 mL de la fórmula de Parkland, y ajustar la velocidad para una diuresis de 0,5 mL/kg/h. Considerar albúmina en las primeras 24 h, sobre todo en quemaduras extensas o si la reanimación se deteriora pese a subir el cristaloide.\nParkland clásica: 4 mL × kg × % en 24 h, la mitad en las primeras 8 h desde la quemadura y el resto en 16 h; hoy se considera que tiende a sobrerreanimar.",
+   "p": "Protocolo pediátrico de Vanderbilt (2025), quemaduras de espesor parcial o total ≥15 %: lactato de Ringer 3 mL × kg × % en 24 h; velocidad inicial = total de 24 h ÷ 16. En menores de 6 años, además, mantenimiento con DAD 5 % en lactato de Ringer por regla 4-2-1 (4 mL/kg/h los primeros 10 kg, 2 mL/kg/h los siguientes 10 kg y 1 mL/kg/h por cada kg sobre 20), que no se titula.\nMeta de diuresis: <30 kg, 0,9 a 1,1 mL/kg/h; ≥30 kg, 0,4 a 0,6 mL/kg/h; con mioglobinuria, 1 a 2 mL/kg/h. Cada hora sube o baja el ritmo de reanimación 10 % según la diuresis, sin bajar del mínimo calculado.",
+   "pr": "Ritmo por hora en bomba, ajustado cada hora por la diuresis (sonda vesical). Cuenta el tiempo desde la hora de la quemadura, no desde la llegada.",
+   "f": "American Burn Association (resumen AAFP 2025); protocolo pediátrico de quemados de Vanderbilt (2025)"
   }
  ],
  "aj": {
@@ -90,7 +91,7 @@
   "Bolsa de 250, 500 y 1.000 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -104,9 +105,29 @@
    "t": "Surviving Sepsis Campaign 2021, resumen de recomendaciones (American Family Physician, nov 2022)",
    "u": "https://www.aafp.org/afp/2022/1100/practice-guidelines-sepsis",
    "b": "30 mL/kg de cristaloide en 3 h, cristaloides balanceados sobre SSN, albúmina tras grandes volúmenes, PAM 65, noradrenalina primera línea, vasopresina 0,03 U/min con noradrenalina 0,25 a 0,5 mcg/kg/min, vasopresores periféricos, hidrocortisona 200 mg/día, bicarbonato con pH ≤7,2 y LRA estadio 2 a 3"
+  },
+  {
+   "t": "Resuscitation of patients with burns: guidelines from the American Burn Association (American Family Physician, ago 2025)",
+   "u": "https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns",
+   "b": "2 mL/kg por % de superficie quemada en lugar de 4 mL, meta de diuresis 0,5 mL/kg/h, albúmina en las primeras 24 h"
+  },
+  {
+   "t": "Pediatric burn fluid resuscitation protocol (Monroe Carell Jr. Children's Hospital at Vanderbilt, rev. mar 2025)",
+   "u": "https://www.vumc.org/burn/sites/default/files/public_files/Protocols/Pediatric-Burn-Fluid-Resuscitation-3.2025.pdf",
+   "b": "3 mL/kg/% con lactato de Ringer, mantenimiento con DAD 5 % en lactato de Ringer en <6 años, metas de diuresis por peso, ajuste de 10 % por hora"
+  },
+  {
+   "t": "Surviving Sepsis Campaign pediatric guidelines 2020: initial resuscitation algorithm for children (SCCM)",
+   "u": "https://sccm.org/getmedia/cde6bdbd-cd1f-4ca9-a394-0673bdaba71b/Initial-Resuscitation-Algorithm-for-Children.pdf",
+   "b": "bolos de 10 a 20 mL/kg, 40 a 60 mL/kg antes de vasoactivos con UCI, conducta sin UCI y umbrales de hipotensión"
+  },
+  {
+   "t": "Intravenous fluid resuscitation (Manual MSD, versión para profesionales, rev. jun 2026)",
+   "u": "https://www.msdmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/intravenous-fluid-resuscitation",
+   "b": "1 L en adultos y 20 mL/kg en niños en choque hipovolémico, glóbulos rojos 5 a 10 mL/kg, preferencia de balanceados y SSN en trauma craneoencefálico"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Por Sydney Ringer, fisiólogo inglés que en la década de 1880 diseñó una solución salina con potasio y calcio para mantener latiendo corazones de rana; Alexis Hartmann le añadió lactato en la década de 1930 (solución de Hartmann).",
  "pk": {
   "abs": "IV",

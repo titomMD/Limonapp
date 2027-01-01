@@ -47,7 +47,7 @@
   },
   {
    "i": "Herpes neonatal (del nacimiento a 3 meses)",
-   "p": "Etiqueta: 10 mg/kg IV cada 8 h por 10 días (dice que se han usado 15 o 20 mg/kg sin seguridad establecida).\nCDC 2021 y práctica actual: 20 mg/kg IV cada 8 h por 14 días si la enfermedad se limita a piel, ojos y boca, y 21 días si es diseminada o del SNC.\nDespués suele darse supresión oral por 6 meses (300 mg/m² cada 8 h, sin verificar).",
+   "p": "Etiqueta: 10 mg/kg IV cada 8 h por 10 días (dice que se han usado 15 o 20 mg/kg sin seguridad establecida).\nCDC 2021 y práctica actual: 20 mg/kg IV cada 8 h por 14 días si la enfermedad se limita a piel, ojos y boca, y 21 días si es diseminada o del SNC.\nDespués de completar el tratamiento IV: supresión oral con 300 mg/m² por dosis VO 3 veces al día por 6 meses; en el ensayo de Kimberlin (NEJM 2011) mejoró el neurodesarrollo a los 12 meses en la enfermedad con compromiso del SNC. Vigila neutropenia.",
    "k": {
     "lo": 20,
     "hi": 20,
@@ -55,7 +55,7 @@
     "maxd": "20 mg/kg por dosis"
    },
    "pr": "Infusión en 1 hora, concentración ≤7 mg/mL. En neonatos el intervalo se alarga si hay falla renal.",
-   "f": "Etiqueta FDA (DailyMed); CDC STI 2021"
+   "f": "Etiqueta FDA (DailyMed); CDC STI 2021; Kimberlin NEJM 2011 (supresión oral)"
   },
   {
    "i": "Herpes simple mucocutáneo en inmunosuprimidos",
@@ -94,7 +94,7 @@
   {
    "i": "Varicela-zóster en inmunosuprimidos (zóster diseminado o varicela grave) y zóster oftálmico complicado",
    "a": "10 mg/kg IV cada 8 h por 7 días (etiqueta), más tiempo si siguen apareciendo lesiones.",
-   "p": "Menores de 12 años: 20 mg/kg IV cada 8 h por 7 días (etiqueta). Algunas guías pediátricas usan 10 mg/kg o 500 mg/m² cada 8 h (sin verificar).",
+   "p": "Menores de 12 años: 20 mg/kg IV cada 8 h por 7 días (etiqueta). Desde 12 años, dosis de adulto.",
    "k": {
     "lo": 20,
     "hi": 20,
@@ -118,8 +118,9 @@
   },
   {
    "i": "Herpes labial recurrente",
-   "a": "Crema al 5 %: 5 veces al día por 4 días, desde el pródromo (etiqueta de la crema, sin abrir aquí). VO es uso fuera de etiqueta (400 mg 5 veces al día por 5 días, sin verificar); el valaciclovir oral es la opción aprobada.",
-   "f": "Sin fuente abierta (sin verificar)"
+   "a": "Crema al 5 % (etiqueta de Zovirax crema): aplicar 5 veces al día por 4 días, empezando lo antes posible tras los primeros síntomas; aprobada en inmunocompetentes de 12 años o más.\nVO (uso fuera de etiqueta, según ensayo de Spruance, J Infect Dis 1990): 400 mg 5 veces al día por 5 días, iniciado por el paciente en el pródromo; acortó el dolor y la cicatrización solo si se empezaba en pródromo o eritema. El valaciclovir oral es la opción aprobada para vía oral.",
+   "f": "Etiqueta FDA de Zovirax crema 5 % (2020); Spruance 1990 (PubMed)",
+   "p": "Crema: desde 12 años (etiqueta). No establecida en menores de 12 años."
   }
  ],
  "aj": {
@@ -166,7 +167,7 @@
   "Ungüento oftálmico 3 %"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -185,9 +186,24 @@
    "t": "Sexually Transmitted Infections Treatment Guidelines 2021: Genital Herpes (CDC)",
    "u": "https://www.cdc.gov/STD/treatment-guidelines/herpes.htm",
    "b": "primer episodio, episódico, supresión, VIH, enfermedad grave IV, embarazo desde 36 semanas, herpes neonatal 20 mg/kg"
+  },
+  {
+   "t": "Zovirax (aciclovir) crema 5 %, etiqueta FDA (rev. dic 2020)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/021478s010lbl.pdf",
+   "b": "herpes labial: 5 veces al día por 4 días, desde 12 años"
+  },
+  {
+   "t": "Kimberlin DW et al. Oral acyclovir suppression and neurodevelopment after neonatal herpes (NEJM 2011)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/21991950/",
+   "b": "300 mg/m² VO 3 veces al día por 6 meses tras tratamiento IV"
+  },
+  {
+   "t": "Spruance SL et al. Treatment of recurrent herpes simplex labialis with oral acyclovir (J Infect Dis 1990)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/2153735/",
+   "b": "400 mg 5 veces al día por 5 días"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«A-» (sin) y «ciclo»: es un análogo de la guanosina al que le falta el anillo de azúcar cerrado (la desoxirribosa); tiene en su lugar una cadena acíclica. «-vir» es la raíz de los antivirales.",
  "pk": {
   "abs": "Oral baja, 10 a 20 %, y disminuye al subir la dosis; por eso se da muchas veces al día (o se prefiere valaciclovir).",

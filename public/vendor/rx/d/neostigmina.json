@@ -50,9 +50,22 @@
    "f": "ASGE 2020 (resumen de manejo)"
   },
   {
-   "i": "Miastenia gravis y retención urinaria o íleo posoperatorio no obstructivo (indicaciones clásicas)",
-   "a": "Miastenia: 0,5 a 2,5 mg IM o SC según respuesta, por especialista (sin verificar).\nRetención urinaria o íleo posoperatorio: 0,5 a 1 mg IM o SC; contraindicado si se sospecha obstrucción mecánica (sin verificar).\nOjo: la crisis miasténica y la colinérgica se parecen y se tratan al revés.",
-   "f": "Sin fuente verificada en esta revisión"
+   "i": "Miastenia gravis (tratamiento y, en adultos, prueba diagnóstica)",
+   "a": "Ficha española (Neostigmina Braun): 0,25 a 0,5 mg IM o SC y luego según respuesta. Ficha británica (hameln): 1 a 2,5 mg IM o SC repetidos a intervalos adecuados durante el día; dosis total habitual de 5 a 20 mg al día.\nPrueba diagnóstica (ficha española): 1,5 mg IM o SC con 0,6 mg de atropina en jeringa aparte.\nOjo: la crisis miasténica y la colinérgica se parecen y se tratan al revés; la vía oral (piridostigmina) es la usual para el mantenimiento.",
+   "p": "Ficha española: 0,01 a 0,04 mg/kg IM o SC cada 2 a 3 h, con atropina 0,01 mg/kg IM o SC si hace falta.\nFicha británica: 1 mes a 11 años, 200 a 500 mcg IM o SC a intervalos adecuados; 12 a 17 años, como adulto. Neonatos (miastenia neonatal transitoria): 150 mcg/kg cada 6 a 8 h, 30 min antes de las tomas, hasta 300 mcg/kg cada 4 h si hace falta, y reducir hasta suspender porque es autolimitada.",
+   "k": {
+    "lo": 0.01,
+    "hi": 0.04,
+    "int": "cada 2 a 3 h (IM o SC)",
+    "maxd": "según respuesta; no hay tope fijo en la ficha"
+   },
+   "f": "Ficha técnica AEMPS (Neostigmina Braun, dic 2024); ficha técnica del Reino Unido (hameln, 2021)"
+  },
+  {
+   "i": "Retención urinaria posoperatoria e íleo o atonía intestinal posoperatoria no obstructiva (profilaxis y tratamiento)",
+   "a": "Profilaxis de atonía vesical e intestinal: 0,25 mg IM o SC inmediatamente después de la cirugía, repetida cada 4 a 6 h por 2 a 3 días.\nRetención urinaria: 0,5 mg IM o SC; si no orina en 1 h, sondar; tras vaciar la vejiga repetir cada 3 h, al menos 5 dosis.\nÍleo o atonía intestinal: 0,5 mg IM o SC según necesidad (ficha española); la británica da 0,5 a 2,5 mg IM o SC.\nContraindicada si se sospecha obstrucción mecánica intestinal o urinaria. Ten atropina disponible.",
+   "p": "Ficha británica: 0,125 a 1 mg IM o SC.",
+   "f": "Ficha técnica AEMPS (Neostigmina Braun, dic 2024); ficha técnica del Reino Unido (hameln, 2021)"
   }
  ],
  "aj": {
@@ -103,7 +116,7 @@
   "Vial 1 mg/mL (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -117,9 +130,19 @@
    "t": "ASGE guideline: role of endoscopy in acute colonic pseudo-obstruction and colonic volvulus (ASGE, 2020; documento de Emory)",
    "u": "https://med.emory.edu/departments/medicine/_documents/abraham-asge-colonic-pseudoobstruction-and-volvulus-20202534.pdf",
    "b": "dosis de neostigmina en pseudoobstrucción colónica aguda"
+  },
+  {
+   "t": "Ficha técnica de Neostigmina Braun 0,5 mg/mL solución inyectable (AEMPS CIMA, rev. dic 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/36384/FichaTecnica.html",
+   "b": "dosis en miastenia gravis (adulto, niño, prueba diagnóstica), reversión del bloqueo, retención urinaria y atonía intestinal posoperatoria, atropina, falla renal"
+  },
+  {
+   "t": "Neostigmine Methylsulfate Injection BP 2,5 mg/mL, SmPC (hameln pharma, emc, rev. 05/2021)",
+   "u": "https://www.medicines.org.uk/emc/medicine/20888",
+   "b": "dosis en miastenia por edad incluida la neonatal, reversión en niños y neonatos, íleo paralítico y retención urinaria en adulto y niño"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "pk": {
   "abs": "IV; con la dosis recomendada se logra TOF de 90 % en 10 a 20 min",
   "vm": "24 a 113 min (adultos cerca de 67 min, niños 48 min, lactantes 39 min); 181 min en pacientes anéfricos",

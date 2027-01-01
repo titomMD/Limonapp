@@ -46,19 +46,26 @@
   {
    "i": "Dolor leve a moderado y dismenorrea primaria",
    "a": "Dolor: 400 mg VO cada 4 a 6 h si hace falta (dosis mayores de 400 mg no fueron más eficaces). Dismenorrea: 400 mg cada 4 h desde el inicio del dolor. Máximo 3.200 mg al día (en la práctica analgésica se limita a 2.400 mg).",
-   "p": "La etiqueta de tabletas no establece seguridad ni eficacia en niños. La dosis pediátrica de la suspensión es de otras fuentes (sin verificar aquí): 5 a 10 mg/kg cada 6 a 8 h, máximo 40 mg/kg al día; evitar en menores de 6 meses.",
+   "p": "Etiqueta de la suspensión de prescripción (Strides, rev 09/2025), de 6 meses a menos de 2 años:\n- Fiebre: 5 mg/kg si la temperatura es menor de 39,2 °C (102,5 °F) y 10 mg/kg si es de 39,2 °C o más; el efecto dura 6 a 8 h.\n- Dolor leve a moderado: 10 mg/kg cada 6 a 8 h.\n- Máximo 40 mg/kg al día.\nPara niños de 2 años o más la etiqueta de prescripción no da dosis (esas edades quedan en las presentaciones de venta libre, con tabla por peso); los estudios clínicos de la etiqueta incluyeron niños de 6 meses a 12 años. No establecido en menores de 6 meses.",
    "k": {
     "lo": 5,
     "hi": 10,
-    "int": "cada 6 a 8 h (otras fuentes)",
-    "maxd": "400 mg por dosis y 40 mg/kg/día"
+    "int": "cada 6 a 8 h",
+    "maxd": "40 mg/kg/día (y no más de 400 mg por dosis ni 2.400 mg/día, topes de la vía IV pediátrica)"
    },
-   "f": "Etiqueta FDA de tabletas (DailyMed); pediatría oral de otras fuentes"
+   "f": "Etiqueta FDA de tabletas (DailyMed); etiqueta FDA de la suspensión (Strides, rev 09/2025)"
   },
   {
    "i": "Artritis reumatoide y osteoartrosis",
    "a": "1.200 a 3.200 mg al día en 3 o 4 dosis (400, 600 u 800 mg). Usa la dosis más baja eficaz por el menor tiempo posible.",
-   "f": "Etiqueta FDA de tabletas (DailyMed)"
+   "f": "Etiqueta FDA de tabletas y de la suspensión (DailyMed)",
+   "p": "Artritis juvenil (etiqueta de la suspensión): 30 a 40 mg/kg al día en 3 o 4 dosis; 20 mg/kg al día pueden bastar en enfermedad leve. No se recomiendan más de 50 mg/kg al día; con más de 30 mg/kg al día vigila la función hepática.",
+   "k": {
+    "lo": 7.5,
+    "hi": 13.3,
+    "int": "30 a 40 mg/kg/día en 3 o 4 dosis",
+    "maxd": "50 mg/kg/día"
+   }
   },
   {
    "i": "Dolor y fiebre por vía IV (pacientes hospitalizados que no toleran la VO), incluido el dolor posoperatorio con opioides",
@@ -72,6 +79,12 @@
    },
    "pr": "Vial de 800 mg/8 mL (100 mg/mL): diluir a 4 mg/mL o menos en SSN, dextrosa al 5 % o lactato de Ringer (100 o 200 mg en ≥100 mL; 400 mg en ≥100 mL; 800 mg en ≥200 mL). Infundir en al menos 30 minutos en adultos y 10 minutos en niños. Estable 24 h a temperatura ambiente.",
    "f": "Etiqueta FDA (Caldolor, 04/2021)"
+  },
+  {
+   "i": "Cólico renal por litiasis (uso de guía; los AINE son primera línea)",
+   "a": "400 a 800 mg IV en 30 min (dosis de la etiqueta de Caldolor), o 400 a 800 mg VO; máximo 3.200 mg al día. En la revisión Cochrane 2025 de AINE en cólico renal, el ibuprofeno IV dio más alivio significativo a los 30 min que el ketorolaco IV (evidencia de baja certeza). Evítalo con lesión renal aguda, hipovolemia o riñón único con obstrucción.",
+   "pr": "IV: diluir a 4 mg/mL o menos (800 mg en ≥200 mL) e infundir en al menos 30 min; hidratar antes.",
+   "f": "Etiqueta FDA (Caldolor, 04/2021); Cochrane 2025 (Afshar, AINE en cólico renal)"
   },
   {
    "i": "Cierre del ductus arterioso persistente clínicamente significativo en prematuros de 500 a 1.500 g y hasta 32 semanas, si falla el manejo médico (ibuprofeno lisina IV)",
@@ -157,7 +170,7 @@
  "pre": "Advertencia en recuadro por riesgo cardiovascular y digestivo. Usa la dosis más baja el menor tiempo. Evita con deshidratación (vómito, diarrea), enfermedad renal, úlcera o sangrado, y desde la semana 30 del embarazo. Con comida si molesta el estómago.",
  "pres": [
   "Tabletas 400, 600 y 800 mg",
-  "Suspensión 100 mg/5 mL y gotas 40 mg/mL (otras fuentes)",
+  "Suspensión oral 100 mg/5 mL (20 mg/mL) y gotas 40 mg/mL",
   "Vial IV 800 mg/8 mL y bolsa 800 mg/200 mL (Caldolor, en otros mercados)",
   "Ibuprofeno lisina IV para uso neonatal (en otros mercados)"
  ],
@@ -171,7 +184,7 @@
   "No sirve como protector cardíaco y sí interfiere con la aspirina."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -190,9 +203,19 @@
    "t": "Etiqueta de ibuprofeno lisina inyectable (DailyMed, Prasco, abr 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=307431c7-12de-21e5-e054-00144ff88e88",
    "b": "cierre del ductus en prematuros: dosis, criterios para suspender, segundo curso, dilución e infusión, contraindicaciones"
+  },
+  {
+   "t": "Etiqueta de ibuprofeno suspensión oral 100 mg/5 mL, de prescripción (DailyMed, Strides Pharma, rev 09/2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38ebacc3-378f-483e-babc-76119677e7df",
+   "b": "dosis pediátrica de fiebre y dolor (6 meses a 2 años), máximo 40 mg/kg/día, artritis juvenil 30 a 40 mg/kg/día, tope 50 mg/kg/día"
+  },
+  {
+   "t": "Afshar K y col. AINE para el cólico renal agudo (Cochrane Database Syst Rev 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40084512/",
+   "b": "AINE frente a placebo y entre sí en cólico renal; ibuprofeno IV frente a ketorolaco IV; vía IV frente a IM y rectal"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "M01AE01"

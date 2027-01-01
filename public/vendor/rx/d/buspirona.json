@@ -1,0 +1,113 @@
+{
+ "id": "buspirona",
+ "n": "Buspirona",
+ "g": [
+  "buspirone",
+  "Buspar",
+  "Buspar",
+  "ansiolítico no benzodiacepínico",
+  "azapirona"
+ ],
+ "atc": [
+  "N05BE01"
+ ],
+ "cl": "Ansiolítico azapirona, agonista parcial 5-HT1A",
+ "mc": "agon_5ht1a",
+ "us": [
+  "depresion"
+ ],
+ "es": [
+  "psiq",
+  "medint",
+  "famil",
+  "geria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "serotoninergico",
+  "cyp"
+ ],
+ "et": "Pertenece a las azapironas; el nombre combina el «bu» de su cadena butílica con «-spirona», por el anillo espiro de su estructura.",
+ "mech": "Agonista parcial de los receptores 5-HT1A (completo en los presinápticos del rafe y parcial en los postsinápticos) y antagonista débil D2. No actúa sobre el receptor GABA-A: no seda mucho, no relaja músculo, no es anticonvulsivante y no genera dependencia ni abstinencia. Tarda de 2 a 4 semanas en hacer efecto.",
+ "pk": {
+  "abs": "Oral, gran primer paso (biodisponibilidad baja y variable); la comida sube el AUC 84 %",
+  "vm": "2 a 3 h",
+  "met": "Hígado (CYP3A4), metabolito activo 1-PP",
+  "el": "Orina (29 a 63 %) y heces"
+ },
+ "ind": [
+  {
+   "i": "Trastorno de ansiedad generalizada y alivio a corto plazo de síntomas de ansiedad",
+   "a": "Inicio: 7,5 mg VO cada 12 h (15 mg al día). Subir 5 mg al día cada 2 a 3 días según respuesta. Dosis habitual 20 a 30 mg al día divididos; máximo 60 mg al día. Tomarla siempre igual respecto a la comida (siempre con o siempre sin).\nCon inhibidores de CYP3A4: con eritromicina, itraconazol o nefazodona, dosis baja (2,5 mg); con inhibidores potentes (ketoconazol, ritonavir), dosis baja con cautela; con inductores (rifampicina, carbamazepina, fenitoína, dexametasona) puede requerir más dosis.",
+   "p": "No demostró eficacia frente a placebo en trastorno de ansiedad generalizada de 6 a 17 años (dos ensayos de 6 semanas); no hay datos de uso prolongado.",
+   "f": "Etiqueta FDA (DailyMed, rev. ago 2021)"
+  }
+ ],
+ "aj": {
+  "r": "No recomendada en insuficiencia renal grave (el AUC sube unas 4 veces con depuración de 10 a 70 mL/min) (etiqueta).",
+  "h": "No recomendada en insuficiencia hepática grave (el AUC sube unas 13 veces) (etiqueta).",
+  "e": "Categoría B, sin datos humanos adecuados; úsala solo si es claramente necesaria (etiqueta).",
+  "l": "Evitarla en la lactancia cuando sea posible (pasa a la leche de rata) (etiqueta).",
+  "g": "Sin ajuste específico; inicia bajo."
+ },
+ "ci": [
+  "Hipersensibilidad a buspirona",
+  "IMAO en uso o en los 14 días previos; no iniciarla durante linezolid o azul de metileno IV"
+ ],
+ "fr": [
+  "Mareo, náuseas, cefalea",
+  "Nerviosismo, aturdimiento, agitación"
+ ],
+ "gr": [
+  "Síndrome serotoninérgico, sola o con otros serotoninérgicos, triptanes o antipsicóticos",
+  "Crisis hipertensiva con IMAO"
+ ],
+ "it": [
+  [
+   "Inhibidores de CYP3A4 (eritromicina, itraconazol, ketoconazol, ritonavir, diltiazem, verapamilo, jugo de toronja en cantidad)",
+   "Suben mucho los niveles: dosis baja"
+  ],
+  [
+   "Inductores de CYP3A4 (rifampicina, carbamazepina, fenitoína)",
+   "Bajan los niveles"
+  ],
+  [
+   "IMAO, linezolid, azul de metileno",
+   "Contraindicado: síndrome serotoninérgico y crisis hipertensiva"
+  ],
+  [
+   "ISRS, IRSN, triptanes",
+   "Riesgo de síndrome serotoninérgico"
+  ]
+ ],
+ "mon": [
+  "Respuesta de la ansiedad a las 2 a 4 semanas y revaloración periódica (eficacia demostrada solo hasta 3 a 4 semanas en ensayos)",
+  "Signos de síndrome serotoninérgico al combinar"
+ ],
+ "pre": "No sirve para una crisis de ansiedad aguda ni para la abstinencia de benzodiacepinas o alcohol: no tiene tolerancia cruzada con ellas. No tiene efecto antipsicótico.",
+ "pres": [
+  "Tabletas de 5, 7,5, 10, 15 y 30 mg"
+ ],
+ "com": [
+  "Buspar"
+ ],
+ "pe": [
+  "Útil cuando se quiere evitar una benzodiacepina (ancianos, antecedente de abuso): no genera dependencia.",
+  "Avísale al paciente que tarda semanas: si esperaba efecto inmediato, la abandona."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Buspirone hydrochloride tablets, etiqueta (DailyMed, rev. ago 2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef90af23-d97e-4094-971b-1d8114218b10",
+   "b": "indicación, titulación, máximo 60 mg, interacciones CYP3A4, contraindicaciones, renal, hepático, pediatría, embarazo, farmacocinética, presentaciones"
+  }
+ ],
+ "rev": "2027-01-01"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "dimercaprol",
+ "n": "Dimercaprol (BAL)",
+ "g": [
+  "BAL",
+  "British anti-lewisite",
+  "BAL in Oil",
+  "dimercaprol",
+  "2,3-dimercaptopropanol",
+  "antídoto arsénico",
+  "antídoto mercurio",
+  "quelante"
+ ],
+ "atc": [
+  "V03AB09"
+ ],
+ "cl": "Quelante de metales pesados (ditiol) para uso intramuscular",
+ "mc": "quelante_metales",
+ "us": [
+  "antidoto"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "pediatria",
+  "famil"
+ ],
+ "via": [
+  "im"
+ ],
+ "al": [
+  "alto_riesgo",
+  "nefrotox"
+ ],
+ "et": "BAL son las siglas de British anti-lewisite: se creó en Oxford durante la Segunda Guerra Mundial como antídoto de la lewisita, un gas de guerra arsenical. «Dimercaprol» describe su química: dos grupos mercapto (-SH) sobre el propanol.",
+ "mech": "Sus dos grupos sulfhidrilo (-SH) compiten con los de las enzimas por el metal (arsénico, mercurio, oro, plomo) y forman un quelato estable de anillo que se elimina por orina y bilis. Así libera las enzimas bloqueadas. El complejo se disocia en medio ácido, por eso conviene una orina alcalina. Es liposoluble y puede redistribuir arsénico y mercurio hacia el cerebro, una desventaja frente a sus análogos hidrosolubles DMSA (succímero) y DMPS (Kosnett 2013).",
+ "pk": {
+  "abs": "Solo IM profunda (vehículo oleoso de aceite de maní y benzoato de bencilo)",
+  "met": "Forma quelatos con el metal",
+  "el": "Orina y bilis, como quelato"
+ },
+ "ind": [
+  {
+   "i": "Intoxicación leve por arsénico u oro",
+   "a": "2,5 mg/kg IM profunda 4 veces al día los días 1 y 2, 2 veces el día 3 y luego 1 vez al día durante 10 días.",
+   "p": "Misma dosis por kg (la etiqueta dosifica por peso sin distinguir edad).",
+   "k": {
+    "lo": 2.5,
+    "hi": 2.5,
+    "int": "cada 6 h (días 1 y 2)",
+    "maxd": "dosis por encima de 5 mg/kg suelen dar vómito, convulsiones y estupor"
+   },
+   "pr": "Solo IM profunda. Nunca IV. Revisa que no haya partículas.",
+   "f": "Etiqueta FDA (BAL in Oil)"
+  },
+  {
+   "i": "Intoxicación grave por arsénico u oro",
+   "a": "3 mg/kg IM profunda cada 4 h durante 2 días, luego 4 veces el día 3 y después 2 veces al día durante 10 días.\nInícialo lo antes posible: la eficacia cae con cada hora de retraso (Kosnett 2013). DMPS o succímero son alternativas más seguras cuando el paciente tolera la vía oral o hay DMPS (Kosnett 2013).",
+   "p": "Misma dosis por kg.",
+   "k": {
+    "lo": 3,
+    "hi": 3,
+    "int": "cada 4 h (días 1 y 2)",
+    "maxd": "no pasar de 5 mg/kg por dosis"
+   },
+   "pr": "IM profunda, rotando sitios.",
+   "f": "Etiqueta FDA; Kosnett, J Med Toxicol 2013"
+  },
+  {
+   "i": "Intoxicación aguda por sales inorgánicas de mercurio",
+   "a": "5 mg/kg IM de inicio, luego 2,5 mg/kg IM 1 o 2 veces al día durante 10 días.\nEs eficaz si se inicia en la primera o segunda hora tras la ingestión; sirve poco en la intoxicación crónica por mercurio (etiqueta). No es el quelante para el metilmercurio orgánico (Kosnett 2013).",
+   "p": "Misma dosis por kg.",
+   "k": {
+    "lo": 2.5,
+    "hi": 5,
+    "int": "5 mg/kg la primera dosis, luego 2,5 mg/kg cada 12 a 24 h",
+    "maxd": "5 mg/kg por dosis"
+   },
+   "f": "Etiqueta FDA; Kosnett 2013"
+  },
+  {
+   "i": "Encefalopatía aguda por plomo (siempre junto con edetato cálcico disódico)",
+   "a": "Etiqueta: 4 mg/kg IM sola como primera dosis y luego cada 4 h, junto con edetato cálcico disódico en otro sitio de inyección. En casos menos graves se puede bajar a 3 mg/kg después de la primera dosis. Duración de 2 a 7 días según la respuesta.\nManual Merck (2025): 75 mg/m² (o 4 mg/kg) IM cada 4 h; la primera dosis de dimercaprol va al menos 4 h antes de la primera de edetato, para no movilizar plomo al cerebro. Combinación durante 5 días, lavado de 3 días y revalorar.\nPlumbemia sintomática sin encefalopatía (Merck): 50 mg/m² IM cada 4 h más edetato 1.000 mg/m² al día durante 5 días.",
+   "p": "Niños con encefalopatía o plumbemia >45 mcg/dL son candidatos a quelación (Merck). Misma pauta: 75 mg/m² (4 mg/kg) IM cada 4 h, iniciando 4 h antes del edetato.",
+   "k": {
+    "lo": 4,
+    "hi": 4,
+    "int": "cada 4 h",
+    "maxd": "no pasar de 5 mg/kg por dosis"
+   },
+   "pr": "IM profunda. El edetato se da en otro sitio o por infusión IV continua (ver su ficha).",
+   "f": "Etiqueta FDA; Manual Merck Profesional (abr 2025)"
+  }
+ ],
+ "aj": {
+  "r": "Si aparece insuficiencia renal aguda durante el tratamiento, suspende o úsalo con extrema cautela (etiqueta). Mantén la orina alcalina para proteger el riñón.",
+  "h": "Contraindicado en la mayoría de los casos de insuficiencia hepática, excepto la ictericia posarsenical (etiqueta).",
+  "e": "Categoría C: sin estudios; úsalo solo si es claramente necesario (etiqueta).",
+  "l": "Se desconoce si pasa a la leche; precaución (etiqueta).",
+  "g": "Sin pauta específica."
+ },
+ "ci": [
+  "Insuficiencia hepática, salvo la ictericia posarsenical",
+  "Alergia al maní (contiene aceite de maní)",
+  "No usarlo en intoxicación por hierro, cadmio o selenio (etiqueta)"
+ ],
+ "fr": [
+  "Dolor en el sitio de inyección",
+  "Fiebre en cerca del 30 % de los niños",
+  "Náuseas, vómito, cefalea, ardor en labios, boca y garganta, lagrimeo, sudoración, hormigueo en las manos (más con dosis altas; suelen ceder con antihistamínicos)"
+ ],
+ "gr": [
+  "Hipertensión arterial con taquicardia, proporcional a la dosis",
+  "Con más de 5 mg/kg: vómito, convulsiones y estupor",
+  "Abscesos estériles en el sitio de inyección",
+  "Baja transitoria de neutrófilos"
+ ],
+ "it": [
+  [
+   "Hierro medicinal",
+   "No darlo durante el tratamiento (etiqueta)"
+  ],
+  [
+   "Edetato cálcico disódico",
+   "Se combinan en la encefalopatía por plomo; el dimercaprol va primero"
+  ]
+ ],
+ "mon": [
+  "Presión arterial y frecuencia cardiaca después de cada dosis",
+  "Niveles del metal en sangre y orina de 24 h",
+  "Función renal, pH urinario y diuresis",
+  "Estado neurológico"
+ ],
+ "ant": "No aplica.",
+ "pre": "Solo IM profunda: nunca IV. Contiene aceite de maní. En 2023 cerró el único fabricante de EE. UU. (Vanderbilt Poison Center); en 2026 la FDA publicó una etiqueta nueva del producto. Verifica su disponibilidad en tu institución y consulta con toxicología.",
+ "pres": [
+  "Solución oleosa inyectable de 100 mg/mL, ampolla de 3 mL (300 mg), caja de 10 (BAL in Oil)"
+ ],
+ "com": [
+  "BAL in Oil"
+ ],
+ "pe": [
+  "La dosis va por kg, no por edad, y la primera es siempre la más urgente.",
+  "En plomo nunca va solo: es el socio del edetato cálcico en la encefalopatía.",
+  "Para arsénico y mercurio, si hay DMPS o succímero disponibles, son más seguros y no redistribuyen el metal al cerebro (Kosnett 2013)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "BAL in Oil (dimercaprol injection), etiqueta FDA (2007)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/005939s007lbl.pdf",
+   "b": "dosis en mg/kg por metal, plomo con edetato, sobredosis >5 mg/kg"
+  },
+  {
+   "t": "BAL in Oil, etiqueta (DrugCentral)",
+   "u": "https://drugcentral.org/label/bee9a137-160f-47e8-a551-ca461ae4f51e/view",
+   "b": "indicaciones, contraindicaciones, hierro/cadmio/selenio, fiebre en niños, efectos adversos, aceite de maní, presentación"
+  },
+  {
+   "t": "BAL in Oil, empaque FDA (rev. ene 2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/005939Orig1s017lbl.pdf",
+   "b": "presentación 100 mg/mL, ampolla de 3 mL, solo IM"
+  },
+  {
+   "t": "Lead Poisoning, Manual Merck Profesional (O'Malley, abr 2025)",
+   "u": "https://www.merckmanuals.com/en-ca/professional/injuries-poisoning/poisoning/lead-poisoning",
+   "b": "75 mg/m² cada 4 h, secuencia con edetato, umbrales de quelación, pauta sin encefalopatía"
+  },
+  {
+   "t": "Kosnett MJ. The role of chelation in the treatment of arsenic and mercury poisoning. J Med Toxicol 2013",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24178900/",
+   "b": "inicio precoz, DMPS y DMSA como alternativas, redistribución al cerebro"
+  },
+  {
+   "t": "With dimercaprol no longer being manufactured, how should we treat severe lead poisoning? (Vanderbilt Poison Center, jun 2023)",
+   "u": "https://www.vumc.org/poison-control/index.php/node/898",
+   "b": "cierre del fabricante en 2023, contraindicación con alergia al maní"
+  }
+ ],
+ "rev": "2027-01-01"
+}

@@ -37,19 +37,21 @@
   },
   {
    "i": "Artritis reumatoide juvenil pauciarticular o poliarticular",
-   "p": "Tabletas: 7,5 mg VO una vez al día solo en niños de 60 kg o más (etiqueta); no usar tabletas por debajo de 60 kg. Con suspensión oral, desde 2 años: 0,125 mg/kg una vez al día, máximo 7,5 mg (dato de la etiqueta antigua de la suspensión; sin verificar).",
+   "p": "Suspensión oral (7,5 mg/5 mL), desde 2 años: 0,125 mg/kg VO una vez al día, máximo 7,5 mg al día. Tabletas: 7,5 mg una vez al día solo en niños de 60 kg o más.",
    "k": {
     "lo": 0.125,
     "hi": 0.125,
     "int": "una vez al día (suspensión, desde 2 años)",
     "maxd": "7,5 mg al día"
    },
-   "f": "Etiqueta FDA (DailyMed); suspensión sin verificar"
+   "f": "Etiqueta FDA de tabletas y de la suspensión oral (DailyMed, Emerald, rev 10/2024)"
   },
   {
-   "i": "Dolor agudo e inflamación musculoesquelética de corta duración por vía IM (uso registrado en Europa y Colombia para el inyectable; no en la etiqueta FDA de tabletas)",
-   "a": "15 mg IM profunda una vez al día por 2 a 3 días como máximo y luego pasar a VO (ficha europea del inyectable, no abierta aquí; sin verificar). No dar IV la ampolla IM.",
-   "f": "Ficha técnica europea del inyectable (sin verificar)"
+   "i": "Crisis aguda de artritis reumatoide y de espondilitis anquilosante cuando no sirve otra vía (inyectable IM)",
+   "a": "15 mg IM profunda una vez al día; no pasar de 15 mg al día. Por lo general basta una inyección para iniciar y luego se pasa a VO; en casos excepcionales, máximo 2 a 3 días. Ancianos: 7,5 mg al día (media ampolla). Pacientes de alto riesgo digestivo o cardiovascular: empezar con 7,5 mg al día. Hemodiálisis: máximo 7,5 mg al día.",
+   "p": "Contraindicado en menores de 18 años (ficha técnica del inyectable).",
+   "pr": "IM profunda en el cuadrante superior externo del glúteo, con técnica aséptica, alternando lados; aspirar antes de inyectar y parar si hay dolor agudo. Con prótesis de cadera, inyectar al otro lado. Nunca IV.",
+   "f": "Ficha técnica AEMPS (Movalis 15 mg/1,5 mL, jul 2023)"
   }
  ],
  "aj": {
@@ -106,10 +108,11 @@
  ],
  "pres": [
   "Tabletas 7,5 y 15 mg",
-  "Ampolla 15 mg/1,5 mL (IM)"
+  "Ampolla 15 mg/1,5 mL (IM)",
+  "Suspensión oral 7,5 mg/5 mL (en otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -118,9 +121,19 @@
    "t": "Etiqueta de meloxicam tabletas (DailyMed, Aphena Pharma Solutions, mar 2022)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=432c3937-a4fe-4c92-8452-9ed2dd2cfc9a",
    "b": "indicaciones, dosis en artrosis, artritis reumatoide y artritis juvenil (≥60 kg), falla renal y hemodiálisis, hepático, contraindicaciones, recuadro, embarazo, lactancia, interacciones, vida media, presentaciones"
+  },
+  {
+   "t": "Etiqueta de meloxicam suspensión oral 7,5 mg/5 mL (DailyMed, Emerald Therapeutics, rev 10/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55af77dd-2abc-49a6-990c-399d5a5e7a91",
+   "b": "dosis en artritis juvenil (0,125 mg/kg, máximo 7,5 mg, desde 2 años), artrosis y artritis reumatoide"
+  },
+  {
+   "t": "Ficha técnica de Movalis 15 mg/1,5 mL solución inyectable (AEMPS CIMA, revisión jul 2023; producto revocado en España, referencia de la vía IM)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/64313/FT_64313.html",
+   "b": "indicación IM, dosis, duración, ancianos, alto riesgo, hemodiálisis, técnica de inyección"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«-oxicam» es la raíz de la OMS de los AINE del grupo oxicam (piroxicam, tenoxicam, lornoxicam), por su núcleo enólico de benzotiazina; «melo» es un prefijo de fantasía.",
  "pk": {
   "abs": "Oral buena; la comida no la cambia de forma importante.",

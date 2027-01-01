@@ -34,7 +34,7 @@
  "ind": [
   {
    "i": "Hipertiroidismo por enfermedad de Graves o bocio multinodular tóxico cuando la cirugía o el yodo radiactivo no son apropiados; preparación para tiroidectomía o yodo radiactivo",
-   "a": "Dosis inicial según gravedad (etiqueta), repartida cada 8 h: leve 15 mg al día; moderadamente grave 30 a 40 mg al día; grave 60 mg al día. Mantenimiento de hasta 15 mg al día (habitual 5 a 15 mg). En la práctica, por su acción prolongada, se suele dar en una sola toma diaria (guía ATA 2016) (sin verificar). Ajustar por T4 libre y T3.",
+   "a": "Etiqueta: dosis inicial según gravedad, repartida cada 8 h: leve 15 mg al día; moderadamente grave 30 a 40 mg al día; grave 60 mg al día. Mantenimiento de 5 a 15 mg al día.\nATA 2016: por su vida media larga se puede dar en una sola toma diaria. Dosis inicial orientativa según la T4 libre:\nT4 libre (veces el límite superior) | Dosis diaria de metimazol\n1 a 1,5 | 5 a 10 mg\n1,5 a 2 | 10 a 20 mg\n2 a 3 | 30 a 40 mg\nAjusta por T4 libre y T3 (la TSH tarda meses en normalizarse). En enfermedad de Graves continúa unos 12 a 18 meses y suspende si la TSH y los TRAb están normales.\nPreparación para tiroidectomía: llevar a eutiroidismo con metimazol y añadir yoduro los 10 días previos: solución saturada de yoduro de potasio (SSKI) 1 a 2 gotas (0,05 a 0,1 mL, 50 mg de yoduro por gota) cada 8 h, o lugol 5 a 7 gotas (0,25 a 0,35 mL) cada 8 h.",
    "p": "Inicio 0,4 mg/kg/día VO repartido cada 8 h; mantenimiento cerca de la mitad de la dosis inicial (etiqueta).",
    "k": {
     "lo": 0.13,
@@ -42,7 +42,7 @@
     "int": "cada 8 h (0,4 mg/kg/día)",
     "maxd": "no superar la dosis de adulto (hasta 60 mg al día en casos graves)"
    },
-   "f": "Etiqueta FDA (DrugCentral)"
+   "f": "Etiqueta FDA (DrugCentral); ATA 2016 (Ross, Thyroid 2016)"
   },
   {
    "i": "Hipertiroidismo en el embarazo después del primer trimestre",
@@ -51,8 +51,8 @@
   },
   {
    "i": "Tormenta tiroidea (uso de guía, ATA 2016)",
-   "a": "60 a 80 mg al día VO o por sonda repartidos (por ejemplo 20 mg cada 4 a 6 h), con betabloqueador, yodo al menos 1 h después, hidrocortisona y soporte (sin verificar).",
-   "f": "Guía ATA 2016 (no reabierta en esta revisión)"
+   "a": "Metimazol 60 a 80 mg al día VO o por sonda, repartidos (ATA 2016, tabla 7); el propiltiouracilo (500 a 1.000 mg de carga y luego 250 mg cada 4 h) se prefiere en la fase aguda porque además bloquea la conversión de T4 a T3.\nAcompañantes (misma tabla): propranolol 60 a 80 mg VO cada 4 h (alternativa, esmolol en infusión); SSKI 5 gotas (0,25 mL, 250 mg) VO cada 6 h, empezando al menos 1 h después del antitiroideo; hidrocortisona 300 mg IV de carga y luego 100 mg IV cada 8 h; enfriamiento, líquidos y tratamiento del desencadenante, idealmente en UCI.",
+   "f": "ATA 2016 (Ross, Thyroid 2016, tabla 7)"
   }
  ],
  "aj": {
@@ -93,7 +93,7 @@
   "Tabletas 5 y 10 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -102,9 +102,19 @@
    "t": "Etiqueta de metimazol tabletas (DrugCentral, copia de la etiqueta FDA)",
    "u": "https://drugcentral.org/label/54e30401-7ad3-464b-9aa5-8e4a6527893b/view",
    "b": "indicaciones, dosis adulto por gravedad y pediátrica, advertencias, embarazo, lactancia, interacciones"
+  },
+  {
+   "t": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis (Ross y cols., Thyroid 2016;26:1343)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/27521067/",
+   "b": "dosis inicial de metimazol según T4 libre, toma única diaria, duración 12 a 18 meses, preparación prequirúrgica con SSKI o lugol, tabla 7 de tormenta tiroidea, propiltiouracilo en el primer trimestre"
+  },
+  {
+   "t": "Texto completo de la guía ATA 2016 (copia PDF, Duke)",
+   "u": "https://nursing.duke.edu/sites/default/files/media/main/hyperthyroidism_guidelines_2016.pdf",
+   "b": "texto revisado de las recomendaciones y tablas"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "H03BB02"

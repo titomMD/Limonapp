@@ -34,9 +34,9 @@
  "ind": [
   {
    "i": "Fuente de agua y electrolitos: reposición de volumen en hipovolemia, deshidratación y choque",
-   "a": "Etiqueta: dosis, volumen, velocidad y duración según edad, peso, estado clínico y otros tratamientos. Sepsis con hipoperfusión: al menos 30 mL/kg de cristaloide en las primeras 3 h, prefiriendo cristaloide balanceado sobre la SSN (Surviving Sepsis 2021). Bolos usuales de 500 a 1.000 mL en 15 a 30 min según respuesta (práctica habitual, sin verificar).",
-   "p": "Etiqueta: individualizada; los niños tienen más riesgo de hiponatremia y en prematuros de muy bajo peso la infusión rápida o excesiva puede causar hemorragia intracerebral. Bolos usuales de 10 a 20 mL/kg en 15 a 30 min (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021"
+   "a": "Etiqueta: dosis, volumen, velocidad y duración según edad, peso, estado clínico y otros tratamientos.\nSepsis con hipoperfusión o choque séptico: al menos 30 mL/kg de cristaloide IV en las primeras 3 h, prefiriendo cristaloide balanceado (lactato de Ringer) sobre la SSN; revalora la respuesta tras cada bolo (Surviving Sepsis 2021).\nCetoacidosis diabética o estado hiperosmolar sin falla renal ni cardíaca: 500 a 1.000 mL/h en las primeras 2 a 4 h (SSN o cristaloide balanceado); luego según hidratación, presión, diuresis y sodio, corrigiendo el déficit en 24 a 48 h. Cuando la glucosa baje de 250 mg/dL, agrega dextrosa al 5 a 10 % a la SSN (consenso ADA/EASD/JBDS 2024).\nEstado de volumen dudoso con hiponatremia: prueba terapéutica de 1 L de SSN en 12 h y sodio de control a las 6 h (consenso británico 2015).",
+   "p": "Etiqueta: individualizada; los niños tienen más riesgo de hiponatremia y en prematuros de muy bajo peso la infusión rápida o excesiva puede causar hemorragia intracerebral.\nChoque séptico (Surviving Sepsis niños 2026):\n- Con acceso a UCI: bolos de 10 a 20 mL/kg, hasta 40 a 60 mL/kg en la primera hora, revalorando después de cada bolo y parando si aparece sobrecarga.\n- Sin acceso a UCI y con hipotensión: bolos de 10 a 20 mL/kg, hasta 40 mL/kg en la primera hora.\n- Sin acceso a UCI y sin hipotensión: no dar bolos; solo líquidos de mantenimiento.\nPrefiere cristaloide balanceado; la SSN es aceptable y puede preferirse con hiponatremia o sospecha de hipertensión intracraneal (infección del SNC).",
+   "f": "Etiqueta FDA (DailyMed); Surviving Sepsis adultos 2021 y niños 2026; consenso ADA/EASD/JBDS 2024"
   },
   {
    "i": "Diluyente de medicamentos y vehículo de infusiones",
@@ -45,8 +45,9 @@
   },
   {
    "i": "Hiponatremia hipovolémica y alcalosis metabólica hipoclorémica (vómito, sonda nasogástrica)",
-   "a": "Volumen según déficit; no corrijas el sodio más de 8 a 10 mEq/L en 24 h por riesgo de desmielinización osmótica (sin verificar).",
-   "f": "Sin verificar"
+   "a": "Hipovolemia con hiponatremia (pérdidas digestivas o renales): SSN 0,9 % IV según el déficit.\nLímites de corrección del sodio (hiponatremia de más de 48 h):\n- No más de 10 mEq/L en las primeras 24 h ni más de 8 mEq/L en las 24 h siguientes (18 mEq/L en 48 h).\n- Con alto riesgo de desmielinización osmótica (ancianos, menores de 16 años, desnutrición, alcoholismo, enfermedad del SNC, hipoxemia, posoperatorio): no más de 8 mEq/L en 24 h (14 en 48 h).\n- Mide sodio a las 6, 12, 24 y 48 h. Si la corrección se pasa, frena con DAD 5 % con o sin desmopresina.\nAl reponer volumen la ADH se apaga y puede venir diuresis acuosa y corrección brusca: vigila la diuresis.\nEn estado hiperosmolar hiperglucémico, el sodio no debe bajar más de 10 mEq/L en 24 h (consenso ADA/EASD/JBDS 2024).",
+   "f": "Grant y col., Eur J Clin Invest 2015 (consenso británico de hiponatremia); consenso ADA/EASD/JBDS 2024",
+   "p": "Mismos límites de corrección; los menores de 16 años se consideran de mayor riesgo de desmielinización osmótica (consenso británico 2015)."
   }
  ],
  "aj": {
@@ -80,7 +81,7 @@
   "Ampolla 10 mL para dilución"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -94,9 +95,24 @@
    "t": "Surviving Sepsis Campaign 2021, resumen de recomendaciones (American Family Physician, nov 2022)",
    "u": "https://www.aafp.org/afp/2022/1100/practice-guidelines-sepsis",
    "b": "30 mL/kg de cristaloide en 3 h; cristaloides balanceados preferidos sobre la SSN"
+  },
+  {
+   "t": "Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026 (SCCM, Pediatr Crit Care Med, mar 2026)",
+   "u": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-the-management-of-sepsis-and-septic-shock-in",
+   "b": "bolos pediátricos de 10 a 20 mL/kg, topes de 40 a 60 mL/kg según acceso a UCI, balanceado o SSN"
+  },
+  {
+   "t": "Hyperglycaemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS, Diabetologia 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38907161/",
+   "b": "500 a 1.000 mL/h en 2 a 4 h, dextrosa al bajar de 250 mg/dL, descenso de sodio en EHH"
+  },
+  {
+   "t": "Grant P y col. The diagnosis and management of inpatient hyponatraemia and SIADH (Eur J Clin Invest 2015)",
+   "u": "https://doi.org/10.1111/eci.12465",
+   "b": "límites de corrección 10/8 mEq/L, 8 en alto riesgo, prueba de 1 L de SSN en 12 h"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Normal» o «fisiológica» por error histórico: a fines del siglo XIX se creyó que 0,9 % era la concentración salina de la sangre; en realidad tiene más cloruro que el plasma (154 frente a ≈100 mEq/L).",
  "pk": {
   "abs": "IV",

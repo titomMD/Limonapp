@@ -59,8 +59,8 @@
   },
   {
    "i": "Hipocalcemia después de tiroidectomía o paratiroidectomía (síndrome de hueso hambriento) (uso habitual dentro de la indicación de hipoparatiroidismo posquirúrgico)",
-   "a": "Se usa la pauta de hipoparatiroidismo (inicio 0,25 mcg al día y subir según calcio), junto con calcio oral; las dosis por encima de ese inicio dependen del protocolo del servicio (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed, Hikma)"
+   "a": "Pauta base de la etiqueta (hipoparatiroidismo): inicio 0,25 mcg VO al día y subir según calcio.\nEjemplo de protocolo guiado por PTH tras tiroidectomía (Universidad de Wisconsin, Carter y col. 2013; el Statement de la ATA 2018 acepta calcio y vitamina D empíricos, selectivos según PTH o guiados por calcio seriado):\nPTH posoperatoria | Manejo\n≥10 pg/mL | Carbonato de calcio 2 a 6 g al día, sin calcitriol\n<10 pg/mL | Carbonato de calcio 2 a 6 g al día más calcitriol 0,25 mcg cada 12 h\n<5 pg/mL | Calcitriol 0,5 mcg cada 12 h más calcio\nSi aparecen síntomas: 2 g de calcio al inicio y 1 g más cada 30 min hasta que cedan; subir el calcio programado a 2 g cada 8 h. Hipocalcemia grave o sintomática intensa: calcio IV (gluconato) y hospitalización. Vigilar hipercalcemia de rebote y bajar de forma gradual.",
+   "f": "Etiqueta FDA (DailyMed); Carter y col., J Surg Res 2013; ATA Statement on Postoperative Hypoparathyroidism (Thyroid 2018)"
   }
  ],
  "aj": {
@@ -139,7 +139,7 @@
   "En la hipocalcemia posquirúrgica va siempre con calcio oral."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -153,7 +153,17 @@
    "t": "Etiqueta de calcitriol cápsulas 0,5 mcg (DailyMed)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3637da5e-55cf-40ed-9bea-18c27b595627",
    "b": "existencia de la presentación de 0,5 mcg"
+  },
+  {
+   "t": "Carter Y, Chen H, Sippel RS. An iPTH based protocol for the prevention and treatment of symptomatic hypocalcemia after thyroidectomy (J Surg Res 2013;186:23-28)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24144426/",
+   "b": "calcitriol 0,25 a 0,5 mcg cada 12 h y carbonato de calcio 2 a 6 g/día según PTH posoperatoria; manejo de síntomas"
+  },
+  {
+   "t": "Orloff LA et al. American Thyroid Association Statement on Postoperative Hypoparathyroidism (Thyroid 2018;28:830-841)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29848235/",
+   "b": "estrategias de calcio y vitamina D empíricas, selectivas por PTH (<15 pg/mL = riesgo) o por calcio seriado; vigilancia de hipercalcemia de rebote"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

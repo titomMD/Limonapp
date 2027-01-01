@@ -45,8 +45,8 @@
  "ind": [
   {
    "i": "Estatus epiléptico tonicoclónico generalizado",
-   "a": "Carga: 15 a 20 mg EF/kg IV a 100 a 150 mg EF/min (nunca más de 150 mg EF/min). Da además una benzodiacepina IV, porque el efecto no es inmediato, y sigue con dosis de mantenimiento (ver la indicación siguiente). AES 2016, segunda línea si la crisis sigue tras la benzodiacepina: 20 mg EF/kg IV en dosis única, máximo 1.500 mg EF. La vía IM no se recomienda en el estatus.",
-   "p": "Desde el nacimiento hasta menores de 17 años: 15 a 20 mg EF/kg IV a 2 mg EF/kg/min o 150 mg EF/min, la que sea más lenta. AES 2016: 20 mg EF/kg, máximo 1.500 mg EF por dosis. No usar IM en niños.",
+   "a": "Carga: 15 a 20 mg EF/kg IV a 100 a 150 mg EF/min (nunca más de 150 mg EF/min), según la etiqueta. AES 2016, ESETT 2019 y NCS 2012: 20 mg EF/kg IV, máximo 1.500 mg EF (AES y ESETT). En ESETT se pasó en 10 min y cortó el estatus en 45 % a los 60 min, igual que levetiracetam y valproato, con algo más de hipotensión e intubación (diferencias no significativas).\nSi la crisis sigue: NCS 2012 permite 5 mg EF/kg más.\nDa además una benzodiacepina IV, porque el efecto no es inmediato, y sigue con mantenimiento (ver la indicación siguiente: 4 a 6 mg EF/kg al día en 2 a 3 tomas).\nLa vía IM no se recomienda en el estatus.",
+   "p": "Desde el nacimiento hasta menores de 17 años (etiqueta): 15 a 20 mg EF/kg IV a 2 mg EF/kg/min o 150 mg EF/min, la que sea más lenta. AES 2016 y ESETT (desde 2 años): 20 mg EF/kg, máximo 1.500 mg EF. NCS 2012 acepta hasta 3 mg EF/kg/min en niños (más rápido que la etiqueta) y 5 mg EF/kg adicionales.\nNeonatos (ICMR 2020): 20 mg EF/kg IV en 20 min con monitoreo cardíaco si siguen tras el fenobarbital.\nNo usar IM en niños.",
    "k": {
     "lo": 15,
     "hi": 20,
@@ -54,11 +54,11 @@
     "maxd": "1.500 mg EF por dosis (AES 2016); velocidad máxima 2 mg EF/kg/min o 150 mg EF/min, la más lenta"
    },
    "pr": "Diluye en dextrosa 5 % o SSN 0,9 % a 1,5 a 25 mg EF/mL. Monitoriza ECG, presión y respiración durante la infusión y hasta 10 a 20 min después (pico de niveles). Si aparece hipotensión, arritmia o ardor intenso, enlentece o detén.",
-   "f": "Etiqueta FDA (DailyMed); AES 2016"
+   "f": "Etiqueta FDA (DailyMed); AES 2016; ESETT 2019; NCS 2012; ICMR 2020"
   },
   {
    "i": "Carga no urgente y mantenimiento; prevención y tratamiento de convulsiones durante la neurocirugía",
-   "a": "Carga: 10 a 20 mg EF/kg IV o IM (IV sin pasar de 150 mg EF/min). Mantenimiento inicial: 4 a 6 mg EF/kg al día en dosis divididas; luego ajusta por niveles (fenitoína total 10 a 20 mcg/mL; libre 1 a 2 mcg/mL).",
+   "a": "Carga: 10 a 20 mg EF/kg IV o IM (IV sin pasar de 150 mg EF/min). Mantenimiento inicial: 4 a 6 mg EF/kg al día en dosis divididas; luego ajusta por niveles (fenitoína total 10 a 20 mcg/mL; libre 1 a 2 mcg/mL). Curr Opin Crit Care 2019 da el mismo mantenimiento (4 a 6 mg/kg/día en 2 a 3 tomas).",
    "p": "Carga: 10 a 15 mg EF/kg IV a 1 a 2 mg EF/kg/min o 150 mg EF/min, la más lenta. Mantenimiento inicial: 2 a 4 mg EF/kg 12 h después de la carga; luego 4 a 8 mg EF/kg al día divididos cada 12 h, a 1 a 2 mg EF/kg/min o 100 mg EF/min, la más lenta. La etiqueta prefiere la fenitoína oral cuando sea posible y desaconseja la IM en niños.",
    "k": {
     "lo": 10,
@@ -175,7 +175,27 @@
    "t": "Glauser T et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults (American Epilepsy Society, Epilepsy Curr 2016)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4749120/",
    "b": "segunda línea del estatus: fosfenitoína 20 mg EF/kg, máximo 1.500 mg EF"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Kapur J y col. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT, N Engl J Med 2019;381:2103-2113)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "b": "levetiracetam 60 mg/kg (máx. 4.500 mg), fosfenitoína 20 mg EF/kg (máx. 1.500 mg EF) y valproato 40 mg/kg (máx. 3.000 mg) en 10 min; eficacia similar (45 a 47 %); dosis adecuadas de benzodiacepina previas"
+  },
+  {
+   "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
+   "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+   "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

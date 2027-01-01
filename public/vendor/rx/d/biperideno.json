@@ -30,16 +30,16 @@
  "ind": [
   {
    "i": "Síntomas extrapiramidales por neurolépticos y fármacos similares: distonía aguda, acatisia, parkinsonismo",
-   "a": "IM o IV lenta: 2,5 a 5 mg (0,5 a 1 mL de la ampolla de 5 mg/mL) en dosis única; si hace falta, repetir a los 30 min. Máximo 10 a 20 mg al día. Si los síntomas ceden durante la inyección, detenerla. Continuar luego por vía oral (comprimidos 2 mg; la pauta oral habitual de 2 mg cada 8 a 12 h está sin verificar).",
-   "p": "Ficha española: no establecida la seguridad ni la eficacia en menores de 18 años. La dosis de 0,04 mg/kg IM que aparece en algunas referencias pediátricas quedó sin verificar.",
+   "a": "Parenteral (ampolla 5 mg/mL): 2,5 a 5 mg IM o IV lenta en dosis única; si hace falta, repetir a los 30 min. Máximo 10 a 20 mg al día. Si los síntomas ceden durante la inyección, detenerla.\nContinuar por vía oral (tabletas 2 mg de liberación inmediata): 1 a 2 mg (media a 1 tableta) 2 a 3 veces al día, es decir 2 a 6 mg al día según la intensidad.\nLiberación prolongada 4 mg (Akinetón Retard): 4 mg una vez al día (rango 2 a 6 mg al día).",
+   "p": "Ficha española (inyectable y tabletas): seguridad y eficacia no establecidas en menores de 18 años; no recomendado. No se encontró en fuentes oficiales una dosis por kg.",
    "pr": "IV siempre lenta. Desechar lo que sobre de la ampolla abierta.",
-   "f": "Ficha técnica AEMPS de Akinetón 5 mg/mL inyectable (jun 2019)"
+   "f": "Fichas técnicas y prospecto AEMPS de Akinetón 5 mg/mL inyectable (2019), 2 mg tabletas (2024) y Retard 4 mg (2017)"
   },
   {
    "i": "Síndromes parkinsonianos, sobre todo con rigidez y temblor (incluidas las crisis oculógiras)",
-   "a": "Casos graves o crisis oculógiras: iniciar con 10 a 20 mg al día IM o IV lenta (2 a 4 mL), repartidos en varias dosis a lo largo del día. Empezar bajo y subir según respuesta; suspender de forma gradual.",
+   "a": "Casos graves o crisis oculógiras (parenteral): iniciar con 10 a 20 mg al día IM o IV lenta (2 a 4 mL), repartidos en varias dosis a lo largo del día.\nVía oral, tabletas 2 mg: inicio 1 mg cada 12 h (2 mg al día); subir según respuesta hasta 2 mg 3 a 4 veces al día; máximo 16 mg al día.\nLiberación prolongada 4 mg: 4 a 8 mg al día en una toma en la mañana o dividido mañana y noche; máximo 12 mg al día (no más de 8 mg por toma). Al pasar de tabletas de 2 mg a retard, hacerlo gradualmente en 10 a 20 días; puede bastar una dosis total menor.\nEmpezar bajo, subir según respuesta y suspender de forma gradual. Tomar la vía oral con o después de comidas.",
    "p": "No establecido en menores de 18 años (ficha española).",
-   "f": "Ficha técnica AEMPS de Akinetón 5 mg/mL inyectable (jun 2019)"
+   "f": "Fichas técnicas y prospecto AEMPS de Akinetón (inyectable 2019, tabletas 2 mg 2024, Retard 4 mg 2017)"
   }
  ],
  "aj": {
@@ -85,10 +85,11 @@
  ],
  "pres": [
   "Tabletas 2 mg",
-  "Ampolla 5 mg/mL (1 mL)"
+  "Ampolla 5 mg/mL (1 mL)",
+  "Tabletas de liberación prolongada 4 mg (Akinetón Retard, otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -97,9 +98,19 @@
    "t": "Ficha técnica de Akinetón 5 mg/mL solución inyectable (AEMPS CIMA, jun 2019)",
    "u": "https://cima.aemps.es/cima/dochtml/ft/28994/FT_28994.html",
    "b": "indicaciones, dosis IM e IV, máximos, pediatría, ancianos, contraindicaciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Prospecto de Akinetón 2 mg comprimidos (AEMPS CIMA, rev. may 2024)",
+   "u": "https://cima.aemps.es/cima/dochtml/p/26692/P_26692.html",
+   "b": "dosis oral en parkinsonismo (inicio, aumento, máximo 16 mg/día) y en síntomas extrapiramidales por fármacos (2 a 6 mg/día), pediatría, ancianos"
+  },
+  {
+   "t": "Ficha técnica de Akinetón Retard 4 mg comprimidos de liberación prolongada (AEMPS CIMA, ago 2017)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/51224/FichaTecnica.html",
+   "b": "dosis de liberación prolongada, máximo 12 mg/día, cambio desde tabletas de 2 mg, pediatría"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Biperideno» alude a su estructura química: un anillo bicíclico (biciclohepteno) y un grupo piperidino. «Akinetón» viene del griego a- (sin) y kínesis (movimiento), por la acinesia parkinsoniana que trata.",
  "pk": {
   "abs": "IM o IV: efecto en minutos",

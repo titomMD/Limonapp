@@ -29,27 +29,27 @@
   {
    "i": "Choque con hipotensión que persiste tras reponer volumen (cardiogénico, séptico, posoperatorio, trauma), bajo gasto cardíaco",
    "a": "Etiqueta: inicio 2 a 5 mcg/kg/min en infusión IV continua; titula en incrementos de 5 a 10 mcg/kg/min según la respuesta hemodinámica y la tolerancia, hasta un máximo de 50 mcg/kg/min. En reanimación se titula usualmente hasta 20 mcg/kg/min (Manual MSD). Corrige hipovolemia, acidosis e hipoxia antes de iniciar; si no responde, sospecha hipovolemia oculta. En choque séptico, Surviving Sepsis 2021 prefiere la noradrenalina. Retírala de forma gradual mientras expandes volumen.",
-   "p": "Etiqueta: mismo inicio que en adultos, 2 a 5 mcg/kg/min, sin máximo pediátrico separado. Manual MSD: 2 a 5 mcg/kg/min titulado hasta 20 mcg/kg/min.",
-   "pr": "Premezcla en DAD 5 % (1.600 o 3.200 mcg/mL; la de mayor concentración si hay restricción de líquidos): no se diluye ni se le agregan fármacos. Velocidad (mL/h) = dosis (mcg/kg/min) × peso (kg) × 60 ÷ concentración (mcg/mL); por ejemplo, 5 mcg/kg/min en 70 kg a 3.200 mcg/mL ≈ 6,6 mL/h. Vena grande y bomba de infusión, idealmente en UCI. No la pases con bicarbonato u otras soluciones alcalinas, sangre ni sales de hierro.",
-   "f": "Etiqueta (Pfizer); Manual MSD; Surviving Sepsis 2021"
+   "p": "Etiqueta: se usa desde el nacimiento hasta la adolescencia con la misma dosis por kg que en adultos, inicio 2 a 5 mcg/kg/min y titulación igual. La infusión accidental en la arteria umbilical causa vasoconstricción. Manual MSD: 2 a 5 mcg/kg/min titulado hasta 20 mcg/kg/min.",
+   "pr": "Ampolla de 200 mg/5 mL (40 mg/mL, la de Colombia): diluir siempre antes de usar. Agregar 200 mg (5 mL) o 400 mg (10 mL) a 250, 500 o 1.000 mL de solución compatible:\nVolumen | Con 200 mg | Con 400 mg\n250 mL | 800 mcg/mL | 1.600 mcg/mL\n500 mL | 400 mcg/mL | 800 mcg/mL\n1.000 mL | 200 mcg/mL | 400 mcg/mL\nCompatibles: SSN 0,9 %, DAD 5 %, DAD 5 % en SSN 0,9 % o 0,45 %, DAD 5 % en lactato de Ringer, lactato de Ringer. Estable 24 h tras diluir. No agregar otros fármacos a la mezcla.\nPremezcla en DAD 5 % (1.600 o 3.200 mcg/mL, otros mercados): no se diluye.\nVelocidad (mL/h) = dosis (mcg/kg/min) × peso (kg) × 60 ÷ concentración (mcg/mL); por ejemplo, 5 mcg/kg/min en 70 kg a 1.600 mcg/mL ≈ 13 mL/h.\nVena grande y bomba de infusión, idealmente en UCI. No la pases con bicarbonato u otras soluciones alcalinas, sangre ni sales de hierro.\nCon IMAO en las 2 a 3 semanas previas: dosis inicial de no más de una décima parte de la habitual.",
+   "f": "Etiquetas de Pfizer/Hospira (premezcla y concentrado 40 mg/mL, 2023); Manual MSD; Surviving Sepsis 2021"
   },
   {
    "i": "Bradicardia sintomática que no responde a atropina, como alternativa al marcapasos transcutáneo (uso según guías de reanimación)",
-   "a": "5 a 20 mcg/kg/min titulado según respuesta (sin verificar en esta revisión).",
-   "f": "Sin verificar"
+   "a": "Si la atropina no funciona (1 mg IV en bolo, repetir cada 3 a 5 min, máximo 3 mg): dopamina en infusión de 5 a 20 mcg/kg/min, titulada según respuesta y retirada de a poco; alternativas: adrenalina 2 a 10 mcg/min en infusión o marcapasos transcutáneo. Considera marcapasos transvenoso y consulta con experto.",
+   "f": "AHA, algoritmo de bradicardia con pulso en adultos (ACLS, guías 2025)"
   }
  ],
  "aj": {
   "r": "Sin ajuste.",
   "h": "Sin ajuste.",
-  "e": "Úsala si es necesaria en choque materno.",
+  "e": "Sin datos en humanos; en ratas hubo efectos en el desarrollo a dosis bajas. El choque no tratado es peligroso para la madre y el feto: no retrases el tratamiento por el embarazo. Con oxitócicos puede dar hipertensión materna grave (etiqueta).",
   "l": "Sin datos claros; vida media muy corta.",
   "g": "Sin ajuste; más arritmias."
  },
  "ci": [
-  "Feocromocitoma",
-  "Taquiarritmias no corregidas o fibrilación ventricular",
-  "Hipersensibilidad a sulfitos (algunas presentaciones)"
+  "Feocromocitoma (única contraindicación en la etiqueta actual)",
+  "Precaución: taquiarritmias no corregidas o fibrilación ventricular (corregir antes; contraindicación en etiquetas antiguas y otras fuentes)",
+  "Precaución: asma o alergia a sulfitos (contiene metabisulfito de sodio: anafilaxia o broncoespasmo)"
  ],
  "fr": [
   "Taquicardia y palpitaciones",
@@ -67,28 +67,32 @@
  ],
  "it": [
   [
-   "IMAO",
-   "Respuesta muy aumentada: reduce mucho la dosis inicial"
+   "IMAO (fenelzina, tranilcipromina, selegilina, linezolid)",
+   "Hipertensión grave y arritmias: si los recibió en las 2 a 3 semanas previas, inicia con no más de una décima parte de la dosis (etiqueta)"
   ],
   [
    "Antidepresivos tricíclicos",
-   "Más respuesta presora"
+   "Más respuesta presora: vigila la presión (etiqueta)"
+  ],
+  [
+   "Otros vasopresores y oxitocina",
+   "Hipertensión grave (etiqueta)"
+  ],
+  [
+   "Anestésicos halogenados (desflurano, isoflurano, sevoflurano)",
+   "Arritmias ventriculares e hipertensión: monitoriza el ritmo (etiqueta)"
   ],
   [
    "Betabloqueadores",
    "Antagonizan el efecto β"
   ],
   [
-   "Anestésicos halogenados (halotano)",
-   "Arritmias ventriculares"
-  ],
-  [
    "Fenitoína IV",
-   "Hipotensión y bradicardia (otras fuentes)"
+   "Hipotensión y bradicardia (otras fuentes; no figura en la etiqueta actual)"
   ],
   [
    "Bicarbonato y soluciones alcalinas",
-   "La inactivan en la misma línea"
+   "La inactivan en la misma línea (etiqueta)"
   ]
  ],
  "pres": [
@@ -96,9 +100,9 @@
   "Premezcla en DAD 5 % (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
-  "s": 0
+  "s": 1
  },
  "src": [
   {
@@ -115,13 +119,23 @@
    "t": "Surviving Sepsis Campaign 2021, resumen de recomendaciones (American Family Physician, nov 2022)",
    "u": "https://www.aafp.org/afp/2022/1100/practice-guidelines-sepsis",
    "b": "noradrenalina de primera línea sobre otros vasopresores"
+  },
+  {
+   "t": "Dopamina HCl inyectable 40 mg/mL, concentrado para diluir (etiqueta de Pfizer/Hospira, rev. sep 2023)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4429",
+   "b": "dosis, dilución y concentraciones, compatibilidad, contraindicación, extravasación con fentolamina, sulfitos, IMAO, interacciones, pediatría, embarazo, vida media"
+  },
+  {
+   "t": "Adult Bradycardia With a Pulse Algorithm (AHA, guías de RCP 2025, versión descriptiva)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf?sc_lang=en",
+   "b": "atropina 1 mg cada 3 a 5 min hasta 3 mg, dopamina 5 a 20 mcg/kg/min, adrenalina 2 a 10 mcg/min"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Contracción de 3,4-dihidroxifenetilamina; «dopa» viene de dihidroxifenilalanina, su precursor.",
  "pk": {
   "abs": "Solo IV",
-  "vm": "≈2 min (otras fuentes)",
+  "vm": "Menos de 2 min en adultos; 5 a 11 min en neonatos (etiqueta)",
   "met": "MAO y COMT en hígado, riñón y plasma; una parte se convierte en noradrenalina",
   "el": "Renal (metabolitos)"
  },
@@ -132,7 +146,7 @@
   "Diuresis y perfusión periférica",
   "Sitio de infusión"
  ],
- "ant": "Extravasación: fentolamina infiltrada en la zona (dosis no contrastada aquí).",
+ "ant": "Extravasación: infiltrar pronto la zona con fentolamina con aguja fina; adultos 5 a 10 mg en 10 a 15 mL de SSN 0,9 %; niños 0,1 a 0,2 mg/kg (máximo 10 mg por dosis). Funciona mejor si se aplica en las primeras 12 h (etiqueta).",
  "pe": [
   "La «dosis renal» de dopamina no protege el riñón.",
   "En choque séptico causa más arritmias que la noradrenalina.",

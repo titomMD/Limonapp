@@ -37,10 +37,10 @@
  "ind": [
   {
    "i": "Restablecer la presión arterial en hipotensión aguda grave (adultos), incluido el choque vasodilatado",
-   "a": "Inicio 8 a 12 mcg/min IV en infusión, ajustando para mantener una presión suficiente para perfundir los órganos vitales. Mantenimiento habitual: 2 a 4 mcg/min (etiqueta); rango de infusión en reanimación 5 a 30 mcg/min (Manual MSD). Mide la presión cada 2 min hasta el efecto buscado y luego cada 5 min. Infunde en una vena grande y retira gradualmente. Dosis por peso usadas en UCI: 0,05 a 0,1 mcg/kg/min al inicio, titulando a PAM ≥65 mmHg (sin verificar en adultos).",
+   "a": "Corrige primero la hipovolemia. Inicio 8 a 12 mcg/min IV en infusión y ajusta para mantener una presión suficiente para perfundir los órganos vitales. Mantenimiento habitual: 2 a 4 mcg/min (etiqueta); rango de infusión en reanimación 5 a 30 mcg/min (Manual MSD). Mide la presión cada 2 min hasta el efecto buscado y luego cada 5 min. Retira en forma gradual.\nDosis por peso: no hay consenso ni dosis por peso en la etiqueta. Como referencia, 4 mcg/min en 70 kg ≈ 0,06 mcg/kg/min. En una cohorte de UCI con dosificación por peso (Selby 2023), la dosis inicial mediana fue 0,02 mcg/kg/min y la dosis al alcanzar la PAM meta 0,05 mcg/kg/min (rango intercuartílico 0,02 a 0,07).\nOjo con la sal: 2 mg de bitartrato equivalen a 1 mg de noradrenalina base: revisa en el inserto del producto si los mg están expresados como base o como sal.",
    "p": "La etiqueta indica que la seguridad y eficacia en pediatría no se han establecido. Reanimación pediátrica (Manual MSD): inicio 0,05 a 0,1 mcg/kg/min, máximo 2 mcg/kg/min.",
-   "f": "Etiqueta FDA (DailyMed); Manual MSD",
-   "pr": "Etiqueta: diluye en solución con dextrosa (DAD 5 % o DAD en salina), que protege de la oxidación; la SSN sola no se recomienda. Usual: 4 mg en 250 mL (16 mcg/mL) o según protocolo; confirma la concentración en la bomba. Vena grande, idealmente central; periférica por poco tiempo y vigilada (sin verificar la dilución exacta en esta revisión)."
+   "f": "Etiqueta FDA (Levophed, Pfizer; DailyMed); Manual MSD; Selby 2023 (PubMed)",
+   "pr": "Ampolla de 4 mg/4 mL (Levophed): 1 ampolla en 1.000 mL de DAD 5 % (o DAD 5 % en salina) = 4 mcg/mL; la dextrosa protege de la oxidación y la salina sola no se recomienda. En restricción hídrica usa una concentración mayor (por ejemplo 4 mg en 250 mL = 16 mcg/mL; las bolsas premezcladas en NaCl vienen de 16, 32, 64 y 128 mcg/mL). La dilución es estable 24 h a temperatura ambiente, protegida de la luz. Cálculo: mL/h = mcg/min × 60 / concentración (mcg/mL). Vena grande, idealmente central; evita venas de las piernas en ancianos o con enfermedad oclusiva. Extravasación: infiltra lo antes posible la zona con fentolamina 5 a 10 mg en 10 a 15 mL de SSN (adulto)."
   },
   {
    "i": "Choque séptico en adultos (SSC 2021)",
@@ -112,7 +112,7 @@
   "Mezcla en dextrosa o solución salina según el protocolo del hospital, y confirma la concentración de la bomba."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -131,9 +131,24 @@
    "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
    "b": "dosis de reanimación en adultos y niños (amiodarona, dextrosa, dopamina, noradrenalina, fenilefrina, bicarbonato y otros)"
+  },
+  {
+   "t": "Levophed (norepinefrina bitartrato) inyectable, información de prescripción (Pfizer)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4548",
+   "b": "dilución 4 mg en 1.000 mL de DAD 5 % (4 mcg/mL), salina sola no recomendada, estabilidad 24 h, dosis de inicio y mantenimiento, fentolamina en extravasación"
+  },
+  {
+   "t": "Selby AR y cols. Weight-based versus non-weight-based dosing of norepinephrine in septic shock. J Clin Med 2023;12:1344",
+   "u": "https://doi.org/10.3390/jcm12041344",
+   "b": "dosis inicial mediana 0,02 y dosis a PAM meta 0,05 mcg/kg/min con dosificación por peso; no hay consenso en la dosis"
+  },
+  {
+   "t": "Need for standardization in norepinephrine dosage in the management of septic shock (Rev Peru Med Exp Salud Publica, 2025)",
+   "u": "https://doi.org/10.17843/rpmesp.2025.424.15450",
+   "b": "equivalencia de sales: 2 mg de bitartrato = 1 mg de base"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "C01CA03"

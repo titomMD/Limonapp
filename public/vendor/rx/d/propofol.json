@@ -45,8 +45,8 @@
   },
   {
    "i": "Inducción en secuencia de intubación rápida (urgencias y UCI)",
-   "a": "1,5 a 3 mg/kg IV según el texto del Manual MSD (jun 2026); su tabla da 0,5 a 1 mg/kg de carga y 0,25 a 0,5 mg/kg de mantenimiento. En el paciente inestable usa el extremo bajo o cambia a etomidato o ketamina por la hipotensión.",
-   "f": "Manual MSD (jun 2026)"
+   "a": "1,5 a 3 mg/kg IV según el texto del Manual MSD (jun 2026); su tabla da 0,5 a 1 mg/kg de carga y 0,25 a 0,5 mg/kg de mantenimiento. En el paciente inestable usa el extremo bajo o cambia a etomidato o ketamina por la hipotensión. La guía de secuencia rápida de NHS Lothian (2025) lo considera mala primera opción en el paciente crítico salvo en manos expertas; prefiere ketamina.",
+   "f": "Manual MSD (jun 2026); NHS Lothian (2025)"
   },
   {
    "i": "Mantenimiento de anestesia general (2 meses o más)",
@@ -62,9 +62,16 @@
   },
   {
    "i": "Sedación en UCI del adulto intubado y ventilado",
-   "a": "Inicio 5 mcg/kg/min (0,3 mg/kg/h) por al menos 5 min; subir 5 a 10 mcg/kg/min (0,3 a 0,6 mg/kg/h) en 5 a 10 min, con al menos 5 min entre ajustes. Mantenimiento 5 a 50 mcg/kg/min (0,3 a 3 mg/kg/h); algunos pacientes de UCI médica necesitan 50 mcg/kg/min o más. No pasar de 4 mg/kg/h salvo que el beneficio supere el riesgo. Bolos de 10 o 20 mg solo si es poco probable la hipotensión. Suspender 10 a 15 min antes de extubar. No pasar de 5 días sin pausa (pérdida de zinc por el EDTA).",
+   "a": "Inicio 5 mcg/kg/min (0,3 mg/kg/h) por al menos 5 min; subir 5 a 10 mcg/kg/min (0,3 a 0,6 mg/kg/h) en 5 a 10 min, con al menos 5 min entre ajustes. Mantenimiento 5 a 50 mcg/kg/min (0,3 a 3 mg/kg/h); algunos pacientes de UCI médica necesitan 50 mcg/kg/min o más. No pasar de 4 mg/kg/h salvo que el beneficio supere el riesgo. Bolos de 10 o 20 mg solo si es poco probable la hipotensión. Suspender 10 a 15 min antes de extubar. No pasar de 5 días sin pausa (pérdida de zinc por el EDTA). Guía SCCM PAD 2013: carga de 5 mcg/kg/min en 5 min solo si es poco probable la hipotensión; mantenimiento 5 a 50 mcg/kg/min; meta de sedación ligera o interrupción diaria, valorada con RASS.",
    "p": "No indicado para sedación en UCI pediátrica: en un ensayo la mortalidad fue 9 % con propofol frente a 4 % con otros sedantes (causalidad no establecida).",
-   "f": "Etiqueta FDA (Diprivan); guía SCCM PAD 2013 coincide (5 a 50 mcg/kg/min)"
+   "f": "Etiqueta FDA (Diprivan); guía SCCM PAD 2013 (tabla 6)"
+  },
+  {
+   "i": "Estado epiléptico refractario: infusión continua en paciente intubado (uso fuera de etiqueta, según NCS 2012)",
+   "a": "NCS 2012:\n- Carga: 1 a 2 mg/kg IV e iniciar la infusión a 20 mcg/kg/min.\n- Infusión: 30 a 200 mcg/kg/min.\n- Crisis de escape: subir 5 a 10 mcg/kg/min cada 5 min, o bolo de 1 mg/kg más titulación.\n- Precaución por encima de 80 mcg/kg/min por más de 48 h (síndrome de infusión de propofol: acidosis, rabdomiólisis, arritmias, choque).\n- Meta: control de crisis en el EEG o brote-supresión por 24 a 48 h con EEG continuo; luego retiro lento.\nCurr Opin Crit Care 2019: 1 a 2 mg/kg y luego 30 a 200 mcg/kg/min; ajusta el aporte calórico (emulsión lipídica) y vigila triglicéridos.",
+   "p": "NCS 2012: en niños, precaución por encima de 65 mcg/kg/min y contraindicado en niños pequeños.\nRevisión pediátrica Rev Neurol 2022: 2 a 3 mg/kg y luego 1 a 2 mg/kg/h; aumentos de 25 mcg/kg/min cada 15 a 20 min; dosis habitual 1 a 4 mg/kg/h; máximo 5 mg/kg/h. Ojo con la dieta cetógena (más riesgo de síndrome de infusión).",
+   "pr": "Requiere intubación, monitoreo hemodinámico y EEG continuo. Vigila triglicéridos, CK, lactato y pH.",
+   "f": "NCS 2012; Curr Opin Crit Care 2019; Rev Neurol 2022"
   }
  ],
  "aj": {
@@ -127,9 +134,29 @@
    "t": "Barr J y col. Guías de dolor, agitación y delirio en UCI (Crit Care Med 2013)",
    "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
    "b": "dosis de sedación en UCI"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
+  },
+  {
+   "t": "Airway: Rapid Sequence Induction Agent Guidance (NHS Lothian, Right Decision Service, v3.0, revisada nov 2025)",
+   "u": "https://www.rightdecisions.scot.nhs.uk/emergency-medicine-rie/clinical-guidelines/resus/airway-rapid-sequence-induction-agent-guidance/",
+   "b": "dosis de inducción en secuencia rápida: ketamina, tiopental, etomidato, fentanilo"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N01AX10"

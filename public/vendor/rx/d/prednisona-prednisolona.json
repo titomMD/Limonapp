@@ -67,8 +67,8 @@
   },
   {
    "i": "Exacerbación de EPOC (uso fuera de etiqueta, según GOLD 2026)",
-   "a": "Corticoide sistémico por no más de 5 días (evidencia A, resumen de GOLD 2026): mejora FEV1 y oxigenación y acorta recuperación y estancia. Dosis habitual 40 mg VO al día por 5 días (sin verificar en el informe oficial).",
-   "f": "Resumen GOLD 2026"
+   "a": "Prednisona 40 mg VO una vez al día por 5 días (ensayo REDUCE: 5 días no fue inferior a 14 días en reexacerbación a 6 meses y bajó la dosis acumulada de 793 a 379 mg). GOLD 2026 (resumen): corticoide sistémico por no más de 5 días; mejora FEV1 y oxigenación y acorta recuperación y estancia.",
+   "f": "Ensayo REDUCE (Leuppi, JAMA 2013; PubMed 23695200); resumen GOLD 2026"
   },
   {
    "i": "Exacerbación de asma (uso fuera de etiqueta, según GINA 2026)",
@@ -85,6 +85,24 @@
   {
    "i": "Coadyuvante en tuberculosis: meningitis tuberculosa y tuberculosis pulmonar avanzada (uso con antituberculosos)",
    "a": "Meningitis tuberculosa: 1 mg/kg/día por 30 días y luego reducción gradual en semanas (AHFS; la guía OMS prefiere dexametasona en adultos). Tuberculosis pulmonar avanzada: 40 a 60 mg al día, reducidos en 4 a 8 semanas.",
+   "f": "Monografía AHFS (drugs.com, feb 2026)"
+  },
+  {
+   "i": "Neumonía por Pneumocystis moderada a grave en personas con VIH (PaO2 <70 mmHg o gradiente alvéolo-arterial ≥35 mmHg), junto con el antimicrobiano (uso de guía, NIH/CDC/IDSA)",
+   "a": "Prednisona VO, idealmente dentro de las 72 h del diagnóstico:\nDías | Dosis\n1 a 5 | 40 mg cada 12 h\n6 a 10 | 40 mg una vez al día\n11 a 21 | 20 mg una vez al día",
+   "p": "Días 1 a 5: 1 mg/kg por dosis cada 12 h; días 6 a 10: 0,5 a 1 mg/kg por dosis cada 12 h; días 11 a 21: 0,5 mg/kg una vez al día (guía pediátrica de infecciones oportunistas). Alternativa IV: metilprednisolona 1 mg/kg cada 6 h días 1 a 7, 1 mg/kg cada 12 h días 8 y 9, 0,5 mg/kg cada 12 h días 10 y 11, 1 mg/kg al día días 12 a 16.",
+   "k": {
+    "lo": 0.5,
+    "hi": 1,
+    "int": "cada 12 h los días 1 a 10 (1 mg/kg días 1 a 5), luego una vez al día",
+    "maxd": "la guía pediátrica no da tope; el adulto usa 40 mg por dosis"
+   },
+   "f": "Guía de infecciones oportunistas en VIH, sección pediátrica que incluye la dosis de adulto (clinicalinfo.hiv.gov, dic 2025)"
+  },
+  {
+   "i": "Enfermedades alérgicas que requieren ciclo corto (esquema descendente de 6 días)",
+   "a": "Esquema de 21 tabletas de 5 mg: día 1, 30 mg; luego bajar 5 mg cada día (25, 20, 15, 10 y 5 mg) hasta terminar el día 6. Es el mismo esquema para niños y adultos en la monografía AHFS.",
+   "p": "Mismo esquema de la monografía AHFS (30 mg el día 1 y bajar 5 mg al día); en niños pequeños preferir la dosis por kg de la indicación correspondiente.",
    "f": "Monografía AHFS (drugs.com, feb 2026)"
   }
  ],
@@ -168,7 +186,7 @@
   "Si necesitas prednisolona en hepatopatía grave, cámbiala: la prednisona exige activación hepática."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -192,9 +210,19 @@
    "t": "Prednisone, monografía AHFS (drugs.com, rev. feb 2026)",
    "u": "https://www.drugs.com/monograph/prednisone.html",
    "b": "dosis usual adulto y pediátrica, tuberculosis, hepatopatía, lactancia"
+  },
+  {
+   "t": "Leuppi JD y col. Short-term vs conventional glucocorticoid therapy in acute exacerbations of COPD: the REDUCE trial (JAMA 2013)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/23695200/",
+   "b": "Prednisona 40 mg al día por 5 días no inferior a 14 días"
+  },
+  {
+   "t": "Pneumocystis Pneumonia, guía pediátrica de infecciones oportunistas en VIH (NIH/CDC/HIVMA/PIDS, clinicalinfo.hiv.gov, act. 22 dic 2025)",
+   "u": "https://clinicalinfo.hiv.gov/en/node/9273",
+   "b": "Corticoide adyuvante: criterios, prednisona por días en niños y adultos, metilprednisolona IV"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "H02AB06",

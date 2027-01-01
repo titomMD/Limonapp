@@ -1,228 +1,233 @@
 {
- "id": "acido-tranexamico",
- "n": "Ácido tranexámico",
- "g": [
-  "Ácido tranexámico",
-  "Amchafibrin",
-  "Cyklokapron"
- ],
- "atc": [
-  "B02AA02"
- ],
- "cl": "Antifibrinolítico",
- "mc": "antifibrin",
- "us": [
-  "sangrado"
- ],
- "es": [
-  "cirugia",
-  "ortopedia",
-  "gineco",
-  "anest",
-  "uci",
-  "urologia",
-  "pediatria"
- ],
- "via": [
-  "iv",
-  "vo"
- ],
- "al": [
-  "ajuste_renal",
-  "convulsiones"
- ],
- "et": "«Antifibrinolítico»: que se opone a la lisis (disolución) de la fibrina.",
- "mech": "Es un análogo sintético del aminoácido lisina. Ocupa los sitios de unión a lisina del plasminógeno e impide que se pegue a la fibrina; sin ese anclaje, la plasmina no se forma sobre el coágulo y este no se disuelve. Por eso estabiliza el coágulo en hemorragias, sobre todo cuando hay hiperfibrinólisis (trauma, cirugía, hemorragia posparto). Se debe dar temprano: en trauma, en las primeras 3 horas.",
- "pk": {
-  "abs": "IV: biodisponibilidad total. Oral 30 a 50 % (otras fuentes)",
-  "vm": "≈2 h en la fase terminal",
-  "met": "Mínimo",
-  "el": "Renal por filtración glomerular: >95 % sin cambios en orina; depuración renal ≈110 a 116 mL/min"
- },
- "ind": [
-  {
-   "i": "Hemofilia: reducir o prevenir hemorragia durante y después de extracción dental (2 a 8 días)",
-   "a": "10 mg/kg IV (peso real) en dosis única justo antes de la extracción, junto con terapia de reemplazo. Después: 10 mg/kg IV 3 a 4 veces al día durante 2 a 8 días. Infunde la solución sin diluir a no más de 1 mL/min (0,5 mL/min usual) para evitar hipotensión. Se puede diluir a 10 o 20 mg/mL.",
-   "p": "Datos limitados en niños con hemofilia en extracción dental; la farmacocinética no difiere de forma significativa de la del adulto.",
-   "k": {
-    "lo": 10,
-    "hi": 10,
-    "int": "IV 3 a 4 veces al día (hemofilia, extracción dental)"
-   },
-   "f": "Etiqueta FDA (DailyMed)",
-   "pr": "Infunde sin diluir a no más de 1 mL/min (100 mg/min) o diluido a 10 o 20 mg/mL en SSN 0,9 %, DAD 5 % u otras soluciones compatibles; nunca por vía intratecal o epidural."
-  },
-  {
-   "i": "Hemorragia por trauma, dentro de las 3 h de la lesión (uso fuera de etiqueta, según CRASH-2)",
-   "a": "CRASH-2: 1 g IV en 10 min y luego 1 g en infusión durante 8 h, lo antes posible y dentro de las 3 h de la lesión. Con tratamiento en la primera hora, el riesgo de muerte por sangrado bajó (RR 0,68; IC 95 % 0,57 a 0,82); entre 1 y 3 h también (RR 0,79; 0,64 a 0,97); después de 3 h pareció aumentar (RR 1,44; 1,12 a 1,84), por eso no se inicia después de 3 h. Mortalidad por todas las causas a 28 días: 14,5 % contra 16,0 % (RR 0,91).",
-   "p": "Carga de 15 mg/kg IV en 10 min (máximo 1 g) y luego 2 mg/kg/h en infusión hasta que pare el sangrado, máximo 1 g en 8 h (protocolo del Birmingham Children's Hospital basado en la declaración de evidencia del RCPCH y en CRASH-2; CRASH-2 solo incluyó adultos).",
-   "k": {
-    "lo": 15,
-    "hi": 15,
-    "int": "carga IV en 10 min, luego infusión 2 mg/kg/h",
-    "maxd": "1 g la carga; 1 g en 8 h la infusión"
-   },
-   "pr": "Adulto: 1 g (10 mL) en 100 mL de SSN en 10 min; la segunda dosis de 1 g en 500 mL a pasar en 8 h (volúmenes de dilución usuales, no contrastados aquí). Niño: carga diluida a 10 mL con SSN en 10 min; infusión de 1 g en 500 mL de SSN o DAD 5 % a 1 mL/kg/h si pesa <60 kg sin restricción de líquidos, o 1 g en 50 mL de SSN a 0,1 mL/kg/h (máximo 6,25 mL/h) si pesa ≥60 kg o tiene restricción (Birmingham Children's Hospital).",
-   "f": "CRASH-2 (Lancet 2011); pediatría: Birmingham Children's Hospital 2021"
-  },
-  {
-   "i": "Hemorragia posparto, tras parto vaginal o cesárea (uso fuera de etiqueta FDA, recomendado por la OMS 2017 con base en el ensayo WOMAN)",
-   "a": "1 g IV (10 mL de 100 mg/mL) a 1 mL/min (en unos 10 min), lo antes posible tras el diagnóstico clínico y nunca después de 3 h del parto (el reloj empieza en el nacimiento). Segunda dosis de 1 g IV si el sangrado sigue a los 30 min o si reaparece en las 24 h siguientes a la primera dosis. Se da junto al manejo estándar (uterotónicos, masaje, etc.), no en su lugar.",
-   "pr": "Solo IV; lento (1 mL/min) para evitar hipotensión.",
-   "f": "OMS 2017; protocolo WOMAN"
-  },
-  {
-   "i": "Sangrado menstrual abundante cíclico (tabletas)",
-   "a": "1.300 mg VO (dos tabletas de 650 mg) cada 8 h (3.900 mg al día) hasta por 5 días durante la menstruación. Descarta patología endometrial antes. Ajuste por creatinina: >1,4 a 2,8 mg/dL, 1.300 mg cada 12 h; >2,8 a 5,7 mg/dL, 1.300 mg al día; >5,7 mg/dL, 650 mg al día.",
-   "p": "No indicado antes de la menarquia; tras la menarquia se espera la misma eficacia que en adultas (etiqueta).",
-   "pr": "Con o sin comida; traga la tableta entera. No sirve para anticoncepción ni para detener la menstruación.",
-   "f": "Etiqueta FDA de tabletas (DailyMed)"
-  }
- ],
- "aj": {
-  "r": "Inyectable, según creatinina (todas las dosis): 1,36 a 2,83 mg/dL, 10 mg/kg IV cada 12 h; 2,83 a 5,66 mg/dL, 10 mg/kg cada 24 h; >5,66 mg/dL, 10 mg/kg cada 48 h o 5 mg/kg cada 24 h.\nTabletas, según creatinina:\nCreatinina (mg/dL) | Dosis\n≤1,4 | 1.300 mg cada 8 h\n>1,4 a 2,8 | 1.300 mg cada 12 h\n>2,8 a 5,7 | 1.300 mg al día\n>5,7 | 650 mg al día\nEn las dosis únicas de trauma y posparto no se ajusta la primera dosis.",
-  "h": "Sin ajuste en la etiqueta.",
-  "e": "Los datos publicados en 2.º y 3.er trimestre y en el parto no aclaran el riesgo de aborto ni de resultados adversos. Dos casos de malformaciones estructurales letales ocurrieron con uso en la concepción o el primer trimestre. Se usa en hemorragia posparto según la OMS.",
-  "l": "Se detecta en la leche humana; no hay datos sobre el efecto en el lactante. Pondera los beneficios de amamantar frente a la necesidad materna.",
-  "g": "Ajusta según la función renal; no hay otro ajuste en la etiqueta."
- },
- "ci": [
-  "Administración neuraxial (intratecal o epidural)",
-  "Hemorragia subaracnoidea (edema e infarto cerebral en la experiencia anecdótica)",
-  "Coagulación intravascular activa",
-  "Hipersensibilidad al ácido tranexámico o a sus excipientes",
-  "Tabletas: uso de anticonceptivos hormonales combinados",
-  "Tabletas: enfermedad tromboembólica activa, antecedente o riesgo intrínseco de trombosis (incluida oclusión venosa o arterial de la retina)"
- ],
- "fr": [
-  "Cefalea",
-  "Mialgia y dolor de espalda",
-  "Náuseas, vómito, diarrea",
-  "Mareo",
-  "Hipotensión (si se infunde rápido)"
- ],
- "gr": [
-  "Eventos tromboembólicos venosos y arteriales",
-  "Convulsiones (más en cirugía cardiovascular con dosis altas)",
-  "Muerte, convulsiones y arritmias por administración intratecal o epidural errónea",
-  "Reacciones de hipersensibilidad y anafilaxia",
-  "Alteraciones visuales",
-  "Hematuria alta con riesgo de coágulos obstructivos en el tracto urinario (otras fuentes)"
- ],
- "it": [
-  [
-   "Productos protrombóticos (factor VIIa, complejos protrombínicos, anticonceptivos hormonales)",
-   "Evita combinarlos: suma de riesgo tromboembólico"
+  "id": "acido-tranexamico",
+  "n": "Ácido tranexámico",
+  "g": [
+    "Ácido tranexámico",
+    "Amchafibrin",
+    "Cyklokapron"
   ],
-  [
-   "Soluciones con penicilina",
-   "No las mezcles en la misma infusión"
+  "atc": [
+    "B02AA02"
   ],
-  [
-   "Sangre",
-   "No la mezcles con sangre"
-  ]
- ],
- "mon": [
-  "Signos de trombosis (dolor, edema en una pierna, disnea, dolor torácico)",
-  "Función renal",
-  "Convulsiones",
-  "Presión arterial durante la infusión",
-  "Alteraciones visuales"
- ],
- "ant": "No hay.",
- "pre": "Solo por vía IV: se han descrito errores letales por vía intratecal o epidural (confusión con otras ampollas): verifica el vial. Infunde despacio (≤1 mL/min sin diluir). Contraindicado en coagulación intravascular activa y hemorragia subaracnoidea. Las indicaciones en trauma y hemorragia posparto no figuran en la etiqueta FDA; se apoyan en CRASH-2 y en la OMS 2017.",
- "pres": [
-  "Ampolla o vial 500 mg/5 mL (100 mg/mL)",
-  "Ampolla 1.000 mg/10 mL (100 mg/mL)",
-  "Tabletas 500 mg (Colombia) y 650 mg (Estados Unidos)"
- ],
- "com": [
-  "Amchafibrin",
-  "Cyklokapron"
- ],
- "pe": [
-  "En trauma y en hemorragia posparto la ventana es de 3 h: después de ese tiempo no se inicia (CRASH-2 y OMS).",
-  "En hematuria alta, evítalo por el riesgo de coágulos que obstruyan el uréter.",
-  "Es de uso exclusivo IV: aleja la ampolla de las de anestesia raquídea."
- ],
- "v": {
-  "d": 1,
-  "f": 1,
-  "s": 1
- },
- "src": [
-  {
-   "t": "Etiqueta de ácido tranexámico (inyectable) (DailyMed, Sagent Pharmaceuticals, Oct 20, 2026)",
-   "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0277db2d-7c81-4cd0-ac19-fa12b5721428",
-   "b": "dosis en hemofilia con extracción dental, ajuste renal, preparación, contraindicaciones, advertencias, usos fuera de etiqueta"
-  },
-  {
-   "t": "Protocolo del ensayo WOMAN: ácido tranexámico en hemorragia posparto (Trials 2010)",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/20398351/",
-   "b": "1 g IV; segunda dosis a los 30 min o si reaparece en 24 h"
-  },
-  {
-   "t": "CRASH-2: importancia del tratamiento temprano con ácido tranexámico en trauma con sangrado (Lancet 2011)",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/21439633/",
-   "b": "1 g en 10 min y 1 g en 8 h; RR por ventana de tiempo"
-  },
-  {
-   "t": "CRASH-2: ensayo y evaluación económica (Health Technol Assess 2013)",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/23477634/",
-   "b": "Mortalidad a 28 días 14,5 % contra 16,0 %"
-  },
-  {
-   "t": "Etiqueta de ácido tranexámico tabletas 650 mg (DailyMed, Advagen Pharma, ene 2026)",
-   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a843fa7-1266-4666-b23f-22fd313d24a1",
-   "b": "sangrado menstrual abundante, dosis, ajuste renal de tabletas, contraindicaciones, uso tras la menarquia"
-  },
-  {
-   "t": "Recomendación de la OMS sobre ácido tranexámico en hemorragia posparto, resumen para programas (OMS 2017, vía MCSP)",
-   "u": "https://www.mcsprogram.org/wp-content/uploads/2017/11/WHO-TXA-Briefer-A4.pdf",
-   "b": "1 g IV a 1 mL/min, antes de 3 h del parto, segunda dosis, vía y tipo de parto"
-  },
-  {
-   "t": "Recomendación de la OMS sobre ácido tranexámico para el tratamiento de la hemorragia posparto (OMS, 28 nov 2017)",
-   "u": "https://www.who.int/publications/i/item/9789241550154",
-   "b": "recomendación vigente desde 2017"
-  },
-  {
-   "t": "Ácido tranexámico en trauma hemorrágico mayor pediátrico (Birmingham Children's Hospital, v2.0.0, oct 2021)",
-   "u": "https://kids.bwc.nhs.uk/wp-content/uploads/2021/10/Tranexamic-Acid-in-Major-Haemorrhagic-Trauma-V2.0.0.pdf",
-   "b": "dosis pediátrica de carga e infusión, preparación; basada en la declaración del RCPCH"
-  }
- ],
- "rev": "2026-12-30",
- "co": {
-  "q": [
-   "B02AA02"
+  "cl": "Antifibrinolítico",
+  "mc": "antifibrin",
+  "us": [
+    "sangrado"
   ],
-  "fecha": "2026-10-16",
-  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
-  "n": 14,
-  "np": 72,
+  "es": [
+    "cirugia",
+    "ortopedia",
+    "gineco",
+    "anest",
+    "uci",
+    "urologia",
+    "pediatria"
+  ],
+  "via": [
+    "iv",
+    "vo"
+  ],
+  "al": [
+    "ajuste_renal",
+    "convulsiones"
+  ],
+  "et": "«Antifibrinolítico»: que se opone a la lisis (disolución) de la fibrina.",
+  "mech": "Es un análogo sintético del aminoácido lisina. Ocupa los sitios de unión a lisina del plasminógeno e impide que se pegue a la fibrina; sin ese anclaje, la plasmina no se forma sobre el coágulo y este no se disuelve. Por eso estabiliza el coágulo en hemorragias, sobre todo cuando hay hiperfibrinólisis (trauma, cirugía, hemorragia posparto). Se debe dar temprano: en trauma, en las primeras 3 horas.",
+  "pk": {
+    "abs": "IV: biodisponibilidad total. Oral 30 a 50 % (otras fuentes)",
+    "vm": "≈2 h en la fase terminal",
+    "met": "Mínimo",
+    "el": "Renal por filtración glomerular: >95 % sin cambios en orina; depuración renal ≈110 a 116 mL/min"
+  },
+  "ind": [
+    {
+      "i": "Hemofilia: reducir o prevenir hemorragia durante y después de extracción dental (2 a 8 días)",
+      "a": "10 mg/kg IV (peso real) en dosis única justo antes de la extracción, junto con terapia de reemplazo. Después: 10 mg/kg IV 3 a 4 veces al día durante 2 a 8 días. Infunde la solución sin diluir a no más de 1 mL/min (0,5 mL/min usual) para evitar hipotensión. Se puede diluir a 10 o 20 mg/mL.",
+      "p": "Datos limitados en niños con hemofilia en extracción dental; la farmacocinética no difiere de forma significativa de la del adulto.",
+      "k": {
+        "lo": 10,
+        "hi": 10,
+        "int": "IV 3 a 4 veces al día (hemofilia, extracción dental)"
+      },
+      "f": "Etiqueta FDA (DailyMed)",
+      "pr": "Infunde sin diluir a no más de 1 mL/min (100 mg/min) o diluido a 10 o 20 mg/mL en SSN 0,9 %, DAD 5 % u otras soluciones compatibles; nunca por vía intratecal o epidural."
+    },
+    {
+      "i": "Hemorragia por trauma, dentro de las 3 h de la lesión (uso fuera de etiqueta, según CRASH-2)",
+      "a": "CRASH-2: 1 g IV en 10 min y luego 1 g en infusión durante 8 h, lo antes posible y dentro de las 3 h de la lesión. Con tratamiento en la primera hora, el riesgo de muerte por sangrado bajó (RR 0,68; IC 95 % 0,57 a 0,82); entre 1 y 3 h también (RR 0,79; 0,64 a 0,97); después de 3 h pareció aumentar (RR 1,44; 1,12 a 1,84), por eso no se inicia después de 3 h. Mortalidad por todas las causas a 28 días: 14,5 % contra 16,0 % (RR 0,91).",
+      "p": "Carga de 15 mg/kg IV en 10 min (máximo 1 g) y luego 2 mg/kg/h en infusión hasta que pare el sangrado, máximo 1 g en 8 h (protocolo del Birmingham Children's Hospital basado en la declaración de evidencia del RCPCH y en CRASH-2; CRASH-2 solo incluyó adultos).",
+      "k": {
+        "lo": 15,
+        "hi": 15,
+        "int": "carga IV en 10 min, luego infusión 2 mg/kg/h",
+        "maxd": "1 g la carga; 1 g en 8 h la infusión"
+      },
+      "pr": "Adulto: carga de 1 g (10 mL) en 100 mL de SSN 0,9 % en 10 min (guía de urgencias de NHS Scotland, CEM); luego 1 g en infusión continua durante 8 h (CRASH-2). Las fuentes consultadas no fijan el volumen de la segunda dosis: dilúyela en el volumen que maneje la bomba. Niño: carga diluida a 10 mL con SSN en 10 min; infusión de 1 g en 500 mL de SSN o DAD 5 % a 1 mL/kg/h si pesa <60 kg sin restricción de líquidos, o 1 g en 50 mL de SSN a 0,1 mL/kg/h (máximo 6,25 mL/h) si pesa ≥60 kg o tiene restricción (Birmingham Children's Hospital).",
+      "f": "CRASH-2 (Lancet 2011); pediatría: Birmingham Children's Hospital 2021; dilución de la carga: CEM NHS Scotland"
+    },
+    {
+      "i": "Hemorragia posparto, tras parto vaginal o cesárea (uso fuera de etiqueta FDA, recomendado por la OMS 2017 con base en el ensayo WOMAN)",
+      "a": "1 g IV (10 mL de 100 mg/mL) a 1 mL/min (en unos 10 min), lo antes posible tras el diagnóstico clínico y nunca después de 3 h del parto (el reloj empieza en el nacimiento). Segunda dosis de 1 g IV si el sangrado sigue a los 30 min o si reaparece en las 24 h siguientes a la primera dosis. Se da junto al manejo estándar (uterotónicos, masaje, etc.), no en su lugar.",
+      "pr": "Solo IV; lento (1 mL/min) para evitar hipotensión.",
+      "f": "OMS 2017; protocolo WOMAN"
+    },
+    {
+      "i": "Sangrado menstrual abundante cíclico (tabletas)",
+      "a": "1.300 mg VO (dos tabletas de 650 mg) cada 8 h (3.900 mg al día) hasta por 5 días durante la menstruación. Descarta patología endometrial antes. Ajuste por creatinina: >1,4 a 2,8 mg/dL, 1.300 mg cada 12 h; >2,8 a 5,7 mg/dL, 1.300 mg al día; >5,7 mg/dL, 650 mg al día.",
+      "p": "No indicado antes de la menarquia; tras la menarquia se espera la misma eficacia que en adultas (etiqueta).",
+      "pr": "Con o sin comida; traga la tableta entera. No sirve para anticoncepción ni para detener la menstruación.",
+      "f": "Etiqueta FDA de tabletas (DailyMed)"
+    }
+  ],
+  "aj": {
+    "r": "Inyectable, según creatinina (todas las dosis): 1,36 a 2,83 mg/dL, 10 mg/kg IV cada 12 h; 2,83 a 5,66 mg/dL, 10 mg/kg cada 24 h; >5,66 mg/dL, 10 mg/kg cada 48 h o 5 mg/kg cada 24 h.\nTabletas, según creatinina:\nCreatinina (mg/dL) | Dosis\n≤1,4 | 1.300 mg cada 8 h\n>1,4 a 2,8 | 1.300 mg cada 12 h\n>2,8 a 5,7 | 1.300 mg al día\n>5,7 | 650 mg al día\nEn las dosis únicas de trauma y posparto no se ajusta la primera dosis.",
+    "h": "Sin ajuste en la etiqueta.",
+    "e": "Los datos publicados en 2.º y 3.er trimestre y en el parto no aclaran el riesgo de aborto ni de resultados adversos. Dos casos de malformaciones estructurales letales ocurrieron con uso en la concepción o el primer trimestre. Se usa en hemorragia posparto según la OMS.",
+    "l": "Se detecta en la leche humana; no hay datos sobre el efecto en el lactante. Pondera los beneficios de amamantar frente a la necesidad materna.",
+    "g": "Ajusta según la función renal; no hay otro ajuste en la etiqueta."
+  },
+  "ci": [
+    "Administración neuraxial (intratecal o epidural)",
+    "Hemorragia subaracnoidea (edema e infarto cerebral en la experiencia anecdótica)",
+    "Coagulación intravascular activa",
+    "Hipersensibilidad al ácido tranexámico o a sus excipientes",
+    "Tabletas: uso de anticonceptivos hormonales combinados",
+    "Tabletas: enfermedad tromboembólica activa, antecedente o riesgo intrínseco de trombosis (incluida oclusión venosa o arterial de la retina)"
+  ],
+  "fr": [
+    "Cefalea",
+    "Mialgia y dolor de espalda",
+    "Náuseas, vómito, diarrea",
+    "Mareo",
+    "Hipotensión (si se infunde rápido)"
+  ],
+  "gr": [
+    "Eventos tromboembólicos venosos y arteriales",
+    "Convulsiones (más en cirugía cardiovascular con dosis altas)",
+    "Muerte, convulsiones y arritmias por administración intratecal o epidural errónea",
+    "Reacciones de hipersensibilidad y anafilaxia",
+    "Alteraciones visuales",
+    "Hematuria alta con riesgo de coágulos obstructivos en el tracto urinario (otras fuentes)"
+  ],
+  "it": [
+    [
+      "Productos protrombóticos (factor VIIa, complejos protrombínicos, anticonceptivos hormonales)",
+      "Evita combinarlos: suma de riesgo tromboembólico"
+    ],
+    [
+      "Soluciones con penicilina",
+      "No las mezcles en la misma infusión"
+    ],
+    [
+      "Sangre",
+      "No la mezcles con sangre"
+    ]
+  ],
+  "mon": [
+    "Signos de trombosis (dolor, edema en una pierna, disnea, dolor torácico)",
+    "Función renal",
+    "Convulsiones",
+    "Presión arterial durante la infusión",
+    "Alteraciones visuales"
+  ],
+  "ant": "No hay.",
+  "pre": "Solo por vía IV: se han descrito errores letales por vía intratecal o epidural (confusión con otras ampollas): verifica el vial. Infunde despacio (≤1 mL/min sin diluir). Contraindicado en coagulación intravascular activa y hemorragia subaracnoidea. Las indicaciones en trauma y hemorragia posparto no figuran en la etiqueta FDA; se apoyan en CRASH-2 y en la OMS 2017.",
   "pres": [
-   "Solucion inyectable 500 mg",
-   "Tableta 500 mg",
-   "Tableta recubierta 500 mg",
-   "Solucion inyectable 100 mg"
+    "Ampolla o vial 500 mg/5 mL (100 mg/mL)",
+    "Ampolla 1.000 mg/10 mL (100 mg/mL)",
+    "Tabletas 500 mg (Colombia) y 650 mg (Estados Unidos)"
   ],
-  "m": [
-   "Tranexmed® (Novamed)",
-   "Clintranex® (Proclin Pharma)",
-   "Zociled® 500 mg / 5 ml solución inyectable (Knovel Pharma)",
-   "Tranexam® ampollas (Ropsohn Therapeutics)",
-   "Fibrinexam® (Salus Pharma Labs)",
-   "Tarexa® (Vitalis C.I)",
-   "Gotronal® 500 mg tableta (Closter Pharma)",
-   "Auroxamic® (Eugia Pharma Specialities)",
-   "Acitradelt®inyeccion 500mg/5ml (Laboratorios Delta)",
-   "Tranexam® 500 mg (Ropsohn Therapeutics)",
-   "Fibrilok 500mg tabletas (Humax Pharmaceutical)",
-   "Acido tranexamico iny 500 mg / 5 ml (Setaa Pharma)"
+  "com": [
+    "Amchafibrin",
+    "Cyklokapron"
   ],
-  "mas": 2,
-  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
- }
+  "pe": [
+    "En trauma y en hemorragia posparto la ventana es de 3 h: después de ese tiempo no se inicia (CRASH-2 y OMS).",
+    "En hematuria alta, evítalo por el riesgo de coágulos que obstruyan el uréter.",
+    "Es de uso exclusivo IV: aleja la ampolla de las de anestesia raquídea."
+  ],
+  "v": {
+    "d": 1,
+    "f": 1,
+    "s": 1
+  },
+  "src": [
+    {
+      "t": "Etiqueta de ácido tranexámico (inyectable) (DailyMed, Sagent Pharmaceuticals, Oct 20, 2026)",
+      "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0277db2d-7c81-4cd0-ac19-fa12b5721428",
+      "b": "dosis en hemofilia con extracción dental, ajuste renal, preparación, contraindicaciones, advertencias, usos fuera de etiqueta"
+    },
+    {
+      "t": "Protocolo del ensayo WOMAN: ácido tranexámico en hemorragia posparto (Trials 2010)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/20398351/",
+      "b": "1 g IV; segunda dosis a los 30 min o si reaparece en 24 h"
+    },
+    {
+      "t": "CRASH-2: importancia del tratamiento temprano con ácido tranexámico en trauma con sangrado (Lancet 2011)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/21439633/",
+      "b": "1 g en 10 min y 1 g en 8 h; RR por ventana de tiempo"
+    },
+    {
+      "t": "CRASH-2: ensayo y evaluación económica (Health Technol Assess 2013)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/23477634/",
+      "b": "Mortalidad a 28 días 14,5 % contra 16,0 %"
+    },
+    {
+      "t": "Etiqueta de ácido tranexámico tabletas 650 mg (DailyMed, Advagen Pharma, ene 2026)",
+      "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a843fa7-1266-4666-b23f-22fd313d24a1",
+      "b": "sangrado menstrual abundante, dosis, ajuste renal de tabletas, contraindicaciones, uso tras la menarquia"
+    },
+    {
+      "t": "Recomendación de la OMS sobre ácido tranexámico en hemorragia posparto, resumen para programas (OMS 2017, vía MCSP)",
+      "u": "https://www.mcsprogram.org/wp-content/uploads/2017/11/WHO-TXA-Briefer-A4.pdf",
+      "b": "1 g IV a 1 mL/min, antes de 3 h del parto, segunda dosis, vía y tipo de parto"
+    },
+    {
+      "t": "Recomendación de la OMS sobre ácido tranexámico para el tratamiento de la hemorragia posparto (OMS, 28 nov 2017)",
+      "u": "https://www.who.int/publications/i/item/9789241550154",
+      "b": "recomendación vigente desde 2017"
+    },
+    {
+      "t": "Ácido tranexámico en trauma hemorrágico mayor pediátrico (Birmingham Children's Hospital, v2.0.0, oct 2021)",
+      "u": "https://kids.bwc.nhs.uk/wp-content/uploads/2021/10/Tranexamic-Acid-in-Major-Haemorrhagic-Trauma-V2.0.0.pdf",
+      "b": "dosis pediátrica de carga e infusión, preparación; basada en la declaración del RCPCH"
+    },
+    {
+      "t": "Tranexamic acid in trauma, guía de urgencias de adultos (Emergency Medicine, NHS Scotland)",
+      "u": "https://www.cem.scot.nhs.uk/adult/tranexamic.pdf",
+      "b": "Carga de 1 g en 100 mL de SSN 0,9 % en 10 min y 1 g en las 8 h siguientes"
+    }
+  ],
+  "rev": "2027-01-01",
+  "co": {
+    "q": [
+      "B02AA02"
+    ],
+    "fecha": "2026-10-16",
+    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
+    "n": 14,
+    "np": 72,
+    "pres": [
+      "Solucion inyectable 500 mg",
+      "Tableta 500 mg",
+      "Tableta recubierta 500 mg",
+      "Solucion inyectable 100 mg"
+    ],
+    "m": [
+      "Tranexmed® (Novamed)",
+      "Clintranex® (Proclin Pharma)",
+      "Zociled® 500 mg / 5 ml solución inyectable (Knovel Pharma)",
+      "Tranexam® ampollas (Ropsohn Therapeutics)",
+      "Fibrinexam® (Salus Pharma Labs)",
+      "Tarexa® (Vitalis C.I)",
+      "Gotronal® 500 mg tableta (Closter Pharma)",
+      "Auroxamic® (Eugia Pharma Specialities)",
+      "Acitradelt®inyeccion 500mg/5ml (Laboratorios Delta)",
+      "Tranexam® 500 mg (Ropsohn Therapeutics)",
+      "Fibrilok 500mg tabletas (Humax Pharmaceutical)",
+      "Acido tranexamico iny 500 mg / 5 ml (Setaa Pharma)"
+    ],
+    "mas": 2,
+    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+  }
 }

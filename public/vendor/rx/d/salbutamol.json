@@ -40,8 +40,8 @@
    "i": "Broncoespasmo en enfermedad obstructiva reversible de las vías aéreas (ataques agudos)",
    "a": "Nebulizado: 2,5 mg (un vial de 3 mL al 0,083 %) tres o cuatro veces al día, durante 5 a 15 min. Más dosis o más frecuencia no se recomiendan en la etiqueta.",
    "p": "2 a 12 años: 2,5 mg tres o cuatro veces al día si pesan 15 kg o más. Si pesan menos de 15 kg y necesitan menos de 2,5 mg, usa la solución al 0,5 % diluida (no el vial de 0,083 %). Menores de 2 años: seguridad y eficacia no establecidas en la etiqueta.",
-   "f": "Etiqueta FDA (DailyMed)",
-   "pr": "Vial de 2,5 mg/3 mL al 0,083 %: se nebuliza sin diluir en 5 a 15 min con nebulizador de chorro y flujo de 6 a 8 L/min (otras fuentes). La solución al 0,5 % (5 mg/mL) se diluye en solución salina 0,9 % hasta 3 a 4 mL antes de nebulizar (otras fuentes)."
+   "f": "Etiqueta FDA (DailyMed, solución al 0,083 % y al 0,5 %)",
+   "pr": "Vial de 2,5 mg/3 mL al 0,083 %: se nebuliza sin diluir en unos 5 a 15 min; la etiqueta no fija un flujo en L/min, se regula según el nebulizador. Solución al 0,5 % (5 mg/mL): para 2,5 mg, diluye 0,5 mL con SSN 0,9 % hasta un volumen total de 3 mL y nebuliza en unos 5 a 15 min (etiqueta de la solución al 0,5 %)."
   },
   {
    "i": "Crisis asmática (uso fuera de etiqueta en estas dosis, según GINA 2026)",
@@ -66,9 +66,22 @@
   {
    "i": "Hiperpotasemia aguda, como medida de redistribución del potasio hacia la célula (uso fuera de etiqueta, según revisión Cochrane resumida en AAFP)",
    "a": "10 a 20 mg nebulizados (4 a 8 viales de 2,5 mg, o 2 a 4 mL de la solución al 0,5 %); 20 mg bajan el potasio más que 10 mg. Es puente: no saca el potasio del cuerpo. Se combina con insulina y dextrosa; el calcio IV va primero si hay cambios en el EKG.",
-   "p": "Dosis pediátrica no contrastada aquí (sin verificar).",
+   "p": "Royal Children's Hospital de Melbourne (2024): 25 kg o menos, 2,5 mg nebulizados; más de 25 kg, 5 mg nebulizados; repetir cada 1 a 2 h (máximo 10 a 20 mg). Salbutamol IV solo en hiperpotasemia grave y tras discusión con el especialista. Junto con insulina y glucosa; el gluconato de calcio va primero si hay cambios en el EKG.",
    "pr": "Nebuliza sin diluir los viales de 0,083 % o diluye la solución al 0,5 % en solución salina 0,9 %. Vigila taquicardia.",
-   "f": "AAFP 2005 (Cochrane)"
+   "f": "AAFP 2005 (Cochrane); Royal Children's Hospital Melbourne 2024 (pediatría)"
+  },
+  {
+   "i": "Crisis asmática grave en urgencias: nebulización intermitente a dosis altas y nebulización continua (uso según NAEPP EPR-3 2007 y su actualización 2020, resumidos por el Manual MSD)",
+   "a": "Inhalador (100 mcg en Colombia; 90 mcg base en Estados Unidos): 4 a 10 inhalaciones cada 20 min por 3 dosis y luego hasta 6 a 10 cada 1 a 2 h.\nNebulización intermitente: 2,5 a 5 mg cada 20 min por 3 dosis y luego 2,5 a 10 mg cada 1 a 4 h según necesidad.\nNebulización continua: 10 a 15 mg/h.\nVigilar taquicardia, temblor, hipopotasemia e hiperlactatemia.",
+   "p": "Inhalador: igual que el adulto (con aerocámara).\nNebulización intermitente: 0,15 mg/kg (mínimo 2,5 mg) cada 20 min por 3 dosis y luego 0,15 a 0,3 mg/kg (hasta 10 mg) cada 1 a 4 h según necesidad.\nNebulización continua: 0,5 mg/kg/h (hasta 10 a 20 mg/h en menores de 12 años; hasta 10 a 15 mg/h en mayores de 12).",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.15,
+    "int": "cada 20 min por 3 dosis (nebulizado)",
+    "maxd": "mínimo 2,5 mg por dosis; luego hasta 10 mg por dosis"
+   },
+   "pr": "Nebulización continua: solución al 0,5 % (5 mg/mL) en nebulizador de gran volumen o con bomba, según protocolo de la institución. Intermitente: vial de 2,5 mg/3 mL sin diluir o solución al 0,5 % diluida en SSN a 3 a 4 mL, con oxígeno a 6 a 8 L/min si hay hipoxemia.",
+   "f": "Manual MSD (tabla adaptada de NAEPP EPR-3 2007 y actualización 2020)"
   }
  ],
  "aj": {
@@ -140,7 +153,7 @@
   "Vigila el potasio y la frecuencia cardíaca si se usan dosis repetidas."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -164,9 +177,24 @@
    "t": "Acute Treatment of Hyperkalemia (American Family Physician, 1/11/2005; resumen de revisión Cochrane)",
    "u": "https://www.aafp.org/pubs/afp/issues/2005/1101/p1703.html",
    "b": "salbutamol nebulizado 10 y 20 mg en hiperpotasemia"
+  },
+  {
+   "t": "Hyperkalaemia, Clinical Practice Guideline (Royal Children's Hospital Melbourne, ago 2024)",
+   "u": "https://www.rch.org.au/clinicalguide/guideline_index/Hyperkalaemia/",
+   "b": "Salbutamol nebulizado en niños: 2,5 mg (≤25 kg) o 5 mg (>25 kg) cada 1 a 2 h"
+  },
+  {
+   "t": "Pharmacologic Treatment of Asthma Exacerbations (Manual MSD para profesionales; adaptada de NAEPP EPR-3 2007 y actualización 2020)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/pharmacologic-treatment-of-asthma-exacerbations",
+   "b": "Dosis de crisis: inhalador, nebulización intermitente y continua en adultos y niños"
+  },
+  {
+   "t": "Etiqueta de albuterol solución para inhalar al 0,5 % (Nephron, NDC 0487-9901; copia de la etiqueta en NDC List)",
+   "u": "https://ndclist.com/ndc/0487-9901/label",
+   "b": "Dilución de 0,5 mL (2,5 mg) hasta 3 mL con SSN; nebulización en 5 a 15 min"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Salbutamol: de «saligenina» (alcohol salicílico, su núcleo químico), «butil» (el grupo terbutilo que le da selectividad beta-2) y «-amol» de amina-alcohol. En EE. UU. se llama albuterol.",
  "co": {
   "q": [

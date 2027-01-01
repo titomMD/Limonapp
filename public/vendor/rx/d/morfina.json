@@ -24,7 +24,8 @@
   "iv",
   "sc",
   "im",
-  "vo"
+  "vo",
+  "regional"
  ],
  "al": [
   "depresor_snc",
@@ -45,22 +46,34 @@
   {
    "i": "Dolor agudo intenso, incluido el posoperatorio inmediato, que requiere opioide (bolos IV, SC o IM)",
    "a": "IV: etiqueta FDA (sulfato), 0,1 a 0,2 mg/kg cada 4 h según necesidad, con la dosis mínima eficaz. Ficha AEMPS (hidrocloruro): IV 2,5 a 15 mg inyectados lentamente en 4 a 5 min; SC o IM 5 a 20 mg cada 4 h, en general 10 mg al inicio. Titula según dolor, sedación y frecuencia respiratoria; el paciente debe permanecer acostado.",
-   "p": "Etiqueta FDA: seguridad y eficacia no establecidas en menores de 18 años para la forma IV. Ficha AEMPS: SC o IM 0,1 a 0,2 mg/kg cada 4 h; IV 0,05 a 0,1 mg/kg muy lentamente; en ambos casos sin superar 15 mg en 24 h.",
+   "p": "Etiqueta FDA: seguridad y eficacia no establecidas en menores de 18 años para la forma IV. Ficha AEMPS: SC o IM 0,1 a 0,2 mg/kg cada 4 h; IV 0,05 a 0,1 mg/kg muy lentamente; en ambos casos sin superar 15 mg en 24 h.\nTitulación IV en urgencias (Perth Children's Hospital, ago 2025):\n- 6 a 12 meses: 25 mcg/kg (0,025 mg/kg) por dosis.\n- Más de 12 meses y menos de 40 kg: 25 a 50 mcg/kg (0,025 a 0,05 mg/kg) por dosis.\n- Más de 40 kg: 1 a 2 mg por dosis.\n- Repetir cada 15 min según necesidad, máximo 5 dosis en 60 min.\nCHOP (procedimientos): 0,05 a 0,1 mg/kg IV, dosis inicial máxima 4 mg; inicio 5 a 10 min y duración 3 a 5 h.\nNeonatos: dosis menores y mayor vigilancia (ver infusión).",
    "k": {
-    "lo": 0.05,
+    "lo": 0.025,
     "hi": 0.1,
-    "int": "IV muy lenta, cada 4 h",
-    "maxd": "Máximo 15 mg en 24 h (ficha AEMPS)"
+    "int": "IV lenta; titular cada 15 min en urgencias (hasta 5 dosis/h) o cada 4 h",
+    "maxd": "4 mg por dosis inicial (CHOP); 15 mg en 24 h (ficha AEMPS)"
    },
    "pr": "IV directa lenta en 4 a 5 min; si hace falta, diluir con agua estéril o NaCl 0,9 %. Usar en cuanto se abre la ampolla.",
-   "f": "Etiqueta FDA (DailyMed, Hospira, oct 2026); Ficha técnica AEMPS (B. Braun, oct 2024)"
+   "f": "Etiqueta FDA (DailyMed, Hospira, oct 2026); Ficha técnica AEMPS (B. Braun, oct 2024); pediatría: Perth Children's Hospital (ago 2025) y CHOP"
   },
   {
    "i": "Infusión IV continua (dolor posoperatorio, dolor crónico intenso o dolor oncológico)",
    "a": "Ritmo inicial de 0,8 a 10 mg/h; puede darse una dosis de carga de 15 mg o más. Mantenimiento de 0,8 a 80 mg/h (ocasionalmente hasta 150 mg/h en pacientes tolerantes; en crisis de dolor oncológico se han usado 275 a 440 mg/h). Solo con monitoreo y naloxona disponible.",
-   "p": "Dolor crónico intenso: 0,04 a 0,07 mg/kg/h; mantenimiento 0,025 a 1,79 mg/kg/h. Analgesia posoperatoria: mantenimiento de 0,01 a 0,04 mg/kg/h. Neonatos: no exceder 0,015 a 0,02 mg/kg/h (eliminación más lenta y mayor sensibilidad del SNC).",
-   "pr": "Diluir en NaCl 0,9 % o agua estéril para inyección; bomba de infusión.",
-   "f": "Ficha técnica AEMPS"
+   "p": "Dolor crónico intenso: 0,04 a 0,07 mg/kg/h; mantenimiento 0,025 a 1,79 mg/kg/h. Analgesia posoperatoria: mantenimiento de 0,01 a 0,04 mg/kg/h. Neonatos: no exceder 0,015 a 0,02 mg/kg/h (eliminación más lenta y mayor sensibilidad del SNC).\nInfusión en sala pediátrica (RCH Melbourne, jul 2026): carga de 50 mcg/kg IV (salvo opioide reciente); infusión de 0 a 40 mcg/kg/h, inicio habitual 10 mcg/kg/h; bolos por dolor o procedimiento de 10 a 20 mcg/kg con al menos 10 min entre bolos; subir la velocidad solo si necesita 3 bolos en 1 h, dando un bolo al subir.",
+   "pr": "Adulto: diluir en NaCl 0,9 % o agua estéril para inyección; bomba de infusión.\nNiño (RCH): jeringa de 50 mL en NaCl 0,9 % o DAD 5 %:\nPeso | Morfina en 50 mL | Concentración\n0 a 9,99 kg | 4 mg | 0,08 mg/mL\n10 a 39,99 kg | 10 mg | 0,2 mg/mL\n40 kg o más o restricción de líquidos | 50 mg | 1 mg/mL",
+   "f": "Ficha técnica AEMPS; pediatría: RCH Melbourne (jul 2026)"
+  },
+  {
+   "i": "Analgesia en UCI del adulto (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Bolos de 2 a 4 mg IV cada 1 a 2 h, o infusión continua de 2 a 30 mg/h, titulada por CPOT o BPS. Inicio en 5 a 10 min; semivida de eliminación 3 a 4 h. Los metabolitos activos (morfina-6 y 3-glucurónido) se acumulan en falla renal o hepática; libera histamina (hipotensión, prurito). En falla renal se prefiere fentanilo o hidromorfona.",
+   "f": "SCCM PAD 2013 (Barr, tabla 3)"
+  },
+  {
+   "i": "Analgesia controlada por el paciente (PCA IV) en el posoperatorio",
+   "a": "Dosis recomendadas por ISMP (tabla de Craft 2010):\nParámetro | La mayoría | Mayores de 64 años o apnea del sueño | Tolerantes a opioides\nBolo a demanda | 1 mg | 0,7 mg | 1,2 mg\nBloqueo | 10 min | 10 min | 10 min\nInfusión basal | ninguna | ninguna | 2 mg/h (con oximetría continua)\nTope en 4 h | 20 mg | 15 mg | 30 mg\nCarga | 3 mg | 2 mg | 4 mg\nLa carga puede repetirse IV cada 4 h para dolor irruptivo. La infusión basal no se recomienda en el paciente sin opioides previos (US Pharmacist 2017).",
+   "p": "RCH Melbourne, jeringa de 50 mL en NaCl 0,9 %:\nPeso | Preparación | Bolo | Basal\nMenos de 45 kg | 0,5 mg/kg en 50 mL | 2 mL = 20 mcg/kg | 0,5 mL/h = 5 mcg/kg/h\n45 kg o más | 50 mg en 50 mL | 1 mL = 1 mg | 0,5 mL/h = 0,5 mg/h\nEl bloqueo y el tope de 4 h están en la guía de prescripción local (no dados en la fuente).",
+   "pr": "La fuente de adultos no da la concentración (usar la del protocolo local); RCH usa 1 mg/mL (50 mg en 50 mL) desde 45 kg. Vía IV exclusiva o con válvula antirreflujo.",
+   "f": "ISMP (en Craft 2010); US Pharmacist 2017; RCH Melbourne (jul 2026)"
   },
   {
    "i": "Dolor del infarto agudo de miocardio y disnea por insuficiencia ventricular izquierda con edema pulmonar",
@@ -81,9 +94,9 @@
   },
   {
    "i": "Dolor agudo o crónico por vía oral (tabletas de liberación inmediata)",
-   "a": "Pacientes sin tolerancia a opioides: 15 a 30 mg VO cada 4 h según necesidad, titulando con la menor dosis eficaz. Desde morfina parenteral: se necesitan 3 a 6 mg orales por cada 1 mg parenteral. Para suspender tras uso prolongado: bajar no más de 10 a 25 % de la dosis diaria cada 2 a 4 semanas.",
-   "p": "Solo en pacientes de 50 kg o más con dolor agudo: 15 mg cada 4 h según necesidad, sin pasar de 30 mg como dosis inicial. No recomendadas por debajo de 50 kg; no establecidas para dolor crónico en niños.",
-   "f": "Etiqueta FDA (morfina tabletas, Hikma, rev 12/2025)"
+   "a": "Pacientes sin tolerancia a opioides: 15 a 30 mg VO cada 4 h según necesidad, titulando con la menor dosis eficaz. Desde morfina parenteral: se necesitan 3 a 6 mg orales por cada 1 mg parenteral. Para suspender tras uso prolongado: bajar no más de 10 a 25 % de la dosis diaria cada 2 a 4 semanas.\nEquivalencias: 10 mg parenteral = 30 mg oral (Manual MSD). Tabla completa y factores MME en la ficha de fentanilo.",
+   "p": "Solo en pacientes de 50 kg o más con dolor agudo: 15 mg cada 4 h según necesidad, sin pasar de 30 mg como dosis inicial. No recomendadas por debajo de 50 kg; no establecidas para dolor crónico en niños.\nLa guía de urgencias de Perth Children's Hospital lista oxicodona oral, no morfina oral, para el dolor agudo en niños (ver oxicodona).",
+   "f": "Etiqueta FDA (morfina tabletas, Hikma, rev 12/2025); Manual MSD (equianalgesia)"
   }
  ],
  "aj": {
@@ -181,9 +194,49 @@
    "t": "Etiqueta de morfina sulfato tabletas de liberación inmediata (DailyMed, Hikma, rev 12/2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c847554-3b4b-4d24-a145-2ef7e9b83699",
    "b": "dosis oral inicial, conversión parenteral a oral, retiro, pediatría de 50 kg o más"
+  },
+  {
+   "t": "Barr J y col. Guía de dolor, agitación y delirio en UCI del adulto (SCCM, Crit Care Med 2013), tabla 3 de opioides",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "equianalgesia, bolos e infusiones de fentanilo, hidromorfona, morfina, metadona y remifentanilo en UCI"
+  },
+  {
+   "t": "Craft J. Patient-controlled analgesia: is it worth the painful prescribing process? (Proc Bayl Univ Med Cent 2010;23:434-8), tabla 1 con dosis recomendadas por ISMP 2009",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2943461",
+   "b": "PCA de morfina e hidromorfona en adultos: bolo, bloqueo, basal, tope de 4 h y carga"
+  },
+  {
+   "t": "Stewart D. Pearls and pitfalls of patient-controlled analgesia (US Pharmacist 2017;42(3):HS24-HS27)",
+   "u": "https://uspharmacist.com/article/pearls-and-pitfalls-of-patientcontrolled-analgesia",
+   "b": "PCA de fentanilo (bolo y bloqueo) y recomendación de no usar infusión basal en pacientes sin opioides"
+  },
+  {
+   "t": "Analgesia, Emergency Department Guidelines (Perth Children's Hospital, revisión ago 2025)",
+   "u": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Analgesia",
+   "b": "morfina IV en bolos, oxicodona oral y fentanilo intranasal en niños"
+  },
+  {
+   "t": "Procedural Sedation: Sedation Medication Guidance (Children's Hospital of Philadelphia, clinical pathway)",
+   "u": "https://www.chop.edu/clinical-pathway/procedural-sedation-sedation-medication-guidance",
+   "b": "fentanilo IV e intranasal y morfina IV para sedoanalgesia de procedimientos en niños"
+  },
+  {
+   "t": "Opioid Infusion (Children's Pain Management Service, Royal Children's Hospital Melbourne, jul 2026)",
+   "u": "https://rch.org.au/anaes/pain_management/Opioid_Infusion",
+   "b": "infusiones pediátricas de morfina, fentanilo e hidromorfona: preparación por peso, carga, rango y bolos"
+  },
+  {
+   "t": "Patient Controlled Analgesia PCA (Children's Pain Management Service, Royal Children's Hospital Melbourne, jul 2026)",
+   "u": "https://rch.org.au/anaes/pain_management/Patient_Controlled_Analgesia_PCA",
+   "b": "PCA pediátrica de morfina, fentanilo e hidromorfona por peso"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N02AA01"

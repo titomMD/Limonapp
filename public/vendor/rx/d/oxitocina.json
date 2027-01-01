@@ -38,9 +38,9 @@
  "ind": [
   {
    "i": "Inducción o estimulación (conducción) del trabajo de parto por indicación médica",
-   "a": "Solo infusión IV con bomba, en hospital y con vigilancia continua. Inicio 1 a 2 mU/min; subir 1 a 2 mU/min en intervalos (habitualmente cada 30 a 60 min según protocolo) hasta un patrón de contracciones similar al trabajo de parto normal. Suspender de inmediato si hay hiperactividad uterina o sufrimiento fetal y dar oxígeno a la madre.",
+   "a": "Solo infusión IV con bomba, en hospital y con vigilancia continua de contracciones y frecuencia cardíaca fetal.\nEtiqueta FDA: inicio 1 a 2 mU/min; subir 1 a 2 mU/min en intervalos hasta un patrón de contracciones similar al trabajo de parto normal.\nEsquemas ACOG (Practice Bulletin 107, 2009):\nEsquema | Inicio (mU/min) | Aumento (mU/min) | Intervalo (min)\nDosis baja | 0,5 a 2 | 1 a 2 | 15 a 40\nDosis alta | 6 | 3 a 6 | 15 a 40\nEn el esquema alto, si hay hiperestimulación el aumento baja a 3 mU/min y, si se repite, a 1 mU/min. No hay una dosis máxima numérica establecida (ACOG). Taquisistolia: más de 5 contracciones en 10 min, promediadas en 30 min. Si se usó misoprostol, no iniciar oxitocina antes de 4 h de la última dosis (ACOG).\nSuspender de inmediato si hay hiperactividad uterina o sufrimiento fetal y dar oxígeno a la madre (etiqueta).",
    "pr": "10 U en 1.000 mL de solución isotónica (SSN o lactato de Ringer) = 10 mU/mL; por línea secundaria conectada cerca de la vena para poder cerrarla sin cortar la línea principal.",
-   "f": "Etiqueta FDA (DailyMed, oct 2026)"
+   "f": "Etiqueta FDA (DailyMed, oct 2026); ACOG Practice Bulletin 107 (2009)"
   },
   {
    "i": "Prevención de la hemorragia posparto tras parto vaginal (manejo activo del tercer periodo)",
@@ -59,9 +59,10 @@
    "f": "Etiqueta FDA (DailyMed, oct 2026)"
   },
   {
-   "i": "Cesárea: contracción uterina tras la extracción del feto (uso según consenso anestésico)",
-   "a": "Bolo IV lento de pocas unidades seguido de infusión, según protocolo institucional (dosis de consenso no contrastada aquí) (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "i": "Cesárea: prevención de atonía tras la extracción del feto (uso según consenso internacional de anestesia obstétrica 2019)",
+   "a": "Cesárea electiva: bolo de 1 UI IV y luego infusión de 2,5 a 7,5 UI/h.\nCesárea intraparto (con trabajo de parto): 3 UI IV en al menos 30 s y luego infusión de 7,5 a 15 UI/h.\nRescate: si el tono no es bueno, 3 UI más en al menos 30 s a los 2 min del bolo inicial; pensar pronto en un uterotónico de segunda línea si falla.\nAlternativa: carbetocina 100 mcg IV en al menos 30 s (dosis única, sin infusión; dosis menores de hasta 20 mcg pueden bastar, máximo 100 mcg).\nLas dosis estándar antiguas (5 a 10 UI en bolo) son más altas de lo necesario y causan hipotensión, taquicardia e isquemia; en cardiópatas individualizar (consenso 2019).",
+   "f": "Consenso internacional (Heesen, Anaesthesia 2019; PubMed 31347151), tabla en BJA Education 2022",
+   "pr": "Bolo lento (no menos de 30 s). Infusión, p. ej., en bolsa de solución isotónica con bomba."
   }
  ],
  "aj": {
@@ -128,7 +129,7 @@
   "Usa diluyente isotónico: tiene efecto antidiurético y la sobrecarga de agua libre da hiponatremia y convulsiones."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -147,9 +148,24 @@
    "t": "OMS, WHO recommendation on routes of oxytocin administration for the prevention of PPH after vaginal birth (2020)",
    "u": "https://www.who.int/publications/i/item/9789240013926",
    "b": "ficha de la recomendación (reemplaza la guía de 2012)"
+  },
+  {
+   "t": "ACOG Practice Bulletin No. 107: Induction of labor (2009)",
+   "u": "https://www.mnhospitals.org/wp-content/uploads/Portals/Documents/patientsafety/Perinatal/acog--practice_bulletin_107_2009.pdf",
+   "b": "Tabla 2: esquemas de dosis baja y alta; sin máximo establecido; taquisistolia; intervalo con misoprostol"
+  },
+  {
+   "t": "Heesen M y col. International consensus statement on the use of uterotonic agents during caesarean section (Anaesthesia 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31347151/",
+   "b": "Bolo pequeño y luego infusión titulada; dosis distintas en cesárea electiva e intraparto"
+  },
+  {
+   "t": "Tabla 1, uterotónicos en cesárea (BJA Education 2022, PMC9125414)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125414/table/tbl1",
+   "b": "Electiva 1 UI + 2,5 a 7,5 UI/h; intraparto 3 UI + 7,5 a 15 UI/h; rescate 3 UI a los 2 min; carbetocina 100 mcg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "H01BB02"

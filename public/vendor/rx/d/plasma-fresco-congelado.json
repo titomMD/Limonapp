@@ -1,0 +1,206 @@
+{
+ "id": "plasma-fresco-congelado",
+ "n": "Plasma fresco congelado",
+ "g": [
+  "Plasma fresco congelado",
+  "PFC",
+  "Plasma",
+  "FFP",
+  "Fresh frozen plasma",
+  "Plasma congelado"
+ ],
+ "atc": [
+  "B05AX03"
+ ],
+ "cl": "Hemocomponente: plasma con todos los factores de coagulación",
+ "mc": "hemocomponente",
+ "us": [
+  "transfusion",
+  "sangrado",
+  "reversion"
+ ],
+ "es": [
+  "cirugia",
+  "medint",
+  "uci",
+  "hemato",
+  "onco",
+  "pediatria",
+  "neonato",
+  "gineco",
+  "ortopedia",
+  "anest",
+  "cardio",
+  "gastro"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "transfusion",
+  "alto_riesgo"
+ ],
+ "et": "«Plasma» viene del griego plasma, «lo moldeado o formado»; el término lo tomó la fisiología en el siglo XIX para la parte líquida de la sangre.",
+ "mech": "Repone a la vez todos los factores de coagulación y los anticoagulantes naturales (proteína C, S, antitrombina) cuando faltan varios a la vez: hepatopatía con sangrado, CID, coagulopatía dilucional por transfusión masiva o reversión urgente de warfarina si no hay complejo protrombínico. Cada mililitro trae cerca de 1 unidad de cada factor (factor VIII en promedio 0,88 UI/mL en el plasma canadiense). Con 10 a 15 mL/kg se alcanza al menos 30 % de actividad de factores, lo suficiente para la hemostasia. Su problema es el volumen: corregir por completo un INR alto requiere mucho plasma y favorece la sobrecarga (TACO). No es un expansor de volumen y no sirve para 'corregir el INR' de un paciente que no sangra.",
+ "pk": {
+  "abs": "Intravascular inmediata",
+  "vm": "Cada factor conserva su vida media propia (el factor VII dura pocas horas, el fibrinógeno días)",
+  "met": "Como las proteínas plasmáticas propias",
+  "el": "No aplica"
+ },
+ "ind": [
+  {
+   "i": "Sangrado con coagulopatía por déficit de varios factores (hepatopatía, CID, coagulopatía dilucional)",
+   "a": "10 a 15 mL/kg IV (unas 3 a 4 unidades en un adulto) para llegar al menos a 30 % de actividad de factores (Canadian Blood Services). Repite según TP/INR, TTPa, fibrinógeno o pruebas viscoelásticas y según el sangrado. No se recomienda el uso rutinario en coagulopatía sin sangrado: en la hepatopatía las pruebas de coagulación se correlacionan mal con el riesgo de sangrar (GPC Colombia 2016).",
+   "p": "10 a 15 mL/kg, que suben la actividad de factores cerca de 20 % si no hay consumo (Canadian Blood Services); RCH usa 10 a 20 mL/kg. Indicado con TP/INR >1,5 veces el valor medio normal o TTPa >1,5 veces el límite superior, con sangrado o antes de un procedimiento invasivo. En menores de 6 meses puede indicarse antes que en niños mayores.",
+   "pr": "Descongelar en baño a 30 a 37 °C (unos 12 a 30 min). Adulto: primeros 15 min a unos 100 mL/h, luego 4 a 8 mL/kg/h; una unidad suele pasar en 30 a 60 min y nunca más de 4 h (Bloodworks). Niños: 10 a 20 mL/kg/h (RCH). En hemorragia masiva tan rápido como haga falta.",
+   "f": "Canadian Blood Services; GPC MinSalud Colombia 2016; RCH 2023"
+  },
+  {
+   "i": "Hemorragia masiva y trauma",
+   "a": "Relación plasma:GRE de al menos 1:2 según necesidad (guía europea de trauma 2023, R25), dentro del protocolo de transfusión masiva de la institución. INR >2,0 es valor de alarma (GPC Colombia). Plasma del grupo AB o A de bajo título suele usarse al inicio mientras se conoce el grupo (Canadian Blood Services).",
+   "p": "Dentro del protocolo de hemorragia masiva pediátrico; 10 a 20 mL/kg por dosis (RCH).",
+   "pr": "Tan rápido como haga falta, con calentador; vigila calcio iónico (el citrato lo quela).",
+   "f": "Guía europea de trauma 2023; GPC MinSalud Colombia 2016; Canadian Blood Services"
+  },
+  {
+   "i": "Antes de procedimientos invasivos con INR alto",
+   "a": "Con INR ≤2 los pacientes pueden no beneficiarse del plasma y generalmente toleran procedimientos invasivos sin hemorragia grave (GPC Colombia 2016, PP7 y PP17). No se recomienda el plasma profiláctico en cirugía cardíaca (GPC Colombia, R21, grado B). Si hay que darlo: 10 a 15 mL/kg justo antes.",
+   "p": "No indicado por alteraciones leves de la coagulación en niños que no sangran ni por INR <2,0 antes de procedimientos menores (RCH). Si está indicado, 10 a 15 mL/kg.",
+   "pr": "Descongelar en baño a 30 a 37 °C (unos 12 a 30 min). Adulto: primeros 15 min a unos 100 mL/h, luego 4 a 8 mL/kg/h; una unidad suele pasar en 30 a 60 min y nunca más de 4 h (Bloodworks). Niños: 10 a 20 mL/kg/h (RCH). En hemorragia masiva tan rápido como haga falta.",
+   "f": "GPC MinSalud Colombia 2016; RCH 2023"
+  },
+  {
+   "i": "Reversión urgente de warfarina (antagonistas de la vitamina K) con sangrado grave",
+   "a": "Prefiere complejo protrombínico más vitamina K IV (ver fichas). Usa plasma solo si no hay complejo protrombínico: 10 a 15 mL/kg más vitamina K (Canadian Blood Services).",
+   "p": "Igual: complejo protrombínico si está disponible; si no, plasma 10 a 15 mL/kg junto con vitamina K (Canadian Blood Services; RCH).",
+   "pr": "Descongelar en baño a 30 a 37 °C (unos 12 a 30 min). Adulto: primeros 15 min a unos 100 mL/h, luego 4 a 8 mL/kg/h; una unidad suele pasar en 30 a 60 min y nunca más de 4 h (Bloodworks). Niños: 10 a 20 mL/kg/h (RCH). En hemorragia masiva tan rápido como haga falta.",
+   "f": "Canadian Blood Services; RCH 2023"
+  },
+  {
+   "i": "Púrpura trombocitopénica trombótica (PTT) y otras indicaciones de recambio plasmático",
+   "a": "Como líquido de reposición en el recambio plasmático terapéutico, con el volumen que fije el protocolo de aféresis (Canadian Blood Services; RCH).",
+   "f": "Canadian Blood Services; RCH 2023"
+  },
+  {
+   "i": "Déficit congénito de un factor de coagulación sin concentrado específico disponible",
+   "a": "10 a 15 mL/kg según el factor y la gravedad, solo si no hay concentrado específico (Canadian Blood Services; RCH).",
+   "p": "Igual dosis por kg.",
+   "pr": "Descongelar en baño a 30 a 37 °C (unos 12 a 30 min). Adulto: primeros 15 min a unos 100 mL/h, luego 4 a 8 mL/kg/h; una unidad suele pasar en 30 a 60 min y nunca más de 4 h (Bloodworks). Niños: 10 a 20 mL/kg/h (RCH). En hemorragia masiva tan rápido como haga falta.",
+   "f": "Canadian Blood Services; RCH 2023"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste de dosis; vigila sobrecarga de volumen.",
+  "h": "En hepatopatía el INR no predice bien el sangrado; no lo uses solo para corregir números.",
+  "e": "Sin ajuste.",
+  "l": "Compatible.",
+  "g": "Riesgo alto de TACO por el volumen."
+ },
+ "ci": [
+  "Expansión de volumen o hipovolemia sola (usa cristaloides)",
+  "Corregir INR en paciente que no sangra y no va a procedimiento",
+  "Reversión de warfarina cuando hay complejo protrombínico disponible",
+  "Déficit de un factor con concentrado específico disponible"
+ ],
+ "fr": [
+  "Reacción febril no hemolítica",
+  "Reacción alérgica leve (urticaria, prurito)",
+  "Escalofríos"
+ ],
+ "gr": [
+  "Reacción hemolítica aguda por incompatibilidad ABO",
+  "Contaminación bacteriana y sepsis",
+  "TRALI (lesión pulmonar aguda)",
+  "TACO (sobrecarga circulatoria)",
+  "Anafilaxia",
+  "Reacción hemolítica tardía",
+  "Púrpura postransfusional",
+  "EICH asociada a transfusión",
+  "Hipocalcemia por citrato en infusión rápida o masiva"
+ ],
+ "it": [
+  [
+   "Soluciones con calcio en la misma vía",
+   "No mezclar"
+  ],
+  [
+   "Warfarina",
+   "El efecto del plasma dura poco (factor VII de vida media corta); da siempre vitamina K"
+  ]
+ ],
+ "mon": [
+  "TP/INR, TTPa y fibrinógeno después de la dosis y según el sangrado",
+  "Calcio iónico en transfusión masiva",
+  "Signos vitales antes de empezar, durante los primeros 15 min y al terminar, y ante cualquier síntoma",
+  "Primeros 15 min a velocidad lenta y con el paciente observado",
+  "Identificación del paciente y de la unidad al pie de la cama",
+  "Balance de líquidos y signos de sobrecarga (disnea, crépitos) en cardiópatas, renales, ancianos y niños pequeños",
+  "Registrar número de unidad y componente en la historia"
+ ],
+ "ant": "No hay antídoto. Ante reacción, detén la transfusión y sigue el recuadro de reacciones transfusionales.",
+ "pre": "Debe ser ABO compatible con el receptor (no necesariamente idéntico); el AB es el donante universal de plasma.\nReacciones transfusionales (Canadian Blood Services 2022). Ante cualquier signo: detén la transfusión, mantén la vía con SSN 0,9 %, verifica al pie de la cama la identidad del paciente y de la unidad, toma signos vitales y avisa al banco de sangre. Luego según el tipo:\n- Febril no hemolítica (sube más de 1 °C o pasa de 38 °C durante la transfusión o hasta 4 h después): acetaminofén; la meperidina se considera si hay escalofríos intensos. Premedicar con acetaminofén o difenhidramina no la previene.\n- Alérgica leve (urticaria, prurito, rubor): antihistamínico; si no hay signos de reacción grave puede reiniciarse a menor velocidad.\n- Anafilaxia: ABC; adrenalina (ver ficha de adrenalina), antihistamínico, corticoide y β2 inhalado.\n- Hemolítica aguda (fiebre, escalofrío, dolor, disnea, hemoglobinuria, hipotensión, oliguria; casi siempre por error de identificación ABO): detén y no reinicies; envía Coombs directo, nuevas pruebas cruzadas, LDH, bilirrubina, haptoglobina, función renal y pruebas de CID; hidrata y vigila.\n- Contaminación bacteriana (fiebre, taquicardia, hipotensión; más con plaquetas): detén, hemocultivos del paciente y cultivo de la unidad, antibiótico empírico y aviso al banco para retirar unidades relacionadas.\n- TACO, sobrecarga circulatoria (disnea, edema pulmonar, presión alta; durante o hasta 12 h después; más en falla cardíaca, renal y extremos de edad): detén, oxígeno y diurético de asa (ver ficha de furosemida).\n- TRALI, lesión pulmonar aguda (hipoxemia y edema pulmonar bilateral no cardiogénico en las primeras 6 h; presión baja, puede haber fiebre): soporte respiratorio; responde mal al diurético, a diferencia de la TACO.\n- Hipotensora por bradicinina (caída de la PAS de 30 mmHg o más, o PAS <80 mmHg; más con IECA): detén y da líquidos IV si hace falta.\n- Tardías: hemolítica tardía (mediana 1 a 2 semanas; ictericia, LDH alta, haptoglobina baja, Coombs positivo), púrpura postransfusional (trombocitopenia grave en 2 semanas; IgIV de primera línea), EICH asociada a transfusión (mortalidad mayor de 90 %; se previene irradiando el componente).",
+ "prep": "Volumen de unos 200 a 290 mL por unidad según el método (Canadá: 289 mL); hay unidades pediátricas divididas de 125 a 150 mL. Se guarda a -18 °C o menos hasta 12 meses y no debe estar fuera de ese ambiente más de 30 min. Descongelar a 30 a 37 °C (unos 12 a 30 min). No se vuelve a congelar. El tiempo de uso después de descongelado lo fija el banco de sangre (Canadian Blood Services).",
+ "pres": [
+  "Unidad de plasma fresco congelado (adulto, unos 200 a 290 mL)",
+  "Unidad pediátrica dividida (unos 125 a 150 mL)",
+  "Plasma tratado con solvente detergente (Octaplas) en algunos países"
+ ],
+ "com": [
+  "Banco de sangre institucional",
+  "Octaplas (plasma S/D)"
+ ],
+ "pe": [
+  "El plasma no corrige un INR alto en quien no sangra; con INR ≤2 casi todos los procedimientos son seguros.",
+  "Para warfarina con sangrado grave, el complejo protrombínico es mejor y más rápido que el plasma.",
+  "Dosis en mL/kg, no en unidades: 10 a 15 mL/kg."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Rotin L, Mack J. Blood components. Clinical Guide to Transfusion, capítulo 2 (Canadian Blood Services, 2025)",
+   "u": "https://profedu.blood.ca/en/node/120",
+   "b": "contenido y volumen de cada componente, almacenamiento, dosis de plasma y crioprecipitado, incrementos esperados de Hb y plaquetas, umbrales de fibrinógeno"
+  },
+  {
+   "t": "Guía de práctica clínica basada en la evidencia para el uso de componentes sanguíneos (adopción), GPC-2016-62 (Ministerio de Salud y Protección Social e IETS, Colombia, dic 2016)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-completa-componentes-sanguineos.pdf",
+   "b": "umbrales de Hb en medicina general, cuidado crítico, síndrome coronario, posoperatorio y obstetricia; una unidad y reevaluar; plaquetas en quimioterapia, UCI y procedimientos; plasma, crioprecipitado y valores de alarma en transfusión masiva"
+  },
+  {
+   "t": "Neonatal and pediatric transfusion. Clinical Guide to Transfusion, capítulo 13 (Canadian Blood Services, actualizado 7 feb 2024)",
+   "u": "https://profedu.blood.ca/en/node/174",
+   "b": "dosis en mL/kg e incrementos esperados en neonatos y niños; umbrales de Hb en prematuros y niños; plaquetas y plasma en neonatos; requisitos especiales"
+  },
+  {
+   "t": "Blood product prescription, Clinical Practice Guidelines (The Royal Children's Hospital Melbourne, actualizado nov 2023)",
+   "u": "https://www.rch.org.au/clinicalguide/guideline_Index/Blood_product_prescription/",
+   "b": "fórmulas y volúmenes pediátricos, velocidades en mL/kg/h, umbrales pediátricos de Hb, plaquetas (profilácticos, terapéuticos y para procedimientos), plasma y crioprecipitado"
+  },
+  {
+   "t": "Rossaint R y col. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36859355/",
+   "b": "meta de Hb 7 a 9 g/dL (R16), ácido tranexámico 1 g en 10 min y 1 g en 8 h (R23), relación plasma:GRE de al menos 1:2 y fibrinógeno o crioprecipitado (R25)"
+  },
+  {
+   "t": "Typical Rates, Volumes and Duration of Transfusions (Bloodworks Northwest)",
+   "u": "https://bloodworksnw.org/medical-services/transfusion-medicine/rates-volumes-duration-transfusions",
+   "b": "velocidad inicial en los primeros 15 min, velocidad posterior y duración típica de cada componente en adultos y niños"
+  },
+  {
+   "t": "Laureano M, Khandelwal A, Yan M. Transfusion reactions. Clinical Guide to Transfusion, capítulo 10 (Canadian Blood Services, 2022)",
+   "u": "https://profedu.blood.ca/en/node/991032224",
+   "b": "reacciones transfusionales agudas y tardías: definición, tiempo de inicio y manejo"
+  },
+  {
+   "t": "Índice ATC/DDD, grupo B05AX Otros productos sanguíneos (WHO Collaborating Centre for Drug Statistics Methodology)",
+   "u": "https://atcddd.fhi.no/atc_ddd_index/?code=B05AX",
+   "b": "códigos B05AX01 eritrocitos, B05AX02 trombocitos, B05AX03 plasma"
+  }
+ ],
+ "rev": "2027-01-01"
+}

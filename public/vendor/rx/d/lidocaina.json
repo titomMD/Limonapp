@@ -40,9 +40,9 @@
  "ind": [
   {
    "i": "Infiltración local (percutánea)",
-   "a": "0,5 % o 1 %: 1 a 60 mL (5 a 300 mg). Máximo por dosis en adultos: sin adrenalina 4,5 mg/kg (en general no más de 300 mg); con adrenalina 7 mg/kg (en general no más de 500 mg).",
-   "p": "Mayores de 3 años con masa magra normal: la dosis máxima se calcula por peso; ejemplo de la etiqueta, niño de 5 años y 23 kg, no más de 75 a 100 mg (3,3 a 4,4 mg/kg). Usar la menor concentración y dosis eficaz; puede diluirse en NaCl 0,9 %.",
-   "f": "Etiqueta FDA (Xylocaine, Fresenius Kabi, rev 10/2024)"
+   "a": "0,5 % o 1 %: 1 a 60 mL (5 a 300 mg).\nTopes por dosis en adultos (etiqueta FDA):\nSolución | mg/kg | Máximo absoluto\nSin adrenalina | 4,5 mg/kg | 300 mg\nCon adrenalina | 7 mg/kg | 500 mg\nEn técnica continua o repetida no repetir la dosis máxima antes de 90 min. Cuenta la suma de todos los sitios y vías (infiltración, tópica, IV).",
+   "p": "Mayores de 3 años con masa magra normal: la dosis máxima se calcula por peso; ejemplo de la etiqueta, niño de 5 años y 23 kg, no más de 75 a 100 mg (3,3 a 4,4 mg/kg). StatPearls (anestésicos locales en niños, jul 2026): tope de 4,5 mg/kg sin adrenalina y 7 mg/kg con adrenalina 1:200.000. Usar la menor concentración y dosis eficaz; puede diluirse en NaCl 0,9 %. En neonatos y lactantes el riesgo de toxicidad es mayor (metabolismo hepático inmaduro y menos proteínas de unión).",
+   "f": "Etiqueta FDA (Xylocaine, Fresenius Kabi, rev 10/2024); StatPearls (Local Anesthetics in Children, jul 2026)"
   },
   {
    "i": "Bloqueos de nervio periférico",
@@ -84,14 +84,33 @@
   {
    "i": "Paro cardíaco por FV o TV sin pulso refractaria a la desfibrilación (alternativa a la amiodarona)",
    "a": "1 a 1,5 mg/kg IV o IO; si hace falta, segunda dosis de 0,5 a 0,75 mg/kg (AHA 2018, clase IIb). Tras la recuperación de la circulación puede considerarse lidocaína profiláctica cuando una FV recurrente sería difícil de tratar (p. ej. durante el traslado).",
-   "p": "La guía AHA 2018 citada es de adultos; para niños usa la guía PALS vigente (esta ficha no trae la dosis pediátrica de paro).",
-   "f": "AHA 2018 actualización de ACLS (Circulation 2018)"
+   "p": "AHA (algoritmo de paro pediátrico PALS 2025): lidocaína 1 mg/kg IV o IO como alternativa a la amiodarona (5 mg/kg, hasta 300 mg) en FV o TV sin pulso refractaria.",
+   "f": "AHA 2018 actualización de ACLS (Circulation 2018); algoritmo de paro pediátrico AHA 2025",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "bolo IV o IO en paro (FV o TV sin pulso refractaria)",
+    "maxd": "Dosis de adulto: 1 a 1,5 mg/kg y luego 0,5 a 0,75 mg/kg"
+   }
+  },
+  {
+   "i": "Analgesia perioperatoria por infusión IV de lidocaína (uso fuera de etiqueta, según el consenso internacional de Anaesthesia 2021)",
+   "a": "Carga: no más de 1,5 mg/kg de peso ideal IV en 10 min.\nInfusión: no más de 1,5 mg/kg/h (peso ideal), por no más de 24 h, con revisión y reevaluación.\nConsiderarla un medicamento de alto riesgo: se han descrito muertes por errores de dosis. Usarla solo con aprobación institucional, consentimiento del paciente y monitorización.\nNo simultánea con otra técnica de anestésico local: no iniciarla dentro de las 4 h siguientes a un bloqueo nervioso, ni hacer un bloqueo hasta 4 h después de suspenderla.",
+   "p": "El consenso es para adultos; no da dosis pediátrica.",
+   "pr": "Bomba de infusión con concentración estandarizada y dosis calculada por peso ideal. Vigila síntomas tempranos de toxicidad (sabor metálico, parestesias peribucales, tinnitus, mareo) y detén la infusión si aparecen; ten lípidos disponibles.",
+   "f": "Consenso internacional (Foo y col., Anaesthesia 2021)"
   },
   {
    "i": "Dolor de neuralgia posherpética (parche al 5 %)",
    "a": "Hasta 3 parches sobre piel intacta en la zona más dolorosa, una sola vez por hasta 12 h en cada periodo de 24 h. Pueden cortarse con tijeras antes de quitar el protector. En pacientes debilitados o con eliminación reducida, áreas más pequeñas.",
    "p": "Seguridad y eficacia no establecidas en niños.",
    "f": "Etiqueta FDA (Lidoderm, 2010)"
+  },
+  {
+   "i": "Anestesia tópica de uretra y lubricación anestésica (jalea al 2 %): sondaje vesical, cistoscopia, tubo orotraqueal",
+   "a": "Jalea al 2 % (20 mg/mL):\n- Uretra masculina: instilar despacio unos 15 mL (300 mg) o hasta sentir tensión, pinza peneana varios minutos; se puede añadir hasta 15 mL más. Antes de dilatación o cistoscopia suelen hacer falta unos 30 mL (600 mg) con la pinza 5 a 10 min. Para sondaje basta lubricar con 5 a 10 mL (100 a 200 mg).\n- Uretra femenina: 3 a 5 mL (60 a 100 mg), esperar varios minutos.\n- Tubo orotraqueal: cantidad moderada por fuera del tubo justo antes de usarlo, sin que entre a la luz.\nMáximo 600 mg en 12 h en adultos.",
+   "p": "Dosis reducida por edad y peso; tope de 4,5 mg/kg. Ejemplo de la etiqueta: niño de 5 años y 23 kg, no más de 75 a 100 mg. Seguridad y eficacia no establecidas en niños.",
+   "f": "Etiqueta FDA (Xylocaine jalea 2 %, Akorn, rev 10/2018)"
   }
  ],
  "aj": {
@@ -176,12 +195,37 @@
    "b": "dosis del parche"
   },
   {
-   "t": "Rescate lipídico para toxicidad sistémica por anestésicos locales (hoja clínica, Universidad del Sur de Alabama, actualizada 25-feb-2022)",
-   "u": "https://southalabama.edu/colleges/com/departments/surgery/resources/cardiovascular/lipid-rescue-for-local-anesthetic-systemic-toxicity.pdf",
-   "b": "dosis de emulsión lipídica al 20 % y medidas de reanimación en la toxicidad sistémica"
+   "t": "Foo I y col. Lidocaína IV para el dolor y la recuperación posoperatoria: consenso internacional de eficacia y seguridad (Anaesthesia 2021)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33141959/",
+   "b": "carga máxima 1,5 mg/kg en 10 min, infusión máxima 1,5 mg/kg/h por 24 h, peso ideal, separación de 4 h con bloqueos"
+  },
+  {
+   "t": "Neal JM, Neal EJ, Weinberg GL. Lista de verificación ASRA de toxicidad sistémica por anestésicos locales, versión 2020 (Reg Anesth Pain Med 2021)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33148630/",
+   "b": "fuente primaria del algoritmo de rescate lipídico"
+  },
+  {
+   "t": "Local Anesthetic Toxicity (StatPearls, actualizado 29 nov 2026)",
+   "u": "https://www.statpearls.com/point-of-care/36234",
+   "b": "dosis de emulsión lipídica 20 % por peso, adrenalina ≤1 mcg/kg, fármacos que evitar, manejo de convulsiones"
+  },
+  {
+   "t": "Local Anesthetics in Children (StatPearls, actualizado 5 jul 2026)",
+   "u": "https://www.statpearls.com/point-of-care/131875",
+   "b": "topes pediátricos en mg/kg de lidocaína con y sin adrenalina"
+  },
+  {
+   "t": "Algoritmo de paro cardíaco pediátrico, descripción en texto (AHA, guías 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-PALS-CA-LngDscrp-250729-Ed.pdf?sc_lang=en",
+   "b": "lidocaína 1 mg/kg IV o IO, amiodarona 5 mg/kg en paro pediátrico"
+  },
+  {
+   "t": "Xylocaine jalea 2 %, información de prescripción (Akorn/Oak, rev 10/2018, en Drugs.com)",
+   "u": "https://www.drugs.com/pro/xylocaine-jelly.html",
+   "b": "dosis uretral, lubricación de tubo, máximo 600 mg en 12 h, pediatría"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N01BB02"
@@ -198,14 +242,14 @@
   "met": "Hepático rápido (N-desalquilación) a MEGX y glicinexilidida, menos potentes; unión a proteínas 60 a 80 %",
   "el": "Renal: 90 % como metabolitos, menos de 10 % sin cambios"
  },
- "prep": "1 % = 10 mg/mL; 2 % = 20 mg/mL. Las soluciones con adrenalina contienen metabisulfito de sodio. Frascos multidosis llevan metilparabeno: no usarlos en epidural, caudal ni Bier. Conservar a 20 a 25 °C protegido de la luz; desechar sobrantes de frascos de dosis única.",
+ "prep": "1 % = 10 mg/mL; 2 % = 20 mg/mL. Las soluciones con adrenalina contienen metabisulfito de sodio. Frascos multidosis llevan metilparabeno: no usarlos en epidural, caudal ni Bier. Conservar a 20 a 25 °C protegido de la luz; desechar sobrantes de frascos de dosis única. Regla de cálculo: % × 10 = mg/mL (2 % = 20 mg/mL).",
  "mon": [
   "Signos vitales y estado de conciencia tras cada inyección",
   "ECG continuo en la infusión antiarrítmica (PR, QRS)",
   "Signos de toxicidad: parestesias peribucales, tinnitus, confusión",
   "Niveles séricos en infusiones de más de 24 h o con hepatopatía si están disponibles"
  ],
- "ant": "Toxicidad sistémica por anestésicos locales: emulsión lipídica al 20 %, bolo de 1,5 mL/kg de peso magro IV en 1 min (unos 100 mL en 70 kg), repetible 1 o 2 veces si persiste el colapso; infusión de 0,25 mL/kg/min (duplicar a 0,5 mL/kg/min si sigue la hipotensión) hasta al menos 10 min después de la estabilidad; máximo unos 10 a 12 mL/kg en los primeros 30 min. Evitar vasopresina, bloqueadores de calcio, betabloqueadores y más anestésico local; adrenalina en dosis bajas (menos de 1 mcg/kg); benzodiacepina para las convulsiones; RCP si hay paro.",
+ "ant": "Toxicidad sistémica por anestésicos locales (lista de verificación ASRA 2020, resumida en StatPearls nov 2026):\n- Pide ayuda y el kit de lípidos; detén el anestésico local. Vía aérea y oxígeno al 100 %.\n- Convulsiones: benzodiacepina de primera línea. Si persisten, vía aérea y bloqueo neuromuscular (no detiene la convulsión cerebral). Propofol solo en dosis pequeñas y nunca como sustituto de los lípidos.\nEmulsión lipídica al 20 %:\nPeso | Bolo | Infusión\n>70 kg | unos 100 mL IV en 2 a 3 min | unos 250 mL en 15 a 20 min\n<70 kg | 1,5 mL/kg IV en 2 a 3 min | 0,25 mL/kg/min\n- Si sigue la inestabilidad: repetir el bolo y duplicar la velocidad de la infusión.\n- Mantener la infusión al menos 15 min después de lograr la estabilidad hemodinámica.\n- Tope acumulado de unos 12 mL/kg.\n- Paro: RCP con adrenalina en dosis pequeñas (1 mcg/kg o menos). Evitar vasopresina, betabloqueadores, bloqueadores de calcio y más anestésico local.",
  "pre": "Verifica la concentración: la de 2 % tiene el doble de mg por mL que la de 1 %. Solo donde haya equipo de reanimación. Aspira antes de inyectar y fracciona la dosis.",
  "pe": [
   "Regla rápida: 1 % = 10 mg/mL. Un adulto de 70 kg tolera unos 30 mL de lidocaína al 1 % sin adrenalina (300 mg).",

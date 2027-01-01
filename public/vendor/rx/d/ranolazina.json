@@ -1,0 +1,116 @@
+{
+ "id": "ranolazina",
+ "n": "Ranolazina",
+ "g": [
+  "Ranolazina",
+  "Ranexa"
+ ],
+ "atc": [
+  "C01EB18"
+ ],
+ "cl": "Antianginoso inhibidor de la corriente tardía de sodio",
+ "mc": "ina_tardia",
+ "us": [
+  "angina"
+ ],
+ "es": [
+  "cardio",
+  "medint"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "qt",
+  "cyp",
+  "nefrotox"
+ ],
+ "et": "Nombre de fantasía; el sufijo «-azina» alude a su anillo piperazina.",
+ "mech": "Inhibe la corriente tardía de sodio de los miocitos; así reduce la sobrecarga de sodio y calcio intracelular durante la isquemia y mejora la relajación diastólica, sin cambiar de forma importante la frecuencia ni la presión.",
+ "pk": {
+  "vm": "≈7 h; estado estable en ≈3 días",
+  "met": "CYP3A (principal) y CYP2D6; sustrato de la glucoproteína P",
+  "el": "Unión a proteínas ≈62 %; la hemodiálisis probablemente no la remueve"
+ },
+ "ind": [
+  {
+   "i": "Angina crónica estable, sola o con betabloqueadores, nitratos, calcioantagonistas, antiagregantes, hipolipemiantes, IECA o ARA II",
+   "a": "Inicio 500 mg VO cada 12 h; sube a 1.000 mg cada 12 h según respuesta. Máximo 1.000 mg cada 12 h.\n- Con inhibidores moderados de CYP3A: máximo 500 mg cada 12 h.\n- Con inhibidores de la glucoproteína P (p. ej. ciclosporina): titula según respuesta.\n- Dosis olvidada: toma la siguiente a su hora; no dupliques.",
+   "pr": "Trágala entera, con o sin comida; no la tritures, partas ni mastiques.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Vigila la función renal con CrCl <60 mL/min: se ha visto falla renal aguda con CrCl <30 mL/min; suspéndela si aparece. La exposición sube 40 a 50 % en falla renal; no estudiada en diálisis.",
+  "h": "Contraindicada en cirrosis (en hepatopatía leve a moderada el efecto sobre el QT es mayor).",
+  "e": "Sin datos humanos; sin daño fetal en animales a ≈4 veces la dosis humana máxima.",
+  "l": "Sin datos humanos; presente en leche de rata."
+ },
+ "ci": [
+  "Inhibidores potentes de CYP3A",
+  "Inductores de CYP3A",
+  "Cirrosis hepática"
+ ],
+ "fr": [
+  "Mareo, cefalea, estreñimiento y náuseas"
+ ],
+ "gr": [
+  "Prolongación del QT dependiente de la dosis (≈6 ms con 1.000 mg cada 12 h; ≥15 ms en el 5 % con más concentración)",
+  "Falla renal aguda en falla renal grave"
+ ],
+ "it": [
+  [
+   "Simvastatina",
+   "Máximo 20 mg al día"
+  ],
+  [
+   "Lovastatina y sustratos de CYP3A de margen estrecho (ciclosporina, tacrolimus, sirolimus)",
+   "Puede hacer falta bajar su dosis"
+  ],
+  [
+   "Metformina",
+   "Máximo 1.700 mg/día con ranolazina 1.000 mg cada 12 h"
+  ],
+  [
+   "Digoxina",
+   "Sube ≈50 %; ajusta la dosis"
+  ],
+  [
+   "Sustratos de CYP2D6 (tricíclicos, antipsicóticos)",
+   "Pueden necesitar menos dosis"
+  ],
+  [
+   "Otros fármacos que prolongan el QT",
+   "Datos limitados; precaución"
+  ]
+ ],
+ "mon": [
+  "Creatinina si CrCl <60 mL/min",
+  "ECG (QTc) al inicio y con cambios de dosis o interacciones",
+  "Lista de medicamentos por CYP3A"
+ ],
+ "pre": "Revisa las interacciones por CYP3A antes de formularla: los inhibidores potentes y los inductores la contraindican.",
+ "pres": [
+  "Tabletas de liberación prolongada 500 mg"
+ ],
+ "com": [
+  "Ranexa"
+ ],
+ "pe": [
+  "No baja la presión ni la frecuencia: útil cuando el betabloqueador o el calcioantagonista están limitados por hipotensión o bradicardia.",
+  "La metformina tiene tope de 1.700 mg/día con la dosis alta de ranolazina."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de ranolazina tabletas de liberación prolongada (DailyMed, Major Pharmaceuticals, revisada 3/2025; actualizada 9 jun 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6166c40c-4fbe-47c4-92e4-2dc5d3567a86",
+   "b": "dosis, inhibidores de CYP3A y P-gp, contraindicaciones, QT, falla renal, farmacocinética, interacciones"
+  }
+ ],
+ "rev": "2027-01-01"
+}

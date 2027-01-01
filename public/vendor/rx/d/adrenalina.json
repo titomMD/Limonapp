@@ -42,35 +42,35 @@
  "ind": [
   {
    "i": "Anafilaxia (reacción alérgica tipo I)",
-   "a": "Adultos y niños de 30 kg o más: 0,3 a 0,5 mg IM o SC en la cara anterolateral del muslo, máximo 0,5 mg por inyección, repetible cada 5 a 10 min si hace falta. No repitas en el mismo sitio. Con ≥65 años considera empezar con una dosis menor. GINA 2026: si hay anafilaxia además de asma, da primero adrenalina IM y luego el broncodilatador inhalado.",
-   "p": "Menos de 30 kg: 0,01 mg/kg IM o SC en el muslo, hasta 0,3 mg por inyección, repetible cada 5 a 10 min si hace falta (solución sin diluir 1 mg/mL: 0,01 mL/kg).",
+   "a": "Adultos y niños de 30 kg o más: 0,3 a 0,5 mg IM o SC en la cara anterolateral del muslo, máximo 0,5 mg por inyección, repetible cada 5 a 10 min si hace falta. No repitas en el mismo sitio. Con ≥65 años considera empezar con una dosis menor. GINA 2026: si hay anafilaxia además de asma, da primero adrenalina IM y luego el broncodilatador inhalado.\nSin respuesta tras 2 dosis IM (anafilaxia refractaria): sigue con adrenalina IM cada 5 min hasta iniciar infusión IV de dosis baja: 1 mg en 100 mL de SSN 0,9 % (10 mcg/mL) a 0,5 a 1 mL/kg/h (unos 0,08 a 0,17 mcg/kg/min), titulada a la respuesta, con monitoría continua y bolos de líquidos (algoritmo de anafilaxia refractaria, Resuscitation Council UK 2021).",
+   "p": "Menos de 30 kg: 0,01 mg/kg IM o SC en el muslo, hasta 0,3 mg por inyección, repetible cada 5 a 10 min si hace falta (solución sin diluir 1 mg/mL: 0,01 mL/kg).\nAnafilaxia refractaria: misma infusión por peso que en el adulto, 1 mg en 100 mL de SSN a 0,5 a 1 mL/kg/h, con adrenalina IM cada 5 min hasta iniciarla (Resuscitation Council UK 2021).",
    "k": {
     "lo": 0.01,
     "hi": 0.01,
     "int": "IM o SC en el muslo, repetible cada 5 a 10 min (solo si pesa menos de 30 kg)",
     "maxd": "0,3 mg por inyección"
    },
-   "f": "Etiqueta FDA (DailyMed) y GINA 2026",
+   "f": "Etiqueta FDA (DailyMed), GINA 2026 y Resuscitation Council UK 2021 (anafilaxia refractaria)",
    "pr": "Usa la solución de 1 mg/mL sin diluir, IM en la cara anterolateral del muslo (vasto lateral), con jeringa de 1 mL. No la des IV directa a esa concentración."
   },
   {
    "i": "Hipotensión asociada con choque séptico (adultos)",
    "a": "Diluye 1 mg (1 mL) en 1.000 mL de dextrosa al 5 % (1 mcg/mL); la solución salina sola no se recomienda. Infusión IV a 0,05 a 2 mcg/kg/min en una vena grande, titulada a la presión arterial media buscada; ajusta cada 10 a 15 min en pasos de 0,05 a 0,2 mcg/kg/min. Retira de forma gradual (por ejemplo, bajando cada 10 min). SSC 2021: la noradrenalina es de primera línea; la adrenalina se agrega si la PAM sigue baja a pesar de noradrenalina y vasopresina (rec. 39), o se usa sola con disfunción cardiaca y mala perfusión (rec. 41).",
-   "p": "No se ha establecido seguridad ni eficacia en pediatría con choque séptico. Se usan 0,05 a 0,3 mcg/kg/min en la práctica (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed) y SSC 2021",
+   "p": "La etiqueta no establece seguridad ni eficacia en choque séptico pediátrico. Evidencia: en el ensayo de Ventura (Crit Care Med 2015), adrenalina 0,1 a 0,3 mcg/kg/min por vía periférica o intraósea como primer vasoactivo en choque refractario a líquidos redujo la mortalidad frente a dopamina. La SSC pediátrica 2020 sugiere adrenalina o noradrenalina como primera línea (uso fuera de etiqueta).",
+   "f": "Etiqueta FDA (DailyMed), SSC 2021; pediatría: ensayo Ventura 2015 (PubMed)",
    "pr": "1 mg en 1.000 mL de dextrosa al 5 % (1 mcg/mL) o, en concentración mayor para restringir volumen, según protocolo local. Vena grande, idealmente catéter central. Bomba de infusión. Evita la solución salina sola como diluyente (etiqueta)."
   },
   {
    "i": "Paro cardiaco (uso de soporte vital, no figura en esta etiqueta)",
-   "a": "1 mg IV o IO cada 3 a 5 min (AHA; sin verificar).",
-   "p": "0,01 mg/kg IV o IO (0,1 mL/kg de solución 0,1 mg/mL) cada 3 a 5 min, máximo 1 mg por dosis (AHA PALS; sin verificar).",
+   "a": "1 mg IV o IO cada 3 a 5 min (se cumple dándola cada segundo ciclo de RCP). Ritmo no desfibrilable (asistolia, AESP): lo antes posible. Ritmo desfibrilable (FV, TV sin pulso): tras fallar los primeros intentos de desfibrilación. No se recomiendan dosis altas de rutina (AHA 2025).",
+   "p": "0,01 mg/kg IV o IO (0,1 mL/kg de la solución de 0,1 mg/mL) cada 3 a 5 min, máximo 1 mg por dosis (algoritmo PALS AHA 2025).",
    "k": {
     "lo": 0.01,
     "hi": 0.01,
-    "int": "IV o IO cada 3 a 5 min en paro (AHA, otras fuentes)",
+    "int": "IV o IO cada 3 a 5 min en paro (AHA PALS 2025)",
     "maxd": "1 mg por dosis"
    },
-   "f": "AHA (sin verificar)",
+   "f": "AHA 2025 (guía de soporte vital avanzado del adulto y algoritmos ACLS y PALS de paro)",
    "pr": "Solución de 0,1 mg/mL (jeringa prellenada o 1 mL de la ampolla de 1 mg/mL diluido en 9 mL de salina), seguida de un bolo de 20 mL de salina y elevación de la extremidad."
   },
   {
@@ -81,9 +81,15 @@
   },
   {
    "i": "Bradicardia sintomática que no responde a atropina, o hipotensión tras el retorno de la circulación (uso de soporte vital, AHA)",
-   "a": "Infusión de 2 a 10 mcg/min, o 0,1 a 0,5 mcg/kg/min, titulada a la respuesta (AHA; sin verificar).",
-   "p": "Bradicardia con mala perfusión pese a oxigenación y ventilación: 0,01 mg/kg IV o IO (AHA PALS; sin verificar).",
-   "f": "AHA (sin verificar)"
+   "a": "Bradicardia sintomática sin respuesta a atropina (1 mg IV cada 3 a 5 min, máximo 3 mg): infusión de adrenalina 2 a 10 mcg/min titulada a la respuesta, como alternativa a dopamina 5 a 20 mcg/kg/min o al marcapasos transcutáneo (algoritmo de bradicardia AHA 2025). En hipotensión posparo se usa como vasopresor en infusión titulada a PAM de al menos 65 mmHg (rango de la etiqueta en choque: 0,05 a 2 mcg/kg/min).",
+   "p": "Bradicardia con mala perfusión pese a oxigenación y ventilación (FC <60 con compromiso): 0,01 mg/kg IV o IO (0,1 mL/kg de 0,1 mg/mL; máximo 1 mg), repetible cada 3 a 5 min; atropina 0,02 mg/kg (mínimo 0,1 mg, máximo 0,5 mg) si hay tono vagal aumentado o bloqueo AV primario (algoritmo PALS AHA 2025).",
+   "f": "Algoritmos de bradicardia AHA 2025 (adulto y PALS)",
+   "k": {
+    "lo": 0.01,
+    "hi": 0.01,
+    "int": "IV o IO, repetible cada 3 a 5 min (bradicardia con mala perfusión)",
+    "maxd": "1 mg por dosis"
+   }
   }
  ],
  "aj": {
@@ -155,7 +161,7 @@
   "Recuerda la diferencia: 1 mg/mL en anafilaxia (IM) y 0,1 mg/mL en paro (IV)."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -179,9 +185,44 @@
    "t": "GINA 2026 Strategy Report (PDF aportado por Esteban): Box 9-4 p.181, Box 9-6 p.186, texto pp.178-190, Box 12-4 p.220",
    "u": "https://ginasthma.org/reports/",
    "b": "adrenalina primero si hay anafilaxia y asma (pp.178, 185)"
+  },
+  {
+   "t": "Algoritmo ACLS de paro cardiaco del adulto, AHA 2025 (may 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en",
+   "b": "adrenalina 1 mg IV/IO cada 3 a 5 min"
+  },
+  {
+   "t": "Part 9: Adult Advanced Life Support, 2025 AHA Guidelines (Circulation 2025;152:S538)",
+   "u": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+   "b": "momento de la adrenalina en ritmo desfibrilable y no desfibrilable; no dosis altas"
+  },
+  {
+   "t": "Algoritmo PALS de paro cardiaco, AHA 2025 (ene 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-CA-250123.pdf?sc_lang=en",
+   "b": "0,01 mg/kg IV/IO, máximo 1 mg, cada 3 a 5 min"
+  },
+  {
+   "t": "Algoritmo de bradicardia del adulto, AHA 2025 (descripción textual, jul 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf?sc_lang=en",
+   "b": "atropina 1 mg hasta 3 mg; adrenalina 2 a 10 mcg/min; dopamina 5 a 20 mcg/kg/min"
+  },
+  {
+   "t": "Algoritmo PALS de bradicardia, AHA 2025 (ene 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-Bradycardia-250121.pdf?sc_lang=en",
+   "b": "adrenalina 0,01 mg/kg; atropina 0,02 mg/kg"
+  },
+  {
+   "t": "Algoritmo de anafilaxia refractaria, Resuscitation Council UK 2021",
+   "u": "https://resus.org.uk/media/334/download",
+   "b": "infusión 1 mg en 100 mL a 0,5 a 1 mL/kg/h; IM cada 5 min hasta iniciarla"
+  },
+  {
+   "t": "Ventura AM et al. Dopamina frente a adrenalina en choque séptico pediátrico (Crit Care Med 2015)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26323041/",
+   "b": "adrenalina 0,1 a 0,3 mcg/kg/min periférica o IO"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "C01CA24"

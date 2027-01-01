@@ -1,0 +1,132 @@
+{
+ "id": "metocarbamol",
+ "n": "Metocarbamol",
+ "g": [
+  "Metocarbamol",
+  "Robaxin",
+  "Methocarbamol"
+ ],
+ "atc": [
+  "M03BA03"
+ ],
+ "cl": "Relajante muscular de acción central (carbamato)",
+ "mc": "miorrelax_central",
+ "us": [
+  "espasticidad",
+  "dolor"
+ ],
+ "es": [
+  "ortopedia",
+  "medint",
+  "uci",
+  "infecto"
+ ],
+ "via": [
+  "vo",
+  "iv",
+  "im"
+ ],
+ "al": [
+  "depresor_snc",
+  "extravasacion",
+  "convulsiones"
+ ],
+ "et": "De «metoxi» y «carbamato»: es el carbamato de la guaifenesina (un éter metoxifenílico).",
+ "mech": "Depresor general del sistema nervioso central; no relaja directamente el músculo esquelético ni actúa sobre la placa motora. Su efecto relajante se atribuye a la depresión de los reflejos polisinápticos.",
+ "pk": {
+  "vm": "1 a 2 h (≈1,5 h en ancianos; ≈3,4 h en cirrosis alcohólica)",
+  "met": "Desalquilación e hidroxilación, probablemente con conjugación",
+  "el": "Renal, como metabolitos; unión a proteínas 46 a 50 %"
+ },
+ "ind": [
+  {
+   "i": "Condiciones musculoesqueléticas agudas dolorosas, vía oral (adyuvante del reposo y la fisioterapia)",
+   "a": "Primeras 48 a 72 h: 1.500 mg cada 6 h (6 g/día); en casos graves hasta 8 g/día. Después, ≈4 g/día:\nTableta | Inicio | Mantenimiento\n500 mg | 3 tabletas (1.500 mg) cada 6 h | 2 tabletas (1.000 mg) cada 6 h\n750 mg | 2 tabletas (1.500 mg) cada 6 h | 1 tableta cada 4 h o 2 tabletas cada 8 h",
+   "p": "Seguridad y eficacia no establecidas en menores de 16 años.",
+   "f": "Etiqueta FDA (DailyMed, tabletas)"
+  },
+  {
+   "i": "Condiciones musculoesqueléticas agudas o posoperatorias, vía parenteral (cuando no se puede dar por boca)",
+   "a": "Síntomas moderados: una dosis de 1 g IV o IM puede bastar. Casos graves o posoperatorio sin vía oral: 1 g cada 8 h, hasta 3 g al día, no más de 3 días seguidos; el ciclo puede repetirse tras 48 h sin fármaco. Luego sigue con tabletas.",
+   "p": "Seguridad y eficacia no establecidas, salvo en el tétanos.",
+   "pr": "IV sin diluir a no más de 3 mL/min (300 mg/min), o diluido: un vial de 1 g en no más de 250 mL de SSN 0,9 % o DAD 5 %; no refrigeres la mezcla. Mantén al paciente recostado durante la inyección para reducir efectos adversos. IM: no más de 5 mL (medio vial) por región glútea; puede repetirse cada 8 h. No subcutáneo. Es hipertónico: evita la extravasación.",
+   "f": "Etiqueta FDA (DailyMed, inyectable)"
+  },
+  {
+   "i": "Tétanos, control de los espasmos (adyuvante)",
+   "a": "1 a 2 g directo en el tubo de una vía IV; luego añade 1 a 2 g más a la infusión, para un total inicial de hasta 3 g. Repite cada 6 h hasta que se pueda pasar una sonda nasogástrica. Por sonda: tabletas trituradas en agua o solución salina, hasta 24 g al día según necesidad. En el tétanos no aplica el tope de 3 días.",
+   "p": "Dosis inicial mínima de 15 mg/kg o 500 mg/m² IV; puede repetirse cada 6 h si hace falta. No superes 1,8 g/m² en 3 días seguidos.",
+   "k": {
+    "lo": 15,
+    "hi": 15,
+    "int": "cada 6 h IV si hace falta (tétanos)",
+    "maxd": "1,8 g/m² en 3 días seguidos"
+   },
+   "pr": "Misma velocidad máxima IV de 3 mL/min.",
+   "f": "Etiqueta FDA (DailyMed, inyectable)"
+  }
+ ],
+ "aj": {
+  "r": "El inyectable está contraindicado en enfermedad renal conocida o sospechada porque su vehículo, el polietilenglicol 300, es nefrotóxico. Para las tabletas la etiqueta no da ajuste.",
+  "h": "En cirrosis alcohólica la depuración baja ≈70 % y la vida media sube a ≈3,4 h: usa dosis menores.",
+  "e": "Seguridad no establecida; hay informes raros de malformaciones. No lo uses en embarazo salvo que el beneficio lo justifique.",
+  "g": "Vida media algo mayor (≈1,5 h); sin dosis específica."
+ },
+ "ci": [
+  "Inyectable: enfermedad renal conocida o sospechada (por el polietilenglicol 300)",
+  "Hipersensibilidad al metocarbamol o a los componentes"
+ ],
+ "fr": [
+  "Somnolencia y mareo"
+ ],
+ "gr": [
+  "Convulsiones en pacientes con epilepsia (con el inyectable)",
+  "Síncope, hipotensión y bradicardia con inyección IV rápida",
+  "Flebitis y daño tisular por extravasación (solución hipertónica)"
+ ],
+ "it": [
+  [
+   "Alcohol y depresores del SNC",
+   "Depresión del SNC aditiva"
+  ],
+  [
+   "Piridostigmina y otros anticolinesterásicos",
+   "Puede inhibir su efecto; precaución en miastenia gravis"
+  ]
+ ],
+ "mon": [
+  "Presión arterial y frecuencia cardíaca durante la infusión",
+  "Sitio de venopunción",
+  "Función renal antes de usar el inyectable"
+ ],
+ "pre": "No pases de 3 mL/min IV. No lo recomiendan en epilepsia (inyectable). Evita manejar vehículos.",
+ "pres": [
+  "Vial o ampolla 1.000 mg/10 mL (100 mg/mL)",
+  "Tabletas 500 y 750 mg"
+ ],
+ "com": [
+  "Robaxin"
+ ],
+ "pe": [
+  "Es de los pocos relajantes musculares con dosis establecida para el tétanos en niños.",
+  "Las dosis orales son altas (6 g/día al inicio): no es un error."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de metocarbamol inyectable (DailyMed, Henry Schein, revisada 6/2023; actualizada 5 oct 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d48d76af-b55a-4908-95ff-e7de615c0513",
+   "b": "dosis IV/IM, velocidad, dilución, tétanos en adultos y niños, contraindicación renal, advertencias, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de metocarbamol tabletas (DailyMed, actualizada 6 jul 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21e2c2ef-3fee-4029-8837-23a476fcad5a",
+   "b": "dosis oral inicial y de mantenimiento, máximo 8 g/día, pediatría"
+  }
+ ],
+ "rev": "2027-01-01"
+}

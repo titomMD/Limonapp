@@ -46,13 +46,14 @@
   {
    "i": "Hipertensión grave aguda en el embarazo o el posparto (PAS ≥160 o PAD ≥110 mmHg sostenida 15 min o más) (primera línea según ACOG, alternativa al labetalol)",
    "a": "5 a 10 mg IV en 2 min y mide la presión a los 20 min. Si sigue ≥160/110: 10 mg IV en 2 min y mide a los 20 min. Si persiste, cambia a otro antihipertensivo (labetalol IV). Se prefiere como primera opción si hay asma, cardiopatía o falla cardíaca. Monitoreo de presión cada 10 min la primera hora y luego más espaciado. Avisa si la PAS baja de 110, la PAD de 70 o cambia la frecuencia fetal.",
-   "pr": "Bolo IV en 2 min, del vial de 20 mg/mL (diluir 1 mL en 9 mL de salina da 2 mg/mL y facilita medir 5 a 10 mg; práctica habitual, sin verificar).",
+   "pr": "Bolo IV lento en 2 min, del vial de 20 mg/mL. No agregar a soluciones de infusión (etiqueta). La dilución para medir 5 a 10 mg depende del protocolo de tu servicio.",
    "f": "Protocolo UIHC 2020 basado en ACOG"
   },
   {
-   "i": "Falla cardíaca con fracción de eyección reducida, en combinación con dinitrato de isosorbida (pacientes afrodescendientes en clase III a IV, o intolerantes a IECA, ARA II o ARNI) (combinación BiDil aprobada; uso según guías AHA/ACC)",
-   "a": "Hidralazina 37,5 mg con dinitrato de isosorbida 20 mg VO tres veces al día; sube a 75 mg con 40 mg tres veces al día según tolerancia (sin verificar).",
-   "f": "Guías AHA/ACC de falla cardíaca (sin verificar)"
+   "i": "Falla cardíaca con fracción de eyección reducida en pacientes que se identifican como afrodescendientes, como complemento de la terapia estándar, combinada con dinitrato de isosorbida (BiDil); también se usa en intolerantes a IECA, ARA II o ARNI (guías AHA/ACC)",
+   "a": "Tableta combinada de hidralazina 37,5 mg + dinitrato de isosorbida 20 mg: 1 tableta VO 3 veces al día; titula hasta un máximo de 2 tabletas 3 veces al día (75 mg + 40 mg) si se tolera. La titulación puede ser rápida (3 a 5 días). Si hay efectos adversos intolerables (cefalea, mareo), baja hasta media tableta 3 veces al día y vuelve a subir cuando cedan. Poca experiencia en clase funcional IV.",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA de BiDil (Drugs.com)"
   }
  ],
  "aj": {
@@ -104,7 +105,7 @@
   "Ampolla o vial 20 mg/mL (1 mL)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -123,9 +124,14 @@
    "t": "Emergent Therapy for Acute-Onset, Severe Hypertension during Pregnancy and the Postpartum Period (UIHC, basado en ACOG CO 692, oct 2020)",
    "u": "https://www.healthcare.uiowa.edu/familymedicine/fpinfo/OB/OB2020/Severe%20HTN%20Pregnancy%2010.28.2020.pdf",
    "b": "algoritmo IV 5 a 10 mg y 10 mg cada 20 min en el embarazo"
+  },
+  {
+   "t": "BiDil Prescribing Information (Drugs.com)",
+   "u": "https://drugs.com/pro/bidil.html",
+   "b": "Dosis y titulación de hidralazina con dinitrato de isosorbida"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Hidralazina» viene de su estructura: una ftalazina (anillo de dos nitrógenos derivado del naftaleno) con un grupo hidrazina («hidr-» + «azina»).",
  "pk": {
   "abs": "Oral rápida, pico a las 1 a 2 h; la comida aumenta los niveles. IV o IM: efecto en minutos, máximo a los 10 a 80 min",

@@ -48,7 +48,7 @@
   {
    "i": "Dolor agudo o crónico lo bastante intenso como para necesitar un opioide cuando las alternativas son inadecuadas (paciente sin opioide previo)",
    "a": "IV: 0,2 a 1 mg cada 2 a 3 h según necesidad, inyectada lentamente en al menos 2 a 3 min. En ancianos o debilitados empieza con 0,2 mg.\nIM o SC: 1 a 2 mg cada 2 a 3 h según necesidad (puede empezarse con menos en el paciente sin opioide previo).\nOral (tabletas): 2 a 4 mg cada 4 a 6 h según necesidad. Solución oral 1 mg/mL: 2,5 a 10 mg cada 3 a 6 h.\nTitula hasta analgesia adecuada con la menor dosis eficaz. Falla renal o hepática: empieza con 1/4 a 1/2 de la dosis inicial usual.",
-   "p": "No aprobado en menores de 18 años (etiqueta: seguridad y eficacia no establecidas). Uso pediátrico fuera de etiqueta (revisión de Rodieux 2022, que compila varias referencias):\n- IV: 0,01 a 0,02 mg/kg por dosis cada 3 a 4 h en mayores de 6 meses o 10 kg; máximo 0,5 mg por dosis en algunas fuentes; >50 kg: 1 a 1,5 mg.\n- Oral: 0,03 a 0,06 mg/kg por dosis cada 3 a 4 h; máximo 1,3 mg por dosis en <50 kg; >50 kg: 1 a 2 mg.\n- Infusión IV: 0,003 a 0,006 mg/kg/h.\n- Menores de 6 meses o 10 kg: empezar con cerca del 25 % de la dosis por kg habitual.",
+   "p": "No aprobado en menores de 18 años (etiqueta: seguridad y eficacia no establecidas). Uso pediátrico fuera de etiqueta (revisión de Rodieux 2022, que compila varias referencias):\n- IV: 0,01 a 0,02 mg/kg por dosis cada 3 a 4 h en mayores de 6 meses o 10 kg; máximo 0,5 mg por dosis en algunas fuentes; >50 kg: 1 a 1,5 mg.\n- Oral: 0,03 a 0,06 mg/kg por dosis cada 3 a 4 h; máximo 1,3 mg por dosis en <50 kg; >50 kg: 1 a 2 mg.\n- Infusión IV: 0,003 a 0,006 mg/kg/h.\n- Menores de 6 meses o 10 kg: empezar con cerca del 25 % de la dosis por kg habitual.\nRCH Melbourne (jul 2026), infusión en sala: 0 a 8 mcg/kg/h (0 a 0,008 mg/kg/h); bolos por dolor de 2 a 4 mcg/kg con al menos 10 min entre bolos. Preparación en 50 mL de NaCl 0,9 % o DAD 5 %: 0 a 9,99 kg, 1 mg (0,02 mg/mL); 10 a 39,99 kg, 2 mg (0,04 mg/mL); 40 kg o más, 6 mg (0,12 mg/mL).",
    "k": {
     "lo": 0.01,
     "hi": 0.02,
@@ -56,13 +56,24 @@
     "maxd": "0,5 mg por dosis en algunas fuentes (IV)"
    },
    "pr": "IV: inyecta lento, en no menos de 2 a 3 min (más rápido aumenta el riesgo de depresión respiratoria e hipotensión). Puede diluirse en 5 a 10 mL de SSN 0,9 % para titular. Un ligero tinte amarillo no indica pérdida de potencia.",
-   "f": "Etiqueta FDA (DailyMed); pediatría: Rodieux et al. 2022"
+   "f": "Etiqueta FDA (DailyMed); pediatría: Rodieux et al. 2022 y RCH Melbourne (jul 2026)"
+  },
+  {
+   "i": "Analgesia en UCI del adulto (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Bolos de 0,2 a 0,6 mg IV cada 1 a 2 h, o infusión de 0,5 a 3 mg/h, titulada por CPOT o BPS. Inicio en 5 a 15 min; semivida 2 a 3 h. Útil en pacientes tolerantes a morfina o fentanilo. Se acumula en falla hepática o renal.",
+   "f": "SCCM PAD 2013 (Barr, tabla 3)"
+  },
+  {
+   "i": "Analgesia controlada por el paciente (PCA IV) en el posoperatorio",
+   "a": "Dosis recomendadas por ISMP (tabla de Craft 2010):\nParámetro | La mayoría | Mayores de 64 años o apnea del sueño | Tolerantes a opioides\nBolo a demanda | 0,3 mg | 0,2 mg | 0,4 mg\nBloqueo | 10 min | 10 min | 10 min\nInfusión basal | ninguna | ninguna | 0,3 mg/h (con oximetría continua)\nTope en 4 h | 4 mg | 3 mg | 6 mg\nCarga | 0,6 mg | 0,4 mg | 1 mg\nLa carga puede repetirse IV cada 4 h para dolor irruptivo. US Pharmacist 2017 sugiere empezar con bolo de 0,2 mg y sin basal.",
+   "p": "RCH Melbourne, jeringa de 50 mL en NaCl 0,9 %:\nPeso | Preparación | Bolo | Basal\nMenos de 45 kg | 0,1 mg/kg en 50 mL | 2 mL = 4 mcg/kg | 0,5 mL/h = 1 mcg/kg/h\n45 kg o más | 6 mg en 50 mL | 1 mL = 120 mcg | 0,5 a 1 mL/h\nEl bloqueo y el tope de 4 h están en la guía de prescripción local.",
+   "f": "ISMP (en Craft 2010); US Pharmacist 2017; RCH Melbourne (jul 2026)"
   },
   {
    "i": "Cambio desde otro opioide (paciente que ya recibe opioides)",
-   "a": "Convierte la dosis diaria total del opioide actual a hidromorfona con una tabla de equivalencias y redúcela a la mitad por tolerancia cruzada incompleta; reparte el total en el número de dosis del intervalo. Equivalencia orientativa: hidromorfona IV es unas 5 a 7 veces más potente que la morfina IV. Es más seguro quedarse corto y rescatar que sobrestimar.",
-   "p": "No aprobado en niños. Mismo principio de conversión con reducción del 50 % (otras fuentes).",
-   "f": "Etiqueta FDA (DailyMed); relación de potencia: Rodieux et al. 2022"
+   "a": "Convierte la dosis diaria total del opioide actual a hidromorfona con una tabla de equivalencias y redúcela a la mitad por tolerancia cruzada incompleta; reparte el total en el número de dosis del intervalo. Es más seguro quedarse corto y rescatar que sobrestimar.\nEquivalencias: hidromorfona 1,5 mg parenteral = 7,5 mg oral = morfina 10 mg parenteral = 30 mg oral (Manual MSD; SCCM PAD 2013). Factor MME de la hidromorfona oral: 5 (CDC 2022).",
+   "p": "No aprobado en niños en EE. UU. (etiqueta; Rodieux 2022). No hay una regla pediátrica de conversión validada. La razón hidromorfona:morfina parenteral en niños se estimó en cerca de 1:5 en un estudio pequeño con PCA (Rodieux 2022). En UCI pediátrica, al pasar de infusión de fentanilo a hidromorfona con la equivalencia 0,1 mg de fentanilo = 1,5 mg de hidromorfona, la dosis final fue en mediana el 86 % de la calculada (rango intercuartílico 67 a 100 %; Harkin 2021, retrospectivo, 36 niños).",
+   "f": "Etiqueta FDA (DailyMed); Manual MSD; SCCM PAD 2013; CDC 2022; Rodieux 2022; Harkin 2021"
   },
   {
    "i": "Retiro del opioide en paciente con dependencia física",
@@ -169,7 +180,47 @@
    "t": "Rodieux F, et al. Hydromorphone prescription for pain in children: what place in clinical practice? (Frontiers in Pediatrics, 2022; PMC9083226)",
    "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9083226/",
    "b": "dosis pediátricas IV, oral, PCA e infusión recopiladas de varias referencias; relación de potencia con morfina"
+  },
+  {
+   "t": "Barr J y col. Guía de dolor, agitación y delirio en UCI del adulto (SCCM, Crit Care Med 2013), tabla 3 de opioides",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "equianalgesia, bolos e infusiones de fentanilo, hidromorfona, morfina, metadona y remifentanilo en UCI"
+  },
+  {
+   "t": "Craft J. Patient-controlled analgesia: is it worth the painful prescribing process? (Proc Bayl Univ Med Cent 2010;23:434-8), tabla 1 con dosis recomendadas por ISMP 2009",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2943461",
+   "b": "PCA de morfina e hidromorfona en adultos: bolo, bloqueo, basal, tope de 4 h y carga"
+  },
+  {
+   "t": "Stewart D. Pearls and pitfalls of patient-controlled analgesia (US Pharmacist 2017;42(3):HS24-HS27)",
+   "u": "https://uspharmacist.com/article/pearls-and-pitfalls-of-patientcontrolled-analgesia",
+   "b": "PCA de fentanilo (bolo y bloqueo) y recomendación de no usar infusión basal en pacientes sin opioides"
+  },
+  {
+   "t": "Opioid Infusion (Children's Pain Management Service, Royal Children's Hospital Melbourne, jul 2026)",
+   "u": "https://rch.org.au/anaes/pain_management/Opioid_Infusion",
+   "b": "infusiones pediátricas de morfina, fentanilo e hidromorfona: preparación por peso, carga, rango y bolos"
+  },
+  {
+   "t": "Patient Controlled Analgesia PCA (Children's Pain Management Service, Royal Children's Hospital Melbourne, jul 2026)",
+   "u": "https://rch.org.au/anaes/pain_management/Patient_Controlled_Analgesia_PCA",
+   "b": "PCA pediátrica de morfina, fentanilo e hidromorfona por peso"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Dowell D y col. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States 2022 (MMWR Recomm Rep 2022;71(3):1-95), tabla de equivalentes de morfina (MME)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36327391/",
+   "b": "factores de conversión a miligramos equivalentes de morfina oral"
+  },
+  {
+   "t": "Harkin M y col. Conversion From Continuous Infusion Fentanyl to Continuous Infusion Hydromorphone in the Pediatric Intensive Care Unit (Ann Pharmacother 2021;55:1439)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33745290/",
+   "b": "Conversión de fentanilo a hidromorfona en UCI pediátrica: mediana 86 % de la dosis equianalgésica"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

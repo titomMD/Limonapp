@@ -29,8 +29,8 @@
  "ind": [
   {
    "i": "Conversión a ritmo sinusal de la taquicardia supraventricular paroxística, incluida la asociada a vías accesorias (síndrome de Wolff-Parkinson-White), tras intentar maniobras vagales",
-   "a": "6 mg IV en bolo rápido (1 a 2 s); si la TSV persiste a los 1 a 2 min, 12 mg en bolo rápido; los 12 mg se pueden repetir una vez más. No se recomiendan dosis únicas mayores de 12 mg. Con dipiridamol, carbamazepina o acceso venoso central, o en trasplantados cardíacos, se suele empezar con 3 mg (otras fuentes, sin verificar).",
-   "p": "Menos de 50 kg: 0,05 a 0,1 mg/kg IV en bolo rápido (central o periférico) con lavado de solución salina; si persiste a los 1 a 2 min, sube de 0,05 a 0,1 mg/kg en cada dosis hasta la conversión, máximo 0,3 mg/kg por dosis. 50 kg o más: dosis de adulto. El algoritmo PALS de la AHA usa 0,1 mg/kg (máximo 6 mg) y, si no convierte, 0,2 mg/kg (máximo 12 mg) (AHA, sin verificar aquí).",
+   "a": "6 mg IV en bolo rápido (1 a 2 s); si la TSV persiste a los 1 a 2 min, 12 mg en bolo rápido; los 12 mg se pueden repetir una vez más. No se recomiendan dosis únicas mayores de 12 mg (etiqueta). AHA 2025: 6 mg en bolo rápido con lavado de SSN y luego 12 mg si hace falta. Con catéter venoso central o en trasplantados cardíacos, 1 mg IV puede bastar para terminar la taquicardia (AHA 2025). El dipiridamol potencia su efecto y las metilxantinas (cafeína, teofilina) lo reducen (etiqueta).",
+   "p": "Etiqueta, menos de 50 kg: 0,05 a 0,1 mg/kg IV en bolo rápido (central o periférico) con lavado de solución salina; si persiste a los 1 a 2 min, sube de 0,05 a 0,1 mg/kg en cada dosis hasta la conversión, máximo 0,3 mg/kg por dosis. 50 kg o más: dosis de adulto.\nAHA PALS 2025: primera dosis 0,1 mg/kg (máximo 6 mg) en bolo rápido con lavado; si no convierte, 0,2 mg/kg (máximo 12 mg).",
    "k": {
     "lo": 0.05,
     "hi": 0.1,
@@ -38,17 +38,19 @@
     "maxd": "0,3 mg/kg por dosis y nunca más de 12 mg"
    },
    "pr": "Sin diluir, en bolo lo más proximal posible (vena antecubital), seguido de inmediato de un lavado rápido con solución salina (10 a 20 mL en adulto). Usa una llave de tres vías con las dos jeringas. Monitor y desfibrilador listos.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed) y algoritmos AHA 2025 (adulto y PALS)"
   },
   {
    "i": "Taquicardia de complejo ancho regular y monomórfica, como prueba diagnóstica y terapéutica si se sospecha TSV con aberrancia (uso fuera de etiqueta, según AHA soporte vital avanzado)",
-   "a": "Mismo esquema: 6 mg y luego 12 mg en bolo rápido (sin verificar). Nunca en taquicardia irregular de complejo ancho (FA preexcitada): puede acelerar la conducción por la vía accesoria.",
-   "f": "AHA (sin verificar)"
+   "a": "Solo si es regular y monomórfica: 6 mg IV en bolo rápido con lavado de SSN y luego 12 mg si hace falta (algoritmo AHA 2025). Nunca en taquicardia irregular o polimórfica de complejo ancho (FA preexcitada): puede acelerar la conducción por la vía accesoria o degenerar en FV. Alternativas en la TV estable: procainamida 20 a 50 mg/min hasta suprimir la arritmia (máximo 17 mg/kg; mantenimiento 1 a 4 mg/min) o amiodarona 150 mg en 10 min y luego 1 mg/min por 6 h (AHA 2025).",
+   "f": "Algoritmos AHA 2025 de taquicardia (adulto y PALS)",
+   "p": "AHA PALS 2025: misma dosis que en la TSV (0,1 mg/kg, máximo 6 mg; luego 0,2 mg/kg, máximo 12 mg) solo si el ritmo es regular y el QRS monomórfico."
   },
   {
    "i": "Estrés farmacológico en imagen de perfusión miocárdica (otra presentación, Adenoscan)",
-   "a": "Infusión de 140 mcg/kg/min durante 6 min (dosis total 0,84 mg/kg), con el radiotrazador a los 3 min (sin verificar).",
-   "f": "Etiqueta de Adenoscan (sin verificar)"
+   "a": "0,14 mg/kg/min (140 mcg/kg/min) en infusión IV periférica continua por 6 min (dosis total 0,84 mg/kg). Inyecta el talio-201 a la mitad de la infusión (a los 3 min), lo más cerca posible del acceso venoso. Suspende metilxantinas (cafeína, teofilina, aminofilina) y dipiridamol al menos 5 vidas medias antes (etiqueta).",
+   "f": "Etiqueta FDA de adenosina para infusión (DailyMed, Hospira 2024)",
+   "pr": "Viales de 60 mg/20 mL y 90 mg/30 mL (3 mg/mL), sin diluir, por bomba. Ejemplo: 70 kg a 3,3 mL/min (etiqueta)."
   }
  ],
  "aj": {
@@ -101,7 +103,7 @@
   "Vial 12 mg/4 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -110,9 +112,29 @@
    "t": "Etiqueta de adenosina inyectable (DailyMed, ProPharma Distribution, act. ene 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48d72391-b3d4-bd97-e063-6294a90a9d6f",
    "b": "indicación, dosis adulto y pediátrica, administración, contraindicaciones, advertencias, interacciones, farmacocinética, presentación"
+  },
+  {
+   "t": "Adenosina inyectable para infusión (estrés farmacológico), etiqueta FDA (DailyMed, Hospira, ene 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fd858aa-f4ef-427b-a91c-c860cd27da9d",
+   "b": "0,14 mg/kg/min por 6 min, talio a mitad de infusión, interacciones"
+  },
+  {
+   "t": "Algoritmo de taquicardia con pulso del adulto, AHA 2025 (descripción textual, jul 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Tachyarrhythmia-LngDscrp-250726-Ed.pdf?sc_lang=en",
+   "b": "adenosina 6 y 12 mg, solo regular y monomórfica en QRS ancho; procainamida y amiodarona"
+  },
+  {
+   "t": "Algoritmo de taquiarritmia PALS, AHA 2025 (descripción textual, jul 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-PALS-Tachyarrhythmia-LngDscrp-250729-Ed.pdf?sc_lang=en",
+   "b": "adenosina 0,1 mg/kg (máx 6 mg) y 0,2 mg/kg (máx 12 mg)"
+  },
+  {
+   "t": "Part 9: Adult Advanced Life Support, 2025 AHA Guidelines (Circulation 2025;152:S538)",
+   "u": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+   "b": "1 mg IV puede bastar con catéter central o trasplante cardíaco"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Adenosina» une «adenina» (del griego aden, glándula, porque se aisló del páncreas) y «ribosa» (azúcar, con el sufijo -osina de los nucleósidos).",
  "pk": {
   "abs": "Solo IV en bolo rápido",

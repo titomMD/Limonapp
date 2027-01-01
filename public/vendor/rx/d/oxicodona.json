@@ -33,9 +33,15 @@
  "ind": [
   {
    "i": "Dolor agudo lo bastante intenso como para requerir un opioide cuando otras opciones no bastan (liberación inmediata)",
-   "a": "Pacientes sin tolerancia a opioides: 5 a 15 mg VO cada 4 a 6 h según necesidad, con la menor dosis eficaz; titular según respuesta. Para suspender tras uso prolongado: bajar 10 a 25 % de la dosis diaria cada 2 a 4 semanas.",
-   "p": "La etiqueta de liberación inmediata dice que la seguridad y eficacia en niños no se han evaluado.",
-   "f": "Etiqueta FDA (oxicodona tabletas, rev 06/2026)"
+   "a": "Pacientes sin tolerancia a opioides: 5 a 15 mg VO cada 4 a 6 h según necesidad, con la menor dosis eficaz; titular según respuesta. Para suspender tras uso prolongado: bajar 10 a 25 % de la dosis diaria cada 2 a 4 semanas.\nEquivalencia: 20 mg de oxicodona oral ≈ 30 mg de morfina oral (Manual MSD); factor MME 1,5 (CDC 2022).",
+   "p": "La etiqueta de liberación inmediata dice que la seguridad y eficacia en niños no se han evaluado.\nUso pediátrico en urgencias (Perth Children's Hospital, ago 2025):\n- 6 a 12 meses: 0,05 a 0,1 mg/kg VO cada 4 h.\n- Más de 1 año a 18 años: 0,1 a 0,2 mg/kg VO cada 4 h.\n- Dosis inicial máxima: 5 a 10 mg.\n- Dolor intenso tras amigdalectomía o adenoidectomía (1 a 18 años): 0,05 a 0,1 mg/kg (máximo 5 mg) cada 6 h según necesidad, solo con indicación del anestesiólogo.\n- Dar más a menudo que cada 4 h requiere indicación de dolor agudo, paliativos u oncología.",
+   "f": "Etiqueta FDA (oxicodona tabletas, rev 06/2026); pediatría: Perth Children's Hospital (ago 2025); Manual MSD; CDC 2022",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.2,
+    "int": "VO cada 4 h (1 a 18 años)",
+    "maxd": "5 a 10 mg por dosis inicial (PCH)"
+   }
   },
   {
    "i": "Dolor intenso que requiere opioide diario, continuo y prolongado (liberación prolongada; no para uso según necesidad)",
@@ -109,9 +115,24 @@
    "t": "Etiqueta de OxyContin (FDA, Purdue, rev 10/2019)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022272s043lbl.pdf",
    "b": "dosis de liberación prolongada en adultos y en mayores de 11 años tolerantes, conversión, falla hepática y renal, ancianos"
+  },
+  {
+   "t": "Analgesia, Emergency Department Guidelines (Perth Children's Hospital, revisión ago 2025)",
+   "u": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Analgesia",
+   "b": "morfina IV en bolos, oxicodona oral y fentanilo intranasal en niños"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Dowell D y col. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States 2022 (MMWR Recomm Rep 2022;71(3):1-95), tabla de equivalentes de morfina (MME)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36327391/",
+   "b": "factores de conversión a miligramos equivalentes de morfina oral"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N02AA05"

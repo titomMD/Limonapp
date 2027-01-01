@@ -1,0 +1,118 @@
+{
+ "id": "zonisamida",
+ "n": "Zonisamida",
+ "g": [
+  "Zonisamida",
+  "Zonegran",
+  "Zonisade"
+ ],
+ "atc": [
+  "N03AX15"
+ ],
+ "cl": "Antiepiléptico derivado de sulfonamida",
+ "mc": "canal_na",
+ "us": [
+  "conv"
+ ],
+ "es": [
+  "neuro"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "acidosis_met",
+  "ajuste_renal",
+  "teratogeno"
+ ],
+ "et": "De «zon-» (por el anillo benzisoxazol) y el sufijo «-amida» de su grupo sulfonamida.",
+ "mech": "Bloquea canales de sodio dependientes de voltaje y reduce las corrientes de calcio tipo T; además es un inhibidor débil de la anhidrasa carbónica, lo que explica la acidosis metabólica y los cálculos renales.",
+ "pk": {
+  "vm": "≈63 h en plasma (≈105 h en eritrocitos); 27 a 38 h con inductores enzimáticos",
+  "met": "Reducción por CYP3A4 a un metabolito de anillo abierto (SMAP) y N-acetilación",
+  "el": "Renal; depuración renal ≈3,5 mL/min. Con CrCl <20 mL/min el AUC sube ≈35 %"
+ },
+ "ind": [
+  {
+   "i": "Crisis parciales en adultos con epilepsia, tratamiento adyuvante (16 años o más)",
+   "a": "Inicio 100 mg al día. A las 2 semanas, 200 mg al día por al menos 2 semanas; luego 300 mg y después 400 mg al día, manteniendo cada escalón al menos 2 semanas (tarda hasta 2 semanas en llegar al estado estable). Una o dos tomas al día, con o sin comida, cápsulas enteras. Rango estudiado 100 a 600 mg al día; no hubo más beneficio por encima de 400 mg al día y hay poca experiencia por encima de 600 mg. En enfermedad renal o hepática titula más despacio y vigila más; evítala si la TFG estimada es <50 mL/min.",
+   "p": "No establecida en menores de 16 años (etiqueta FDA). En niños es mayor el riesgo de oligohidrosis con hipertermia y de acidosis metabólica.",
+   "f": "Etiqueta FDA (DailyMed, Zonegran)"
+  }
+ ],
+ "aj": {
+  "r": "No la uses si la TFG estimada es <50 mL/min (etiqueta). Con CrCl <20 mL/min el AUC sube ≈35 %; titula más lento y vigila.",
+  "h": "Usa con precaución: titulación más lenta y controles más frecuentes.",
+  "e": "Teratógena en varias especies animales a exposiciones iguales o menores que las humanas. Recomienda anticoncepción eficaz. Vigila al recién nacido por acidosis metabólica transitoria. Registro NAAED.",
+  "l": "Se excreta en la leche: decide entre suspender la lactancia o el fármaco."
+ },
+ "ci": [
+  "Hipersensibilidad a las sulfonamidas o a la zonisamida"
+ ],
+ "fr": [
+  "Somnolencia y mareo",
+  "Pérdida de apetito"
+ ],
+ "gr": [
+  "Acidosis metabólica hiperclorémica (sin brecha aniónica), incluso desde 25 mg/día",
+  "Oligohidrosis e hipertermia, a veces golpe de calor, sobre todo en niños",
+  "Litiasis renal (≈4 % de los adultos)",
+  "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica",
+  "Ideación y conducta suicida",
+  "Miopía aguda con glaucoma de ángulo cerrado",
+  "Hiperamonemia con encefalopatía (más con valproato o topiramato)"
+ ],
+ "it": [
+  [
+   "Topiramato, acetazolamida, diclorfenamida",
+   "Suman acidosis, hiperamonemia y riesgo de cálculos"
+  ],
+  [
+   "Ácido valproico",
+   "Más hiperamonemia y encefalopatía"
+  ],
+  [
+   "Inductores (fenitoína, carbamazepina, fenobarbital, rifampicina)",
+   "Bajan la zonisamida (vida media 27 a 38 h)"
+  ],
+  [
+   "Alcohol y depresores del SNC",
+   "Más sedación"
+  ],
+  [
+   "Sustratos de la glucoproteína P (digoxina, quinidina)",
+   "Inhibición débil de P-gp; vigila"
+  ]
+ ],
+ "mon": [
+  "Bicarbonato sérico basal y periódico",
+  "Temperatura y sudoración en clima caliente, sobre todo en niños",
+  "Hidratación abundante (previene cálculos)",
+  "Piel; ánimo e ideación suicida"
+ ],
+ "pre": "Es una sulfonamida: pregunta por alergia a sulfas. Si la acidosis persiste, baja la dosis, retírala gradualmente o da álcali.",
+ "pres": [
+  "Cápsulas 25 y 100 mg",
+  "Suspensión oral (Zonisade, EE. UU.)"
+ ],
+ "com": [
+  "Zonegran"
+ ],
+ "pe": [
+  "Vida media de ≈63 h: se puede dar una vez al día, pero cada cambio tarda 2 semanas en estabilizarse.",
+  "Tomar mucha agua reduce el riesgo de cálculos renales."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Zonegran cápsulas (DailyMed, revisada 11/2023; página actualizada 23 sep 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d12de43e-3ac3-4335-bc85-70d7366a91eb",
+   "b": "indicación, titulación, función renal, contraindicación por sulfonamidas, advertencias, farmacocinética, interacciones, embarazo"
+  }
+ ],
+ "rev": "2027-01-01"
+}

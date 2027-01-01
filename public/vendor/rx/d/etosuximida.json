@@ -1,0 +1,124 @@
+{
+ "id": "etosuximida",
+ "n": "Etosuximida",
+ "g": [
+  "Etosuximida",
+  "Zarontin",
+  "Ethosuximide"
+ ],
+ "atc": [
+  "N03AD01"
+ ],
+ "cl": "Antiepiléptico succinimida, específico para las ausencias",
+ "mc": "ca_t",
+ "us": [
+  "conv"
+ ],
+ "es": [
+  "neuro",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "neutropenia"
+ ],
+ "et": "De «etil» y «succinimida»: es una succinimida con un grupo etilo y uno metilo.",
+ "mech": "Bloquea los canales de calcio tipo T de las neuronas talamocorticales, que generan el ritmo de punta-onda de 3 Hz de las crisis de ausencia. Por eso sirve para ausencias pero no para crisis tonicoclónicas.",
+ "pk": {
+  "el": "Se elimina por hemodiálisis (útil en sobredosis); cruza la placenta y pasa a la leche"
+ },
+ "ind": [
+  {
+   "i": "Epilepsia de ausencias (petit mal)",
+   "a": "6 años o más y adultos: inicio 500 mg al día. Sube 250 mg al día cada 4 a 7 días hasta controlar las crisis con el mínimo de efectos adversos. Dosis mayores de 1,5 g al día, en tomas divididas, solo con supervisión estricta. En la mayoría de los pacientes pediátricos la dosis óptima es 20 mg/kg/día, con niveles promedio de 40 a 100 mcg/mL. Se puede combinar con otros antiepilépticos cuando coexisten otras crisis.",
+   "p": "3 a 6 años: inicio 250 mg al día; mismos aumentos (etiqueta). Guía SCHN: 10 a 15 mg/kg/día en 2 tomas, subir cada semana, meta ≈20 mg/kg/día; por encima de 30 mg/kg/día puede ser eficaz pero da más síntomas digestivos; el cálculo por kg aplica hasta 30 a 40 kg; máximo 1.500 mg al día en adolescentes mayores y adultos. En el ensayo de Glauser (NEJM 2010) la etosuximida y el valproato fueron más eficaces que la lamotrigina, y la etosuximida dio menos problemas de atención.",
+   "k": {
+    "lo": 5,
+    "hi": 10,
+    "int": "cada 12 h (inicio 10 a 15 mg/kg/día, meta ≈20 mg/kg/día; guía SCHN)",
+    "maxd": "1.500 mg/día sin supervisión estricta"
+   },
+   "pr": "Vía oral. Retiro siempre gradual: la suspensión brusca puede causar estatus de ausencias.",
+   "f": "Etiqueta FDA (Zarontin); guía SCHN 2026; NEJM 2010"
+  }
+ ],
+ "aj": {
+  "r": "La etiqueta revisada no da un ajuste específico; se elimina por hemodiálisis.",
+  "e": "Cruza la placenta; se han informado defectos congénitos sin causalidad demostrada. No suspendas bruscamente si previene crisis mayores. Registro NAAED.",
+  "l": "Pasa a la leche; úsala en la lactancia solo si el beneficio supera claramente el riesgo."
+ },
+ "ci": [
+  "Hipersensibilidad a las succinimidas"
+ ],
+ "fr": [
+  "Síntomas digestivos dependientes de la dosis (dolor abdominal, náuseas)",
+  "Hipo",
+  "Somnolencia o letargia",
+  "Exantema y artralgias"
+ ],
+ "gr": [
+  "Discrasias sanguíneas, algunas mortales",
+  "Lupus eritematoso sistémico",
+  "Síndrome de Stevens-Johnson (suele aparecer en los primeros 28 días)",
+  "DRESS",
+  "Ideación y conducta suicida",
+  "Estatus de ausencias con la suspensión brusca"
+ ],
+ "it": [
+  [
+   "Ácido valproico",
+   "Puede subir o bajar los niveles de etosuximida"
+  ],
+  [
+   "Fenitoína",
+   "La etosuximida puede subir la fenitoína"
+  ],
+  [
+   "Otros antiepilépticos",
+   "Puede hacer falta medir sus niveles"
+  ]
+ ],
+ "mon": [
+  "Hemograma periódico y ante fiebre o dolor de garganta",
+  "Niveles séricos: 40 a 100 mcg/mL",
+  "Piel en el primer mes",
+  "Ánimo e ideación suicida"
+ ],
+ "pre": "Suspende al primer signo de exantema que no sea claramente de otra causa y no la reinicies si sospechas Stevens-Johnson.",
+ "pres": [
+  "Cápsulas 250 mg",
+  "Solución o jarabe 250 mg/5 mL (50 mg/mL)"
+ ],
+ "com": [
+  "Zarontin"
+ ],
+ "pe": [
+  "Es de primera línea en la epilepsia de ausencias infantil junto con el valproato (NEJM 2010).",
+  "No protege contra crisis tonicoclónicas: si coexisten, necesita otro antiepiléptico."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Zarontin cápsulas (DailyMed, Pfizer, revisada 6/2023; actualizada 25 may 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e008f33-70a1-4bc6-b3a0-d45214418ab6",
+   "b": "dosis por edad, aumentos, 20 mg/kg/día y niveles, advertencias, interacciones, embarazo"
+  },
+  {
+   "t": "Ethosuximide, Epilepsy clinician handbook (Sydney Children's Hospitals Network, actualizado 25 jun 2026)",
+   "u": "https://www.schn.health.nsw.gov.au/epilepsy-clinician-handbook/medications/ethosuximide",
+   "b": "dosis pediátrica en mg/kg/día, efectos adversos, presentaciones"
+  },
+  {
+   "t": "Glauser TA et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med 2010;362:790-799",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/20200383/",
+   "b": "eficacia comparada y efectos sobre la atención"
+  }
+ ],
+ "rev": "2027-01-01"
+}

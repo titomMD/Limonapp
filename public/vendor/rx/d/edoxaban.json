@@ -1,0 +1,125 @@
+{
+ "id": "edoxaban",
+ "n": "Edoxabán",
+ "g": [
+  "Edoxabán",
+  "Edoxaban",
+  "Savaysa",
+  "Lixiana"
+ ],
+ "atc": [
+  "B01AF03"
+ ],
+ "cl": "Anticoagulante oral inhibidor directo del factor Xa",
+ "mc": "xa_directo",
+ "us": [
+  "anticoag"
+ ],
+ "es": [
+  "cardio",
+  "hemato",
+  "medint",
+  "neuro",
+  "onco"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "sangrado",
+  "ajuste_renal"
+ ],
+ "et": "De «-xabán», sufijo de los inhibidores directos del factor Xa (rivaroxabán, apixabán); «edo-» es prefijo de fantasía.",
+ "mech": "Inhibe de forma directa, selectiva y reversible el factor Xa libre y el unido al complejo protrombinasa, y así reduce la generación de trombina y la formación del coágulo.",
+ "pk": {
+  "abs": "Biodisponibilidad 62 %; pico en 1 a 2 h; la comida no cambia la exposición total",
+  "vm": "10 a 14 h",
+  "el": "La depuración renal es ≈50 % de la total; la hemodiálisis no lo remueve de forma significativa"
+ },
+ "ind": [
+  {
+   "i": "Fibrilación auricular no valvular: reducción del riesgo de ACV y embolia sistémica",
+   "a": "60 mg VO una vez al día.\nDepuración (mL/min) | Dosis\n>95 | No usar (menos eficaz: más ACV isquémico que con warfarina)\n>50 a 95 | 60 mg una vez al día\n15 a 50 | 30 mg una vez al día",
+   "p": "No establecido en niños.",
+   "f": "Etiqueta FDA (DailyMed, Savaysa)"
+  },
+  {
+   "i": "Trombosis venosa profunda y tromboembolia pulmonar, tratamiento (después de 5 a 10 días de anticoagulante parenteral)",
+   "a": "60 mg VO una vez al día, tras 5 a 10 días de heparina de bajo peso molecular o no fraccionada. Baja a 30 mg una vez al día si hay cualquiera de: depuración de creatinina 15 a 50 mL/min, peso ≤60 kg o uso de ciertos inhibidores de la glucoproteína P.",
+   "p": "No establecido: el estudio pediátrico (del nacimiento a menores de 18 años) no demostró eficacia.",
+   "f": "Etiqueta FDA (DailyMed, Savaysa)"
+  },
+  {
+   "i": "Tromboembolia venosa asociada a cáncer (ensayo Hokusai VTE Cancer)",
+   "a": "Heparina de bajo peso molecular por al menos 5 días y luego edoxabán 60 mg VO una vez al día, por al menos 6 y hasta 12 meses. Fue no inferior a la dalteparina en recurrencia más sangrado mayor: menos recurrencia (7,9 % frente a 11,3 %) pero más sangrado mayor (6,9 % frente a 4,0 %).",
+   "f": "Hokusai VTE Cancer (Raskob et al., N Engl J Med 2018)"
+  },
+  {
+   "i": "Cambios de anticoagulante y manejo perioperatorio",
+   "a": "- De warfarina a edoxabán: suspende la warfarina e inicia edoxabán cuando el INR sea ≤2,5.\n- De otro anticoagulante oral o de HBPM: inicia edoxabán a la hora de la siguiente dosis programada.\n- De heparina no fraccionada en infusión: suspende la infusión e inicia edoxabán 4 h después.\n- De edoxabán a warfarina: baja la dosis a la mitad (60 a 30 mg o 30 a 15 mg) e inicia la warfarina a la vez; mide el INR al menos cada semana justo antes de la dosis diaria y suspende el edoxabán cuando el INR sea estable ≥2.\n- Cirugía o procedimiento invasivo: suspende al menos 24 h antes; reinicia cuando haya hemostasia adecuada (el efecto empieza en 1 a 2 h).\n- Dosis olvidada: tómala ese mismo día lo antes posible y sigue el horario normal al día siguiente; no dupliques.",
+   "f": "Etiqueta FDA (DailyMed, Savaysa)"
+  }
+ ],
+ "prep": "Las tabletas pueden triturarse y mezclarse con 60 a 90 mL de agua o con compota de manzana, y darse por boca o por sonda gástrica.",
+ "aj": {
+  "r": "FA: no usar con depuración >95 mL/min; 30 mg/día con 15 a 50 mL/min. TEV: 30 mg/día con 15 a 50 mL/min. La etiqueta da dosis solo desde 15 mL/min.",
+  "h": "Child-Pugh A: sin ajuste. Child-Pugh B y C: no recomendado."
+ },
+ "ci": [
+  "Sangrado patológico activo"
+ ],
+ "fr": [
+  "Sangrado"
+ ],
+ "gr": [
+  "Sangrado grave, potencialmente mortal",
+  "Hematoma espinal o epidural con anestesia o punción neuroaxial (recuadro)",
+  "Más eventos isquémicos si se suspende antes de tiempo (recuadro)"
+ ],
+ "it": [
+  [
+   "Antiagregantes, AINE, ISRS e IRSN",
+   "Más riesgo de sangrado"
+  ],
+  [
+   "Inhibidores de la glucoproteína P",
+   "Más exposición; en TEV baja a 30 mg/día"
+  ]
+ ],
+ "mon": [
+  "Función renal (depuración de creatinina) antes de iniciar y periódicamente",
+  "Hemoglobina y signos de sangrado",
+  "Adherencia: la suspensión aumenta el riesgo trombótico"
+ ],
+ "ant": "No hay reversor específico para el edoxabán en la etiqueta. Protamina, vitamina K y ácido tranexámico no revierten su efecto. Se puede considerar concentrado de complejo protrombínico u otros procoagulantes, aunque no se han evaluado en estudios de desenlaces. La hemodiálisis no lo remueve.",
+ "pre": "Advertencias en recuadro: menor eficacia en FA con depuración >95 mL/min; más eventos isquémicos con la suspensión prematura; hematoma espinal o epidural. No recomendado con válvulas mecánicas, estenosis mitral moderada a grave ni síndrome antifosfolípido triple positivo.",
+ "pres": [
+  "Tabletas 15, 30 y 60 mg"
+ ],
+ "com": [
+  "Savaysa",
+  "Lixiana"
+ ],
+ "pe": [
+  "Es el único anticoagulante directo que pierde eficacia con riñones muy buenos (depuración >95 mL/min) en FA.",
+  "En TEV se inicia después de la heparina, no desde el primer día como rivaroxabán o apixabán."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Savaysa tabletas (DailyMed, Daiichi Sankyo, revisada 10/2023; actualizada 10 jul 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77d3400-56ad-11e3-949a-0800200c9a66",
+   "b": "dosis en FA y TEV, ajuste renal, peso y P-gp, transiciones, perioperatorio, recuadro, hepatopatía, reversión, farmacocinética"
+  },
+  {
+   "t": "Raskob GE et al. Edoxaban for the Treatment of Cancer-Associated Venous Thromboembolism. N Engl J Med 2018",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29231094/",
+   "b": "esquema HBPM 5 días y luego 60 mg/día por 6 a 12 meses; recurrencia y sangrado mayor"
+  }
+ ],
+ "rev": "2027-01-01"
+}

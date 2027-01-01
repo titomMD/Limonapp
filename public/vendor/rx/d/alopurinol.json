@@ -58,8 +58,8 @@
   {
    "i": "Errores congénitos del metabolismo de purinas, como déficit de HPRT o de APRT (fuera de etiqueta)",
    "a": "No aplica.",
-   "p": "Lo define el especialista. Datos de series:\n- Déficit de HPRT: media de 6,4 mg/kg al día. El exceso puede causar cálculos de xantina; ajustar con la oxipurina en orina.\n- Déficit de APRT: 25 a 200 mg al día (mediana 100 mg). Protege la función renal si se empieza en la infancia. (sin verificar)",
-   "f": "Series de casos (resumen previo con MediSearch, oct 2026; sin verificar en esta revisión)"
+   "p": "Lo define el especialista (uso fuera de etiqueta). Datos de series:\n- Déficit de HPRT (Lesch-Nyhan y parcial): media de 6,44 mg/kg al día en 18 pacientes españoles; normalizó el urato sérico, pero sube la xantina urinaria y hubo cálculos de xantina: ajusta la dosis con la excreción de oxipurinas en orina (Torres 2006).\n- Déficit de APRT en niños: mediana de 9 mg/kg al día en una cohorte francesa de 21 niños; la función renal se estabilizó o mejoró en todos a los 5 años (Harambat 2012).",
+   "f": "Series de casos (PubMed: Torres 2006; Harambat 2012)"
   },
   {
    "i": "Cálculos de oxalato de calcio recurrentes con hiperuricosuria",
@@ -135,7 +135,7 @@
   "Hidratación abundante: meta de diuresis ≥2 L al día."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -151,12 +151,17 @@
    "b": "dosis, ajuste renal, pediatría"
   },
   {
-   "t": "MediSearch (pediatría y guías, 28 oct 2026)",
-   "u": "https://medisearch.io/share/5Ze194iSMqoZ4qg8F7XAJ7",
-   "b": "pediatría, guías EAU/ESPU, series"
+   "t": "Torres RJ et al. Alopurinol en síndrome de Lesch-Nyhan y déficit parcial de HPRT (Nucleosides Nucleotides Nucleic Acids 2006)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/17065067/",
+   "b": "dosis media 6,44 mg/kg/día; cálculos de xantina"
+  },
+  {
+   "t": "Harambat J et al. Déficit de APRT en niños (Pediatr Nephrol 2012)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22212387/",
+   "b": "mediana 9 mg/kg/día; función renal estable"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "M04AA01"

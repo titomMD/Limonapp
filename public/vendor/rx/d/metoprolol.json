@@ -67,10 +67,10 @@
    "f": "Etiqueta FDA (Toprol-XL)"
   },
   {
-   "i": "Control de frecuencia en fibrilación auricular (uso habitual, no figura en esta etiqueta)",
-   "a": "2,5 a 5 mg IV lento en 2 min, repetible cada 5 min hasta 15 mg (guías AHA/ACC de fibrilación auricular; sin verificar). VO: tartrato 25 a 100 mg cada 12 h. (sin verificar)",
+   "i": "Control de frecuencia en fibrilación o flutter auricular (uso de guía, ACC/AHA/ACCP/HRS 2023; no figura en la etiqueta)",
+   "a": "IV (tartrato): 2,5 a 5 mg en bolo en 2 min, hasta 3 dosis (la guía no fija el intervalo; en el infarto la etiqueta separa los bolos unos 2 min), vigilando presión y frecuencia.\nVO: tartrato 25 a 200 mg cada 12 h; succinato de liberación prolongada 50 a 400 mg al día en una toma o repartido en dos.\nEvitar en falla cardíaca descompensada, hipotensión o preexcitación (Wolff-Parkinson-White).",
    "p": "No establecida.",
-   "f": "AHA/ACC (sin verificar)"
+   "f": "Guía ACC/AHA/ACCP/HRS 2023 de fibrilación auricular (tabla 21)"
   }
  ],
  "aj": {
@@ -152,7 +152,7 @@
   "El tartrato (liberación inmediata) y el succinato (prolongada) no son intercambiables mg por mg en el horario."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -171,9 +171,14 @@
    "t": "Toprol-XL (metoprolol succinato) información para prescribir (FDA, rev. 3/2023)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019962s050s052lbl.pdf",
    "b": "dosis de succinato en hipertensión adulta y pediátrica, angina y falla cardíaca, cambio desde tartrato, hepático, contraindicaciones"
+  },
+  {
+   "t": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation (Joglar y cols., J Am Coll Cardiol 2024;83:109), tabla 21",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T21",
+   "b": "metoprolol IV 2,5 a 5 mg en 2 min hasta 3 dosis; tartrato VO 25 a 200 mg cada 12 h; succinato 50 a 400 mg al día"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "C07AB02"

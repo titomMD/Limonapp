@@ -1,0 +1,174 @@
+{
+ "id": "benznidazol",
+ "n": "Benznidazol",
+ "g": [
+  "Benznidazol",
+  "benznidazole",
+  "Abarax",
+  "Radanil",
+  "Rochagan"
+ ],
+ "atc": [
+  "P01CA02"
+ ],
+ "cl": "Antiparasitario nitroimidazólico (tripanocida)",
+ "mc": "nitroimidazol",
+ "us": [
+  "parasitos"
+ ],
+ "es": [
+  "infecto",
+  "pediatria",
+  "neonato",
+  "cardio",
+  "medint",
+  "famil"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "teratogeno",
+  "neutropenia"
+ ],
+ "et": "El nombre describe su estructura: grupo benc(ilo) más un 2-nitroimidazol (N-bencil-2-nitroimidazol-1-acetamida).",
+ "mech": "Profármaco que las nitrorreductasas del Trypanosoma cruzi reducen a metabolitos reactivos; estos se unen al ADN, las proteínas y los lípidos del parásito y lo matan. Actúa sobre las formas circulantes (tripomastigotes) y tisulares (amastigotes). Es más eficaz en la fase aguda, la congénita y la crónica reciente en niños.",
+ "pk": {
+  "abs": "Oral; la comida grasa no cambia la absorción",
+  "vm": "≈13 h",
+  "met": "Nitrorreducción y glucuronidación",
+  "el": "Renal y fecal; unión a proteínas 44 a 60 %"
+ },
+ "ind": [
+  {
+   "i": "Enfermedad de Chagas aguda (incluida la transmisión oral y por transfusión)",
+   "a": "OPS 2018: >40 kg, 5 a 7 mg/kg/día VO en 2 a 3 tomas por 60 días. Guía MinSalud Colombia 2010: adultos en general 5 mg/kg/día en 2 o 3 tomas por 60 días; dosis máxima 300 mg al día (en >60 kg se puede prolongar el curso para no pasar de 300 mg/día).\nInicio escalonado para tolerancia (MinSalud): día 1 un cuarto de la dosis, días 2 y 3 la mitad, desde el día 4 la dosis completa.",
+   "p": "OPS 2018: ≤40 kg, 7,5 a 10 mg/kg/día en 2 a 3 tomas por 60 días. MinSalud: los niños toleran hasta 10 mg/kg/día.\nEtiqueta FDA (2 a 12 años): 5 a 8 mg/kg/día en 2 tomas cada 12 h por 60 días, por bandas de peso:\nPeso | Dosis cada 12 h\n<15 kg | 50 mg\n15 a <20 kg | 62,5 mg\n20 a <30 kg | 75 mg\n30 a <40 kg | 100 mg\n40 a <60 kg | 150 mg\n≥60 kg | 200 mg",
+   "k": {
+    "lo": 2.5,
+    "hi": 5,
+    "int": "cada 12 h por 60 días (5 a 10 mg/kg/día)",
+    "maxd": "300 mg/día (MinSalud)"
+   },
+   "pr": "Tomar después de las comidas. Tabletas de 100 mg divisibles en mitades o cuartos; para niños se puede hacer una suspensión en agua (etiqueta).",
+   "f": "OPS 2018 (síntesis en Rev Panam Salud Publica 2020); MinSalud Colombia 2010; etiqueta FDA"
+  },
+  {
+   "i": "Chagas congénito (recién nacido o lactante)",
+   "a": "No aplica.",
+   "p": "OPS 2018: 10 mg/kg/día VO en 2 a 3 tomas por 60 días (primera elección).\nMinSalud 2010: iniciar 5 mg/kg/día y subir progresivamente en 6 días hasta 10 mg/kg/día, por 60 días, después de las comidas.",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "cada 12 h por 60 días (10 mg/kg/día)",
+    "maxd": "10 mg/kg/día"
+   },
+   "f": "OPS 2018; MinSalud Colombia 2010"
+  },
+  {
+   "i": "Chagas crónico reciente en niños y crónico en mujeres en edad fértil (antes del embarazo)",
+   "a": "OPS 2018 (crónica reciente): >40 kg, 5 mg/kg/día en 2 a 3 tomas por 60 días. Se recomienda tratar a las mujeres en edad fértil con infección crónica para prevenir la transmisión congénita (con anticoncepción durante el tratamiento).",
+   "p": "OPS 2018: ≤40 kg, 7,5 mg/kg/día en 2 a 3 tomas por 60 días. Etiqueta FDA (2 a 12 años): 5 a 8 mg/kg/día cada 12 h por 60 días.",
+   "k": {
+    "lo": 2.5,
+    "hi": 3.75,
+    "int": "cada 12 h por 60 días (5 a 7,5 mg/kg/día)",
+    "maxd": "300 mg/día"
+   },
+   "f": "OPS 2018; etiqueta FDA"
+  },
+  {
+   "i": "Chagas crónico en adultos",
+   "a": "Sin daño de órgano: la OPS sugiere tratar (recomendación condicional) con 5 mg/kg/día en 2 a 3 tomas por 60 días, máximo 300 mg al día (MinSalud). Con cardiomiopatía u otro daño de órgano establecido: la OPS sugiere NO dar tratamiento tripanocida.",
+   "p": "No aplica.",
+   "f": "OPS 2018; MinSalud Colombia 2010"
+  },
+  {
+   "i": "Reactivación por inmunosupresión (VIH, trasplante) e infección accidental de laboratorio",
+   "a": "Reactivación: 5 mg/kg/día por 60 días, que se puede extender a 90. Infección accidental: 7 a 10 mg/kg/día por 10 días; 30 días si se sospecha carga parasitaria alta (MinSalud).",
+   "p": "Igual esquema por kg (MinSalud).",
+   "f": "MinSalud Colombia 2010"
+  }
+ ],
+ "aj": {
+  "r": "La etiqueta no da ajuste; la guía colombiana lo contraindica en trastornos renales graves.",
+  "h": "La guía colombiana lo contraindica en trastornos hepáticos graves; vigilar transaminasas.",
+  "e": "Contraindicado en el embarazo (guía colombiana). Puede causar daño fetal: prueba de embarazo antes de iniciar y anticoncepción eficaz durante el tratamiento y 5 días después (etiqueta).",
+  "l": "No se recomienda la lactancia durante el tratamiento (pasa a la leche, etiqueta).",
+  "g": "Más efectos adversos en adultos y mayores; usar 5 mg/kg/día."
+ },
+ "ci": [
+  "Hipersensibilidad al benznidazol u otros nitroimidazoles",
+  "Disulfiram en las últimas 2 semanas",
+  "Síndrome de Cockayne",
+  "Embarazo (guía colombiana)",
+  "Trastornos neurológicos, hepáticos o renales graves (guía colombiana)"
+ ],
+ "fr": [
+  "Dolor abdominal (25 %)",
+  "Rash (16 %), casi siempre entre los días 5 y 10",
+  "Pérdida de peso, anorexia",
+  "Cefalea, náuseas, vómito",
+  "Prurito, urticaria, eosinofilia"
+ ],
+ "gr": [
+  "Reacciones cutáneas graves: DRESS, necrólisis epidérmica tóxica, PEGA, eritema multiforme",
+  "Neuropatía periférica y parestesias (dosis dependiente; riesgo mayor con >8 mg/kg/día por >30 días o dosis total >15 a 18 g)",
+  "Neutropenia, granulocitopenia (días 20 a 30), trombocitopenia",
+  "Ageusia (suspender)",
+  "Hepatitis"
+ ],
+ "it": [
+  [
+   "Disulfiram",
+   "Reacciones psicóticas: contraindicado en las 2 semanas previas"
+  ],
+  [
+   "Alcohol",
+   "La etiqueta FDA dice que no se espera efecto antabús, pero la guía colombiana lo desaconseja: evitarlo"
+  ]
+ ],
+ "mon": [
+  "Hemograma con plaquetas, transaminasas, BUN y creatinina antes, al día 20 y al terminar (MinSalud)",
+  "Control semanal de tolerancia",
+  "Prueba de embarazo antes de iniciar",
+  "Serología o PCR de seguimiento según el programa"
+ ],
+ "pre": "Comienza de forma escalonada para mejorar la tolerancia. Suspende ante rash con fiebre, adenopatías o púrpura, ante síntomas neurológicos y ante ageusia. Anticoncepción eficaz en mujeres.",
+ "com": [
+  "Benznidazol (Exeltis, EE. UU.)",
+  "Abarax (Argentina)"
+ ],
+ "pe": [
+  "La fase aguda y la infección en niños son donde más funciona: tratarlos casi siempre.",
+  "Rash en la segunda semana es lo típico; granulocitopenia hacia el día 20 a 30.",
+  "En cardiomiopatía chagásica establecida la OPS sugiere no dar tripanocida."
+ ],
+ "pres": [
+  "Tabletas de 100 mg (ranuradas)",
+  "Tabletas de 12,5 mg (pediátricas)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Benznidazole tablets, prescribing information (DailyMed, Exeltis, rev. 12/2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8983d6a0-f63f-4f8e-bba4-38223f39e29b",
+   "b": "Indicación pediátrica, tabla de dosis por peso, contraindicaciones, advertencias, efectos adversos, farmacocinética"
+  },
+  {
+   "t": "OPS. Síntesis de evidencia: Guía para el diagnóstico y el tratamiento de la enfermedad de Chagas (Rev Panam Salud Publica 2020;44:e28; guía OPS 2018)",
+   "u": "https://scielosp.org/pdf/rpsp/2020.v44/e28/es",
+   "b": "A quién tratar y dosis por peso en fase aguda, congénita y crónica reciente"
+  },
+  {
+   "t": "Guía de atención clínica de la enfermedad de Chagas (Ministerio de la Protección Social de Colombia, OPS/OMS, 2010)",
+   "u": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guia%20de%20atencion%20clinica%20de%20chagas%202010.pdf",
+   "b": "Dosis en adultos y niños, tope de 300 mg/día, congénito, reactivación, accidente de laboratorio, monitoreo, contraindicaciones"
+  }
+ ],
+ "rev": "2027-01-01"
+}

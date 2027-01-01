@@ -1,0 +1,130 @@
+{
+ "id": "fomepizol",
+ "n": "Fomepizol",
+ "g": [
+  "fomepizole",
+  "4-metilpirazol",
+  "4-MP",
+  "Antizol",
+  "antídoto metanol",
+  "antídoto etilenglicol"
+ ],
+ "atc": [
+  "V03AB34"
+ ],
+ "cl": "Inhibidor competitivo de la alcohol deshidrogenasa (antídoto de alcoholes tóxicos)",
+ "mc": "inh_adh",
+ "us": [
+  "antidoto"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "pediatria",
+  "nefro"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "cyp"
+ ],
+ "et": "Fomepizol viene de 4-metilpirazol: «fome-» por metil y «-pizol» por el anillo pirazol.",
+ "mech": "Bloquea de forma competitiva la alcohol deshidrogenasa, la enzima que convierte el metanol en formaldehído y ácido fórmico (ceguera, acidosis) y el etilenglicol en glicolato y oxalato (acidosis, falla renal). Sin metabolitos tóxicos, el alcohol original se elimina lentamente por riñón, pulmón o diálisis. No elimina lo ya metabolizado: por eso la diálisis sigue indicada si hay acidosis grave o daño de órgano.",
+ "pk": {
+  "abs": "IV",
+  "vm": "Variable según la dosis (no calculada); induce su propio metabolismo a las 30 a 40 h",
+  "met": "Hígado (CYP), a 4-carboxipirazol (80 a 85 %)",
+  "el": "Renal como metabolitos; se dializa"
+ },
+ "ind": [
+  {
+   "i": "Intoxicación por etilenglicol o metanol, confirmada o sospechada (solo o con hemodiálisis)",
+   "a": "Carga: 15 mg/kg IV.\nMantenimiento: 12 h después, 10 mg/kg cada 12 h por 4 dosis.\nDespués: 15 mg/kg cada 12 h (sube porque el fármaco induce su propio metabolismo a las 48 h) hasta que el alcohol sea indetectable o <20 mg/dL, el paciente esté asintomático y el pH sea normal (etiqueta). Guía canadiense: máximo 1.500 mg por dosis; en obesidad usa el peso ideal.\nCuándo iniciar (guía canadiense): metanol ≥6 mmol/L (19,2 mg/dL), etilenglicol ≥3 mmol/L (18,6 mg/dL), o sospecha con acidosis metabólica y brecha osmolar >10 sin otra causa, mientras llegan los niveles.\nCon hemodiálisis (etiqueta):\nMomento | Qué hacer\nAl iniciar la diálisis | Si pasaron <6 h desde la última dosis, no dar; si ≥6 h, dar la siguiente dosis\nDurante la diálisis | Dosis cada 4 h\nAl terminar | <1 h desde la última dosis: nada; 1 a 3 h: mitad de la siguiente dosis; >3 h: la dosis siguiente\nFuera de diálisis | Siguiente dosis 12 h después de la última\nAlternativa durante diálisis (guía canadiense): 15 mg/kg de carga y luego 1 a 1,5 mg/kg/h en infusión. En terapia continua: 10 mg/kg cada 8 h.",
+   "p": "Etiqueta: seguridad y eficacia no establecidas en niños. Guía canadiense: misma dosis por kg que el adulto (15 mg/kg de carga, 10 mg/kg cada 12 h por 4 dosis, luego 15 mg/kg cada 12 h), máximo 1.500 mg por dosis; en obesidad, peso del percentil 95.",
+   "k": {
+    "lo": 15,
+    "hi": 15,
+    "int": "dosis de carga; luego 10 mg/kg cada 12 h por 4 dosis",
+    "maxd": "1.500 mg por dosis (guía canadiense)"
+   },
+   "pr": "Diluir en al menos 100 mL de SSN o DAD 5 % e infundir en 30 min. Nunca en bolo ni sin diluir (flebitis). Se solidifica por debajo de 25 °C: calienta el vial en la mano o con agua tibia. No uses jeringas de policarbonato. La dilución es estable 24 h.",
+   "f": "Etiqueta FDA (DailyMed, 2023); Guía canadiense de antídotos (CAP Québec, nov 2026)"
+  },
+  {
+   "i": "Intoxicación por otros sustratos de la alcohol deshidrogenasa (dietilenglicol, 1,4-butanodiol, éteres de glicol) con acidosis metabólica (uso fuera de etiqueta)",
+   "a": "Mismo esquema que en metanol y etilenglicol, caso por caso con el centro de toxicología. Suspender varias horas después de resolver la acidosis (guía canadiense).",
+   "p": "Mismo esquema por kg.",
+   "f": "Guía canadiense de antídotos (uso fuera de etiqueta)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste para uso corto (guía canadiense); se dializa, ver pauta con hemodiálisis.",
+  "h": "Sin datos que exijan ajuste para uso corto (guía canadiense).",
+  "e": "Sin estudios. Si la toxicidad esperada es importante, se usa: la alternativa, el etanol, tiene riesgo fetal conocido (guía canadiense).",
+  "l": "Se desconoce si pasa a la leche; precaución (etiqueta).",
+  "g": "Sin ajuste."
+ },
+ "ci": [
+  "Hipersensibilidad grave documentada al fomepizol u otros pirazoles"
+ ],
+ "fr": [
+  "Cefalea (14 %), náuseas (11 %)",
+  "Mareo, somnolencia y sabor metálico (6 %)",
+  "Flebitis si se da sin diluir"
+ ],
+ "gr": [
+  "Reacciones alérgicas (exantema, eosinofilia)",
+  "Elevación transitoria de transaminasas con dosis repetidas",
+  "Convulsiones, hipotensión (reportadas)"
+ ],
+ "it": [
+  [
+   "Etanol",
+   "Interacción descrita en la etiqueta (compiten por la misma enzima); no se combinan de rutina"
+  ],
+  [
+   "Fenitoína, carbamazepina, cimetidina, ketoconazol",
+   "Interacciones por CYP450 posibles"
+  ]
+ ],
+ "mon": [
+  "Niveles de metanol o etilenglicol; brecha osmolar y aniónica",
+  "Gases arteriales y pH cada pocas horas",
+  "Función renal, potasio, calcio (etilenglicol)",
+  "Fondo de ojo y agudeza visual (metanol)",
+  "Transaminasas y leucocitos si se prolonga"
+ ],
+ "ant": "No aplica.",
+ "pre": "No reemplaza la hemodiálisis cuando hay acidosis grave, falla renal, alteración visual o niveles muy altos. Asocia ácido folínico o fólico en metanol, y tiamina y piridoxina en etilenglicol (guía canadiense; ver sus fichas). Si no hay fomepizol, la alternativa es el etanol, con guía de toxicología. Suspender: metanol <6 mmol/L o etilenglicol <3 mmol/L sin acidosis; si hubo diálisis, mide 4 a 6 h después de terminarla (guía canadiense).",
+ "pres": [
+  "Solución inyectable de 1 g/mL, vial de 1,5 mL (1,5 g), sin conservante"
+ ],
+ "com": [
+  "Antizol",
+  "genéricos"
+ ],
+ "pe": [
+  "El fomepizol compra tiempo: detiene la fábrica de ácidos, pero no saca el ácido ya formado.",
+  "La dosis sube de 10 a 15 mg/kg después de 48 h porque el fármaco acelera su propio metabolismo.",
+  "Brecha osmolar alta con acidosis sin explicación: piensa en alcohol tóxico e inicia antes de tener el nivel."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Fomepizole injection, etiqueta FDA (DailyMed, ago 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1dea37fd-ec17-416e-b28e-980a87d49e1a",
+   "b": "carga, mantenimiento, pauta con hemodiálisis, criterios de suspensión, dilución, efectos adversos, farmacocinética, presentación"
+  },
+  {
+   "t": "Fomepizole, Guía canadiense de antídotos (Centre antipoison du Québec, nov 2026)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/fomepizole",
+   "b": "umbrales de inicio, dosis pediátrica, máximo 1.500 mg, obesidad, infusión en diálisis, terapia continua, embarazo, otros sustratos"
+  }
+ ],
+ "rev": "2027-01-01"
+}

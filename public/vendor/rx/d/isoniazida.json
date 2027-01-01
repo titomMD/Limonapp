@@ -52,16 +52,22 @@
    "f": "CDC (tratamiento de infección latente); etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Meningitis tuberculosa (parte del esquema de 12 meses, o del esquema intensivo corto de 6 meses en niños según OMS 2022)",
-   "a": "Esquema clásico: misma dosis diaria (5 mg/kg, máximo 300 mg) con rifampicina, pirazinamida y etambutol o etionamida, más corticoide. Algunas guías usan dosis más altas de rifampicina; la isoniazida se mantiene a dosis estándar en adultos (sin verificar).",
-   "p": "Esquema intensivo corto de la OMS (6 meses, HRZ-Eto): isoniazida 15 a 20 mg/kg al día, con rifampicina 22,5 a 30 mg/kg, pirazinamida 35 a 45 mg/kg y etionamida 17,5 a 22,5 mg/kg (OMS, módulo 5 de TB pediátrica; los valores de pirazinamida y etionamida sin verificar en la fuente abierta).",
-   "f": "OMS, manual operativo de TB en niños y adolescentes (tbksp.who.int)"
+   "i": "Meningitis tuberculosa (esquema de 9 a 12 meses, o esquema intensivo corto de 6 meses en niños según OMS 2022)",
+   "a": "Misma dosis diaria que la TB activa (5 mg/kg, máximo 300 mg). ATS/CDC/IDSA 2016: fase intensiva de 2 meses con isoniazida, rifampicina, pirazinamida y etambutol, y luego isoniazida más rifampicina por 7 a 10 meses más (la duración óptima no está definida). Corticoide adyuvante inicial con dexametasona o prednisolona, descendido en 6 a 8 semanas (recomendación fuerte).",
+   "p": "Esquema largo: mismas dosis diarias que en TB activa (10 mg/kg, rango 7 a 15), 12 meses.\nEsquema intensivo corto de la OMS (6 meses de HRZ-Eto): isoniazida 15 a 20 mg/kg al día (el extremo alto en niños pequeños), rifampicina 22,5 a 30 mg/kg, pirazinamida 32 a 44 mg/kg y etionamida 16 a 22 mg/kg, dados por bandas de peso.",
+   "f": "ATS/CDC/IDSA 2016 (Nahid y cols.); OMS, manual de TB en niños, módulo 5; Wasmann y cols., Front Pharmacol 2023"
   },
   {
-   "i": "Intoxicación por isoniazida (para saber reconocerla): convulsiones refractarias, acidosis metabólica con anión gap alto y coma",
-   "a": "Antídoto: piridoxina IV en dosis de gramo por gramo de isoniazida ingerida (etiqueta). Si la cantidad es desconocida, la práctica toxicológica usa 5 g IV en adultos (sin verificar en la etiqueta). Las benzodiacepinas ayudan a controlar las convulsiones.",
-   "p": "Piridoxina gramo por gramo de isoniazida ingerida; si la cantidad es desconocida, 70 mg/kg IV (máximo 5 g) según toxicología (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed), sección de sobredosis"
+   "i": "Intoxicación por isoniazida: convulsiones refractarias, acidosis metabólica con anión gap alto y coma (tratamiento con piridoxina)",
+   "a": "Cantidad conocida: piridoxina IV gramo por gramo de isoniazida ingerida (etiqueta). Cantidad desconocida: 5 g IV de piridoxina. La primera dosis en infusión lenta en 10 min (o hasta que cedan las convulsiones) y, si ya cedieron, el resto en 4 h; se puede repetir una vez la misma dosis si vuelven las convulsiones. Benzodiacepinas para las convulsiones. Si no hay piridoxina IV suficiente, consulta con el centro de toxicología (tabletas trituradas por sonda, o vía IM en casos seleccionados).",
+   "p": "Cantidad desconocida: 70 mg/kg IV de piridoxina (máximo 5 g), con la misma forma de infusión; repetible una vez.",
+   "k": {
+    "lo": 70,
+    "hi": 70,
+    "int": "dosis única, repetible una vez si recurren las convulsiones",
+    "maxd": "5 g por dosis"
+   },
+   "f": "Etiqueta FDA (DailyMed), sobredosis; Guía canadiense de antídotos, Centre antipoison du Québec (2022)"
   }
  ],
  "aj": {
@@ -126,7 +132,7 @@
   "Combinaciones a dosis fijas usadas por el programa de TB de Colombia y la OMS: HRZE (isoniazida 75 mg, rifampicina 150 mg, pirazinamida 400 mg, etambutol 275 mg), HR (75/150 mg) y pediátrica dispersable HRZ (50/75/150 mg) y HR (50/75 mg)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -160,9 +166,24 @@
    "t": "Dosing of Oral First-Line Anti-TB Drugs (Manual MSD, versión profesional)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/dosing-of-oral-first-line-anti-tb-drugs",
    "b": "dosis diarias e intermitentes y máximos"
+  },
+  {
+   "t": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis (Nahid y cols., 2016)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850",
+   "b": "Duración en meningitis tuberculosa y corticoide adyuvante"
+  },
+  {
+   "t": "A model-based approach for a practical dosing strategy for the short, intensive regimen for paediatric TB meningitis (Wasmann y cols., Front Pharmacol 2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10167634/",
+   "b": "Dosis en mg/kg del esquema corto de la OMS"
+  },
+  {
+   "t": "Pyridoxine, Guide canadien des antidotes (Centre antipoison du Québec, 2022)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/pyridoxine",
+   "b": "Dosis de piridoxina en intoxicación por isoniazida"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Del nombre químico hidrazida del ácido isonicotínico: «iso» (isómero), «niazida» de niacina (ácido nicotínico) e hidrazida. De ahí la sigla INH (isonicotinic acid hydrazide).",
  "pk": {
   "abs": "Oral rápida; pico en 1 a 2 h. La comida reduce mucho la absorción: tomar en ayunas.",

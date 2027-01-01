@@ -51,9 +51,9 @@
   },
   {
    "i": "Sífilis latente tardía, de duración desconocida y terciaria",
-   "a": "2.400.000 UI IM cada 7 días por 3 dosis (7.200.000 UI en total). Si el intervalo pasa de 14 días (de 9 días en embarazo), se reinicia el esquema (CDC). Neurosífilis: no basta; requiere penicilina G cristalina IV (CDC).",
-   "p": "Etiqueta: de 2 a 12 años ajustar según el esquema de adultos. Las guías usan 50.000 UI/kg semanal por 3 dosis, máximo 2.400.000 UI por dosis (sin verificar).",
-   "f": "Etiqueta FDA; CDC 2021"
+   "a": "2.400.000 UI IM cada 7 días por 3 dosis (7.200.000 UI en total). Dosis atrasada: un intervalo de 10 a 14 días entre dosis puede ser aceptable antes de reiniciar (se prefiere 7 a 9 días); en el embarazo, si pasan más de 9 días entre dosis, repetir el curso completo (CDC 2021). Neurosífilis: no basta; requiere penicilina G cristalina IV (CDC).",
+   "p": "Etiqueta: de 2 a 12 años ajustar según el esquema de adultos. CDC 2015 (niños con sífilis latente tardía o de duración desconocida, adquirida): 50.000 UI/kg IM, hasta la dosis de adulto de 2.400.000 UI, por 3 dosis con 1 semana de intervalo (total 150.000 UI/kg, hasta 7.200.000 UI). CDC 2021: todo niño desde 1 mes con sífilis latente lo maneja infectología pediátrica, con estudio de LCR; descartar abuso sexual si es adquirida.",
+   "f": "Etiqueta FDA; CDC 2021; CDC 2015 (dosis pediátrica)"
   },
   {
    "i": "Sífilis congénita",
@@ -132,7 +132,7 @@
   "La profilaxis de fiebre reumática se mantiene años según el compromiso cardíaco (guías)."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -166,9 +166,14 @@
    "t": "IDSA actualiza la guía de faringitis por estreptococo del grupo A (American Family Physician, 2013)",
    "u": "https://www.aafp.org/pubs/afp/issues/2013/0901/p338.html",
    "b": "dosis por peso en faringitis"
+  },
+  {
+   "t": "Sexually Transmitted Diseases Treatment Guidelines 2015, esquemas para lactantes y niños (CDC, MMWR Recomm Rep 2015;64(RR-03), PMC5885289)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885289/table/array15",
+   "b": "Sífilis latente tardía en niños: 50.000 UI/kg hasta 2,4 millones UI por 3 dosis semanales"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "J01CE08"

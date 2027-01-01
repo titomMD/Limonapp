@@ -31,9 +31,9 @@
   {
    "i": "Tratamiento IV de corta duración de la falla cardíaca aguda descompensada (bajo gasto), con monitoreo ECG",
    "a": "Carga opcional: 50 mcg/kg IV lento en 10 min (muchos la omiten si hay hipotensión; ver perlas). Mantenimiento: 0,375 a 0,75 mcg/kg/min (estándar 0,5 mcg/kg/min). Dosis total máxima 1,13 mg/kg/día. Titula al efecto hemodinámico; la experiencia controlada no pasa de 48 h.\nAjuste renal de la infusión (depuración en mL/min/1,73 m²) | Velocidad\n50 | 0,43 mcg/kg/min\n40 | 0,38 mcg/kg/min\n30 | 0,33 mcg/kg/min\n20 | 0,28 mcg/kg/min\n10 | 0,23 mcg/kg/min\n5 | 0,20 mcg/kg/min",
-   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta). En cirugía cardíaca pediátrica (síndrome de bajo gasto) se usan carga de 50 a 75 mcg/kg y 0,25 a 0,75 mcg/kg/min (sin verificar).",
+   "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta). Prevención del síndrome de bajo gasto tras cirugía de cardiopatía congénita (ensayo PRIMACORP, uso fuera de etiqueta): dosis alta, carga de 75 mcg/kg y luego 0,75 mcg/kg/min por 35 h, redujo el bajo gasto 55 % frente a placebo; la dosis baja (25 mcg/kg en 60 min y 0,25 mcg/kg/min) tuvo un efecto menor. Vigila presión por la vasodilatación.",
    "pr": "Carga: solo con el vial de 1 mg/mL (no con la bolsa premezclada), sin diluir o diluida a 10 a 20 mL, en 10 min. Mantenimiento: diluye a 200 mcg/mL (10 mL de vial + 40 mL, o 20 mL + 80 mL) con solución salina 0,45 % o 0,9 % o dextrosa al 5 %; o usa la bolsa premezclada de 200 mcg/mL. A 200 mcg/mL: 0,5 mcg/kg/min = 7,5 mL/h en 50 kg y 12 mL/h en 80 kg. Bomba calibrada.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); ensayo PRIMACORP (Hoffman, Circulation 2003)"
   }
  ],
  "aj": {
@@ -79,7 +79,7 @@
   "Bolsa premezclada 200 mcg/mL en dextrosa al 5 % (otra etiqueta)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -88,9 +88,14 @@
    "t": "Etiqueta de milrinona lactato inyectable (DailyMed, Hikma Pharmaceuticals USA, revisada 5/2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88f78780-399f-4780-be19-205739db1682",
    "b": "indicación, carga, mantenimiento, dosis máxima diaria, tabla renal, dilución, incompatibilidad con furosemida, advertencias, embarazo, lactancia, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Hoffman TM y cols. Efficacy and safety of milrinone in preventing low cardiac output syndrome after corrective surgery for congenital heart disease (PRIMACORP). Circulation 2003;107:996",
+   "u": "https://doi.org/10.1161/01.cir.0000051365.81920.28",
+   "b": "carga de 75 mcg/kg y 0,75 mcg/kg/min por 35 h (dosis alta), y 25 mcg/kg en 60 min y 0,25 mcg/kg/min (dosis baja), en niños tras cirugía cardiaca"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Nombre genérico con la raíz «-rinona» que comparte con la amrinona (inamrinona), primeros inhibidores de la fosfodiesterasa III; «mil-» es un prefijo de fantasía para distinguirla.",
  "pk": {
   "abs": "Solo IV",

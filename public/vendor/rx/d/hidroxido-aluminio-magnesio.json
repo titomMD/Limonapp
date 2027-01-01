@@ -39,15 +39,15 @@
  },
  "ind": [
   {
-   "i": "Pirosis, dispepsia y acidez; alivio sintomático de reflujo y úlcera",
-   "a": "10 a 20 mL de suspensión (o 2 a 4 tabletas masticables) VO 1 h después de las comidas y al acostarse, hasta 4 veces al día; no más de 2 semanas sin valoración médica (sin verificar).",
-   "p": "No se recomienda en menores de 12 años sin indicación médica (sin verificar).",
-   "pr": "Agitar la suspensión. Separar al menos 2 h de otros medicamentos orales.",
-   "f": "Sin verificar (fuentes no abiertas)"
+   "i": "Acidez, pirosis, indigestión ácida y malestar estomacal por esos síntomas; gases y distensión (si trae simeticona o dimeticona)",
+   "a": "La dosis depende de la concentración del producto:\n- Concentración regular (200 mg de hidróxido de aluminio + 200 mg de hidróxido de magnesio por 5 mL): 10 a 20 mL VO 4 veces al día; máximo 80 mL en 24 h.\n- Concentración máxima (400 mg + 400 mg por 5 mL): 30 mL VO 1 a 2 veces al día; máximo 60 mL en 24 h.\nNo usar la dosis máxima más de 2 semanas sin supervisión médica; si los síntomas duran más de 2 semanas, consultar. Tabletas masticables: seguir la etiqueta de cada marca.",
+   "p": "12 años o más: igual que el adulto. Menores de 12 años: solo por indicación médica (etiqueta).",
+   "pr": "Agitar bien la suspensión y medir con el vaso dosificador. Separar al menos 2 h de otros medicamentos orales.",
+   "f": "Etiquetas OTC (DailyMed, American Health Packaging; Drugs.com, Antacid Regular Strength)"
   }
  ],
  "aj": {
-  "r": "Evitar el uso prolongado en falla renal: se acumulan aluminio (encefalopatía, osteomalacia) y magnesio (hipermagnesemia) (sin verificar)",
+  "r": "La etiqueta pide consultar al médico antes de usarlo si hay enfermedad renal o dieta restringida en magnesio. Con uso prolongado en falla renal se acumulan aluminio (encefalopatía, osteomalacia) y magnesio (hipermagnesemia) (sin verificar en fuente abierta).",
   "h": "Sin ajuste.",
   "e": "Uso ocasional aceptado; evitar dosis altas y prolongadas (sin verificar)",
   "l": "Compatible (sin verificar)",
@@ -105,21 +105,26 @@
   "Es la interacción oral más olvidada: separa 2 h de casi todo."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 0
  },
  "src": [
   {
-   "t": "Antacids (StatPearls, NCBI Bookshelf)",
-   "u": "https://www.ncbi.nlm.nih.gov/books/NBK526049/",
-   "b": "mecanismo, dosis y efectos de antiácidos (no se pudo abrir por límite de consultas)"
-  },
-  {
    "t": "Aluminum Hydroxide / Magnesium Hydroxide Dosage (Drugs.com)",
    "u": "https://drugs.com/dosage/aluminum-hydroxide-magnesium-hydroxide.html",
    "b": "dosis (no abierta)"
+  },
+  {
+   "t": "Aluminum Hydroxide, Magnesium Hydroxide, and Dimethicone suspension, Drug Facts (DailyMed, American Health Packaging)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23539e7e-a723-460f-892f-dac5bbbb9b16",
+   "b": "Dosis de concentración máxima, advertencias renales y de interacción"
+  },
+  {
+   "t": "Antacid Regular Strength, Drug Facts (Drugs.com)",
+   "u": "https://drugs.com/otc/antacid-regular-strength.html",
+   "b": "Dosis de concentración regular y máximo diario"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

@@ -31,15 +31,15 @@
  "ind": [
   {
    "i": "Anemia megaloblástica por déficit de folato (esprúe, anemia nutricional, embarazo, lactancia o infancia)",
-   "a": "Hasta 1 mg al día VO, IM, IV o SC (la vía parenteral solo si es muy grave o hay malabsorción); casos resistentes pueden necesitar más. En la práctica se usan 1 a 5 mg VO al día por unos 4 meses o hasta corregir la causa (dosis de 5 mg: práctica habitual, no contrastada aquí). Mantenimiento diario (nunca menos de 0,1 mg): adultos y niños ≥4 años, 0,4 mg; embarazo y lactancia, 0,8 mg; más si hay alcoholismo, anemia hemolítica, anticonvulsivantes o infección crónica.",
-   "p": "Hasta 1 mg al día sin importar la edad (etiqueta). Mantenimiento: lactantes 0,1 mg al día; menores de 4 años hasta 0,3 mg al día; 4 años o más, 0,4 mg al día.",
+   "a": "Hasta 1 mg al día VO, IM, IV o SC (la vía parenteral solo si es muy grave o hay malabsorción); casos resistentes pueden necesitar más. Ficha técnica británica: 5 mg VO al día por 4 meses; hasta 15 mg al día en malabsorción. Mantenimiento diario (nunca menos de 0,1 mg): adultos y niños ≥4 años, 0,4 mg; embarazo y lactancia, 0,8 mg; más si hay alcoholismo, anemia hemolítica, anticonvulsivantes o infección crónica.",
+   "p": "Hasta 1 mg al día sin importar la edad (etiqueta). Mantenimiento: lactantes 0,1 mg al día; menores de 4 años hasta 0,3 mg al día; 4 años o más, 0,4 mg al día. Ficha técnica británica: mayores de 1 año igual que el adulto (5 mg al día); menores de 1 año, 500 mcg/kg al día.",
    "pr": "Inyectable 5 mg/mL: IM, IV o SC. Contiene alcohol bencílico: evita en prematuros (síndrome de jadeo).",
-   "f": "Etiqueta FDA del inyectable (DailyMed)"
+   "f": "Etiqueta FDA del inyectable (DailyMed); ficha técnica del Reino Unido (emc)"
   },
   {
    "i": "Prevención de defectos del tubo neural (periconcepcional)",
-   "a": "Todas las mujeres: 0,4 mg (400 mcg) VO al día desde que intentan concebir hasta las 12 semanas de gestación (OMS). Con embarazo previo afectado por defecto del tubo neural: 5 mg al día según la OMS (otras guías, como las de Estados Unidos, usan 4 mg; no contrastado aquí).",
-   "f": "OMS eLENA 2023"
+   "a": "Todas las mujeres: 0,4 mg (400 mcg) VO al día desde que intentan concebir hasta las 12 semanas de gestación (OMS). Con embarazo previo afectado por defecto del tubo neural: 5 mg al día según la OMS (la ficha técnica británica también da 5 mg desde antes de concebir y durante el primer trimestre; la CDC de Estados Unidos usa 4 mg al día desde al menos 1 mes antes de concebir hasta los 3 meses de embarazo, y 0,4 mg mientras no planee embarazo).",
+   "f": "OMS eLENA 2023; ficha técnica del Reino Unido; CDC MMWR 1992"
   }
  ],
  "aj": {
@@ -79,7 +79,7 @@
   "Inyectable 5 mg/mL (vial multidosis de 10 mL, en otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -93,9 +93,19 @@
    "t": "Suplementación periconcepcional con folato (OMS, eLENA, actualizado 9 ago 2023)",
    "u": "https://www.who.int/tools/elena/interventions/folate-periconceptional",
    "b": "400 mcg al día hasta las 12 semanas; 5 mg al día con antecedente de defecto del tubo neural"
+  },
+  {
+   "t": "Folic Acid 5 mg Tablets, ficha técnica (emc, Wockhardt UK, rev. 4 jul 2018)",
+   "u": "https://www.medicines.org.uk/emc/product/6998/smpc",
+   "b": "5 mg al día por 4 meses, hasta 15 mg en malabsorción, pediatría por edad, prevención de recurrencia de defectos del tubo neural"
+  },
+  {
+   "t": "Recommendations for the Use of Folic Acid to Reduce the Number of Cases of Spina Bifida and Other Neural Tube Defects (CDC, MMWR 1992;41 RR-14)",
+   "u": "https://cdc.gov/MMWr/preview/mmwrhtml/00019479.htm",
+   "b": "4 mg al día con antecedente de embarazo afectado, desde 1 mes antes de concebir hasta los 3 meses"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Del latín «folium», hoja: se aisló por primera vez de las hojas de espinaca (1941).",
  "pk": {
   "abs": "Oral en duodeno y yeyuno proximal",

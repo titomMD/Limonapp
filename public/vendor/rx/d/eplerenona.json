@@ -30,14 +30,14 @@
  "ind": [
   {
    "i": "Falla cardíaca con FEVI reducida tras infarto de miocardio (FEVI ≤40 % con signos de falla) en paciente estable, para mejorar la supervivencia",
-   "a": "Inicio 25 mg VO una vez al día; sube a 50 mg una vez al día (meta) en 4 semanas según el potasio. Ajuste por potasio sérico:\nPotasio (mEq/L) | Acción\n<5,0 | Subir: 25 mg en días alternos a 25 mg al día, o 25 mg al día a 50 mg al día\n5,0 a 5,4 | Mantener\n5,5 a 5,9 | Bajar: 50 mg a 25 mg al día, 25 mg al día a 25 mg en días alternos, 25 mg en días alternos a suspender\n≥6,0 | Suspender; reiniciar con 25 mg en días alternos cuando baje de 5,5\nCon inhibidores moderados de CYP3A4, máximo 25 mg al día (sin verificar). Al agregar un inhibidor moderado, mide potasio y creatinina a los 3 a 7 días.",
+   "a": "Inicio 25 mg VO una vez al día; sube a 50 mg una vez al día (meta) en 4 semanas según el potasio. Ajuste por potasio sérico:\nPotasio (mEq/L) | Acción\n<5,0 | Subir: 25 mg en días alternos a 25 mg al día, o 25 mg al día a 50 mg al día\n5,0 a 5,4 | Mantener\n5,5 a 5,9 | Bajar: 50 mg a 25 mg al día, 25 mg al día a 25 mg en días alternos, 25 mg en días alternos a suspender\n≥6,0 | Suspender; reiniciar con 25 mg en días alternos cuando baje de 5,5\nSuele iniciarse entre los días 3 y 14 tras el infarto. No iniciar si el potasio es >5,0 mEq/L (ficha EMA/AEMPS; la etiqueta FDA pone el corte en >5,5). Potasio antes de iniciar, en la primera semana y al mes de iniciar o de cada ajuste.\nInhibidores moderados de CYP3A4 (amiodarona, diltiazem, verapamilo, eritromicina, fluconazol): la ficha EMA/AEMPS indica iniciar con 25 mg al día y no pasar de 25 mg al día; la etiqueta FDA no reduce la dosis inicial en esta indicación y pide potasio y creatinina a los 3 a 7 días de agregar el inhibidor.\nDepuración de 30 a 60 mL/min: iniciar con 25 mg en días alternos y ajustar por potasio (ficha EMA/AEMPS).",
    "p": "No aplica.",
-   "f": "Etiqueta FDA (Inspra, DailyMed) y tope con inhibidores moderados sin verificar"
+   "f": "Etiqueta FDA (Inspra y genérico, DailyMed); ficha técnica AEMPS (CIMA, eplerenona, 06/2022)"
   },
   {
-   "i": "Falla cardíaca crónica con FEVI reducida (clase II a IV) sumada al tratamiento de base (uso según guías ESC y AHA/ACC y estudio EMPHASIS-HF; aprobado por la EMA)",
-   "a": "25 mg al día y a las 4 semanas 50 mg al día si el potasio es ≤5,0 mEq/L; con TFG de 30 a 49 mL/min, 25 mg en días alternos y luego 25 mg al día (sin verificar).",
-   "f": "Guías ESC (sin verificar)"
+   "i": "Falla cardíaca crónica clase II de la NYHA con FEVI ≤30 %, sumada al tratamiento óptimo (aprobada por la EMA; estudio EMPHASIS-HF; recomendada por guías ESC y AHA/ACC)",
+   "a": "Inicio 25 mg VO una vez al día; subir a 50 mg una vez al día, preferiblemente en 4 semanas, según el potasio (misma tabla de ajuste que tras el infarto: <5,0 subir; 5,0 a 5,4 mantener; 5,5 a 5,9 bajar; ≥6,0 suspender y reiniciar con 25 mg en días alternos cuando baje de 5,0). No iniciar con potasio >5,0 mEq/L.\nDepuración de 30 a 60 mL/min: iniciar con 25 mg en días alternos y ajustar según el potasio. Contraindicada con depuración <30 mL/min.\nCon inhibidores leves a moderados de CYP3A4: iniciar con 25 mg y no pasar de 25 mg al día.\nDosis máxima 50 mg al día.",
+   "f": "Ficha técnica AEMPS (CIMA, eplerenona, 06/2022)"
   },
   {
    "i": "Hipertensión arterial",
@@ -47,8 +47,8 @@
   },
   {
    "i": "Hiperaldosteronismo primario cuando no se tolera la espironolactona (uso fuera de etiqueta, según Endocrine Society)",
-   "a": "25 mg cada 12 h, ajustando según potasio y presión (sin verificar).",
-   "f": "Endocrine Society (sin verificar)"
+   "a": "Dosis inicial habitual 25 a 50 mg VO cada 12 h; dosis máxima posible 200 mg cada 12 h (consultar al especialista si se necesitara más). Titula con la presión, el potasio y la renina: si la hipertensión sigue mal controlada y la renina sigue suprimida, sube la dosis hasta que la renina se eleve. La Endocrine Society prefiere la espironolactona por costo y disponibilidad; la eplerenona es opción por tener menos efectos antiandrogénicos.",
+   "f": "Endocrine Society 2025, guía de hiperaldosteronismo primario (tabla 9)"
   }
  ],
  "aj": {
@@ -110,7 +110,7 @@
   "Tabletas 25 y 50 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -119,9 +119,29 @@
    "t": "Inspra (eplerenona) tabletas (DailyMed, Rebel Distributors, prescripción rev. 8/2009)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7bc9486-8e61-4ba1-827f-2cd8c304b454",
    "b": "indicaciones, dosis posinfarto con tabla de potasio, hipertensión, inhibidores moderados de CYP3A4, contraindicaciones, renal, hepático, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Eplerenona Aurovitas 25 y 50 mg, ficha técnica (AEMPS CIMA, rev. 06/2022)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/75755/FT_75755.html",
+   "b": "indicaciones en falla cardíaca post-IAM y NYHA II con FEVI ≤30 %, titulación, tabla de potasio, depuración 30 a 60, inhibidores de CYP3A4, pediatría"
+  },
+  {
+   "t": "Etiqueta de eplerenona tabletas (DailyMed, Sandoz reempacado, rev. 2/2012)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8323922-191d-4bfc-8871-fbe15a8a7b58",
+   "b": "dosis y tabla de potasio en falla cardíaca post-IAM, hipertensión, inhibidores moderados de CYP3A4, contraindicaciones"
+  },
+  {
+   "t": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline (Adler GK y col., J Clin Endocrinol Metab 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40658480/",
+   "b": "preferencia por antagonistas mineralocorticoides, espironolactona sobre otros, titulación por renina"
+  },
+  {
+   "t": "Tabla 9, comparación de antagonistas mineralocorticoides e inhibidores de ENaC (guía de hiperaldosteronismo primario, Endocrine Society 2025)",
+   "u": "https://endocrine.org/-/media/endocrine/files/cpg/primary-aldosteronism-guideline-documents/table-9.pdf",
+   "b": "eplerenona 25 a 50 mg cada 12 h hasta 200 mg cada 12 h; espironolactona 12,5 a 25 mg al día hasta 200 mg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Eplerenona»: «-renona» es el sufijo de los antagonistas de mineralocorticoides derivados de la espironolactona; «eple-» alude al grupo epoxi (9,11-epoxi) que la hace más selectiva.",
  "pk": {
   "abs": "Oral 69 %; la comida no la afecta",

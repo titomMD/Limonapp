@@ -70,14 +70,27 @@
    "f": "Guía brasileña de paracoccidioidomicosis 2017"
   },
   {
-   "i": "Cromoblastomicosis, esporotricosis, talaromicosis y aspergilosis pulmonar crónica (indicaciones de la Lista de Medicamentos Esenciales de la OMS)",
-   "a": "Cromoblastomicosis: 200 a 400 mg/día en un estudio y 100 a 200 mg/día en otro más pequeño (OMS). Esporotricosis linfocutánea: 200 mg al día por 3 a 6 meses (sin verificar). Talaromicosis: anfotericina 2 semanas y luego itraconazol oral 10 semanas (dosis de itraconazol sin verificar).",
-   "f": "OMS, Lista de Medicamentos Esenciales (uso fuera de etiqueta)"
+   "i": "Esporotricosis (cutánea, linfocutánea, osteoarticular, pulmonar, diseminada y meníngea) (uso fuera de etiqueta, según IDSA 2007)",
+   "a": "Cutánea o linfocutánea: 200 mg VO una vez al día hasta 2 a 4 semanas después de que resuelvan todas las lesiones (habitualmente 3 a 6 meses en total).\nOsteoarticular: 200 mg VO cada 12 h por al menos 12 meses (puede iniciarse con anfotericina B liposomal 3 a 5 mg/kg/día o desoxicolato 0,7 a 1 mg/kg/día y pasar a itraconazol al responder).\nPulmonar leve a moderada: 200 mg VO cada 12 h por al menos 12 meses. Pulmonar grave y diseminada: anfotericina B liposomal 3 a 5 mg/kg/día y luego itraconazol 200 mg cada 12 h hasta completar al menos 12 meses.\nMeníngea: anfotericina B liposomal 5 mg/kg/día por 4 a 6 semanas y luego itraconazol 200 mg cada 12 h por al menos 12 meses.",
+   "p": "Cutánea o linfocutánea: 6 a 10 mg/kg VO una vez al día, máximo 400 mg al día. Diseminada: anfotericina B 0,7 mg/kg/día y luego itraconazol 6 a 10 mg/kg/día (máximo 400 mg al día) (IDSA 2007).",
+   "k": {
+    "lo": 6,
+    "hi": 10,
+    "int": "una vez al día",
+    "maxd": "400 mg al día"
+   },
+   "f": "IDSA 2007 (Kauffman, Clin Infect Dis 2007)"
+  },
+  {
+   "i": "Talaromicosis (Talaromyces marneffei) en personas con VIH: consolidación, profilaxis secundaria y primaria (uso fuera de etiqueta, según guía de infecciones oportunistas del adulto con VIH)",
+   "a": "Inducción (no es itraconazol): anfotericina B liposomal 3 a 5 mg/kg/día IV por 2 semanas, o desoxicolato 0,7 mg/kg/día IV por 2 semanas.\nConsolidación: itraconazol 200 mg VO cada 12 h por 10 semanas.\nMantenimiento (profilaxis secundaria): 200 mg VO una vez al día; suspender cuando el CD4 esté ≥100 células/mm³ por ≥6 meses con antirretrovirales (o carga viral suprimida ≥6 meses); reiniciar si el CD4 baja de 100.\nProfilaxis primaria en residentes de zonas hiperendémicas: 200 mg VO una vez al día.\nNiveles: valle de itraconazol más hidroxiitraconazol >0,5 mcg/mL, medido desde el día 5.",
+   "f": "Guía de infecciones oportunistas del adulto y adolescente con VIH: talaromicosis (clinicalinfo.hiv.gov)"
   },
   {
    "i": "Candidiasis orofaríngea y esofágica (solo la solución oral)",
-   "a": "Solución oral 200 mg al día (orofaríngea 1 a 2 semanas; esofágica 3 semanas) (sin verificar). Las cápsulas no están aprobadas para esta indicación.",
-   "f": "Etiqueta FDA de la solución oral (dosis sin verificar)"
+   "a": "Orofaríngea: solución oral 200 mg (20 mL) al día por 1 a 2 semanas, enjuagando vigorosamente la boca con 10 mL a la vez por varios segundos antes de tragar.\nOrofaríngea refractaria a fluconazol: 100 mg (10 mL) cada 12 h.\nEsofágica: 100 mg (10 mL) al día por un mínimo de 3 semanas y hasta 2 semanas después de que resuelvan los síntomas; se puede subir hasta 200 mg (20 mL) al día según la respuesta.\nTomarla sin comida si es posible. La solución y las cápsulas no son intercambiables (distinta absorción); las cápsulas no están aprobadas para esta indicación.",
+   "p": "Eficacia y seguridad no establecidas en pediatría (etiqueta).",
+   "f": "Etiqueta FDA de Sporanox solución oral (2024)"
   }
  ],
  "aj": {
@@ -155,7 +168,7 @@
   "Usos en dermatología (pitiriasis versicolor, tiñas, candidiasis vulvovaginal) existen con esquemas cortos; esas dosis no se contrastaron aquí."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -179,7 +192,22 @@
    "t": "WHO Model List of Essential Medicines: itraconazol (eEML, recomendación 497)",
    "u": "https://list.essentialmeds.org/recommendations/497",
    "b": "indicaciones aceptadas por la OMS (histoplasmosis, esporotricosis, paracoccidioidomicosis, talaromicosis, cromoblastomicosis, aspergilosis pulmonar crónica) y dosis de cromoblastomicosis"
+  },
+  {
+   "t": "Sporanox (itraconazol) solución oral, información de prescripción (FDA, Janssen, 2024)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020657s043lbl.pdf",
+   "b": "dosis en candidiasis orofaríngea, orofaríngea refractaria y esofágica; toma en ayunas; no intercambiable con cápsulas; pediatría"
+  },
+  {
+   "t": "Clinical practice guidelines for the management of sporotrichosis: 2007 update by the IDSA (Kauffman y cols., Clin Infect Dis 2007;45:1255)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/17968818/",
+   "b": "dosis de itraconazol y anfotericina por forma de esporotricosis, adulto y niño"
+  },
+  {
+   "t": "Guidelines for the prevention and treatment of opportunistic infections in adults and adolescents with HIV: talaromycosis (clinicalinfo.hiv.gov)",
+   "u": "https://clinicalinfo.hiv.gov/en/node/9161",
+   "b": "inducción con anfotericina, consolidación con itraconazol 200 mg cada 12 h por 10 semanas, profilaxis secundaria y primaria, niveles"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

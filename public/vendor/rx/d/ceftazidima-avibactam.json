@@ -82,8 +82,9 @@
   },
   {
    "i": "Infecciones por enterobacterias productoras de carbapenemasa KPC u OXA-48, o Pseudomonas resistente (uso dirigido por cultivo; con aztreonam para metalo-β-lactamasas)",
-   "a": "Misma dosis de 2,5 g cada 8 h; guías de resistencia antimicrobiana prefieren infusión prolongada de 3 h, y para metalo-β-lactamasas la combinan con aztreonam en infusión simultánea (uso fuera de etiqueta, según IDSA; sin verificar).",
-   "f": "Guía IDSA de gramnegativos resistentes (sin verificar)"
+   "a": "Ceftazidima-avibactam sola (KPC, OXA-48; Pseudomonas de difícil tratamiento sensible): 2,5 g IV cada 8 h en infusión prolongada de 3 h.\nMetalo-β-lactamasas (NDM, VIM, IMP): ceftazidima-avibactam 2,5 g IV cada 8 h en 3 h más aztreonam 2 g IV cada 8 h en 3 h, administrados al mismo tiempo cuando sea posible.\nDosis para función renal normal; ajustar por depuración (ver ajustes). Uso fuera de etiqueta en la infusión de 3 h y en la combinación.",
+   "f": "IDSA, guía de gramnegativos resistentes (Tamma y col., Clin Infect Dis 2022; actualización 2024)",
+   "pr": "Si se dan por la misma vía en Y, verificar compatibilidad local; la guía pide infundirlos simultáneamente para que el avibactam proteja al aztreonam."
   }
  ],
  "prep": "Reconstituir el frasco de 2,5 g con 10 mL de agua estéril, salina 0,9 %, dextrosa 5 %, mezclas dextrosa salina o lactato de Ringer (≈12 mL finales; ≈167 mg/mL de ceftazidima y 42 mg/mL de avibactam). No es para inyección directa. Volumen a extraer: 2,5 g = 12 mL; 1,25 g = 6 mL; 0,94 g = 4,5 mL. Diluir a 8 a 40 mg/mL de ceftazidima (2 a 10 mg/mL de avibactam); bolsa de 250 mL solo para la dosis de 2,5 g. La solución reconstituida puede esperar hasta 30 minutos antes de diluir. Diluida: 12 h a temperatura ambiente, o hasta 24 h refrigerada y luego 12 h a temperatura ambiente.",
@@ -134,7 +135,7 @@
   "En la infección intraabdominal no cubre anaerobios: siempre con metronidazol."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -143,7 +144,17 @@
    "t": "Avycaz (ceftazidima y avibactam) información de prescripción (FDA, AbbVie, rev. ene 2024)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/206494s012lbl.pdf",
    "b": "indicaciones, dosis adulta y pediátrica por edad, tablas renales adulto y pediátrica, preparación, advertencias, farmacocinética"
+  },
+  {
+   "t": "Tamma PD et al. IDSA Guidance on the Treatment of ESBL-E, CRE and DTR P. aeruginosa (Clin Infect Dis 2022;75:187-212)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890506",
+   "b": "ceftazidima-avibactam 2,5 g cada 8 h en 3 h; combinación con aztreonam 2 g cada 8 h en 3 h simultáneo para metalo-β-lactamasas"
+  },
+  {
+   "t": "Tamma PD et al. IDSA 2024 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections (Clin Infect Dis 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/39108079/",
+   "b": "versión vigente de la guía (indicaciones por mecanismo de resistencia)"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

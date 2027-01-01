@@ -40,17 +40,23 @@
  },
  "ind": [
   {
-   "i": "Estatus epiléptico tonicoclónico generalizado y prevención y tratamiento de convulsiones en neurocirugía",
-   "a": "Carga de 10 a 15 mg/kg IV, a no más de 50 mg/min (unos 20 min en 70 kg), con monitoreo continuo de ECG y presión y vigilancia de la respiración. Luego mantenimiento de 100 mg VO o IV cada 6 a 8 h. En estatus, la revisión de Curr Opin Crit Care 2019 usa carga de 20 mg/kg IV y mantenimiento de 5 a 7 mg/kg/día en 2 a 3 tomas. Mide niveles séricos. AES 2016: en estatus que no cede con benzodiacepina (segunda línea, 20 a 40 min) la opción es la fosfenitoína, 20 mg PE/kg (máximo 1.500 mg PE), nivel U; la fenitoína es una alternativa aceptable si no hay fosfenitoína (nivel B). La fenitoína dio más dolor en el sitio de infusión que la fosfenitoína (17 % contra 2 %).",
-   "p": "Carga de 15 a 20 mg/kg IV, a no más de 1 a 3 mg/kg/min o 50 mg/min, la más lenta; da concentraciones totales de 10 a 20 mcg/mL. Mantenimiento 5 a 8 mg/kg al día (sin verificar).",
+   "i": "Estatus epiléptico convulsivo (segunda línea tras la benzodiacepina) y prevención y tratamiento de convulsiones en neurocirugía",
+   "a": "Carga:\n- Etiqueta FDA: 10 a 15 mg/kg IV, a no más de 50 mg/min, con ECG, presión y respiración monitorizados.\n- NCS 2012 y Curr Opin Crit Care 2019: 20 mg/kg IV a no más de 50 mg/min (unos 30 min en 70 kg).\n- AES 2016: la fosfenitoína se prefiere por tolerancia (nivel A); la fenitoína es alternativa aceptable. Con fenitoína hubo más dolor en el sitio de infusión (17 % contra 2 %).\nSi la crisis sigue: NCS 2012 permite 5 a 10 mg/kg más, 10 min después de terminar la carga. Si aun así no cede, pasa a otra segunda línea o a la infusión del estatus refractario.\nMantenimiento: etiqueta 100 mg VO o IV cada 6 a 8 h; Curr Opin Crit Care 2019 5 a 7 mg/kg/día en 2 a 3 tomas.\nNiveles:\n- Etiqueta: total 10 a 20 mcg/mL y libre 1 a 2 mcg/mL.\n- En el crítico con estatus se buscan 15 a 25 mcg/mL total y 1,5 a 2,5 mcg/mL libre (Curr Opin Crit Care 2019).\n- Con albúmina baja, falla renal o hepática, o si recibe valproato, mide la fenitoína libre: la ecuación de corrección por albúmina (Sheiner-Tozer) clasificó bien solo a 74 % de los pacientes críticos (Wilfred 2022).",
+   "p": "Carga:\n- Etiqueta FDA: 15 a 20 mg/kg IV a no más de 1 a 3 mg/kg/min o 50 mg/min, la más lenta; da concentraciones totales de 10 a 20 mcg/mL.\n- NCS 2012: 20 mg/kg a no más de 1 mg/kg/min; si sigue, 5 a 10 mg/kg más.\n- Revisión pediátrica Rev Neurol 2022: 15 a 20 mg/kg, máximo 1.000 mg, a no más de 50 mg/min y no en menos de 20 min.\nMantenimiento (etiqueta de la cápsula): inicio 5 mg/kg/día en 2 a 3 tomas; habitual 4 a 8 mg/kg/día; máximo 300 mg al día.\nNeonatos (ICMR 2020): 20 mg/kg IV en 20 min con monitoreo cardíaco si las crisis siguen tras el fenobarbital.",
    "k": {
     "lo": 15,
     "hi": 20,
-    "int": "carga IV única; 1 a 3 mg/kg/min o 50 mg/min, la más lenta",
-    "maxd": "carga máxima no fijada en la etiqueta; la AES limita la fosfenitoína a 1.500 mg PE"
+    "int": "dosis única de carga IV; no más de 1 a 3 mg/kg/min o 50 mg/min, la más lenta",
+    "maxd": "1.000 mg por carga (Rev Neurol 2022); la etiqueta no fija tope"
    },
-   "pr": "Diluir en SSN 0,9 % (nunca en dextrosa: precipita) y lavar la vena con SSN antes y después. No más de 50 mg/min en adultos (25 mg/min o menos en ancianos o cardiópatas, otras fuentes) ni de 1 a 3 mg/kg/min en niños.",
-   "f": "Etiqueta FDA (DailyMed), AES 2016 y Curr Opin Crit Care 2019"
+   "pr": "Diluir solo en SSN 0,9 % (nunca en dextrosa: precipita) y lavar la vena con SSN antes y después. Vena grande; vigila el sitio (síndrome del guante morado). No más de 50 mg/min en adultos (25 mg/min o menos en mayores de 50 años o con enfermedad cardiovascular aterosclerótica, según un estudio prospectivo en urgencias, Donovan 1991; la etiqueta solo dice que se recomiendan velocidades más lentas para reducir la toxicidad cardiovascular, que es más frecuente en ancianos, críticos e hipotensos) ni de 1 a 3 mg/kg/min en niños. ECG y presión continuos durante la infusión.",
+   "f": "Etiqueta FDA (DailyMed), NCS 2012, AES 2016, Curr Opin Crit Care 2019, Rev Neurol 2022, ICMR 2020, Donovan 1991"
+  },
+  {
+   "i": "Epilepsia por vía oral: crisis tonicoclónicas generalizadas y focales (psicomotoras o del lóbulo temporal); prevención de crisis tras neurocirugía",
+   "a": "Inicio sin tratamiento previo: 100 mg VO cada 8 h; ajustar hasta 200 mg cada 8 h si hace falta. Mantenimiento habitual: 100 mg 3 a 4 veces al día. Si está controlado con 100 mg cada 8 h, se puede pasar a 300 mg una vez al día (solo con cápsulas de liberación prolongada).\nCarga oral (solo en hospital o consulta, cuando no conviene la IV; no en enfermedad renal o hepática): 1 g repartido en 400, 300 y 300 mg cada 2 h; el mantenimiento empieza 24 h después, con niveles frecuentes.\nEstado estable en 7 a 10 días: no cambies la dosis con intervalos menores. La fenitoína ácida (masticable, suspensión) tiene cerca de 8 % más fármaco que la sal sódica: al cambiar de forma, vigila niveles.",
+   "p": "Inicio 5 mg/kg/día en 2 a 3 tomas iguales; mantenimiento habitual 4 a 8 mg/kg/día; máximo 300 mg al día. Los mayores de 6 años y los adolescentes pueden necesitar la dosis mínima de adulto (300 mg al día).",
+   "f": "Etiqueta FDA de fenitoína cápsulas de liberación prolongada (DailyMed)"
   },
   {
    "i": "Sustitución a corto plazo de la fenitoína oral cuando no se puede usar la vía oral",
@@ -135,7 +141,7 @@
   "Nunca la mezcles con dextrosa ni la pases por la misma línea sin lavar."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -159,9 +165,39 @@
    "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
    "b": "fenitoína carga 20 mg/kg IV y mantenimiento 5 a 7 mg/kg/día"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Kapur J y col. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT, N Engl J Med 2019;381:2103-2113)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "b": "levetiracetam 60 mg/kg (máx. 4.500 mg), fosfenitoína 20 mg EF/kg (máx. 1.500 mg EF) y valproato 40 mg/kg (máx. 3.000 mg) en 10 min; eficacia similar (45 a 47 %); dosis adecuadas de benzodiacepina previas"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
+   "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+   "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Wilfred PM y col. Estimation of free phenytoin concentration in critically ill patients with hypoalbuminemia (Indian J Crit Care Med 2022;26:682-687, PMC9237157)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35836626/",
+   "b": "fenitoína total 10 a 20 y libre 1 a 2 mcg/mL; la ecuación de Sheiner-Tozer clasifica bien solo 74 %: medir la fracción libre"
+  },
+  {
+   "t": "Donovan PJ, Cline D. Phenytoin administration by constant intravenous infusion: selective rates of administration (Ann Emerg Med 1991;20:139)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/1996794/",
+   "b": "Carga de 15 mg/kg a 50 mg/min en ≤50 años sin enfermedad aterosclerótica y a 25 mg/min en mayores de 50 o con ella"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N03AB02"

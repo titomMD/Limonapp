@@ -1,3 +1,20 @@
+LA RONDA v76 - Recetario: dosis completas (cargas, infusiones, titulacion) y 73 farmacos nuevos
+
+QUE CAMBIA EN LA v76 (sobre la v75)
+  - Revision a fondo de anticonvulsivantes, sedantes, opioides, analgesicos y anestesicos locales (49 fichas): cada indicacion con todas
+    sus fases (carga o impregnacion, dosis adicional, mantenimiento, infusion con inicio, rango, titulacion y tope, niveles sericos),
+    por via (IV, IM, intranasal, bucal, rectal, PCA, transdermica) y en adulto, nino y neonato. Estatus epileptico por escalones
+    (AES 2016, NCS 2012, ESETT, Rev Neurol 2022, ICMR 2020); sedacion en UCI (SCCM PAD 2013); PCA (ISMP); rescate lipidico (ASRA 2020).
+  - Se cerraron todas las dosis marcadas "(sin verificar)" de la v75 (134 fichas) y las que decian "otras fuentes" o "no contrastado"
+    (35 fichas), con PubMed, etiquetas FDA/DailyMed, fichas CIMA/EMA/MHRA y guias. Lo que no tuvo fuente se quito en vez de dejar la cifra.
+  - Correccion de seguridad: fentanilo traia en anestesia pediatrica un calculo por peso en mg/kg con valores en mcg/kg; se quito.
+  - 73 fichas nuevas: antiepilepticos (clobazam, brivaracetam, zonisamida, etosuximida, vigabatrina, perampanel), relajantes y
+    anestesia, cardiovasculares, antimicrobianos y antiparasitarios tropicales (Chagas y leishmaniasis segun MinSalud/OPS), VIH perinatal,
+    endocrino y renal, gastro, respiratorio, hemocomponentes (globulos rojos, plaquetas, plasma, crioprecipitado, fibrinogeno),
+    antidotos (BAL, EDTA, fomepizol, Fab antidigoxina, sueros antiescorpionico y antilonomico), oftalmologia, dermatologia y adicciones.
+  - El Recetario queda con 508 fichas y 1.841 indicaciones; las 508 en nivel "Contrastado" de dosis. Ninguna en "Confirmado".
+  - tax.json con claves nuevas. Service worker: cache limonapp-v76. Bitacoras de esta ronda en tools/rx_revision_v76/.
+
 LA RONDA v75 - Recetario revisado: todas las indicaciones con su dosis y 117 farmacos nuevos
 
 QUE CAMBIA EN LA v75 (sobre la v74, que queda incluida)

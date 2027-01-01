@@ -19,7 +19,8 @@
   "ortopedia"
  ],
  "via": [
-  "vo"
+  "vo",
+  "regional"
  ],
  "al": [
   "ajuste_renal",
@@ -33,6 +34,13 @@
    "p": "Seguridad y eficacia no establecidas en menores de 12 años (etiqueta).",
    "pr": "VO; con insuficiencia renal empieza más bajo y sube más despacio.",
    "f": "Etiqueta FDA (DailyMed, baclofeno tabletas)"
+  },
+  {
+   "i": "Espasticidad grave de origen medular o cerebral (incluida parálisis cerebral y trauma craneoencefálico) que no responde o no tolera el baclofeno oral: baclofeno intratecal por bomba implantada (Lioresal Intratecal)",
+   "a": "Fase de prueba: bolo intratecal de 50 mcg (1 mL) por punción lumbar; observar 4 a 8 h. Si la respuesta no basta, 75 mcg a las 24 h y luego 100 mcg a las 24 h. Quien no responde a 100 mcg no es candidato a bomba. Respuesta = baja importante del tono o de la frecuencia o intensidad de los espasmos.\nTitulación tras implantar la bomba: dosis diaria inicial = el doble de la dosis de prueba eficaz, en infusión de 24 h (si el efecto del bolo duró más de 8 h, la misma dosis de prueba en 24 h). No subir en las primeras 24 h. Origen medular: subir 10 a 30 % cada 24 h como máximo; origen cerebral: 5 a 15 % cada 24 h.\nMantenimiento: origen medular casi siempre 300 a 800 mcg al día (rango 12 a 2.003); origen cerebral 90 a 703 mcg al día (rango 22 a 1.400). En los rellenos, subir como máximo 40 % (medular) o 20 % (cerebral).\nLa suspensión brusca (falla de la bomba, catéter, relleno tardío) causa fiebre alta, alteración mental, espasticidad de rebote y rigidez, que puede progresar a rabdomiólisis, falla multiorgánica y muerte (advertencia de recuadro).",
+   "p": "Prueba: 50 mcg como en adultos (25 mcg en niños muy pequeños). Titular como en el origen cerebral (5 a 15 % cada 24 h). Menores de 12 años requieren menos: promedio 274 mcg al día (rango 24 a 1.199); mayores de 12 años, como adultos.",
+   "pr": "Solo para uso intratecal (bolo por punción lumbar o catéter, o infusión con bomba implantable aprobada). No dar IV, IM, SC ni epidural.",
+   "f": "Etiqueta FDA de Lioresal Intratecal (DailyMed, dic 2022)"
   }
  ],
  "aj": {
@@ -70,7 +78,8 @@
   ]
  ],
  "pres": [
-  "Tabletas 10 y 20 mg"
+  "Tabletas 10 y 20 mg",
+  "Ampolla intratecal 50 mcg/mL, 500 mcg/mL y 2.000 mcg/mL (Lioresal Intratecal, según país)"
  ],
  "v": {
   "d": 1,
@@ -82,9 +91,14 @@
    "t": "Etiqueta de baclofeno tabletas (DailyMed, Bryant Ranch, reempaque de Par Health, nov 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32525b4e-6384-49e1-a66d-abe45484ab86",
    "b": "indicaciones, titulación, dosis máxima, pediatría, suspensión, advertencias, embarazo, lactancia, eliminación renal"
+  },
+  {
+   "t": "Lioresal Intrathecal (baclofeno inyectable), etiqueta (DailyMed, act. dic 2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f3bdcc0-ffc8-4911-8c35-958c8103a2c5",
+   "b": "fase de prueba, titulación, mantenimiento por origen, pediatría, advertencia de suspensión brusca"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "pk": {
   "abs": "Oral rápida y extensa (puede bajar con dosis altas)",
   "vm": "≈3 a 4 h (la etiqueta de tabletas no lo da; dato de otras fuentes, sin verificar)",

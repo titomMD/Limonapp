@@ -71,10 +71,10 @@
    "f": "Etiqueta FDA"
   },
   {
-   "i": "Tuberculosis resistente (esquema BPaLM) y tuberculosis sensible en esquema de 4 meses (uso fuera de etiqueta, según OMS)",
-   "a": "BPaLM (TB resistente a rifampicina): moxifloxacino 400 mg VO al día con bedaquilina, pretomanid 200 mg al día y linezolid 600 mg al día; no se ajusta la dosis de moxifloxacino ni se cambia por levofloxacino.\nTB pulmonar sensible desde 12 años: esquema de 4 meses 2HPMZ/2HPM (isoniazida, rifapentina, moxifloxacino y pirazinamida); las dosis exactas están en la guía OMS (sin verificar en esta ficha).",
-   "p": "Esquema de 4 meses de la OMS desde 12 años; en menores se usa en TB resistente con dosis por peso según la OMS (sin verificar).",
-   "f": "OMS (manual operativo de TB)"
+   "i": "Tuberculosis resistente a rifampicina (esquema BPaLM) y tuberculosis pulmonar sensible en esquema de 4 meses (uso fuera de etiqueta, según OMS y CDC)",
+   "a": "BPaLM (TB resistente a rifampicina): moxifloxacino 400 mg VO una vez al día con bedaquilina (400 mg al día por 2 semanas y luego 200 mg tres veces por semana, o 200 mg al día por 8 semanas y luego 100 mg al día), pretomanid 200 mg al día y linezolid 600 mg al día. No se ajusta la dosis de moxifloxacino, bedaquilina ni pretomanid.\nTB pulmonar sensible, esquema de 4 meses 2HPMZ/2HPM (OMS, desde 12 años; CDC, ≥12 años y ≥40 kg): todos una vez al día, 7 días por semana, con comida: rifapentina 1.200 mg, moxifloxacino 400 mg e isoniazida 300 mg por 17 semanas (8 de fase intensiva y 9 de continuación, 119 dosis), más pirazinamida solo en las 8 semanas intensivas (1.000 mg si 40 a <55 kg; 1.500 mg si 55 a 75 kg; 2.000 mg si >75 kg) y piridoxina 25 a 50 mg al día. No usar en <40 kg, embarazo, lactancia, la mayoría de TB extrapulmonar, QT largo o resistencia a alguno de los fármacos; en VIH solo con CD4 ≥100 y esquema con efavirenz.",
+   "p": "El esquema de 4 meses con moxifloxacino es desde 12 años (y ≥40 kg según CDC); en niños de 3 meses a 16 años con TB no grave la OMS recomienda otro esquema de 4 meses (2HRZ(E)/2HR). Para TB resistente en niños, usa la guía pediátrica de TB de la OMS (dosis por peso no revisadas aquí).",
+   "f": "OMS (manual operativo de TB); CDC (MMWR 2022)"
   }
  ],
  "aj": {
@@ -138,7 +138,7 @@
   "Bolsa IV 400 mg/250 mL (1,6 mg/mL)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -159,22 +159,12 @@
    "b": "esquema 2HPMZ/2HPM para TB sensible desde 12 años"
   },
   {
-   "t": "Etiqueta de Avelox (moxifloxacino tabletas e inyección) (FDA accessdata, revisada 7/2025)",
-   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021085s069%2C021277s065lbl.pdf",
-   "b": "indicaciones, dosis y duración por infección, infusión, compatibilidad, ajuste renal y hepático, contraindicación, recuadro de advertencia, interacciones, uso pediátrico"
-  },
-  {
-   "t": "OMS, manual operativo de TB: 4.2.1 BPaLM regimen (TB Knowledge Sharing Platform)",
-   "u": "https://tbksp.who.int/en/node/2483",
-   "b": "dosis de moxifloxacino y del resto del esquema BPaLM"
-  },
-  {
-   "t": "OMS: Treatment of DS-TB using 4-month regimens (TB Knowledge Sharing Platform)",
-   "u": "https://tbksp.who.int/en/node/1926",
-   "b": "esquema 2HPMZ/2HPM para TB sensible desde 12 años"
+   "t": "Interim guidance: 4-month rifapentine-moxifloxacin regimen for drug-susceptible pulmonary TB (Carr y cols., MMWR 2022;71:285)",
+   "u": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7108a1.htm?s_cid=mm7108a1_x",
+   "b": "dosis de cada fármaco del esquema de 4 meses, pirazinamida por peso, fases, exclusiones, VIH"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "J01MA14"

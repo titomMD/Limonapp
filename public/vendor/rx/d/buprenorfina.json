@@ -37,7 +37,7 @@
  "ind": [
   {
    "i": "Dolor lo bastante intenso como para requerir un opioide (inyectable IV o IM)",
-   "a": "0,3 mg (1 mL) IM profunda o IV lenta en al menos 2 min, cada 6 h según necesidad. Puede repetirse hasta 0,3 mg a los 30 a 60 min de la primera dosis y luego solo según necesidad. Ocasionalmente dosis únicas de hasta 0,6 mg, solo IM y en adultos sin alto riesgo. Dosis mínima en pacientes de alto riesgo o con otros depresores; extrema cautela por vía IV.",
+   "a": "0,3 mg (1 mL) IM profunda o IV lenta en al menos 2 min, cada 6 h según necesidad. Puede repetirse hasta 0,3 mg a los 30 a 60 min de la primera dosis y luego solo según necesidad. Ocasionalmente dosis únicas de hasta 0,6 mg, solo IM y en adultos sin alto riesgo. Dosis mínima en pacientes de alto riesgo o con otros depresores; extrema cautela por vía IV.\nLa reversión con naloxona de la buprenorfina exige dosis más altas y puede ser incompleta (Manual MSD).",
    "p": "2 a 12 años: 2 a 6 mcg/kg cada 4 a 6 h; no pasar de 6 mcg/kg por dosis ni repetir a los 30 a 60 min. Menores de 2 años: sin datos para recomendar dosis.",
    "pr": "IV lenta en al menos 2 min; IM profunda.",
    "f": "Etiqueta FDA (buprenorfina inyectable, Hospira, rev 12/2025)"
@@ -61,6 +61,12 @@
    "a": "Inducción: primera dosis solo con signos objetivos de abstinencia moderada y no antes de 4 h tras el último opioide de acción corta (heroína) o, en general, 24 h tras metadona u otro de acción larga. Titular rápido con incrementos de 2 a 4 mg; esquema estudiado: 8 mg el día 1 y 16 mg el día 2. Mantenimiento: 4 a 24 mg al día, objetivo habitual 16 mg una vez al día, ajustando de 2 en 2 o de 4 en 4 mg; más de 24 mg no da beneficio adicional. Para mantenimiento se prefiere buprenorfina con naloxona.",
    "p": "Seguridad y eficacia no establecidas en niños.",
    "f": "Etiqueta FDA (buprenorfina sublingual, Sun Pharma, 2024)"
+  },
+  {
+   "i": "Inducción de buprenorfina en urgencias con dosis alta en trastorno por uso de opioides (uso fuera de etiqueta)",
+   "a": "Serie de casos de un servicio de urgencias (Herring 2021, 579 atenciones): dosis sublinguales mayores de 12 mg en 63 % de las atenciones, y de 28 mg o más en 24 %, en pacientes con abstinencia; no hubo depresión respiratoria ni sedación, la abstinencia precipitada fue de 0,8 % y no se relacionó con la dosis, y la náusea o el vómito fueron raros (2 a 6 %). Es evidencia observacional de un solo centro: seguir el protocolo institucional y asegurar el enlace a tratamiento de mantenimiento.",
+   "p": "No establecida en niños.",
+   "f": "Herring 2021 (JAMA Netw Open)"
   }
  ],
  "aj": {
@@ -152,9 +158,19 @@
    "t": "Etiqueta de buprenorfina tabletas sublinguales para dependencia de opioides (DailyMed, Sun Pharma, 2024)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2204e135-6a0c-68a2-e063-6394a90ac019",
    "b": "inducción y mantenimiento, hepatopatía, embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Herring AA y col. High-dose buprenorphine induction in the emergency department for treatment of opioid use disorder (JAMA Netw Open 2021;4:e2117128)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34264326/",
+   "b": "inducción sublingual con más de 12 mg en urgencias"
+  },
+  {
+   "t": "Analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://msdmanuals.com/professional/multimedia/table/opioid-analgesics",
+   "b": "vías y comentarios por opioide; nalbufina en dosis baja para prurito; reversión de buprenorfina"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N02AE01"

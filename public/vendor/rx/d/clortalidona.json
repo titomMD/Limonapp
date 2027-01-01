@@ -31,9 +31,9 @@
  "ind": [
   {
    "i": "Hipertensión arterial, sola o con otros antihipertensivos",
-   "a": "Etiqueta: inicio 25 mg VO una vez al día en la mañana con comida; si no basta, 50 mg y luego 100 mg, o agrega otro antihipertensivo. Más de 100 mg al día no suele añadir beneficio; el mantenimiento puede ser menor. Las guías de hipertensión (ACC/AHA) usan 12,5 a 25 mg al día (sin verificar aquí).",
+   "a": "Etiqueta: inicio 25 mg VO una vez al día en la mañana con comida; si no basta, 50 mg y luego 100 mg, o agrega otro antihipertensivo. Más de 100 mg al día no suele añadir beneficio; el mantenimiento puede ser menor.\nGuía ACC/AHA 2017: 12,5 a 25 mg una vez al día (la tiazida preferida por su vida media larga y la reducción de eventos cardiovasculares demostrada en ensayos).\nEnfermedad renal crónica estadio 4 (ensayo CLICK): inicio 12,5 mg al día, subir cada 4 semanas si hace falta hasta 50 mg al día; bajó la presión sistólica ambulatoria unos 10,5 mmHg frente a placebo; vigilar potasio, creatinina, glucosa y ácido úrico.",
    "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); ACC/AHA 2017 (Guidelines Made Simple); ensayo CLICK (NEJM 2021)"
   },
   {
    "i": "Edema (coadyuvante) por falla cardíaca, cirrosis, corticoides o estrógenos, y disfunción renal (síndrome nefrótico, glomerulonefritis aguda, falla renal crónica)",
@@ -43,7 +43,7 @@
   }
  ],
  "aj": {
-  "r": "Cautela en enfermedad renal grave: puede precipitar azoemia y acumularse. Contraindicada en anuria. Puede seguir siendo eficaz con depuración baja (estudio CLICK, otras fuentes).",
+  "r": "Cautela en enfermedad renal grave: puede precipitar azoemia y acumularse. Contraindicada en anuria (etiqueta). Sigue siendo eficaz en enfermedad renal crónica estadio 4 (TFG media 23 mL/min/1,73 m²): ensayo CLICK, 12,5 a 50 mg al día.",
   "h": "Cautela: los cambios de líquidos y electrolitos pueden precipitar coma hepático.",
   "e": "Sin daño fetal en animales y sin estudios humanos adecuados; cruza la placenta. Úsala solo si es claramente necesaria; no se usa para el edema fisiológico del embarazo.",
   "l": "Las tiazidas pasan a la leche; decide entre suspender la lactancia o el fármaco.",
@@ -104,7 +104,7 @@
   "Tabletas 12,5 mg (otras marcas)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -113,9 +113,19 @@
    "t": "Etiqueta de clortalidona tabletas (DailyMed, Sun Pharmaceutical Industries, rev. dic 2017)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acdd4b78-0d80-4e61-b706-a58eef64d56c",
    "b": "indicaciones, dosis en hipertensión y edema, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "2017 ACC/AHA Guideline for High Blood Pressure in Adults, Guidelines Made Simple (ACC, 2018)",
+   "u": "https://www.acc.org/%7E/media/Non-Clinical/Files-PDFs-Excel-MS-Word-etc/Guidelines/2017/Guidelines_Made_Simple_2017_HBP.pdf",
+   "b": "clortalidona 12,5 a 25 mg una vez al día, tiazida preferida"
+  },
+  {
+   "t": "Agarwal R et al. Chlorthalidone for Hypertension in Advanced Chronic Kidney Disease, CLICK (N Engl J Med 2021;385:2507-19)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/34739197/",
+   "b": "12,5 mg/día con aumento cada 4 semanas hasta 50 mg/día en ERC estadio 4; efectos adversos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Clortalidona» alude a su estructura: un anillo de ftalimidina (de «ftálico», derivado del naftaleno) con un cloro («clor-»); es «tipo tiazida» porque no tiene el anillo benzotiadiazina.",
  "pk": {
   "abs": "Oral; diuresis desde ≈2,6 h",

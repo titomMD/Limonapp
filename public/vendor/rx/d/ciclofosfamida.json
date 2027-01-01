@@ -34,10 +34,10 @@
  "ind": [
   {
    "i": "Enfermedades malignas (etiqueta): linfoma de Hodgkin y no Hodgkin, linfoma de Burkitt, mieloma múltiple, leucemias (linfoide crónica, mieloide crónica, linfoblástica aguda en niños), micosis fungoide, neuroblastoma, adenocarcinoma de ovario, retinoblastoma y cáncer de mama. Casi siempre en combinación según protocolo.",
-   "a": "Monoterapia, curso inicial, sin déficit hematológico (etiqueta):\n- IV: 40 a 50 mg/kg en total, dividido en 2 a 5 días.\n- Otros esquemas IV: 10 a 15 mg/kg cada 7 a 10 días, o 3 a 5 mg/kg 2 veces por semana.\n- VO: 1 a 5 mg/kg al día, inicial y de mantenimiento.\nDar en la mañana con abundantes líquidos. Ajustar según respuesta y leucocitos; reducir la dosis en combinaciones. No dar si neutrófilos ≤1.500/mm³ o plaquetas <50.000/mm³.\nEn combinación la dosis la fija el protocolo (por ejemplo AC de mama 600 mg/m² IV cada 21 días; CHOP 750 mg/m² IV el día 1 cada 21 días) (dosis de protocolo sin verificar).",
+   "a": "Monoterapia, curso inicial, sin déficit hematológico (etiqueta):\n- IV: 40 a 50 mg/kg en total, dividido en 2 a 5 días.\n- Otros esquemas IV: 10 a 15 mg/kg cada 7 a 10 días, o 3 a 5 mg/kg 2 veces por semana.\n- VO: 1 a 5 mg/kg al día, inicial y de mantenimiento.\nDar en la mañana con abundantes líquidos. Ajustar según respuesta y leucocitos; reducir la dosis en combinaciones. No dar si neutrófilos ≤1.500/mm³ o plaquetas <50.000/mm³.\nEn combinación la dosis la fija el protocolo, por ejemplo (formulario de Cancer Care Ontario):\n- AC (mama): doxorubicina 60 mg/m² más ciclofosfamida 600 mg/m² IV el día 1, cada 21 días por 4 ciclos.\n- R-CHOP (linfoma B difuso de células grandes): ciclofosfamida 750 mg/m², doxorubicina 50 mg/m², vincristina 1,4 mg/m² (máximo 2 mg) y rituximab 375 mg/m² IV el día 1, más prednisona 100 mg VO los días 1 a 5, cada 21 días por 6 a 8 ciclos.",
    "p": "Las mismas pautas por kg de la etiqueta; en pediatría la dosis la fija el protocolo oncológico.",
    "pr": "Bolo IV directo solo si se reconstituyó con SSN (20 mg/mL); con agua estéril es hipotónica y debe diluirse para infusión (mínimo 2 mg/mL en dextrosa al 5 %, dextrosa con SSN o SSN al 0,45 %). Inyectar o infundir lento para evitar reacciones por velocidad (edema facial, cefalea, ardor en el cuero cabelludo). Hidratación abundante; mesna con dosis altas según protocolo.",
-   "f": "Etiqueta FDA; protocolos de combinación (sin verificar)"
+   "f": "Etiqueta FDA (Baxter, 2013); monografías de regímenes de Cancer Care Ontario (AC 2020, CHOP+R 2017)"
   },
   {
    "i": "Síndrome nefrótico de cambios mínimos comprobado por biopsia en niños que no respondieron o no toleran los corticoides",
@@ -52,19 +52,19 @@
   },
   {
    "i": "Nefritis lúpica proliferativa (clases III y IV ± V), inducción (uso fuera de etiqueta, según KDIGO y EULAR)",
-   "a": "Esquema Euro-Lupus (dosis baja, preferido): 500 mg IV cada 2 semanas por 6 dosis (3 meses), seguido de micofenolato o azatioprina.\nEsquema NIH (dosis alta): 0,5 a 1 g/m² IV una vez al mes por 6 meses.\nSiempre con corticoide. Ajustar a la función renal y al nadir de leucocitos (sin verificar en la guía original).",
-   "pr": "Infusión IV en 1 h en 250 a 500 mL de SSN, con hidratación; mesna opcional con dosis bajas (sin verificar).",
-   "f": "KDIGO 2024 y EULAR (sin abrir aquí; sin verificar)"
+   "a": "Inducción con ciclofosfamida IV (KDIGO 2024; EULAR/ERA-EDTA 2019):\n- Dosis baja (Euro-Lupus, preferida por EULAR): 500 mg IV cada 2 semanas por 6 dosis (3 g acumulados), seguida de mantenimiento con micofenolato o azatioprina.\n- Dosis alta (NIH): 0,5 a 1 g/m² IV una vez al mes por 6 dosis (EULAR la reserva para proteinuria nefrótica y factores de mal pronóstico).\n- Alternativa oral (KDIGO): 1 a 1,5 mg/kg al día VO por 3 meses.\nSiempre con corticoide: metilprednisolona 0,25 a 0,5 g IV al día por 1 a 3 días y luego prednisona 0,35 a 1 mg/kg al día (máximo 80 mg) con descenso en pocos meses (KDIGO 2024). Ajustar a la función renal y al nadir de leucocitos.",
+   "pr": "Infusión IV diluida en SSN o dextrosa al 5 % (concentración mínima 2 mg/mL, según la etiqueta), con hidratación abundante.",
+   "f": "KDIGO 2024 (resumen ejecutivo); EULAR/ERA-EDTA 2019; ensayo Euro-Lupus (Houssiau 2002)"
   },
   {
    "i": "Vasculitis asociada a ANCA (granulomatosis con poliangeítis, poliangeítis microscópica) grave, inducción (uso fuera de etiqueta, según ACR y EULAR)",
-   "a": "IV en pulsos: 15 mg/kg (máximo 1,2 g) en las semanas 0, 2 y 4, luego cada 3 semanas por 3 a 6 meses; reducir por edad y función renal.\nVO: 2 mg/kg al día (máximo 200 mg) por 3 a 6 meses.\nCon corticoide; luego mantenimiento con rituximab o azatioprina (sin verificar en la guía original).",
-   "f": "Ensayo CYCLOPS y guías ACR/EULAR (sin abrir aquí; sin verificar)"
+   "a": "Inducción, ensayo CYCLOPS (EUVAS):\n- IV en pulsos: 15 mg/kg cada 2 a 3 semanas, con reducción de dosis por edad y función renal según el protocolo.\n- VO: 2 mg/kg al día.\nAmbos con prednisolona. Los pulsos lograron la misma remisión con la mitad de dosis acumulada (8,2 g frente a 15,9 g) y menos leucopenia. Luego mantenimiento con rituximab o azatioprina.",
+   "f": "Ensayo CYCLOPS (de Groot y col., Ann Intern Med 2009)"
   },
   {
    "i": "Ciclofosfamida postrasplante (profilaxis de enfermedad injerto contra huésped en trasplante haploidéntico) (uso fuera de etiqueta, según protocolos de trasplante)",
-   "a": "50 mg/kg IV los días +3 y +4 después del trasplante, con mesna e hiperhidratación (sin verificar).",
-   "f": "Protocolos de trasplante (sin verificar)"
+   "a": "50 mg/kg IV el día +3, o los días +3 y +4 después del trasplante (esquema de Johns Hopkins; con 2 dosis hubo tendencia a menos enfermedad injerto contra huésped crónica extensa), seguida de tacrolimus y micofenolato, con mesna e hidratación según protocolo.",
+   "f": "Luznik y col., Biol Blood Marrow Transplant 2008"
   }
  ],
  "aj": {
@@ -148,7 +148,7 @@
   "Vial (polvo liofilizado) 500 mg, 1 g y 2 g; en Colombia también 200 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -157,9 +157,44 @@
    "t": "Cyclophosphamide for injection y tabletas, información de prescripción (FDA, Baxter, revisada 05/2013)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/012141s090%2C012142s112lbl.pdf",
    "b": "indicaciones, dosis en cáncer y síndrome nefrótico, preparación y estabilidad, falla renal y hepática, contraindicaciones, advertencias, interacciones, farmacocinética, lactancia, anticoncepción, presentaciones"
+  },
+  {
+   "t": "Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis (Kidney Int 2024;105:31-34; PDF de KDIGO)",
+   "u": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline_Executive-Summary.pdf",
+   "b": "ciclofosfamida IV dosis baja y alta, alternativa oral, esquema de corticoide"
+  },
+  {
+   "t": "Fanouriakis A et al. 2019 Update of the EULAR/ERA-EDTA recommendations for the management of lupus nephritis (Ann Rheum Dis 2020;79:713-723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32220834/",
+   "b": "preferencia de dosis baja 500 mg cada 2 semanas x 6; dosis alta para mal pronóstico"
+  },
+  {
+   "t": "Houssiau FA et al. Euro-Lupus Nephritis Trial (Arthritis Rheum 2002;46:2121-31)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/12209517/",
+   "b": "6 pulsos de 500 mg cada 2 semanas (3 g acumulados) frente a dosis alta"
+  },
+  {
+   "t": "de Groot K et al. Pulse versus daily oral cyclophosphamide in ANCA-associated vasculitis, CYCLOPS (Ann Intern Med 2009;150:670-80)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/19451574/",
+   "b": "15 mg/kg cada 2 a 3 semanas frente a 2 mg/kg/día VO; dosis acumuladas y leucopenia"
+  },
+  {
+   "t": "Luznik L et al. HLA-haploidentical BMT with high-dose posttransplantation cyclophosphamide (Biol Blood Marrow Transplant 2008;14:641-50)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/18489989/",
+   "b": "50 mg/kg IV el día +3 o días +3 y +4"
+  },
+  {
+   "t": "AC Regimen monograph (Cancer Care Ontario Formulary, jun 2020)",
+   "u": "https://www.cancercareontario.ca/system/files_force/AC_BR_A.pdf?download=1",
+   "b": "doxorubicina 60 mg/m² y ciclofosfamida 600 mg/m² cada 21 días x 4"
+  },
+  {
+   "t": "CHOP+R Regimen monograph (Cancer Care Ontario Formulary, oct 2017)",
+   "u": "https://www.cancercareontario.ca/sites/ccocancercare/files/CHOPR_HEM_NHLHI.pdf",
+   "b": "dosis de R-CHOP cada 21 días, 6 a 8 ciclos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Ciclo» por su anillo oxazafosforínico, «fosf» por el fósforo y «amida» por la mostaza de fosforamida que libera. Es una mostaza nitrogenada (pariente de los gases mostaza de la Primera Guerra Mundial) diseñada como profármaco para activarse dentro del cuerpo.",
  "pk": {
   "abs": "Oral casi completa: la relación de área bajo la curva oral/IV es 0,87 a 0,96; pico en 1 h (etiqueta).",

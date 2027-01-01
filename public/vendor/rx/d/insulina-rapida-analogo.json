@@ -34,20 +34,20 @@
  "ind": [
   {
    "i": "Diabetes mellitus tipo 1 y 2: insulina prandial (bolo de comidas) y corrección",
-   "a": "SC dentro de los 15 min antes de comer o inmediatamente después de la comida (lispro). Dosis individualizada según metas, glucometrías, ingesta y actividad. En DM2 con basal ya titulada, se añade usualmente una dosis con la comida más grande o con la mayor excursión posprandial (ADA 2025); la dosis inicial de 4 U o 10 % de la basal que suele citarse no se contrastó aquí (sin verificar). En el hospital no la des si el paciente no come; los esquemas de corrección dependen del protocolo local.",
+   "a": "SC dentro de los 15 min antes de comer o inmediatamente después de la comida (lispro). Dosis individualizada según metas, glucometrías, ingesta y actividad.\nDM2 con basal ya titulada y A1C fuera de meta (ADA, esquema de intensificación): agrega 1 dosis con la comida más grande o con la mayor excursión posprandial, empezando con 4 U o 10 % de la dosis basal; si la A1C es menor de 8 %, baja la basal en 4 U o 10 %. Titula 1 a 2 U o 10 a 15 % dos veces por semana; si hay hipoglucemia sin causa clara, baja 10 a 20 %. Después se agregan dosis en la segunda y tercera comida. Una basal mayor de 0,5 U/kg/día sugiere sobrebasalización.\nEn el hospital no la des si el paciente no come; los esquemas de corrección dependen del protocolo local.",
    "p": "Lispro: uso establecido en DM1 desde los 3 años; dosis individualizada (relación insulina carbohidratos y factor de corrección).",
    "pr": "Rota los sitios dentro de la misma región (abdomen, muslo, brazo, glúteo). En bomba usa solo U-100 y cambia el reservorio al menos cada 7 días. No pases U-200 de la pluma a una jeringa (sobredosis).",
-   "f": "Etiqueta FDA Humalog; ADA Standards 2025 (figura 9.4)"
+   "f": "Etiqueta FDA Humalog; ADA Standards 2025 (figura 9.4); ADA Overcoming Therapeutic Inertia (2023)"
   },
   {
-   "i": "Cetoacidosis diabética leve o moderada no complicada en adultos",
-   "a": "Análogo rápido SC cada 1 a 2 h con vigilancia estrecha de enfermería (ADA 2024). La revisión consultada no da la dosis exacta (sin verificar la cifra). Mismas reglas de potasio (aplazar si K <3,5 mmol/L) y de dextrosa cuando la glucosa baja de 250 mg/dL que con la infusión.",
-   "f": "Consenso ADA 2024 (vía CCJM 2025)"
+   "i": "Cetoacidosis diabética leve o moderada no complicada en adultos (alternativa a la infusión IV)",
+   "a": "Consenso ADA/EASD 2024:\n- Inicio: 0,1 U/kg SC de análogo rápido en bolo.\n- Luego, mientras la glucosa sea ≥250 mg/dL: 0,1 U/kg SC cada 1 h o 0,2 U/kg SC cada 2 h.\n- Con glucosa <250 mg/dL: baja a 0,1 U/kg SC cada 2 h y agrega dextrosa al 5 a 10 % para mantener cerca de 200 mg/dL hasta que resuelva la cetoacidosis.\nNo se recomienda en cetoacidosis grave ni en estado hiperosmolar (ahí infusión IV de insulina regular 0,1 U/kg/h, con bolo de 0,1 U/kg IV o IM si la infusión se retrasa).\nPotasio: si está <3,5 mmol/L, aplaza la insulina y repón 10 mmol/h; repón desde <5 mmol/L con 20 a 30 mmol por litro, meta 4 a 5.",
+   "f": "Consenso ADA/EASD 2024 (Umpierrez y cols., Diabetologia 2024); Advocate Health CE 2025 (esquema SC del consenso)"
   },
   {
    "i": "Transición de la infusión IV a insulina SC tras resolver la crisis hiperglucémica",
-   "a": "Dosis total diaria estimada 0,3 a 0,6 U/kg (o según las dosis previas o las del hospital) en esquema basal bolo; el análogo rápido cubre las comidas. Aplica la basal al menos 1 a 2 h antes de apagar la infusión.",
-   "f": "Consenso ADA 2024 (vía CCJM 2025)"
+   "a": "Inicia la basal 1 a 2 h antes de apagar la infusión IV; se prefiere basal bolo. Dosis total diaria en quien no usaba insulina: 0,5 a 0,6 U/kg/día (cerca de 0,3 U/kg/día si hay riesgo de hipoglucemia, como falla renal o fragilidad); basal de 0,15 a 0,3 U/kg una vez al día o dividida. Si ya usaba insulina, parte de sus dosis previas. El análogo rápido cubre las comidas.",
+   "f": "Consenso ADA/EASD 2024 (Umpierrez y cols., Diabetologia 2024)"
   },
   {
    "i": "Infusión IV (alternativa a la insulina regular, solo U-100 y bajo supervisión)",
@@ -105,7 +105,7 @@
   "Cartucho 100 U/mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -124,9 +124,24 @@
    "t": "ADA Standards of Care 2025, figura 9.4: intensificación a terapia inyectable en DM2 (resumen de diabetesed.net, dic 2024)",
    "u": "https://diabetesed.net/wp-content/uploads/2024/12/ADA-2025-Instensifying-Injectable-Therapy_v2.pdf",
    "b": "inicio y titulación de basal, NPH en la noche o dos veces al día (80 %, dos tercios y un tercio), añadir prandial"
+  },
+  {
+   "t": "Hyperglycaemic crises in adults with diabetes: a consensus report (Umpierrez y cols., Diabetologia 2024)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900",
+   "b": "Insulina IV y SC en cetoacidosis, potasio, transición y dosis total diaria"
+  },
+  {
+   "t": "Updates in DKA (Advocate Health, educación continua, 2025)",
+   "u": "https://ce.advocatehealth.org/sites/default/files/media/2025-10/Updates%20in%20DKA%20Audience%20Version_0.pdf",
+   "b": "Dosis del protocolo SC del consenso 2024"
+  },
+  {
+   "t": "Initiating, Intensifying and Deintensifying Insulin (ADA Overcoming Therapeutic Inertia, 2023)",
+   "u": "https://therapeuticinertia.diabetes.org/sites/default/files/2023-01/Inititiating_Intensifying_Deintensifying_Insulin_v1.10.23.pdf",
+   "b": "Dosis inicial y titulación de la insulina prandial"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "Del latín insula (isla, por los islotes de Langerhans). «Lispro» por la inversión de lisina (Lys) y prolina (Pro) en las posiciones B28 y B29; «aspart» por el ácido aspártico que reemplaza a la prolina en B28; «glulisina» por glutamato y lisina.",
  "pk": {
   "abs": "SC: pico sérico a los 30 a 90 min (mediana ≈1 h) con lispro; inicio más rápido y duración más corta que la regular",

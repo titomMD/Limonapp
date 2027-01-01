@@ -54,7 +54,7 @@
   },
   {
    "i": "Infecciones graves cuando los antibióticos de primera línea no son apropiados (fosfomicina sódica IV): IVU complicada, endocarditis, osteoarticular, neumonía nosocomial y asociada al ventilador, piel y tejidos blandos complicada, intraabdominal complicada, bacteriemia asociada; meningitis bacteriana",
-   "a": "≥12 años y ≥40 kg, depuración >80 mL/min:\n- La mayoría de indicaciones: 12 a 24 g al día en 2 a 3 dosis.\n- Meningitis: 16 a 24 g al día en 3 a 4 dosis.\nMáximo 8 g por dosis; datos limitados por encima de 16 g al día. La dosis alta en 3 tomas es para gérmenes menos sensibles. Se usa combinada con otro antibiótico en infección grave (otras fuentes). Con depuración <40 mL/min ver ajuste renal.",
+   "a": "≥12 años y ≥40 kg, depuración >80 mL/min:\n- La mayoría de indicaciones: 12 a 24 g al día en 2 a 3 dosis.\n- Meningitis: 16 a 24 g al día en 3 a 4 dosis.\nMáximo 8 g por dosis; datos limitados por encima de 16 g al día. La dosis alta en 3 tomas es para gérmenes menos sensibles. Siempre que sea posible, la ficha recomienda darla como parte de un tratamiento antibiótico combinado, para reducir la selección de resistencias (ficha AEMPS, sección 4.4). Con depuración <40 mL/min ver ajuste renal.",
    "p": "- Prematuros (edad gestacional + posnatal <40 semanas): 100 mg/kg/día en 2 dosis.\n- Neonatos de término (40 a 44 semanas): 200 mg/kg/día en 3 dosis.\n- 1 a 12 meses (hasta 10 kg): 200 a 300 mg/kg/día en 3 dosis.\n- 1 a 12 años (10 a 40 kg): 200 a 400 mg/kg/día en 3 a 4 dosis (la alta en meningitis).\nSin recomendaciones en niños con falla renal.",
    "k": {
     "lo": 66,
@@ -66,10 +66,10 @@
    "f": "Ficha AEMPS (CIMA)"
   },
   {
-   "i": "Profilaxis antes de biopsia prostática (fuera de etiqueta)",
-   "a": "3 g VO en dosis única, 1 hora antes de la biopsia. Una segunda dosis a las 48 h no mejoró los resultados en un ensayo de 204 pacientes. Según protocolo local; verificar con tu servicio. (sin verificar: la fuente previa fue MediSearch y la ficha de Monurol no se pudo abrir en esta revisión)",
+   "i": "Profilaxis antes de biopsia prostática transrectal (uso fuera de etiqueta en Colombia y EE. UU., según EAU)",
+   "a": "Guía EAU de infecciones urológicas (citada en Gu y cols. 2023): fosfomicina trometamol 3 g VO antes de la biopsia y otros 3 g 24 a 48 h después, como alternativa cuando no se pueden usar fluoroquinolonas (certeza muy baja). La mayoría de los ensayos usaron una sola dosis de 3 g antes del procedimiento. La EAU prefiere la biopsia transperineal (menos infecciones); si se hace transrectal, limpieza rectal con yodopovidona y profilaxis. En Alemania se retiró la aprobación de fosfomicina trometamol para esta indicación; sigue el protocolo de tu servicio.",
    "p": "No aplica.",
-   "f": "Sin fuente verificada"
+   "f": "Gu y cols., Medicina 2023 (metaanálisis, cita la EAU); Pilatz y cols., Urologie 2023"
   }
  ],
  "aj": {
@@ -119,7 +119,7 @@
   "El granulado se disuelve en agua; no mezclar con agua caliente."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -128,11 +128,6 @@
    "t": "Etiqueta de Monurol (drugs.com)",
    "u": "https://www.drugs.com/pro/monurol.html",
    "b": "dosis, farmacología, seguridad"
-  },
-  {
-   "t": "MediSearch (consulta compartida, 28 oct 2026)",
-   "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
-   "b": "contraste de puntos específicos"
   },
   {
    "t": "Ficha técnica Fosfomicina Level 1 g y 4 g polvo para solución para perfusión (AEMPS CIMA, enero 2023)",
@@ -148,9 +143,19 @@
    "t": "Diagnosis and Treatment of Acute Uncomplicated Cystitis (Am Fam Physician 2011;84:771), resumen de la guía IDSA/ESCMID 2010",
    "u": "https://www.aafp.org/pubs/afp/issues/2011/1001/p771.html",
    "b": "esquemas de cistitis no complicada en mujeres: nitrofurantoína 5 días, TMP-SMX 3 días, fosfomicina 3 g, quinolonas de segunda línea"
+  },
+  {
+   "t": "Fosfomycin for Antibiotic Prophylaxis in Men Undergoing a Transrectal Prostate Biopsy: systematic review and meta-analysis (Gu y cols., Medicina 2023)",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10221023/",
+   "b": "Esquema EAU de 3 g antes y 3 g 24 a 48 h después; dosis única en la mayoría de ensayos"
+  },
+  {
+   "t": "Prostatabiopsie: Infektionsprophylaxe und Patientenvorbereitung (Pilatz y cols., Urologie 2023)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36882551/",
+   "b": "Vía transperineal preferida; retiro de la autorización de fosfomicina trometamol como profilaxis en Alemania"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "J01XX01"

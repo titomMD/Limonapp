@@ -1,0 +1,142 @@
+{
+ "id": "sevelamer",
+ "n": "Sevelámero",
+ "g": [
+  "Sevelamer",
+  "Sevelámero",
+  "Carbonato de sevelámero",
+  "Clorhidrato de sevelámero",
+  "Renvela",
+  "Renagel",
+  "Quelante de fósforo"
+ ],
+ "atc": [
+  "V03AE02"
+ ],
+ "cl": "Quelante de fósforo sin calcio ni metales (polímero no absorbible)",
+ "mc": "quelante_fosforo",
+ "us": [
+  "erc_mineral",
+  "electrolitos"
+ ],
+ "es": [
+  "nefro",
+  "medint",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [],
+ "et": "Nombre de fantasía del fabricante; no tiene una raíz médica clara.",
+ "mech": "Es un polímero que no se absorbe y que en la luz intestinal une el fosfato de la dieta por intercambio iónico, de modo que se elimina por las heces en vez de absorberse. En la ERC avanzada el riñón no excreta el fósforo, que sube, estimula la PTH y el FGF-23 y favorece la calcificación vascular. A diferencia del carbonato o acetato de calcio, no aporta calcio, así que no aumenta la carga de calcio; también baja algo el colesterol LDL porque une ácidos biliares. Por eso se toma con las comidas: solo actúa sobre el fósforo que se está ingiriendo.",
+ "pk": {
+  "abs": "No se absorbe del tubo digestivo (estudio con la sal clorhidrato)",
+  "vm": "No aplica",
+  "met": "No se metaboliza",
+  "el": "Heces"
+ },
+ "ind": [
+  {
+   "i": "Hiperfosfatemia en ERC en hemodiálisis o diálisis peritoneal",
+   "a": "Tomar 3 veces al día con las comidas. Dosis de inicio según fósforo sérico: 1,78 a 2,42 mmol/L (5,5 a 7,5 mg/dL): 2,4 g/día (800 mg con cada comida); >2,42 mmol/L (>7,5 mg/dL): 4,8 g/día (1,6 g con cada comida). Titula subiendo 0,8 g por comida (2,4 g/día) cada 2 a 4 semanas hasta un fósforo aceptable; la dosis promedio esperada es cercana a 6 g/día. Si viene de otro quelante (clorhidrato de sevelámero o calcio), cambia gramo por gramo y vigila el fósforo.",
+   "p": "Niños mayores de 6 años con superficie corporal >0,75 m² (polvo para suspensión). Dosis por toma, 3 veces al día con comidas o refrigerios: SC >0,75 a <1,2 m²: 0,8 g por toma (2,4 g/día), titulando de 0,4 g por toma; SC ≥1,2 m²: 1,6 g por toma (4,8 g/día), titulando de 0,8 g por toma; ajustes cada 2 a 4 semanas según fósforo. Las tabletas no sirven con SC <1,2 m². No estudiado en menores de 6 años.",
+   "pr": "Tabletas enteras con comida, no en ayunas. El polvo se dispersa en agua (en la revisión FDA se advirtió que mezclarlo con leche o yogur puede restarle efecto por su contenido de fósforo).",
+   "f": "Ficha técnica EMA (Renvela); revisión FDA 2016 (pediatría)"
+  },
+  {
+   "i": "Hiperfosfatemia en ERC que no está en diálisis con fósforo ≥1,78 mmol/L (indicación europea)",
+   "a": "Igual esquema de inicio y titulación que en diálisis. No recomendado con fósforo <1,78 mmol/L porque no hay datos de seguridad y eficacia.",
+   "f": "Ficha técnica EMA (Renvela)"
+  }
+ ],
+ "aj": {
+  "r": "Es un tratamiento de la ERC; no se ajusta por función renal (no se absorbe).",
+  "h": "Sin ajuste (no se absorbe).",
+  "e": "Datos limitados; úsalo solo si es claramente necesario. Vigila vitaminas liposolubles y folato.",
+  "l": "No se absorbe, así que es poco probable que pase a la leche.",
+  "g": "Sin ajuste; vigila estreñimiento y disfagia."
+ },
+ "ci": [
+  "Hipofosfatemia",
+  "Obstrucción intestinal",
+  "Hipersensibilidad al sevelámero"
+ ],
+ "fr": [
+  "Náuseas y vómito",
+  "Dolor abdominal alto",
+  "Estreñimiento",
+  "Diarrea, dispepsia, flatulencia"
+ ],
+ "gr": [
+  "Obstrucción intestinal e íleo",
+  "Perforación y sangrado digestivo, úlceras y colitis (depósitos de cristales de sevelámero)",
+  "Hipersensibilidad"
+ ],
+ "it": [
+  [
+   "Ciprofloxacino",
+   "Su biodisponibilidad baja cerca de la mitad; no tomarlos juntos"
+  ],
+  [
+   "Ciclosporina, tacrolimus, micofenolato",
+   "Bajan sus niveles; mide niveles en trasplantados"
+  ],
+  [
+   "Levotiroxina",
+   "Casos de hipotiroidismo; vigila TSH"
+  ],
+  [
+   "Antiarrítmicos y antiepilépticos",
+   "Dales al menos 1 h antes o 3 h después del sevelámero"
+  ],
+  [
+   "Inhibidores de bomba de protones",
+   "Casos raros de fósforo más alto; vigila y ajusta"
+  ],
+  [
+   "Cualquier fármaco cuya absorción importe",
+   "Sepáralo 1 h antes o 3 h después"
+  ]
+ ],
+ "mon": [
+  "Fósforo sérico cada 2 a 4 semanas mientras se titula",
+  "Calcio y bicarbonato (riesgo de acidosis metabólica)",
+  "Vitaminas A, D, E, K y folato",
+  "Estreñimiento o síntomas de obstrucción"
+ ],
+ "ant": "No hay antídoto.",
+ "pre": "Precaución en disfagia, trastornos de la motilidad digestiva grave, enfermedad inflamatoria intestinal activa o cirugía digestiva mayor. Reevalúa si aparece estreñimiento grave. No corrige por sí solo el hiperparatiroidismo.",
+ "pres": [
+  "Tabletas de carbonato de sevelámero de 800 mg",
+  "Sobres de polvo para suspensión oral de 0,8 g y 2,4 g",
+  "Tabletas de clorhidrato de sevelámero de 800 mg (Renagel)"
+ ],
+ "com": [
+  "Renvela",
+  "Renagel"
+ ],
+ "pe": [
+  "Actúa solo sobre el fósforo de la comida: se da con cada comida, no en ayunas.",
+  "No aporta calcio: útil cuando el calcio ya está alto o hay calcificación vascular.",
+  "Separa el ciprofloxacino y la levotiroxina."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Ficha técnica de Renvela (carbonato de sevelámero) (EMA, renovación feb 2019)",
+   "u": "https://ema.europa.eu/en/documents/product-information/renvela-epar-product-information_en.pdf",
+   "b": "indicaciones en diálisis y ERC no dialítica, dosis de inicio por fósforo, titulación, dosis pediátrica por superficie corporal, contraindicaciones, advertencias, interacciones, embarazo, reacciones"
+  },
+  {
+   "t": "Revisión de farmacología clínica de Renvela para uso pediátrico (FDA, may 2016)",
+   "u": "https://fda.gov/media/102591/download",
+   "b": "dosis pediátrica por superficie corporal desde los 6 años y titulación cada 2 semanas; no estudiado en menores de 6 años"
+  }
+ ],
+ "rev": "2027-01-01"
+}

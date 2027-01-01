@@ -1,0 +1,139 @@
+{
+ "id": "brivaracetam",
+ "n": "Brivaracetam",
+ "g": [
+  "Brivaracetam",
+  "Briviact"
+ ],
+ "atc": [
+  "N03AX23"
+ ],
+ "cl": "Antiepiléptico ligando de la proteína SV2A (pirrolidona, análogo del levetiracetam)",
+ "mc": "sv2a",
+ "us": [
+  "conv"
+ ],
+ "es": [
+  "neuro",
+  "neurocx",
+  "pediatria",
+  "uci"
+ ],
+ "via": [
+  "vo",
+  "iv"
+ ],
+ "al": [
+  "depresor_snc"
+ ],
+ "et": "De «brivar-», prefijo de fantasía, y «-acetam», sufijo de las pirrolidonas acetamidas (piracetam, levetiracetam).",
+ "mech": "Se une con alta afinidad a la proteína SV2A de las vesículas sinápticas, la misma diana del levetiracetam, y reduce la liberación de neurotransmisores durante las descargas epilépticas.",
+ "pk": {
+  "abs": "Oral rápida y casi completa; Tmax ≈1 h en ayunas; la comida grasa baja el pico 37 % sin cambiar el AUC",
+  "vm": "≈9 h",
+  "met": "Hidrólisis de la amida (principal) e hidroxilación por CYP2C19; metabolitos inactivos",
+  "el": "Renal >95 % en 72 h, casi todo como metabolitos (<10 % sin cambios); unión a proteínas ≤20 %"
+ },
+ "ind": [
+  {
+   "i": "Crisis de inicio parcial (focales), monoterapia o adyuvante, desde 1 mes de edad",
+   "a": "16 años o más: inicio 50 mg cada 12 h (100 mg/día). Según respuesta y tolerancia, 25 a 100 mg cada 12 h (50 a 200 mg/día); máximo 100 mg cada 12 h.\n- IV solo cuando la vía oral no es posible temporalmente, con la misma dosis y frecuencia que la oral (paso 1:1).\n- Con rifampicina: sube la dosis hasta el doble.\n- Hepatopatía (cualquier grado): inicia 25 mg cada 12 h; máximo 75 mg cada 12 h.\n- Suspensión gradual para no desencadenar crisis ni estatus.",
+   "p": "Dosis cada 12 h por peso:\nPeso | Inicio | Mantenimiento\n≥50 kg | 25 a 50 mg | 25 a 100 mg\n20 a <50 kg | 0,5 a 1 mg/kg | 0,5 a 2 mg/kg\n11 a <20 kg | 0,5 a 1,25 mg/kg | 0,5 a 2,5 mg/kg\n<11 kg | 0,75 a 1,5 mg/kg | 0,75 a 3 mg/kg\nEn hepatopatía la etiqueta da máximos pediátricos menores por peso.",
+   "k": {
+    "lo": 0.5,
+    "hi": 2,
+    "int": "cada 12 h (20 a <50 kg; en 11 a <20 kg hasta 2,5 mg/kg y en <11 kg hasta 3 mg/kg por dosis)",
+    "maxd": "100 mg por dosis (200 mg/día)"
+   },
+   "pr": "Tabletas enteras, sin masticar. Solución oral 10 mg/mL con jeringa dosificadora; puede ir por sonda nasogástrica o de gastrostomía; desecha 5 meses después de abierta. IV: en 2 a 15 min, sin diluir o diluido en SSN 0,9 %, lactato de Ringer o DAD 5 %; usa la dilución en las 4 h siguientes a temperatura ambiente. Experiencia clínica IV de hasta 4 días seguidos.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Estatus epiléptico refractario (uso fuera de etiqueta, evidencia de series de casos; no figura en la guía AES 2016)",
+   "a": "En la revisión sistemática de 7 estudios (37 adultos), la dosis IV inicial fue de 50 a 400 mg; el estatus cedió en 27 a 50 % de los casos de las series cuando fue el último fármaco, sin efectos adversos graves. No hay dosis establecida: la segunda línea con respaldo de guía sigue siendo levetiracetam, fosfenitoína o valproato.",
+   "f": "Brigo et al., CNS Drugs 2019 (revisión sistemática)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste en falla renal. No se recomienda en enfermedad renal terminal en diálisis.",
+  "h": "Ajuste en todos los grados: adulto inicia 25 mg cada 12 h, máximo 75 mg cada 12 h; en niños, máximos por peso de la etiqueta.",
+  "e": "Datos humanos insuficientes; toxicidad del desarrollo en animales a exposiciones mayores que las clínicas. Registro NAAED.",
+  "l": "Está presente en la leche; datos insuficientes sobre el lactante: pondera beneficio y riesgo."
+ },
+ "ci": [
+  "Hipersensibilidad al brivaracetam o a los excipientes (se han visto broncoespasmo y angioedema)"
+ ],
+ "fr": [
+  "Somnolencia y fatiga",
+  "Mareo y alteración de la coordinación",
+  "Irritabilidad"
+ ],
+ "gr": [
+  "Ideación y conducta suicida",
+  "Reacciones psiquiátricas: agresión, ansiedad, depresión, síntomas psicóticos",
+  "Broncoespasmo y angioedema",
+  "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica",
+  "Descenso de leucocitos y neutrófilos",
+  "Aumento de crisis o estatus con el retiro brusco"
+ ],
+ "it": [
+  [
+   "Rifampicina",
+   "Baja ≈45 % el brivaracetam: duplica la dosis"
+  ],
+  [
+   "Carbamazepina",
+   "Sube el epóxido de carbamazepina; baja la carbamazepina si no se tolera"
+  ],
+  [
+   "Fenitoína",
+   "Sube la fenitoína hasta ≈20 %; mide niveles al añadir o quitar"
+  ],
+  [
+   "Levetiracetam",
+   "Mismo blanco: no aporta beneficio adicional combinarlos"
+  ],
+  [
+   "Inhibidores de CYP2C19 y metabolizadores lentos",
+   "Más exposición; puede requerir menos dosis"
+  ]
+ ],
+ "mon": [
+  "Ánimo, conducta e ideación suicida",
+  "Somnolencia y coordinación (manejo de vehículos)",
+  "Piel",
+  "Niveles de fenitoína si se combinan"
+ ],
+ "pre": "No lo suspendas bruscamente. Vigila cambios psiquiátricos y de conducta.",
+ "pres": [
+  "Tabletas 10, 25, 50, 75 y 100 mg",
+  "Solución oral 10 mg/mL",
+  "Vial 50 mg/5 mL (10 mg/mL) para uso IV"
+ ],
+ "com": [
+  "Briviact"
+ ],
+ "pe": [
+  "El cambio entre oral e IV es 1:1.",
+  "No lo combines con levetiracetam: comparten la diana SV2A.",
+  "En falla renal no se ajusta, a diferencia del levetiracetam."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Briviact tabletas, solución oral e inyectable (DailyMed, UCB, actualizada 5 nov 2026; revisada 4/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c",
+   "b": "dosis adultas y pediátricas por peso, vía IV, hepatopatía, rifampicina, advertencias, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Brigo F et al. Intravenous Brivaracetam in the Treatment of Status Epilepticus: A Systematic Review. CNS Drugs 2019;33:771-781",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31342405/",
+   "b": "dosis IV de 50 a 400 mg en estatus epiléptico; eficacia en series de casos"
+  }
+ ],
+ "rev": "2027-01-01"
+}

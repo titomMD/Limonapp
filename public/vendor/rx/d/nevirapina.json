@@ -1,0 +1,153 @@
+{
+ "id": "nevirapina",
+ "n": "Nevirapina",
+ "g": [
+  "Nevirapina",
+  "NVP",
+  "Viramune",
+  "nevirapine"
+ ],
+ "atc": [
+  "J05AG01"
+ ],
+ "cl": "Antirretroviral inhibidor no nucleósido de la transcriptasa inversa",
+ "mc": "innti",
+ "us": [
+  "vih"
+ ],
+ "es": [
+  "infecto",
+  "neonato",
+  "pediatria",
+  "medint"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "hepatotox",
+  "cyp"
+ ],
+ "et": "El sufijo «-vir» marca a los antivirales; «nevirapina» pertenece a las dipiridodiazepinonas, la familia química del primer ITINN aprobado (1996).",
+ "mech": "Se une directamente a un bolsillo hidrofóbico de la transcriptasa inversa del VIH-1 cerca del sitio activo (no compite con los nucleótidos) y la bloquea. No actúa sobre VIH-2. Tiene barrera genética baja: una sola mutación puede dar resistencia. Induce su propio metabolismo (CYP3A y CYP2B6), por eso se empieza con media dosis por 14 días.",
+ "pk": {
+  "abs": "Oral buena",
+  "vm": "≈45 h tras dosis única; 25 a 30 h con dosis repetidas (autoinducción)",
+  "met": "Hepático (CYP3A y CYP2B6); inductor",
+  "el": "Renal como metabolitos"
+ },
+ "ind": [
+  {
+   "i": "Infección por VIH-1 (en combinación)",
+   "a": "200 mg VO una vez al día por 14 días (inducción) y luego 200 mg cada 12 h. La inducción no debe pasar de 28 días; si no se puede escalar, buscar otro esquema.\nSi se interrumpe más de 7 días, reiniciar la inducción de 14 días.\nHemodiálisis: 200 mg adicionales después de cada sesión.\nNo iniciar (salvo que el beneficio supere el riesgo) en mujeres con CD4 >250/mm³ ni en hombres con CD4 >400/mm³.",
+   "p": "≥15 días de edad: 150 mg/m² VO una vez al día por 14 días y luego 150 mg/m² cada 12 h; máximo 400 mg al día. Suspensión de 50 mg/5 mL según superficie corporal.",
+   "pr": "Rash leve a moderado sin síntomas sistémicos en la inducción: no escalar hasta que se resuelva; medir transaminasas.",
+   "f": "Etiqueta FDA (Viramune, rev. 06/2022)"
+  },
+  {
+   "i": "Recién nacido expuesto al VIH de alto riesgo: tratamiento presuntivo (con zidovudina y lamivudina) (uso de guía)",
+   "a": "No aplica.",
+   "p": "Guía pediátrica (NIH, vía Manual MSD):\nEdad gestacional | Dosis\n≥37 semanas | 6 mg/kg VO cada 12 h\n34 a <37 semanas | 4 mg/kg cada 12 h la primera semana; luego 6 mg/kg cada 12 h\n32 a 34 semanas | 2 mg/kg cada 12 h hasta las 2 semanas; 4 mg/kg cada 12 h de las 2 a 4 semanas; 6 mg/kg cada 12 h de las 4 a 6 semanas\nDuración de la nevirapina: 2 a 6 semanas según la prueba del niño y la carga viral materna (la zidovudina va 6 semanas).",
+   "k": {
+    "lo": 6,
+    "hi": 6,
+    "int": "cada 12 h (≥37 semanas de gestación)",
+    "maxd": "ver tabla por edad gestacional"
+   },
+   "f": "Guías pediátricas de VIH (NIH, vía Manual MSD 2025)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste con depuración ≥20 mL/min; sin datos por debajo. Hemodiálisis: 200 mg extra después de cada sesión.",
+  "h": "Contraindicada en Child-Pugh B o C. Vigilar de cerca con fibrosis o cirrosis.",
+  "e": "Las mujeres, sobre todo con CD4 >250/mm³ (incluidas embarazadas), tienen más riesgo de hepatotoxicidad grave (etiqueta).",
+  "l": "Las mujeres con VIH no deben amamantar por riesgo de transmisión (recomendación de EE. UU.).",
+  "g": "Sin ajuste específico."
+ },
+ "ci": [
+  "Insuficiencia hepática moderada o grave (Child-Pugh B o C)",
+  "Uso en profilaxis posexposición ocupacional o no ocupacional",
+  "Hipersensibilidad a la nevirapina"
+ ],
+ "fr": [
+  "Rash (más en las primeras 6 semanas)",
+  "Náuseas, fatiga, cefalea",
+  "Elevación de transaminasas"
+ ],
+ "gr": [
+  "Hepatotoxicidad grave y fatal, sobre todo en las primeras 18 semanas (recuadro)",
+  "Stevens-Johnson, necrólisis epidérmica tóxica, reacciones de hipersensibilidad (recuadro)",
+  "Síndrome de reconstitución inmune"
+ ],
+ "it": [
+  [
+   "Rifampicina",
+   "Baja mucho la nevirapina: no combinar (usar rifabutina)"
+  ],
+  [
+   "Ketoconazol e itraconazol",
+   "Bajan sus niveles: no combinar"
+  ],
+  [
+   "Metadona",
+   "Baja la metadona: vigilar abstinencia y ajustar"
+  ],
+  [
+   "Efavirenz, etravirina, rilpivirina",
+   "No combinar dos ITINN"
+  ],
+  [
+   "Atazanavir",
+   "No combinar"
+  ],
+  [
+   "Anticonceptivos orales",
+   "Bajan los niveles; la etiqueta no pide cambio para anticoncepción"
+  ],
+  [
+   "Warfarina",
+   "Vigilar el INR"
+  ],
+  [
+   "Hierba de San Juan",
+   "No recomendada"
+  ]
+ ],
+ "mon": [
+  "Transaminasas basales y muy frecuentes las primeras 18 semanas (más en las primeras 6)",
+  "Transaminasas de inmediato ante cualquier rash en las primeras 18 semanas",
+  "CD4 y carga viral"
+ ],
+ "pre": "Advertencia en recuadro: hepatotoxicidad y reacciones cutáneas graves, a veces fatales, sobre todo en las primeras 18 semanas. Suspende y no reinicies si hay hepatitis, transaminasas altas con rash o síntomas, o rash grave. Respeta la inducción de 14 días con media dosis.",
+ "com": [
+  "Viramune (Boehringer Ingelheim)"
+ ],
+ "pe": [
+  "Inducción 200 mg al día por 14 días: si la olvidas, el rash es más frecuente.",
+  "Nunca para profilaxis posexposición: hubo hepatotoxicidad grave en personas sin VIH.",
+  "En neonatos de alto riesgo se usa 6 mg/kg cada 12 h (≥37 semanas)."
+ ],
+ "pres": [
+  "Tabletas de 200 mg",
+  "Suspensión oral de 50 mg/5 mL",
+  "Tabletas de liberación prolongada de 400 mg (según el fabricante)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Viramune (nevirapina), prescribing information (FDA, rev. 06/2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020636s052%2C020933s043lbl.pdf",
+   "b": "Recuadro, indicaciones, dosis de adultos y niños, inducción, interrupción, diálisis, hepatopatía, contraindicaciones, interacciones, vida media"
+  },
+  {
+   "t": "Antiretroviral dosing for neonates with perinatal HIV exposure (Manual MSD Profesional, con datos de las guías pediátricas de VIH de NIH, 2025)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/antiretroviral-dosing-for-neonates-with-perinatal-hiv-exposure",
+   "b": "Dosis neonatal de nevirapina por edad gestacional"
+  }
+ ],
+ "rev": "2027-01-01"
+}

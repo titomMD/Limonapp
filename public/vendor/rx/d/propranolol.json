@@ -13,7 +13,9 @@
  "us": [
   "hta",
   "angina",
-  "migrana"
+  "migrana",
+  "tiroides",
+  "arritmia"
  ],
  "es": [
   "cardio",
@@ -33,8 +35,8 @@
   {
    "i": "Hipertensión arterial (no para emergencias hipertensivas)",
    "a": "Inicio 40 mg VO dos veces al día, solo o con diurético; sube de forma gradual. Mantenimiento habitual 120 a 240 mg al día; algunos necesitan hasta 640 mg al día.",
-   "p": "La etiqueta no da dosis pediátrica (seguridad no establecida).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "p": "La etiqueta no da dosis pediátrica. Pediamécum AEP 2021 (liberación inmediata): inicio 0,5 a 1 mg/kg/día VO repartidos cada 6 a 12 h; habitual 1 a 5 mg/kg/día; máximo 8 mg/kg/día.",
+   "f": "Etiqueta FDA (DailyMed); Pediamécum AEP 2021 (pediatría)"
   },
   {
    "i": "Angina de pecho por enfermedad coronaria",
@@ -42,9 +44,17 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Fibrilación auricular (control de frecuencia)",
-   "a": "10 a 30 mg VO tres o cuatro veces al día, antes de las comidas y al acostarse.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "i": "Fibrilación auricular y otras taquiarritmias (control de frecuencia)",
+   "a": "VO: 10 a 30 mg tres o cuatro veces al día, antes de las comidas y al acostarse (etiqueta de tabletas).\nIV (arritmias que amenazan la vida o durante anestesia; taquicardia supraventricular, también en WPW y tirotoxicosis; arritmias por digital): 1 a 3 mg IV con monitoreo EKG, a no más de 1 mg/min; si hace falta, segunda dosis a los 2 min; después, no repetir antes de 4 h. Parar cuando se logre el cambio de frecuencia o ritmo y pasar a VO cuanto antes (etiqueta del inyectable).",
+   "f": "Etiquetas FDA de tabletas y de inyectable (DailyMed); Pediamécum AEP 2021",
+   "p": "Pediamécum AEP 2021: IV 0,01 a 0,1 mg/kg por dosis en 10 min con EKG (máximo 1 mg en lactantes y 3 mg en niños); VO 0,25 a 0,5 mg/kg 3 o 4 veces al día, máximo 160 mg/día. La etiqueta del inyectable no lo recomienda en niños.",
+   "k": {
+    "lo": 0.25,
+    "hi": 0.5,
+    "int": "VO cada 6 a 8 h",
+    "maxd": "160 mg al día (Pediamécum)"
+   },
+   "pr": "IV sin diluir (1 mg/mL) o diluido, lento: no más de 1 mg/min por riesgo de hipotensión y asistolia."
   },
   {
    "i": "Infarto de miocardio (prevención secundaria de mortalidad cardiovascular en sobrevivientes estables)",
@@ -54,8 +64,8 @@
   {
    "i": "Profilaxis de migraña (no trata la crisis)",
    "a": "Inicio 80 mg al día VO en tomas divididas; rango eficaz 160 a 240 mg al día. Si no hay respuesta en 4 a 6 semanas con la dosis máxima, suspende de forma gradual.",
-   "p": "No establecida en la etiqueta. En niños se usan 0,5 a 1 mg/kg/día en 2 o 3 tomas (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "p": "No establecida en la etiqueta (no aprobado para cefalea). Pediamécum AEP 2021: 0,6 a 1,5 mg/kg/día VO cada 8 h; máximo 4 mg/kg/día (o, con 35 kg o menos, 10 a 20 mg 3 veces al día). Clínica de cefalea del Royal Hospital for Children de Glasgow (2021): inicio 20 mg cada 12 h, subir cada 2 semanas en 4 a 6 semanas; rango óptimo 1 a 2 mg/kg/día, máximo 2 mg/kg/día.",
+   "f": "Etiqueta FDA (DailyMed); Pediamécum AEP 2021; Royal Hospital for Children Glasgow 2021"
   },
   {
    "i": "Temblor esencial",
@@ -75,25 +85,38 @@
   {
    "i": "Hemangioma infantil proliferativo que requiere tratamiento sistémico (solución oral pediátrica, otra etiqueta)",
    "a": "No aplica.",
-   "p": "De 5 semanas a 5 meses de edad al iniciar: 0,6 mg/kg cada 12 h la primera semana, 1,1 mg/kg cada 12 h la segunda y 1,7 mg/kg cada 12 h como mantenimiento durante 6 meses. Dar con o después de la toma de leche, con 9 h entre dosis; suspender si no come o vomita (riesgo de hipoglucemia). Vigila frecuencia y presión 2 h tras el inicio y cada aumento (sin verificar).",
+   "p": "Hemangeol (solución 4,28 mg/mL de clorhidrato de propranolol), iniciar entre las 5 semanas y los 5 meses de edad: 0,15 mL/kg (0,6 mg/kg) cada 12 h la primera semana; 0,3 mL/kg (1,1 mg/kg) cada 12 h la segunda; y 0,4 mL/kg (1,7 mg/kg) cada 12 h como mantenimiento por 6 meses. Reajustar según aumente el peso. Dar durante o justo después de una toma de leche, con al menos 9 h entre dosis; omitir la dosis si no come o vomita (hipoglucemia). Vigilar frecuencia cardíaca y presión 2 h después del inicio y de cada aumento. Si recae, se puede reiniciar.\nContraindicado: prematuros con edad corregida menor de 5 semanas, peso menor de 2 kg, asma o broncoespasmo, FC <80 lpm, bloqueo mayor de primer grado, falla cardíaca descompensada, PA <50/30 mmHg, feocromocitoma.",
    "k": {
     "lo": 0.6,
     "hi": 1.7,
     "int": "cada 12 h (subir de 0,6 a 1,1 y a 1,7 mg/kg en 2 semanas)",
     "maxd": "1,7 mg/kg por dosis (3,4 mg/kg/día)"
    },
-   "f": "Etiqueta FDA de Hemangeol (sin verificar)"
+   "f": "Etiqueta FDA de Hemangeol (DailyMed, sep 2026)",
+   "pr": "Directo en la boca con jeringa dosificadora; si hace falta, diluir en un poco de leche o jugo en el biberón."
   },
   {
-   "i": "Profilaxis primaria y secundaria de sangrado por várices esofágicas en hipertensión portal (uso fuera de etiqueta, según Baveno VII y AASLD)",
-   "a": "20 a 40 mg VO cada 12 h; ajusta cada 2 a 3 días hasta frecuencia de 55 a 60 lpm sin hipotensión. Máximo 320 mg al día sin ascitis y 160 mg al día con ascitis. Suspende o reduce si la PAS baja de 90 mmHg, hay hiponatremia o lesión renal aguda (sin verificar).",
-   "f": "Baveno VII (sin verificar)"
+   "i": "Profilaxis primaria y secundaria de sangrado por várices esofágicas en hipertensión portal (uso fuera de etiqueta, según guías de hipertensión portal)",
+   "a": "Inicio 20 a 40 mg VO cada 12 h; titular hasta frecuencia cardíaca de 55 a 60 lpm o la dosis máxima tolerada. Máximo 320 mg/día sin ascitis y 160 mg/día con ascitis (tabla de Gastroenterol Hepatol 2022); Elfeki 2023 da máximo 160 mg cada 12 h y la mitad en ascitis refractaria. Parar de subir (o reducir) si la PAS baja de 90 mmHg o hay efectos adversos; no iniciar con PAS <90 o PAM <65 mmHg; en ascitis refractaria dosis menores para evitar lesión renal aguda. Carvedilol es la alternativa preferida por muchas guías (Baveno VII).",
+   "f": "Elfeki MA, Singal AK, Kamath PS, Curr Hepatol Rep 2023 (PMC, pmid 38106987); tabla de betabloqueadores en Gastroenterol Hepatol 2022 (PMC9666800)"
   },
   {
-   "i": "Hipertiroidismo sintomático y tormenta tiroidea (uso fuera de etiqueta, según ATA 2016)",
-   "a": "Síntomas: 10 a 40 mg VO cada 6 a 8 h. Tormenta tiroidea: 60 a 80 mg VO cada 4 h; IV 1 mg lento cada pocos minutos con monitoreo (sin verificar).",
-   "p": "0,5 a 2 mg/kg/día VO en 2 a 4 tomas (sin verificar).",
-   "f": "ATA 2016 (sin verificar)"
+   "i": "Hipertiroidismo sintomático y tormenta tiroidea (uso de guía)",
+   "a": "Tormenta tiroidea: 60 a 80 mg VO cada 4 h (Lancet 2016; MSD dice cada 4 a 6 h, ajustando a frecuencia y presión). IV: 0,5 a 1 mg en 10 a 15 min cada 4 h, sin pasar de 1 mg/min, con monitoreo estrecho; se puede repetir 1 mg a los 2 min si hace falta, o usar esmolol (MSD).\nHipertiroidismo sintomático sin tormenta (mientras actúa el antitiroideo): 10 a 40 mg VO 3 o 4 veces al día (Cleveland Clin J Med 2024, citando ATA 2016). Alternativas cardioselectivas: atenolol 25 a 100 mg 1 o 2 veces al día o metoprolol tartrato 25 a 50 mg 2 o 3 veces al día.",
+   "p": "Tirotoxicosis neonatal: 0,5 a 2 mg/kg/día VO repartidos cada 6 a 12 h, máximo 40 mg por dosis (Pediamécum AEP 2021). Para niños mayores las fuentes revisadas no dan dosis (manejo con endocrinología pediátrica).",
+   "f": "De Leo, Lancet 2016 (tabla 4); Manual MSD; Bodnar, Cleve Clin J Med 2024 (cita ATA 2016); Pediamécum AEP 2021"
+  },
+  {
+   "i": "Crisis hipoxémicas de la tetralogía de Fallot (uso pediátrico)",
+   "a": "No aplica.",
+   "p": "IV lenta: 0,15 a 0,25 mg/kg por dosis; se puede repetir a los 15 min. Oral: iniciar 1 a 2 mg/kg por dosis cada 6 h, hasta un máximo de 5 mg/kg/día.",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "VO cada 6 h",
+    "maxd": "5 mg/kg/día"
+   },
+   "f": "Pediamécum AEP 2021"
   }
  ],
  "aj": {
@@ -168,7 +191,7 @@
   "Ampolla 1 mg/mL (otra etiqueta)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -177,9 +200,54 @@
    "t": "Etiqueta de propranolol clorhidrato tabletas (DailyMed, Aphena/Mylan, texto rev. 11/2017, publicado jul 2021)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c05ab1f-05b0-494a-b640-667e7cf517a1",
    "b": "todas las indicaciones y dosis de adulto, renal, hepático, contraindicaciones, advertencias, interacciones, embarazo, lactancia, adulto mayor, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Etiqueta de propranolol inyectable 1 mg/mL (DailyMed, rev. nov 2022, publicada nov 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e586996d-9035-4ef4-8c8d-06e70a02577f",
+   "b": "Indicaciones IV y dosis: 1 a 3 mg a ≤1 mg/min, segunda dosis a los 2 min, no repetir antes de 4 h"
+  },
+  {
+   "t": "Etiqueta de Hemangeol (propranolol solución oral 4,28 mg/mL) (DailyMed, sep 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f8341ee-dac6-1ca9-e063-6394a90ac960",
+   "b": "Hemangioma infantil: titulación, toma con leche, vigilancia, contraindicaciones"
+  },
+  {
+   "t": "Propranolol, Pediamécum (Comité de Medicamentos de la Asociación Española de Pediatría, abr 2021)",
+   "u": "https://aeped.es/pediamecum/generatepdf/api?n=83754",
+   "b": "Dosis pediátricas: HTA, arritmias VO e IV, migraña, tirotoxicosis neonatal, crisis de Fallot"
+  },
+  {
+   "t": "Propranolol para prevención de migraña, folleto de la clínica de cefalea (Royal Hospital for Children, Glasgow, feb 2021)",
+   "u": "https://rightdecisions.scot.nhs.uk/media/1654/propranolol-1.pdf",
+   "b": "Inicio 20 mg cada 12 h; 1 a 2 mg/kg/día; máximo 2 mg/kg/día"
+  },
+  {
+   "t": "Elfeki MA, Singal AK, Kamath PS. Pharmacotherapies for Portal Hypertension (Curr Hepatol Rep 2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/38106987",
+   "b": "Propranolol 20 a 40 mg cada 12 h, meta FC 55 a 60, máximo 160 mg cada 12 h, PAS <90"
+  },
+  {
+   "t": "Tabla: betabloqueadores no selectivos en profilaxis de várices (Gastroenterol Hepatol 2022;18(10):574-585, PMC9666800)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9666800/table/T1",
+   "b": "Máximo 320 mg/día sin ascitis y 160 mg/día con ascitis"
+  },
+  {
+   "t": "De Leo S, Lee SY, Braverman LE. Hyperthyroidism, tabla 4 (Lancet 2016, PMC5014602)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5014602/table/T4",
+   "b": "Propranolol 60 a 80 mg cada 4 h en tormenta tiroidea"
+  },
+  {
+   "t": "Treatment of Thyroid Storm (Manual MSD para profesionales, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/treatment-of-thyroid-storm",
+   "b": "Propranolol VO 60 a 80 mg cada 4 a 6 h; IV 0,5 a 1 mg en 10 a 15 min"
+  },
+  {
+   "t": "Bodnar TW. How do I manage my patients with thyrotoxicosis until they see the endocrinologist? (Cleve Clin J Med 2024;91:727)",
+   "u": "https://www.ccjm.org/content/91/12/727.full.txt",
+   "b": "Propranolol 10 a 40 mg 3 o 4 veces al día; atenolol; metoprolol (cita ATA 2016)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Propranolol» viene de su estructura química: un propanol unido a un naftol (isopropilamino-propanol con naftaleno); su sufijo «-olol» se volvió la marca de todos los betabloqueadores. James Black lo desarrolló en 1964 y recibió el Nobel de 1988.",
  "pk": {
   "abs": "Casi completa, pero solo ≈25 % llega a la circulación por primer paso; la comida rica en proteína la aumenta ≈50 %; pico a las 1 a 4 h",

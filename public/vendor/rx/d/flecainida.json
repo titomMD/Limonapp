@@ -51,9 +51,9 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Cardioversión farmacológica de fibrilación auricular de inicio reciente sin cardiopatía estructural, dosis única oral («pastilla en el bolsillo») (uso fuera de etiqueta, según guía ESC)",
-   "a": "200 mg VO si pesa menos de 70 kg o 300 mg si pesa 70 kg o más, en dosis única, con un bloqueador del nodo AV previo; la primera vez, bajo monitoreo en el hospital (sin verificar).",
-   "f": "Guía ESC 2024 de fibrilación auricular (sin verificar en esta revisión)"
+   "i": "Cardioversión farmacológica de fibrilación auricular de inicio reciente sin cardiopatía estructural, incluida la dosis única oral autoadministrada («pastilla en el bolsillo») (uso fuera de etiqueta, según guías ACC/AHA 2023 y ESC)",
+   "a": "200 mg VO en dosis única si pesa menos de 70 kg, o 300 mg si pesa más de 70 kg; sin dosis de mantenimiento. La conversión suele ocurrir 3 a 8 h después.\nDa antes o junto un bloqueador del nodo AV (betabloqueador o calcioantagonista no dihidropiridínico) por el riesgo de aleteo con conducción 1:1. La primera vez, en el hospital con monitoreo; luego el paciente seleccionado puede tomarla en casa al iniciar los síntomas (estrategia validada en un estudio de 210 pacientes con 94 % de episodios resueltos).\nSolo en pacientes sin cardiopatía estructural (la etiqueta limita sus indicaciones a ellos); la tabla de la guía lista empeoramiento de la falla con FEVI reducida y taquicardia ventricular entre sus efectos adversos.",
+   "f": "Guía ACC/AHA/ACCP/HRS 2023 de fibrilación auricular (tabla 22); Alboni y col., NEJM 2004"
   }
  ],
  "aj": {
@@ -128,7 +128,7 @@
   "La semivida de 20 h obliga a esperar 4 días entre aumentos de dosis."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -137,7 +137,17 @@
    "t": "Etiqueta de flecainida acetato tabletas (DailyMed, Hikma Pharmaceuticals USA, actualización 4/12/2024)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6b78d4-8ac8-464b-bb78-ee70cbc97898",
    "b": "indicaciones, dosis por indicación, ajuste renal y hepático, pediatría por m², niveles plasmáticos, contraindicaciones, advertencia en recuadro, interacciones, farmacocinética, presentaciones"
+  },
+  {
+   "t": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation, tabla 22 (Circulation 2024;149:e1)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/table/T22",
+   "b": "flecainida 200 mg si <70 kg o 300 mg si >70 kg en dosis única, conversión en 3 a 8 h, efectos adversos"
+  },
+  {
+   "t": "Alboni P y col. Outpatient treatment of recent-onset atrial fibrillation with the pill-in-the-pocket approach (NEJM 2004)",
+   "u": "https://doi.org/10.1056/NEJMoa041233",
+   "b": "estrategia de pastilla en el bolsillo con flecainida o propafenona: 94 % de episodios resueltos en 210 pacientes seleccionados"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-01"
 }

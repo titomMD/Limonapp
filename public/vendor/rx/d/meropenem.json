@@ -65,32 +65,57 @@
    "pr": "Infusión de 15 a 30 min o bolo IV de 3 a 5 min (etiqueta)."
   },
   {
-   "i": "Meningitis bacteriana (la etiqueta la aprueba solo en niños desde 3 meses)",
-   "a": "La etiqueta FDA no la aprueba en adultos. Las guías usan 2 g IV cada 8 h (sin verificar en esta revisión).",
-   "p": "40 mg/kg cada 8 h (máximo 2 g por dosis).",
+   "i": "Meningitis bacteriana aguda (la etiqueta FDA la aprueba solo en niños desde 3 meses; la ficha europea también en adultos)",
+   "a": "2 g IV cada 8 h (ficha técnica europea, AEMPS). La etiqueta FDA no la aprueba en adultos.",
+   "p": "Desde 3 meses: 40 mg/kg IV cada 8 h, máximo 2 g por dosis (etiqueta FDA y ficha europea). Más de 50 kg: dosis de adulto.",
    "k": {
     "lo": 40,
     "hi": 40,
     "int": "cada 8 h",
     "maxd": "2 g por dosis"
    },
-   "f": "Etiqueta FDA (DailyMed, WG Critical Care)"
+   "pr": "Infusión de 15 a 30 min; bolo de hasta 1 g en unos 5 min (en niños hasta 20 mg/kg en bolo).",
+   "f": "Etiqueta FDA (DailyMed); ficha técnica AEMPS (Meropenem Kabi)"
   },
   {
-   "i": "Neutropenia febril (monoterapia empírica de primera línea según IDSA 2010), sepsis grave y gramnegativos productores de BLEE o AmpC",
-   "a": "IDSA 2010 la recomienda como monoterapia empírica sin dar la dosis en el texto revisado. Dosis habitual: 1 g IV cada 8 h (dosis intraabdominal de la etiqueta); algunos protocolos usan 2 g cada 8 h o infusión extendida en paciente crítico (sin verificar).",
-   "p": "20 mg/kg cada 8 h, máximo 1 g (dosis intraabdominal de la etiqueta); 40 mg/kg cada 8 h en meningitis (sin verificar para neutropenia).",
+   "i": "Neutropenia febril (monoterapia empírica de primera línea según IDSA 2010) y sospecha de infección bacteriana en paciente neutropénico",
+   "a": "1 g IV cada 8 h (ficha técnica europea). Para microorganismos menos sensibles o infecciones muy graves la ficha europea permite hasta 2 g cada 8 h.",
+   "p": "Desde 3 meses y hasta 50 kg: 20 mg/kg IV cada 8 h (ficha técnica europea). Más de 50 kg: dosis de adulto.",
    "k": {
     "lo": 20,
     "hi": 20,
     "int": "cada 8 h",
     "maxd": "1 g por dosis"
    },
-   "f": "IDSA 2010 (sin dosis); etiqueta FDA"
+   "f": "Ficha técnica AEMPS (Meropenem Kabi); IDSA 2010 (elección del fármaco)"
+  },
+  {
+   "i": "Neumonía grave, incluida la nosocomial y la asociada al ventilador; infección urinaria complicada; infecciones intraparto y posparto (indicaciones de la ficha europea, fuera de la etiqueta FDA)",
+   "a": "500 mg o 1 g IV cada 8 h según gravedad y sensibilidad; hasta 2 g cada 8 h en microorganismos menos sensibles (por ejemplo Pseudomonas) o infección muy grave.",
+   "p": "Desde 3 meses y hasta 50 kg: 10 o 20 mg/kg IV cada 8 h (neumonía grave, urinaria complicada). Más de 50 kg: dosis de adulto.",
+   "k": {
+    "lo": 10,
+    "hi": 20,
+    "int": "cada 8 h",
+    "maxd": "1 g por dosis (2 g en infección muy grave)"
+   },
+   "f": "Ficha técnica AEMPS (Meropenem Kabi)"
+  },
+  {
+   "i": "Infección broncopulmonar en fibrosis quística",
+   "a": "2 g IV cada 8 h.",
+   "p": "Desde 3 meses y hasta 50 kg: 40 mg/kg IV cada 8 h (máximo 2 g por dosis).",
+   "k": {
+    "lo": 40,
+    "hi": 40,
+    "int": "cada 8 h",
+    "maxd": "2 g por dosis"
+   },
+   "f": "Ficha técnica AEMPS (Meropenem Kabi)"
   }
  ],
  "aj": {
-  "r": "Aplica a adultos; no hay experiencia en niños con falla renal.\nDepuración (mL/min) | Dosis\nMás de 50 | Dosis recomendada cada 8 h\n26 a 50 | Dosis recomendada cada 12 h\n10 a 25 | La mitad de la dosis cada 12 h\nMenos de 10 | La mitad de la dosis cada 24 h",
+  "r": "Aplica a adultos; no hay experiencia en niños con falla renal.\nDepuración (mL/min) | Dosis\nMás de 50 | Dosis recomendada cada 8 h\n26 a 50 | Dosis recomendada cada 12 h\n10 a 25 | La mitad de la dosis cada 12 h\nMenos de 10 | La mitad de la dosis cada 24 h\nSe elimina por hemodiálisis y hemofiltración: da la dosis después de la sesión. Sin recomendación para diálisis peritoneal (ficha AEMPS).",
   "h": "Sin ajuste, pero vigila transaminasas.",
   "e": "No hay datos humanos suficientes para establecer riesgo; sin toxicidad fetal en ratas ni monos.",
   "l": "Pasa a la leche; considera los beneficios de la lactancia junto con la necesidad de la madre.",
@@ -145,7 +170,7 @@
   "No cubre SAMR ni enterococo faecium; cubre Pseudomonas y la mayoría de anaerobios."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -164,9 +189,14 @@
    "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
    "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
    "b": "carbapenémico como monoterapia empírica de primera línea (sin dosis en el texto)"
+  },
+  {
+   "t": "Ficha técnica de Meropenem Kabi 500 mg y 1 g (AEMPS CIMA, Fresenius Kabi)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/72610/FichaTecnica.html",
+   "b": "dosis por indicación en adulto (meningitis 2 g, neutropenia febril 1 g, fibrosis quística 2 g cada 8 h), pediatría de 3 meses a 11 años, menores de 3 meses, ajuste renal, hemodiálisis, bolo e infusión"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "J01DH02"

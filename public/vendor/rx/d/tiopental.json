@@ -34,7 +34,7 @@
  "ind": [
   {
    "i": "Inducción de anestesia general y anestesia de corta duración como agente único",
-   "a": "Dosis de prueba: 25 a 75 mg (1 a 3 mL de la solución al 2,5 %) y observar al menos 60 s. Inducción en adulto sano de 60 a 80 kg: 50 a 75 mg IV cada 20 a 40 s según la respuesta. Mantenimiento: 25 a 50 mg adicionales según necesidad, o infusión continua al 0,2 % o 0,4 %. En la práctica la dosis total de inducción suele ser de 3 a 5 mg/kg (textos de anestesia; sin verificar). Reduce la dosis en choque, deshidratación, anemia grave y ancianos; puede requerirse más en alcohólicos o consumidores de drogas.",
+   "a": "Dosis de prueba: 25 a 75 mg (1 a 3 mL de la solución al 2,5 %) y observar al menos 60 s. Inducción en adulto sano de 60 a 80 kg: 50 a 75 mg IV cada 20 a 40 s según la respuesta. Mantenimiento: 25 a 50 mg adicionales según necesidad, o infusión continua al 0,2 % o 0,4 %. En secuencia rápida, la guía de NHS Lothian (2025) usa 2 a 5 mg/kg, reservado a hipertensión intracraneal con hipertensión arterial o a estatus epiléptico, con fentanilo 1 a 2 mcg/kg; ajusta a la hemodinamia. Reduce la dosis en choque, deshidratación, anemia grave y ancianos; puede requerirse más en alcohólicos o consumidores de drogas.",
    "p": "Ficha AEMPS: inducción 3 a 6 mg/kg IV; mantenimiento alrededor de 1 mg/kg IV intermitente (orientativas, individualizar). Pediamécum (AEP, ene 2021; uso fuera de ficha por edad): neonatos 3 a 4 mg/kg; lactantes de 1 a 6 meses 5 a 8 mg/kg; niños de 1 a 15 años 5 a 6 mg/kg IV.",
    "k": {
     "lo": 3,
@@ -43,7 +43,7 @@
     "maxd": "Individualizar; dosis menores en hipovolemia"
    },
    "pr": "Reconstituir con agua estéril, NaCl 0,9 % o DAD 5 %: 0,5 g en 20 mL da 2,5 % (25 mg/mL). No preparar en agua estéril a menos de 2 % (hemólisis). Inyección IV lenta.",
-   "f": "Ficha técnica AEMPS (Tiobarbital B. Braun, 04/2021); Pediamécum AEP (2021)"
+   "f": "Ficha técnica AEMPS (Tiobarbital B. Braun, 04/2021); Pediamécum AEP (2021); NHS Lothian (2025)"
   },
   {
    "i": "Control coadyuvante de convulsiones",
@@ -59,10 +59,10 @@
   },
   {
    "i": "Coma anestésico en estado epiléptico refractario (UCI, con intubación y monitoreo EEG)",
-   "a": "Bolo de 3 a 5 mg/kg IV en 3 a 5 min; si hace falta, otro bolo de 1 a 2 mg/kg a los 3 min; luego infusión de 3 a 7 mg/kg/h, titulada por EEG (supresión de brotes).",
+   "a": "Ficha AEMPS: bolo de 3 a 5 mg/kg IV en 3 a 5 min; si hace falta, otro de 1 a 2 mg/kg a los 3 min; luego infusión de 3 a 7 mg/kg/h, titulada por EEG.\nNCS 2012: 2 a 7 mg/kg IV a no más de 50 mg/min; infusión de 0,5 a 5 mg/kg/h; crisis de escape: bolo de 1 a 2 mg/kg y subir la infusión 0,5 a 1 mg/kg/h cada 12 h. Curr Opin Crit Care 2019 da los mismos rangos.\nMeta: control de crisis o brote-supresión en el EEG por 24 a 48 h y luego retiro lento. Se reserva para cuando fallan midazolam o propofol.\nSe metaboliza a pentobarbital y se acumula (despertar muy lento); causa íleo, inmunosupresión, hipopotasemia y depresión cardiovascular.",
    "p": "Pediamécum: bolo de 2 a 3 mg/kg y luego infusión de 1 a 5 mg/kg/h. Ficha AEMPS: máximo 5 mg/kg/h.",
    "pr": "Infusión al 0,2 % o 0,4 % (2 o 4 mg/mL) en DAD 5 % o NaCl 0,9 %. Casi siempre requiere vasopresor; vigila potasio (hipopotasemia durante la infusión e hiperpotasemia de rebote al suspender).",
-   "f": "Ficha técnica AEMPS; Pediamécum AEP"
+   "f": "Ficha técnica AEMPS; NCS 2012; Curr Opin Crit Care 2019; Pediamécum AEP"
   },
   {
    "i": "Coma barbitúrico para hipertensión intracraneal refractaria a las medidas iniciales",
@@ -131,7 +131,7 @@
   "Polvo para solución inyectable 0,5 g (frasco); en otros mercados también 1 g"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -145,9 +145,24 @@
    "t": "Pediamécum: tiopental (Asociación Española de Pediatría, ene 2021)",
    "u": "https://aeped.es/pediamecum/generatepdf/api?n=83503",
    "b": "dosis pediátricas por edad, estado epiléptico e hipertensión intracraneal"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
+  },
+  {
+   "t": "Airway: Rapid Sequence Induction Agent Guidance (NHS Lothian, Right Decision Service, v3.0, revisada nov 2025)",
+   "u": "https://www.rightdecisions.scot.nhs.uk/emergency-medicine-rie/clinical-guidelines/resus/airway-rapid-sequence-induction-agent-guidance/",
+   "b": "dosis de inducción en secuencia rápida: ketamina, tiopental, etomidato, fentanilo"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N01AF03"

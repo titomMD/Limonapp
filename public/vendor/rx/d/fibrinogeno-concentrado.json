@@ -1,0 +1,155 @@
+{
+ "id": "fibrinogeno-concentrado",
+ "n": "Concentrado de fibrinógeno",
+ "g": [
+  "Fibrinógeno humano",
+  "Concentrado de fibrinógeno",
+  "Factor I",
+  "RiaSTAP",
+  "Haemocomplettan P",
+  "Fibryga"
+ ],
+ "atc": [
+  "B02BB01"
+ ],
+ "cl": "Hemoderivado: fibrinógeno humano purificado del plasma, liofilizado",
+ "mc": "factores_coag",
+ "us": [
+  "sangrado"
+ ],
+ "es": [
+  "cirugia",
+  "uci",
+  "gineco",
+  "hemato",
+  "anest",
+  "cardio",
+  "pediatria",
+  "ortopedia"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "hemoderivado",
+  "anafilaxia",
+  "trombosis",
+  "alto_riesgo"
+ ],
+ "et": "«Fibrinógeno» viene del latín fibra y del griego -genes, «que genera»: es la proteína que genera la fibrina.",
+ "mech": "Repone fibrinógeno (factor I), la proteína soluble que la trombina corta para formar la malla de fibrina del coágulo y que une las plaquetas activadas entre sí por la glucoproteína IIb/IIIa. En la hemorragia masiva, obstétrica o quirúrgica es el primer factor que cae a niveles críticos. Frente al crioprecipitado tiene dosis exacta, poco volumen, inactivación viral y no necesita grupo ABO ni descongelación. En adultos, 70 mg/kg suben el fibrinógeno unos 125 mg/dL (mediana, etiqueta de Fibryga).",
+ "pk": {
+  "abs": "IV",
+  "vm": "Unas 76 h en adultos y adolescentes (Fibryga); 78,7 h en promedio (RiaSTAP); más corta en niños (57 a 66 h), que necesitan dosis mayores",
+  "met": "Como el fibrinógeno propio (consumo en la coagulación y catabolismo)",
+  "el": "No aplica"
+ },
+ "ind": [
+  {
+   "i": "Déficit adquirido de fibrinógeno con sangrado (hemorragia masiva, cirugía cardíaca, hemorragia obstétrica)",
+   "a": "Dosis inicial 4 g IV en adultos (Fibryga, etiqueta FDA). Repite la misma dosis cuando el fibrinógeno plasmático sea ≤200 mg/dL o el FIBTEM A10 ≤10 mm (o su equivalente viscoelástico), ajustando según el sangrado, el peso y la clínica. Umbrales de inicio habituales en sangrado: <1,5 g/L en hemorragia masiva no obstétrica y <2,0 g/L en hemorragia obstétrica y cirugía cardíaca (Canadian Blood Services, para reposición de fibrinógeno). La guía europea de trauma recomienda concentrado de fibrinógeno o crioprecipitado en la hemorragia masiva (R25).",
+   "p": "Adolescentes de 12 años o más: 50 mg/kg. Menores de 12 años: 70 mg/kg. Repite igual que en adultos (Fibryga).",
+   "k": {
+    "lo": 50,
+    "hi": 70,
+    "int": "dosis única inicial (50 mg/kg desde los 12 años; 70 mg/kg en menores de 12); repetir según fibrinógeno",
+    "maxd": "La etiqueta no fija tope; el adulto recibe 4 g por dosis"
+   },
+   "pr": "Velocidad máxima 20 mL/min en el déficit adquirido (Fibryga). Lava la vía con SSN 0,9 % antes y después; no mezcles con otros medicamentos.",
+   "f": "Etiqueta FDA de Fibryga (2025); Canadian Blood Services; guía europea de trauma 2023"
+  },
+  {
+   "i": "Déficit congénito de fibrinógeno (afibrinogenemia, hipofibrinogenemia): sangrado agudo",
+   "a": "Con fibrinógeno basal conocido: dosis (mg/kg) = (meta − medido, en mg/dL) ÷ 1,8 en adultos y adolescentes ≥12 años (Fibryga) o ÷ 1,7 (RiaSTAP). Metas: 100 mg/dL en sangrado menor y 150 mg/dL en sangrado mayor (Fibryga); RiaSTAP mantiene 100 mg/dL hasta la hemostasia. Con basal desconocido: 70 mg/kg IV. Dosis adicionales si baja de 80 mg/dL (sangrado menor) o de 130 mg/dL (sangrado mayor) hasta lograr la hemostasia (Fibryga). No indicado en disfibrinogenemia.",
+   "p": "Menores de 12 años: dosis (mg/kg) = (meta − medido) ÷ 1,4 (Fibryga); basal desconocido 70 mg/kg. Los niños eliminan más rápido y tienen menor recuperación, así que pueden necesitar más.",
+   "k": {
+    "lo": 70,
+    "hi": 70,
+    "int": "dosis única si no se conoce el fibrinógeno basal; luego según niveles",
+    "maxd": "Según nivel de fibrinógeno; la etiqueta no fija tope"
+   },
+   "pr": "Velocidad máxima 5 mL/min en el déficit congénito (Fibryga y RiaSTAP).",
+   "f": "Etiquetas FDA de Fibryga (2025) y RiaSTAP (2025)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin ajuste en la etiqueta; la hepatopatía baja la síntesis de fibrinógeno.",
+  "e": "Sin estudios en embarazadas ni en animales; se usa en la hemorragia obstétrica cuando el beneficio lo justifica.",
+  "l": "Sin datos en la etiqueta.",
+  "g": "Sin ajuste; mayor riesgo trombótico de base."
+ },
+ "ci": [
+  "Reacción de hipersensibilidad inmediata grave o anafilaxia al producto, a sus componentes o a derivados del plasma humano"
+ ],
+ "fr": [
+  "Fiebre",
+  "Cefalea",
+  "Náuseas y vómito",
+  "Trombocitosis"
+ ],
+ "gr": [
+  "Trombosis y tromboembolia (más riesgo con metas altas)",
+  "Anafilaxia",
+  "Transmisión de agentes infecciosos (riesgo teórico)"
+ ],
+ "it": [
+  [
+   "Antifibrinolíticos (ácido tranexámico)",
+   "Se usan juntos en hemorragia; vigila trombosis"
+  ],
+  [
+   "Otros medicamentos en la misma vía",
+   "No mezclar"
+  ]
+ ],
+ "mon": [
+  "Fibrinógeno (Clauss) o pruebas viscoelásticas (FIBTEM) antes y después de cada dosis",
+  "Signos de trombosis",
+  "Reacciones de hipersensibilidad durante la infusión"
+ ],
+ "ant": "No hay antídoto; suspende la infusión ante hipersensibilidad y trata la trombosis si aparece.",
+ "pre": "Derivado del plasma humano: puede transmitir virus y, en teoría, el agente de la enfermedad de Creutzfeldt-Jakob. Riesgo de trombosis, sobre todo con metas altas en el déficit congénito. Suspende ante urticaria, opresión torácica, sibilancias o hipotensión.",
+ "prep": "Frascos de 1 g (con 50 mL de agua para inyección) y 2 g (con 100 mL): concentración final unos 20 mg/mL. Lleva polvo y diluyente a temperatura ambiente, agrega el agua y remueve suavemente 5 a 10 min hasta disolver, sin agitar. Fibryga: usar de inmediato o dentro de 4 h, sin refrigerar. RiaSTAP: usar dentro de 8 h a temperatura ambiente, con filtro de 17 micras. Debe verse casi incolora y algo opalescente. Almacenamiento: Fibryga 2 a 25 °C; RiaSTAP 2 a 8 °C, sin congelar y protegido de la luz.",
+ "pres": [
+  "Frasco de polvo liofilizado de 1 g para reconstituir con 50 mL",
+  "Frasco de 2 g para reconstituir con 100 mL (Fibryga)"
+ ],
+ "com": [
+  "RiaSTAP / Haemocomplettan P (CSL Behring)",
+  "Fibryga (Octapharma)"
+ ],
+ "pe": [
+  "Dosis de adulto en sangrado: 4 g y repetir si el fibrinógeno sigue ≤200 mg/dL.",
+  "Con basal desconocido en el déficit congénito: 70 mg/kg.",
+  "Cada 70 mg/kg suben unos 125 mg/dL en el adulto."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Fibryga, fibrinógeno humano (FDA, Octapharma, revisión jun 2025)",
+   "u": "https://www.fda.gov/media/105864/download",
+   "b": "indicaciones en déficit adquirido y congénito, dosis de adulto y pediátricas, fórmula, metas, velocidad, reconstitución, contraindicaciones, advertencias, reacciones, farmacocinética"
+  },
+  {
+   "t": "Etiqueta de RiaSTAP, concentrado de fibrinógeno humano (CSL Behring, revisión dic 2025)",
+   "u": "https://labeling.cslbehring.com/pi/us/riastap/en/riastap-prescribing-information.pdf",
+   "b": "déficit congénito: fórmula con 1,7, meta 100 mg/dL, 70 mg/kg si no se conoce el basal, velocidad máxima 5 mL/min, reconstitución, semivida"
+  },
+  {
+   "t": "Rotin L, Mack J. Blood components. Clinical Guide to Transfusion, capítulo 2 (Canadian Blood Services, 2025)",
+   "u": "https://profedu.blood.ca/en/node/120",
+   "b": "contenido y volumen de cada componente, almacenamiento, dosis de plasma y crioprecipitado, incrementos esperados de Hb y plaquetas, umbrales de fibrinógeno"
+  },
+  {
+   "t": "Rossaint R y col. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36859355/",
+   "b": "meta de Hb 7 a 9 g/dL (R16), ácido tranexámico 1 g en 10 min y 1 g en 8 h (R23), relación plasma:GRE de al menos 1:2 y fibrinógeno o crioprecipitado (R25)"
+  }
+ ],
+ "rev": "2027-01-01"
+}

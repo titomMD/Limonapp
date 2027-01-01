@@ -42,9 +42,15 @@
   },
   {
    "i": "Profilaxis de recaídas de P. vivax u P. ovale en embarazo y lactancia (en lugar de primaquina), y profilaxis de malaria en zonas sin resistencia",
-   "a": "Guía colombiana: cloroquina una vez por semana hasta terminar el embarazo y la lactancia; luego primaquina según G6PD.\nDosis de profilaxis del adulto (etiqueta FDA): 500 mg de sal (300 mg base) una vez por semana, el mismo día. Para viajeros, iniciar 2 semanas antes (si no se puede, carga de 1 g de sal en 2 tomas separadas 6 h) y seguir 8 semanas después de salir de la zona.",
-   "p": "Dosis semanal por peso sin superar la del adulto (etiqueta; la cifra en mg/kg no fue legible en la copia consultada).",
-   "f": "GPC malaria MinSalud Colombia 2022; etiqueta FDA (DrugCentral)"
+   "a": "Guía colombiana: cloroquina una vez por semana hasta terminar el embarazo y la lactancia; luego primaquina según G6PD.\nDosis de profilaxis del adulto (etiqueta FDA): 500 mg de sal (300 mg base) una vez por semana, el mismo día. Para viajeros, iniciar 2 semanas antes (si no se puede, carga de 1 g de sal en 2 tomas separadas 6 h) y seguir 8 semanas después de salir de la zona.\nCDC (2024): adulto 300 mg base (500 mg de sal) una vez por semana; iniciar 1 a 2 semanas antes del viaje y seguir 4 semanas después de salir de la zona (la etiqueta FDA dice 8 semanas).",
+   "p": "5 mg/kg de base (8,3 mg/kg de sal) VO una vez por semana, sin pasar de la dosis del adulto (300 mg base) (CDC 2024).",
+   "f": "GPC malaria MinSalud Colombia 2022; etiqueta FDA (DrugCentral); CDC, Choosing a Drug to Prevent Malaria (2024)",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "una vez por semana (mg/kg de base)",
+    "maxd": "300 mg base por semana"
+   }
   },
   {
    "i": "Amebiasis extraintestinal (absceso hepático), junto con un amebicida intestinal",
@@ -139,9 +145,19 @@
    "t": "Etiqueta de fosfato de cloroquina tabletas 250 mg (DrugCentral, Rising Pharma / Natco, jun 2026)",
    "u": "https://drugcentral.org/label/ee944d28-f596-4163-a502-e779c0d622bc/view",
    "b": "indicaciones, dosis de tratamiento, profilaxis y amebiasis, contraindicaciones, advertencias, interacciones, farmacocinética, embarazo y lactancia"
+  },
+  {
+   "t": "Choosing a Drug to Prevent Malaria (CDC, act. jul 2024)",
+   "u": "https://cdc.gov/malaria/hcp/drug-malaria",
+   "b": "profilaxis con cloroquina: adulto 300 mg base semanal, niños 5 mg/kg base, inicio y duración"
+  },
+  {
+   "t": "Riou B et al. Treatment of severe chloroquine poisoning (N Engl J Med 1988;318:1-6)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/3336379/",
+   "b": "ventilación temprana con diazepam y adrenalina en intoxicación grave"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "pk": {
   "abs": "Rápida y casi completa",
   "vm": "Larga, por gran depósito en tejidos (hígado, bazo, riñón, pulmón); la etiqueta consultada no da la cifra",
@@ -161,7 +177,7 @@
   "En Colombia P. falciparum es resistente a cloroquina: se trata con artemeter-lumefantrina.",
   "La sobredosis es rápidamente mortal (arritmias, choque): pocas tabletas pueden matar a un niño."
  ],
- "ant": "No hay antídoto específico. En intoxicación grave se han usado diazepam a dosis altas y adrenalina con ventilación mecánica (sin verificar en esta revisión).",
+ "ant": "No hay antídoto específico. En intoxicación grave (más de 5 g ingeridos, hipotensión, QRS ancho) el esquema de Riou (NEJM 1988) combina ventilación mecánica temprana con diazepam en dosis altas y adrenalina: sobrevivieron 10 de 11 pacientes frente a 1 de 11 controles históricos. Las dosis exactas de ese esquema no se verificaron en esta revisión; consultar con toxicología.",
  "co": {
   "q": [
    "P01BA01"

@@ -42,13 +42,25 @@
   {
    "i": "Faringoamigdalitis y sinusitis maxilar aguda (vía oral)",
    "a": "Desde 13 años: 250 mg VO cada 12 h por 10 días.",
-   "p": "Menores de 13 años que tragan la tableta entera: 250 mg cada 12 h por 10 días (sinusitis). Quien no la traga usa la suspensión, que no es bioequivalente; su dosis por kg es de 20 a 30 mg/kg/día cada 12 h según la etiqueta de la suspensión (sin verificar).",
-   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+   "p": "Menores de 13 años que tragan la tableta entera: sinusitis maxilar 250 mg cada 12 h por 10 días (la etiqueta de tabletas no da dosis pediátrica para faringoamigdalitis: usar la suspensión).\nSuspensión (3 meses a 12 años; no bioequivalente con la tableta, no se cambia mg por mg; dar con comida):\n- Faringoamigdalitis: 20 mg/kg/día dividido cada 12 h, máximo 500 mg/día, por 10 días.\n- Sinusitis maxilar aguda: 30 mg/kg/día dividido cada 12 h, máximo 1.000 mg/día, por 10 días.",
+   "f": "Etiquetas FDA de tabletas (American Health Packaging) y de suspensión oral (DailyMed)",
+   "k": {
+    "lo": 10,
+    "hi": 15,
+    "int": "cada 12 h (suspensión: 20 mg/kg/día en faringitis; 30 mg/kg/día en sinusitis)",
+    "maxd": "500 mg/día en faringitis; 1.000 mg/día en sinusitis"
+   }
   },
   {
    "i": "Otitis media aguda (vía oral)",
-   "p": "Menores de 13 años que tragan la tableta: 250 mg VO cada 12 h por 10 días. Suspensión: 30 mg/kg/día cada 12 h, máximo 1 g/día (sin verificar).",
-   "f": "Etiqueta FDA tabletas (DailyMed, American Health Packaging)"
+   "p": "Menores de 13 años que tragan la tableta: 250 mg VO cada 12 h por 10 días.\nSuspensión (3 meses a 12 años): 30 mg/kg/día dividido cada 12 h, máximo 1.000 mg/día, por 10 días, con comida. Impétigo: misma dosis.",
+   "f": "Etiquetas FDA de tabletas y de suspensión oral (DailyMed)",
+   "k": {
+    "lo": 15,
+    "hi": 15,
+    "int": "cada 12 h (suspensión)",
+    "maxd": "1.000 mg/día"
+   }
   },
   {
    "i": "Exacerbación bacteriana de bronquitis crónica e infecciones no complicadas de piel (vía oral)",
@@ -139,11 +151,11 @@
  ],
  "pres": [
   "Tabletas 250 y 500 mg",
-  "Polvo para suspensión oral 125 y 250 mg/5 mL (otras fuentes)",
+  "Polvo para suspensión oral 125 y 250 mg/5 mL",
   "Vial 750 mg y 1,5 g (polvo para inyección)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -157,9 +169,19 @@
    "t": "Etiqueta de cefuroxima para inyección (DailyMed, Hikma, rev. may 2021)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=703cc338-c0b6-4a02-b8db-c27aeff181df",
    "b": "dosis IV e IM adulto y pediátrica, meningitis, profilaxis quirúrgica, ajuste renal, preparación, estabilidad"
+  },
+  {
+   "t": "Etiqueta de cefuroxima axetil para suspensión oral (DailyMed, act. ago 2013)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=135e2dfc-eb47-4d04-a903-a081d36c267e",
+   "b": "dosis pediátricas de la suspensión por indicación, máximos, duración, concentraciones, no bioequivalencia con tabletas"
+  },
+  {
+   "t": "Ceftin tabletas y suspensión, información de prescripción (Drugs.com)",
+   "u": "https://www.drugs.com/pro/ceftin-tablets-oral-suspension.html",
+   "b": "tabla de dosis de tabletas en menores de 13 años que las tragan (otitis y sinusitis) y en adultos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "J01DC02"

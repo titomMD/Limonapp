@@ -33,7 +33,7 @@
   {
    "i": "Anestesia quirúrgica: epidural lumbar para cirugía",
    "a": "5 mg/mL (0,5 %): 15 a 30 mL (75 a 150 mg). 10 mg/mL (1 %): 15 a 20 mL (150 a 200 mg). Inicio mediano a T10 de 10 min y duración de unas 4 h con 100 a 200 mg. Dar en incrementos de 3 a 5 mL, después de una dosis de prueba con anestésico de acción corta y adrenalina.",
-   "p": "No indicada en menores de 18 años (etiquetas FDA y Health Canada).",
+   "p": "No indicada en menores de 18 años (etiquetas FDA y Health Canada). La ficha europea sí da dosis pediátricas de 2 mg/mL: ver la indicación de anestesia regional pediátrica.",
    "f": "Monografía Health Canada (Naropin, 2025); Etiqueta FDA (DailyMed)"
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "i": "Bloqueo de nervio mayor (plexo braquial)",
-   "a": "5 mg/mL: 35 a 50 mL (175 a 250 mg). Etiqueta FDA: 7,5 mg/mL, 225 mg (30 mL) subclavio perivascular o 300 mg (40 mL) axilar, con anestesia de 11 a 14 h; 300 mg se acercan al umbral de toxicidad.",
+   "a": "5 mg/mL: 35 a 50 mL (175 a 250 mg). Etiqueta FDA: 7,5 mg/mL, 225 mg (30 mL) subclavio perivascular o 300 mg (40 mL) axilar, con anestesia de 11 a 14 h; 300 mg se acercan al umbral de toxicidad.\nFicha técnica europea (2 mg/mL): bloqueo femoral o interescalénico continuo o intermitente, 5 a 10 mL/h (10 a 20 mg/h).",
    "f": "Monografía Health Canada; Etiqueta FDA"
   },
   {
@@ -63,17 +63,29 @@
   },
   {
    "i": "Analgesia posoperatoria por infusión epidural continua (lumbar o torácica)",
-   "a": "Tras un bloqueo de 5 a 7 mL, infusión de 2 mg/mL a 6 a 14 mL/h (12 a 28 mg/h) hasta 72 h. Dosis acumulada de hasta 770 mg en 24 h (bloqueo intraoperatorio más infusión) fue bien tolerada. Cautela con dosis prolongadas más de 70 h en pacientes debilitados.",
+   "a": "Tras un bloqueo de 5 a 7 mL, infusión de 2 mg/mL a 6 a 14 mL/h (12 a 28 mg/h) hasta 72 h. Dosis acumulada de hasta 770 mg en 24 h (bloqueo intraoperatorio más infusión) fue bien tolerada (etiqueta FDA); la ficha europea cita 675 mg en 24 h bien tolerados, hasta 800 mg al día en pocos pacientes, y un máximo de 3 días de bloqueo epidural. Se ha estudiado con fentanilo 1 a 4 mcg/mL en la misma infusión (solo con 2 mg/mL). Cautela con infusiones de más de 70 h en pacientes debilitados y en ancianos (menor aclaramiento).",
    "pr": "Los frascos de infusión no deben permanecer más de 24 h conectados.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); ficha técnica europea (ropivacaína 2 mg/mL B. Braun, emc, jun 2024)"
+  },
+  {
+   "i": "Anestesia regional pediátrica: caudal, epidural continua y bloqueos periféricos (ficha técnica europea; la etiqueta FDA no la aprueba en menores de 18 años)",
+   "p": "Ficha técnica europea, con 2 mg/mL, para niños de hasta 25 kg (volumen total máximo de 25 mL por bolo caudal o epidural):\n- Caudal en inyección única (bloqueos por debajo de T12): 1 mL/kg (2 mg/kg).\n- Epidural continua (hasta 72 h):\nEdad | Bolo | Infusión\n0 a 6 meses | 1 a 2 mg/kg (0,5 a 1 mL/kg) | 0,2 mg/kg/h (0,1 mL/kg/h)\n6 a 12 meses | 1 a 2 mg/kg (0,5 a 1 mL/kg) | 0,4 mg/kg/h (0,2 mL/kg/h)\n≥1 año | 2 mg/kg (1 mL/kg) | 0,4 mg/kg/h (0,2 mL/kg/h)\n- Bloqueos periféricos (1 a 12 años): inyección única 1 a 1,5 mg/kg (0,5 a 0,75 mL/kg); bloqueos múltiples 1 a 3 mg/kg; infusión continua 0,2 a 0,6 mg/kg/h (0,1 a 0,3 mL/kg/h) hasta 72 h. Una inyección periférica no debe pasar de 2,5 a 3 mg/kg.\nNo establecida en prematuros, en bloqueos periféricos de menores de 1 año ni en bloqueo de campo en menores de 12 años. StatPearls da como tope pediátrico general 2 mg/kg con o sin adrenalina y la misma infusión epidural por edad (0,2, 0,3 y 0,4 mg/kg/h para <3 meses, 3 meses a <1 año y ≥1 año).",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "bolo caudal o epidural 1 a 2 mg/kg; bloqueo periférico 1 a 1,5 mg/kg",
+    "maxd": "25 mL por bolo; periférico único máximo 2,5 a 3 mg/kg"
+   },
+   "pr": "Solo 2 mg/mL sin conservante. Dosis por peso ideal en niños de más peso. Inyección lenta o fraccionada con aspiración.",
+   "f": "Ficha técnica europea (ropivacaína 2 mg/mL B. Braun, emc, jun 2024); StatPearls (jul 2026)"
   }
  ],
  "aj": {
-  "r": "La falla renal puede aumentar el riesgo de toxicidad: empezar por dosis bajas y considerar vigilar la función renal (etiqueta, sin cifras).",
+  "r": "Uso único o corto: por lo general no hace falta ajustar (ficha europea). La acidosis y la hipoproteinemia de la falla renal crónica aumentan el riesgo de toxicidad: empezar por dosis bajas y considerar vigilar la función renal (etiqueta FDA, sin cifras).",
   "h": "Metabolismo hepático: cautela, sobre todo con dosis repetidas; mayor riesgo de niveles tóxicos en hepatopatía grave.",
   "e": "Sin datos humanos de malformaciones; sin teratogenicidad en animales. Atraviesa la placenta: vigilar hipotensión materna y frecuencia cardíaca fetal. Aprobada para cesárea y analgesia del parto.",
   "l": "Niveles bajos en leche tras cesárea, sin efectos reportados en el lactante.",
-  "g": "Empezar por el extremo bajo y considerar vigilar la función renal."
+  "g": "Aclaramiento menor y semivida más larga: individualiza y considera bajar las dosis de infusión continua para evitar acumulación (ficha europea); empezar por el extremo bajo y considerar vigilar la función renal (etiqueta FDA)."
  },
  "ci": [
   "Hipersensibilidad a la ropivacaína o a anestésicos amídicos",
@@ -131,12 +143,27 @@
    "b": "tabla de dosis por bloqueo, parto y posoperatorio; no indicada en menores de 18 años"
   },
   {
-   "t": "Rescate lipídico para toxicidad sistémica por anestésicos locales (hoja clínica, Universidad del Sur de Alabama, actualizada 25-feb-2022)",
-   "u": "https://southalabama.edu/colleges/com/departments/surgery/resources/cardiovascular/lipid-rescue-for-local-anesthetic-systemic-toxicity.pdf",
-   "b": "dosis de emulsión lipídica al 20 % y medidas de reanimación en la toxicidad sistémica"
+   "t": "Ficha técnica de Ropivacaine Hydrochloride 2 mg/ml solución inyectable y para perfusión (emc, B. Braun, revisión 12 jun 2024)",
+   "u": "https://www.medicines.org.uk/emc/product/15803/smpc",
+   "b": "dosis de adulto con 2 mg/mL, infusión en bloqueo periférico continuo, máximos en 24 h, combinación con fentanilo, tabla pediátrica completa, renal, hepático y ancianos"
+  },
+  {
+   "t": "Local Anesthetics in Children (StatPearls, actualizado 5 jul 2026)",
+   "u": "https://www.statpearls.com/point-of-care/131875",
+   "b": "tope pediátrico 2 mg/kg, caudal 2 mg/kg, infusión epidural por edad"
+  },
+  {
+   "t": "Neal JM, Neal EJ, Weinberg GL. Lista de verificación ASRA de toxicidad sistémica por anestésicos locales, versión 2020 (Reg Anesth Pain Med 2021)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33148630/",
+   "b": "fuente primaria del algoritmo de rescate lipídico"
+  },
+  {
+   "t": "Local Anesthetic Toxicity (StatPearls, actualizado 29 nov 2026)",
+   "u": "https://www.statpearls.com/point-of-care/36234",
+   "b": "dosis de emulsión lipídica 20 % por peso, adrenalina ≤1 mcg/kg, fármacos que evitar"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "N01BB09"
@@ -153,7 +180,7 @@
   "met": "Hepático, sobre todo CYP1A2 (a 3-hidroxi-ropivacaína); la fluvoxamina reduce la depuración 70 %",
   "el": "Renal 86 % (alrededor de 1 % sin cambios)"
  },
- "prep": "Soluciones sin conservante de dosis única: desechar el sobrante. Aspirar antes de inyectar; dar la dosis principal a 25 a 50 mg/min en incrementos de 3 a 5 mL. No recomendada para raquídea, bloqueo paracervical, retrobulbar ni IV regional (Bier). Conservar a 20 a 25 °C.",
+ "prep": "Soluciones sin conservante de dosis única: desechar el sobrante. Aspirar antes de inyectar; dar la dosis principal a 25 a 50 mg/min en incrementos de 3 a 5 mL. No recomendada para raquídea, bloqueo paracervical, retrobulbar ni IV regional (Bier). Conservar a 20 a 25 °C. Topes: la etiqueta no da tope por kg; en adultos la ficha europea describe hasta 675 a 800 mg en 24 h sumando bloqueo e infusión; en niños, tope práctico 2 a 3 mg/kg por inyección.",
  "mon": [
   "Signos vitales y estado de conciencia tras cada dosis",
   "Signos tempranos de toxicidad",
@@ -161,7 +188,7 @@
   "Bloqueo motor y sensitivo durante la infusión",
   "Emulsión lipídica al 20 % disponible"
  ],
- "ant": "Toxicidad sistémica por anestésicos locales: emulsión lipídica al 20 %, bolo de 1,5 mL/kg de peso magro IV en 1 min (unos 100 mL en 70 kg), repetible 1 o 2 veces si persiste el colapso; infusión de 0,25 mL/kg/min (duplicar a 0,5 mL/kg/min si sigue la hipotensión) hasta al menos 10 min después de la estabilidad; máximo unos 10 a 12 mL/kg en los primeros 30 min. Evitar vasopresina, bloqueadores de calcio, betabloqueadores y más anestésico local; adrenalina en dosis bajas (menos de 1 mcg/kg); benzodiacepina para las convulsiones; RCP si hay paro.",
+ "ant": "Toxicidad sistémica por anestésicos locales (lista de verificación ASRA 2020, resumida en StatPearls nov 2026):\n- Pide ayuda y el kit de lípidos; detén el anestésico local. Vía aérea y oxígeno al 100 %.\n- Convulsiones: benzodiacepina de primera línea. Si persisten, vía aérea y bloqueo neuromuscular (no detiene la convulsión cerebral). Propofol solo en dosis pequeñas y nunca como sustituto de los lípidos.\nEmulsión lipídica al 20 %:\nPeso | Bolo | Infusión\n>70 kg | unos 100 mL IV en 2 a 3 min | unos 250 mL en 15 a 20 min\n<70 kg | 1,5 mL/kg IV en 2 a 3 min | 0,25 mL/kg/min\n- Si sigue la inestabilidad: repetir el bolo y duplicar la velocidad de la infusión.\n- Mantener la infusión al menos 15 min después de lograr la estabilidad hemodinámica.\n- Tope acumulado de unos 12 mL/kg.\n- Paro: RCP con adrenalina en dosis pequeñas (1 mcg/kg o menos). Evitar vasopresina, betabloqueadores, bloqueadores de calcio y más anestésico local.",
  "pre": "Solo donde haya equipo de reanimación y emulsión lipídica. Fracciona la dosis y aspira. La dosis de 300 mg en plexo braquial se acerca al umbral de toxicidad del sistema nervioso.",
  "pe": [
   "Para el parto: 2 mg/mL dan analgesia con poco bloqueo motor.",

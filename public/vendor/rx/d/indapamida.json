@@ -29,9 +29,9 @@
  "ind": [
   {
    "i": "Hipertensión arterial, sola o con otros antihipertensivos",
-   "a": "1,25 mg VO una vez al día en la mañana; si a las 4 semanas no basta, 2,5 mg al día; si sigue sin bastar tras otras 4 semanas, máximo 5 mg al día, aunque es mejor agregar otro antihipertensivo. Mantén la menor dosis eficaz. Liberación prolongada (presentación europea): 1,5 mg una vez al día en la mañana (sin verificar).",
+   "a": "Tabletas de liberación inmediata (etiqueta FDA): 1,25 mg VO una vez al día en la mañana; si a las 4 semanas no basta, 2,5 mg al día; si sigue sin bastar tras otras 4 semanas, máximo 5 mg al día, aunque es mejor agregar otro antihipertensivo. Mantén la menor dosis eficaz.\nLiberación prolongada 1,5 mg (ficha europea): 1 tableta cada 24 h en la mañana, entera, sin masticar; dosis mayores no bajan más la presión y aumentan el efecto diurético.",
    "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); ficha de Tertensif retard 1,5 mg (AEMPS CIMA)"
   },
   {
    "i": "Retención de sodio y edema por falla cardíaca congestiva",
@@ -40,14 +40,14 @@
    "p": "No establecida (etiqueta)."
   },
   {
-   "i": "Prevención secundaria de ACV en combinación con perindopril (uso según estudio PROGRESS y guías de ACV)",
-   "a": "Indapamida 2,5 mg (o 1,5 mg de liberación prolongada) VO al día junto con perindopril 4 mg (sin verificar).",
-   "f": "Estudio PROGRESS (sin verificar)"
+   "i": "Prevención secundaria tras ACV o AIT, en combinación con perindopril (uso según el estudio PROGRESS)",
+   "a": "Perindopril 4 mg VO al día más indapamida 2,5 mg VO al día (2 mg en Japón). En PROGRESS (6.105 pacientes con ACV o AIT previo, hipertensos o no), la combinación bajó la presión 12/5 mmHg y el riesgo de ACV 43 %; el perindopril solo no redujo claramente el ACV.",
+   "f": "PROGRESS, Lancet 2001 (PubMed); Wiki Journal Club (dosis)"
   }
  ],
  "aj": {
-  "r": "Precaución en enfermedad renal grave (puede empeorar la azoemia); el efecto diurético cae al bajar la función renal. Vigila la creatinina. La etiqueta FDA no da ajuste de dosis; la ficha europea la contraindica en falla renal grave (sin verificar).",
-  "h": "Precaución: los cambios de líquidos y electrolitos pueden precipitar coma hepático.",
+  "r": "Precaución en enfermedad renal grave (puede empeorar la azoemia); el efecto diurético cae al bajar la función renal. Vigila la creatinina. La etiqueta FDA no da ajuste de dosis; la ficha europea la contraindica con depuración menor de 30 mL/min.",
+  "h": "Precaución: los cambios de líquidos y electrolitos pueden precipitar coma hepático. Ficha europea: contraindicada en insuficiencia hepática grave o encefalopatía hepática.",
   "e": "Úsala solo si es claramente necesaria: los diuréticos cruzan la placenta.",
   "l": "Se desconoce si pasa a la leche; si el fármaco es esencial, suspende la lactancia (etiqueta).",
   "g": "Hiponatremia grave con hipopotasemia, sobre todo en mujeres ancianas y dependiente de dosis: inicia con 1,25 mg."
@@ -55,7 +55,7 @@
  "ci": [
   "Anuria",
   "Hipersensibilidad a la indapamida u otros derivados de sulfonamidas",
-  "Ficha europea: también falla renal grave, encefalopatía o falla hepática grave e hipopotasemia (sin verificar)"
+  "Ficha europea (Tertensif retard): también falla renal grave, encefalopatía o falla hepática grave e hipopotasemia"
  ],
  "fr": [
   "Hipopotasemia",
@@ -102,7 +102,7 @@
   "Tabletas 1,25 mg (otras marcas)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -111,9 +111,24 @@
    "t": "Etiqueta de indapamida tabletas (DailyMed, Bryant Ranch Prepack, feb 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a16fc49-7a36-4873-9652-194ebb0bac68",
    "b": "indicaciones, dosis en hipertensión y edema, renal, hepático, contraindicaciones, hiponatremia, embarazo, lactancia, adulto mayor, farmacocinética"
+  },
+  {
+   "t": "Tertensif retard 1,5 mg, ficha técnica (AEMPS CIMA, rev. 10/2021)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/61252/FichaTecnica_61252.html",
+   "b": "Dosis de liberación prolongada, contraindicación renal y hepática"
+  },
+  {
+   "t": "PROGRESS: perindopril-based blood-pressure-lowering regimen after stroke or TIA (Lancet 2001)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/11589932/",
+   "b": "Resultados del estudio"
+  },
+  {
+   "t": "PROGRESS (Wiki Journal Club)",
+   "u": "https://www.wikijournalclub.org/wiki/PROGRESS",
+   "b": "Dosis de perindopril e indapamida"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Indapamida» viene de su estructura: un anillo de indolina («ind-») unido a una benzamida con sulfonamida («-amida»).",
  "pk": {
   "abs": "Oral; pico a las 2 h",

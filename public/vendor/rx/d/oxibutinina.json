@@ -50,10 +50,16 @@
   },
   {
    "i": "Vejiga neurogénica pediátrica por vía intravesical (uso fuera de etiqueta, alternativa cuando la vía oral da efectos adversos o no basta)",
-   "a": "Uso descrito también en adultos con vejiga neurogénica que hacen cateterismo intermitente; sin dosis estandarizada en etiqueta.",
-   "p": "Esquemas descritos en series, dos veces al día por la sonda: 5 mg en 10 mL de solución salina estéril; o 0,2 mg/kg (máximo 5 mg) en 5 mL (sin verificar). Un metaanálisis de 19 estudios (392 pacientes) mostró baja de la presión del detrusor de unos 19 cmH2O en niños; 6,6 % suspendió por efectos adversos. Acordar el esquema con urología pediátrica.",
-   "pr": "Triturar tableta de liberación inmediata y disolver en solución salina estéril, instilar por la sonda tras vaciar la vejiga y pinzar o dejar sin drenar 30 min (práctica descrita, sin verificar).",
-   "f": "Metaanálisis 2022 (PubMed 35226282); esquemas de series"
+   "a": "Uso descrito también en adultos con vejiga neurogénica que hacen cateterismo intermitente (serie de 1 a 34 años con la misma dosis por kg); no hay dosis en la etiqueta.",
+   "p": "Esquemas de las series, por la sonda del cateterismo intermitente:\n- 0,2 mg/kg por dosis (Buyse 1998); en otra serie 0,04 a 0,17 mg/kg por dosis (media 0,1 mg/kg) 2 veces al día (Amark 1998).\n- Dosis estándar 0,3 mg/kg/día, con escalada de 0,2 en 0,2 mg/kg/día hasta 0,9 mg/kg/día si sigue incontinente; con 0,9 mg/kg/día aparecieron efectos adversos en 2 de 11 (Haferkamp 2000).\nUn metaanálisis de 19 estudios (392 pacientes) mostró baja de la presión del detrusor de unos 19 cmH2O en niños; 6,6 % suspendió por efectos adversos. Acordar el esquema con urología pediátrica.",
+   "pr": "En las series se instiló una solución estéril preparada por la farmacia, 2 veces al día por la sonda del cateterismo intermitente (Amark 1998). Por esta vía hay menos metabolito desetiloxibutinina que por vía oral (menos primer paso), lo que explica menos efectos anticolinérgicos sistémicos (Buyse 1998).",
+   "f": "Series en PubMed (Buyse 1998, Amark 1998, Haferkamp 2000); metaanálisis 2022 (PubMed 35226282)",
+   "k": {
+    "lo": 0.1,
+    "hi": 0.2,
+    "int": "cada 12 h por la sonda (intravesical)",
+    "maxd": "0,9 mg/kg/día en la escalada de Haferkamp 2000"
+   }
   }
  ],
  "aj": {
@@ -133,10 +139,10 @@
  "pe": [
   "Da más boca seca y más efecto central que los antimuscarínicos más selectivos; en mayores de 65 años suele preferirse otro o mirabegrón.",
   "La presentación de liberación prolongada se traga entera.",
-  "En niños con vejiga neurogénica también se usa por vía intravesical (fuera de etiqueta; verificar)."
+  "En niños con vejiga neurogénica también se usa por vía intravesical (fuera de etiqueta; 0,1 a 0,2 mg/kg por dosis cada 12 h en las series, ver indicación)."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -170,9 +176,24 @@
    "t": "MediSearch (pediatría y guías, 28 oct 2026)",
    "u": "https://medisearch.io/share/5Ze194iSMqoZ4qg8F7XAJ7",
    "b": "pediatría, guías EAU/ESPU, series (fuente previa, no reabierta)"
+  },
+  {
+   "t": "Buyse G y col. Intravesical oxybutynin for neurogenic bladder dysfunction (J Urol 1998)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/9720583/",
+   "b": "0,2 mg/kg por dosis intravesical; menos metabolito que por vía oral"
+  },
+  {
+   "t": "Amark P y col. Pharmacokinetics and effects of intravesical oxybutynin on the paediatric neurogenic bladder (Br J Urol 1998)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/9883225/",
+   "b": "0,04 a 0,17 mg/kg 2 veces al día; solución estéril de farmacia"
+  },
+  {
+   "t": "Haferkamp A y col. Dosage escalation of intravesical oxybutynin (Spinal Cord 2000)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/10822396/",
+   "b": "0,3 mg/kg/día estándar; escalada hasta 0,9 mg/kg/día"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "co": {
   "q": [
    "G04BD04"

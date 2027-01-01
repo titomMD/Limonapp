@@ -38,8 +38,8 @@
  "ind": [
   {
    "i": "Artritis reumatoide del adulto",
-   "a": "Inicial 7,5 mg UNA vez por semana (VO, IM o SC) y subir hasta la respuesta; dosis por encima de 20 mg por semana aumentan el riesgo de reacciones graves (etiqueta). En la práctica (ACR, EULAR) se inicia con 15 mg semanales y se sube hasta 20 a 25 mg semanales (sin verificar).\nCon ácido fólico (por ejemplo 5 mg una vez por semana en otro día, o 1 mg al día) para reducir efectos adversos.",
-   "f": "Etiqueta FDA (Hospira, 05/2025)"
+   "a": "Etiqueta: inicial 7,5 mg UNA vez por semana (VO, IM o SC) y subir hasta la respuesta; dosis por encima de 20 mg por semana aumentan el riesgo de reacciones graves.\nACR 2021 (resumen AAFP 2022): iniciar 15 mg VO una vez por semana si se tolera; si se empieza más bajo, llegar a 15 mg semanales en 6 semanas. Si no se tolera la toma oral, repartir la dosis semanal en 24 h o pasar a SC; si la respuesta oral es insuficiente, cambiar a SC antes de cambiar o agregar fármacos.\nCon ácido fólico o folínico semanal para reducir efectos adversos (por ejemplo ácido fólico 5 mg una vez por semana en otro día, o 1 mg al día).",
+   "f": "Etiqueta FDA (Hospira, 05/2025); ACR 2021 (resumen AAFP 2022)"
   },
   {
    "i": "Artritis idiopática juvenil poliarticular",
@@ -88,14 +88,14 @@
    "f": "Etiqueta FDA (Hospira, 05/2025)"
   },
   {
-   "i": "Embarazo ectópico no roto en paciente estable, con β-hCG en descenso o baja y sin contraindicaciones (uso fuera de etiqueta, según ACOG)",
-   "a": "Dosis única: 50 mg/m² IM el día 1; medir β-hCG los días 4 y 7 y repetir la dosis si no baja al menos 15 % entre el día 4 y el 7.\nEsquema de dos dosis: 50 mg/m² IM los días 1 y 4.\nEsquema de dosis múltiples: 1 mg/kg IM los días 1, 3, 5 y 7 alternando con leucovorina 0,1 mg/kg IM los días 2, 4, 6 y 8 (sin verificar en la guía original).",
-   "f": "ACOG (sin abrir aquí; sin verificar)"
+   "i": "Embarazo ectópico tubárico no roto en paciente estable, con β-hCG baja, sin actividad cardiaca ni contraindicaciones (uso fuera de etiqueta, según ACOG)",
+   "a": "Dosis única: 50 mg/m² IM el día 0; β-hCG los días 4 y 7. Éxito: caída de al menos 15 % entre el día 4 y el 7 (luego β-hCG semanal hasta negativa). Si no cae 15 %, segunda dosis el día 7.\nDos dosis: 50 mg/m² IM los días 0 y 4; β-hCG días 4 y 7; si no cae 15 %, otra tanda el día 7; si tampoco cae entre los días 11 y 14, cirugía.\nDosis múltiples: 1 mg/kg IM alternando cada 24 h con leucovorina 0,1 mg/kg IM, en días alternos, hasta que la β-hCG caiga 15 % en dos días; hasta 4 dosis de metotrexato.\nBuenas candidatas: estables, β-hCG <5.000 mUI/mL, masa <3,5 cm, sin actividad cardiaca, sin embarazo intrauterino y con seguimiento posible. Contraindicaciones absolutas: hepatopatía crónica, discrasias sanguíneas, neumopatía, úlcera péptica, inmunodeficiencia, lactancia, embarazo intrauterino.",
+   "f": "Bachman y Barnhart, Clin Obstet Gynecol 2012 (PMC, resume los esquemas de ACOG)"
   },
   {
-   "i": "Otros usos fuera de etiqueta: enfermedad de Crohn (mantenimiento), artritis psoriásica, vasculitis no grave, polimialgia o arteritis de células gigantes como ahorrador de corticoides, sarcoidosis, uveítis, dermatomiositis",
-   "a": "Habitualmente 15 a 25 mg UNA vez por semana VO o SC, con ácido fólico; en Crohn, inducción 25 mg IM o SC semanal y mantenimiento 15 mg semanal (sin verificar).",
-   "f": "Sin fuente abierta (sin verificar)"
+   "i": "Enfermedad de Crohn (inducción y mantenimiento) y otros usos fuera de etiqueta (artritis psoriásica, vasculitis no grave, polimialgia o arteritis de células gigantes como ahorrador de corticoides, sarcoidosis, uveítis, dermatomiositis)",
+   "a": "Crohn: inducción 25 mg IM una vez por semana por 16 a 24 semanas; en quienes entran en remisión, mantenimiento 15 mg IM una vez por semana (ensayo del North American Crohn's Study Group, NEJM 2000).\nEn las demás indicaciones se usa como en artritis reumatoide (dosis semanal única con ácido fólico), con la dosis que fija la guía de la especialidad.",
+   "f": "Feagan y cols., NEJM 2000 (Crohn); ACR 2021 para el esquema semanal"
   }
  ],
  "aj": {
@@ -175,7 +175,7 @@
   "Jeringas o plumas prellenadas SC (7,5 a 25 mg)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -189,9 +189,24 @@
    "t": "Methotrexate Injection, información de prescripción (FDA, Accord, revisada 10/2026)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/214121s006lbl.pdf",
    "b": "dosis altas, leucovorina y glucarpidasa, falla renal y hepática, recuadro, interacciones, anticoncepción 6 y 3 meses, lactancia 1 semana"
+  },
+  {
+   "t": "Bachman EA, Barnhart K. Medical management of ectopic pregnancy: a comparison of regimens. Clin Obstet Gynecol 2012;55:440 (PMC)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329644",
+   "b": "esquemas de dosis única, dos dosis y dosis múltiples con leucovorina, criterio de caída del 15 %, candidatas y contraindicaciones"
+  },
+  {
+   "t": "Feagan BG y cols. A comparison of methotrexate with placebo for the maintenance of remission in Crohn's disease. N Engl J Med 2000;342:1627",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/10833208/",
+   "b": "inducción 25 mg IM semanal por 16 a 24 semanas y mantenimiento 15 mg IM semanal"
+  },
+  {
+   "t": "Management of rheumatoid arthritis: update from the ACR (American Family Physician, sep 2022)",
+   "u": "https://www.aafp.org/afp/2022/0900/practice-guidelines-rheumatoid-arthritis",
+   "b": "metotrexato 15 mg semanales de inicio, titulación en 6 semanas, dosis dividida, paso a SC, ácido fólico (resumen de ACR 2021)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "et": "«Metil» más «ametopterina», su nombre antiguo; «-trexato» quedó como raíz de los antifolatos (pemetrexed, pralatrexato). «Pterina» viene del griego pterón (ala), porque estos pigmentos se descubrieron en las alas de mariposa.",
  "pk": {
   "abs": "Oral buena a dosis bajas pero saturable (por encima de unos 15 a 25 mg baja la biodisponibilidad); por eso la vía SC rinde más a dosis altas (sin verificar).",

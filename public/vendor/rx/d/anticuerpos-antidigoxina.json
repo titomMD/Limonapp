@@ -1,0 +1,130 @@
+{
+ "id": "anticuerpos-antidigoxina",
+ "n": "Fragmentos Fab antidigoxina",
+ "g": [
+  "DigiFab",
+  "Digibind",
+  "anticuerpos antidigoxina",
+  "inmunofab antidigoxina",
+  "Fab antidigitálico",
+  "digoxin immune fab",
+  "antídoto digoxina"
+ ],
+ "atc": [
+  "V03AB24"
+ ],
+ "cl": "Fragmentos Fab de anticuerpos ovinos específicos contra digoxina (antídoto)",
+ "mc": "fab_antidoto",
+ "us": [
+  "antidoto",
+  "arritmia"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "cardio",
+  "pediatria",
+  "geria",
+  "nefro"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "hipopotasemia",
+  "anafilaxia"
+ ],
+ "et": "Fab significa «fragment antigen-binding»: la parte del anticuerpo que reconoce al antígeno, obtenida al cortar la IgG con papaína. Son de oveja (ovinos).",
+ "mech": "Los fragmentos Fab se unen a la digoxina libre con más afinidad que la bomba Na+/K+ ATPasa, la arrastran fuera de su sitio en el músculo cardiaco y forman un complejo que se elimina por riñón. Cada vial de 40 mg fija cerca de 0,5 mg de digoxina. Al retirarse el efecto digitálico, el potasio vuelve a entrar a las células y puede bajar rápido.",
+ "pk": {
+  "abs": "IV; inicio en unos 20 min, efecto máximo a las 4 h (guía canadiense)",
+  "vm": "No bien definida; hasta 10 veces más larga en insuficiencia renal",
+  "el": "Renal, como complejo Fab-digoxina"
+ },
+ "ind": [
+  {
+   "i": "Toxicidad por digoxina que amenaza la vida: arritmias graves, bradiarritmia progresiva, bloqueo AV de 2.º o 3.er grado resistente a atropina, TV o FV, hiperkalemia ≥5 mmol/L en la intoxicación aguda, o digoxinemia >12,8 nmol/L (≈10 ng/mL) más de 6 h después de la ingestión",
+   "a": "Cálculo del número de viales (redondear siempre hacia arriba):\nSituación | Viales\nIngestión aguda de cantidad desconocida, sin nivel | 20 viales (10 y luego 10 más si hace falta) (etiqueta)\nIngestión aguda de cantidad conocida | mg ingeridos ÷ 0,5 (en tabletas, multiplica antes los mg por 0,8) (etiqueta)\nCon nivel sérico en estado estable | digoxinemia (ng/mL) × peso (kg) ÷ 100 (etiqueta)\nToxicidad crónica sin nivel | 6 viales en adultos y niños ≥20 kg; 1 vial si <20 kg (etiqueta)\nParo cardiaco inminente o presente | 10 viales IV directo y repetir 5 a 10 viales a los 3 a 5 min si hace falta (guía canadiense)\nSi el cálculo por cantidad y el cálculo por nivel difieren, usa el mayor (etiqueta).\nGuía canadiense, aguda sin compromiso hemodinámico: 25 % de la dosis calculada y titular cada 30 min hasta completar; con cantidad desconocida y sin nivel ≥6 h: 2 a 4 viales cada 15 a 30 min según la respuesta. Crónica sin nivel: 1 vial a la vez, repetir según respuesta.",
+   "p": "Misma lógica de cálculo (la dosis pediátrica se extrapola del adulto). Toxicidad crónica sin nivel en <20 kg: 1 vial. Vigila sobrecarga de volumen en <20 kg (etiqueta).",
+   "pr": "Reconstituir cada vial de 40 mg con 4 mL de agua estéril (10 mg/mL), mezclar suave; usar de inmediato o refrigerar hasta 4 h. Diluir en SSN e infundir en al menos 30 min; bolo solo si el paro es inminente (más reacciones). En niños pequeños, sin diluir con jeringa de tuberculina; para dosis muy pequeñas, diluir un vial reconstituido con 36 mL de SSN (1 mg/mL). No necesita filtro de 0,22 micras.",
+   "f": "Etiqueta FDA (DigiFab, DailyMed); Guía canadiense de antídotos (feb 2023)"
+  },
+  {
+   "i": "Intoxicación por digitoxina y otros glucósidos cardiacos (plantas como adelfa u oleandro, veneno de sapo Bufo) (uso fuera de etiqueta en plantas y sapo)",
+   "a": "Digitoxina (etiqueta): misma fórmula pero dividiendo por 1.000 en vez de 100. Para glucósidos de plantas o de sapo no hay dosis establecida: se trata según la clínica, con el centro de toxicología (guía canadiense).",
+   "p": "Igual que el adulto.",
+   "f": "Etiqueta FDA; Guía canadiense de antídotos"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste de dosis, pero el complejo se elimina lento: vigila recaída de la toxicidad por más tiempo (puede aparecer después de 48 h) (etiqueta y guía canadiense).",
+  "h": "Sin ajuste.",
+  "e": "Sin datos; úsalo si es claramente necesario (etiqueta).",
+  "l": "Se desconoce si pasa a la leche (etiqueta).",
+  "g": "Sin ajuste; vigila potasio y falla cardiaca."
+ },
+ "ci": [
+  "No hay contraindicaciones absolutas si la intoxicación amenaza la vida",
+  "Precaución con alergia a proteínas de oveja, a papaína, quimopapaína, papaya o bromelina"
+ ],
+ "fr": [
+  "Empeoramiento de la falla cardiaca al retirar el efecto inotrópico",
+  "Respuesta ventricular rápida en fibrilación auricular (≈7 %)",
+  "Hipopotasemia"
+ ],
+ "gr": [
+  "Hipopotasemia rápida, sobre todo en las primeras horas",
+  "Anafilaxia (rara)",
+  "Reacciones por velocidad de infusión (hipotensión, sibilancias, urticaria)"
+ ],
+ "it": [
+  [
+   "Digoxina",
+   "La digoxinemia medida por inmunoensayo después del Fab sale falsamente alta: toma la muestra antes"
+  ],
+  [
+   "Potasio IV",
+   "Si se estaba corrigiendo hiperkalemia, el potasio puede caer rápido tras el Fab"
+  ]
+ ],
+ "mon": [
+  "EKG continuo",
+  "Potasio sérico cada 1 a 2 h al inicio (hipopotasemia en las primeras 4 h)",
+  "Digoxinemia solo antes del antídoto",
+  "Signos vitales y volemia",
+  "Recaída de la toxicidad 6 a 12 h después (más tiempo en falla renal)"
+ ],
+ "ant": "No aplica.",
+ "pre": "Reintroduce la digoxina solo cuando el Fab se haya eliminado. Verifica la disponibilidad en tu institución y consulta con toxicología.",
+ "prep": "Vial liofilizado de 40 mg: refrigerar a 2 a 8 °C. Reconstituido (10 mg/mL) es estable 4 h refrigerado.",
+ "pres": [
+  "Polvo liofilizado para inyección, vial de 40 mg (DigiFab)"
+ ],
+ "com": [
+  "DigiFab",
+  "Digibind (ya no se fabrica)"
+ ],
+ "pe": [
+  "Regla rápida: cada vial neutraliza 0,5 mg de digoxina.",
+  "Después del Fab, la digoxinemia ya no sirve: guíate por el EKG y el potasio.",
+  "Un adulto de 70 kg puede necesitar 20 viales o más en 24 h (guía canadiense): avisa a farmacia temprano."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "DigiFab (digoxin immune fab), etiqueta FDA (DailyMed, 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653",
+   "b": "fórmulas, 20 viales en aguda desconocida, 6 o 1 vial en crónica, digitoxina, reconstitución, infusión, advertencias, falla renal"
+  },
+  {
+   "t": "Digoxin-specific antibodies, Guía canadiense de antídotos (Centre antipoison du Québec, feb 2023)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/digoxin-specific-antibodies",
+   "b": "criterios de uso, paro cardiaco 10 viales, titulación al 25 %, monitoreo, fin del tratamiento, inicio de acción"
+  }
+ ],
+ "rev": "2027-01-01"
+}

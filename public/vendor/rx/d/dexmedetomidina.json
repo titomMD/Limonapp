@@ -28,9 +28,9 @@
  "ind": [
   {
    "i": "Sedación de adultos intubados en ventilación mecánica en UCI (máximo 24 h por etiqueta)",
-   "a": "Carga: 1 mcg/kg IV en 10 min. Se puede omitir si viene de otro sedante o si hay inestabilidad hemodinámica.\nMantenimiento: 0,2 a 0,7 mcg/kg/h, titulado a la sedación buscada.\nMayores de 65 años y hepatopatía: considerar reducir la dosis.\nPuede seguir durante la extubación; no hace falta suspenderla antes.\nLa etiqueta no la indica por más de 24 h (más tiempo se asocia a tolerancia, taquifilaxia y más efectos adversos), aunque en la práctica se usa por más tiempo.",
+   "a": "Carga: 1 mcg/kg IV en 10 min. Se puede omitir si viene de otro sedante o si hay inestabilidad hemodinámica.\nMantenimiento: 0,2 a 0,7 mcg/kg/h, titulado a la sedación buscada.\nMayores de 65 años y hepatopatía: considerar reducir la dosis.\nPuede seguir durante la extubación; no hace falta suspenderla antes.\nLa etiqueta no la indica por más de 24 h (más tiempo se asocia a tolerancia, taquifilaxia y más efectos adversos), aunque en la práctica se usa por más tiempo.\nGuía SCCM PAD 2013: carga de 1 mcg/kg en 10 min (evítala si hay inestabilidad hemodinámica) y 0,2 a 0,7 mcg/kg/h; inicio en 5 a 10 min; vida media de 1,8 a 3,1 h. Efectos: bradicardia, hipotensión, hipertensión con la carga. Meta de sedación ligera valorada con RASS.",
    "pr": "Usar bomba de infusión. Concentración final 4 mcg/mL. Si viene ya diluida (frasco o bolsa de 4 mcg/mL) no necesita más dilución. Si es concentrado de 100 mcg/mL: tomar 2 mL y llevar a 50 mL con SSN 0,9 % (o 4 mL en 96 mL). No dar en bolo rápido (bradicardia y paro sinusal).",
-   "f": "Etiqueta FDA (DailyMed, Precedex)"
+   "f": "Etiqueta FDA (DailyMed, Precedex); guía SCCM PAD 2013 (tabla 6)"
   },
   {
    "i": "Sedación de procedimientos en adultos no intubados (antes y durante cirugía u otros procedimientos)",
@@ -126,9 +126,14 @@
    "t": "Dexmedetomidine: What's New for Pediatrics? A Narrative Review (J Clin Med, 2020)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7565844",
    "b": "dosis fuera de etiqueta en UCI pediátrica, neonatos, vía intranasal y abstinencia"
+  },
+  {
+   "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the ICU (SCCM, Crit Care Med 2013;41:263-306)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "tabla 6 de sedantes: carga, mantenimiento, inicio y vida media; meta de sedación ligera o interrupción diaria"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-01",
  "pk": {
   "abs": "Solo IV en la etiqueta; vía oral con biodisponibilidad baja (cerca de 16 %)",
   "vm": "Distribución 6 min; eliminación terminal cerca de 2 h. Vd 118 L; unión a proteínas 94 %",
