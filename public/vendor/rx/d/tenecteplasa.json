@@ -43,10 +43,10 @@
    "f": "Etiqueta FDA (monografía AHFS, Drugs.com)"
   },
   {
-   "i": "Tromboembolismo pulmonar de alto riesgo con hipotensión (uso fuera de etiqueta, según ACCP y ESC)",
-   "a": "Se usa la misma tabla por peso que en IAMCEST (30 a 50 mg en bolo), como en el ensayo PEITHO (sin verificar en guía).",
+   "i": "Tromboembolismo pulmonar de alto riesgo con hipotensión (uso fuera de etiqueta; en riesgo intermedio no se usa de rutina)",
+   "a": "Bolo IV único en 5 a 10 segundos, según peso (la misma tabla que en IAMCEST, 30 a 50 mg), como en los ensayos PEITHO y TIPES:\nPeso | Dosis\n<60 kg | 30 mg\n60 a 69 kg | 35 mg\n70 a 79 kg | 40 mg\n80 a 89 kg | 45 mg\n≥90 kg | 50 mg\nEn PEITHO ambos grupos recibieron heparina no fraccionada IV con TTPa de 2 a 2,5 veces el normal.\nEvidencia: en PEITHO (riesgo intermedio, normotensos) la tenecteplasa evitó la descompensación hemodinámica (2,6 % frente a 5,6 %) pero aumentó el sangrado extracraneal mayor (6,3 % frente a 1,2 %) y el ACV (2,4 %, casi todos hemorrágicos), sin cambiar la mortalidad a 30 días.",
    "p": "Sin datos de etiqueta en niños.",
-   "f": "Monografía AHFS (indicación); dosis sin verificar"
+   "f": "Ensayo PEITHO (Meyer, NEJM 2014, PubMed); resumen de la Universidad de Illinois (dosis y bandas)"
   }
  ],
  "aj": {
@@ -93,7 +93,7 @@
   "Metalyse 40 mg y 50 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -112,9 +112,19 @@
    "t": "Dosificación de tenecteplasa en ACV por peso (Farmacia SUNY Downstate, abr 2026)",
    "u": "https://www.downstate.edu/education-training/fellowship-residency-programs/pharmacy/tnk-dosing-and-preparation-apr-2026.pdf",
    "b": "tabla de 0,25 mg/kg por bandas de peso (mg y mL)"
+  },
+  {
+   "t": "Fibrinolysis for patients with intermediate-risk pulmonary embolism (PEITHO, Meyer y cols., NEJM 2014)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24716681/",
+   "b": "tenecteplasa más heparina frente a placebo: menos descompensación, más sangrado mayor y ACV"
+  },
+  {
+   "t": "What data are available for systemic tenecteplase in submassive pulmonary embolism? (Drug Information Group, University of Illinois Chicago, ene 2023)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2023-2/january-2023-faqs/what-data-are-available-for-systemic-tenecteplase-in-submassive-pulmonary-embolism",
+   "b": "dosis de PEITHO y TIPES: 30 a 50 mg por peso en bolo de 5 a 10 s; bandas por peso; heparina con TTPa 2 a 2,5 veces"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Tenecteplasa»: TNK alude a los tres sitios mutados de la alteplasa (T, N y K: treonina, asparagina y lisina) y «-plase» al grupo de activadores del plasminógeno.",
  "pk": {
   "abs": "Solo IV",
@@ -147,5 +157,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (depuración hepática).",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -25,8 +25,8 @@
  "ind": [
   {
    "i": "Tratamiento adyuvante del cáncer de mama temprano con receptores hormonales positivos en mujeres posmenopáusicas",
-   "a": "1 mg VO una vez al día, con o sin comida. La duración óptima no se conoce; el estudio ATAC usó 5 años (etiqueta). Las guías permiten 5 a 10 años de hormonoterapia total (sin verificar en la guía original).",
-   "f": "Etiqueta FDA (DailyMed, 10/2025)"
+   "a": "1 mg VO una vez al día, con o sin comida. La duración óptima no se conoce; el estudio ATAC usó 5 años (etiqueta). ASCO 2018: con ganglios positivos, terapia extendida que incluya un inhibidor de aromatasa hasta completar 10 años de hormonoterapia adyuvante; con ganglios negativos, muchas deben considerarla según el riesgo, y en bajo riesgo se individualiza por el beneficio modesto y la toxicidad ósea.",
+   "f": "Etiqueta FDA (DailyMed, 10/2025); ASCO 2018 (actualización enfocada)"
   },
   {
    "i": "Cáncer de mama localmente avanzado o metastásico con receptores positivos o desconocidos (primera línea), y cáncer avanzado que progresó tras tamoxifeno (segunda línea), en posmenopáusicas",
@@ -35,13 +35,13 @@
   },
   {
    "i": "Premenopáusicas con cáncer de mama de alto riesgo con receptores positivos, junto con supresión ovárica (análogo de GnRH u ooforectomía) (uso fuera de etiqueta, según ASCO y NCCN)",
-   "a": "1 mg VO al día con supresión ovárica (sin verificar en la guía original).",
-   "f": "ASCO y NCCN (sin abrir aquí; sin verificar)"
+   "a": "1 mg VO al día junto con supresión ovárica (análogo de GnRH u ooforectomía); sin supresión ovárica no sirve en premenopáusicas. ASCO 2016: dar supresión ovárica más hormonoterapia (tamoxifeno o inhibidor de aromatasa) en estadio II o III que ameritaría quimioterapia, ofrecerla en algunos estadio I o II de alto riesgo, y no darla en estadio I sin indicación de quimioterapia ni en tumores con ganglios negativos de 1 cm o menos.",
+   "f": "ASCO 2016 (actualización sobre supresión ovárica)"
   },
   {
    "i": "Prevención primaria del cáncer de mama en posmenopáusicas de alto riesgo (uso fuera de etiqueta, según ensayo IBIS-II y ASCO)",
-   "a": "1 mg VO al día por 5 años (sin verificar).",
-   "f": "IBIS-II y ASCO (sin verificar)"
+   "a": "1 mg VO al día por 5 años en posmenopáusicas de 40 a 70 años con riesgo aumentado: en IBIS-II redujo el cáncer de mama a la mitad (HR 0,47). ASCO 2019 lo incluye entre las opciones junto con exemestano 25 mg, raloxifeno 60 mg o tamoxifeno 20 mg al día; no usar inhibidores de aromatasa para prevención en premenopáusicas.",
+   "f": "IBIS-II (Lancet 2014); ASCO 2019"
   }
  ],
  "aj": {
@@ -84,7 +84,7 @@
   "Tabletas 1 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -93,9 +93,29 @@
    "t": "Etiqueta de anastrozol tabletas 1 mg (DailyMed, Direct_Rx, revisada 10/2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58390d1f-7390-a21f-e063-6294a90a0479",
    "b": "indicaciones, dosis, falla renal y hepática, contraindicaciones, advertencias, interacciones, anticoncepción 3 semanas, lactancia 2 semanas, vida media, eliminación, efectos adversos"
+  },
+  {
+   "t": "Burstein HJ et al. Adjuvant endocrine therapy: ASCO focused update on duration (J Clin Oncol 2019;37:423)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30452337/",
+   "b": "terapia extendida hasta 10 años"
+  },
+  {
+   "t": "Burstein HJ et al. ASCO update on ovarian suppression (J Clin Oncol 2016;34:1689)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26884586/",
+   "b": "supresión ovárica con tamoxifeno o inhibidor de aromatasa en premenopáusicas de alto riesgo"
+  },
+  {
+   "t": "Cuzick J et al. IBIS-II: anastrozol para prevención (Lancet 2014)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24333009/",
+   "b": "1 mg/día por 5 años, HR 0,47"
+  },
+  {
+   "t": "Visvanathan K et al. Endocrine therapy for breast cancer risk reduction: ASCO update (J Clin Oncol 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31479306/",
+   "b": "anastrozol 1 mg/día en posmenopáusicas de riesgo; no en premenopáusicas"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«-trozol» es la raíz de la OMS para los inhibidores no esteroideos de la aromatasa con anillo triazol (anastrozol, letrozol); «anas» es un prefijo de fantasía.",
  "pk": {
   "abs": "Oral, con o sin comida.",
@@ -127,5 +147,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste en ninguna depuración: solo 10 % se elimina sin cambios por orina.",
+  "f": "Etiqueta FDA (anastrozol)"
  }
 }

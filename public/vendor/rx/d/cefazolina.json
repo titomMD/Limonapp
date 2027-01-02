@@ -159,7 +159,7 @@
   "Kefzol"
  ],
  "pe": [
-  "Repite la dosis profiláctica cada 4 h de cirugía y si el sangrado supera 1.500 mL (la regla de los 1.500 mL es de ASHP; sin verificar en esta revisión).",
+  "Repite la dosis profiláctica cada 4 h de cirugía (unas dos vidas medias) y si el sangrado supera 1.500 mL (ASHP/IDSA/SIS/SHEA 2013); la profilaxis casi siempre debe durar menos de 24 h.",
   "Su alergia cruzada con penicilinas es baja porque su cadena lateral no se parece a la de la amoxicilina.",
   "En endocarditis y bacteriemia por S. aureus sensible a meticilina es de elección frente a vancomicina.",
   "Para profilaxis quirúrgica la dosis de las guías (2 g, 3 g si ≥120 kg) es mayor que la de la etiqueta (1 g)."
@@ -189,9 +189,19 @@
    "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
    "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
    "b": "dosis en piel por MSSA adulto y pediátrica"
+  },
+  {
+   "t": "Bratzler DW et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery, ASHP/IDSA/SIS/SHEA (Am J Health-Syst Pharm 2013;70:195-283; copia de UNMC)",
+   "u": "https://www.unmc.edu/intmed/_documents/id/asp/surgical-ashp-surgical-prophylaxis-guidelines.pdf",
+   "b": "cefazolina 2 g (3 g si ≥120 kg), redosificación por vidas medias y sangrado >1.500 mL, duración <24 h"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DB04"
@@ -219,5 +229,34 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "et": "«Cefazolina» viene de cefalosporina (del hongo Cephalosporium) más «-zolina», por los anillos tetrazol y tiadiazol de sus cadenas laterales."
+ "et": "«Cefazolina» viene de cefalosporina (del hongo Cephalosporium) más «-zolina», por los anillos tetrazol y tiadiazol de sus cadenas laterales.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 55,
+    "d": "Dosis completa."
+   },
+   {
+    "de": 35,
+    "a": 55,
+    "d": "Dosis completa con intervalo de al menos 8 h."
+   },
+   {
+    "de": 11,
+    "a": 35,
+    "d": "La mitad de la dosis cada 12 h."
+   },
+   {
+    "de": 0,
+    "a": 11,
+    "d": "La mitad de la dosis cada 18 a 24 h."
+   }
+  ],
+  "hd": "Hemodiálisis: 1 g cada 24 h después de la sesión, o 2 g, 2 g y 3 g después de cada sesión en esquema de 3 por semana (Einstein 2022).",
+  "trrc": "Terapia de reemplazo renal continua: 2 g cada 12 h (Einstein 2022).",
+  "ped": "Niños (etiqueta), tras la carga: depuración 40 a 70 mL/min, 60 % de la dosis diaria repartida cada 12 h; 20 a 40, 25 % cada 12 h; 5 a 20, 10 % cada 24 h.",
+  "nota": "Todas las reducciones van después de una dosis de carga adecuada a la gravedad. La profilaxis quirúrgica (2 g, 3 g si ≥120 kg) no se ajusta.",
+  "f": "Etiqueta FDA (DailyMed); guía Einstein/Montefiore 2022 para HD y TRRC"
+ }
 }

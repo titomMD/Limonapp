@@ -99,8 +99,8 @@
   },
   {
    "i": "Enfermedad pélvica inflamatoria y epididimitis (uso según CDC)",
-   "a": "Ambulatoria: ceftriaxona IM dosis única más doxiciclina (y metronidazol en EPI). El resumen consultado da 250 mg IM; la guía CDC 2021 la subió a 500 mg IM (1 g si ≥150 kg) (sin verificar). Hospitalizada: 1 a 2 g IV al día (etiqueta, enfermedad pélvica).",
-   "f": "CDC (vía Drugs.com (resumen de guías)); etiqueta FDA"
+   "a": "Enfermedad pélvica inflamatoria (CDC 2021):\n- Ambulatoria: ceftriaxona 500 mg IM dosis única más doxiciclina 100 mg VO cada 12 h por 14 días más metronidazol 500 mg VO cada 12 h por 14 días.\n- Hospitalizada: ceftriaxona 1 g IV cada 24 h más doxiciclina 100 mg VO o IV cada 12 h más metronidazol 500 mg VO o IV cada 12 h.\nEpididimitis (CDC 2021):\n- Probable clamidia o gonococo: ceftriaxona 500 mg IM dosis única más doxiciclina 100 mg VO cada 12 h por 10 días.\n- Con riesgo de entéricos (sexo anal insertivo): ceftriaxona 500 mg IM dosis única más levofloxacino 500 mg VO al día por 10 días.\nCon 150 kg o más: ceftriaxona 1 g en lugar de 500 mg.",
+   "f": "CDC, guías de ITS 2021 (resumen del Departamento de Salud de Dakota del Norte)"
   },
   {
    "i": "Profilaxis antibiótica quirúrgica",
@@ -128,7 +128,7 @@
   },
   {
    "i": "Neumonía adquirida en la comunidad",
-   "a": "1 a 2 g IV o IM al día por 4 a 14 días (etiqueta: infecciones respiratorias bajas). Las guías ATS/IDSA de neumonía hospitalizada la combinan con un macrólido (sin verificar la dosis en esta revisión).",
+   "a": "Hospitalizada sin riesgo de SAMR ni Pseudomonas (ATS/IDSA 2019): ceftriaxona 1 a 2 g IV al día más azitromicina 500 mg al día o claritromicina 500 mg cada 12 h (alternativa: monoterapia con levofloxacino 750 mg o moxifloxacino 400 mg al día). La misma combinación se usa en la neumonía grave.\nDuración: guiada por estabilidad clínica (signos vitales, vía oral, estado mental), no menos de 5 días en total.\nEtiqueta (infecciones respiratorias bajas): 1 a 2 g IV o IM al día por 4 a 14 días.",
    "p": "50 a 75 mg/kg/día cada 12 h o una vez al día, máximo 2 g/día; en niños con VIH (PIDS/AAP) 50 a 100 mg/kg al día, máximo 4 g/día.",
    "k": {
     "lo": 25,
@@ -136,7 +136,7 @@
     "int": "cada 12 h (50 a 75 mg/kg/día)",
     "maxd": "2 g al día"
    },
-   "f": "Etiqueta FDA (DailyMed, Hikma); Drugs.com (resumen de guías)"
+   "f": "ATS/IDSA 2019 (Metlay y col.); etiqueta FDA (DailyMed, Hikma)"
   },
   {
    "i": "Enfermedad de Lyme con carditis, meningitis o artritis (uso según IDSA)",
@@ -242,7 +242,7 @@
   "La ficha pediátrica de meningitis (100 mg/kg/día, máx. 4 g) es de la etiqueta; no la confundas con la dosis de otitis (dosis única IM)."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -261,9 +261,19 @@
    "t": "Guías de ITS 2021: sífilis primaria y secundaria (CDC, jul 2021)",
    "u": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm",
    "b": "ceftriaxona como alternativa en alérgicos"
+  },
+  {
+   "t": "Summary of CDC STI Treatment Guidelines 2021 (North Dakota Department of Health)",
+   "u": "https://www.hhs.nd.gov/sites/www/files/documents/DOH%20Legacy/STITreatmentTable.pdf",
+   "b": "enfermedad pélvica inflamatoria ambulatoria y hospitalizada, epididimitis, gonorrea 500 mg y 1 g si ≥150 kg"
+  },
+  {
+   "t": "Metlay JP et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia, ATS/IDSA (Am J Respir Crit Care Med 2019;200:e45-e67)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31573350/",
+   "b": "ceftriaxona 1 a 2 g al día más macrólido en neumonía hospitalizada y grave; duración por estabilidad clínica"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DD04"
@@ -292,5 +302,10 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "et": "«Ceftriaxona» viene de cefalosporina (del hongo Cephalosporium) y de su anillo triazina de la cadena lateral («-triax-»)."
+ "et": "«Ceftriaxona» viene de cefalosporina (del hongo Cephalosporium) y de su anillo triazina de la cadena lateral («-triax-»).",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por falla renal ni hepática por separado. Con falla renal y hepática importantes juntas, no pases de 2 g al día y vigila niveles. La hemodiálisis y la diálisis peritoneal no la retiran de forma importante.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

@@ -43,10 +43,10 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Enfermedad por citomegalovirus en trasplantados u otros inmunosuprimidos (neumonitis, colitis, esofagitis, hepatitis, encefalitis) (uso fuera de etiqueta, según guías de trasplante)",
-   "a": "5 mg/kg IV cada 12 h (misma dosis de la inducción de etiqueta), ajustada a la función renal, hasta resolución clínica y negativización de la carga viral; mínimo unas 2 semanas, luego pasar a valganciclovir oral (duración sin verificar en la guía original).",
+   "i": "Tratamiento de la infección o enfermedad por citomegalovirus en receptores de trasplante de órgano sólido u otros inmunosuprimidos (neumonitis, colitis, esofagitis, hepatitis, encefalitis) (uso fuera de etiqueta, según consenso internacional de CMV en trasplante)",
+   "a": "5 mg/kg IV cada 12 h ajustado a la función renal (tratamiento con depuración ≥70 mL/min; ver tabla renal). Se prefiere la vía IV en enfermedad grave o que amenaza la vida o la visión, carga viral muy alta o absorción intestinal dudosa; en el resto, valganciclovir 900 mg VO cada 12 h es equivalente y se puede pasar a él cuando mejora.\nDuración: mínimo 2 semanas, y seguir hasta que resuelvan los síntomas y la carga viral se negativice (o quede muy baja con prueba ultrasensible) en 1 o 2 muestras semanales consecutivas. Mide la carga viral cada semana para detectar resistencia.\nProfilaxis secundaria (valganciclovir) solo en alto riesgo de recaída, usualmente 8 a 12 semanas.\nTerapia anticipada (carga viral positiva sin síntomas): se prefiere valganciclovir; ganciclovir IV solo si hay dudas de absorción, mínimo 2 semanas.",
    "pr": "Infusión en 1 hora, ≤10 mg/mL.",
-   "f": "Dosis de la etiqueta FDA; duración según guías de trasplante (sin verificar)"
+   "f": "Kotton y Kamar, Infect Dis Ther 2023; Cuarto consenso internacional de CMV en trasplante (Kotton y cols., Transplantation 2025)"
   },
   {
    "i": "Infección congénita sintomática por citomegalovirus en neonatos de 30 días o menos (uso fuera de etiqueta, según guía pediátrica)",
@@ -116,7 +116,7 @@
   "Solución lista para infusión en otros mercados"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -135,9 +135,24 @@
    "t": "Valganciclovir for Symptomatic Congenital Cytomegalovirus Disease (N Engl J Med, 2015)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4401811",
    "b": "6 meses de valganciclovir mejoran la audición y el neurodesarrollo frente a 6 semanas"
+  },
+  {
+   "t": "New Insights on CMV Management in Solid Organ Transplant Patients (Kotton y Kamar, Infect Dis Ther 2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9925645",
+   "b": "Dosis de tratamiento, cuándo IV, duración mínima de 2 semanas y criterios de suspensión"
+  },
+  {
+   "t": "The Fourth International Consensus Guidelines on the Management of Cytomegalovirus in Solid Organ Transplantation (Transplantation 2025)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180710/",
+   "b": "Tabla 5 de dosis renal, terapia anticipada y profilaxis secundaria 8 a 12 semanas"
+  },
+  {
+   "t": "Cytomegalovirus in solid organ transplant recipients (AST IDCOP, Razonable y Humar, Clin Transplant 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30817026/",
+   "b": "Valganciclovir y ganciclovir IV como fármacos de elección"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del nombre químico: «gan» de su cadena acíclica (glicerol) unida a guanina, más «ciclo» y «-vir» de antiviral. Es primo químico del aciclovir.",
  "pk": {
   "abs": "Solo IV (la forma oral se reemplazó por valganciclovir, su profármaco).",
@@ -170,5 +185,36 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 70,
+    "d": "Inducción 5 mg/kg cada 12 h. Mantenimiento 5 mg/kg cada 24 h."
+   },
+   {
+    "de": 50,
+    "a": 70,
+    "d": "Inducción 2,5 mg/kg cada 12 h. Mantenimiento 2,5 mg/kg cada 24 h."
+   },
+   {
+    "de": 25,
+    "a": 50,
+    "d": "Inducción 2,5 mg/kg cada 24 h. Mantenimiento 1,25 mg/kg cada 24 h."
+   },
+   {
+    "de": 10,
+    "a": 25,
+    "d": "Inducción 1,25 mg/kg cada 24 h. Mantenimiento 0,625 mg/kg cada 24 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "En hemodiálisis: inducción 1,25 mg/kg 3 veces por semana; mantenimiento 0,625 mg/kg 3 veces por semana, después de la sesión."
+   }
+  ],
+  "hd": "Hemodiálisis: inducción 1,25 mg/kg y mantenimiento 0,625 mg/kg, 3 veces por semana, justo después de la sesión; no pasar de esas dosis.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

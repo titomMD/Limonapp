@@ -39,15 +39,15 @@
  },
  "ind": [
   {
-   "i": "Pirosis, dispepsia y acidez; alivio sintomático de reflujo y úlcera",
-   "a": "10 a 20 mL de suspensión (o 2 a 4 tabletas masticables) VO 1 h después de las comidas y al acostarse, hasta 4 veces al día; no más de 2 semanas sin valoración médica (sin verificar).",
-   "p": "No se recomienda en menores de 12 años sin indicación médica (sin verificar).",
-   "pr": "Agitar la suspensión. Separar al menos 2 h de otros medicamentos orales.",
-   "f": "Sin verificar (fuentes no abiertas)"
+   "i": "Acidez, pirosis, indigestión ácida y malestar estomacal por esos síntomas; gases y distensión (si trae simeticona o dimeticona)",
+   "a": "La dosis depende de la concentración del producto:\n- Concentración regular (200 mg de hidróxido de aluminio + 200 mg de hidróxido de magnesio por 5 mL): 10 a 20 mL VO 4 veces al día; máximo 80 mL en 24 h.\n- Concentración máxima (400 mg + 400 mg por 5 mL): 30 mL VO 1 a 2 veces al día; máximo 60 mL en 24 h.\nNo usar la dosis máxima más de 2 semanas sin supervisión médica; si los síntomas duran más de 2 semanas, consultar. Tabletas masticables: seguir la etiqueta de cada marca.",
+   "p": "12 años o más: igual que el adulto. Menores de 12 años: solo por indicación médica (etiqueta).",
+   "pr": "Agitar bien la suspensión y medir con el vaso dosificador. Separar al menos 2 h de otros medicamentos orales.",
+   "f": "Etiquetas OTC (DailyMed, American Health Packaging; Drugs.com, Antacid Regular Strength)"
   }
  ],
  "aj": {
-  "r": "Evitar el uso prolongado en falla renal: se acumulan aluminio (encefalopatía, osteomalacia) y magnesio (hipermagnesemia) (sin verificar)",
+  "r": "La ficha del Reino Unido (Maalox Plus) lo contraindica en falla renal; con daño renal suben aluminio y magnesio (encefalopatía, anemia microcítica, osteomalacia, hipermagnesemia) y se debe evitar el uso prolongado. La etiqueta OTC de EE. UU. pide consultar al médico si hay enfermedad renal. Sin cifras de depuración en las fuentes.",
   "h": "Sin ajuste.",
   "e": "Uso ocasional aceptado; evitar dosis altas y prolongadas (sin verificar)",
   "l": "Compatible (sin verificar)",
@@ -105,21 +105,59 @@
   "Es la interacción oral más olvidada: separa 2 h de casi todo."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 0
  },
  "src": [
   {
-   "t": "Antacids (StatPearls, NCBI Bookshelf)",
-   "u": "https://www.ncbi.nlm.nih.gov/books/NBK526049/",
-   "b": "mecanismo, dosis y efectos de antiácidos (no se pudo abrir por límite de consultas)"
-  },
-  {
    "t": "Aluminum Hydroxide / Magnesium Hydroxide Dosage (Drugs.com)",
    "u": "https://drugs.com/dosage/aluminum-hydroxide-magnesium-hydroxide.html",
    "b": "dosis (no abierta)"
+  },
+  {
+   "t": "Aluminum Hydroxide, Magnesium Hydroxide, and Dimethicone suspension, Drug Facts (DailyMed, American Health Packaging)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23539e7e-a723-460f-892f-dac5bbbb9b16",
+   "b": "Dosis de concentración máxima, advertencias renales y de interacción"
+  },
+  {
+   "t": "Antacid Regular Strength, Drug Facts (Drugs.com)",
+   "u": "https://drugs.com/otc/antacid-regular-strength.html",
+   "b": "Dosis de concentración regular y máximo diario"
+  },
+  {
+   "t": "Ficha técnica Maalox Plus suspensión oral (emc, Reino Unido, rev. 19/12/2023)",
+   "u": "https://www.medicines.org.uk/emc/product/5550/smpc",
+   "b": "contraindicación en falla renal, acumulación de aluminio y magnesio"
+  },
+  {
+   "t": "Ficha técnica Magnesia Lainco 2,4 g suspensión oral (hidróxido de magnesio) (CIMA, AEMPS)",
+   "u": "https://cima.aemps.es/cima/pdfs/ft/75371/FT_75371.pdf",
+   "b": "contraindicación en insuficiencia renal grave (hipermagnesemia), monitoreo de electrolitos"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Uso corto; evita el uso prolongado y vigila magnesio (y aluminio si es crónico). La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Evitar: la ficha del Reino Unido lo contraindica en falla renal (hipermagnesemia, encefalopatía y osteomalacia por aluminio). Usa un IBP o antagonista H2 ajustado.",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: evitar (acumula aluminio y empeora la osteomalacia de la diálisis).",
+  "nota": "Las fichas no dan cifra: la app toma falla renal como <15 mL/min (KDIGO G5) y la precaución desde <60.",
+  "f": "Ficha técnica Maalox Plus (emc, Reino Unido, 2023); ficha técnica Magnesia Lainco (CIMA)"
+ }
 }

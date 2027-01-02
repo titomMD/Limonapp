@@ -44,12 +44,12 @@
   {
    "i": "Terapia médica expulsiva de cálculo ureteral distal de 5 a 10 mm (uso fuera de etiqueta)",
    "a": "0,4 mg VO una vez al día hasta la expulsión, habitualmente hasta 4 semanas, con analgesia; reevaluar si no expulsa o hay signos de alarma (fiebre, falla renal, dolor refractario).\nEvidencia: metaanálisis de ensayos 2010 a 2025: expulsión 70,9 % frente a 56,5 % (NNT 7); en cálculos de 5 a 10 mm NNT 6 y en ureter distal NNT 4; en cálculos <5 mm el beneficio es pequeño (NNT 21) y en ureter proximal no fue significativo. El ensayo SUSPEND (1.167 pacientes) no halló beneficio global frente a placebo.",
-   "p": "Uso fuera de etiqueta en niños con cálculo ureteral distal; dosis no contrastada aquí (sin verificar).",
-   "f": "Metaanálisis Arab J Urol 2025 (PMC12777816)"
+   "p": "Uso fuera de etiqueta, sin dosis por peso establecida. En un ensayo aleatorizado en niños con cálculo ureteral distal <1 cm (Soliman 2021) se dio 0,4 mg VO una vez al día hasta 4 semanas: expulsión 74,5 % frente a 51,8 % con placebo, con buena tolerancia; falta información en niños pequeños.",
+   "f": "Metaanálisis Arab J Urol 2025 (PMC12777816); pediatría: ensayo Soliman 2021 (Urol Int, PubMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste en insuficiencia leve a moderada; no estudiada con depuración <10 mL/min/1,73 m².",
+  "r": "Sin ajuste con depuración de 10 a 30 mL/min o mayor; no estudiada con depuración <10 mL/min.",
   "h": "Sin ajuste en Child-Pugh A y B; no estudiada en C.",
   "e": "No aplica (uso en hombres).",
   "l": "No aplica.",
@@ -116,7 +116,7 @@
   "Mejora los síntomas en días a semanas, pero no frena el crecimiento de la próstata: para eso se usa un inhibidor de la 5-α reductasa."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -135,9 +135,14 @@
    "t": "Etiqueta de tamsulosina (drugs.com)",
    "u": "https://www.drugs.com/pro/tamsulosin.html",
    "b": "dosis, farmacología, seguridad"
+  },
+  {
+   "t": "Silodosin versus Tamsulosin as Medical Expulsive Therapy for Children with Lower-Third Ureteric Stones (Soliman y cols., Urol Int 2021)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/33524970/",
+   "b": "niños: tamsulosina 0,4 mg al día hasta 4 semanas; expulsión 74,5 % frente a 51,8 %"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "G04CA02"
@@ -161,5 +166,21 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 10,
+    "d": "Dosis habitual: 0,4 mg VO cada 24 h, 30 min después de la misma comida; sin ajuste con depuración de 10 a 30 mL/min."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "No estudiada con depuración <10 mL/min: la fuente recomienda precaución sin cifra; usa 0,4 mg y vigila hipotensión ortostática."
+   }
+  ],
+  "nota": "No se dializa de forma relevante (alta unión a proteínas).",
+  "f": "Etiqueta FDA de Flomax (drugs.com)"
  }
 }

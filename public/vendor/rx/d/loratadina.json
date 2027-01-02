@@ -45,7 +45,7 @@
   }
  ],
  "aj": {
-  "r": "Sin ajuste de dosis (ficha UK).",
+  "r": "TFG <30 mL/min: 10 mg cada 48 h en adultos y niños ≥6 años, 5 mg cada 48 h en niños de 2 a 5 años (etiqueta FDA de prescripción de Claritin, citada por AHFS). La ficha del Reino Unido y la monografía canadiense no piden ajuste.",
   "h": "Hepatopatía grave: dosis inicial de 10 mg en días alternos en adultos y niños de más de 30 kg (ficha UK).",
   "e": "Más de 1.000 embarazos expuestos sin malformaciones ni toxicidad fetal o neonatal; por precaución, preferible evitarla (ficha UK).",
   "l": "Pasa a la leche: no se recomienda durante la lactancia (ficha UK).",
@@ -112,9 +112,19 @@
    "t": "Ficha técnica de Clarityn Allergy 10 mg tabletas (emc, Reino Unido, Bayer, revisada 28/08/2018)",
    "u": "https://www.medicines.org.uk/emc/product/3506/smpc",
    "b": "indicaciones (rinitis y urticaria crónica), dosis en adultos y niños de más de 30 kg, hepatopatía grave, falla renal, ancianos, embarazo, lactancia, vidas medias"
+  },
+  {
+   "t": "Loratadine, monografía AHFS DI (drugs.com, revisada oct 2026)",
+   "u": "https://www.drugs.com/monograph/loratadine.html",
+   "b": "ajuste con TFG <30 mL/min según la etiqueta de prescripción de Claritin (Schering 2000)"
+  },
+  {
+   "t": "Claritin, monografía de producto (Bayer Canadá, rev. abr 2020)",
+   "u": "https://pdf.hres.ca/dpd_pm/00058978.PDF",
+   "b": "sin ajuste en insuficiencia renal; precaución en falla grave"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "R06AX13"
@@ -148,5 +158,22 @@
   ],
   "mas": 15,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (10 mg una vez al día)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Etiqueta FDA de prescripción de Claritin (2000): adultos y niños ≥6 años, 10 mg cada 48 h; niños de 2 a 5 años, 5 mg cada 48 h. La ficha del Reino Unido y la monografía canadiense no piden ajuste, solo precaución en falla grave."
+   }
+  ],
+  "ped": "Niños de 2 a 5 años con TFG <30: 5 mg en días alternos (Claritin, prescripción FDA 2000, citado por AHFS).",
+  "nota": "Las fuentes difieren: la etiqueta FDA antigua de prescripción (citada por AHFS) da el intervalo de 48 h con TFG <30 mL/min; las fichas de venta libre actuales (Reino Unido, Canadá) no ajustan.",
+  "f": "Monografía AHFS de loratadina (drugs.com); Ficha técnica de Clarityn (emc)"
  }
 }

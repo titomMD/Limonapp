@@ -38,15 +38,15 @@
  "ind": [
   {
    "i": "Infecciones graves por anaerobios, intraabdominales e infección de pelvis (junto con cobertura de aerobios)",
-   "a": "IV: carga 15 mg/kg (≈1 g) en 1 h, y mantenimiento 7,5 mg/kg (≈500 mg) en 1 h cada 6 h, empezando 6 h después de la carga. Oral: 7,5 mg/kg cada 6 h (≈500 mg). Máximo 4 g en 24 h. Duración usual 7 a 10 días. En la práctica se usa 500 mg cada 8 h (otras fuentes).",
-   "p": "Menores de 4 meses, intraabdominal: carga 15 mg/kg y mantenimiento 7,5 mg/kg; el intervalo depende de la edad posmenstrual: 23 a <34 semanas cada 12 h, 34 a 40 cada 8 h, >40 a 48 cada 6 h (primera dosis de mantenimiento a las 24 h). Mayores de 4 meses: 7,5 mg/kg cada 6 h o 30 mg/kg/día (otras fuentes).",
+   "a": "IV: carga 15 mg/kg (≈1 g) en 1 h, y mantenimiento 7,5 mg/kg (≈500 mg) en 1 h cada 6 h, empezando 6 h después de la carga. Oral: 7,5 mg/kg cada 6 h (≈500 mg). Máximo 4 g en 24 h. Duración usual 7 a 10 días. La guía SIS/IDSA 2010 de infección intraabdominal complicada da en adultos 500 mg IV cada 8 a 12 h o 1.500 mg cada 24 h.",
+   "p": "Menores de 4 meses, intraabdominal: carga 15 mg/kg y mantenimiento 7,5 mg/kg; el intervalo depende de la edad posmenstrual: 23 a <34 semanas cada 12 h, 34 a 40 cada 8 h, >40 a 48 cada 6 h (primera dosis de mantenimiento a las 24 h). Niños mayores (guía SIS/IDSA 2010): 30 a 40 mg/kg/día IV divididos cada 8 h (10 a 13 mg/kg por dosis).",
    "k": {
     "lo": 7.5,
-    "hi": 7.5,
-    "int": "cada 6 a 12 h según la edad posmenstrual (menores de 4 meses); cada 6 h en mayores",
+    "hi": 13.3,
+    "int": "menores de 4 meses: 7,5 mg/kg cada 6 a 12 h según la edad posmenstrual; niños mayores: 10 a 13,3 mg/kg cada 8 h (30 a 40 mg/kg/día, SIS/IDSA 2010)",
     "maxd": "500 mg por dosis (4 g en 24 h)"
    },
-   "f": "Etiqueta FDA (DailyMed, IV y tabletas)",
+   "f": "Etiqueta FDA (DailyMed, IV y tabletas); SIS/IDSA 2010 (Solomkin)",
    "pr": "IV: solución lista de 500 mg/100 mL (5 mg/mL); infunde cada dosis en 1 h. No la mezcles con otros fármacos en la bolsa."
   },
   {
@@ -215,9 +215,14 @@
    "t": "Clostridioides difficile Infection: A Focused Guideline Update From the IDSA/SHEA 2021 (resumen en Am Fam Physician 2022;105:678)",
    "u": "https://www.aafp.org/pubs/afp/issues/2022/0600/p678.html",
    "b": "esquemas de C. difficile: episodio inicial, recurrencias, fulminante"
+  },
+  {
+   "t": "Solomkin JS y col. Diagnosis and management of complicated intra-abdominal infection in adults and children: guidelines by SIS and IDSA (Clin Infect Dis 2010;50:133)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/20034345/",
+   "b": "Metronidazol adulto 500 mg cada 8 a 12 h o 1.500 mg cada 24 h; niños 30 a 40 mg/kg/día cada 8 h"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01XD01"
@@ -238,5 +243,10 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal, ni siquiera en anuria (los metabolitos acumulados se retiran con diálisis). Hemodiálisis: retira cantidades importantes; da la dosis después de la sesión o una dosis extra si no se puede separar. El ajuste que importa es el hepático.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

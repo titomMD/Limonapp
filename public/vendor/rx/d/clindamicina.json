@@ -48,8 +48,8 @@
     "int": "cada 8 h (20 a 40 mg/kg/día IV)",
     "maxd": "900 mg por dosis IV"
    },
-   "f": "Etiqueta FDA (DailyMed, cápsulas e IV)",
-   "pr": "IV: diluye a no más de 18 mg/mL e infunde a máximo 30 mg/min (300 mg en 10 min, 600 mg en 20 min, 900 mg en 30 min, 1.200 mg en 40 min); no más de 1.200 mg por infusión de 1 h. Nunca en bolo IV sin diluir. IM: máximo 600 mg por inyección (otras fuentes salvo la velocidad, que es de la etiqueta)."
+   "f": "Etiqueta FDA (DailyMed, cápsulas e IV); IM y preparación: ficha de Dalacin C (Pfizer 2026)",
+   "pr": "IV: diluye a no más de 18 mg/mL e infunde a máximo 30 mg/min (300 mg en 10 min, 600 mg en 20 min, 900 mg en 30 min, 1.200 mg en 40 min); no más de 1.200 mg por infusión de 1 h. Nunca en bolo IV sin diluir. IM: no se recomiendan inyecciones únicas de más de 600 mg (ficha de Dalacin C inyectable, Pfizer 2026, que confirma también el tope de 18 mg/mL, 30 mg/min y 1.200 mg por infusión de 1 h)."
   },
   {
    "i": "Infección de piel y tejidos blandos por SAMS o SAMR (celulitis, absceso que requiere antibiótico) (según IDSA 2014)",
@@ -192,9 +192,14 @@
    "t": "IDSA Guidelines on the Treatment of MRSA Infections in Adults and Children (Liu y cols. 2011; resumen en Am Fam Physician 2011;84:455)",
    "u": "https://www.aafp.org/pubs/afp/issues/2011/0815/p455.html",
    "b": "dosis de daptomicina, rifampicina adyuvante, gentamicina en endocarditis protésica, clindamicina y TMP-SMX en infección por SAMR"
+  },
+  {
+   "t": "Dalacin C (clindamicina) inyectable, información de prescripción (Pfizer, revisión 20 ene 2026)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=9838",
+   "b": "IM máximo 600 mg por inyección; IV ≤18 mg/mL, ≤30 mg/min, ≤1.200 mg por infusión de 1 h"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01FF01"
@@ -225,5 +230,10 @@
   ],
   "mas": 3,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (eliminación hepática); la hemodiálisis y la diálisis peritoneal no la retiran.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

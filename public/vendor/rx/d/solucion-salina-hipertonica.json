@@ -58,10 +58,10 @@
   },
   {
    "i": "Hipertensión intracraneal y edema cerebral (trauma craneoencefálico, tumor, hematoma, infarto, hemorragia)",
-   "a": "No hay concentración ni volumen estandarizados por guía (StatPearls: se han usado de 3 % a 23,5 %). Se titula a sodio de 145 a 155 mmol/L (LITFL).\nDosis equiosmolar usada en estudios: 100 mL de salina 7,45 % frente a 231 mL de manitol 20 % (tabla de estudios, PMC).\nPauta de adulto frecuente en protocolos: 3 % 250 mL en bolo en 15 a 30 minutos, o 23,4 % 30 mL por catéter central (sin verificar).",
+   "a": "No hay dosis ni concentración estandarizadas: la guía de la Neurocritical Care Society 2020 no recomienda una estrategia específica (bolo frente a infusión) por falta de evidencia, y StatPearls describe concentraciones de 3 % a 23,5 %.\nEsquemas usados en los estudios que revisa la guía NCS 2020:\n- Salina 23,4 %: 30 a 60 mL en bolo por catéter central en herniación transtentorial (reversión clínica en 75 % en el estudio de Koenig).\n- Salina 23,5 %: 2 mL/kg en estudios de hemorragia subaracnoidea de mal grado.\n- Salina 3 %: bolos o infusión continua titulada a sodio de 145 a 155 mmol/L.\nDosis equiosmolar usada en estudios: 100 mL de salina 7,45 % frente a 231 mL de manitol 20 % (tabla de estudios, PMC).\nLímites de seguridad (NCS 2020): evitar la hipernatremia y la hipercloremia graves; un techo de sodio de 155 a 160 mmol/L y de cloro de 110 a 115 mmol/L puede ser razonable para bajar el riesgo de lesión renal aguda.",
    "p": "Salina 3 %: bolo de 2 a 5 mL/kg en 10 a 20 minutos, o infusión continua de 0,1 a 1 mL/kg/h titulada para mantener la PIC <20 mmHg (Perth Children's Hospital). StatPearls cita bolos de 6,5 a 10 mL/kg en TCE pediátrico.\nSalina 23,4 % en UCI pediátrica: solo por vía central, infusión de 0,01 a 0,1 mL/kg/h en hipertensión intracraneal refractaria con restricción de líquidos y con aprobación del especialista; no dar si sodio >160 mmol/L.",
    "pr": "3 %: vía central preferida; periférica aceptable en urgencia con vigilancia estrecha del sitio. 7,5 % y 23,4 %: por vía central (riesgo de flebitis y necrosis).",
-   "f": "StatPearls; Perth Children's Hospital 2024; LITFL"
+   "f": "Guía NCS 2020 (Cook, Neurocrit Care; PMC7272487); StatPearls; Perth Children's Hospital 2024; LITFL"
   },
   {
    "i": "Edema cerebral en cetoacidosis diabética (niños)",
@@ -127,7 +127,7 @@
   "Las ampollas concentradas (20 % o 23,4 %) son una causa clásica de errores graves: nunca en bolo periférico."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -156,7 +156,17 @@
    "t": "Tabla de estudios de terapia hiperosmolar (PubMed Central, PMC9677698)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9677698/table/Tab1",
    "b": "dosis usadas en estudios: 100 mL de 7,45 % frente a 231 mL de manitol 20 %"
+  },
+  {
+   "t": "Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients (Neurocritical Care Society, Cook y cols., 2020)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32227294/",
+   "b": "sin estrategia de dosis recomendada; estudios con 23,4 % 30 a 60 mL, 23,5 % 2 mL/kg, 3 % a meta de sodio 145 a 155; techo de sodio 155 a 160 y cloro 110 a 115"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No se ajusta por depuración: la dosis va por la meta de sodio u osmolaridad. La fuente recomienda precaución en falla renal por retención de sodio y sobrecarga de volumen; mide sodio cada 2 a 6 h.",
+  "f": "Hypertonic Saline (StatPearls, NCBI Bookshelf)"
+ }
 }

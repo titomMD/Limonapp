@@ -72,7 +72,7 @@
   "r": "Dosis habitual. La duración no se prolonga en promedio, pero la variabilidad es grande (22 a 90 min).",
   "h": "Usa con precaución: duración más larga (0,6 mg/kg en cirrosis: mediana 60 min frente a 42 min). Con ascitis puede hacer falta mayor dosis inicial en secuencia rápida.",
   "e": "Usar solo si el beneficio lo justifica. La etiqueta NO lo recomienda para la inducción de secuencia rápida en cesárea (condiciones de intubación pobres en algunas pacientes y APGAR bajo).",
-  "l": "Sin datos en la etiqueta (sin verificar).",
+  "l": "LactMed: la poca información disponible no muestra efectos en el lactante; al ser de acción corta, muy polar y mal absorbido por vía oral, es poco probable que llegue a la leche o al lactante en cantidad importante. Se puede reanudar la lactancia al recuperarse de la anestesia (en una serie, a las 1,5 a 5 h). La anestesia general para cesárea puede retrasar el inicio de la lactancia.",
   "g": "≥65 años: duración algo mayor (0,6 mg/kg: mediana 46 min; 1,2 mg/kg: 94 min) y más riesgo de parálisis residual."
  },
  "ci": [
@@ -131,9 +131,14 @@
    "t": "Rocuronium, Medication Management Manual (Perth Children's Hospital, CAHS, revisión mar 2024)",
    "u": "https://www.pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Rocuronium.pdf",
    "b": "dosis pediátricas de intubación, secuencia rápida y mantenimiento; peso ajustado en obesos; administración"
+  },
+  {
+   "t": "Rocuronium, LactMed (NCBI Bookshelf NBK500682)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK500682/",
+   "b": "Lactancia: sin efectos descritos en el lactante; farmacocinética que limita el paso"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "prep": "Vial 10 mg/mL (50 mg/5 mL, 100 mg/10 mL). Refrigerar a 2 a 8 °C sin congelar; fuera de nevera úsalo en 60 días; vial abierto en 30 días. Diluciones (hasta 5 mg/mL) estables 24 h. Incompatible con barbitúricos, vancomicina, furosemida, anfotericina y dexametasona: lava la línea.",
  "pk": {
   "abs": "IV; inicio de bloqueo útil en 1 min (0,6 mg/kg) o menos (1,2 mg/kg)",
@@ -159,5 +164,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste de dosis: la duración no se prolonga en promedio en falla renal, pero la variabilidad es grande (22 a 90 min). Vigila con tren de cuatro.",
+  "f": "Etiqueta FDA (rocuronio)"
  }
 }

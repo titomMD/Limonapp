@@ -1,0 +1,131 @@
+{
+ "id": "melatonina",
+ "n": "Melatonina",
+ "g": [
+  "melatonin",
+  "Circadin",
+  "Slenyto",
+  "hormona del sueño",
+  "N-acetil-5-metoxitriptamina"
+ ],
+ "atc": [
+  "N05CH01"
+ ],
+ "cl": "Hormona pineal; agonista de receptores MT1 y MT2 (hipnótico cronobiótico)",
+ "mc": "agon_melatonina",
+ "us": [
+  "insomnio"
+ ],
+ "es": [
+  "psiq",
+  "pediatria",
+  "geria",
+  "neuro",
+  "famil"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "depresor_snc"
+ ],
+ "et": "El nombre une el griego melas (negro), porque aclaraba la piel de los anfibios al actuar sobre los melanóforos, con «-tonina», de serotonina, la molécula de la que deriva.",
+ "mech": "Activa los receptores MT1 (baja la actividad del núcleo supraquiasmático y favorece el inicio del sueño) y MT2 (ajusta la fase del reloj circadiano). Es más un sincronizador del reloj que un sedante potente; no actúa sobre el receptor GABA-A.",
+ "pk": {
+  "abs": "Oral; la forma de liberación prolongada imita la secreción nocturna",
+  "vm": "3,5 a 4 h la de liberación prolongada (Slenyto)",
+  "met": "Hígado (CYP1A2 y CYP2C19)",
+  "el": "Renal, como metabolitos"
+ },
+ "ind": [
+  {
+   "i": "Insomnio primario con mala calidad del sueño en mayores de 55 años (tratamiento corto)",
+   "a": "Melatonina de liberación prolongada 2 mg VO una vez al día, 1 a 2 h antes de acostarse y después de comer, hasta 13 semanas (Circadin).",
+   "f": "EMA, EPAR de Circadin (jul 2025)"
+  },
+  {
+   "i": "Insomnio en niños y adolescentes de 2 a 18 años con trastorno del espectro autista o trastornos neurogenéticos, y de 6 a 17 años con TDAH, cuando la higiene del sueño no bastó",
+   "a": "No aplica (indicación pediátrica).",
+   "p": "Autismo o trastorno neurogenético (2 a 18 años): iniciar 2 mg una vez al día; si la respuesta es insuficiente, 5 mg; máximo 10 mg.\nTDAH (6 a 17 años): iniciar 1 a 2 mg y ajustar a 5 mg al día sin importar la edad; máximo 10 mg si hace falta. Usar la menor dosis eficaz el menor tiempo.\nDar 30 a 60 min antes de acostarse, con o después de comer. Revalorar a los 3 meses y luego al menos cada 6 meses (Slenyto, EMA).",
+   "pr": "Tragar entera: no partir, triturar ni masticar (pierde la liberación prolongada). Se puede mezclar entera con yogur, jugo de naranja o helado y tomar de inmediato.",
+   "f": "EMA, ficha técnica de Slenyto"
+  }
+ ],
+ "aj": {
+  "r": "Precaución: no se ha estudiado (Slenyto).",
+  "h": "No recomendada en insuficiencia hepática (Slenyto).",
+  "e": "Sin datos humanos; preferible evitarla (Slenyto).",
+  "l": "Probablemente pasa a la leche; decidir entre suspender la lactancia o la melatonina (Slenyto).",
+  "g": "Es la población de la indicación de Circadin (≥55 años)."
+ },
+ "ci": [
+  "Hipersensibilidad a melatonina o excipientes",
+  "Intolerancia hereditaria a la galactosa o malabsorción de glucosa-galactosa (contiene lactosa)"
+ ],
+ "fr": [
+  "Somnolencia, cefalea, fatiga, sensación de resaca",
+  "En niños: cambios de ánimo, agresividad, irritabilidad"
+ ],
+ "gr": [
+  "Convulsiones (reportadas, frecuencia desconocida)",
+  "Depresión, pesadillas, agitación (poco frecuentes)"
+ ],
+ "it": [
+  [
+   "Fluvoxamina",
+   "Evitar: sube unas 17 veces el AUC de la melatonina (CYP1A2 y CYP2C19)"
+  ],
+  [
+   "Quinolonas (ciprofloxacino), otros inhibidores de CYP1A2",
+   "Pueden subir los niveles"
+  ],
+  [
+   "Carbamazepina, rifampicina, tabaco",
+   "Bajan los niveles; ajustar si el paciente empieza o deja de fumar"
+  ],
+  [
+   "Alcohol, benzodiacepinas, zolpidem",
+   "No recomendados juntos (sedación aditiva)"
+  ]
+ ],
+ "mon": [
+  "Diario de sueño",
+  "Somnolencia diurna y conducta en niños"
+ ],
+ "pre": "No recomendada en enfermedades autoinmunes por falta de datos (Slenyto). Evitar alcohol. Puede dar somnolencia: cuidado al conducir.",
+ "pres": [
+  "Tabletas de liberación prolongada de 2 mg (Circadin)",
+  "Tabletas de liberación prolongada de 1 y 5 mg (Slenyto)"
+ ],
+ "com": [
+  "Circadin",
+  "Slenyto"
+ ],
+ "pe": [
+  "La melatonina ordena el reloj más que dormir a la fuerza: la hora de la toma importa tanto como la dosis.",
+  "Si el paciente fuma y deja de fumar en el hospital, los niveles pueden subir (CYP1A2)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Circadin, EPAR (Agencia Europea de Medicamentos, jul 2025)",
+   "u": "https://www.ema.europa.eu/en/medicines/human/EPAR/circadin",
+   "b": "indicación en ≥55 años, 2 mg 1 a 2 h antes de dormir, hasta 13 semanas"
+  },
+  {
+   "t": "Slenyto, ficha técnica (Agencia Europea de Medicamentos)",
+   "u": "https://www.ema.europa.eu/en/documents/product-information/slenyto-epar-product-information_en.pdf",
+   "b": "indicaciones pediátricas, titulación y máximo, administración, renal, hepático, embarazo, lactancia, interacciones, efectos adversos, vida media"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste: se elimina por metabolismo hepático y su metabolito (6-sulfatoximelatonina) es inactivo. No se ha estudiado en falla renal; la ficha EMA pide precaución.",
+  "f": "Ficha técnica EMA (Slenyto, Circadin)"
+ }
+}

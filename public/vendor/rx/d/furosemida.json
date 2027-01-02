@@ -63,14 +63,15 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Falla cardíaca aguda con congestión en paciente que ya toma diurético de asa (uso según guías ESC 2021 de falla cardíaca y estudio DOSE)",
-   "a": "Dosis IV inicial de 1 a 2,5 veces la dosis oral diaria que ya recibía (en bolos dos o tres veces al día o en infusión continua); si no lo tomaba, 20 a 40 mg IV. Evalúa la respuesta a las 2 a 6 h (sodio urinario >50 a 70 mEq/L o diuresis >100 a 150 mL/h); si no basta, duplica la dosis (sin verificar).",
-   "p": "Ver la indicación de edema.",
-   "f": "ESC 2021 (sin verificar)"
+   "i": "Falla cardíaca aguda con congestión (algoritmo de diuréticos según ESC 2021 y posición de la HFA 2019; estudio DOSE)",
+   "a": "Dosis IV inicial:\n- Sin diurético previo: 20 a 40 mg IV.\n- Si ya tomaba diurético de asa: 1 a 2 veces la dosis oral diaria que recibía, por vía IV (en el estudio DOSE, 2,5 veces la dosis oral dio más alivio de la disnea), en bolos 2 a 3 veces al día o en infusión continua (en DOSE, bolos e infusión fueron equivalentes a 72 h).\nRespuesta:\n- Sodio urinario en muestra aislada a las 1 a 2 h: si es menor de 50 a 70 mEq/L, duplica la dosis.\n- Diuresis a las 6 h: si es menor de 100 a 150 mL/h, duplica la dosis.\n- Sigue duplicando hasta la dosis máxima diaria de 400 a 600 mg de furosemida IV (en quien ya la usaba). Si con la dosis máxima no basta, suma un segundo diurético (tiazida o acetazolamida, estudio ADVOR).\nCuando se logra la meta, repite la misma dosis cada 6 a 12 h hasta resolver la congestión y luego pasa a vía oral.",
+   "p": "Ver la indicación de edema (1 mg/kg IV, subir 1 mg/kg cada 2 h; máximo 6 mg/kg).",
+   "pr": "Bolo IV lento en 1 a 2 min. Dosis altas o infusión: no más de 4 mg/min (etiqueta), diluida en salina, Ringer lactato o dextrosa al 5 %.",
+   "f": "Moreira y Villacorta, Heart Int 2023 (resume ESC 2021 y HFA 2019); Mirzai y cols., Cleve Clin J Med 2022 (DOSE)"
   }
  ],
  "aj": {
-  "r": "Con insuficiencia renal se requieren dosis más altas para llegar al túbulo (la etiqueta indica individualizar). Suspéndelo si hay anuria. Vigila creatinina y urea.",
+  "r": "Con TFG <30 se requieren dosis mayores para llegar al túbulo: dosis techo IV 80 a 200 mg en ERC (revisión Oh y Han 2015); la etiqueta indica individualizar. Suspende si hay anuria. Vigila creatinina y urea.",
   "h": "En cirrosis con ascitis, inicia con cuidado: los cambios bruscos de líquidos y electrolitos pueden precipitar encefalopatía hepática; corrige la hipopotasemia.",
   "e": "Úsalo en el embarazo solo si el beneficio supera el riesgo (en conejos hubo muertes maternas y abortos). Vigila el crecimiento fetal por el posible mayor peso al nacer.",
   "l": "Pasa a la leche y puede inhibir la lactancia. Precaución.",
@@ -151,7 +152,7 @@
   "Revisa el potasio antes y después: la hipopotasemia precipita arritmias y encefalopatía."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -165,9 +166,24 @@
    "t": "Etiqueta de furosemida tabletas (DailyMed, Pd-Rx Pharmaceuticals, Inc., Oct 16, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=48d8f490-e9d1-4c95-ab2f-414d3f4a9df4",
    "b": "dosis oral en edema, hipertensión y pediatría"
+  },
+  {
+   "t": "A Personalized Approach to the Management of Congestion in Acute Heart Failure (Moreira y Villacorta, Heart International 2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10919353",
+   "b": "Algoritmo ESC/HFA: dosis inicial, sodio urinario, diuresis, duplicar, máximo 400 a 600 mg"
+  },
+  {
+   "t": "How do we maximize diuresis in acute decompensated heart failure? (Cleve Clin J Med 2022)",
+   "u": "https://www.ccjm.org/content/89/10/561",
+   "b": "Estudio DOSE (2,5 veces la dosis oral), titulación por respuesta"
+  },
+  {
+   "t": "Oh SW, Han SY. Loop Diuretics in Clinical Practice (Electrolyte Blood Press 2015;13:17)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520883",
+   "b": "Diuréticos de asa preferidos con TFGe <30; dosis techo IV de furosemida 80 a 200 mg en ERC; <80 mg poco eficaz en ERC avanzada"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C03CA01"
@@ -194,5 +210,21 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Se necesitan dosis mayores para llegar al túbulo: la dosis techo IV en ERC es 80 a 200 mg por dosis, y menos de 80 mg IV suele ser ineficaz en ERC avanzada. Individualiza y vigila creatinina, urea y audición."
+   }
+  ],
+  "nota": "Suspende si hay anuria o si la falla progresa con oliguria (etiqueta). El corte de 30 es el de la revisión citada.",
+  "f": "Etiqueta FDA (DailyMed); Oh y Han 2015"
  }
 }

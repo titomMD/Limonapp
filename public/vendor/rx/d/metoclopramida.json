@@ -102,7 +102,7 @@
   }
  ],
  "aj": {
-  "r": "Etiqueta FDA inyectable: depuración ≤60 mL/min con más de una dosis, la mitad de la dosis; enfermedad renal terminal (incluye diálisis), un cuarto de la dosis. Oral en reflujo y gastroparesia: 5 mg cuatro veces al día o 10 mg dos veces al día, máximo 20 mg al día. CIMA: 15 a 60 mL/min, reducir la dosis diaria 50 %; <15 mL/min, 75 %.",
+  "r": "Etiqueta FDA:\nDepuración (mL/min) | IV | VO reflujo | VO gastroparesia\n>60 | Habitual | Habitual | Habitual\n≤60 | Mitad de la dosis (si más de una) | 5 mg 4 veces al día o 10 mg 2 veces al día, máx. 20 mg/día | 5 mg 2 veces al día, máx. 10 mg/día\nTerminal, incluida diálisis | Un cuarto de la dosis | Igual | Igual\nCIMA: 15 a 60 mL/min, reducir la dosis diaria 50 %; <15 mL/min, 75 %. La diálisis no la remueve.",
   "h": "Child-Pugh A: sin ajuste en la forma inyectable (la oral pide 5 mg cuatro veces al día). Child-Pugh B o C: la mitad de la dosis. Vía oral en B o C: 5 mg cuatro veces al día o 10 mg tres veces al día, máximo 30 mg al día.",
   "e": "Los estudios publicados no muestran más resultados adversos del embarazo. Si se usa cerca del parto, vigila al neonato por síntomas extrapiramidales y metahemoglobinemia.",
   "l": "Pasa a la leche en cantidades variables; los lactantes tuvieron molestias intestinales y gas. Vigila signos extrapiramidales y metahemoglobinemia. Pondera los beneficios de amamantar.",
@@ -209,7 +209,7 @@
    "b": "indicaciones europeas restringidas, dosis máxima 30 mg al día, tabla pediátrica por peso, duración máxima, ajuste renal y hepático, contraindicaciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "A03FA01"
@@ -242,5 +242,28 @@
   ],
   "mas": 8,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "IV (más de una dosis): mitad de la dosis. VO reflujo: 5 mg 4 veces al día o 10 mg 2 veces al día, máximo 20 mg al día. VO gastroparesia: 5 mg 2 veces al día, máximo 10 mg al día. CIMA: reducir 50 % la dosis diaria."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "IV: un cuarto de la dosis (enfermedad renal terminal). VO reflujo: 5 mg 4 veces al día o 10 mg 2 veces al día, máximo 20 mg al día. VO gastroparesia: 5 mg 2 veces al día, máximo 10 mg al día. CIMA: reducir 75 % la dosis diaria."
+   }
+  ],
+  "hd": "Hemodiálisis y diálisis peritoneal: igual que enfermedad renal terminal (IV un cuarto de la dosis; VO como arriba). La diálisis no remueve cantidades importantes.",
+  "dp": "Diálisis peritoneal: igual que hemodiálisis.",
+  "nota": "La etiqueta FDA aplica el ajuste desde depuración ≤60 mL/min; la exposición se duplica con falla moderada a grave y sube 3,5 veces en diálisis (más riesgo de discinesia tardía y síntomas extrapiramidales).",
+  "f": "Etiqueta FDA (DailyMed), tabletas e inyectable; ficha técnica CIMA (Primperan)"
  }
 }

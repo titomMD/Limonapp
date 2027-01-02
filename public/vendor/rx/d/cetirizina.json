@@ -41,7 +41,7 @@
   }
  ],
  "aj": {
-  "r": "Depuración 11 a 31 mL/min, hemodiálisis (depuración <7 mL/min): 5 mg una vez al día. En niños de 6 a 11 años con falla renal, dosis baja; en menores de 6 años no se recomienda (etiqueta).",
+  "r": "Etiqueta FDA: depuración 11 a 31 mL/min y hemodiálisis (<7 mL/min), 5 mg una vez al día. Ficha europea: 30 a 49 mL/min, 5 mg al día; <30 mL/min, 5 mg cada 2 días; <10 mL/min, contraindicada. En niños de 6 a 11 años con falla renal, dosis menor individualizada; en menores de 6 años no se recomienda (etiqueta FDA).",
   "h": "Hepatopatía: 5 mg una vez al día (etiqueta).",
   "e": "Categoría B: úsala solo si es claramente necesaria (etiqueta).",
   "l": "No se recomienda: pasa a la leche (etiqueta).",
@@ -82,9 +82,14 @@
    "t": "Etiqueta de Zyrtec (cetirizina tabletas y jarabe) y Zyrtec-D (FDA accessdata, revisada 8/2003)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2004/19835slr016%2C21150slr005%2C30346slr011_zyrtec_lbl.pdf",
    "b": "indicaciones, dosis por edad desde 6 meses, ajuste renal y hepático, ancianos, contraindicaciones, embarazo, lactancia, vida media, presentaciones"
+  },
+  {
+   "t": "Ficha técnica de Cetirizina Cinfa 10 mg comprimidos (AEMPS CIMA, revisión oct 2021)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/66605/FichaTecnica_66605.html",
+   "b": "ajuste renal por aclaramiento de creatinina y contraindicación <10 mL/min"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Cetirizina: el sufijo «-tirizina» la agrupa con la hidroxizina (de la que es metabolito) y la levocetirizina, antihistamínicos derivados de la piperazina.",
  "pk": {
   "abs": "Oral rápida",
@@ -112,5 +117,34 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (10 mg una vez al día)."
+   },
+   {
+    "de": 31,
+    "a": 50,
+    "d": "Etiqueta FDA: dosis habitual. Ficha europea (30 a 49 mL/min): 5 mg una vez al día."
+   },
+   {
+    "de": 11,
+    "a": 31,
+    "d": "Etiqueta FDA (11 a 31 mL/min): 5 mg una vez al día. Ficha europea (<30 mL/min): 5 mg cada 2 días."
+   },
+   {
+    "de": 0,
+    "a": 11,
+    "d": "Etiqueta FDA (hemodiálisis, <7 mL/min): 5 mg una vez al día. Ficha europea: contraindicada con depuración <10 mL/min.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: 5 mg una vez al día (etiqueta FDA); la ficha europea la contraindica en pacientes que precisan diálisis.",
+  "ped": "Niños de 6 a 11 años con falla renal: dosis menor e individualizada (etiqueta FDA y ficha europea). En menores de 6 años con falla renal no se recomienda (etiqueta FDA).",
+  "nota": "Las dos fuentes difieren: la etiqueta FDA (Zyrtec) ajusta desde 31 mL/min y la ficha técnica europea desde 50 mL/min y la contraindica por debajo de 10 mL/min.",
+  "f": "Etiqueta FDA de Zyrtec (accessdata); Ficha técnica de Cetirizina Cinfa (AEMPS CIMA)"
  }
 }

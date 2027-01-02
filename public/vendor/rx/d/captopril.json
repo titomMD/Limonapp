@@ -66,7 +66,7 @@
   }
  ],
  "aj": {
-  "r": "Se elimina por el riñón: inicia con dosis diaria menor, sube en pasos pequeños cada 1 a 2 semanas y luego baja hasta la mínima eficaz. En insuficiencia grave usa diurético de asa (furosemida) en vez de tiazida. Con creatinina ≥1,6 mg/dL el riesgo de neutropenia sube a ≈1 en 500: haz hemograma antes y cada 2 semanas por 3 meses. La etiqueta no da cortes por depuración.",
+  "r": "Se elimina por el riñón. Ajuste por TFG (mL/min/1,73 m², AAFP 2007):\nTFG | Dosis\n>50 | 100 %\n10 a 50 | 75 %\n<10 | 50 %\nLa etiqueta no da cortes: inicia con dosis diaria menor, sube en pasos pequeños cada 1 a 2 semanas y luego baja hasta la mínima eficaz. En insuficiencia grave usa diurético de asa (furosemida) en vez de tiazida. Con creatinina ≥1,6 mg/dL el riesgo de neutropenia sube a ≈1 en 500: haz hemograma antes y cada 2 semanas por 3 meses.",
   "h": "La etiqueta no da ajuste hepático; se han descrito ictericia colestásica y necrosis hepática (raro): suspende si aparece ictericia.",
   "e": "Advertencia en recuadro: los fármacos del sistema renina-angiotensina dañan y pueden matar al feto, sobre todo en el 2.º y 3.er trimestre. Suspéndelo en cuanto se detecte el embarazo.",
   "l": "En la leche hay ≈1 % de la concentración materna. Decide entre suspender la lactancia o el fármaco según su importancia para la madre (etiqueta).",
@@ -158,9 +158,14 @@
    "t": "Hypertensive Urgency (StatPearls, NCBI Bookshelf, sep 2023)",
    "u": "https://ncbi.nlm.nih.gov/books/NBK513351",
    "b": "meta de descenso lento en urgencia hipertensiva"
+  },
+  {
+   "t": "Munar MY, Singh H. Drug Dosing Adjustments in Patients with Chronic Kidney Disease, tablas 4 y 7 (Am Fam Physician, 15 may 2007)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2007/0515/p1487.html",
+   "b": "Ajuste renal por TFG de IECA, betabloqueadores y estatinas (captopril, pravastatina, simvastatina)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C09AA01"
@@ -169,5 +174,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "75 % de la dosis habitual (AAFP 2007). Inicia bajo y sube en pasos pequeños cada 1 a 2 semanas (etiqueta)."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "50 % de la dosis habitual (AAFP 2007). En falla grave prefiere diurético de asa en vez de tiazida (etiqueta)."
+   }
+  ],
+  "nota": "La etiqueta FDA no da cortes: pide dosis inicial menor, titulación lenta y luego bajar a la mínima eficaz. Con creatinina ≥1,6 mg/dL sube el riesgo de neutropenia: hemograma antes y cada 2 semanas por 3 meses. Cortes y porcentajes de Munar y Singh (AAFP 2007), en TFG mL/min/1,73 m².",
+  "f": "Munar y Singh (AAFP 2007); etiqueta FDA (DailyMed)"
  }
 }

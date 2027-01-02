@@ -64,10 +64,10 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta leída no trae ajuste renal (sin verificar).",
+  "r": "No requiere ajuste por función renal: solo cerca del 7 % se elimina sin cambios y la diálisis no la remueve (etiqueta FDA, sección de poblaciones especiales, citada por Psychopharmacology Institute). No se ha estudiado el efecto de la falla renal sobre sus metabolitos.",
   "h": "Precaución en hepatopatía, reserva hepática limitada o con hepatotóxicos; con fluoxetina iniciar 2,5 a 5 mg si hay hepatopatía.",
   "e": "La exposición en el tercer trimestre puede causar síntomas extrapiramidales o de abstinencia en el recién nacido.",
-  "l": "Pasa a la leche (sección 8.2 no leída; sin verificar).",
+  "l": "Pasa poco a la leche: dosis relativa del lactante de alrededor de 1 a 1,6 % (hasta 4 % en un caso) con dosis maternas de hasta 20 mg/día; niveles en el lactante casi siempre indetectables. Se considera aceptable y de primera línea en lactancia. Vigilar en el lactante somnolencia, irritabilidad, mala succión, temblor y movimientos anormales, y el desarrollo a largo plazo (LactMed).",
   "g": "Advertencia en recuadro de mayor mortalidad en demencia. IM: 5 mg por inyección. Oral: considerar 5 mg de inicio en mujeres no fumadoras ≥65 años."
  },
  "ci": [
@@ -126,7 +126,7 @@
  ],
  "v": {
   "d": 1,
-  "f": 0,
+  "f": 1,
   "s": 1
  },
  "src": [
@@ -139,15 +139,25 @@
    "t": "Guía de náuseas y vómito por quimioterapia SUPP-011 v2 (Alberta Health Services, jun 2024; adaptada de ASCO 2020 y NCCN 2023)",
    "u": "https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-supp011-nausea-vomiting.pdf",
    "b": "olanzapina en quimioterapia altamente emetógena y en náuseas irruptivas"
+  },
+  {
+   "t": "Olanzapine, LactMed (NCBI Bookshelf NBK501056)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK501056/",
+   "b": "Lactancia: dosis relativa del lactante, efectos y vigilancia"
+  },
+  {
+   "t": "Olanzapine pharmacokinetics (Psychopharmacology Institute, resume la etiqueta FDA)",
+   "u": "https://psychopharmacologyinstitute.com/publication/olanzapine-pharmacokinetics-2159/",
+   "b": "Sin ajuste renal; no se remueve por diálisis; cirrosis Child A y B con poco efecto"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del grupo químico tieno-benzodiacepina: «olanz-» es de fantasía y «-apina» es el sufijo de los antipsicóticos tricíclicos con anillo de diacepina u oxacepina (clozapina, quetiapina, asenapina).",
  "pk": {
-  "abs": "Oral, pico ≈6 h; se puede tomar con o sin comida. IM: absorción rápida",
-  "vm": "≈21 a 54 h (sin verificar en la etiqueta leída)",
+  "abs": "Oral, pico ≈6 h; con o sin comida. IM: pico en 15 a 45 min. Unión a proteínas 93 %",
+  "vm": "21 a 54 h (media 30 h)",
   "met": "Hepático por CYP1A2 y glucuronidación; carbamazepina, omeprazol, rifampicina y el tabaco aceleran su depuración; fluvoxamina la reduce",
-  "el": "Renal y fecal como metabolitos (porcentajes sin verificar)"
+  "el": "≈57 % en orina y ≈30 % en heces, sobre todo como metabolitos; solo 7 % sin cambios en orina"
  },
  "mon": [
   "Glucosa en ayunas, lípidos y peso al inicio y periódicamente",
@@ -170,5 +180,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: solo cerca del 7 % se elimina sin cambios y la diálisis no la remueve.",
+  "f": "Etiqueta de Zyprexa (FDA)"
  }
 }

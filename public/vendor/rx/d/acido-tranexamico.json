@@ -62,8 +62,8 @@
     "int": "carga IV en 10 min, luego infusión 2 mg/kg/h",
     "maxd": "1 g la carga; 1 g en 8 h la infusión"
    },
-   "pr": "Adulto: 1 g (10 mL) en 100 mL de SSN en 10 min; la segunda dosis de 1 g en 500 mL a pasar en 8 h (volúmenes de dilución usuales, no contrastados aquí). Niño: carga diluida a 10 mL con SSN en 10 min; infusión de 1 g en 500 mL de SSN o DAD 5 % a 1 mL/kg/h si pesa <60 kg sin restricción de líquidos, o 1 g en 50 mL de SSN a 0,1 mL/kg/h (máximo 6,25 mL/h) si pesa ≥60 kg o tiene restricción (Birmingham Children's Hospital).",
-   "f": "CRASH-2 (Lancet 2011); pediatría: Birmingham Children's Hospital 2021"
+   "pr": "Adulto: carga de 1 g (10 mL) en 100 mL de SSN 0,9 % en 10 min (guía de urgencias de NHS Scotland, CEM); luego 1 g en infusión continua durante 8 h (CRASH-2). Las fuentes consultadas no fijan el volumen de la segunda dosis: dilúyela en el volumen que maneje la bomba. Niño: carga diluida a 10 mL con SSN en 10 min; infusión de 1 g en 500 mL de SSN o DAD 5 % a 1 mL/kg/h si pesa <60 kg sin restricción de líquidos, o 1 g en 50 mL de SSN a 0,1 mL/kg/h (máximo 6,25 mL/h) si pesa ≥60 kg o tiene restricción (Birmingham Children's Hospital).",
+   "f": "CRASH-2 (Lancet 2011); pediatría: Birmingham Children's Hospital 2021; dilución de la carga: CEM NHS Scotland"
   },
   {
    "i": "Hemorragia posparto, tras parto vaginal o cesárea (uso fuera de etiqueta FDA, recomendado por la OMS 2017 con base en el ensayo WOMAN)",
@@ -191,9 +191,14 @@
    "t": "Ácido tranexámico en trauma hemorrágico mayor pediátrico (Birmingham Children's Hospital, v2.0.0, oct 2021)",
    "u": "https://kids.bwc.nhs.uk/wp-content/uploads/2021/10/Tranexamic-Acid-in-Major-Haemorrhagic-Trauma-V2.0.0.pdf",
    "b": "dosis pediátrica de carga e infusión, preparación; basada en la declaración del RCPCH"
+  },
+  {
+   "t": "Tranexamic acid in trauma, guía de urgencias de adultos (Emergency Medicine, NHS Scotland)",
+   "u": "https://www.cem.scot.nhs.uk/adult/tranexamic.pdf",
+   "b": "Carga de 1 g en 100 mL de SSN 0,9 % en 10 min y 1 g en las 8 h siguientes"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "B02AA02"
@@ -224,5 +229,16 @@
   ],
   "mas": 2,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 0,
+    "d": "La etiqueta ajusta por creatinina sérica, no por depuración. IV (todas las dosis, 10 mg/kg): creatinina 1,36 a <2,83 mg/dL, cada 12 h; 2,83 a 5,66 mg/dL, cada 24 h; >5,66 mg/dL, cada 48 h (o 5 mg/kg cada 24 h). Tabletas: creatinina >1,4 a 2,8 mg/dL, 1.300 mg cada 12 h; >2,8 a 5,7, 1.300 mg al día; >5,7, 650 mg al día. Con creatinina normal, dosis habitual."
+   }
+  ],
+  "nota": "En las dosis únicas de trauma (CRASH-2) y hemorragia posparto (WOMAN) la primera dosis no se ajusta. La fuente no da datos en diálisis.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -96,8 +96,8 @@
   },
   {
    "i": "Náuseas y vómito por quimioterapia (uso fuera de etiqueta, según ASCO)",
-   "a": "Quimioterapia de riesgo emético bajo: 8 mg en dosis única antes del ciclo (ASCO, vía AHFS). Riesgo moderado: dexametasona el día 1 con un antagonista 5-HT3 (y días 2 a 3 si el agente da náusea tardía). Riesgo alto: esquema de 4 fármacos (antagonista NK1 + antagonista 5-HT3 + dexametasona + olanzapina) el día 1 y dexametasona con olanzapina los días 2 a 4. Dosis en mg de los esquemas moderado y alto: según el protocolo de oncología (no contrastado aquí).",
-   "f": "ASCO vía monografía AHFS (drugs.com)"
+   "a": "Riesgo emético bajo: 8 mg en dosis única antes del ciclo (ASCO, vía AHFS).\nRiesgo moderado: dexametasona el día 1 con un antagonista 5-HT3 (y los días 2 a 3 si el agente da náusea tardía).\nRiesgo alto: esquema de 4 fármacos (antagonista NK1 + antagonista 5-HT3 + dexametasona + olanzapina) el día 1 y dexametasona con olanzapina los días 2 a 4.\nDosis habituales en mg (tabla de dosis basada en ASCO y MASCC/ESMO): día 1, 12 mg VO o IV cuando se combina con aprepitant, fosaprepitant o netupitant (20 mg si no hay antagonista NK1 o si el NK1 es rolapitant); días 2 a 3 o 2 a 4, 8 mg al día (algunos esquemas 8 mg cada 12 h los días 3 a 4). Confirma con el protocolo de oncología de tu servicio.",
+   "f": "ASCO vía monografía AHFS (drugs.com); tabla de dosis antieméticas basada en ASCO y MASCC/ESMO (PMC8631343)"
   },
   {
    "i": "Maduración pulmonar fetal en amenaza de parto pretérmino (24 a 34 semanas) (uso fuera de etiqueta)",
@@ -151,9 +151,15 @@
   },
   {
    "i": "Prevención de náuseas y vómito posoperatorios (uso fuera de etiqueta)",
-   "a": "4 a 8 mg IV en la inducción anestésica (sin verificar).",
-   "p": "0,15 mg/kg IV (máximo 5 a 8 mg) (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "a": "4 a 8 mg IV en la inducción anestésica; 8 mg puede ser la dosis óptima. Se combina con otros antieméticos (por ejemplo, ondansetrón 4 mg IV al final de la cirugía) según el número de factores de riesgo (quinto consenso de NVPO, 2025).",
+   "p": "0,15 mg/kg IV (máximo 4 mg) (quinto consenso de NVPO, 2025).",
+   "f": "Quinto consenso de manejo de náuseas y vómito posoperatorios (Gan y col., Anesth Analg 2025), según resumen del Drug Information Group de la Universidad de Illinois",
+   "k": {
+    "lo": 0.15,
+    "hi": 0.15,
+    "int": "dosis única IV en la inducción",
+    "maxd": "4 mg"
+   }
   }
  ],
  "aj": {
@@ -238,7 +244,7 @@
   "Vigila la glucemia aunque la dosis sea única en un diabético."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -272,9 +278,29 @@
    "t": "Dexamethasone, monografía AHFS (drugs.com)",
    "u": "https://www.drugs.com/monograph/dexamethasone.html",
    "b": "meningitis, COVID-19, maduración pulmonar, crup, náuseas por quimioterapia, choque, supresión de Cushing, dosis generales y pediátricas, administración, farmacocinética"
+  },
+  {
+   "t": "Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting (Gan TJ y col., Anesth Analg 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41237407/",
+   "b": "dexametasona 4 a 8 mg IV en la inducción y 0,15 mg/kg (máximo 4 mg) en niños"
+  },
+  {
+   "t": "What are current recommendations for prevention and treatment of PONV? (Drug Information Group, Universidad de Illinois Chicago, mayo 2026)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-current-recommendations-for-prevention-and-treatment-of-post-operative-nausea-and-vomiting-ponv/",
+   "b": "tabla de dosis del quinto consenso de NVPO (dexametasona, ondansetrón, droperidol y otros)"
+  },
+  {
+   "t": "Tabla 3, dosis antieméticas para profilaxis con quimioterapia IV (PMC, basada en ASCO y MASCC/ESMO)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8631343/table/T3",
+   "b": "dexametasona 12 mg día 1 con NK1, 20 mg sin NK1 o con rolapitant, 8 mg días 2 a 4"
+  },
+  {
+   "t": "Antiemetics: ASCO Guideline Update (Hesketh PJ y col., J Clin Oncol 2020)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32658626/",
+   "b": "esquemas por riesgo emético; dexametasona se mantiene con inhibidores de punto de control"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H02AB02"
@@ -312,5 +338,10 @@
   "mas": 15,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Ampollas de fosfato sódico de dexametasona 4 mg/mL (también 8 mg/2 mL); la de 10 mg/mL es solo IV o IM, la de 4 mg/mL también para uso local (intraarticular, intralesional). Infusión: diluir en DAD o SSN y usar en 24 h. En neonatos, sobre todo prematuros, usar diluyente sin conservantes. Evitar IM en trastornos con sangrado (PTI)."
+ "prep": "Ampollas de fosfato sódico de dexametasona 4 mg/mL (también 8 mg/2 mL); la de 10 mg/mL es solo IV o IM, la de 4 mg/mL también para uso local (intraarticular, intralesional). Infusión: diluir en DAD o SSN y usar en 24 h. En neonatos, sobre todo prematuros, usar diluyente sin conservantes. Evitar IM en trastornos con sangrado (PTI).",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático por CYP3A4); la etiqueta no lo modifica.",
+  "f": "Etiqueta FDA de dexametasona (DailyMed)"
+ }
 }

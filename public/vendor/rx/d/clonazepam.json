@@ -49,14 +49,14 @@
   },
   {
    "i": "Estado epiléptico (ampolla IV 1 mg/mL; indicación en ficha española, no en la etiqueta FDA)",
-   "a": "1 mg IV lento (máximo 0,25 a 0,5 mg/min), repetible; en general 1 a 4 mg bastan para cortar el estado. Dosis total máxima 10 mg. Vigilar respiración, presión arterial y, si es posible, EEG. La IM solo en casos excepcionales (pico a las 3 h).",
-   "p": "Lactantes y niños: 0,5 mg IV lento (media ampolla) o en infusión lenta. En menores de 5 años no repetir la dosis máxima antes de 24 h (acumulación de excipientes). Contraindicado en menores de 27 días y prematuros (alcohol bencílico).",
+   "a": "1 mg IV lento (máximo 0,25 a 0,5 mg/min), repetible; en general 1 a 4 mg bastan para cortar el estado. Dosis total máxima 10 mg. Vigilar respiración, presión arterial y, si es posible, EEG. La IM solo en casos excepcionales (pico a las 3 h). En Europa el clonazepam IV es una benzodiacepina de primera línea en el estatus cuando hay vía IV (Curr Opin Crit Care 2019); sigue con un antiepiléptico de segunda línea.",
+   "p": "Lactantes y niños: 0,5 mg IV lento (media ampolla) o en infusión lenta. En menores de 5 años no repetir la dosis máxima antes de 24 h (acumulación de excipientes). Contraindicado en menores de 27 días y prematuros (alcohol bencílico). Revisión pediátrica Rev Neurol 2022: 0,025 a 0,075 mg/kg IV, máximo 2 mg; produce broncorrea y su acción es corta.",
    "pr": "Agregar 1 mL de diluyente a la ampolla antes de inyectar (reduce la irritación venosa) y usar enseguida. Infusión: al menos 85 mL por cada mg (p. ej., 3 ampollas en 250 mL) de SSN 0,9 %, DAD 5 % o 10 % o SSN 0,45 % con dextrosa 2,5 %. Evitar bolsas y equipos de PVC, poliuretano o silicona: se adsorbe y la concentración puede caer 50 % o más. Mezcla estable 24 h a 30 °C, protegida de la luz.",
-   "f": "Ficha técnica AEMPS de Rivotril 1 mg/mL inyectable (abr 2025)"
+   "f": "Ficha técnica AEMPS de Rivotril 1 mg/mL inyectable (abr 2025); Rev Neurol 2022; Curr Opin Crit Care 2019"
   }
  ],
  "aj": {
-  "r": "Sin ajuste según la farmacocinética (ficha española); los metabolitos se eliminan por riñón, usar con cautela (etiqueta FDA).",
+  "r": "Sin reducción fija por TFG (Louisville: 100 %, sin suplemento en hemodiálisis); la etiqueta FDA pide cautela porque los metabolitos se eliminan por riñón. En ERC terminal puede dar sedación excesiva y encefalopatía.",
   "h": "Leve a moderada: la menor dosis posible. Grave o enfermedad hepática significativa: contraindicado.",
   "e": "Su uso al final del embarazo puede causar sedación y abstinencia en el recién nacido; vigilar al neonato. No suspender de golpe un antiepiléptico.",
   "l": "Pasa a la leche: vigilar sedación, mala succión y poca ganancia de peso en el lactante.",
@@ -131,9 +131,24 @@
    "t": "Ficha técnica de Rivotril 1 mg/mL inyectable (AEMPS CIMA, abr 2025)",
    "u": "https://cima.aemps.es/cima/dochtml/ft/52332/FT_52332.html",
    "b": "estado epiléptico IV, velocidad, dilución, PVC, contraindicaciones"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
+  },
+  {
+   "t": "Clonazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4530",
+   "b": "Sin reducción por TFG (100 %), sin suplemento en hemodiálisis; sedación excesiva en ERC terminal"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Clonazepam» combina «clo-» (cloro en el anillo fenilo), «-naz-» (grupo nitro, como en nitrazepam) y «-azepam», sufijo de las benzodiacepinas (anillo de diazepina).",
  "pk": {
   "abs": "Oral ≈90 %, pico en 1 a 4 h",
@@ -163,5 +178,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Sin reducción fija (Louisville: 100 % de la dosis); la etiqueta FDA pide cautela porque los metabolitos se eliminan por riñón. Titula a respuesta y vigila sedación excesiva."
+   }
+  ],
+  "hd": "Hemodiálisis: sin dosis suplementaria (Louisville).",
+  "nota": "No se ha estudiado en falla renal; en ERC terminal puede causar sedación excesiva y encefalopatía. La fuente no define el grado de falla renal; la app usa 30 mL/min como corte de falla grave.",
+  "f": "Clonazepam, Drug Book del Kidney Disease Program (Universidad de Louisville); Etiqueta FDA (DailyMed)"
  }
 }

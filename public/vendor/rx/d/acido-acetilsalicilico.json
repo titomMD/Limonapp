@@ -71,14 +71,14 @@
   },
   {
    "i": "Dolor y fiebre (uso de venta libre)",
-   "a": "325 a 650 mg VO cada 4 h o 1.000 mg cada 6 h; máximo 4 g al día (sin verificar).",
-   "p": "No usar en niños ni adolescentes con infección viral (varicela, influenza) por riesgo de síndrome de Reye (etiqueta).",
-   "f": "Monografía OTC FDA (sin contrastar en esta revisión)"
+   "a": "Adultos: 325 a 650 mg VO cada 4 h, o 325 a 500 mg cada 3 h, o 650 a 1.000 mg cada 6 h mientras persistan los síntomas; máximo 4.000 mg en 24 h. Suspender y consultar si el dolor dura más de 10 días o la fiebre más de 3 días (monografía OTC M013 de la FDA).",
+   "p": "Menores de 12 años: consultar al médico (monografía OTC). No usar en niños ni adolescentes con infección viral (varicela, influenza) por riesgo de síndrome de Reye (etiqueta).",
+   "f": "Monografía OTC M013 de la FDA (2022)"
   },
   {
    "i": "Prevención de preeclampsia en embarazadas de alto riesgo (uso de guía, USPSTF grado B)",
-   "a": "81 mg VO una vez al día desde después de las 12 semanas de gestación. Alto riesgo (basta 1): preeclampsia previa, embarazo múltiple, hipertensión crónica, diabetes tipo 1 o 2 previa, enfermedad renal, enfermedad autoinmune (lupus, síndrome antifosfolípido). Riesgo moderado (considerar si hay varios): nuliparidad, IMC mayor de 30, antecedente familiar de preeclampsia, edad de 35 años o más, bajo peso al nacer o resultado adverso previo, intervalo entre embarazos mayor de 10 años, fertilización in vitro, bajo ingreso. La fuente no fija cuándo suspenderla; muchos protocolos la mantienen hasta las 36 semanas o el parto (otras fuentes).",
-   "f": "USPSTF 2021 (resumen AAFP 2022)"
+   "a": "81 mg VO una vez al día desde después de las 12 semanas de gestación. Alto riesgo (basta 1): preeclampsia previa, embarazo múltiple, hipertensión crónica, diabetes tipo 1 o 2 previa, enfermedad renal, enfermedad autoinmune (lupus, síndrome antifosfolípido). Riesgo moderado (considerar si hay varios): nuliparidad, IMC mayor de 30, antecedente familiar de preeclampsia, edad de 35 años o más, bajo peso al nacer o resultado adverso previo, intervalo entre embarazos mayor de 10 años, fertilización in vitro, bajo ingreso. Iniciar entre las 12 y 28 semanas (idealmente antes de la semana 16) y continuar a diario hasta el parto (ACOG, Opinión de Comité 743, 2018, respaldada por SMFM).",
+   "f": "USPSTF 2021 (resumen AAFP 2022); ACOG CO 743 (2018)"
   },
   {
    "i": "Enfermedad de Kawasaki (uso de guía pediátrica AHA 2017, por especialista)",
@@ -153,7 +153,7 @@
   "Combinación fija con clopidogrel"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -172,9 +172,19 @@
    "t": "Kawasaki Disease or Incomplete Kawasaki Disease Clinical Pathway: aspirina (Children's Hospital of Philadelphia; cita AHA 2017)",
    "u": "https://www.chop.edu/clinical-pathway/kawasaki-disease-incomplete-kawasaki-disease-aspirin",
    "b": "dosis alta y baja de aspirina en Kawasaki, duración, AINE y vacunas"
+  },
+  {
+   "t": "OTC Monograph M013: Internal Analgesic, Antipyretic, and Antirheumatic Drug Products (FDA, oct 2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTC%20Monograph_M013-Internal%20Analgesic%2C%20Antipyretic%2C%20and%20Antirheumatic%20Drug%20Products%20for%20OTC%20Human%20Use%2010.14.2022.pdf",
+   "b": "dosis de venta libre para dolor y fiebre y límites de duración"
+  },
+  {
+   "t": "ACOG Committee Opinion No. 743: Low-Dose Aspirin Use During Pregnancy (Obstet Gynecol, 2018)",
+   "u": "https://doi.org/10.1097/AOG.0000000000002708",
+   "b": "Aspirina 81 mg desde 12 a 28 semanas (ideal antes de 16) hasta el parto en alto riesgo de preeclampsia"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Aspirina» viene de a- (acetil) más Spiraea (la planta ulmaria, de la que se obtuvo ácido salicílico) más -ina. Salicílico, del latín salix (sauce), cuya corteza se usaba contra la fiebre.",
  "pk": {
   "abs": "Oral rápida; la cubierta entérica retrasa la absorción (masticar la tableta normal en el infarto)",
@@ -207,5 +217,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 10,
+    "d": "Dosis habitual. Las dosis antiinflamatorias pueden empeorar la función renal con hipovolemia o falla renal previa."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar (etiqueta profesional: falla renal grave, filtración menor de 10 mL/min). Si la indicación es antiagregante cardiovascular, decide caso a caso con el especialista.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta profesional de la FDA no diferencia la dosis baja antiagregante de la analgésica en este punto.",
+  "f": "21 CFR 343.80, etiqueta profesional de la aspirina (FDA)"
  }
 }

@@ -41,15 +41,15 @@
  "ind": [
   {
    "i": "Estatus epiléptico",
-   "a": "4 mg IV lento, a no más de 2 mg/min, para pacientes de 18 años o más. Si las crisis cesan, no hace falta más. Si continúan o reaparecen tras 10 a 15 min de observación, se puede dar una segunda dosis de 4 mg (etiqueta FDA). AES 2016 (nivel A): 0,1 mg/kg IV, máximo 4 mg por dosis, repetible una vez a los 5 min; es una de las tres primeras opciones (con diazepam IV y midazolam IM).",
-   "p": "La etiqueta FDA no establece eficacia ni seguridad pediátrica con lorazepam inyectable y no da dosis para menores de 18 años. AES 2016 (nivel A): 0,1 mg/kg IV, máximo 4 mg por dosis, repetible una vez. Se usa diluido 1:1 (ver precauciones).",
+   "a": "Etiqueta FDA (18 años o más): 4 mg IV lento, a no más de 2 mg/min. Si las crisis siguen o reaparecen tras 10 a 15 min de observación, una segunda dosis de 4 mg.\nAES 2016 (nivel A): 0,1 mg/kg IV, máximo 4 mg por dosis, repetible una vez; una de las tres primeras opciones (con diazepam IV y midazolam IM).\nNCS 2012: 0,1 mg/kg IV, máximo 4 mg por dosis, repetible en 5 a 10 min; hasta 2 mg/min, diluido 1:1 en SSN.\nESETT consideró adecuada una dosis acumulada de 4 mg en adultos antes de la segunda línea. Sigue siempre con un antiepiléptico de segunda línea.",
+   "p": "La etiqueta FDA no establece dosis en menores de 18 años.\nAES 2016 y NCS 2012: 0,1 mg/kg IV, máximo 4 mg por dosis, repetible una vez (NCS: a los 5 a 10 min).\nNeonatos (ICMR 2020): 0,05 mg/kg IV en 2 a 5 min, repetible una vez.",
    "k": {
     "lo": 0.1,
     "hi": 0.1,
     "int": "IV lento a no más de 2 mg/min, diluido 1:1 (AES 2016; la etiqueta FDA no da dosis pediátrica)",
     "maxd": "4 mg"
    },
-   "f": "Etiqueta FDA (DailyMed) y AES 2016",
+   "f": "Etiqueta FDA (DailyMed), AES 2016, NCS 2012, ESETT 2019, ICMR 2020",
    "pr": "Diluir con un volumen igual de SSN 0,9 %, agua estéril o DAD 5 % justo antes de usar; mezclar invirtiendo suave, sin agitar. No más de 2 mg/min, con aspiración para descartar inyección intraarterial."
   },
   {
@@ -58,6 +58,11 @@
    "p": "La etiqueta no recomienda la vía IM ni IV como premedicación en menores de 18 años por datos insuficientes.",
    "f": "Etiqueta FDA (DailyMed)",
    "pr": "IM profunda en masa muscular grande, sin diluir. IV diluida 1:1 como arriba."
+  },
+  {
+   "i": "Sedación en UCI del adulto ventilado (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Carga de 0,02 a 0,04 mg/kg IV (máximo 2 mg). Mantenimiento: 0,02 a 0,06 mg/kg cada 2 a 6 h según necesidad, o infusión de 0,01 a 0,1 mg/kg/h (máximo 10 mg/h). Inicio en 15 a 20 min; vida media de 8 a 15 h. Con dosis altas o prolongadas, riesgo de acidosis y nefrotoxicidad por el propilenglicol del vehículo. Meta de sedación ligera o interrupción diaria.",
+   "f": "Guía SCCM PAD 2013 (tabla 6)"
   }
  ],
  "aj": {
@@ -146,10 +151,54 @@
    "b": "lorazepam 0,1 mg/kg IV, máximo 4 mg por dosis, repetible una vez; nivel A"
   },
   {
-   "t": "MediSearch (ficha de lorazepam, origen no verificado), usado solo en datos marcados «no contrastado»",
-   "u": "https://medisearch.io/share/mMXqqzR5kisVhvBztkLtSz",
-   "b": "estabilidad, estudio retrospectivo de dosis bajas, interacción con valproato"
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Kapur J y col. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT, N Engl J Med 2019;381:2103-2113)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "b": "levetiracetam 60 mg/kg (máx. 4.500 mg), fosfenitoína 20 mg EF/kg (máx. 1.500 mg EF) y valproato 40 mg/kg (máx. 3.000 mg) en 10 min; eficacia similar (45 a 47 %); dosis adecuadas de benzodiacepina previas"
+  },
+  {
+   "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
+   "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+   "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the ICU (SCCM, Crit Care Med 2013;41:263-306)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "tabla 6 de sedantes: carga, mantenimiento, inicio y vida media; meta de sedación ligera o interrupción diaria"
+  },
+  {
+   "t": "Lorazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4741",
+   "b": "100 % por TFG, sin suplemento en diálisis, semivida 32 a 70 h en ERC terminal"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Falla leve a moderada: dosis habitual con cautela (el glucurónido se elimina por riñón)."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Falla renal: la etiqueta de la inyección no la recomienda (en infusión, riesgo de toxicidad por propilenglicol). Louisville no reduce la dosis (100 %) pero advierte sedación excesiva: si se usa, la menor dosis eficaz."
+   }
+  ],
+  "hd": "Hemodiálisis: sin dosis suplementaria.",
+  "dp": "Diálisis peritoneal: sin dosis suplementaria.",
+  "trrc": "Terapia de reemplazo renal continua: dosis habitual y titula.",
+  "nota": "La semivida pasa de 5 a 10 h a 32 a 70 h en ERC terminal. La etiqueta no define los grados; la app usa 15 mL/min como corte de falla renal.",
+  "f": "Etiqueta de Ativan inyectable (DailyMed); Lorazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)"
+ }
 }

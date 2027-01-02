@@ -55,13 +55,13 @@
    "f": "Etiqueta FDA (Rythmol, vía Drugs.com)"
   },
   {
-   "i": "Cardioversión farmacológica de fibrilación auricular de inicio reciente sin cardiopatía estructural, dosis única oral («pastilla en el bolsillo») (uso fuera de etiqueta, según guía ESC)",
-   "a": "450 mg VO si pesa menos de 70 kg o 600 mg si pesa 70 kg o más, en dosis única, con un betabloqueador o calcioantagonista no dihidropiridínico previo; la primera vez, bajo monitoreo en el hospital (sin verificar).",
-   "f": "Guía ESC 2024 de fibrilación auricular (sin verificar en esta revisión)"
+   "i": "Cardioversión farmacológica de fibrilación auricular de inicio reciente sin cardiopatía estructural importante, en dosis única oral, incluida la estrategia de «pastilla en el bolsillo» (uso fuera de etiqueta, según ACC/AHA/ACCP/HRS 2023)",
+   "a": "Dosis única de carga: 450 mg VO si pesa menos de 70 kg o 600 mg si pesa 70 kg o más (ACC/AHA 2023, tabla 22). Sin dosis de mantenimiento en este uso. Conversión esperada en unas 3 a 8 h. Dar antes un bloqueador del nodo AV (betabloqueador o calcioantagonista no dihidropiridínico) para evitar el aleteo auricular con conducción 1:1. La primera vez, darla con monitoreo en el hospital para comprobar eficacia y seguridad antes de autorizar el uso ambulatorio (estrategia de Alboni 2004: 94 % de episodios resueltos).",
+   "f": "Guía ACC/AHA/ACCP/HRS 2023 de fibrilación auricular (Circulation 2024, tabla 22); Alboni, NEJM 2004 (PubMed 15575054)"
   }
  ],
  "aj": {
-  "r": "Sin estudios con la liberación prolongada; ≈50 % de los metabolitos se excretan en orina: vigila signos de sobredosis.",
+  "r": "Sin cortes en la etiqueta: cerca de 50 % de los metabolitos sale por orina; en falla renal vigila signos de sobredosis (PR y QRS largos).",
   "h": "Considera reducir la dosis: en disfunción hepática grave la biodisponibilidad sube a ≈70 %. Vigila de cerca.",
   "e": "Úsala solo si el beneficio justifica el riesgo.",
   "l": "Pasa a la leche; evalúa riesgo y beneficio.",
@@ -146,7 +146,7 @@
   "En metabolizadores lentos de CYP2D6 actúa más como betabloqueador."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -160,7 +160,33 @@
    "t": "Rythmol (propafenona tabletas): dosage (Drugs.com, texto de la etiqueta FDA)",
    "u": "https://drugs.com/dosage/rythmol.html",
    "b": "dosis de liberación inmediata (150 a 300 mg cada 8 h), titulación, reducción por QRS o bloqueo y en hepatopatía"
+  },
+  {
+   "t": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation, tabla 22: fármacos para conversión farmacológica (Circulation 2024;149:e1-e156, PMC11095842)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/table/T22",
+   "b": "Propafenona dosis única 450 mg (<70 kg) o 600 mg (≥70 kg); conversión en 3 a 8 h; efectos adversos"
+  },
+  {
+   "t": "Alboni P y col. Outpatient treatment of recent-onset atrial fibrillation with the pill-in-the-pocket approach (NEJM 2004)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/15575054/",
+   "b": "Autoadministración ambulatoria de flecainida o propafenona tras prueba en hospital; eficacia y seguridad"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles. Cerca de 50 % de los metabolitos sale por orina: vigila signos de sobredosis (PR y QRS largos, bradicardia, hipotensión)."
+   }
+  ],
+  "nota": "La etiqueta no da corte numérico; el corte de 60 mL/min es el convencional de falla renal.",
+  "f": "Etiqueta FDA (Rythmol SR)"
+ }
 }

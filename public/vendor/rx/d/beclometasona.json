@@ -15,7 +15,8 @@
  "cl": "Corticoide inhalado",
  "mc": "corticoide_inh",
  "us": [
-  "asma"
+  "asma",
+  "alergia"
  ],
  "es": [
   "neumo",
@@ -24,7 +25,8 @@
   "medint"
  ],
  "via": [
-  "inh"
+  "inh",
+  "nasal"
  ],
  "al": [
   "inmunosup"
@@ -40,23 +42,36 @@
  "ind": [
   {
    "i": "Asma persistente, tratamiento de mantenimiento (no para la crisis aguda)",
-   "a": "QVAR RediHaler (HFA extrafino), 12 años o más: sin corticoide inhalado previo, 40 a 80 mcg cada 12 h; si viene de otro corticoide inhalado, 40, 80, 160 o 320 mcg cada 12 h según la dosis previa y la gravedad; máximo 320 mcg cada 12 h. Rangos GINA (beclometasona HFA extrafina, dosis diaria total en adultos y adolescentes): baja 100 a 200 mcg, media más de 200 a 400 mcg, alta más de 400 mcg (sin verificar).",
-   "p": "4 a 11 años: 40 mcg cada 12 h, máximo 80 mcg cada 12 h (etiqueta QVAR). No aprobado en menores de 4 años. GINA 6 a 11 años (HFA extrafina): baja 50 a 100 mcg al día, media más de 100 a 200 mcg, alta más de 200 mcg (sin verificar).",
+   "a": "QVAR RediHaler (HFA extrafino), 12 años o más: sin corticoide inhalado previo, 40 a 80 mcg cada 12 h; si viene de otro corticoide inhalado, 40, 80, 160 o 320 mcg cada 12 h según la dosis previa y la gravedad; máximo 320 mcg cada 12 h (etiqueta FDA).\nDosis diarias equivalentes, adultos y mayores de 12 años (tabla BTS/NICE/SIGN 2024, coincide con GINA):\nFormulación | Baja | Media | Alta\nPartícula estándar (inhalador presurizado o polvo) | 200 a 500 mcg | 600 a 800 mcg | 1.000 a 2.000 mcg\nExtrafina (QVAR, Foster) | 100 a 200 mcg | 300 a 400 mcg | 500 a 800 mcg\nTodas divididas en 2 tomas. La extrafina es más potente: 100 mcg extrafina ≈ 250 mcg de partícula estándar; al cambiar de una a otra, baja la dosis.",
+   "p": "4 a 11 años: 40 mcg cada 12 h, máximo 80 mcg cada 12 h (etiqueta QVAR). No aprobado en menores de 4 años.\nDosis diarias equivalentes de 5 a 11 años (tabla BTS/NICE/SIGN 2024):\nFormulación | Baja | Media | Alta\nPartícula estándar | 100 a 200 mcg | 300 a 400 mcg | 500 a 800 mcg\nExtrafina (QVAR) | 100 mcg | 150 a 200 mcg | 300 a 400 mcg",
    "pr": "Enjuagar la boca y escupir después de cada uso para prevenir candidiasis. QVAR RediHaler se activa con la inhalación y no se usa con espaciador; los inhaladores presurizados convencionales sí van con espaciador en niños.",
-   "f": "Etiqueta FDA de QVAR RediHaler (rev. 9/2025); GINA sin verificar"
+   "f": "Etiqueta FDA de QVAR RediHaler (rev. 9/2025); tabla de dosis de corticoide inhalado BTS/NICE/SIGN (nov 2024)"
   },
   {
-   "i": "Asma con beclometasona más formoterol como mantenimiento y rescate (MART) (presentación combinada)",
-   "a": "Beclometasona/formoterol 100/6 mcg: 1 a 2 inhalaciones cada 12 h de mantenimiento y 1 inhalación de rescate a necesidad, máximo 8 inhalaciones al día en total (sin verificar).",
-   "f": "Sin verificar"
+   "i": "Asma con beclometasona más formoterol (Foster 100/6): mantenimiento fijo, o mantenimiento y rescate (MART)",
+   "a": "Adultos (18 años o más), Foster 100/6 mcg:\n- Solo mantenimiento: 1 a 2 inhalaciones cada 12 h, con un broncodilatador de acción corta aparte como rescate; máximo 4 inhalaciones al día.\n- Mantenimiento y rescate (MART): 1 inhalación cada 12 h más 1 inhalación a necesidad por síntomas; si siguen a los pocos minutos, 1 más; máximo 8 inhalaciones al día. Si necesita rescates con frecuencia, revalorar.\nFoster 200/6 se usa solo como mantenimiento (2 inhalaciones cada 12 h), no como MART.\nNo es para iniciar el tratamiento del asma.",
+   "p": "Menores de 18 años: seguridad y eficacia no establecidas; sin recomendación de dosis (ficha técnica española).",
+   "pr": "Inhalador presurizado; puede usarse con cámara espaciadora AeroChamber Plus. Enjuagar la boca después.",
+   "f": "Ficha técnica AEMPS de Foster 100/6 (feb 2026)"
+  },
+  {
+   "i": "EPOC grave (FEV1 <50 %) con exacerbaciones repetidas a pesar de broncodilatadores de acción larga (Foster 100/6)",
+   "a": "2 inhalaciones cada 12 h de beclometasona/formoterol 100/6 mcg (adultos).",
+   "f": "Ficha técnica AEMPS de Foster 100/6 (feb 2026)"
+  },
+  {
+   "i": "Rinitis alérgica estacional o perenne y rinitis no alérgica (vasomotora); prevención de la recurrencia de pólipos nasales tras cirugía (aerosol nasal)",
+   "a": "12 años o más: 1 a 2 aplicaciones (42 a 84 mcg) en cada fosa nasal cada 12 h (168 a 336 mcg al día); máximo 336 mcg al día. Si no mejora de forma importante en 3 semanas, suspender.",
+   "p": "6 a 12 años: 1 aplicación en cada fosa cada 12 h (168 mcg al día); si no basta, hasta 2 en cada fosa cada 12 h (336 mcg al día) y volver a 1 cuando se controle. No recomendado en menores de 6 años.",
+   "f": "Etiqueta FDA de Beconase AQ (DailyMed)"
   }
  ],
  "aj": {
-  "r": "Sin ajuste.",
-  "h": "Sin ajuste habitual (sin verificar)",
-  "e": "Los corticoides inhalados se consideran seguros en el embarazo; el asma no controlada es más peligrosa (sin verificar)",
-  "l": "Compatible (sin verificar)",
-  "g": "Más riesgo de candidiasis y de efectos sistémicos con dosis altas."
+  "r": "Sin ajuste; el efecto de la falla renal no se evaluó (etiqueta QVAR).",
+  "h": "No hay datos: la etiqueta QVAR dice que no se evaluó el efecto de la falla hepática y la ficha de Foster no tiene datos; usar la menor dosis eficaz.",
+  "e": "Sin estudios adecuados en embarazadas (etiqueta QVAR). El asma mal controlada aumenta preeclampsia, prematuridad y bajo peso, así que se vigila el control y se ajusta el tratamiento para mantenerlo.",
+  "l": "Sin datos de paso a la leche; otros corticoides inhalados sí pasan en mínima cantidad. Sopesar el beneficio de la lactancia y la necesidad materna (etiqueta QVAR).",
+  "g": "Iniciar en la parte baja del rango (etiqueta QVAR); más riesgo de candidiasis y de efectos sistémicos con dosis altas. Foster: sin ajuste en ancianos."
  },
  "ci": [
   "Tratamiento primario del estado asmático o de crisis que requieren medidas intensivas",
@@ -91,7 +106,8 @@
  "pres": [
   "QVAR RediHaler 40 mcg y 80 mcg por inhalación (Estados Unidos)",
   "Inhalador HFA 50 mcg y 250 mcg por inhalación (según país)",
-  "Beclometasona/formoterol 100/6 mcg y 200/6 mcg (Foster)"
+  "Beclometasona/formoterol 100/6 mcg y 200/6 mcg (Foster)",
+  "Aerosol nasal acuoso 42 mcg por aplicación (Beconase AQ) y 50 mcg por aplicación (según país)"
  ],
  "com": [
   "QVAR",
@@ -101,10 +117,10 @@
  "pe": [
   "Enjuague y escupir después de cada inhalación: es la medida que más previene la candidiasis.",
   "Su efecto antiinflamatorio aparece en días a semanas: no es de rescate.",
-  "Beclometasona extrafina 100 mcg equivale más o menos a 250 mcg de la formulación no extrafina (sin verificar)."
+  "Beclometasona extrafina 100 mcg equivale más o menos a 250 mcg de la formulación no extrafina (ficha técnica de Foster)."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 0
  },
@@ -118,7 +134,27 @@
    "t": "Etiqueta de QVAR RediHaler (beclometasona) (Teva; reproducida en Drugs.com, rev. 9/2025)",
    "u": "https://drugs.com/pro/qvar.html",
    "b": "indicación desde 4 años, dosis por edad, máximo, no usar espaciador, contraindicaciones, presentaciones"
+  },
+  {
+   "t": "Inhaled corticosteroid doses for the BTS, NICE and SIGN asthma guideline (SIGN, nov 2024)",
+   "u": "https://sign.ac.uk/media/2272/ng245-asthma-ics-dose-tables-20241127.pdf",
+   "b": "dosis baja, media y alta de beclometasona estándar y extrafina en adultos y niños de 5 a 11 años"
+  },
+  {
+   "t": "Ficha técnica de Foster 100/6 microgramos/pulsación (AEMPS CIMA, feb 2026)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/68802/FT_68802.html",
+   "b": "mantenimiento, MART, máximos, EPOC, pediatría, equivalencia extrafina"
+  },
+  {
+   "t": "Etiqueta de Beconase AQ aerosol nasal (DailyMed)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e8f7981-f2ca-4b56-8759-4f18cf9706c8",
+   "b": "rinitis y pólipos nasales: dosis adultos y niños de 6 a 12 años, máximo"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "Uso local, absorción sistémica mínima: no requiere ajuste. El efecto de la falla renal no se evaluó (etiqueta QVAR).",
+  "f": "Etiqueta FDA de QVAR RediHaler (accessdata)"
+ }
 }

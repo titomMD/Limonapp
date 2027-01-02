@@ -1,0 +1,212 @@
+{
+ "id": "plaquetas",
+ "n": "Concentrado de plaquetas",
+ "g": [
+  "Plaquetas",
+  "Concentrado plaquetario",
+  "Plaquetas por aféresis",
+  "Pool de plaquetas",
+  "Trombocitos",
+  "Platelets"
+ ],
+ "atc": [
+  "B05AX02"
+ ],
+ "cl": "Hemocomponente: concentrado de plaquetas (de donantes de sangre total en pool o por aféresis)",
+ "mc": "hemocomponente",
+ "us": [
+  "transfusion",
+  "sangrado"
+ ],
+ "es": [
+  "cirugia",
+  "medint",
+  "uci",
+  "hemato",
+  "onco",
+  "pediatria",
+  "neonato",
+  "gineco",
+  "ortopedia",
+  "anest",
+  "cardio"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "transfusion",
+  "alto_riesgo"
+ ],
+ "et": "«Plaqueta» viene del francés plaquette, «placa pequeña», por su forma de disco; «trombocito» del griego thrombos, «coágulo», y kytos, «célula».",
+ "mech": "Aportan plaquetas funcionales para formar el tapón plaquetario primario: se adhieren al colágeno expuesto mediante el factor de von Willebrand, se activan, se agregan por el fibrinógeno unido a la glucoproteína IIb/IIIa y aportan la superficie fosfolipídica donde se arma la coagulación. Sirven cuando el recuento es muy bajo por falta de producción (quimioterapia, falla medular), por consumo o por dilución, o cuando las plaquetas no funcionan (antiagregantes, bypass). No sirven, y pueden empeorar, cuando la destrucción es inmune (PTI) o hay trombosis por consumo (TIH, PTT). Una dosis de adulto sube el recuento 15 a 25 × 10⁹/L a la hora en un adulto de 70 kg (Canadian Blood Services); menos si hay fiebre, sepsis, esplenomegalia o aloinmunización.",
+ "pk": {
+  "abs": "Intravascular inmediata",
+  "vm": "Se almacenan 7 días a 20 a 24 °C en agitación continua (Canadá)",
+  "met": "Se retiran de la circulación como las propias; el rendimiento baja con fiebre, sepsis, CID, esplenomegalia y anticuerpos anti-HLA",
+  "el": "No aplica"
+ },
+ "ind": [
+  {
+   "i": "Profilaxis en trombocitopenia por falta de producción (quimioterapia, trasplante alogénico de progenitores) sin sangrado",
+   "a": "Transfunde si plaquetas <10.000/µL (AABB 2025, recomendación fuerte). Guía colombiana: <10.000/µL sin factores de riesgo y <20.000/µL con factores de riesgo como fiebre o sangrado menor (GPC 2016, R8). No se recomienda la profilaxis en adultos con trasplante autólogo ni en anemia aplásica (AABB 2025, condicional); en falla medular crónica evita la profilaxis a largo plazo.\nDosis: una dosis de adulto (un pool o una unidad de aféresis); sube el recuento 15 a 25 × 10⁹/L a la hora.",
+   "p": "Profilaxis pediátrica: 10.000/µL en niño hospitalizado no sangrante, crítico, con falla medular o tumor sólido; 20.000/µL si hay factores de riesgo (mucositis, fiebre, sepsis, CID, leucemia promielocítica, anticoagulación) (RCH). Volumen: 10 mL/kg en menores de 15 kg; una unidad en mayores de 15 kg (RCH). Canadian Blood Services: 5 a 10 mL/kg suben 50 a 100 × 10⁹/L en el lactante a término.",
+   "pr": "Adulto: los primeros 15 min a unos 100 mL/h observando, luego más rápido; una dosis suele pasar en cerca de 1 h (Bloodworks). Niños: 10 a 20 mL/kg/h; velocidades mayores (por ejemplo en 30 min) pueden causar reacción (RCH). No se refrigeran: se guardan a 20 a 24 °C en agitación. Terminar dentro de las 4 h desde que salen del banco.",
+   "f": "AABB 2025; GPC MinSalud Colombia 2016; RCH 2023; Canadian Blood Services"
+  },
+  {
+   "i": "Trombocitopenia por consumo sin sangrado mayor (sepsis, UCI, CID)",
+   "a": "Adultos: transfunde si <10.000/µL (AABB 2025, condicional). La guía colombiana para cuidado crítico sin sangrado agudo sugiere considerarla con <20.000/µL (GPC 2016, PP11).",
+   "p": "Neonatos con trombocitopenia por consumo sin sangrado mayor: transfunde si <25.000/µL (AABB 2025, fuerte). Canadian Blood Services: neonato estable <20.000/µL; inestable 30.000 a 50.000/µL; prematuros pueden usar 30.000 a 50.000/µL. Dosis 5 a 10 mL/kg.",
+   "pr": "Adulto: los primeros 15 min a unos 100 mL/h observando, luego más rápido; una dosis suele pasar en cerca de 1 h (Bloodworks). Niños: 10 a 20 mL/kg/h; velocidades mayores (por ejemplo en 30 min) pueden causar reacción (RCH). No se refrigeran: se guardan a 20 a 24 °C en agitación. Terminar dentro de las 4 h desde que salen del banco.",
+   "f": "AABB 2025; GPC MinSalud Colombia 2016; Canadian Blood Services, cap. 13"
+  },
+  {
+   "i": "Dengue con trombocitopenia sin sangrado mayor",
+   "a": "No transfundas plaquetas (AABB 2025, recomendación fuerte): no reduce el sangrado y expone a riesgos. Trata el sangrado mayor si aparece.",
+   "p": "Igual que en adultos (AABB 2025).",
+   "f": "AABB 2025"
+  },
+  {
+   "i": "Antes de procedimientos invasivos",
+   "a": "Umbrales de AABB 2025:\nProcedimiento | Transfundir si plaquetas\nPunción lumbar | <20.000/µL (fuerte)\nCatéter venoso central en sitio compresible | <10.000/µL\nRadiología intervencionista de bajo riesgo | <20.000/µL\nRadiología intervencionista de alto riesgo | <50.000/µL\nCirugía mayor no neuroaxial | <50.000/µL\nGPC Colombia 2016: con ≥50.000/µL (o INR ≤2) se pueden hacer procedimientos invasivos sin hemorragia grave; en cirugía intracraneal, intraocular o neuroaxial y en trombocitopenia grave consulta guías especializadas o hematología. Da la dosis justo antes o durante el procedimiento.",
+   "p": "Umbrales pediátricos (RCH): inyección IM 20.000; catéter central no tunelizado 20.000; punción lumbar 30.000 (50.000 en el estudio inicial de una malignidad); sonda nasogástrica 30.000; catéter tunelizado 50.000; cirugía mayor 50.000; neurocirugía u oftalmología 100.000/µL. No indicada para aspirado de médula ni para canalizar vena periférica. Dosis 10 mL/kg (<15 kg) o una unidad (>15 kg).",
+   "pr": "Adulto: los primeros 15 min a unos 100 mL/h observando, luego más rápido; una dosis suele pasar en cerca de 1 h (Bloodworks). Niños: 10 a 20 mL/kg/h; velocidades mayores (por ejemplo en 30 min) pueden causar reacción (RCH). No se refrigeran: se guardan a 20 a 24 °C en agitación. Terminar dentro de las 4 h desde que salen del banco.",
+   "f": "AABB 2025; GPC MinSalud Colombia 2016; RCH 2023"
+  },
+  {
+   "i": "Sangrado activo con trombocitopenia o disfunción plaquetaria; hemorragia masiva",
+   "a": "En transfusión masiva, un recuento <50.000/µL es valor de alarma (GPC Colombia 2016); la guía europea de trauma sugiere una relación alta de plaquetas:GRE (R25). Dosis: una dosis de adulto y repetir según recuento y clínica.\nNo transfundas en hemorragia intracraneal no quirúrgica con plaquetas >100.000/µL, aunque tome antiagregantes (AABB 2025). En cirugía cardíaca sin trombocitopenia y sin hemorragia mayor tampoco (AABB 2025); la profilaxis tras cirugía cardíaca no tiene sustento (GPC Colombia).",
+   "p": "Metas terapéuticas pediátricas (RCH): sangrado mínimo 30.000; moderado 50.000; grave 75.000; hemorragia intracraneal o retiniana 100.000; protocolo de hemorragia masiva 75.000; sangrado en bypass 100.000/µL. En ECMO mantener >100.000/µL (Canadian Blood Services).",
+   "pr": "Adulto: los primeros 15 min a unos 100 mL/h observando, luego más rápido; una dosis suele pasar en cerca de 1 h (Bloodworks). Niños: 10 a 20 mL/kg/h; velocidades mayores (por ejemplo en 30 min) pueden causar reacción (RCH). No se refrigeran: se guardan a 20 a 24 °C en agitación. Terminar dentro de las 4 h desde que salen del banco.",
+   "f": "GPC MinSalud Colombia 2016; AABB 2025; guía europea de trauma 2023; RCH 2023"
+  },
+  {
+   "i": "Trombocitopenia inmune (PTI), TIH y púrpura trombocitopénica trombótica",
+   "a": "Contraindicación relativa: en PTI, TIH y PTT las plaquetas pueden empeorar el cuadro o aumentar la trombosis (Canadian Blood Services). En PTI solo ante sangrado grave o que amenaza la vida, junto con el tratamiento específico.",
+   "p": "PTI infantil: solo si hay sangrado grave (Canadian Blood Services). No indicadas en trombocitopenia inmune (PTI, TIH, PTT/SHU) para profilaxis (RCH).",
+   "f": "Canadian Blood Services; RCH 2023"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste; la uremia causa disfunción plaquetaria que no se corrige bien con transfusión.",
+  "h": "Sin ajuste; la esplenomegalia reduce el rendimiento.",
+  "e": "Sin ajuste; en trombocitopenia del embarazo sigue umbrales por procedimiento (anestesia neuroaxial: consulta hematología y anestesia).",
+  "l": "Compatible.",
+  "g": "Vigila sobrecarga de volumen."
+ },
+ "ci": [
+  "PTT y TIH salvo sangrado que amenaza la vida (aumenta la trombosis)",
+  "PTI sin sangrado grave",
+  "Dengue sin sangrado mayor",
+  "Profilaxis en cirugía cardíaca sin trombocitopenia"
+ ],
+ "fr": [
+  "Reacción febril no hemolítica",
+  "Reacción alérgica leve (urticaria, prurito)",
+  "Escalofríos"
+ ],
+ "gr": [
+  "Reacción hemolítica aguda por incompatibilidad ABO",
+  "Contaminación bacteriana y sepsis",
+  "TRALI (lesión pulmonar aguda)",
+  "TACO (sobrecarga circulatoria)",
+  "Anafilaxia",
+  "Reacción hemolítica tardía",
+  "Púrpura postransfusional",
+  "EICH asociada a transfusión",
+  "Refractariedad plaquetaria por aloinmunización HLA"
+ ],
+ "it": [
+  [
+   "Antiagregantes (aspirina, clopidogrel, ticagrelor)",
+   "Las plaquetas propias están inhibidas; las transfundidas también se inhiben mientras el fármaco circula"
+  ],
+  [
+   "Otros medicamentos o soluciones con calcio en la misma vía",
+   "No mezclar; usa SSN 0,9 %"
+  ]
+ ],
+ "mon": [
+  "Recuento de plaquetas a la hora de la transfusión (incremento) para detectar refractariedad",
+  "Signos vitales antes de empezar, durante los primeros 15 min y al terminar, y ante cualquier síntoma",
+  "Primeros 15 min a velocidad lenta y con el paciente observado",
+  "Identificación del paciente y de la unidad al pie de la cama",
+  "Balance de líquidos y signos de sobrecarga (disnea, crépitos) en cardiópatas, renales, ancianos y niños pequeños",
+  "Registrar número de unidad y componente en la historia"
+ ],
+ "ant": "No hay antídoto. Ante reacción, detén la transfusión y sigue el recuadro de reacciones transfusionales.",
+ "pre": "Es el componente con más reacciones febriles y con más riesgo de contaminación bacteriana, porque se guarda a temperatura ambiente. Nunca lo refrigeres.\nReacciones transfusionales (Canadian Blood Services 2022). Ante cualquier signo: detén la transfusión, mantén la vía con SSN 0,9 %, verifica al pie de la cama la identidad del paciente y de la unidad, toma signos vitales y avisa al banco de sangre. Luego según el tipo:\n- Febril no hemolítica (sube más de 1 °C o pasa de 38 °C durante la transfusión o hasta 4 h después): acetaminofén; la meperidina se considera si hay escalofríos intensos. Premedicar con acetaminofén o difenhidramina no la previene.\n- Alérgica leve (urticaria, prurito, rubor): antihistamínico; si no hay signos de reacción grave puede reiniciarse a menor velocidad.\n- Anafilaxia: ABC; adrenalina (ver ficha de adrenalina), antihistamínico, corticoide y β2 inhalado.\n- Hemolítica aguda (fiebre, escalofrío, dolor, disnea, hemoglobinuria, hipotensión, oliguria; casi siempre por error de identificación ABO): detén y no reinicies; envía Coombs directo, nuevas pruebas cruzadas, LDH, bilirrubina, haptoglobina, función renal y pruebas de CID; hidrata y vigila.\n- Contaminación bacteriana (fiebre, taquicardia, hipotensión; más con plaquetas): detén, hemocultivos del paciente y cultivo de la unidad, antibiótico empírico y aviso al banco para retirar unidades relacionadas.\n- TACO, sobrecarga circulatoria (disnea, edema pulmonar, presión alta; durante o hasta 12 h después; más en falla cardíaca, renal y extremos de edad): detén, oxígeno y diurético de asa (ver ficha de furosemida).\n- TRALI, lesión pulmonar aguda (hipoxemia y edema pulmonar bilateral no cardiogénico en las primeras 6 h; presión baja, puede haber fiebre): soporte respiratorio; responde mal al diurético, a diferencia de la TACO.\n- Hipotensora por bradicinina (caída de la PAS de 30 mmHg o más, o PAS <80 mmHg; más con IECA): detén y da líquidos IV si hace falta.\n- Tardías: hemolítica tardía (mediana 1 a 2 semanas; ictericia, LDH alta, haptoglobina baja, Coombs positivo), púrpura postransfusional (trombocitopenia grave en 2 semanas; IgIV de primera línea), EICH asociada a transfusión (mortalidad mayor de 90 %; se previene irradiando el componente).",
+ "prep": "Tipos: pool de donantes de sangre total o plaquetas por aféresis, a veces tratadas con psoraleno (inactivación de patógenos). Se almacenan a 20 a 24 °C con agitación continua hasta 7 días; abiertas vencen en 4 h (Canadian Blood Services). Se prefieren ABO idénticas en algunos pacientes, pero se usan ABO compatibles con frecuencia; en mujeres Rh negativo en edad fértil, considera Rh negativo o inmunoglobulina anti-D según el banco de sangre. Volúmenes de referencia: aféresis unos 210 mL, pool unos 270 mL, alícuota pediátrica unos 55 mL (RCH).",
+ "pres": [
+  "Pool de plaquetas (dosis de adulto)",
+  "Plaquetas por aféresis (una unidad es una dosis de adulto)",
+  "Alícuotas pediátricas"
+ ],
+ "com": [
+  "Banco de sangre institucional"
+ ],
+ "pe": [
+  "En dengue sin sangrado mayor no se transfunden plaquetas aunque el recuento esté bajo (AABB 2025).",
+  "Si el recuento no sube a la hora, piensa en refractariedad inmune; si sube a la hora y cae a las 24 h, en consumo (fiebre, sepsis, CID, bazo).",
+  "Punción lumbar: umbral 20.000/µL; catéter central compresible: 10.000/µL."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Metcalf RA y col. Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines (JAMA 2025;334:606-617)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40440268/",
+   "b": "umbrales de plaquetas para profilaxis, consumo, neonatos, dengue, punción lumbar, catéter venoso central, radiología intervencionista, cirugía mayor, cirugía cardíaca y hemorragia intracraneal"
+  },
+  {
+   "t": "Guía de práctica clínica basada en la evidencia para el uso de componentes sanguíneos (adopción), GPC-2016-62 (Ministerio de Salud y Protección Social e IETS, Colombia, dic 2016)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/CA/gpc-completa-componentes-sanguineos.pdf",
+   "b": "umbrales de Hb en medicina general, cuidado crítico, síndrome coronario, posoperatorio y obstetricia; una unidad y reevaluar; plaquetas en quimioterapia, UCI y procedimientos; plasma, crioprecipitado y valores de alarma en transfusión masiva"
+  },
+  {
+   "t": "Rotin L, Mack J. Blood components. Clinical Guide to Transfusion, capítulo 2 (Canadian Blood Services, 2025)",
+   "u": "https://profedu.blood.ca/en/node/120",
+   "b": "contenido y volumen de cada componente, almacenamiento, dosis de plasma y crioprecipitado, incrementos esperados de Hb y plaquetas, umbrales de fibrinógeno"
+  },
+  {
+   "t": "Neonatal and pediatric transfusion. Clinical Guide to Transfusion, capítulo 13 (Canadian Blood Services, actualizado 7 feb 2024)",
+   "u": "https://profedu.blood.ca/en/node/174",
+   "b": "dosis en mL/kg e incrementos esperados en neonatos y niños; umbrales de Hb en prematuros y niños; plaquetas y plasma en neonatos; requisitos especiales"
+  },
+  {
+   "t": "Blood product prescription, Clinical Practice Guidelines (The Royal Children's Hospital Melbourne, actualizado nov 2023)",
+   "u": "https://www.rch.org.au/clinicalguide/guideline_Index/Blood_product_prescription/",
+   "b": "fórmulas y volúmenes pediátricos, velocidades en mL/kg/h, umbrales pediátricos de Hb, plaquetas (profilácticos, terapéuticos y para procedimientos), plasma y crioprecipitado"
+  },
+  {
+   "t": "Typical Rates, Volumes and Duration of Transfusions (Bloodworks Northwest)",
+   "u": "https://bloodworksnw.org/medical-services/transfusion-medicine/rates-volumes-duration-transfusions",
+   "b": "velocidad inicial en los primeros 15 min, velocidad posterior y duración típica de cada componente en adultos y niños"
+  },
+  {
+   "t": "Rossaint R y col. The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36859355/",
+   "b": "meta de Hb 7 a 9 g/dL (R16), ácido tranexámico 1 g en 10 min y 1 g en 8 h (R23), relación plasma:GRE de al menos 1:2 y fibrinógeno o crioprecipitado (R25)"
+  },
+  {
+   "t": "Laureano M, Khandelwal A, Yan M. Transfusion reactions. Clinical Guide to Transfusion, capítulo 10 (Canadian Blood Services, 2022)",
+   "u": "https://profedu.blood.ca/en/node/991032224",
+   "b": "reacciones transfusionales agudas y tardías: definición, tiempo de inicio y manejo"
+  },
+  {
+   "t": "Índice ATC/DDD, grupo B05AX Otros productos sanguíneos (WHO Collaborating Centre for Drug Statistics Methodology)",
+   "u": "https://atcddd.fhi.no/atc_ddd_index/?code=B05AX",
+   "b": "códigos B05AX01 eritrocitos, B05AX02 trombocitos, B05AX03 plasma"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "Hemocomponente: no requiere ajuste por función renal. La disfunción plaquetaria urémica responde mal a la transfusión (considera desmopresina o diálisis).",
+  "f": "Rotin L, Mack J. Clinical Guide to Transfusion (Canadian Blood Services)"
+ }
+}

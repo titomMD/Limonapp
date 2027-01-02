@@ -41,7 +41,7 @@
   }
  ],
  "aj": {
-  "r": "Contraindicada en insuficiencia renal (se acumula y da ictericia, hemólisis y metahemoglobinemia).",
+  "r": "Contraindicada en insuficiencia renal (etiqueta); StatPearls: no usar con TFG <50 mL/min y espaciar a cada 8 a 16 h si la función está levemente disminuida. Se acumula y da ictericia, hemólisis y metahemoglobinemia.",
   "h": "Se ha descrito toxicidad hepática, sobre todo en sobredosis; evitar en hepatopatía.",
   "e": "Sin estudios adecuados en humanos; sin daño fetal en ratas a 50 mg/kg/día. Usar solo si es claramente necesaria.",
   "l": "Sin información sobre paso a la leche; preferir evitar.",
@@ -103,9 +103,14 @@
    "t": "Etiqueta de fenazopiridina tabletas (drugs.com, Genus Lifesciences, rev. jun 2026)",
    "u": "https://www.drugs.com/pro/phenazopyridine-tablets.html",
    "b": "indicación, dosis, límite de 2 días, contraindicaciones, advertencias, sobredosis, embarazo, farmacocinética"
+  },
+  {
+   "t": "Phenazopyridine, StatPearls (NCBI Bookshelf, actualizado 5 feb 2024)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK580545/",
+   "b": "Ajuste por función renal: no usar con TFG <50 mL/min; cada 8 a 16 h con TFG >50 y deterioro leve."
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "G04BX06"
@@ -124,5 +129,22 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "ant": "Metahemoglobinemia: azul de metileno 1 a 2 mg/kg IV o ácido ascórbico 100 a 200 mg VO (etiqueta)."
+ "ant": "Metahemoglobinemia: azul de metileno 1 a 2 mg/kg IV o ácido ascórbico 100 a 200 mg VO (etiqueta).",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "200 mg VO cada 8 h tras las comidas, máximo 2 días. Si la función renal está levemente disminuida (TFG >50), espacia a cada 8 a 16 h."
+   },
+   {
+    "de": 0,
+    "a": 50,
+    "d": "No usar: contraindicada en insuficiencia renal (se acumula y causa metahemoglobinemia, hemólisis, ictericia y más daño renal). Alivia los síntomas con analgésico y trata la causa.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta la contraindica en insuficiencia renal sin dar cifra; el corte de 50 es de StatPearls. En el anciano, piensa en la caída de la función renal con la edad; suspende si la piel o las escleras se ponen amarillas.",
+  "f": "Etiqueta de fenazopiridina (drugs.com); StatPearls: Phenazopyridine (2024)"
+ }
 }

@@ -129,7 +129,7 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta y el resumen de Drugs.com no dan tabla de ajuste renal. Otras fuentes alargan el intervalo a cada 6 a 12 h con depuración 10 a 50 mL/min y cada 12 a 24 h con <10 mL/min (sin verificar). Se elimina por hemodiálisis, no por diálisis peritoneal: dar la dosis después de la sesión.",
+  "r": "La etiqueta FDA no da tabla de ajuste renal. Guías institucionales:\nDepuración (mL/min) | Einstein 2022 | All-Wales 2024\n30 o más | Dosis habitual | Dosis habitual\n10 a 29 | Dosis habitual cada 8 h | >20 habitual; 10 a 20, 250 mg a 2 g cada 6 h\nMenos de 10 | Dosis habitual cada 12 h | 250 mg a 1 g cada 6 h\nHemodiálisis | Dosis habitual cada 12 h, después de la sesión | \nTRRC | Dosis habitual cada 6 a 8 h | \nSe elimina por hemodiálisis, no por diálisis peritoneal.",
   "h": "Sin ajuste.",
   "e": "Categoría B de la FDA: sin daño en animales y sin estudios controlados en mujeres; úsala solo si es necesaria.",
   "l": "Pasa a la leche; se considera compatible (otras fuentes).",
@@ -201,9 +201,19 @@
    "t": "Prevent Group B Strep: esquemas antibióticos intraparto (CDC, basado en la guía 2010)",
    "u": "https://www2.cdc.gov/vaccines/m/gbs3/antibiotics.html",
    "b": "profilaxis intraparto y esquema de latencia en ruptura prematura de membranas"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
+  },
+  {
+   "t": "Antimicrobial Dosing in Adults with Renal Impairment (All-Wales Antimicrobial Pharmacists' Group, 4.ª versión, ene 2024)",
+   "u": "https://beta-icc.gig.cymru/app/uploads/sites/2/2025/05/Antimicrobial-dosing-in-renal-impairment.pdf",
+   "b": "Ajuste renal por depuración (Cockcroft-Gault) de antimicrobianos en adultos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CA01"
@@ -242,5 +252,28 @@
   "mas": 10,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Reconstituir el polvo con agua estéril para inyección según el volumen del frasco (inserto del fabricante). IV directa en 3 a 5 min (dosis de hasta 500 mg) o 10 a 15 min (1 a 2 g); para infusión diluir en SSN 0,9 %, que es la solución más estable; en dextrosa se degrada más rápido (otras fuentes; sin verificar). Inyecciones IV rápidas pueden causar convulsiones. No mezclar con aminoglucósidos en el mismo frasco (los inactiva)."
+ "prep": "Reconstituir el polvo con agua estéril para inyección según el volumen del frasco (inserto del fabricante). IV directa en 3 a 5 min (dosis de hasta 500 mg) o 10 a 15 min (1 a 2 g); para infusión diluir en SSN 0,9 %, que es la solución más estable; en dextrosa se degrada más rápido (otras fuentes; sin verificar). Inyecciones IV rápidas pueden causar convulsiones. No mezclar con aminoglucósidos en el mismo frasco (los inactiva).",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (p. ej. 1 a 2 g IV cada 4 a 6 h; meningitis o endocarditis 2 g cada 4 h)."
+   },
+   {
+    "de": 10,
+    "a": 30,
+    "d": "Guía Einstein 2022: la dosis habitual cada 8 h. Guía galesa 2024: dosis habitual si >20 mL/min; con 10 a 20 mL/min, 250 mg a 2 g cada 6 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Guía Einstein 2022: la dosis habitual cada 12 h. Guía galesa 2024: 250 mg a 1 g cada 6 h."
+   }
+  ],
+  "hd": "Hemodiálisis: la dosis habitual cada 12 h, dada después de la sesión (Einstein 2022). Se retira por hemodiálisis, no por diálisis peritoneal.",
+  "trrc": "Terapia de reemplazo renal continua: la dosis habitual cada 6 a 8 h (Einstein 2022).",
+  "nota": "La etiqueta FDA no da tabla de ajuste; las cifras son de guías institucionales de uso prudente de antimicrobianos. En infección grave (meningitis, endocarditis) la primera dosis va completa.",
+  "f": "Guía de dosificación renal Einstein/Montefiore 2022; All-Wales 2024"
+ }
 }

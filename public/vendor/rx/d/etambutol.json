@@ -45,9 +45,9 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Infección por Mycobacterium avium complex (MAC) pulmonar o diseminada (uso fuera de etiqueta, según ATS/ERS/ESCMID/IDSA y guías de VIH)",
-   "a": "15 mg/kg VO al día con un macrólido y una rifamicina; en esquemas de 3 veces por semana para enfermedad nodular, 25 mg/kg 3 veces por semana (sin verificar en la fuente original).",
-   "f": "Guías de micobacterias no tuberculosas ATS/ERS/ESCMID/IDSA 2020 (sin abrir aquí)"
+   "i": "Enfermedad pulmonar por micobacterias no tuberculosas: Mycobacterium avium complex (MAC) y M. kansasii (uso fuera de etiqueta, según ATS/ERS/ESCMID/IDSA 2020)",
+   "a": "MAC pulmonar, esquema de 3 fármacos con un macrólido (azitromicina 250 a 500 mg al día o claritromicina 500 mg cada 12 h) y una rifamicina:\n- Diario (enfermedad cavitaria o grave): etambutol 15 mg/kg VO al día.\n- 3 veces por semana (enfermedad nodular bronquiectásica no cavitaria): 25 mg/kg 3 veces por semana.\n- Duración: al menos 12 meses después de negativizar el cultivo.\nM. kansasii sensible a rifampicina: etambutol 15 mg/kg al día con rifampicina y un macrólido o isoniazida.\nFalla renal: alargar el intervalo (por ejemplo, 15 a 25 mg/kg 3 veces por semana).",
+   "f": "Guía ATS/ERS/ESCMID/IDSA 2020 de micobacterias no tuberculosas (tabla 3)"
   }
  ],
  "aj": {
@@ -85,7 +85,7 @@
   "Combinación a dosis fijas HRZE (etambutol 275 mg) del programa de TB"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -109,9 +109,14 @@
    "t": "Tuberculosis treatment guidelines, ajuste renal (Texas DSHS, basado en ATS/CDC/IDSA 2016)",
    "u": "https://www.dshs.texas.gov/sites/default/files/RLHO-Region2%263/tuberculosis-treatment-guidelines.pdf",
    "b": "20 a 25 mg/kg 3 veces por semana con depuración <30 mL/min y hemodiálisis"
+  },
+  {
+   "t": "Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline (Daley CL y col., Eur Respir J 2020)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8375621/",
+   "b": "etambutol 15 mg/kg al día o 25 mg/kg 3 veces por semana, ajuste renal por intervalo, duración de 12 meses tras cultivo negativo"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del nombre químico (etilendiimino)-di-1-butanol: «etam» de etilendiamina y «butol» de butanol.",
  "pk": {
   "abs": "Oral buena (alrededor de 75 a 80 %, sin verificar); pico en 2 a 4 h (etiqueta). La comida no la afecta de forma importante.",
@@ -139,5 +144,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual diaria."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "20 a 25 mg/kg 3 veces por semana, no a diario."
+   }
+  ],
+  "hd": "Hemodiálisis: 20 a 25 mg/kg 3 veces por semana, después de la sesión.",
+  "nota": "Se acumula en falla renal y aumenta el riesgo de neuritis óptica: vigila agudeza visual y colores. La etiqueta pide ajustar por niveles séricos. Dosis por peso magro.",
+  "f": "ATS/CDC/IDSA 2016 (Texas DSHS)"
  }
 }

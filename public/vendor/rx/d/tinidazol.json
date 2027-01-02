@@ -112,7 +112,7 @@
   ],
   [
    "Disulfiram",
-   "Psicosis; no usar en las 2 semanas siguientes al disulfiram (sin verificar en esta etiqueta)"
+   "Con metronidazol más disulfiram hubo reacciones psicóticas en alcohólicos; aunque no se han descrito con tinidazol, no darlo si tomó disulfiram en las últimas 2 semanas (etiqueta)."
   ],
   [
    "Warfarina",
@@ -128,7 +128,7 @@
   ],
   [
    "Litio, ciclosporina, tacrolimus, fluorouracilo",
-   "Pueden subir sus niveles (sin verificar en esta etiqueta)"
+   "Datos con metronidazol: puede subir el litio (medir litio y creatinina a los pocos días), subir ciclosporina y tacrolimus (vigilar toxicidad) y bajar la depuración del fluorouracilo (vigilar toxicidad); se desconoce si el tinidazol hace lo mismo (etiqueta)."
   ]
  ],
  "pres": [
@@ -148,7 +148,7 @@
    "b": "todas las indicaciones y dosis en adultos y niños mayores de 3 años, trituración, hemodiálisis, contraindicaciones, advertencia en recuadro, farmacocinética, interacciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral completa; la comida retrasa el pico 2 h y lo baja 10 % sin cambiar la biodisponibilidad",
   "vm": "12 a 14 h (4,9 h durante hemodiálisis)",
@@ -173,5 +173,11 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste, incluso con depuración <22 mL/min.",
+  "f": "Etiqueta FDA (DailyMed)",
+  "hd": "Hemodiálisis: si la dosis se da el mismo día antes de la sesión, da media dosis adicional al terminar."
  }
 }

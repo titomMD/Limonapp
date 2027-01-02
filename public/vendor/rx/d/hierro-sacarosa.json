@@ -68,9 +68,11 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Anemia ferropénica sin enfermedad renal cuando el hierro oral falla, no se tolera o se necesita reponer rápido (embarazo de 2.º o 3.er trimestre, posparto, preoperatorio, enfermedad inflamatoria intestinal) (uso fuera de etiqueta FDA)",
-   "a": "Se usan 100 a 200 mg IV por sesión, 1 a 3 veces por semana, hasta completar el déficit calculado (fórmula de Ganzoni: déficit en mg = peso en kg × [Hb meta menos Hb actual en g/dL] × 2,4 + 500 mg de depósito) (sin verificar).",
-   "f": "Sin verificar"
+   "i": "Déficit de hierro sin enfermedad renal cuando se necesita reponer rápido, el hierro oral no se tolera o no se cumple, o en enfermedad inflamatoria intestinal activa con hierro oral ineficaz (indicación aprobada en Europa; fuera de etiqueta FDA). Se usa en embarazo desde el segundo trimestre, posparto y preoperatorio",
+   "a": "Dosis acumulada por la fórmula de Ganzoni (no superarla):\nDéficit de hierro (mg) = peso (kg) × (Hb meta − Hb actual en g/dL) × 2,4 + depósito.\n- Peso ≥35 kg: Hb meta 15 g/dL y depósito 500 mg.\n- Peso <35 kg: Hb meta 13 g/dL y depósito 15 mg/kg.\nEjemplo de la ficha: 70 kg con Hb 9 g/dL = 75 mL (1.500 mg).\nAdministración: 100 a 200 mg por sesión, 1 a 3 veces por semana, hasta completar el total. Máximo 200 mg por dosis.",
+   "p": "Ficha europea: no recomendado en niños (no estudiado adecuadamente). La etiqueta FDA solo lo aprueba en niños de 2 años o más con enfermedad renal crónica (ver arriba).",
+   "pr": "Inyección IV lenta sin diluir a 1 mL/min (máximo 10 mL = 200 mg). Perfusión solo en NaCl 0,9 % inmediatamente antes de usar: 50 mg en máximo 50 mL en al menos 8 min; 100 mg en máximo 100 mL en al menos 15 min; 200 mg en máximo 200 mL en al menos 30 min. Con reanimación disponible y observar 30 min tras cada dosis.",
+   "f": "Ficha técnica de Venofer (AEMPS CIMA)"
   }
  ],
  "aj": {
@@ -109,7 +111,7 @@
   "Ampolla o vial 100 mg/5 mL (20 mg/mL de hierro elemental)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -118,9 +120,14 @@
    "t": "Etiqueta de Venofer (hierro sacarosa) inyectable (DailyMed, American Regent, revisión 3/2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b998ef36-81fa-40a1-9cd1-6d6156f91564",
    "b": "indicación, dosis por tipo de ERC en adultos y niños, administración, dilución, contraindicación, advertencias, embarazo, lactancia, vida media, presentación"
+  },
+  {
+   "t": "Venofer 20 mg/mL, ficha técnica (AEMPS CIMA)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/64000/FT_64000.html",
+   "b": "Indicaciones europeas, fórmula de Ganzoni, dosis máxima y perfusión"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Sacarosa» (del latín «saccharum», azúcar): el hierro férrico va recubierto por un complejo de sacarosa que lo libera despacio.",
  "pk": {
   "abs": "Solo IV",
@@ -151,5 +158,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal; aprobada en enfermedad renal crónica, con o sin diálisis (en hemodiálisis se da durante la sesión).",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

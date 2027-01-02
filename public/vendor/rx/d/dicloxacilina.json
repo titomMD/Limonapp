@@ -50,8 +50,8 @@
   },
   {
    "i": "Continuación oral tras tratamiento IV de infecciones graves por MSSA (osteomielitis, artritis séptica)",
-   "a": "No es tratamiento inicial de infecciones graves (etiqueta). Para continuar se usan dosis de infección grave: 250 a 500 mg VO cada 6 h según la etiqueta y la guía de piel. Dosis mayores para hueso son práctica local (sin verificar).",
-   "p": "25 a 50 mg/kg/día en 4 dosis (IDSA 2014, piel); dosis mayores para hueso, sin verificar.",
+   "a": "No es tratamiento inicial de infecciones graves: la etiqueta dice que en infecciones graves que amenazan la vida no se debe depender de la vía oral para iniciar.\nPara continuar por vía oral, la etiqueta da la dosis de infección grave: 250 mg VO cada 6 h; la guía IDSA de piel usa 500 mg cada 6 h. Ni la etiqueta ni la guía de piel dan una dosis propia para hueso o articulación: decide la dosis y la duración con infectología.",
+   "p": "Etiqueta (menores de 40 kg): infección grave 25 mg/kg/día en 4 dosis. IDSA 2014 (piel): 25 a 50 mg/kg/día en 4 dosis. No hay una dosis propia para hueso en estas fuentes: decide con infectología pediátrica.",
    "f": "Etiqueta FDA (DailyMed); IDSA 2014"
   }
  ],
@@ -101,7 +101,7 @@
   "Polvo para suspensión oral 62,5 mg/5 mL (otras fuentes)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -115,9 +115,14 @@
    "t": "Guía IDSA de infecciones de piel y tejidos blandos (Clin Infect Dis 2014;59:e10)",
    "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
    "b": "dosis de impétigo e infección de piel por MSSA en adultos y niños"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CF01"
@@ -148,5 +153,10 @@
   "Es la alternativa oral a la cefalexina para MSSA, pero se absorbe peor y debe tomarse en ayunas cada 6 h, lo que dificulta la adherencia.",
   "La dosis de la etiqueta es más baja que la que usan las guías; la IDSA usa 500 mg cada 6 h en piel.",
   "No cubre SAMR: si sospechas SAMR de la comunidad, usa trimetoprim-sulfametoxazol, doxiciclina o clindamicina."
- ]
+ ],
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste habitual (eliminación renal y hepática; la guía Einstein 2022 no la ajusta). La etiqueta sugiere considerar una dosis total menor y medir niveles en falla renal grave. No se retira por hemodiálisis ni diálisis peritoneal.",
+  "f": "Etiqueta FDA (DailyMed); guía Einstein/Montefiore 2022"
+ }
 }

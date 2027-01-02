@@ -33,7 +33,7 @@
   }
  ],
  "aj": {
-  "r": "Dosis inicial de 1 mg al día en cualquier grado de falla renal y titulación conservadora; los metabolitos se eliminan menos (etiqueta).",
+  "r": "Dosis inicial de 1 mg al día en cualquier grado de falla renal y titulación conservadora; los metabolitos se eliminan menos (etiqueta). TFGe menor de 60: precaución; menor de 30: evitar (Hahr y Molitch 2015).",
   "h": "Sin recomendación específica en la etiqueta; usa con cautela por riesgo de hipoglucemia.",
   "e": "No hay riesgo claro de malformaciones con los datos disponibles, pero cruza la placenta y causa hipoglucemia neonatal: suspéndela al menos 2 semanas antes de la fecha probable de parto (etiqueta).",
   "l": "Se desconoce si pasa a la leche humana (pasa en ratas); si se usa, vigila en el lactante hipoglucemia (temblor, mala succión, convulsiones, somnolencia) (etiqueta).",
@@ -99,9 +99,14 @@
    "t": "Etiqueta de glimepirida tabletas (DailyMed, Micro Labs/Bryant Ranch, jun 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4513181-4558-4d9a-851b-acf7e3eda25a",
    "b": "indicación, dosis, ajuste renal, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría, farmacocinética"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Gli-» por glucosa, prefijo de las sulfonilureas hipoglucemiantes; «-mepirida» por su grupo pirrolidina metilado.",
  "pk": {
   "abs": "Completa; pico a las 2 a 3 h",
@@ -129,5 +134,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Inicia con 1 mg al día y titula con cautela según glucemia en ayunas (etiqueta)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar (Hahr y Molitch 2015): riesgo de hipoglucemia prolongada por acumulación de metabolitos.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta pide 1 mg al día de inicio en cualquier grado de falla renal; los cortes de 60 y 30 son de la revisión de Hahr y Molitch.",
+  "f": "Etiqueta FDA (DailyMed); Hahr y Molitch 2015"
  }
 }

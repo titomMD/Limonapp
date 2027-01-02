@@ -44,14 +44,14 @@
    "f": "Etiqueta FDA (Corlanor, Amgen)"
   },
   {
-   "i": "Angina estable crónica en ritmo sinusal con frecuencia ≥70 lpm que no tolera o no se controla con betabloqueador (indicación aprobada por la EMA; fuera de etiqueta en Estados Unidos)",
-   "a": "Habitual 5 mg cada 12 h, hasta 7,5 mg cada 12 h; 2,5 mg cada 12 h en ≥75 años (sin verificar).",
-   "f": "EMA (sin verificar)"
+   "i": "Angina estable crónica en ritmo sinusal con frecuencia en reposo ≥70 lpm que no tolera o no se controla con betabloqueador (indicación aprobada por la EMA; fuera de etiqueta en Estados Unidos)",
+   "a": "Inicio no mayor de 5 mg VO cada 12 h con comida (menores de 75 años). Tras 3 a 4 semanas, si sigue sintomático, tolera la dosis y la frecuencia en reposo sigue >60 lpm, subir a 7,5 mg cada 12 h (máximo). Si la frecuencia baja de 50 lpm en reposo o hay síntomas de bradicardia (mareo, fatiga, hipotensión), bajar la dosis, incluso a 2,5 mg cada 12 h. En 75 años o más considerar inicio con 2,5 mg cada 12 h. Suspender si no mejora la angina en 3 meses. Contraindicada si la frecuencia en reposo previa es <70 lpm.",
+   "f": "Ficha técnica EMA (Procoralan)"
   },
   {
-   "i": "Taquicardia sinusal inapropiada y síndrome de taquicardia postural ortostática (uso fuera de etiqueta, según consensos de arritmias)",
-   "a": "2,5 a 7,5 mg cada 12 h (sin verificar).",
-   "f": "Consensos de arritmias (sin verificar)"
+   "i": "Taquicardia sinusal inapropiada y síndrome de taquicardia postural ortostática hiperadrenérgico (uso fuera de etiqueta)",
+   "a": "Taquicardia sinusal inapropiada: 5 mg VO cada 12 h (ensayo aleatorizado cruzado de Cappato 2012: bajó la frecuencia en reposo de 88 a 76 lpm y eliminó más del 70 % de los síntomas, sin efectos cardiovasculares adversos).\nPOTS hiperadrenérgico: un ensayo cruzado pequeño (Taub 2021) mostró menor frecuencia y mejor calidad de vida sin bradicardia ni hipotensión; usa la titulación de la etiqueta (máximo 7,5 mg cada 12 h).",
+   "f": "Cappato, J Am Coll Cardiol 2012; Taub, J Am Coll Cardiol 2021"
   }
  ],
  "aj": {
@@ -108,7 +108,7 @@
   "Solución oral 5 mg/5 mL (1 mg/mL) (otra presentación)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -117,9 +117,24 @@
    "t": "Corlanor (ivabradina), información para prescribir (Amgen, etiqueta FDA vigente)",
    "u": "https://www.pi.amgen.com/~/media/amgen/repositorysites/pi-amgen-com/corlanor/corlanor_pi_hcp.pdf",
    "b": "indicaciones adulto y pediátrica, titulación por frecuencia, contraindicaciones, advertencias, interacciones, renal, hepático, embarazo, lactancia, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Procoralan (ivabradina), ficha técnica, anexo del procedimiento del artículo 20 (EMA)",
+   "u": "https://www.ema.europa.eu/documents/referral/procoralan-article-20-procedure-annex-iii_es.pdf",
+   "b": "posología en angina estable: inicio 5 mg cada 12 h, subir a 7,5 mg a las 3 a 4 semanas, reducción por bradicardia, 2,5 mg en ≥75 años, suspender a los 3 meses sin mejoría, contraindicación con frecuencia <70 lpm"
+  },
+  {
+   "t": "Cappato R y cols. Clinical efficacy of ivabradine in inappropriate sinus tachycardia. J Am Coll Cardiol 2012;60:1323",
+   "u": "https://doi.org/10.1016/j.jacc.2012.06.031",
+   "b": "5 mg cada 12 h en taquicardia sinusal inapropiada"
+  },
+  {
+   "t": "Taub PR y cols. Randomized trial of ivabradine in hyperadrenergic POTS. J Am Coll Cardiol 2021;77:861",
+   "u": "https://doi.org/10.1016/j.jacc.2020.12.029",
+   "b": "beneficio en frecuencia y calidad de vida en POTS hiperadrenérgico"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Ivabradina»: el sufijo «-bradina» alude a bradi- (del griego bradys, lento), porque su único efecto buscado es bajar la frecuencia cardíaca.",
  "pk": {
   "abs": "Biodisponibilidad ≈40 %; pico en ≈1 h en ayunas; la comida aumenta la exposición 20 a 40 % (tomar con comida)",
@@ -150,5 +165,20 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 15,
+    "d": "Dosis habitual (sin ajuste con depuración de 15 a 60 mL/min)."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Sin datos: la etiqueta no da dosis; usa con precaución (ficha europea)."
+   }
+  ],
+  "f": "Etiqueta FDA (Corlanor); ficha EMA (Procoralan)"
  }
 }

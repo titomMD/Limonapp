@@ -23,7 +23,7 @@
   "iv",
   "im",
   "sc",
-  "inh"
+  "nasal"
  ],
  "al": [
   "alto_riesgo"
@@ -40,8 +40,8 @@
   {
    "i": "Reversión de la depresión por opioides (incluida la respiratoria) y diagnóstico de sobredosis de opioides sospechada o conocida",
    "a": "Sobredosis: 0,4 a 2 mg IV, repetible cada 2 a 3 min. Si no hay respuesta tras 10 mg, cuestiona que sea intoxicación por opioides. Si no hay vía IV, usa IM o SC. Nasal (Narcan 4 mg): un atomizador en una fosa nasal; si no despierta, repite cada 2 a 3 min.",
-   "p": "Sobredosis: 0,01 mg/kg IV; si no hay mejoría, una segunda dosis de 0,1 mg/kg. Sin vía IV: IM o SC en dosis divididas (la AAP no recomienda IM ni SC porque la absorción puede ser errática).",
-   "f": "Etiqueta FDA (DailyMed, inyectable y nasal)",
+   "p": "Sobredosis: 0,01 mg/kg IV; si no hay mejoría, una segunda dosis de 0,1 mg/kg. Sin vía IV: IM o SC en dosis divididas (la AAP no recomienda IM ni SC porque la absorción puede ser errática).\nRCH Melbourne (oct 2022), por efecto a tratar: reanimación, 10 mcg/kg (0,01 mg/kg; máximo 400 mcg por dosis); sedación excesiva, 2 mcg/kg (máximo 200 mcg); vigilar al menos 4 h tras la naloxona porque su semivida es de 30 a 60 min.",
+   "f": "Etiqueta FDA (DailyMed, inyectable y nasal); RCH Melbourne (oct 2022)",
    "pr": "IV directa sin diluir (0,4 mg/mL). Nasal: un atomizador de 4 mg en una fosa nasal con el paciente acostado boca arriba; si hay que repetir, usa un atomizador nuevo y alterna la fosa nasal."
   },
   {
@@ -53,8 +53,14 @@
     "hi": 0.01,
     "int": "IV por incremento, cada 2 a 3 min, posoperatorio"
    },
-   "f": "Etiqueta FDA (DailyMed)",
-   "pr": "Para titular, se puede diluir 0,4 mg (1 mL) en 9 mL de solución salina (0,04 mg/mL) y dar 2,5 a 5 mL por vez (otras fuentes)."
+   "f": "Etiqueta FDA (DailyMed); guía SESLHD 2025",
+   "pr": "Para dosis pequeñas, diluye 0,4 mg (1 mL) hasta 10 mL con SSN 0,9 % (0,04 mg/mL = 40 mcg/mL); 2,5 a 5 mL equivalen a 0,1 a 0,2 mg, la dosis de la etiqueta cada 2 a 3 min. En ancianos, frágiles, insuficiencia renal o hepática y cuidados paliativos pueden usarse incrementos de 0,04 mg (guía SESLHD 2025)."
+  },
+  {
+   "i": "Efectos adversos leves por opioides en niños: prurito o retención urinaria (uso fuera de etiqueta)",
+   "a": "Las fuentes revisadas no dan una pauta de adulto para esta indicación.",
+   "p": "1 mcg/kg IV (máximo 100 mcg por dosis) (RCH Melbourne). Dosis baja que busca quitar el efecto adverso sin revertir la analgesia.",
+   "f": "RCH Melbourne (oct 2022)"
   },
   {
    "i": "Neonato con depresión por opioides",
@@ -69,10 +75,10 @@
   },
   {
    "i": "Infusión continua (cuando el opioide dura más que la naloxona)",
-   "a": "Diluye 2 mg en 500 mL de solución salina 0,9 % o dextrosa al 5 % (0,004 mg/mL). Usa la mezcla dentro de 24 h. Titula la velocidad según la respuesta. La razón y la velocidad habituales de la infusión son de otras fuentes.",
+   "a": "Por hora, dos tercios de la dosis en bolo que logró revertir la depresión respiratoria (Goldfrank 1986): por ejemplo, si revirtió con 0,6 mg, infundir 0,4 mg/h, y titular según la respuesta. En el estudio, voluntarios recibieron bolos de 2 o 4 mg seguidos de 1,5 o 3 mg/h.\nPreparación de la etiqueta: 2 mg en 500 mL de NaCl 0,9 % o DAD 5 % (0,004 mg/mL); usar la mezcla dentro de 24 h.\nVigilar por si reaparece la depresión al suspender, sobre todo con opioides de acción larga (metadona, parche de fentanilo) o con buprenorfina.",
    "p": "La etiqueta no da una pauta pediátrica de infusión; titula con la misma dilución según la respuesta.",
-   "f": "Etiqueta FDA (DailyMed)",
-   "pr": "2 mg en 500 mL de solución salina 0,9 % o dextrosa al 5 % (0,004 mg/mL); úsala en 24 h. No la mezcles con soluciones alcalinas ni con preparaciones con bisulfito o metabisulfito (otras fuentes)."
+   "f": "Etiqueta FDA (DailyMed); Goldfrank 1986 (Ann Emerg Med)",
+   "pr": "2 mg en 500 mL de solución salina 0,9 % o dextrosa al 5 % (0,004 mg/mL); úsala en 24 h. No la mezcles con preparaciones con bisulfito o metabisulfito, aniones de cadena larga o alto peso molecular, ni con soluciones de pH alcalino (etiqueta)."
   },
   {
    "i": "Adyuvante en choque séptico",
@@ -82,7 +88,7 @@
   }
  ],
  "aj": {
-  "r": "Sin ajuste en la etiqueta.",
+  "r": "Sin ajuste en la etiqueta; no estudiada en falla renal: precaución y titula por respuesta.",
   "h": "Sin ajuste en la etiqueta.",
   "e": "Cruza la placenta y puede precipitar abstinencia en el feto y en la madre dependiente. Úsala en el embarazo solo si es claramente necesaria; no la retengas si hay una sobredosis que pone en riesgo la vida.",
   "l": "Casi no se absorbe por vía oral, así que es poco probable que afecte al lactante (etiqueta de la presentación de 10 mg).",
@@ -146,7 +152,8 @@
  "pe": [
   "Apunta a respirar, no a despertar del todo: titula con dosis pequeñas, sobre todo si hay dependencia.",
   "El efecto dura menos que el de muchos opioides: vigila y repite.",
-  "No sustituye la ventilación: da oxígeno y soporte de vía aérea."
+  "No sustituye la ventilación: da oxígeno y soporte de vía aérea.",
+  "Con buprenorfina la reversión necesita dosis más altas y puede ser incompleta (Manual MSD)."
  ],
  "v": {
   "d": 1,
@@ -163,9 +170,29 @@
    "t": "Etiqueta de naloxona nasal (Narcan 4 mg) (DailyMed, Emergent Devices Inc., Aug 17, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0ebc83d-2892-40de-bc0a-775ce90b30db",
    "b": "instrucciones de uso por vía nasal"
+  },
+  {
+   "t": "Management of the paediatric patient receiving opioids (Royal Children's Hospital Melbourne, oct 2022)",
+   "u": "https://rch.org.au/rchcpg/hospital_clinical_guideline_index/Management_of_the_paediatric_patient_receiving_opioids/",
+   "b": "naloxona en niños según el efecto adverso y vigilancia tras opioides"
+  },
+  {
+   "t": "Goldfrank L y col. A dosing nomogram for continuous infusion intravenous naloxone (Ann Emerg Med 1986;15:566-70)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/3963538/",
+   "b": "infusión por hora de dos tercios del bolo que revirtió"
+  },
+  {
+   "t": "Analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://msdmanuals.com/professional/multimedia/table/opioid-analgesics",
+   "b": "vías y comentarios por opioide; nalbufina en dosis baja para prurito; reversión de buprenorfina"
+  },
+  {
+   "t": "Naloxone for treatment of opioid induced over-sedation and respiratory depression (SESLHDMG/142, South Eastern Sydney LHD, v2.0, 18 ago 2025)",
+   "u": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDMG%20142%20Medicine%20Guideline%20-%20Naloxone%20for%20treatment%20of%20opioid%20induced%20over-sedation%20and%20respiratory%20depression.pdf",
+   "b": "Dilución 400 mcg en 10 mL (40 mcg/mL); 100 a 200 mcg cada 2 a 3 min; incrementos de 40 mcg en frágiles"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "V03AB15"
@@ -183,5 +210,10 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "La etiqueta no da ajuste por función renal; no se ha estudiado bien en falla renal, así que usa con precaución y titula por respuesta.",
+  "f": "Etiqueta de naloxona clorhidrato inyectable (DailyMed, Hospira, Inc., May 27, 2026)"
  }
 }

@@ -1,0 +1,192 @@
+{
+ "id": "antimoniato-de-meglumina",
+ "n": "Antimoniato de meglumina",
+ "g": [
+  "Antimoniato de meglumina",
+  "antimoniato de N-metilglucamina",
+  "Glucantime",
+  "antimonial pentavalente",
+  "meglumine antimoniate"
+ ],
+ "atc": [
+  "P01CB01"
+ ],
+ "cl": "Antimonial pentavalente (antileishmaniásico)",
+ "mc": "antimonial",
+ "us": [
+  "parasitos"
+ ],
+ "es": [
+  "infecto",
+  "derma",
+  "pediatria",
+  "medint",
+  "orl",
+  "famil"
+ ],
+ "via": [
+  "im",
+  "iv",
+  "topica"
+ ],
+ "al": [
+  "qt",
+  "cardiotox",
+  "hepatotox",
+  "nefrotox",
+  "teratogeno"
+ ],
+ "et": "«Antimonio» viene del latín medieval antimonium (origen discutido); «meglumina» es contracción de N-metilglucamina, el azúcar aminado al que va unido. «Glucantime» junta glucamina y antimonio.",
+ "mech": "El antimonio pentavalente (Sb5+) se reduce en parte a Sb3+ dentro del macrófago y del amastigote. Inhibe enzimas de la glucólisis y de la oxidación de ácidos grasos del parásito y altera su equilibrio redox (tripanotión), con caída del ATP. Actúa sobre los amastigotes de Leishmania dentro de los macrófagos.",
+ "pk": {
+  "abs": "Buena por vía IM: pico de Sb ≈10 mg/L a 1 a 2 h tras 10 mg Sb/kg",
+  "vm": "Fase rápida de horas; el Sb3+ tiene tiempo medio de residencia de ≈3 días",
+  "met": "Pequeña reducción hepática de Sb5+ a Sb3+",
+  "el": "Renal: >80 % sin cambios en 6 h; leve acumulación con dosis diarias"
+ },
+ "ind": [
+  {
+   "i": "Leishmaniasis cutánea, tratamiento sistémico (lesiones múltiples, >900 mm², en cara o articulaciones, o falla del tratamiento local)",
+   "a": "20 mg de Sb5+/kg/día IM o IV en una sola dosis diaria por 20 días (OPS 2022 y ficha técnica). La OPS acepta 10 días para L. braziliensis o L. panamensis. Máximo 3 ampollas (15 mL) al día (MinSalud y OPS).\nCálculo: mL al día = peso en kg × 20 ÷ 81 (cada mL tiene 81 mg de Sb5+).\nEn Colombia es de primera línea; la guía nacional sigue la respuesta clínica a los 45, 90 y 180 días.",
+   "p": "Igual que adultos: 20 mg Sb5+/kg/día por 20 días (OPS 2022; ficha técnica). MinSalud: en menores de 10 kg los antimoniales son segunda línea y solo en mayores de 18 meses; en niños la miltefosina es primera línea en la cutánea.",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 24 h (mg de Sb5+; para mL dividir entre 81)",
+    "maxd": "3 ampollas (15 mL) al día"
+   },
+   "pr": "IM profunda en glúteo, alternando sitios (la ficha española solo autoriza IM). La guía colombiana y la OPS aceptan IV; diluida y lenta según el protocolo local.",
+   "f": "OPS 2022 (Rev Panam Salud Publica 2023;47:e43); MinSalud Colombia 2023; ficha técnica Glucantime (AEMPS, 07/2026)"
+  },
+  {
+   "i": "Leishmaniasis cutánea, tratamiento intralesional (1 a 3 lesiones ≤900 mm², fuera de cabeza y zonas periarticulares)",
+   "a": "OPS 2022: 1 a 5 mL por lesión infiltrando toda la úlcera, cada 3 a 7 días, 3 a 5 infiltraciones; máximo 15 mL al día. MinSalud 2023: 3 a 5 mL cubriendo toda la úlcera una vez por semana, 3 a 5 infiltraciones según la respuesta.",
+   "p": "La OPS la recomienda para adultos; en niños la guía prefiere miltefosina, paromomicina o termoterapia.",
+   "pr": "Infiltración con aguja fina desde el borde de la lesión hasta que blanquee toda la úlcera; seguir la guía colombiana de terapia intralesional.",
+   "f": "OPS 2022; MinSalud Colombia 2023"
+  },
+  {
+   "i": "Leishmaniasis mucosa o mucocutánea",
+   "a": "20 mg Sb5+/kg/día IM o IV en dosis única diaria por 30 días (OPS 2022) o 28 días (MinSalud y ficha técnica). La OPS recomienda agregar pentoxifilina 400 mg VO cada 8 h por 30 días. Máximo 3 ampollas al día.",
+   "p": "Igual por kg.",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 24 h por 28 a 30 días",
+    "maxd": "3 ampollas (15 mL) al día"
+   },
+   "f": "OPS 2022; MinSalud Colombia 2023; ficha técnica (AEMPS)"
+  },
+  {
+   "i": "Leishmaniasis visceral (alternativa a la anfotericina B liposomal)",
+   "a": "Inmunocompetentes: 20 mg Sb5+/kg/día IV por 20 días (OPS 2022, recomendación condicional) o 28 días (MinSalud y ficha técnica). La anfotericina B liposomal es la primera línea. En inmunosuprimidos la OPS recomienda NO usar antimoniales.",
+   "p": "Igual por kg (OPS: pediátricos y adultos).",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "cada 24 h por 20 a 28 días",
+    "maxd": "3 ampollas (15 mL) al día"
+   },
+   "f": "OPS 2022; MinSalud Colombia 2023; ficha técnica (AEMPS)"
+  }
+ ],
+ "prep": "Ampolla de 5 mL con 1.500 mg de antimoniato de meglumina = 405 mg de Sb5+ (81 mg de Sb5+ por mL). Contiene sulfitos.",
+ "aj": {
+  "r": "Contraindicado en insuficiencia renal según la ficha técnica (sin corte numérico); la guía colombiana prefiere tratamiento local o anfotericina B liposomal en nefropatía.",
+  "h": "Contraindicado en insuficiencia hepática (ficha técnica); suspender si aparece daño hepático.",
+  "e": "No usar en el embarazo (MinSalud: preferir termoterapia o, si es urgente, anfotericina B liposomal). Evitar embarazo durante y 6 meses después en mujeres; en hombres evitar concebir durante y 3 meses después (ficha técnica).",
+  "l": "Evitar durante la lactancia (ficha técnica).",
+  "g": "Precaución y vigilar la función renal; la OPS y MinSalud consideran a los >45 a 50 años de más riesgo (EKG)."
+ },
+ "ci": [
+  "Hipersensibilidad al antimoniato de meglumina o a los sulfitos",
+  "Insuficiencia renal, cardíaca o hepática (ficha técnica)",
+  "Electrocardiograma alterado (MinSalud: no usar antimoniales)",
+  "Embarazo (MinSalud)"
+ ],
+ "fr": [
+  "Artralgias y mialgias",
+  "Cefalea",
+  "Anorexia, náuseas, vómito, dolor abdominal",
+  "Fiebre y escalofríos al inicio",
+  "Dolor en el sitio de inyección",
+  "Cambios del EKG dosis dependientes (inversión de T, QT largo)",
+  "Elevación de amilasa, lipasa y transaminasas"
+ ],
+ "gr": [
+  "Arritmias graves: torsade de pointes, fibrilación ventricular, muerte",
+  "Pancreatitis",
+  "Hepatotoxicidad",
+  "Falla renal aguda",
+  "Anafilaxia",
+  "Leucopenia y anemia"
+ ],
+ "it": [
+  [
+   "Fármacos que prolongan el QT (antiarrítmicos IA y III, macrólidos, antipsicóticos, algunos tricíclicos, otros antiparasitarios)",
+   "Más riesgo de arritmia grave: evitar o vigilar EKG"
+  ],
+  [
+   "Hepatotóxicos, pancreatotóxicos y nefrotóxicos",
+   "Evitar la combinación"
+  ]
+ ],
+ "mon": [
+  "EKG basal (MinSalud: en >45 años o con cardiopatía) y durante el tratamiento (ficha técnica)",
+  "Transaminasas, amilasa y lipasa, creatinina y BUN a mitad y al final",
+  "Hemograma",
+  "Prueba de embarazo antes de iniciar",
+  "Potasio y magnesio (corregir antes)"
+ ],
+ "pre": "Calcula la dosis en mg de antimonio (Sb5+), no en mg de la sal: 20 mg Sb5+/kg/día, con tope de 3 ampollas al día. Corrige potasio y magnesio y revisa el QT antes de iniciar. Suspende si aparece QT prolongado importante, arritmia, pancreatitis o daño hepático.",
+ "com": [
+  "Glucantime (Sanofi)"
+ ],
+ "pe": [
+  "Cuenta en antimonio: 81 mg Sb5+ por mL. Un adulto de 60 kg necesita 1.200 mg Sb5+ = 14,8 mL (casi las 3 ampollas del tope).",
+  "Dolor articular y muscular es casi la regla; no es motivo para suspender si es tolerable."
+ ],
+ "pres": [
+  "Solución inyectable 1,5 g/5 mL (405 mg de Sb5+ por ampolla; 81 mg Sb5+/mL)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Glucantime 1,5 g/5 ml solución inyectable, ficha técnica (AEMPS CIMA, rev. 07/2026)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/17783/FichaTecnica_17783.html",
+   "b": "Composición (81 mg Sb5+/mL), posología por forma clínica, contraindicaciones, QT, efectos adversos, farmacocinética, embarazo"
+  },
+  {
+   "t": "Lineamientos de atención clínica integral para leishmaniasis en Colombia, versión 4 (Ministerio de Salud y Protección Social, 2023)",
+   "u": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/PAI/Lineamientos-leishmaniasis.pdf",
+   "b": "Dosis y tope de ampollas, esquema intralesional, duración en mucosa y visceral, contraindicaciones, monitoreo, embarazo, niños"
+  },
+  {
+   "t": "OPS. Síntesis de evidencia y recomendaciones: directrices para el tratamiento de las leishmaniasis en la Región de las Américas (Rev Panam Salud Publica 2023;47:e43; directrices 2022)",
+   "u": "https://scielosp.org/pdf/rpsp/2023.v47/e43/es",
+   "b": "Dosis sistémica e intralesional, duración por especie, pentoxifilina en mucosa, visceral"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (20 mg de Sb5+/kg/día, máximo 3 ampollas al día), con creatinina y pruebas hepáticas durante el tratamiento."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "Evitar: la ficha técnica lo contraindica en insuficiencia renal. Usar anfotericina B liposomal o tratamiento local (intralesional, termoterapia) según MinSalud.",
+    "ev": true
+   }
+  ],
+  "nota": "La ficha técnica lo contraindica en insuficiencia renal sin dar un corte numérico; la app muestra la contraindicación desde depuración <60 mL/min (enfermedad renal crónica estadio 3), pero aplica a cualquier grado de falla renal. Se elimina por riñón y puede causar falla renal aguda: vigila la función renal durante todo el ciclo.",
+  "f": "Ficha técnica de Glucantime (AEMPS CIMA); Lineamientos MinSalud leishmaniasis"
+ }
+}

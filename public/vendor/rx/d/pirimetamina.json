@@ -1,0 +1,194 @@
+{
+ "id": "pirimetamina",
+ "n": "Pirimetamina",
+ "g": [
+  "Pirimetamina",
+  "pyrimethamine",
+  "Daraprim"
+ ],
+ "atc": [
+  "P01BD01"
+ ],
+ "cl": "Antiparasitario antifolato (diaminopirimidina)",
+ "mc": "antifolato",
+ "us": [
+  "parasitos",
+  "vih"
+ ],
+ "es": [
+  "infecto",
+  "medint",
+  "pediatria",
+  "neonato",
+  "oft",
+  "gineco"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "neutropenia",
+  "teratogeno"
+ ],
+ "et": "El nombre viene de su estructura química: una pirimidina con un grupo etilo y grupos amina (2,4-diamino-5-(4-clorofenil)-6-etilpirimidina).",
+ "mech": "Inhibe la dihidrofolato reductasa del parásito con mucha más afinidad que la humana, y bloquea la síntesis de tetrahidrofolato y de ADN. Con una sulfonamida (sulfadiazina) hace un bloqueo secuencial sinérgico contra Toxoplasma gondii. A dosis de tratamiento también inhibe algo la enzima humana: por eso se da siempre leucovorina (ácido folínico, que no necesita la reductasa) para proteger la médula sin quitar efecto contra el parásito.",
+ "pk": {
+  "abs": "Oral buena",
+  "vm": "≈96 h (etiqueta)",
+  "met": "Hepático",
+  "el": "Renal; pasa a la leche"
+ },
+ "ind": [
+  {
+   "i": "Encefalitis por Toxoplasma (VIH), tratamiento agudo",
+   "a": "Carga: 200 mg VO dosis única. Luego:\n- ≤60 kg: 50 mg al día + sulfadiazina 1.000 mg cada 6 h + leucovorina 10 a 25 mg al día.\n- >60 kg: 75 mg al día + sulfadiazina 1.500 mg cada 6 h + leucovorina 10 a 25 mg al día (se puede subir a 50 mg 1 o 2 veces al día).\nAlternativas: la misma pirimetamina y leucovorina con clindamicina 600 mg IV o VO cada 6 h (agregar profilaxis de Pneumocystis), o con atovacuona 1.500 mg cada 12 h.\nMínimo 6 semanas.",
+   "p": "Etiqueta: 1 mg/kg/día dividido en 2 dosis iguales; a los 2 a 4 días bajar a la mitad y seguir ≈1 mes, con sulfonamida y leucovorina.",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "cada 12 h los primeros 2 a 4 días (1 mg/kg/día), luego la mitad",
+    "maxd": "la etiqueta no da tope pediátrico"
+   },
+   "f": "Guía de infecciones oportunistas VIH (NIH, 09/2025); etiqueta Daraprim (rev. 08/2017)"
+  },
+  {
+   "i": "Toxoplasmosis, mantenimiento crónico (profilaxis secundaria en VIH)",
+   "a": "25 a 50 mg VO al día + sulfadiazina 2.000 a 4.000 mg al día (2 a 4 tomas) + leucovorina 10 a 25 mg al día. Alternativa: con clindamicina 1.800 mg al día, o pirimetamina 25 mg + leucovorina 10 mg al día con atovacuona.",
+   "p": "Ver guía pediátrica de infecciones oportunistas.",
+   "f": "Guía de infecciones oportunistas VIH (NIH, 09/2025)"
+  },
+  {
+   "i": "Profilaxis primaria de toxoplasmosis y de Pneumocystis (VIH) con dapsona",
+   "a": "Dapsona 50 mg VO al día + pirimetamina 50 mg + leucovorina 25 mg VO semanales; o dapsona 200 mg + pirimetamina 75 mg + leucovorina 25 mg VO semanales. Con atovacuona: atovacuona 1.500 mg + pirimetamina 25 mg + leucovorina 10 mg al día (toxoplasma).",
+   "p": "Ver guía pediátrica de infecciones oportunistas.",
+   "f": "Guía de infecciones oportunistas VIH (NIH, 05/2026)"
+  },
+  {
+   "i": "Toxoplasmosis congénita (lactante)",
+   "a": "No aplica.",
+   "p": "Días 1 y 2: 2 mg/kg/día VO dividida cada 12 h. Desde el día 3 hasta los 2 meses (6 meses si es sintomática): 1 mg/kg VO una vez al día. Después: 1 mg/kg 3 veces por semana. Con sulfadiazina 50 mg/kg cada 12 h y leucovorina 10 mg 3 veces por semana. Duración total habitual 12 meses.",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "cada 24 h desde el día 3 (días 1 y 2: 1 mg/kg cada 12 h)",
+    "maxd": "la fuente no da tope"
+   },
+   "f": "CDC, Clinical care of toxoplasmosis (05/2026)"
+  },
+  {
+   "i": "Toxoplasmosis ocular",
+   "a": "Carga 100 mg el primer día y luego 25 a 50 mg VO al día, con sulfadiazina y leucovorina 5 a 25 mg con cada dosis; 4 a 6 semanas y reevaluar.",
+   "p": "2 mg/kg el primer día y luego 1 mg/kg al día, con sulfadiazina 50 mg/kg cada 12 h y leucovorina 7,5 mg al día; 4 a 6 semanas.",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "cada 24 h (2 mg/kg el día 1, luego 1 mg/kg)",
+    "maxd": "la fuente no da tope"
+   },
+   "f": "CDC, Clinical care of toxoplasmosis (05/2026)"
+  },
+  {
+   "i": "Toxoplasmosis aguda en el embarazo (desde la semana 14 en la guía VIH; desde la 18 según CDC) o infección fetal",
+   "a": "50 mg VO cada 12 h por 2 días y luego 50 mg al día + sulfadiazina 75 mg/kg el día 1 y luego 50 mg/kg cada 12 h + leucovorina 10 a 20 mg al día (durante y 1 semana después). Evitar en el primer trimestre si se puede.",
+   "p": "No aplica.",
+   "f": "Guía de infecciones oportunistas VIH (NIH, 09/2025); CDC (05/2026)"
+  },
+  {
+   "i": "Esquema general de la etiqueta (toxoplasmosis en adultos)",
+   "a": "50 a 75 mg al día con 1 a 4 g al día de una sulfonamida por 1 a 3 semanas; luego la mitad de cada fármaco por 4 a 5 semanas más. Leucovorina 5 a 15 mg al día (VO, IV o IM) hasta normalizar la hematopoyesis.",
+   "p": "1 mg/kg/día en 2 dosis por 2 a 4 días y luego la mitad ≈1 mes.",
+   "f": "Etiqueta Daraprim (rev. 08/2017)"
+  }
+ ],
+ "aj": {
+  "r": "La etiqueta pide precaución en insuficiencia renal, sin pauta de ajuste.",
+  "h": "La etiqueta consultada no da ajuste; usar con precaución.",
+  "e": "Categoría C: teratogénica en animales. Evitar en el primer trimestre salvo que el beneficio materno lo justifique; siempre con leucovorina (etiqueta, guía VIH).",
+  "l": "Pasa a la leche; decidir entre suspender la lactancia o el fármaco (etiqueta).",
+  "g": "Sin datos específicos; los jóvenes toleran dosis mayores que los mayores (etiqueta)."
+ },
+ "ci": [
+  "Hipersensibilidad a la pirimetamina",
+  "Anemia megaloblástica por déficit de folato"
+ ],
+ "fr": [
+  "Anorexia y vómito (menos si se toma con comida)",
+  "Glositis atrófica"
+ ],
+ "gr": [
+  "Anemia megaloblástica, leucopenia, trombocitopenia, pancitopenia",
+  "Stevens-Johnson, necrólisis epidérmica tóxica, eritema multiforme, anafilaxia",
+  "Convulsiones en sobredosis (≥300 mg); la menor dosis fatal descrita fue 375 mg",
+  "Arritmias"
+ ],
+ "it": [
+  [
+   "Sulfonamidas, TMP-SMX, proguanil, zidovudina, metotrexato",
+   "Más mielosupresión"
+  ],
+  [
+   "Lorazepam",
+   "Hepatotoxicidad leve descrita"
+  ]
+ ],
+ "mon": [
+  "Hemograma con plaquetas 2 veces por semana con dosis altas (etiqueta)",
+  "Signos de déficit de folato"
+ ],
+ "ant": "Leucovorina (ácido folínico); en sobredosis, idealmente en las primeras 2 h, más diazepam para las convulsiones.",
+ "pre": "Margen terapéutico estrecho. Da siempre leucovorina (no ácido fólico, que puede interferir con el efecto). Guárdala lejos de los niños: hay ingestas accidentales fatales.",
+ "com": [
+  "Daraprim"
+ ],
+ "pe": [
+  "Leucovorina sí, ácido fólico no: el folínico entra después del paso que bloquea la pirimetamina.",
+  "La carga de 200 mg solo se da una vez, el primer día."
+ ],
+ "pres": [
+  "Tabletas de 25 mg"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Daraprim (pirimetamina), prescribing information (rev. 08/2017, vía Drugs.com)",
+   "u": "https://drugs.com/pro/daraprim.html",
+   "b": "Indicación, dosis de adultos y niños, leucovorina, contraindicaciones, sobredosis, efectos adversos, vida media"
+  },
+  {
+   "t": "Guidelines OI adults and adolescents with HIV: Toxoplasma gondii encephalitis (NIH, 09/2025)",
+   "u": "https://clinicalinfo.hiv.gov/en/node/9241",
+   "b": "Carga de 200 mg, dosis por peso, alternativas, mantenimiento, embarazo"
+  },
+  {
+   "t": "Guidelines OI adults and adolescents with HIV, Table 1 (NIH, 05/2026)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/primary-prophylaxis-adult-adolescent-oi.pdf",
+   "b": "Profilaxis primaria con dapsona o atovacuona + pirimetamina"
+  },
+  {
+   "t": "Clinical care of toxoplasmosis (CDC, 05/2026)",
+   "u": "https://www.cdc.gov/toxoplasmosis/hcp/clinical-care/",
+   "b": "Toxoplasmosis congénita y ocular"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La etiqueta pide precaución en insuficiencia renal sin cifra: ajusta según respuesta y vigila hemograma."
+   }
+  ],
+  "nota": "El corte de 60 mL/min es el umbral de enfermedad renal crónica de KDIGO: la fuente pide precaución sin dar cifra.",
+  "f": "Etiqueta FDA (Daraprim)"
+ }
+}

@@ -41,8 +41,14 @@
   },
   {
    "i": "Meningitis tuberculosa en niños, esquema intensivo corto de 6 meses de la OMS (HRZ-Eto)",
-   "p": "Dosis más alta que la estándar, alrededor de 35 a 45 mg/kg al día, junto con isoniazida y rifampicina a dosis altas y etionamida (OMS 2022) (sin verificar: la tabla de la OMS es una imagen y no se pudo leer el número).",
-   "f": "OMS, manual operativo de TB en niños y adolescentes (tbksp.who.int)"
+   "p": "OMS 2022, esquema intensivo corto de 6 meses (6HRZEto) para niños y adolescentes con meningitis tuberculosa, dosis diarias por bandas de peso con metas de: pirazinamida 32 a 44 mg/kg (meta 35 a 45 mg/kg), isoniazida 15 a 20 mg/kg, rifampicina 22,5 a 30 mg/kg y etionamida 16 a 22 mg/kg (rangos aprobados por el panel de la OMS, resumidos por Wasmann 2023). El esquema sudafricano original usaba 40 mg/kg de pirazinamida y 20 mg/kg de los demás. Usar la tabla de bandas de peso de la OMS.",
+   "f": "OMS 2022 (manual operativo de TB en niños); Wasmann y col., Front Pharmacol 2023 (PMC10167634)",
+   "k": {
+    "lo": 32,
+    "hi": 44,
+    "int": "una vez al día por 6 meses (6HRZEto)",
+    "maxd": "según tabla de bandas de peso de la OMS"
+   }
   }
  ],
  "aj": {
@@ -88,7 +94,7 @@
   "Combinación a dosis fijas HRZE (pirazinamida 400 mg) y pediátrica dispersable HRZ (pirazinamida 150 mg) del programa de TB"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -117,9 +123,14 @@
    "t": "Recommended dosages for first-line TB medicines in children (OMS, TB Knowledge Sharing Platform)",
    "u": "https://tbksp.who.int/en/node/2144",
    "b": "esquema intensivo corto de meningitis con dosis más altas"
+  },
+  {
+   "t": "Wasmann RE y col. A model-based approach for a practical dosing strategy for the short, intensive treatment regimen for paediatric TB meningitis (Front Pharmacol 2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10167634/",
+   "b": "Rangos de dosis aprobados por la OMS: Z 32 a 44, H 15 a 20, R 22,5 a 30, Eto 16 a 22 mg/kg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "De su estructura: pirazina (anillo heterocíclico con dos nitrógenos) más carboxamida. Es el análogo pirazínico de la nicotinamida.",
  "pk": {
   "abs": "Oral buena; pico en unas 2 h (sin verificar en la etiqueta abierta).",
@@ -148,5 +159,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual diaria."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "25 a 35 mg/kg (máximo 3.000 mg) 3 veces por semana, no a diario."
+   }
+  ],
+  "hd": "Hemodiálisis: 25 a 35 mg/kg 3 veces por semana, después de la sesión.",
+  "nota": "Dosis por peso magro. El ácido pirazinoico se acumula en falla renal; la etiqueta sugiere el extremo bajo del rango.",
+  "f": "ATS/CDC/IDSA 2016 (Texas DSHS)"
  }
 }

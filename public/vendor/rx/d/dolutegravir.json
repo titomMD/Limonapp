@@ -44,8 +44,8 @@
   },
   {
    "i": "Profilaxis posexposición al VIH (exposición sexual, ocupacional o por violencia sexual) (uso fuera de etiqueta, según guías de profilaxis posexposición de CDC y OMS)",
-   "a": "50 mg VO una vez al día con tenofovir/emtricitabina por 28 días, iniciados lo antes posible y antes de 72 h (sin verificar en la guía original).",
-   "f": "Guías de profilaxis posexposición (sin abrir aquí; sin verificar)"
+   "a": "Dolutegravir 50 mg VO una vez al día más tenofovir (alafenamida o disoproxilo) más emtricitabina o lamivudina, por 28 días. Es uno de los esquemas preferidos (el otro es bictegravir/emtricitabina/tenofovir alafenamida).\nIndicada si la exposición de riesgo ocurrió en las últimas 72 h y la fuente tiene VIH sin supresión viral o se desconoce; iníciala lo antes posible, idealmente en las primeras 24 h, sin esperar los laboratorios.\nCon o sin comida; dar 2 h antes o 6 h después de antiácidos o suplementos con magnesio, aluminio, calcio o hierro (calcio o hierro pueden tomarse junto con el dolutegravir si es con comida).\nSeguimiento: VIH (antígeno/anticuerpo y prueba de ácido nucleico) a las 4 a 6 semanas y a las 12 semanas; creatinina, transaminasas, hepatitis B y prueba de embarazo al inicio (CDC 2025).",
+   "f": "CDC, recomendaciones de profilaxis posexposición no ocupacional al VIH (MMWR Recomm Rep 2025)"
   }
  ],
  "aj": {
@@ -104,7 +104,7 @@
   "Combinación a dosis fija con tenofovir y lamivudina (TLD 300/300/50 mg), base del esquema de primera línea de la OMS"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -113,9 +113,14 @@
    "t": "Tivicay y Tivicay PD, información de prescripción (FDA, ViiV, revisada 08/2026)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/204790s034lbl.pdf",
    "b": "indicaciones, dosis de adulto, con inductores y con resistencia, dosis pediátricas y neonatales, no intercambiabilidad, renal, hepático, contraindicaciones, advertencias, cationes, metformina, vida media, creatinina, embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other Nonoccupational Exposure to HIV: CDC Recommendations, United States, 2025 (MMWR Recomm Rep 2025)",
+   "u": "https://doi.org/10.15585/mmwr.rr7401a1",
+   "b": "esquemas preferidos con dolutegravir, 28 días, ventana de 72 h, seguimiento con pruebas"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Tegravir» es la raíz de la OMS para los inhibidores de la integrasa (raltegravir, elvitegravir, bictegravir, cabotegravir); «dolu» es un prefijo de fantasía que lo distingue.",
  "pk": {
   "abs": "Oral, con o sin comida. La tableta dispersable (Tivicay PD) tiene unas 1,6 veces más biodisponibilidad que la tableta recubierta: no son intercambiables mg por mg.",
@@ -148,5 +153,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste en falla renal leve, moderada o grave en pacientes sin experiencia con inhibidores de la integrasa (eliminación hepática por UGT1A1). Con experiencia en la clase y falla renal grave, precaución: la exposición baja cerca de 40 %. Datos insuficientes en diálisis. La creatinina sube cerca de 0,15 mg/dL en las primeras 4 semanas por bloqueo del transportador OCT2, sin daño renal real.",
+  "f": "Etiqueta FDA (Tivicay)"
  }
 }

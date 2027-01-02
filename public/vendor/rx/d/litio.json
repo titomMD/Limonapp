@@ -112,7 +112,7 @@
    "b": "advertencia en recuadro, indicación, tabla de dosis por peso, metas de litemia, toma de muestras, ajuste renal, tamizaje previo, advertencias, interacciones, embarazo y parto, lactancia, farmacocinética, umbrales de toxicidad, presentaciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del griego «líthos», piedra: se descubrió (1817, Arfwedson) en un mineral, a diferencia del sodio y el potasio, que se aislaron de plantas.",
  "pk": {
   "abs": "Oral rápida y casi completa",
@@ -142,5 +142,28 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 90,
+    "d": "Inicia con dosis menor, titula despacio y mide litemias con más frecuencia."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "No recomendado (etiqueta): busca otro estabilizador.",
+    "ev": true
+   }
+  ],
+  "hd": "La hemodiálisis lo remueve: es el tratamiento de la intoxicación grave.",
+  "nota": "Vigila litemia 12 h después de la última dosis: meta 0,8 a 1,2 mEq/L en fase aguda y 0,8 a 1,0 mEq/L en mantenimiento (etiqueta). Deshidratación, AINE, IECA, ARA II y diuréticos tiazídicos suben la litemia.",
+  "f": "Etiqueta de litio (FDA)"
  }
 }

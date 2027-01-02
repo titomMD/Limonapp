@@ -31,15 +31,15 @@
  "ind": [
   {
    "i": "Déficit de vitamina B12 por malabsorción: anemia perniciosa, enfermedad o cirugía digestiva (gastrectomía, resección ileal), Diphyllobothrium latum, neoplasia de páncreas o intestino",
-   "a": "Etiqueta: 100 mcg IM o SC profunda al día por 6 a 7 días; luego 100 mcg en días alternos por 7 dosis; luego cada 3 a 4 días por 2 a 3 semanas más; después 100 mcg mensuales de por vida. Si la absorción intestinal es normal, el tratamiento crónico debe ser oral. En la práctica clínica se usa con frecuencia 1.000 mcg IM al día por 1 semana, luego semanal por 4 semanas y luego mensual (otras fuentes; sin verificar).",
+   "a": "Etiqueta FDA: 100 mcg IM o SC profunda al día por 6 a 7 días; luego 100 mcg en días alternos por 7 dosis; luego cada 3 a 4 días por 2 a 3 semanas más; después 100 mcg mensuales de por vida. Si la absorción intestinal es normal, el tratamiento crónico debe ser oral.\nEsquema de 1 mg (1.000 mcg) IM, el más usado (AAFP 2017, basado en la guía británica BSH):\n- Sin déficit neurológico: 1 mg IM 3 veces por semana por 2 semanas.\n- Con déficit neurológico: 1 mg IM en días alternos hasta por 3 semanas o hasta que no haya más mejoría.\n- Mantenimiento: de por vida si la causa es irreversible (anemia perniciosa, gastrectomía); en causa reversible, hasta corregir el déficit y los síntomas. En la práctica, 1 mg IM mensual como mantenimiento (dosis estándar mensual citada por Andrès y col. 2005).\nEn déficit grave o con síntomas neurológicos graves, preferir la vía IM (mejoría más rápida).",
    "p": "La etiqueta no da una dosis terapéutica pediátrica; solo cita el aporte diario recomendado (0,5 a 3 mcg).",
    "pr": "Solo IM o SC. No la des IV: casi toda se pierde por la orina. Si se sospecha alergia, la etiqueta sugiere una prueba intradérmica.",
-   "f": "Etiqueta FDA (DailyMed); esquema de 1.000 mcg sin verificar"
+   "f": "Etiqueta FDA (DailyMed); Langan y Goodbred, Am Fam Physician 2017; Andrès y col. 2005"
   },
   {
    "i": "Déficit de B12 sin síntomas neurológicos graves en paciente que absorbe (dieta vegana, metformina, inhibidores de bomba de protones) o como alternativa a la vía IM",
-   "a": "1.000 a 2.000 mcg VO al día (otras fuentes; sin verificar).",
-   "f": "Sin verificar"
+   "a": "1.000 a 2.000 mcg (1 a 2 mg) VO al día: igual de eficaz que la vía IM para normalizar la B12 sérica y la anemia (revisión Cochrane 2018; AAFP 2017). Menos eficaz que IM para normalizar el ácido metilmalónico; no se recomienda como primera opción en déficit grave o neurológico grave.\nPrevención tras cirugía bariátrica: 1 mg VO al día de por vida (AAFP 2017).\nSublingual, intranasal y subcutánea: datos insuficientes para recomendarlas (AAFP 2017).",
+   "f": "Cochrane (Wang y col., 2018); Langan y Goodbred, Am Fam Physician 2017"
   },
   {
    "i": "Prueba de Schilling (diagnóstica, en desuso)",
@@ -89,7 +89,7 @@
   "Tabletas de 1.000 mcg (suplemento)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -98,9 +98,24 @@
    "t": "Etiqueta de cianocobalamina inyectable 1.000 mcg/mL (DailyMed, Meitheal Pharmaceuticals, abr 2022)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccf5b124-083d-4465-a666-c1bc6e84d630",
    "b": "indicaciones, esquema de 100 mcg, vía IM o SC, contraindicación, advertencias (Leber, hipopotasemia, anafilaxia, alcohol bencílico, aluminio), embarazo, lactancia, farmacocinética, presentación"
+  },
+  {
+   "t": "Langan RC, Goodbred AJ. Vitamin B12 Deficiency: Recognition and Management (Am Fam Physician 2017;96:384-389)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2017/0915/p384.html",
+   "b": "esquema de 1 mg IM con y sin déficit neurológico, vía oral de 1 a 2 mg/día, cirugía bariátrica, duración"
+  },
+  {
+   "t": "Wang H et al. Oral vitamin B12 versus intramuscular vitamin B12 for vitamin B12 deficiency (Cochrane 2018;CD004655)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29543316/",
+   "b": "1.000 y 2.000 mcg/día VO comparables a la vía IM en niveles séricos"
+  },
+  {
+   "t": "Andrès E et al. Oral cyanocobalamin therapy in pernicious anemia (Curr Ther Res 2005;66:13-22)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964566",
+   "b": "1.000 mcg IM mensual como tratamiento estándar; 1.000 mcg/día VO en anemia perniciosa"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Cobalamina»: por el cobalto que tiene en el centro del anillo de corrina; «ciano» por el grupo cianuro unido al cobalto en esta forma estable (en la hidroxocobalamina es un grupo hidroxilo).",
  "pk": {
   "abs": "IM o SC rápida (pico en 1 h). Oral fisiológica con factor intrínseco en íleon terminal; a dosis altas, pasiva",
@@ -129,5 +144,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal. El inyectable contiene aluminio, que se acumula con uso parenteral prolongado si hay falla renal.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

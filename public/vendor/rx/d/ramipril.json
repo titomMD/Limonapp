@@ -148,7 +148,7 @@
    "b": "dosis pediátrica inicial y máxima"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C09AA05"
@@ -157,5 +157,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 40,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 40,
+    "d": "HTA: inicio 1,25 mg al día, máximo 5 mg al día. Falla cardíaca posinfarto: inicio 1,25 mg al día, luego 1,25 mg cada 12 h, máximo 2,5 mg cada 12 h."
+   }
+  ],
+  "nota": "Con depuración <40 mL/min (etiqueta: mL/min/1,73 m²), el 25 % de la dosis habitual da niveles terapéuticos.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

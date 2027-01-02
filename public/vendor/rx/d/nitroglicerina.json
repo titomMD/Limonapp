@@ -41,7 +41,7 @@
   },
   {
    "i": "Angina que no responde a nitroglicerina sublingual ni a betabloqueador, incluido el síndrome coronario agudo (IV)",
-   "a": "Infusión IV con equipo no adsorbente: inicio 5 mcg/min; sube 5 mcg/min cada 3 a 5 min; si a 20 mcg/min no hay respuesta, sube de 10 en 10 o de 20 en 20 mcg/min. Cuando aparece respuesta, haz aumentos más pequeños y espaciados. No hay un techo fijo en la etiqueta; algunos pacientes necesitan dosis 10 a 100 veces mayores que la inicial. En la práctica rara vez se pasa de 200 mcg/min (sin verificar).",
+   "a": "Infusión IV con equipo no adsorbente: inicio 5 mcg/min; sube 5 mcg/min cada 3 a 5 min; si a 20 mcg/min no hay respuesta, sube de 10 en 10 o de 20 en 20 mcg/min. Cuando aparece respuesta, haz aumentos más pequeños y espaciados. La etiqueta no fija un techo; algunos pacientes necesitan dosis 10 a 100 veces mayores que la inicial. Las guías de falla cardíaca aguda usan hasta 200 mcg/min (ESC 2005).",
    "p": "No establecida (etiqueta). La literatura publicada usa 0,5 a 5 mcg/kg/min (citado en la etiqueta).",
    "pr": "Viene premezclada en dextrosa al 5 % (100, 200 o 400 mcg/mL) o en ampolla de 5 mg/mL que se diluye en dextrosa al 5 % o salina 0,9 % (por ejemplo 50 mg en 250 mL = 200 mcg/mL). Usa bomba y equipo que no sea de PVC; evita filtros en línea que la adsorben. Cálculo: mL/h = dosis (mcg/min) x 60 / concentración (mcg/mL). Al cambiar de concentración, purga la línea con la nueva solución. No mezcles con otros fármacos.",
    "f": "Etiqueta FDA (DailyMed)"
@@ -54,15 +54,16 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Falla cardíaca aguda con congestión y presión sistólica >110 mmHg, y edema agudo de pulmón hipertensivo (uso fuera de etiqueta, según guías ESC/AHA de falla cardíaca)",
-   "a": "IV 10 a 20 mcg/min y sube hasta 200 mcg/min según la presión. En edema pulmonar hipertensivo se han usado bolos de 400 a 1.000 mcg o dosis sublinguales repetidas con vigilancia estrecha (sin verificar).",
-   "f": "Guías de falla cardíaca (sin verificar)"
+   "i": "Falla cardíaca aguda con congestión y presión sistólica >110 mmHg, y edema agudo de pulmón hipertensivo (incluido el SCAPE) (uso fuera de etiqueta, según guías ESC de falla cardíaca)",
+   "a": "Infusión: inicio 20 mcg/min y sube hasta 200 mcg/min según la presión (ESC 2005; la ESC 2021 la recomienda como terapia inicial, clase IIb, con sistólica >110 mmHg, y IIa en falla aguda hipertensiva).\nSCAPE (edema pulmonar hipertensivo súbito) en urgencias, con ventilación no invasiva: bolos IV de dosis alta (en un estudio prospectivo el bolo medio fue 872 mcg, sin hipotensión tras el bolo) seguidos de infusión; también se han usado infusiones de dosis alta iniciadas en 100 mcg/min (rango 100 a 200), con pico habitual de 200 y máximo observado de 400 mcg/min, con hipotensión en 4 %. Vigila la presión cada pocos minutos y baja la dosis al mejorar.",
+   "pr": "Igual que en la angina IV. Evitar si hay hipotensión, uso reciente de inhibidores de fosfodiesterasa 5, infarto de ventrículo derecho o estenosis aórtica grave.",
+   "f": "ESC 2005 (diapositivas oficiales) y ESC 2021; Mathew 2021 (J Emerg Med); HI-DOSE SCAPE 2023 (Am J Emerg Med)"
   },
   {
    "i": "Profilaxis de angina estable (parche transdérmico)",
-   "a": "Parche una vez al día, puesto 12 a 14 h y retirado, para dejar 10 a 12 h libres de nitrato y evitar la tolerancia; cambia de sitio cada día. La dosis inicial habitual es 0,2 a 0,4 mg/h (sin verificar).",
+   "a": "Inicio: parche de 0,2 mg/h por la mañana; si se tolera y hace falta, subir a 0,4 mg/h; máximo 0,8 mg/h. Dejarlo puesto 12 a 14 h y retirarlo 10 a 12 h (de preferencia de noche) para evitar la tolerancia. Aplicar en brazo o tórax, rotando el sitio; no en la parte distal de las extremidades, pliegues, cicatrices ni piel irritada. No sirve para la crisis aguda.",
    "p": "No establecida.",
-   "f": "MedlinePlus (NLM)"
+   "f": "Monografía de Nitro-Dur (Health Canada, 2019); MedlinePlus"
   }
  ],
  "aj": {
@@ -123,7 +124,7 @@
   "Parche transdérmico (varias potencias en mg/h)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -142,9 +143,34 @@
    "t": "Nitroglicerina transdérmica (MedlinePlus, NLM, rev. jun 2024)",
    "u": "https://medlineplus.gov/druginfo/meds/a601085.html",
    "b": "uso del parche 12 a 14 h con intervalo libre"
+  },
+  {
+   "t": "Nitro-Dur (nitroglicerina transdérmica), monografía de producto (Health Canada, 26/03/2019)",
+   "u": "https://pdf.hres.ca/dpd_pm/00050423.PDF",
+   "b": "dosis inicial 0,2 mg/h, subir a 0,4 mg/h, máximo 0,8 mg/h, 12 a 14 h puesto y 10 a 12 h libre, sitios de aplicación"
+  },
+  {
+   "t": "Guías ESC 2005 de falla cardíaca aguda, diapositivas oficiales (ESC)",
+   "u": "https://www.escardio.org/static-file/Escardio/Guidelines/publications/AHFguidelines-AHF-slides.pdf",
+   "b": "nitroglicerina IV inicio 20 mcg/min y hasta 200 mcg/min"
+  },
+  {
+   "t": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure (McDonagh, Eur Heart J 2021), copia PDF",
+   "u": "https://www.heartfailurematters.org/wp-content/uploads/2022/05/ESC-Heart-Failure-Guidelines-2021.pdf",
+   "b": "vasodilatadores IV como terapia inicial con sistólica >110 mmHg (IIb) y en falla aguda hipertensiva (IIa)"
+  },
+  {
+   "t": "Mathew R y cols. High-dose nitroglycerin bolus for sympathetic crashing acute pulmonary edema. J Emerg Med 2021;61:271",
+   "u": "https://doi.org/10.1016/j.jemermed.2021.05.011",
+   "b": "bolo medio 872 mcg con ventilación no invasiva, sin hipotensión"
+  },
+  {
+   "t": "Houseman BS y cols. High-dose nitroglycerin infusion in SCAPE: the HI-DOSE SCAPE study. Am J Emerg Med 2023;63:74",
+   "u": "https://doi.org/10.1016/j.ajem.2022.10.018",
+   "b": "infusión iniciada en 100 mcg/min, pico 200, máximo 400 mcg/min, hipotensión 4 %"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Nitroglicerina» une «nitro» (grupos nitrato, del griego nitron, salitre) y «glicerina» (del griego glykeros, dulce). Se sintetizó en 1847 y es la base de la dinamita de Nobel; los obreros con cefalea los lunes y angina los fines de semana dieron la primera pista de su efecto vascular.",
  "pk": {
   "abs": "Sublingual: inicio en 1 a 3 min, pico a los 5 min, biodisponibilidad ≈40 % variable. IV inmediata. El PVC de los equipos adsorbe 20 a 60 % del fármaco",
@@ -173,5 +199,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: metabolismo hepático y vascular; se titula a la presión y los síntomas.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

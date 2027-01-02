@@ -97,7 +97,7 @@
   "Electrolitos, glucosa, función hepática y renal en nutrición parenteral"
  ],
  "ant": "No hay antídoto específico; manejo de soporte.",
- "pre": "Las dosis se expresan en zinc elemental: 220 mg de sulfato de zinc heptahidratado tienen unos 50 mg de zinc elemental (sin verificar en la fuente). El inyectable no se da directo en la vena: solo dentro de la nutrición parenteral.",
+ "pre": "Las dosis se expresan en zinc elemental: 220 mg de sulfato de zinc heptahidratado tienen unos 50 mg de zinc elemental (cálculo por masa molar: el zinc es ≈22,7 % del sulfato de zinc heptahidratado). El inyectable no se da directo en la vena: solo dentro de la nutrición parenteral.",
  "pres": [
   "Tabletas dispersables o jarabe con 10 o 20 mg de zinc elemental por dosis (según país)",
   "Inyectable 1 mg de zinc/mL (frasco 10 mL)",
@@ -128,5 +128,10 @@
    "b": "indicación en nutrición parenteral, dosis adulto y pediátricas por peso, preparación, contraindicaciones, advertencias (aluminio, cobre), vigilancia, embarazo, lactancia, sobredosis"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "La etiqueta no da ajuste por función renal. El inyectable tiene aluminio: con falla renal y más de 4 a 5 mcg/kg/día de aluminio hay toxicidad ósea y neurológica (prematuros en riesgo). Mide zinc y función renal durante el tratamiento.",
+  "f": "Etiqueta FDA (DailyMed, sulfato de zinc inyectable)"
+ }
 }

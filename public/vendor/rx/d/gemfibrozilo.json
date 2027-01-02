@@ -1,0 +1,153 @@
+{
+ "id": "gemfibrozilo",
+ "n": "Gemfibrozilo",
+ "g": [
+  "Gemfibrozilo",
+  "Gemfibrozil",
+  "Lopid"
+ ],
+ "atc": [
+  "C10AB04"
+ ],
+ "cl": "Fibrato (agonista PPAR-α)",
+ "mc": "fibrato",
+ "us": [
+  "lipidos"
+ ],
+ "es": [
+  "medint",
+  "endo",
+  "cardio"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "cyp",
+  "hepatotox"
+ ],
+ "et": "Nombre de fantasía con la raíz «-fibr-» de los fibratos (derivados del ácido fíbrico).",
+ "mech": "Activa el receptor PPAR-α, aumenta la lipólisis y la depuración de partículas ricas en triglicéridos y reduce la producción hepática de VLDL; baja los triglicéridos y sube algo el HDL.",
+ "pk": {
+  "abs": "Buena absorción oral; pico en 1 a 2 h",
+  "vm": "≈1,5 h con dosis repetidas",
+  "el": "Orina ≈70 %, sobre todo como glucurónido (<2 % sin cambios); heces ≈6 %; muy unido a proteínas"
+ },
+ "ind": [
+  {
+   "i": "Hipertrigliceridemia muy alta (tipos IV y V) con riesgo de pancreatitis, sin respuesta a la dieta (el riesgo suele verse con triglicéridos >2.000 mg/dL)",
+   "a": "600 mg VO cada 12 h (1.200 mg/día), 30 min antes del desayuno y de la comida de la noche. Si la respuesta de los lípidos es insuficiente a los 3 meses, suspéndelo.",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Reducción del riesgo coronario en hiperlipidemia tipo IIb sin enfermedad coronaria, cuando no respondieron otras medidas",
+   "a": "600 mg VO cada 12 h, 30 min antes del desayuno y de la comida de la noche. No mostró beneficio en pacientes con enfermedad coronaria establecida.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "TFG (mL/min/1,73 m²) | Dosis (ficha europea Lopid)\n>80 | Habitual\n30 a 80 | Inicia 900 mg al día y evalúa función renal antes de subir\n<30 (grave) | Contraindicado\nLa etiqueta FDA también lo contraindica en disfunción renal grave y describe empeoramiento renal con creatinina basal >2 mg/dL.",
+  "h": "Contraindicado en disfunción hepática, incluida la cirrosis biliar primaria.",
+  "e": "Efectos adversos en animales; sin estudios humanos adecuados: solo si el beneficio justifica el riesgo.",
+  "l": "No se sabe si pasa a la leche; por tumorigenicidad en animales, decide entre suspender la lactancia o el fármaco."
+ },
+ "ci": [
+  "Disfunción hepática o renal grave, incluida la cirrosis biliar primaria",
+  "Enfermedad vesicular previa",
+  "Uso con simvastatina, repaglinida, dasabuvir o selexipag",
+  "Hipersensibilidad"
+ ],
+ "fr": [
+  "Dispepsia y dolor abdominal"
+ ],
+ "gr": [
+  "Miopatía y rabdomiólisis con falla renal aguda, sobre todo con estatinas",
+  "Colelitiasis",
+  "Descenso leve de hemoglobina, hematocrito y leucocitos",
+  "Alteración de pruebas hepáticas"
+ ],
+ "it": [
+  [
+   "Estatinas",
+   "Simvastatina contraindicada; evita la rosuvastatina (si es inevitable, máximo 10 mg); evita la pravastatina"
+  ],
+  [
+   "Repaglinida",
+   "Contraindicada: hipoglucemia grave"
+  ],
+  [
+   "Warfarina",
+   "Baja la dosis de warfarina y vigila el INR"
+  ],
+  [
+   "Colestipol y otros secuestradores",
+   "Bajan 30 % el gemfibrozilo: sepáralos al menos 2 h"
+  ],
+  [
+   "Colchicina",
+   "Más miopatía, sobre todo en ancianos o con falla renal"
+  ],
+  [
+   "Sustratos de CYP2C8 (pioglitazona, paclitaxel, enzalutamida)",
+   "Inhibidor potente de CYP2C8: puede hacer falta bajar su dosis"
+  ]
+ ],
+ "mon": [
+  "Perfil lipídico; suspende si no responde a los 3 meses",
+  "Hemograma periódico en los primeros 12 meses",
+  "Pruebas hepáticas periódicas",
+  "Dolor o debilidad muscular (CK)"
+ ],
+ "pre": "Si necesitas combinar un fibrato con estatina, el gemfibrozilo es el de mayor riesgo de miopatía; suspéndelo si aparecen cálculos biliares.",
+ "pres": [
+  "Tabletas 600 mg"
+ ],
+ "com": [
+  "Lopid"
+ ],
+ "pe": [
+  "Se toma 30 min antes de las comidas, a diferencia de otros fibratos.",
+  "Revisa siempre si el paciente recibe repaglinida o una estatina."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de gemfibrozilo tabletas (DailyMed, actualizada 27 dic 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fdcee21a-097d-4354-bc91-e92cfdffac62",
+   "b": "indicaciones, dosis, contraindicaciones, advertencias, farmacocinética, interacciones, renal, pediatría, embarazo"
+  },
+  {
+   "t": "Lopid 600 mg comprimidos, ficha técnica (emc, Pfizer, rev. jul 2024)",
+   "u": "https://www.medicines.org.uk/emc/product/2261/smpc",
+   "b": "Ajuste renal: TFG 30 a 80 mL/min/1,73 m² inicia 900 mg al día; contraindicado en falla renal grave"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 80,
+    "d": "Dosis habitual: 600 mg cada 12 h."
+   },
+   {
+    "de": 30,
+    "a": 80,
+    "d": "Inicia con 900 mg al día y evalúa la función renal antes de subir (ficha europea)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicado en falla renal grave (etiqueta FDA y ficha europea). Considera otra opción.",
+    "ev": true
+   }
+  ],
+  "nota": "Se ha visto empeoramiento renal con creatinina basal >2 mg/dL (etiqueta FDA).",
+  "f": "Ficha técnica Lopid (emc, 2024); etiqueta FDA (DailyMed)"
+ }
+}

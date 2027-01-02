@@ -13,7 +13,8 @@
  "us": [
   "acidosis",
   "reversion",
-  "electrolitos"
+  "electrolitos",
+  "antidoto"
  ],
  "es": [
   "uci",
@@ -40,25 +41,54 @@
   },
   {
    "i": "Acidosis metabólica menos urgente (enfermedad renal grave, diabetes no controlada, choque, deshidratación grave, acidosis láctica primaria grave, diarrea grave con pérdida de bicarbonato)",
-   "a": "Etiqueta: unos 2 a 5 mEq/kg IV en 4 a 8 h, según la respuesta; no corrijas del todo el CO2 total en las primeras 24 h (riesgo de alcalosis de rebote). En sepsis, la guía Surviving Sepsis 2021 sugiere usarlo solo si el pH es ≤7,2 y hay lesión renal aguda estadio 2 o 3; no se recomienda para acidosis láctica con pH ≥7,2.",
+   "a": "Etiqueta: unos 2 a 5 mEq/kg IV en 4 a 8 h, según la respuesta; no corrijas del todo el CO2 total en las primeras 24 h (riesgo de alcalosis de rebote). En sepsis, la guía Surviving Sepsis 2021 sugiere usarlo solo si el pH es ≤7,2 y hay lesión renal aguda estadio 2 o 3; no se recomienda para acidosis láctica con pH ≥7,2.\nAcidosis aguda (StatPearls): 2 a 5 mEq/kg IV por dosis y luego según respuesta y gases. Velocidad de infusión lenta en adultos: máximo unos 50 mEq/h, diluido a 0,5 mEq/mL o menos (guía de antídotos de Quebec).",
    "p": "Máximo 8 mEq/kg al día en menores de 2 años; solución al 4,2 % lenta (etiqueta).",
    "f": "Etiqueta FDA (DailyMed); Surviving Sepsis 2021"
   },
   {
-   "i": "Intoxicaciones (barbitúricos, salicilatos, metanol) y reacciones hemolíticas que requieren alcalinizar la orina",
-   "a": "Según la etiqueta, la dosis se ajusta a gases y pH urinario (meta de pH urinario 7,5 a 8 en salicilatos, práctica habitual; sin verificar).",
-   "f": "Etiqueta FDA (DailyMed); meta urinaria sin verificar"
+   "i": "Alcalinización urinaria en intoxicación por salicilatos (también barbitúricos como fenobarbital, y reacciones hemolíticas según la etiqueta)",
+   "a": "Bolo inicial (si hay acidemia o toxicidad importante): 1 a 2 mEq/kg IV directo (la guía de Quebec lo da para alcalinizar la sangre).\nInfusión continua: 150 mEq (150 mL al 8,4 %) en 1.000 mL de DAD 5 %, iniciar a 2 a 3 mL/kg/h (máximo 150 a 200 mL/h) y titular.\nMetas: pH urinario mayor de 7,5; pH sérico no mayor de 7,55 (cerca de 7,50).\nPotasio: la orina no se alcaliniza si el K+ está por debajo de 3,5 a 4 mmol/L; agrega KCl por otra vía para mantenerlo cerca de 4.\nSuspender cuando ceden los síntomas mayores (salvo tinnitus), el nivel de salicilato baja en 2 mediciones seguidas y está por debajo de 2,5 mmol/L (unos 35 mg/dL).",
+   "p": "Igual que en adultos: bolo de 1 a 2 mEq/kg IV (lento en neonatos y lactantes, con la solución al 4,2 %), luego la misma infusión de 150 mEq en 1.000 mL de DAD 5 % a 2 a 3 mL/kg/h (máximo 150 a 200 mL/h), con meta de pH urinario >7,5. Menores de 2 años: máximo 8 mEq/kg al día.",
+   "pr": "Concentración final de la infusión: unos 0,13 mEq/mL (150 mL al 8,4 % más 1.000 mL de DAD 5 % = 1.150 mL). Control de gases, potasio y pH urinario cada 1 a 2 h. Estable 30 h en bolsa de poliolefina con DAD 5 %.",
+   "f": "Centro Antivenenos de Quebec, guía de antídotos (2022); StatPearls; infusión, metas y suspensión: guía de Quebec (verificada 2027-01-01)"
   },
   {
-   "i": "Intoxicación por antidepresivos tricíclicos u otros bloqueadores de canales de sodio con QRS ancho, arritmia o hipotensión (uso fuera de etiqueta, según toxicología)",
-   "a": "1 a 2 mEq/kg IV en bolo, repetir hasta QRS <100 a 110 ms, y mantener pH sérico 7,45 a 7,55 (sin verificar).",
-   "p": "1 a 2 mEq/kg IV (sin verificar).",
-   "f": "Sin verificar"
+   "i": "Cardiotoxicidad por antidepresivos tricíclicos y otros bloqueadores de canales de sodio (QRS ancho, arritmia ventricular o hipotensión) (uso fuera de etiqueta, según guías de toxicología)",
+   "a": "1 a 2 mEq/kg IV directo (en 1 a 2 min), repetir según necesidad (QRS y arritmia) hasta un pH sérico de 7,45 a 7,55. No pasar de pH 7,55.\nPara sostener la alcalinización después de los bolos se usa la infusión de 150 mEq en 1.000 mL de DAD 5 % (ver alcalinización), manteniendo pH cerca de 7,50.\nMeta clínica práctica: estrechar el QRS (suele buscarse <100 a 110 ms) y corregir la hipotensión.",
+   "p": "1 a 2 mEq/kg IV directo o en infusión lenta (lenta en neonatos y lactantes, con solución al 4,2 %); repetir hasta pH 7,45 a 7,55. Velocidad máxima de bolo 1 mEq/kg/min sin pasar de 10 mEq/min.",
+   "pr": "Adulto: solución al 8,4 % (1 mEq/mL) en 1 a 2 min. Menores de 2 años: 4,2 % (0,5 mEq/mL) o diluir el 8,4 % 1:1 con agua estéril. Vigila sodio, potasio y gases.",
+   "f": "Centro Antivenenos de Quebec, guía de antídotos (2022)",
+   "k": {
+    "lo": 1,
+    "hi": 2,
+    "int": "bolo, repetir según QRS y pH",
+    "maxd": "Menores de 2 años: máximo 8 mEq/kg al día"
+   }
   },
   {
-   "i": "Hiperpotasemia con acidosis metabólica (uso fuera de etiqueta; efecto modesto)",
-   "a": "50 mEq IV en 5 min, junto con calcio (por otra vía), insulina con dextrosa y otras medidas (sin verificar).",
-   "f": "Sin verificar"
+   "i": "Hiperpotasemia, sobre todo con acidosis metabólica (uso complementario; efecto modesto y lento)",
+   "a": "Urgente: 50 mEq IV en 5 min, seguido de las demás medidas (calcio por otra vía, insulina con dextrosa, salbutamol, eliminación).\nNo urgente o con acidosis: 150 mEq en 1 L de DAD 5 % en 4 h, y más si la acidosis no se corrige.",
+   "p": "Se usa 1 a 2 mEq/kg IV lento como medida complementaria (PALS la admite en hiperpotasemia); menores de 2 años con solución al 4,2 % y máximo 8 mEq/kg al día.",
+   "pr": "No lo pases por la misma vía que el calcio (precipita).",
+   "f": "StatPearls (Sodium Bicarbonate, 2026); PALS 2020"
+  },
+  {
+   "i": "Acidosis metabólica por metanol, etilenglicol o acidosis láctica asociada a tóxicos (uso según toxicología)",
+   "a": "1 mEq/kg IV; repetir según gases hasta pH ≥7,2 (junto con fomepizol o etanol y hemodiálisis cuando corresponda).",
+   "p": "1 mEq/kg IV en infusión lenta; repetir hasta pH ≥7,2.",
+   "f": "Centro Antivenenos de Quebec, guía de antídotos (2022)",
+   "k": {
+    "lo": 1,
+    "hi": 1,
+    "int": "repetir según gases",
+    "maxd": "Menores de 2 años: máximo 8 mEq/kg al día"
+   }
+  },
+  {
+   "i": "Acidosis metabólica crónica por enfermedad renal crónica y acidosis tubular renal (vía oral)",
+   "a": "Enfermedad renal crónica: 1.625 a 2.925 mg al día VO divididos cada 4 a 6 h, ajustados al HCO3 sérico.",
+   "p": "Acidosis tubular renal distal: 48 a 168 mg/kg al día VO divididos cada 4 a 6 h. Proximal: 420 a 840 mg/kg al día divididos cada 4 a 6 h. Ajustar según HCO3 sérico.",
+   "f": "StatPearls (Sodium Bicarbonate, 2026)"
   }
  ],
  "aj": {
@@ -108,7 +138,7 @@
   "Tabletas de 650 mg (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -127,9 +157,19 @@
    "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
    "b": "dosis de reanimación en adultos y niños (amiodarona, dextrosa, dopamina, noradrenalina, fenilefrina, bicarbonato y otros)"
+  },
+  {
+   "t": "Guía de antídotos: bicarbonato de sodio (Centre antipoison du Québec, CIUSSS de la Capitale-Nationale, act. nov 2022)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/sodium-bicarbonate",
+   "b": "dosis en cardiotoxicidad por bloqueadores de sodio, alcalinización sérica y urinaria, acidosis por tóxicos, pediatría, velocidades, preparación y estabilidad"
+  },
+  {
+   "t": "Sodium Bicarbonate (StatPearls, NCBI Bookshelf, 2026)",
+   "u": "https://www.ncbi.nlm.nih.gov/books/NBK559139/",
+   "b": "hiperpotasemia (50 mEq en 5 min; 150 mEq en 4 h), paro, salicilatos, acidosis aguda, dosis orales en ERC y acidosis tubular"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Bicarbonato»: el prefijo «bi-» viene de la nomenclatura antigua (hay el doble de ácido carbónico por sodio que en el carbonato); hoy se llama hidrogenocarbonato.",
  "pk": {
   "abs": "IV inmediata; oral se absorbe y en el estómago libera CO2",
@@ -137,7 +177,7 @@
   "met": "Se equilibra con el sistema ácido carbónico",
   "el": "CO2 pulmonar; bicarbonato renal"
  },
- "prep": "8,4 % = 1 mEq/mL (vial de 50 mL = 50 mEq); 4,2 % = 0,5 mEq/mL (vial de 5 mL, para lactantes). Hipertónico (≈2.000 mOsm/L el 8,4 %): mejor por vena central o grande; vigila extravasación. Para dosis lentas se puede agregar a otras soluciones IV (en la práctica 150 mEq en 1 L de DAD 5 % da una solución casi isotónica; sin verificar). Incompatible con noradrenalina y dobutamina; no lo mezcles con soluciones con calcio (precipita). No lo uses si hay precipitado. Lava la línea antes y después.",
+ "prep": "8,4 % = 1 mEq/mL (vial de 50 mL = 50 mEq); 4,2 % = 0,5 mEq/mL (vial de 5 mL, para lactantes). Hipertónico (≈2.000 mOsm/L el 8,4 %): mejor por vena central o grande; vigila extravasación. Bolo IV directo en adulto: en 1 a 2 min, máximo 1 mEq/kg/min. Infusión lenta: diluir a 0,5 mEq/mL o menos, en 4 a 8 h o máximo 50 mEq/h (niños: máximo 1 mEq/kg/h sin pasar de 50 mEq/h). Infusión de alcalinización: 150 mEq (150 mL al 8,4 %) en 1.000 mL de DAD 5 %, concentración final ≈0,13 mEq/mL; estable 30 h en bolsa de poliolefina, 24 h en PVC. Diluyente preferido DAD 5 %; incompatible con ácidos, soluciones con lactato, noradrenalina y dobutamina (inactiva catecolaminas) y soluciones con calcio (precipita). No lo uses si hay precipitado. Lava la línea antes y después.",
  "pre": "Con mucho cuidado en insuficiencia cardíaca congestiva, falla renal grave y edema con retención de sodio. Corrige la hipopotasemia y la hipocalcemia antes. Una terapia muy agresiva causa alcalosis metabólica e hipernatremia. La extravasación causa celulitis química y necrosis. En niños menores de 2 años, nunca rápido ni concentrado.",
  "mon": [
   "Gases arteriales (pH, bicarbonato, pCO2)",
@@ -159,5 +199,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual, guiada por gases y pH."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles. La etiqueta pide mucho cuidado en insuficiencia renal grave (aquí desde <30 mL/min) por sobrecarga de sodio y volumen y alcalosis; dosis guiada por gases, sodio y volemia."
+   }
+  ],
+  "nota": "La etiqueta no da cortes numéricos.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

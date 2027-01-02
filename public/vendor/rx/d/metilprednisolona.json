@@ -61,22 +61,35 @@
    "f": "Etiqueta FDA Solu-Medrol (DailyMed, nov 2025)"
   },
   {
-   "i": "Exacerbación aguda de esclerosis múltiple",
-   "a": "Etiqueta: 160 mg al día por 1 semana y luego 64 mg en días alternos por 1 mes. En la práctica se usan pulsos de 500 a 1.000 mg IV al día por 3 a 5 días (sin verificar).",
-   "f": "Etiqueta FDA Solu-Medrol (DailyMed, nov 2025)"
+   "i": "Recaída (exacerbación aguda) de esclerosis múltiple",
+   "a": "Práctica actual: 1.000 mg al día por 3 días, IV o VO (la vía oral a esa dosis no fue inferior a la IV en el ensayo COPOUSEP, 2015); por lo general sin reducción posterior.\nEsquema de la etiqueta de Solu-Medrol: 160 mg al día por 1 semana y luego 64 mg en días alternos por 1 mes.",
+   "pr": "IV en infusión de al menos 30 min (bolos de más de 0,5 g en menos de 10 min se han asociado a arritmias y paro).",
+   "f": "Ensayo COPOUSEP (Le Page, Lancet 2015); etiqueta FDA Solu-Medrol"
   },
   {
-   "i": "Pulsos IV en enfermedades autoinmunes graves: nefritis lúpica, vasculitis, rechazo agudo de trasplante (uso de guía de especialidad)",
-   "a": "250 a 1.000 mg IV al día por 3 días, seguido de corticoide oral (sin verificar).",
-   "p": "10 a 30 mg/kg/día IV (máximo 1 g) por 3 días (sin verificar).",
-   "pr": "Pasar en al menos 30 a 60 min, con monitoreo de presión, glucemia y ritmo cardiaco.",
-   "f": "Sin fuente abierta en esta revisión"
+   "i": "Pulsos IV en enfermedad autoinmune grave: nefritis lúpica proliferativa (clases III y IV) y otras (vasculitis, rechazo agudo de trasplante) según protocolo de la especialidad",
+   "a": "Nefritis lúpica (KDIGO 2024): 250 a 500 mg IV al día por 1 a 3 días según gravedad y rapidez de progresión, y luego prednisona oral 0,35 a 1 mg/kg/día (máximo 80 mg) con reducción en unos meses hasta una dosis de mantenimiento, junto con micofenolato o ciclofosfamida.\nEsquemas de reducción de prednisona de KDIGO 2024 (figura 7), semanas 0 a 2: alta 0,8 a 1 mg/kg (máximo 80 mg), moderada 0,6 a 0,7 mg/kg (máximo 50 mg), reducida 0,5 a 0,6 mg/kg (máximo 40 mg); en la semana 11 a 12 van en 15, 10 y 5 mg, y desde la semana 25 en menos de 5 mg (menos de 2,5 mg en la reducida).\nEn otras enfermedades (vasculitis, rechazo) la dosis la fija el protocolo del servicio; la etiqueta de dosis altas admite hasta 30 mg/kg por dosis (ver indicación de dosis altas).",
+   "p": "Nefritis lúpica juvenil (consenso CARRA 2012): hasta 3 pulsos de 30 mg/kg por dosis, máximo 1.000 mg por dosis, al iniciar la inducción; meta de prednisona oral de 10 a 20 mg al día a los 6 meses.",
+   "k": {
+    "lo": 30,
+    "hi": 30,
+    "int": "una vez al día, hasta 3 dosis",
+    "maxd": "1.000 mg por dosis"
+   },
+   "pr": "Diluir en DAD 5 % o SSN y pasar en al menos 30 a 60 min, con monitoreo de presión, glucemia y ritmo cardiaco.",
+   "f": "KDIGO 2024 nefritis lúpica; consenso CARRA 2012 (Mina, Arthritis Care Res)"
   },
   {
-   "i": "Crisis asmática o exacerbación de EPOC en paciente que no tolera la vía oral (uso de guía)",
-   "a": "Dosis equivalente a prednisona 40 a 50 mg al día: 40 a 60 mg IV al día, o cada 6 a 12 h en crisis grave, y pasar a la vía oral lo antes posible (sin verificar).",
-   "p": "1 a 2 mg/kg/día IV en 1 a 2 dosis, máximo 60 mg al día (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "i": "Crisis asmática moderada a grave o exacerbación de EPOC en paciente que no tolera la vía oral (uso de guía)",
+   "a": "Asma (NAEPP EPR-3, tabla del Manual MSD): IV 60 a 80 mg al día repartidos en 3 o 4 dosis por 48 h y luego 30 a 40 mg al día hasta que el flujo pico llegue al 70 % del mejor personal; VO 40 a 80 mg al día en 1 o 2 dosis. Duración total 5 a 10 días tras urgencias u hospitalización.\nEPOC: el ensayo REDUCE mostró que 5 días de prednisona 40 mg al día no son inferiores a 14 días; en equivalencia, 32 mg de metilprednisolona = 40 mg de prednisona. Pasa a VO en cuanto sea posible.",
+   "p": "Asma: 1 a 2 mg/kg/día IV o VO en 1 o 2 dosis, máximo 60 mg al día (máximos de la misma tabla para prednisona/prednisolona por edad: <2 años 20 mg, 3 a 5 años 30 mg, 6 a 11 años 40 mg al día), por 3 a 5 días.",
+   "k": {
+    "lo": 0.5,
+    "hi": 2,
+    "int": "cada 12 h o cada 24 h (1 a 2 mg/kg/día)",
+    "maxd": "60 mg al día"
+   },
+   "f": "NAEPP EPR-3 y actualización 2020 (tabla del Manual MSD); ensayo REDUCE (Leuppi, JAMA 2013)"
   }
  ],
  "aj": {
@@ -147,7 +160,7 @@
   "Suspensión inyectable de depósito (acetato) 40 y 80 mg/mL para IM o intraarticular"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -156,9 +169,34 @@
    "t": "Etiqueta de Solu-Medrol (DailyMed, Cardinal Health, rev. nov 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2af28649-2553-4bcc-9cb1-c73f7cec76d5",
    "b": "indicaciones, dosis IV/IM adulto y pediátrica, dosis altas, esclerosis múltiple, reconstitución, estabilidad, contraindicaciones"
+  },
+  {
+   "t": "Le Page E y cols. Oral versus intravenous high-dose methylprednisolone for relapses of multiple sclerosis (COPOUSEP). Lancet 2015;386:974",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26135706/",
+   "b": "1.000 mg al día por 3 días VO no inferior a IV en recaídas de esclerosis múltiple"
+  },
+  {
+   "t": "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis (KDIGO, 2024)",
+   "u": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO_2024_Lupus_Nephritis_Guideline.pdf",
+   "b": "pulsos de metilprednisolona 0,25 a 0,5 g al día por 1 a 3 días, prednisona 0,35 a 1 mg/kg/día, tabla de reducción (figura 7)"
+  },
+  {
+   "t": "Mina R y cols. Consensus treatment plans for induction therapy of proliferative lupus nephritis in juvenile SLE (CARRA). Arthritis Care Res 2012;64:375",
+   "u": "https://doi.org/10.1002/acr.21558",
+   "b": "pulsos de 30 mg/kg por dosis (máximo 1.000 mg) hasta 3; micofenolato 600 mg/m² cada 12 h en niños"
+  },
+  {
+   "t": "Tratamiento farmacológico de las exacerbaciones del asma, tabla (Manual MSD, adaptada de NAEPP EPR-3 y su actualización 2020)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/pharmacologic-treatment-of-asthma-exacerbations",
+   "b": "metilprednisolona IV y VO en crisis asmática en adulto y niño, duración"
+  },
+  {
+   "t": "Leuppi JD y cols. Short-term vs conventional glucocorticoid therapy in acute exacerbations of COPD: the REDUCE trial. JAMA 2013;309:2223",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/23695200/",
+   "b": "prednisona 40 mg al día por 5 días no inferior a 14 días"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H02AB04"
@@ -194,5 +232,10 @@
   "El acetato de depósito (Depo-Medrol) nunca va IV.",
   "Casi sin efecto mineralocorticoide: no sirve sola como reemplazo en insuficiencia suprarrenal primaria."
  ],
- "et": "Metil- por el grupo metilo añadido en el carbono 6 de la prednisolona; prednisolona viene de pregnano (esqueleto de esteroides del embarazo) + dieno + -olona (alcohol y cetona)."
+ "et": "Metil- por el grupo metilo añadido en el carbono 6 de la prednisolona; prednisolona viene de pregnano (esqueleto de esteroides del embarazo) + dieno + -olona (alcohol y cetona).",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático). Es dializable en parte; no se necesita dosis suplementaria de rutina.",
+  "f": "Etiqueta FDA de Solu-Medrol (DailyMed)"
+ }
 }

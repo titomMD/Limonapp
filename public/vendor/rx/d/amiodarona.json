@@ -33,20 +33,20 @@
  "ind": [
   {
    "i": "Paro cardíaco con fibrilación ventricular o taquicardia ventricular sin pulso refractarias a desfibrilación (uso según guías de reanimación AHA)",
-   "a": "300 mg IV o intraóseo en bolo (en 2 min según el Manual MSD); si persiste, una segunda dosis de 150 mg.",
-   "p": "5 mg/kg IV o intraóseo en bolo; puede repetirse hasta 3 dosis en total (Manual MSD). La etiqueta no recomienda su uso en niños (seguridad no establecida).",
+   "a": "300 mg IV o IO en bolo; si la FV o TV sin pulso persiste, segunda dosis de 150 mg (algoritmo ACLS AHA 2025). Se da tras fallar la desfibrilación y la adrenalina; la alternativa es lidocaína 1 a 1,5 mg/kg y luego 0,5 a 0,75 mg/kg (AHA 2025). El Manual MSD describe el bolo en 2 min.",
+   "p": "5 mg/kg IV o IO en bolo (máximo 300 mg); puede repetirse hasta 3 dosis en total, con máximo 150 mg en las dosis siguientes (algoritmo PALS AHA 2025). Alternativa: lidocaína 1 mg/kg. La etiqueta no recomienda su uso en niños (seguridad no establecida).",
    "k": {
     "lo": 5,
     "hi": 5,
-    "int": "bolo, repetir hasta 3 dosis en total",
-    "maxd": "300 mg por dosis (tope usual de adulto)"
+    "int": "bolo IV/IO, repetir hasta 3 dosis en total",
+    "maxd": "300 mg la primera dosis y 150 mg las siguientes"
    },
-   "pr": "Bolo sin diluir o diluido en 20 a 30 mL de DAD 5 % (práctica habitual, sin verificar la dilución).",
-   "f": "Manual MSD (guías de reanimación)"
+   "pr": "En bolo IV o IO seguido de lavado con SSN. Ni la guía AHA 2025 ni la etiqueta fijan una dilución para el bolo de paro. Fuera del paro, concentraciones mayores de 2 mg/mL requieren vía central (etiqueta).",
+   "f": "Algoritmos ACLS y PALS de paro AHA 2025; Manual MSD"
   },
   {
    "i": "Fibrilación ventricular recurrente y taquicardia ventricular hemodinámicamente inestable refractarias a otro tratamiento (inicio y profilaxis; etiqueta IV, uso usual 48 a 96 h); taquicardia ventricular con pulso",
-   "a": "Primeras 24 h (≈1.000 mg):\n- 150 mg en 100 mL de DAD 5 % en 10 min (15 mg/min).\n- Luego 360 mg en 6 h (1 mg/min): 900 mg en 500 mL de DAD 5 % (1,8 mg/mL).\n- Luego 540 mg en 18 h (0,5 mg/min).\nMantenimiento: 0,5 mg/min (720 mg/24 h), se puede subir para controlar la arritmia; hasta 2 a 3 semanas. Rescate por FV o TV inestable: bolos adicionales de 150 mg en 100 mL de DAD 5 % en 10 min. Dosis promedio >2.100 mg al día se asociaron a más hipotensión.",
+   "a": "Primeras 24 h (≈1.000 mg):\n- 150 mg en 100 mL de DAD 5 % en 10 min (15 mg/min).\n- Luego 360 mg en 6 h (1 mg/min): 900 mg en 500 mL de DAD 5 % (1,8 mg/mL).\n- Luego 540 mg en 18 h (0,5 mg/min).\nMantenimiento: 0,5 mg/min (720 mg/24 h), se puede subir para controlar la arritmia; hasta 2 a 3 semanas. Rescate por FV o TV inestable: bolos adicionales de 150 mg en 100 mL de DAD 5 % en 10 min. Dosis promedio >2.100 mg al día se asociaron a más hipotensión.\nAlgoritmo AHA 2025 de taquicardia con pulso (TV estable): 150 mg en 10 min, repetir si recurre la TV, y luego 1 mg/min las primeras 6 h.",
    "p": "No recomendada en la etiqueta (seguridad no establecida; contiene alcohol bencílico). TV con pulso en reanimación pediátrica: 5 mg/kg en 20 a 60 min, puede repetirse 2 veces, máximo 15 mg/kg al día (Manual MSD).",
    "k": {
     "lo": 5,
@@ -54,17 +54,17 @@
     "int": "en 20 a 60 min, repetir hasta 2 veces",
     "maxd": "15 mg/kg al día"
    },
-   "f": "Etiqueta FDA (DailyMed); pediatría: Manual MSD"
+   "f": "Etiqueta FDA (DailyMed) y algoritmo AHA 2025; pediatría: Manual MSD"
   },
   {
    "i": "Paso de amiodarona IV a oral (arritmias ventriculares)",
-   "a": "Según el tiempo que llevaba IV: <1 semana, 800 a 1.600 mg VO al día; 1 a 3 semanas, 600 a 800 mg al día; >3 semanas, 400 mg al día. Mantenimiento oral habitual 200 a 400 mg al día (sin verificar en la etiqueta de tabletas). Evita el jugo de toronja.",
-   "f": "Etiqueta FDA del inyectable; mantenimiento oral sin verificar"
+   "a": "Según el tiempo que llevaba IV (etiqueta del inyectable): <1 semana, 800 a 1.600 mg VO al día; 1 a 3 semanas, 600 a 800 mg al día; >3 semanas, 400 mg al día.\nEsquema oral de la etiqueta de tabletas (arritmias ventriculares): carga de 800 a 1.600 mg al día hasta la respuesta (suele tardar 1 a 3 semanas), luego 600 a 800 mg al día por 1 mes, luego mantenimiento habitual de 400 mg al día, con la menor dosis eficaz. Si la dosis es de 1.000 mg o más al día, o hay intolerancia digestiva, divide las tomas con las comidas. Evita el jugo de toronja.",
+   "f": "Etiquetas FDA del inyectable y de las tabletas (DailyMed)"
   },
   {
    "i": "Fibrilación auricular: control del ritmo o de la frecuencia en inestables o con falla cardíaca, y cardioversión farmacológica (uso fuera de etiqueta, según guías de FA)",
-   "a": "IV: 150 mg en 10 min, luego 1 mg/min por 6 h y 0,5 mg/min por 18 h (mismo esquema). VO: carga de 400 a 600 mg al día en dosis divididas por 2 a 4 semanas y luego 100 a 200 mg al día (sin verificar).",
-   "f": "Sin verificar"
+   "a": "Control de frecuencia (guía ACC/AHA/ACCP/HRS 2023, tabla 21): 150 a 300 mg IV en 1 h y luego 10 a 50 mg/h por 24 h; VO 100 a 200 mg al día. La carga total es de 6 a 10 g en 2 a 4 semanas, combinando IV y VO. Suele reservarse para falla cardíaca o cuando otros fármacos no sirven o no se toleran.\nCardioversión farmacológica en el paciente estable: mismo esquema IV; en la práctica se usa el de la etiqueta (150 mg en 10 min, luego 1 mg/min por 6 h y 0,5 mg/min por 18 h).\nMantenimiento del ritmo sinusal: tras la carga, 100 a 200 mg VO al día (guía 2023).",
+   "f": "Guía ACC/AHA/ACCP/HRS 2023 de fibrilación auricular (JACC 2024, tabla 21) y etiqueta FDA del inyectable"
   }
  ],
  "aj": {
@@ -145,7 +145,7 @@
   "Tabletas 200 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -159,9 +159,34 @@
    "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
    "b": "amiodarona en FV/TV sin pulso y TV con pulso, adultos y niños"
+  },
+  {
+   "t": "Amiodarona tabletas, etiqueta FDA (DailyMed, Aurobindo, rev. feb 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51a88e8e-da02-4b97-9e7e-442fbffd908d",
+   "b": "carga oral 800 a 1.600 mg/día, 600 a 800 mg/día por 1 mes, mantenimiento 400 mg/día"
+  },
+  {
+   "t": "2023 ACC/AHA/ACCP/HRS Guideline for Atrial Fibrillation, tabla 21 de control de frecuencia (JACC 2024;83:109, manuscrito en PMC)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T21",
+   "b": "amiodarona 150 a 300 mg IV en 1 h, 10 a 50 mg/h por 24 h; VO 100 a 200 mg/día; carga 6 a 10 g"
+  },
+  {
+   "t": "Algoritmo ACLS de paro cardiaco del adulto, AHA 2025 (may 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf?sc_lang=en",
+   "b": "300 mg y luego 150 mg; lidocaína 1 a 1,5 y 0,5 a 0,75 mg/kg"
+  },
+  {
+   "t": "Algoritmo PALS de paro cardiaco, AHA 2025 (ene 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-PALS-CA-250123.pdf?sc_lang=en",
+   "b": "5 mg/kg (máx 300 mg), hasta 3 dosis (máx 150 mg las siguientes)"
+  },
+  {
+   "t": "Algoritmo de taquicardia con pulso del adulto, AHA 2025 (descripción textual, jul 2025)",
+   "u": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Tachyarrhythmia-LngDscrp-250726-Ed.pdf?sc_lang=en",
+   "b": "150 mg en 10 min y 1 mg/min por 6 h en TV estable"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Se sintetizó en Bélgica en 1961 como antianginoso; el nombre alude a su estructura química: un benzofurano con yodo y un grupo amino.",
  "pk": {
   "abs": "Oral lenta y variable (30 a 65 %, otras fuentes); IV inmediata",
@@ -197,5 +222,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: excreción renal despreciable; no se dializa.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

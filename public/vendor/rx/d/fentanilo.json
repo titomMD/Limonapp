@@ -22,7 +22,9 @@
  ],
  "via": [
   "iv",
-  "im"
+  "im",
+  "nasal",
+  "topica"
  ],
  "al": [
   "alto_riesgo",
@@ -43,12 +45,6 @@
    "i": "Coadyuvante de anestesia general",
    "a": "Dosis total según técnica. Baja: 2 mcg/kg, para procedimientos menores dolorosos; rara vez hacen falta dosis adicionales. Moderada: 2 a 20 mcg/kg, para cirugía mayor; adicionales de 25 a 100 mcg IV o IM según necesidad; espera depresión respiratoria que requiere ventilación. Alta: 20 a 50 mcg/kg, para cirugía cardíaca abierta, neurocirugía u ortopedia compleja; adicionales de 25 mcg hasta la mitad de la dosis inicial; requiere ventilación posoperatoria.",
    "p": "2 a 12 años, inducción y mantenimiento: dosis reducidas, hasta 2 a 3 mcg/kg.",
-   "k": {
-    "lo": 2,
-    "hi": 3,
-    "int": "inducción IV lenta (2 a 12 años)",
-    "maxd": "Titular; vigilar rigidez y apnea"
-   },
    "pr": "Bolo IV lento (1 a 2 min): la rigidez muscular depende de la dosis y de la velocidad.",
    "f": "Etiqueta FDA"
   },
@@ -68,27 +64,63 @@
    "f": "Etiqueta FDA"
   },
   {
+   "i": "Dolor agudo intenso en urgencias y sedoanalgesia para procedimientos (titulación IV)",
+   "a": "Manual MSD (oct 2024), sedoanalgesia de procedimiento con midazolam: 50 a 100 mcg (o 1 mcg/kg) IV lento; puede repetirse 50 mcg IV cada 3 min según respuesta. Si se combina con otros sedantes, extrema precaución por encima de 0,5 mcg/kg por dosis; el midazolam acompañante se da a 0,02 a 0,1 mg/kg (máximo 2,5 mg por dosis y 5 mg acumulados; 1,5 y 3,5 mg en 60 años o más). Inicio inmediato y duración de 30 a 60 min.\nEn el dolor que sigue tras la titulación, pasar a bolos programados o infusión (ver UCI) o a PCA.\nAnciano, hipovolemia o falla hepática: empezar con la menor dosis y esperar el efecto antes de repetir.",
+   "p": "CHOP (sedoanalgesia de procedimientos): 1 mcg/kg IV, dosis inicial máxima 50 mcg; repetir según efecto. Los opioides solos no deben usarse para lograr sedación moderada o profunda, y con benzodiacepinas sube el riesgo de depresión respiratoria.\nRCH Melbourne (bolos durante una infusión): 0,3 a 0,6 mcg/kg con al menos 5 min entre bolos.",
+   "pr": "Bolo IV lento en 1 a 2 min (el bolo rápido produce rigidez torácica). Oxígeno, capnografía u oximetría, equipo de vía aérea y naloxona a mano.",
+   "f": "Manual MSD (oct 2024); CHOP; RCH Melbourne (jul 2026)"
+  },
+  {
    "i": "Analgesia en secuencia de intubación rápida (atenuar la respuesta a la laringoscopia; uso habitual en urgencias)",
    "a": "Manual MSD (jun 2026): texto, hasta 5 mcg/kg de peso ideal IV; tabla, 0,5 a 2 mcg/kg, inicial de 50 a 100 mcg en adultos, máximo total 5 mcg/kg (unos 250 mcg). Reducir si se combina con sedante hipnótico. Dosis altas causan rigidez torácica e hipotensión.",
    "p": "2 a 5 mcg/kg IV en niños (Manual MSD).",
    "f": "Manual MSD (jun 2026)"
   },
   {
-   "i": "Analgesia y sedoanalgesia en UCI del adulto (uso fuera de etiqueta, según guía SCCM PAD 2013)",
-   "a": "Bolos de 0,35 a 0,5 mcg/kg IV cada 30 a 60 min, o infusión de 0,7 a 10 mcg/kg/h, titulada por escala de dolor (CPOT o BPS). Inicio en 1 a 2 min; tras 6 a 12 h de infusión el efecto tarda en desaparecer (semivida sensible al contexto de 200 a 300 min).",
-   "pr": "Se infunde puro (50 mcg/mL) o diluido en NaCl 0,9 % o DAD 5 % según protocolo local.",
-   "f": "Guía SCCM de dolor, agitación y delirio (Crit Care Med 2013)"
+   "i": "Analgesia y sedoanalgesia en UCI, paciente ventilado (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Bolos de 0,35 a 0,5 mcg/kg IV cada 30 a 60 min, o infusión continua de 0,7 a 10 mcg/kg/h, titulada por escala de dolor (CPOT o BPS) buscando sedación liviana, que es lo que recomienda la guía; la meta de RASS la fija el protocolo de la unidad. Inicio en 1 a 2 min.\nSemivida sensible al contexto: 200 min tras 6 h de infusión y 300 min tras 12 h; después de 12 h o con falla de órganos aumenta de forma impredecible, por eso el despertar se retrasa. Se acumula en falla hepática.\nEquianalgesia: 100 mcg IV equivalen a 10 mg de morfina IV (SCCM PAD 2013).",
+   "pr": "Adulto: se infunde puro (50 mcg/mL) o diluido en NaCl 0,9 % o DAD 5 % según el protocolo local.\nNiño (RCH): jeringa de 50 mL en NaCl 0,9 % o DAD 5 %:\nPeso | Fentanilo en 50 mL | Concentración\n0 a 9,99 kg | 200 mcg | 4 mcg/mL\n10 a 39,99 kg | 500 mcg | 10 mcg/mL\n40 kg o más | 1.000 mcg | 20 mcg/mL\nVigilar sedación, FR y FC cada hora; tras cada bolo, FR y sedación cada 5 min por 15 min.",
+   "f": "SCCM PAD 2013 (Barr, tabla 3); pediatría: RCH Melbourne (jul 2026)",
+   "p": "Infusión en sala pediátrica (RCH Melbourne, jul 2026; las UCI pediátricas usan concentraciones propias no dadas en la fuente):\n- Carga: 0,6 mcg/kg IV al iniciar, salvo que haya recibido opioide hace poco.\n- Infusión: 0 a 1,2 mcg/kg/h; inicio habitual 0,3 mcg/kg/h.\n- Bolos por dolor o procedimiento: 0,3 a 0,6 mcg/kg, con al menos 5 min entre bolos.\n- Subir la velocidad solo si necesita 3 bolos en 1 h, y dar un bolo al subirla."
+  },
+  {
+   "i": "Dolor agudo en niños por vía intranasal (urgencias, fracturas o quemaduras, sin acceso venoso; uso fuera de etiqueta según guías pediátricas)",
+   "a": "Las fuentes revisadas son pediátricas y no dan una pauta intranasal para dolor agudo en adultos. En adultos tolerantes a opioides existen aerosoles nasales y formas transmucosas para el dolor irruptivo oncológico (Manual MSD).",
+   "p": "Mayores de 1 año (RCH Melbourne; Perth Children's Hospital). NHS GGC: no en menores de 1 año ni de 10 kg.\n- Primera dosis: 1,5 mcg/kg IN, máximo 100 mcg (con la ampolla de 50 mcg/mL el tope práctico suele ser 75 mcg por el volumen).\n- Segunda dosis si el alivio no basta a los 5 a 10 min: 0,75 a 1,5 mcg/kg (máximo 75 a 100 mcg). NHS GGC: repetir a los 30 min si hace falta.\n- Si necesita más, canalizar y seguir por vía IV.\nCHOP (procedimientos): 1 a 2 mcg/kg IN, máximo 100 mcg; inicio en 5 a 10 min y duración de 30 a 60 min.\nEn niños con sobrepeso, calcular con el peso ideal (RCH).",
+   "pr": "Ampolla de 50 mcg/mL sin diluir (NHS GGC) o solución de 300 mcg/mL donde exista (RCH). Con atomizador nasal, cargar la dosis más 0,1 mL de espacio muerto solo en el primer uso del dispositivo; repartir entre ambas fosas, y si pasa de 0,6 mL, dividirla siempre entre las dos (NHS GGC). Nivel de alerta adecuado antes de cada dosis. Tras la última dosis, dos controles de FR, SpO2 y sedación cada 5 min (RCH) y SpO2 al menos 1 h (NHS GGC). Contraindicado con alteración de conciencia, epistaxis activa u obstrucción nasal bilateral.",
+   "f": "RCH Melbourne (oct 2025); Perth Children's Hospital (ago 2025); NHS GGC (2022); CHOP"
+  },
+  {
+   "i": "Analgesia controlada por el paciente (PCA IV) en el posoperatorio",
+   "a": "Adulto sin opioides previos (US Pharmacist 2017): bolo a demanda de 20 mcg, bloqueo de 6 a 8 min, sin infusión basal (la basal no mejora la analgesia y aumenta sedación y depresión respiratoria). Si se usa basal en un paciente tolerante, que no pase de cerca del 50 % del requerimiento diario. La concentración y el tope por hora los fija el protocolo local (la fuente no los da).",
+   "p": "RCH Melbourne, jeringa de 50 mL en NaCl 0,9 %:\nPeso | Preparación | Bolo | Basal\nMenos de 45 kg | 15 mcg/kg en 50 mL | 1 mL = 0,3 mcg/kg | 1 mL/h = 0,3 mcg/kg/h\n45 kg o más | 750 mcg en 50 mL | 1 mL = 15 mcg | 1 mL/h = 15 mcg/h\nEl bloqueo y el tope de 4 h están en la guía de prescripción local (no dados en la fuente).",
+   "pr": "Vía IV exclusiva o con válvula antirreflujo; oximetría continua si hay infusión basal. Solo el paciente presiona el botón.",
+   "f": "US Pharmacist 2017; RCH Melbourne (jul 2026)"
+  },
+  {
+   "i": "Dolor crónico intenso que requiere opioide diario y continuo en paciente tolerante a opioides (parche transdérmico de 72 h)",
+   "a": "Solo en tolerantes: al menos 1 semana con 60 mg/día o más de morfina oral, 25 mcg/h de fentanilo transdérmico, 30 mg/día de oxicodona oral, 8 mg/día de hidromorfona oral o equivalente. No sirve como primer opioide ni para dolor agudo, posoperatorio o según necesidad.\nDosis inicial según el opioide previo (tabla 1 de la etiqueta):\nOpioide previo al día | 25 mcg/h | 50 mcg/h | 75 mcg/h | 100 mcg/h\nMorfina oral (mg) | 60 a 134 | 135 a 224 | 225 a 314 | 315 a 404\nMorfina IV (mg) | 10 a 22 | 23 a 37 | 38 a 52 | 53 a 67\nOxicodona oral (mg) | 30 a 67 | 67,5 a 112 | 112,5 a 157 | 157,5 a 202\nHidromorfona oral (mg) | 8 a 17 | 17,1 a 28 | 28,1 a 39 | 39,1 a 51\nHidromorfona IV (mg) | 1,5 a 3,4 | 3,5 a 5,6 | 5,7 a 7,9 | 8 a 10\nMetadona oral (mg) | 20 a 44 | 45 a 74 | 75 a 104 | 105 a 134\nMeperidina IM (mg) | 75 a 165 | 166 a 278 | 279 a 390 | 391 a 503\nPara otros opioides: pasar todo a morfina oral y seguir la tabla 2 (cada 90 mg/día más de morfina oral suma 25 mcg/h, hasta 1.035 a 1.124 mg/día = 300 mcg/h).\nAl iniciar, suspender los opioides de horario y dejar un opioide de liberación inmediata de rescate.\nTitulación: primer aumento no antes de 3 días; después, evaluar tras dos aplicaciones de 3 días (el equilibrio tarda hasta 6 días). Cada 45 mg/día de morfina oral de rescate equivalen a subir 12 mcg/h. Cambiar el parche cada 72 h (algunos adultos requieren cada 48 h, solo tras evaluar subir la dosis).\nRetiro: bajar gradualmente, por ejemplo 50 % cada 6 días; si aparece abstinencia, volver a la dosis previa y bajar más despacio. Para pasar a otro opioide: retirar el parche y titular el nuevo según el dolor (la concentración baja 50 % en 17 h o más). Nunca usar la tabla al revés: sobrestima la dosis y puede ser mortal.\nFalla hepática o renal leve a moderada: la mitad de la dosis inicial; grave: evitar.",
+   "p": "2 años o más y solo tolerantes a opioides (en los estudios, al menos 45 mg/día de morfina oral o equivalente; iniciar con menos de 60 mg/día no se evaluó en estudios controlados). Menores de 2 años: no establecido. En niños, parche en la espalda alta; intervalos menores de 72 h no se estudiaron ni se recomiendan.",
+   "pr": "Piel intacta, plana, no irritada ni irradiada (pecho, espalda, costado o brazo); recortar el vello sin rasurar y limpiar solo con agua. Aplicar al abrir el sobre, presionar 30 s con la palma, no cortar. Sitio nuevo en cada cambio. Evitar calor externo sobre el parche (almohadillas, cobijas eléctricas, baños calientes, sauna, sol). Doblar el parche usado con el adhesivo hacia dentro y desecharlo.",
+   "f": "Etiqueta FDA (Duragesic, 09/2018)"
+  },
+  {
+   "i": "Equivalencias y conversión entre opioides (tabla equianalgésica)",
+   "a": "Dosis equianalgésicas aproximadas (Manual MSD; fentanilo de SCCM PAD 2013):\nOpioide | Parenteral (mg) | Oral (mg)\nMorfina | 10 | 30\nFentanilo | 0,1 (100 mcg) | no aplica\nHidromorfona | 1,5 | 7,5\nMeperidina | 75 | 300\nMetadona | 10 | 20 (relación no lineal)\nOxicodona | 15 (solo en Europa) | 20\nCodeína | 130 | 200\nNalbufina | 10 | no aplica\nFactor de conversión a miligramos de morfina oral al día (MME, CDC 2022): fentanilo transdérmico 2,4 por cada mcg/h; hidromorfona oral 5; oxicodona 1,5; metadona 4,7; tapentadol 0,4; tramadol 0,2; codeína 0,15. La CDC aclara que son para estimar riesgo, no para rotar a metadona.\nAl rotar a otro opioide, reducir 50 % la dosis equianalgésica calculada por tolerancia cruzada incompleta (metadona: 75 a 90 %) y dejar rescates (Manual MSD).\nDe fentanilo IV en infusión a parche: usar la fila de morfina IV de la tabla del parche (100 mcg de fentanilo IV ≈ 10 mg de morfina IV).",
+   "f": "Manual MSD (tabla equianalgésica); CDC 2022; SCCM PAD 2013; etiqueta Duragesic"
   }
  ],
  "aj": {
-  "r": "Usar con cautela: reducir la dosis según necesidad y vigilar depresión respiratoria, sedación e hipotensión (etiqueta, sin cortes de depuración).",
-  "h": "Metabolismo hepático extenso: reducir la dosis según necesidad y vigilar de cerca.",
+  "r": "Inyectable: la etiqueta no da cortes; reducir según necesidad y vigilar depresión respiratoria, sedación e hipotensión. Parmar 2013: TFGe >50, 100 %; 10 a 50, 75 %; <10, 25 a 50 %. No se dializa. Se prefiere sobre la morfina en falla renal porque no tiene metabolitos activos (SCCM PAD 2013).\nParche: falla renal leve a moderada, la mitad de la dosis inicial; grave, evitar (etiqueta Duragesic).",
+  "h": "Metabolismo hepático extenso (CYP3A4): reducir según necesidad y vigilar; se acumula en falla hepática (SCCM PAD 2013).\nParche: falla hepática leve a moderada, la mitad de la dosis inicial; grave, evitar (etiqueta Duragesic).",
   "e": "Puede causar daño fetal; el uso prolongado produce síndrome de abstinencia neonatal. No recomendado durante el parto o justo antes cuando hay técnicas más apropiadas; ten naloxona para el recién nacido.",
   "l": "Pasa a la leche: vigilar sedación excesiva y depresión respiratoria del lactante.",
-  "g": "Mayor sensibilidad: empezar por el extremo bajo, titular despacio y vigilar de cerca."
+  "g": "Mayor sensibilidad: empezar por el extremo bajo, titular despacio y vigilar de cerca (etiquetas del inyectable y del parche)."
  },
  "ci": [
-  "Hipersensibilidad al fentanilo, incluida la anafilaxia"
+  "Hipersensibilidad al fentanilo, incluida la anafilaxia",
+  "Parche: paciente sin tolerancia a opioides; dolor agudo, intermitente, posoperatorio o leve; depresión respiratoria importante; asma aguda o grave sin monitoreo; obstrucción gastrointestinal o íleo paralítico (etiqueta Duragesic)",
+  "Intranasal en niños: menores de 1 año, alteración de conciencia, epistaxis activa u obstrucción nasal bilateral (RCH Melbourne)"
  ],
  "fr": [
   "Náuseas y vómito",
@@ -130,7 +162,8 @@
   ]
  ],
  "pres": [
-  "Solución inyectable 50 mcg/mL: ampollas de 2 mL (100 mcg), 5 mL (250 mcg), 10 mL (500 mcg) y 20 mL (1.000 mcg)"
+  "Solución inyectable 50 mcg/mL: ampollas de 2 mL (100 mcg), 5 mL (250 mcg), 10 mL (500 mcg) y 20 mL (1.000 mcg)",
+  "Parches transdérmicos de 12, 25, 50, 75 y 100 mcg/h (Duragesic; el de 37,5 mcg/h solo como genérico) (etiqueta FDA; revisar disponibilidad en INVIMA)"
  ],
  "v": {
   "d": 1,
@@ -149,12 +182,82 @@
    "b": "dosis en secuencia rápida en adultos y niños"
   },
   {
-   "t": "Barr J y col. Guías de dolor, agitación y delirio en UCI (Crit Care Med 2013)",
+   "t": "Barr J y col. Guía de dolor, agitación y delirio en UCI del adulto (SCCM, Crit Care Med 2013), tabla 3 de opioides",
    "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
-   "b": "bolos e infusión en UCI, semivida sensible al contexto"
+   "b": "equianalgesia, bolos e infusiones de fentanilo, hidromorfona, morfina, metadona y remifentanilo en UCI"
+  },
+  {
+   "t": "Cómo hacer sedación y analgesia para procedimientos (Manual MSD versión profesional, revisión oct 2024)",
+   "u": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-procedural-sedation-and-analgesia",
+   "b": "fentanilo con midazolam para sedoanalgesia de procedimientos: dosis inicial, repetición y precaución"
+  },
+  {
+   "t": "Procedural Sedation: Sedation Medication Guidance (Children's Hospital of Philadelphia, clinical pathway)",
+   "u": "https://www.chop.edu/clinical-pathway/procedural-sedation-sedation-medication-guidance",
+   "b": "fentanilo IV e intranasal y morfina IV para sedoanalgesia de procedimientos en niños"
+  },
+  {
+   "t": "Opioid Infusion (Children's Pain Management Service, Royal Children's Hospital Melbourne, jul 2026)",
+   "u": "https://rch.org.au/anaes/pain_management/Opioid_Infusion",
+   "b": "infusiones pediátricas de morfina, fentanilo e hidromorfona: preparación por peso, carga, rango y bolos"
+  },
+  {
+   "t": "Patient Controlled Analgesia PCA (Children's Pain Management Service, Royal Children's Hospital Melbourne, jul 2026)",
+   "u": "https://rch.org.au/anaes/pain_management/Patient_Controlled_Analgesia_PCA",
+   "b": "PCA pediátrica de morfina, fentanilo e hidromorfona por peso"
+  },
+  {
+   "t": "Intranasal fentanyl, Clinical Practice Guidelines (Royal Children's Hospital Melbourne, actualizada oct 2025)",
+   "u": "https://www.rch.org.au/clinicalguide/guideline_index/Intranasal_Fentanyl/",
+   "b": "fentanilo intranasal en niños: dosis, repetición, contraindicaciones y vigilancia"
+  },
+  {
+   "t": "Pain in children, management in the ED (NHS Greater Glasgow and Clyde, revisión feb 2022)",
+   "u": "https://clinicalguidelines.scot.nhs.uk/nhsggc-guidelines/nhsggc-guidelines/pain/pain-in-children-management-in-the-ed/",
+   "b": "fentanilo intranasal con ampolla de 50 mcg/mL, volumen por fosa, límites de edad y peso"
+  },
+  {
+   "t": "Analgesia, Emergency Department Guidelines (Perth Children's Hospital, revisión ago 2025)",
+   "u": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Analgesia",
+   "b": "morfina IV en bolos, oxicodona oral y fentanilo intranasal en niños"
+  },
+  {
+   "t": "Stewart D. Pearls and pitfalls of patient-controlled analgesia (US Pharmacist 2017;42(3):HS24-HS27)",
+   "u": "https://uspharmacist.com/article/pearls-and-pitfalls-of-patientcontrolled-analgesia",
+   "b": "PCA de fentanilo (bolo y bloqueo) y recomendación de no usar infusión basal en pacientes sin opioides"
+  },
+  {
+   "t": "Etiqueta de Duragesic (fentanilo transdérmico) (FDA, Janssen, rev 09/2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/Label/2018/019813s075s076Lbl.pdf",
+   "b": "definición de tolerancia, tablas de conversión al parche, titulación, retiro, ajuste hepático y renal, uso en niños, contraindicaciones"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://msdmanuals.com/professional/multimedia/table/opioid-analgesics",
+   "b": "vías y comentarios por opioide; nalbufina en dosis baja para prurito; reversión de buprenorfina"
+  },
+  {
+   "t": "Dowell D y col. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States 2022 (MMWR Recomm Rep 2022;71(3):1-95), tabla de equivalentes de morfina (MME)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36327391/",
+   "b": "factores de conversión a miligramos equivalentes de morfina oral"
+  },
+  {
+   "t": "Prescott MG y col. Intranasal analgesia for acute moderate to severe pain in children: systematic review and meta-analysis (BMC Pediatr 2023;23:405)",
+   "u": "https://doi.org/10.1186/s12887-023-04203-x",
+   "b": "eficacia del fentanilo intranasal frente a IV e IM en niños"
+  },
+  {
+   "t": "Parmar MS, Parmar KS. Management of acute and post-operative pain in chronic kidney disease (F1000Research 2013;2:28, v2), tabla 2 de opioides en ERC",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3752710.2/table/T2",
+   "b": "porcentaje de la dosis de opioides según TFGe (>50, 10 a 50, <10 o terapia de reemplazo renal) y dializabilidad"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N01AH01"
@@ -183,6 +286,35 @@
  "pe": [
   "Unas 100 veces más potente que la morfina por peso: confirma siempre mcg y mL.",
   "Poca liberación de histamina: mejor tolerado hemodinámicamente que la morfina.",
-  "La rigidez torácica responde a relajante neuromuscular o naloxona."
- ]
+  "La rigidez torácica responde a relajante neuromuscular o naloxona.",
+  "En niños con dolor agudo moderado a intenso, el fentanilo intranasal parece aliviar igual que el IV (evidencia de certeza baja) y se tolera mejor que la morfina IM (Prescott 2023); evita la venopunción.",
+  "El parche tarda 18 a 24 h en dar analgesia plena y sigue actuando horas después de retirarlo (Manual MSD): nunca para dolor agudo."
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 50,
+    "a": 90,
+    "d": "IV o SC: dosis habitual, titular por efecto.\nParche: si la falla renal es leve a moderada, iniciar con la mitad de la dosis usual."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "IV o SC: 75 % de la dosis habitual (Parmar 2013).\nParche: moderada (30 a 50), la mitad de la dosis usual; grave (<30), evitar."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "IV o SC: 25 a 50 % de la dosis habitual (Parmar 2013), inicio 25 a 50 mcg SC cada 4 a 6 h y titular.\nParche: evitar."
+   }
+  ],
+  "hd": "No se dializa (Parmar 2013): sin dosis suplementaria.",
+  "nota": "Opioide de elección en falla renal (metabolito inactivo), pero se acumula en infusión prolongada: vigila sedación y respiración. La etiqueta del parche no define leve, moderada y grave; aquí se usan los cortes de la FDA (leve 60 a 89, moderada 30 a 59, grave <30 mL/min).",
+  "f": "Etiqueta FDA (Duragesic y fentanilo inyectable); Parmar MS 2013 (F1000Research)"
+ }
 }

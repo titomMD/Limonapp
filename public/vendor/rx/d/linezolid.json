@@ -34,7 +34,7 @@
  "ind": [
   {
    "i": "Neumonía nosocomial (S. aureus incluido SAMR, neumococo)",
-   "a": "600 mg IV o VO cada 12 h por 10 a 14 días (≥12 años).",
+   "a": "600 mg IV o VO cada 12 h (≥12 años), por 10 a 14 días consecutivos.",
    "p": "Desde el nacimiento hasta 11 años: 10 mg/kg IV o VO cada 8 h. Prematuros (<34 semanas) en la primera semana de vida: 10 mg/kg cada 12 h (pasa a cada 8 h si la respuesta es pobre; todos a cada 8 h al cumplir 7 días).",
    "k": {
     "lo": 10,
@@ -47,7 +47,7 @@
   },
   {
    "i": "Neumonía adquirida en la comunidad, incluida la bacteriemia concomitante",
-   "a": "600 mg IV o VO cada 12 h (≥12 años). Duración: 10 a 14 días según la tabla 1 de la etiqueta tal como se recuerda; la lectura automática de la tabla (celdas combinadas) dio 14 a 28 días (sin verificar).",
+   "a": "600 mg IV o VO cada 12 h (≥12 años), por 10 a 14 días consecutivos.",
    "p": "Desde el nacimiento hasta 11 años: 10 mg/kg IV o VO cada 8 h. Prematuros (<34 semanas) en la primera semana de vida: 10 mg/kg cada 12 h (pasa a cada 8 h si la respuesta es pobre; todos a cada 8 h al cumplir 7 días).",
    "k": {
     "lo": 10,
@@ -60,7 +60,7 @@
   },
   {
    "i": "Infección complicada de piel y tejidos blandos (incluido pie diabético sin osteomielitis) y absceso o celulitis por SAMR",
-   "a": "600 mg IV o VO cada 12 h (etiqueta); duración 10 a 14 días o 14 a 28 días según cómo se lean las celdas combinadas de la tabla 1 (sin verificar). IDSA 2014 para SAMR de piel: 600 mg IV o VO cada 12 h.",
+   "a": "600 mg IV o VO cada 12 h (etiqueta), por 10 a 14 días consecutivos. IDSA 2014 para SAMR de piel: 600 mg IV o VO cada 12 h.",
    "p": "Desde el nacimiento hasta 11 años: 10 mg/kg IV o VO cada 8 h. Prematuros (<34 semanas) en la primera semana de vida: 10 mg/kg cada 12 h (pasa a cada 8 h si la respuesta es pobre; todos a cada 8 h al cumplir 7 días). IDSA 2014 (<12 años): 10 mg/kg cada 12 h en piel no complicada; en complicada, la dosis de la etiqueta.",
    "k": {
     "lo": 10,
@@ -98,8 +98,8 @@
   },
   {
    "i": "Tuberculosis resistente a rifampicina: esquema BPaLM (uso fuera de etiqueta, según OMS)",
-   "a": "600 mg VO una vez al día con bedaquilina, pretomanid 200 mg al día y moxifloxacino 400 mg al día. Mantén la dosis completa; ante toxicidad significativa (neuropatía óptica o periférica, mielosupresión) baja a 300 mg al día o suspende y reinicia cuando se pueda; evita cambiar la dosis en las primeras 9 semanas.",
-   "p": "Ver guía pediátrica de TB de la OMS (sin dosis en esta revisión).",
+   "a": "600 mg VO una vez al día con bedaquilina, pretomanid 200 mg al día y moxifloxacino 400 mg al día. Mantén la dosis completa; ante toxicidad significativa (neuropatía óptica o periférica, mielosupresión) baja a 300 mg al día o suspende y reinicia cuando se pueda; evita cambiar la dosis en las primeras 9 semanas.\nCompañeros del esquema: bedaquilina 400 mg al día por 2 semanas y luego 200 mg tres veces por semana (o 200 mg al día por 8 semanas y luego 100 mg al día), pretomanid 200 mg al día y moxifloxacino 400 mg al día; esos tres no se ajustan.",
+   "p": "La página de la OMS sobre BPaLM no da dosis pediátricas; para TB resistente en niños usa la guía pediátrica de TB de la OMS.",
    "f": "OMS (manual operativo de TB)"
   }
  ],
@@ -161,7 +161,7 @@
   "Suspensión oral 100 mg/5 mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -182,22 +182,12 @@
    "b": "linezolid 600 mg al día en BPaLM y reducción a 300 mg por toxicidad"
   },
   {
-   "t": "Etiqueta de Zyvox (linezolid inyección, tabletas y suspensión) (FDA accessdata, revisada 6/2026)",
-   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021130s050lbl.pdf",
-   "b": "dosis por indicación y edad, neonatos prematuros, infusión, compatibilidad, renal, hemodiálisis, hepático, contraindicaciones, advertencias, interacciones"
-  },
-  {
-   "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
-   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
-   "b": "linezolid en piel por SAMR"
-  },
-  {
-   "t": "OMS, manual operativo de TB: 4.2.1 BPaLM regimen (TB Knowledge Sharing Platform)",
-   "u": "https://tbksp.who.int/en/node/2483",
-   "b": "linezolid 600 mg al día en BPaLM y reducción a 300 mg por toxicidad"
+   "t": "Etiqueta de Zyvox (linezolid) en DailyMed (Pfizer, versión HTML)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd",
+   "b": "tabla 1: duración 10 a 14 días en neumonía nosocomial, neumonía de la comunidad y piel complicada (celda combinada); 14 a 28 días en Enterococcus faecium resistente a vancomicina"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01XX08"
@@ -229,5 +219,10 @@
   "Es el único antibiótico oral con igual biodisponibilidad que la IV contra SAMR y ERV.",
   "Es un IMAO débil: revisa antidepresivos y vasopresores.",
   "Más allá de 2 semanas vigila plaquetas y más allá de 4 la visión."
- ]
+ ],
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal; los dos metabolitos se acumulan en falla renal (sopesa el riesgo). Hemodiálisis: retira cerca de 30 % en 3 h; da la dosis después de la sesión.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

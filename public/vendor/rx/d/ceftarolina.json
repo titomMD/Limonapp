@@ -127,7 +127,41 @@
    "t": "Teflaro (ceftarolina fosamil) información de prescripción (AbbVie, rev. nov 2024)",
    "u": "https://www.rxabbvie.com/pdf/teflaro_pi.pdf",
    "b": "indicaciones, dosis adultas y pediátricas por edad, tabla renal, preparación y estabilidad, advertencias, farmacocinética"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (600 mg IV cada 12 h)."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "400 mg IV cada 12 h."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "300 mg IV cada 12 h."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "200 mg IV cada 12 h."
+   }
+  ],
+  "hd": "Hemodiálisis: 200 mg cada 12 h; los días de diálisis, dala después de la sesión.",
+  "trrc": "Terapia de reemplazo renal continua: 400 mg cada 12 h (Einstein 2022).",
+  "ped": "Niños con depuración <50 mL/min/1,73 m²: la etiqueta dice que no hay datos suficientes.",
+  "nota": "Einstein 2022, con 600 mg cada 8 h (bacteriemia persistente o CMI 2 a 4): 30 a 49 mL/min, 400 mg cada 8 h; 15 a 29, 300 mg cada 8 h; <15 o hemodiálisis, 200 mg cada 8 h.",
+  "f": "Etiqueta FDA (Teflaro); guía Einstein/Montefiore 2022"
+ }
 }

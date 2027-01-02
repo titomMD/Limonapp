@@ -54,12 +54,12 @@
   },
   {
    "i": "Edema cuando no se puede usar la vía oral (inyectable, donde exista)",
-   "a": "La etiqueta FDA vigente es solo oral. Donde existe la ampolla, la dosis IV equivale a la oral por la biodisponibilidad alta, en bolo IV lento (sin verificar).",
-   "f": "Otras fuentes (sin verificar)"
+   "a": "La etiqueta FDA vigente y las fichas españolas abiertas (CIMA) son solo orales, así que esta revisión no encontró una ficha de la forma inyectable para contrastar su dosis. Si tu hospital tiene la ampolla, usa la dosis de su inserto; si no, la alternativa IV habitual es la furosemida.",
+   "f": "Etiqueta FDA (DailyMed); ficha CIMA de torasemida Cinfa (solo tabletas)"
   }
  ],
  "aj": {
-  "r": "Eficaz en falla renal no anúrica (20 a 200 mg); la depuración renal es solo ≈20 %. Contraindicada en anuria. No dializable (otras fuentes).",
+  "r": "No requiere ajuste farmacocinético (depuración renal ≈20 %). En falla renal crónica no anúrica: 20 mg al día, duplicando hasta 200 mg. Contraindicada en anuria. No dializable (otras fuentes).",
   "h": "Contraindicada en coma hepático. En cirrosis con ascitis inicia en el hospital y combínala con antagonista de aldosterona o ahorrador de potasio para evitar la hipopotasemia y la encefalopatía.",
   "e": "Sin datos en humanos; en animales sin teratogenia a ciertas dosis, con toxicidad materna y fetal a dosis mayores.",
   "l": "Sin datos en leche humana; los diuréticos pueden suprimir la lactancia.",
@@ -131,7 +131,7 @@
   "Ampolla 10 mg/2 mL (donde esté disponible; no en la etiqueta FDA vigente)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -140,9 +140,19 @@
    "t": "Etiqueta de torasemida tabletas (DailyMed, AvKARE, rev. 3/2023, act. feb 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fc14338-92e4-cf57-a3e8-ef64d8d1026c",
    "b": "indicaciones, dosis en falla cardíaca, renal, cirrosis e hipertensión, contraindicaciones, advertencias, interacciones, embarazo, lactancia, adulto mayor, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Torasemida Cinfa comprimidos, ficha técnica (AEMPS CIMA)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/66315/FichaTecnica_66315.html",
+   "b": "presentación oral en tabletas de 5 y 10 mg"
+  },
+  {
+   "t": "Oh SW, Han SY. Loop Diuretics in Clinical Practice (Electrolyte Blood Press 2015;13:17)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520883",
+   "b": "Diuréticos de asa preferidos con TFGe <30; dosis techo IV de furosemida 80 a 200 mg en ERC; <80 mg poco eficaz en ERC avanzada"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Torasemida» combina restos de su estructura: una piridina con grupo sulfonilurea («-semida», como la furosemida, por el grupo sulfonamida de los diuréticos de asa).",
  "pk": {
   "abs": "Oral ≈80 %",
@@ -172,5 +182,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Edema por falla renal crónica: 20 mg VO una vez al día; duplica hasta la respuesta (dosis mayores de 200 mg no estudiadas). No requiere ajuste farmacocinético (depuración renal ≈20 %)."
+   }
+  ],
+  "nota": "Contraindicada en anuria (etiqueta). La etiqueta no da corte; el de 30 es el de la revisión citada sobre diuréticos de asa.",
+  "f": "Etiqueta FDA (DailyMed); Oh y Han 2015"
  }
 }

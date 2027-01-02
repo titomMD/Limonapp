@@ -41,20 +41,26 @@
  "ind": [
   {
    "i": "Dolor agudo moderadamente intenso que requiere analgesia de nivel opioide, generalmente posoperatorio. Máximo 5 días en total sumando todas las vías.",
-   "a": "Inyectable, dosis única: <65 años, 30 mg IV o 60 mg IM; ≥65 años, con falla renal o <50 kg, 15 mg IV o 30 mg IM. Inyectable, dosis múltiples cada 6 h: <65 años, 30 mg (máximo 120 mg al día); ≥65 años, falla renal o <50 kg, 15 mg (máximo 60 mg al día). Oral solo como continuación: 20 mg una vez y luego 10 mg cada 4 a 6 h (máximo 40 mg al día); en ≥65 años, falla renal o <50 kg: 10 mg una vez y luego 10 mg cada 4 a 6 h (máximo 40 mg al día). La primera dosis nunca es oral. Bolo IV en no menos de 15 segundos; IM profunda y lenta.",
-   "p": "No indicado en menores de 17 años: la etiqueta dice que no se ha establecido su seguridad ni eficacia; solo cita un estudio farmacocinético con 0,5 mg/kg IV en dosis única en niños de 4 a 8 años (no es una dosis recomendada). Algunos protocolos pediátricos usan 0,5 mg/kg IV (máximo 15 a 30 mg) cada 6 a 8 h por pocos días (sin verificar).",
+   "a": "Inyectable, dosis única: <65 años, 30 mg IV o 60 mg IM; ≥65 años, con falla renal o <50 kg, 15 mg IV o 30 mg IM. Inyectable, dosis múltiples cada 6 h: <65 años, 30 mg (máximo 120 mg al día); ≥65 años, falla renal o <50 kg, 15 mg (máximo 60 mg al día). Oral solo como continuación: 20 mg una vez y luego 10 mg cada 4 a 6 h (máximo 40 mg al día); en ≥65 años, falla renal o <50 kg: 10 mg una vez y luego 10 mg cada 4 a 6 h (máximo 40 mg al día). La primera dosis nunca es oral. Bolo IV en no menos de 15 segundos; IM profunda y lenta.\nTecho analgésico: en un ensayo aleatorizado en urgencias (Motov, Ann Emerg Med 2017), 10, 15 y 30 mg IV dieron el mismo alivio a los 30 min sin diferencia de efectos adversos; dosis por encima de 10 a 15 mg IV suman riesgo sin sumar analgesia.",
+   "p": "No indicado en menores de 17 años: la etiqueta dice que no se ha establecido su seguridad ni eficacia. En la revisión Cochrane de ketorolaco para dolor posoperatorio en niños (2018), la mayoría de los estudios usó 0,5 mg/kg IV (dosis única o repetida) o 1 mg/kg en dosis única seguido de 0,5 mg/kg; la evidencia de eficacia y seguridad fue de muy baja calidad. En amigdalectomía, 0,9 a 1 mg/kg aumentó el sangrado primario frente a 0,5 mg/kg (metanálisis 2025). Si se usa: 0,5 mg/kg IV sin pasar la dosis de adulto (30 mg), con el mismo tope de 5 días.",
    "pr": "Bolo IV en no menos de 15 segundos; IM profunda y lenta. No mezclar en la misma jeringa con morfina, meperidina, prometazina ni hidroxizina (precipita).",
-   "f": "Etiqueta FDA (DailyMed, Hospira y Sportpharm)"
+   "f": "Etiqueta FDA (DailyMed, Hospira y Sportpharm); Motov, Ann Emerg Med 2017; Cochrane 2018 (pediatría)",
+   "k": {
+    "lo": 0.5,
+    "hi": 0.5,
+    "int": "dosis única o cada 6 h (estudios; uso fuera de etiqueta)",
+    "maxd": "30 mg por dosis (dosis de adulto); máximo 5 días"
+   }
   },
   {
-   "i": "Cólico renal por litiasis (uso fuera de la indicación de la etiqueta, según la guía de urolitiasis de la EAU, que pone a los AINE como primera línea)",
-   "a": "Las mismas dosis de la etiqueta: 30 mg IV o 60 mg IM en dosis única (15 mg IV o 30 mg IM en ≥65 años, <50 kg o falla renal leve); evitar si hay falla renal o hipovolemia. Dosis y lugar en la guía sin verificar.",
+   "i": "Cólico renal por litiasis (uso de guía: los AINE son primera línea frente a opioides)",
+   "a": "Dosis de la etiqueta: 30 mg IV o 60 mg IM en dosis única (15 mg IV o 30 mg IM en ≥65 años, <50 kg o falla renal leve); por el techo analgésico, 10 a 15 mg IV suelen bastar (Motov 2017). Evitar si hay falla renal o hipovolemia.\nEvidencia: la revisión Cochrane 2025 confirma que los AINE alivian el cólico renal frente a placebo; el ketorolaco IV fue igual al diclofenaco y algo menos eficaz que el ibuprofeno IV a los 30 min (baja certeza). La vía IV y la IM dan el mismo efecto.",
    "pr": "Bolo IV en no menos de 15 segundos.",
-   "f": "Etiqueta FDA (dosis); guía EAU de urolitiasis (sin verificar)"
+   "f": "Etiqueta FDA (dosis); Cochrane 2025 (Afshar, AINE en cólico renal); Motov, Ann Emerg Med 2017"
   }
  ],
  "aj": {
-  "r": "Contraindicado en insuficiencia renal avanzada y en pacientes con riesgo de falla renal por hipovolemia. Corrige la hipovolemia antes de usarlo. Con falla renal moderada (creatinina elevada) usa la dosis reducida (15 mg IV cada 6 h) y máximo 60 mg al día.",
+  "r": "Contraindicado en insuficiencia renal avanzada y en pacientes con riesgo de falla renal por hipovolemia: corrige la hipovolemia antes. Con falla renal moderada (creatinina elevada) usa la dosis reducida: 15 mg IV o 30 mg IM cada 6 h, máximo 60 mg al día (etiqueta). KDIGO 2012: evitar los AINE con TFG <30 mL/min/1,73 m² y su uso prolongado con TFG <60.",
   "h": "Sin cambios importantes en la semivida con hepatopatía; vigila porque puede causar falla hepática.",
   "e": "Los AINE pueden cerrar el ductus arterioso fetal y causar disfunción renal fetal. Limita dosis y duración entre las 20 y 30 semanas y evítalo desde las 30 semanas. Contraindicado en trabajo de parto y parto (puede afectar la circulación fetal y frenar las contracciones).",
   "l": "Contraindicado en madres que amamantan por el riesgo para el lactante (según la etiqueta).",
@@ -138,7 +144,7 @@
   "Es un AINE: no es un opioide aunque trate dolor de nivel opioide."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -152,9 +158,34 @@
    "t": "Etiqueta de ketorolaco inyectable (DailyMed, Hospira, Inc., Jul 20, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8accbb78-fc64-45d5-69b0-35c23a1d2a2e",
    "b": "dosis IV e IM, dosis única y múltiple, advertencias"
+  },
+  {
+   "t": "Motov S y col. Ketorolaco IV en tres dosis únicas (10, 15 y 30 mg) para dolor agudo en urgencias: ensayo aleatorizado (Ann Emerg Med 2017)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/27993418/",
+   "b": "techo analgésico de 10 mg IV"
+  },
+  {
+   "t": "McNicol ED y col. Ketorolaco para dolor posoperatorio en niños (Cochrane Database Syst Rev 2018)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29981164/",
+   "b": "dosis pediátricas usadas en los estudios (0,5 mg/kg; 1 mg/kg y luego 0,5 mg/kg) y calidad de la evidencia"
+  },
+  {
+   "t": "Kim DH y col. Efectos según dosis y riesgo de sangrado del ketorolaco en amigdalectomía pediátrica (Otolaryngol Head Neck Surg 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/39548795/",
+   "b": "0,5 frente a 0,9 a 1 mg/kg y sangrado primario"
+  },
+  {
+   "t": "Afshar K y col. AINE para el cólico renal agudo (Cochrane Database Syst Rev 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40084512/",
+   "b": "AINE en cólico renal; ketorolaco frente a diclofenaco e ibuprofeno IV"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "M01AB15"
@@ -176,5 +207,27 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Ampollas listas para usar (30 mg/mL). No se mezclan en jeringa con morfina, meperidina, prometazina ni hidroxizina. El inyectable contiene alcohol: nunca intratecal ni epidural."
+ "prep": "Ampollas listas para usar (30 mg/mL). No se mezclan en jeringa con morfina, meperidina, prometazina ni hidroxizina. El inyectable contiene alcohol: nunca intratecal ni epidural.",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (máximo 5 días en total entre IV, IM y VO). Corrige la hipovolemia antes."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Usar la dosis reducida de la etiqueta para falla renal: 15 mg IV o 30 mg IM por dosis, cada 6 h, máximo 60 mg al día y no más de 5 días. Evitar el uso prolongado (KDIGO 2012)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "No usar: contraindicado en insuficiencia renal avanzada y con riesgo de falla renal por hipovolemia (etiqueta). Cambiar a paracetamol u opioide ajustado.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta no da cifras de depuración: habla de creatinina moderadamente elevada (dosis reducida) e insuficiencia renal avanzada (contraindicado). Los cortes de TFG son de KDIGO 2012.",
+  "f": "Etiqueta FDA (ketorolaco); Lefebvre 2019 (resume KDIGO 2012)"
+ }
 }

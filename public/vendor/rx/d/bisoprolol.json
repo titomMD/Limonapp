@@ -35,23 +35,23 @@
   },
   {
    "i": "Falla cardíaca crónica estable con FEVI reducida, sumado a IECA o ARA II, diurético y antagonista de mineralocorticoides (indicación aprobada por la EMA; fuera de etiqueta en Estados Unidos, según guías ESC y AHA/ACC)",
-   "a": "Titulación lenta: 1,25 mg una vez al día por 1 semana; 2,5 mg por 1 semana; 3,75 mg por 1 semana; 5 mg por 4 semanas; 7,5 mg por 4 semanas; luego 10 mg una vez al día como dosis de mantenimiento máxima. Si empeora la falla, la frecuencia o la presión, regresa al escalón previo (sin verificar).",
-   "f": "Ficha técnica EMA y guías ESC (sin verificar)"
+   "a": "Solo con falla estable (sin descompensación reciente). Titulación una vez al día, pasando al siguiente escalón solo si tolera el anterior:\nSemana | Dosis\n1 | 1,25 mg\n2 | 2,5 mg\n3 | 3,75 mg\n4 a 7 | 5 mg\n8 a 11 | 7,5 mg\n12 en adelante | 10 mg (mantenimiento y máximo)\nVigila frecuencia, presión y síntomas de falla en cada escalón (pueden aparecer desde el primer día). Si empeora la falla de forma transitoria, o hay hipotensión o bradicardia, revisa los demás fármacos y baja o suspende temporalmente el bisoprolol; reintroduce o ajusta cuando esté estable. Si no tolera el máximo, reduce gradualmente. No suspender de golpe.",
+   "f": "Ficha técnica AEMPS de bisoprolol (Cinfa, oct 2025)"
   },
   {
    "i": "Angina estable crónica (uso aprobado en Europa)",
-   "a": "5 a 10 mg una vez al día; máximo 20 mg al día (sin verificar).",
-   "f": "Ficha técnica EMA (sin verificar)"
+   "a": "Dosis habitual 10 mg VO una vez al día en la mañana; algunos pacientes se controlan con 5 mg. Máximo 20 mg al día. Ancianos: 5 mg al día puede bastar.",
+   "f": "Ficha técnica AEMPS de bisoprolol (Cinfa, oct 2025)"
   },
   {
    "i": "Control de frecuencia en fibrilación auricular (uso según guías ESC y AHA/ACC de fibrilación auricular)",
-   "a": "1,25 a 20 mg una vez al día VO según frecuencia y presión (sin verificar).",
-   "f": "Guías de FA (sin verificar)"
+   "a": "Inicio 2,5 mg VO una vez al día (1,25 mg en anciano frágil); subir a 5 mg una vez al día si la frecuencia ventricular sigue por encima de 110 lpm (guía NHSGGC 2024). Se puede seguir titulando según frecuencia y presión hasta el máximo de la ficha técnica, 20 mg al día. En falla cardíaca con FEVI reducida, el techo es 10 mg al día.",
+   "f": "Guía de fibrilación auricular NHS Greater Glasgow and Clyde (v6, mar 2024); ficha técnica AEMPS (máximo)"
   }
  ],
  "aj": {
-  "r": "Depuración <40 mL/min: inicia con 2,5 mg al día y titula con cuidado (la semivida se triplica). No es dializable: no requiere dosis extra (etiqueta FDA). Ficha europea: con depuración <20 mL/min, máximo 10 mg al día (sin verificar).",
-  "h": "Hepatitis o cirrosis: inicia con 2,5 mg al día y titula con cuidado (semivida 8,3 a 21,7 h en cirrosis) (etiqueta FDA). Ficha europea: en disfunción grave, máximo 10 mg al día (sin verificar).",
+  "r": "Depuración <40 mL/min: inicia con 2,5 mg al día y titula con cuidado (la semivida se triplica). No es dializable: no requiere dosis extra (etiqueta FDA). Ficha europea: leve a moderada sin ajuste; depuración <20 mL/min, máximo 10 mg al día y preferir dosis menores; en falla cardíaca con disfunción renal, ajustar con más cautela.",
+  "h": "Hepatitis o cirrosis: inicia con 2,5 mg al día y titula con cuidado (semivida 8,3 a 21,7 h en cirrosis) (etiqueta FDA). Ficha europea: en disfunción hepática grave, máximo 10 mg al día.",
   "e": "Categoría C: fetotoxicidad en animales a dosis altas, sin estudios humanos adecuados. Úsalo si el beneficio justifica el riesgo. Los betabloqueadores se asocian a restricción del crecimiento y a bradicardia e hipoglucemia neonatal (otras fuentes).",
   "l": "Se desconoce si pasa a la leche humana (sí en ratas); precaución.",
   "g": "Sin ajuste salvo disfunción renal o hepática importante; baja algo más la frecuencia."
@@ -114,7 +114,7 @@
   "Tabletas 1,25; 2,5; 5 y 10 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -123,9 +123,19 @@
    "t": "Etiqueta de bisoprolol fumarato tabletas (DailyMed, Bryant Ranch Prepack/Unichem, sep 2023)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f11e64c-732e-419a-bc29-9cd2ff86d0b9",
    "b": "dosis en hipertensión, renal, hepático, diálisis, pediatría, adulto mayor, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Ficha técnica de Bisoprolol Cinfa 1,25, 2,5, 5 y 10 mg (AEMPS CIMA, oct 2025)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/78904/FT_78904.html",
+   "b": "indicaciones europeas (HTA, angina, falla cardíaca), titulación en falla, máximos, renal, hepático, diálisis, pediatría, ancianos"
+  },
+  {
+   "t": "Atrial Fibrillation Management, GGC Heart MCN (NHS Greater Glasgow and Clyde, v6, mar 2024)",
+   "u": "https://rightdecisions.scot.nhs.uk/media/cezdl5ze/135-atrial-fibrillation-24.pdf",
+   "b": "bisoprolol en control de frecuencia: inicio 2,5 mg (1,25 mg en frágil), subir a 5 mg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Bisoprolol»: el sufijo «-olol» marca a los betabloqueadores (de propranolol); «biso-» es una sílaba de fantasía del fabricante.",
  "pk": {
   "abs": "Oral ≈80 %; pico a las 2 a 4 h; la comida no la afecta",
@@ -155,5 +165,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 40,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 20,
+    "a": 40,
+    "d": "Inicia con 2,5 mg al día y titula con cuidado (etiqueta FDA)."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "Inicia con 2,5 mg al día (FDA); máximo 10 mg al día y preferir dosis menores (ficha europea)."
+   }
+  ],
+  "hd": "No es dializable: no requiere dosis extra después de la sesión.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

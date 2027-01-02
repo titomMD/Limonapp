@@ -30,9 +30,9 @@
   {
    "i": "Apoyo inotrópico de corta duración en descompensación cardíaca por contractilidad deprimida (enfermedad cardíaca orgánica o cirugía cardíaca)",
    "a": "Infusión IV continua. Inicio 0,5 a 1 mcg/kg/min y titula cada pocos minutos según presión, diuresis, ectopia, frecuencia cardíaca y, si se tiene, gasto cardíaco o presión en cuña. Rango óptimo habitual 2 a 20 mcg/kg/min; rara vez se han necesitado hasta 40 mcg/kg/min. La experiencia controlada no pasa de 48 h. Corrige antes la hipovolemia.",
-   "p": "La etiqueta describe que aumenta el gasto y la presión en todas las edades pediátricas, por lo general a velocidades más bajas que las que dan taquicardia, pero no da una dosis distinta. En prematuros sube menos la presión que la dopamina. En la práctica se usa el mismo rango por kg, 2 a 20 mcg/kg/min (sin verificar).",
+   "p": "La etiqueta describe que aumenta el gasto y la presión en todas las edades pediátricas, por lo general a velocidades más bajas que las que dan taquicardia, pero no da una dosis distinta. En prematuros sube menos la presión que la dopamina.\nManual MSD (tabla de reanimación): igual que en adultos, 2 a 5 mcg/kg/min y subir según respuesta hasta máximo 20 mcg/kg/min.",
    "pr": "Diluye hasta al menos 50 mL. Compatible con dextrosa al 5 %, solución salina 0,9 %, dextrosa en salina, dextrosa al 10 %, Ringer lactato y dextrosa en Ringer lactato. Concentraciones de 500, 1.000 o 2.000 mcg/mL (hasta 5.000 mcg/mL). Ejemplo: 250 mg en 250 mL = 1.000 mcg/mL. Cálculo: mL/h = dosis (mcg/kg/min) x peso (kg) x 60 / concentración (mcg/mL). Usa la mezcla en 24 h. Bomba de infusión.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); pediatría: Manual MSD"
   },
   {
    "i": "Choque cardiogénico, puente a revascularización, asistencia mecánica o trasplante, y falla cardíaca estadio D (incluida infusión paliativa domiciliaria) (uso fuera de etiqueta, según StatPearls y guías de falla cardíaca)",
@@ -42,8 +42,8 @@
   },
   {
    "i": "Estrés farmacológico en ecocardiografía de estrés cuando el paciente no puede hacer ejercicio (uso fuera de etiqueta, según StatPearls)",
-   "a": "Inicia 5 mcg/kg/min y sube 10 mcg/kg/min cada 3 a 5 min hasta la frecuencia cardíaca objetivo. Los protocolos de laboratorio de eco suelen llegar a 40 mcg/kg/min y agregar atropina si no se alcanza la frecuencia (sin verificar).",
-   "f": "StatPearls"
+   "a": "Protocolo estándar: inicia 5 o 10 mcg/kg/min y sube a 20, 30 y 40 mcg/kg/min en etapas de 3 min. Detén al alcanzar el 85 % de la frecuencia máxima para la edad, o ante síntomas importantes o nueva alteración de la contractilidad. Si no se alcanza la frecuencia, atropina 0,25 mg IV repetida hasta 1 mg. Ten listo un betabloqueador IV para revertir.\nViabilidad (alteración de la contractilidad en reposo): dosis baja de 5 mcg/kg/min, luego 10 y 15 mcg/kg/min cada 5 min, y pasar al protocolo estándar si hace falta.\nEstenosis aórtica de bajo flujo y bajo gradiente: dosis muy baja, desde 2,5 mcg/kg/min sin pasar de 10 mcg/kg/min; detén si la frecuencia sube más de 20 lpm o pasa de 100 lpm.",
+   "f": "Revisión de ecocardiografía de estrés (Cardiol Res 2020); StatPearls"
   }
  ],
  "aj": {
@@ -96,7 +96,7 @@
   "Bolsa premezclada en dextrosa al 5 % (1, 2 o 4 mg/mL) (otra etiqueta)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -110,9 +110,19 @@
    "t": "Dobutamine (StatPearls, NCBI Bookshelf, 2024)",
    "u": "https://www.ncbi.nlm.nih.gov/books/NBK470431/",
    "b": "usos fuera de etiqueta (choque cardiogénico, estadio D, eco de estrés), dosis de eco de estrés, contraindicaciones, monitoreo"
+  },
+  {
+   "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
+   "b": "dobutamina 2 a 5 mcg/kg/min hasta 20 mcg/kg/min, igual en niños"
+  },
+  {
+   "t": "Stress Echocardiography: Concept and Criteria, Structure and Steps, Obstacles and Outcomes (Cardiol Res 2020)",
+   "u": "https://doi.org/10.14740/cr851",
+   "b": "protocolos de dobutamina estándar, de viabilidad y de estenosis aórtica de bajo flujo, atropina 0,25 mg hasta 1 mg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Dobutamina» se formó a partir de «dopamina» (dihidroxifenil + amina), con la sílaba «-but-» por el grupo butilo que lleva en su cadena lateral.",
  "pk": {
   "abs": "Solo IV; inicio en 1 a 2 min y efecto máximo hasta 10 min después de cada cambio de velocidad",
@@ -145,5 +155,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: se titula a la respuesta hemodinámica.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

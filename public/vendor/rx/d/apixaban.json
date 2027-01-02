@@ -60,7 +60,7 @@
   }
  ],
  "aj": {
-  "r": "FA: el ajuste depende de los 3 criterios (edad ≥80, peso ≤60 kg, creatinina ≥1,5 mg/dL); con 2 o más, 2,5 mg cada 12 h. Enfermedad renal terminal en diálisis: la etiqueta no ajusta la dosis para TVP/TEP y en FA mantiene la usual, aunque no hubo pacientes en diálisis en los ensayos de eficacia. No se dializa de forma importante.",
+  "r": "FA: el ajuste depende de los 3 criterios (edad ≥80, peso ≤60 kg, creatinina ≥1,5 mg/dL); con 2 o más, 2,5 mg cada 12 h. Enfermedad renal terminal en diálisis: la etiqueta no ajusta la dosis para TVP/TEP y en FA mantiene la usual, aunque no hubo pacientes en diálisis en los ensayos de eficacia. No se dializa de forma importante. Niños: no se recomienda con TFG <30 mL/min/1,73 m² (2 años o más) ni con función renal inadecuada para la edad en menores de 2 años.",
   "h": "Child-Pugh A: sin ajuste. Child-Pugh B: sin recomendación por experiencia limitada. Child-Pugh C: no recomendado.",
   "e": "No recomendado en el embarazo (riesgo de sangrado obstétrico); en la práctica se usa heparina de bajo peso molecular.",
   "l": "La etiqueta recomienda no amamantar durante el tratamiento.",
@@ -116,7 +116,7 @@
    "b": "indicaciones adultas y pediátricas, criterios de reducción en FA, tabla pediátrica por peso, enfermedad renal terminal, interacciones con ajuste, trituración, suspensión perioperatoria, cambios de anticoagulante, contraindicaciones, recuadro, hepatopatía, embarazo, lactancia, reversión, farmacocinética, presentaciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Apixabán»: «-xabán» marca a los inhibidores directos del factor Xa.",
  "pk": {
   "abs": "Oral ≈50 %, con o sin comida",
@@ -147,5 +147,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 15,
+    "d": "Sin ajuste por depuración. FA: 5 mg VO cada 12 h; 2,5 mg cada 12 h si tiene 2 de 3 criterios (edad ≥80 años, peso ≤60 kg, creatinina ≥1,5 mg/dL). TVP/TEP y profilaxis: sin ajuste."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No hubo pacientes con depuración <15 ni en diálisis en los ensayos; la etiqueta se basa en farmacocinética. FA: 5 mg cada 12 h; como la creatinina ya cumple un criterio, usa 2,5 mg cada 12 h si además tiene edad ≥80 años o peso ≤60 kg. TVP/TEP y profilaxis: sin ajuste."
+   }
+  ],
+  "hd": "Hemodiálisis intermitente: la dosis usual da concentraciones parecidas a las de ARISTOTLE, pero no se sabe si la eficacia y el sangrado son iguales. Se dializa poco.",
+  "ped": "Niños de 2 años o más: no se recomienda con TFG <30 mL/min/1,73 m². Menores de 2 años: no se recomienda si la función renal es inadecuada para la edad y el sexo (tabla 12 de la etiqueta).",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -29,10 +29,16 @@
  "ind": [
   {
    "i": "Estrongiloidiasis intestinal (no diseminada) por Strongyloides stercoralis",
-   "a": "200 mcg/kg VO en dosis única, en ayunas con agua. Por peso (tabletas de 3 mg): 15 a 24 kg, 1; 25 a 35 kg, 2; 36 a 50 kg, 3; 51 a 65 kg, 4; 66 a 79 kg, 5; 80 kg o más, 200 mcg/kg.\nNo suelen requerirse más dosis, pero sí control de heces. En inmunosuprimidos (incluido VIH) pueden necesitarse cursos repetidos.",
+   "a": "200 mcg/kg VO en dosis única, en ayunas con agua. Por peso (tabletas de 3 mg): 15 a 24 kg, 1; 25 a 35 kg, 2; 36 a 50 kg, 3; 51 a 65 kg, 4; 66 a 79 kg, 5; 80 kg o más, 200 mcg/kg.\nNo suelen requerirse más dosis, pero sí control de heces. En inmunosuprimidos (incluido VIH) pueden necesitarse cursos repetidos.\nCDC: 200 mcg/kg VO al día por 1 a 2 días; control de heces a las 2 a 4 semanas y repetir si reaparecen larvas. Tamizar (y tratar si es positivo) antes de iniciar corticoides u otros inmunosupresores en personas de zonas endémicas. Precaución si hay coinfección por Loa loa.",
    "p": "15 kg o más: igual que en adultos (200 mcg/kg). Menos de 15 kg: no establecido (etiqueta).",
    "pr": "En ayunas con agua.",
-   "f": "Etiqueta FDA (DailyMed, Stromectol)"
+   "f": "Etiqueta FDA (DailyMed, Stromectol); CDC"
+  },
+  {
+   "i": "Síndrome de hiperinfección o estrongiloidiasis diseminada (uso fuera de etiqueta, según CDC)",
+   "a": "200 mcg/kg VO al día hasta que las heces y el esputo sean negativos por 2 semanas, reduciendo o suspendiendo la inmunosupresión si es posible. Si no se puede la vía oral (íleo, obstrucción, malabsorción), hay reportes de uso rectal; la forma subcutánea veterinaria solo bajo permiso de investigación.",
+   "p": "15 kg o más: 200 mcg/kg al día, igual. Menos de 15 kg: seguridad no demostrada (contraindicación relativa, CDC).",
+   "f": "CDC, Clinical Care of Strongyloides"
   },
   {
    "i": "Oncocercosis por Onchocerca volvulus",
@@ -110,9 +116,14 @@
    "t": "Ectoparasitic Infections, Sexually Transmitted Infections Treatment Guidelines (CDC, 2021)",
    "u": "https://www.cdc.gov/std/treatment-guidelines/ectoparasitic.htm",
    "b": "escabiosis, escabiosis costrosa y pediculosis púbica con dosis; niños, embarazo y lactancia"
+  },
+  {
+   "t": "Clinical Care of Strongyloides (CDC, versión para profesionales)",
+   "u": "https://www.cdc.gov/strongyloides/hcp/clinical-care/",
+   "b": "ivermectina 200 mcg/kg por 1 a 2 días, control de heces, hiperinfección con dosis diaria hasta 2 semanas negativas, vía rectal y subcutánea, niños <15 kg, embarazo, tamizaje antes de inmunosupresión"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral; una comida grasa aumenta la biodisponibilidad cerca de 2,5 veces",
   "vm": "Cerca de 18 h",
@@ -139,5 +150,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: se elimina casi toda por heces.",
+  "f": "Etiqueta FDA de Stromectol (DailyMed)"
  }
 }

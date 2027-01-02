@@ -64,7 +64,7 @@
   }
  ],
  "aj": {
-  "r": "La farmacocinética no cambia en falla renal sin diabetes, pero la necesidad de insulina puede bajar: glucemias más seguidas y ajuste individual.",
+  "r": "La farmacocinética no cambia en falla renal sin diabetes, pero la necesidad de insulina puede bajar: glucemias más seguidas y ajuste individual (etiqueta). En hospitalizados con TFG <45 sin diálisis, iniciar con 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia (Baldwin 2012).",
   "h": "Con hepatopatía grave la exposición fue menor; vigilar glucemia y ajustar.",
   "e": "Los datos disponibles no muestran riesgo de malformaciones, aborto ni malos desenlaces; la diabetes mal controlada sí es un riesgo. Se puede usar.",
   "l": "Pasa a la leche, sin reportes de efectos en el lactante (hipoglucemia incluida). Compatible.",
@@ -144,7 +144,35 @@
    "t": "Etiqueta de Levemir (FDA, accessdata, 2012)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/021536s028lbl.pdf",
    "b": "etiqueta oficial anterior de referencia"
+  },
+  {
+   "t": "Baldwin D y col. Ensayo aleatorizado de dos dosis de insulina glargina y glulisina por peso en hospitalizados con diabetes tipo 2 e insuficiencia renal (Diabetes Care, 2012; PubMed 22699288)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22699288/",
+   "b": "Con TFG <45 sin diálisis, 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia a la mitad con igual control"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 45,
+    "d": "Dosis habitual; ajusta con glucometrías."
+   },
+   {
+    "de": 0,
+    "a": 45,
+    "d": "La etiqueta no da cifra: la necesidad de insulina baja y sube el riesgo de hipoglucemia. Hospitalizado con TFG <45 sin diálisis: inicia con 0,25 U/kg/día en total (en vez de 0,5 U/kg/día) y titula con glucometrías (Baldwin 2012)."
+   }
+  ],
+  "hd": "Hemodiálisis: la respuesta a la insulina durante y después de la sesión es muy variable; individualiza el esquema con glucometrías o monitoreo continuo (Hahr y Molitch 2015).",
+  "dp": "Diálisis peritoneal: la glucosa del dializado sube la glucemia; suele servir un esquema basal y bolo (Hahr y Molitch 2015).",
+  "nota": "El riñón depura el 30 a 80 % de la insulina y aporta gluconeogénesis: al caer la TFG se alarga la vida media y baja la dosis necesaria. La etiqueta dice que su farmacocinética no cambia en falla renal, pero la necesidad de insulina puede bajar.",
+  "f": "Etiqueta FDA; Baldwin 2012 (Diabetes Care); Hahr y Molitch 2015"
+ }
 }

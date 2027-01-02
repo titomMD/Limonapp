@@ -135,9 +135,14 @@
    "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
    "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
    "b": "ceftazidima ya no es confiable como monoterapia empírica"
+  },
+  {
+   "t": "Antimicrobial Dosing in Adults with Renal Impairment (All-Wales Antimicrobial Pharmacists' Group, 4.ª versión, ene 2024)",
+   "u": "https://beta-icc.gig.cymru/app/uploads/sites/2/2025/05/Antimicrobial-dosing-in-renal-impairment.pdf",
+   "b": "Ajuste renal por depuración (Cockcroft-Gault) de antimicrobianos en adultos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DD02"
@@ -170,5 +175,38 @@
   "Es la cefalosporina con más actividad antipseudomonas, pero la más débil contra estafilococo y neumococo: no la uses sola si sospechas grampositivos.",
   "La alergia cruzada con aztreonam se debe a la cadena lateral idéntica.",
   "En neutropenia febril la IDSA prefiere cefepima, piperacilina-tazobactam o un carbapenémico."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Carga de 1 g; luego 1 g cada 12 h."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "Carga de 1 g; luego 1 g cada 24 h."
+   },
+   {
+    "de": 5,
+    "a": 15,
+    "d": "Carga de 1 g; luego 500 mg cada 24 h."
+   },
+   {
+    "de": 0,
+    "a": 5,
+    "d": "Carga de 1 g; luego 500 mg cada 48 h."
+   }
+  ],
+  "hd": "Hemodiálisis: carga de 1 g y luego 1 g después de cada sesión.",
+  "dp": "Diálisis peritoneal: carga de 1 g y luego 500 mg cada 24 h, o 250 mg por cada 2 L de dializado.",
+  "nota": "En infección grave (neutropenia febril, Pseudomonas) se puede subir 50 % la dosis o acortar el intervalo; guía galesa 2024 usa 1 a 2 g en cada tramo.",
+  "f": "Etiqueta FDA (DailyMed); All-Wales 2024"
+ }
 }

@@ -64,7 +64,7 @@
   },
   {
    "i": "Enfermedad de los legionarios (Legionella pneumophila)",
-   "a": "La dosis óptima no está establecida; los datos clínicos usaron 1 a 4 g al día IV en dosis divididas (etiqueta). Hoy las guías prefieren azitromicina o una quinolona (otras fuentes).",
+   "a": "La dosis óptima no está establecida; los datos clínicos usaron 1 a 4 g al día IV en dosis divididas (etiqueta). Hoy se prefiere una fluoroquinolona respiratoria (levofloxacino o moxifloxacino) IV u oral por 7 a 14 días, o azitromicina por 5 a 10 días; la eritromicina puede ser menos eficaz y se reserva para neumonía leve en inmunocompetentes (Manual MSD, infecciones por Legionella).",
    "p": "15 a 20 mg/kg/día IV en 4 dosis.",
    "k": {
     "lo": 3.75,
@@ -72,7 +72,7 @@
     "int": "cada 6 h",
     "maxd": "1 g por dosis; 4 g al día"
    },
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); Manual MSD (Legionella)"
   },
   {
    "i": "Enfermedad pélvica inflamatoria por gonococo en alérgicas a penicilina",
@@ -190,8 +190,18 @@
    "t": "ESPEN practical and partially revised guideline: clinical nutrition in the intensive care unit (Clin Nutr 2023;42:1671-1689)",
    "u": "https://edepot.wur.nl/637160",
    "b": "eritromicina IV como procinético de primera línea en intolerancia a la nutrición enteral: dosis y duración"
+  },
+  {
+   "t": "Legionella Infections (Manual MSD versión profesional)",
+   "u": "https://www.msdmanuals.com/professional/infectious-diseases/gram-negative-bacilli/legionella-infections",
+   "b": "Tratamiento de legionelosis: fluoroquinolona respiratoria o azitromicina preferidas; eritromicina menos eficaz"
   }
  ],
- "rev": "2026-12-30",
- "prep": "Vial de 500 mg liofilizado. Reconstituye SOLO con 10 mL de agua estéril para inyección sin conservantes (50 mg/mL); nunca con SSN, otras sales ni diluyentes con conservantes en este paso. Luego diluye solo en SSN 0,9 %, lactato de Ringer o Normosol-R; las soluciones con pH <5,5 son inestables y pierden potencia. Reconstituida: estable 2 semanas refrigerada o 24 h a temperatura ambiente. Diluida: usar en 8 h. No agregues otros fármacos."
+ "rev": "2027-01-02",
+ "prep": "Vial de 500 mg liofilizado. Reconstituye SOLO con 10 mL de agua estéril para inyección sin conservantes (50 mg/mL); nunca con SSN, otras sales ni diluyentes con conservantes en este paso. Luego diluye solo en SSN 0,9 %, lactato de Ringer o Normosol-R; las soluciones con pH <5,5 son inestables y pierden potencia. Reconstituida: estable 2 semanas refrigerada o 24 h a temperatura ambiente. Diluida: usar en 8 h. No agregues otros fármacos.",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (eliminación hepática y biliar). Con 4 g/día o más hay riesgo de sordera reversible, mayor con insuficiencia renal o hepática en ancianos.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

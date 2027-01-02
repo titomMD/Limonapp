@@ -74,8 +74,9 @@
   },
   {
    "i": "Infección por Acinetobacter baumannii resistente a carbapenémicos, sensible a sulbactam (uso fuera de etiqueta, según IDSA, con infectología)",
-   "a": "Dosis alta: 6 a 9 g al día de sulbactam (equivale a 18 a 27 g al día de la combinación), siempre combinado con otro antibiótico activo al menos hasta la mejoría clínica. El esquema exacto de intervalos e infusión extendida de la guía IDSA no se contrastó aquí (sin verificar).",
-   "f": "IDSA (vía tabla 10 de Rev Esp Quimioter 2024)"
+   "a": "Dosis alta (9 g al día de sulbactam), siempre combinada con otro antibiótico activo al menos hasta la mejoría clínica:\n- 9 g (6 g de ampicilina + 3 g de sulbactam) IV cada 8 h en infusión de 4 h, o\n- 27 g IV cada 24 h en infusión continua.\nInfección leve por cepa sensible: 3 g IV cada 4 h es razonable si no tolera dosis mayores.\nLa IDSA 2024 prefiere sulbactam-durlobactam (1 g/1 g IV cada 6 h en 3 h) con un carbapenémico; la ampicilina-sulbactam en dosis alta es la alternativa si no está disponible. Ajusta por función renal.",
+   "f": "IDSA 2022 (tabla 1, Clin Infect Dis 2022) e IDSA 2024 (resumen Pharmacy Times 2025)",
+   "pr": "Infusión extendida de 4 h o continua de 24 h; verifica la estabilidad de la solución a temperatura ambiente con farmacia."
   }
  ],
  "aj": {
@@ -142,7 +143,7 @@
   "En Acinetobacter resistente a carbapenémicos, lo activo es el sulbactam, por eso se dosifica por sulbactam (6 a 9 g al día) y supera el tope de 4 g de la etiqueta."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -161,9 +162,19 @@
    "t": "Tabla 10, recomendaciones IDSA y ESCMID para Acinetobacter baumannii resistente a carbapenémicos (Rev Esp Quimioter 2024;37:221-251)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11094633/table/T10",
    "b": "dosis alta de sulbactam (6 a 9 g al día) en combinación"
+  },
+  {
+   "t": "IDSA 2022 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections, tabla 1 (Tamma, Clin Infect Dis 2022;75:187)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890506",
+   "b": "CRAB: 9 g cada 8 h en 4 h o 27 g/día en infusión continua; 3 g cada 4 h en leve"
+  },
+  {
+   "t": "IDSA guideline recommendations for carbapenem-resistant Acinetobacter baumannii (Pharmacy Times, sep 2025, resumen de IDSA 2024)",
+   "u": "https://www.pharmacytimes.com/view/iidsa-guideline-recommendations-for-carbapenem-resistant-acinetobacter-baumannii",
+   "b": "9 g/día de sulbactam en combinación; sulbactam-durlobactam 1 g/1 g cada 6 h en 3 h"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CR01"
@@ -196,5 +207,32 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Reconstituir el vial de 1,5 g con 3,2 mL o el de 3 g con 6,4 mL de agua estéril (375 mg/mL de la combinación) y diluir para IV (inserto del fabricante; sin verificar el volumen exacto en esta revisión). Úsala pronto tras diluir; la estabilidad depende del diluyente y la temperatura."
+ "prep": "Reconstituir el vial de 1,5 g con 3,2 mL o el de 3 g con 6,4 mL de agua estéril (375 mg/mL de la combinación) y diluir para IV (inserto del fabricante; sin verificar el volumen exacto en esta revisión). Úsala pronto tras diluir; la estabilidad depende del diluyente y la temperatura.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "1,5 a 3 g IV cada 6 a 8 h (dosis habitual; en Acinetobacter resistente la guía IDSA usa dosis altas de sulbactam)."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "1,5 a 3 g IV cada 12 h."
+   },
+   {
+    "de": 5,
+    "a": 15,
+    "d": "1,5 a 3 g IV cada 24 h."
+   },
+   {
+    "de": 0,
+    "a": 5,
+    "d": "La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles."
+   }
+  ],
+  "hd": "Hemodiálisis: la etiqueta dice que ampicilina y sulbactam se retiran por hemodiálisis, sin dar dosis.",
+  "nota": "La etiqueta da los cortes en mL/min/1,73 m²; la proporción ampicilina:sulbactam se mantiene igual con cualquier función renal.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

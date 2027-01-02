@@ -1,10 +1,13 @@
 {
  "id": "valproato-sodico",
- "n": "Valproato sódico IV",
+ "n": "Valproato sódico IV y ácido valproico o divalproato VO",
  "g": [
   "Valproato sódico",
   "Ácido valproico",
-  "Depacon"
+  "Depacon",
+  "Divalproato sódico",
+  "Valcote",
+  "Depakene"
  ],
  "atc": [
   "N03AG01"
@@ -12,7 +15,8 @@
  "cl": "Antiepiléptico (derivado de ácidos grasos)",
  "mc": "valproato",
  "us": [
-  "conv"
+  "conv",
+  "migrana"
  ],
  "es": [
   "neuro",
@@ -40,17 +44,17 @@
  },
  "ind": [
   {
-   "i": "Estatus epiléptico que persiste tras benzodiacepinas (uso fuera de etiqueta)",
-   "a": "AES 2016 (nivel B): 40 mg/kg IV, máximo 3.000 mg, en dosis única, como terapia de segunda línea urgente (alternativa a fosfenitoína y levetiracetam). Los ensayos citados en la guía usaron 20 a 30 mg/kg, y la etiqueta FDA no tiene indicación de estatus epiléptico: solo establece que la infusión se dé a no más de 20 mg/min.",
-   "p": "No hay dosis pediátrica en la etiqueta para estatus. Un ensayo pediátrico citado por la AES usó 20 mg/kg IV frente a fenitoína. La AES recomienda 40 mg/kg (máximo 3.000 mg) sin separar adultos y niños. Contraindicado en menores de 2 años con sospecha de enfermedad mitocondrial POLG.",
+   "i": "Estatus epiléptico que persiste tras la benzodiacepina, segunda línea (uso fuera de etiqueta)",
+   "a": "Carga:\n- AES 2016 (nivel B) y ESETT 2019: 40 mg/kg IV, máximo 3.000 mg, en dosis única. En ESETT se pasó en 10 min y cortó el estatus en 46 % a los 60 min, igual que fosfenitoína y levetiracetam, con poca hipotensión.\n- NCS 2012: 20 a 40 mg/kg IV a 3 a 6 mg/kg/min; si sigue, 20 mg/kg más 10 min después de la carga.\nMantenimiento (Curr Opin Crit Care 2019): 500 a 1.000 mg IV cada 6 a 8 h, con niveles de 50 a 150 mcg/mL en el crítico (la etiqueta usa 50 a 100 mcg/mL en epilepsia).\nLa etiqueta FDA no incluye el estatus y limita la infusión a 20 mg/min: las cargas rápidas son fuera de etiqueta.\nEvítalo con carbapenémicos (bajan los niveles y pierde efecto), en hepatopatía, pancreatitis, embarazo o sospecha de enfermedad mitocondrial. NCS 2012 pide precaución tras trauma craneal.",
+   "p": "Carga:\n- AES 2016 y ESETT (desde 2 años): 40 mg/kg IV, máximo 3.000 mg.\n- NCS 2012: 20 a 40 mg/kg a 1,5 a 3 mg/kg/min; 20 mg/kg más si sigue.\n- Revisión pediátrica Rev Neurol 2022: 20 a 40 mg/kg, tope 1.500 mg; después valorar perfusión de 1 a 3 mg/kg/h.\nContraindicado en menores de 2 años con sospecha de enfermedad mitocondrial (POLG); precaución en menores de 2 años sin causa conocida de la epilepsia.",
    "k": {
     "lo": 20,
     "hi": 40,
-    "int": "IV, infusión a no más de 20 mg/min (etiqueta; uso en estatus fuera de etiqueta)",
-    "maxd": "3.000 mg (AES 2016)"
+    "int": "dosis única de carga IV",
+    "maxd": "3.000 mg (AES 2016 y ESETT); la revisión pediátrica Rev Neurol 2022 usa 1.500 mg"
    },
-   "f": "AES 2016 (uso fuera de etiqueta); velocidad máxima de la etiqueta FDA",
-   "pr": "Infusión de 60 min; no superar 20 mg/min. Compatible con SSN 0,9 %, DAD 5 % y lactato de Ringer (otras fuentes)."
+   "pr": "En el estatus (fuera de etiqueta): NCS 2012 admite 3 a 6 mg/kg/min en adultos y 1,5 a 3 mg/kg/min en niños; ESETT pasó la carga en 10 min. Fuera del estatus, la etiqueta pide infusión de 60 min sin superar 20 mg/min. Compatible y estable al menos 24 h a 15 a 30 °C en SSN 0,9 %, DAD 5 % y lactato de Ringer, en vidrio o bolsa de PVC (etiqueta FDA).",
+   "f": "AES 2016, ESETT 2019, NCS 2012, Curr Opin Crit Care 2019, Rev Neurol 2022 (uso fuera de etiqueta); velocidad de la etiqueta FDA"
   },
   {
    "i": "Crisis de inicio focal y ausencias, cuando no se puede dar la vía oral (indicación de la etiqueta)",
@@ -58,14 +62,31 @@
    "p": "Mismo esquema por kg; la seguridad IV no se estudió en menores de 2 años y ese grupo tiene mayor riesgo de hepatotoxicidad fatal.",
    "f": "Etiqueta FDA (DailyMed)",
    "pr": "Infusión de 60 min, no más de 20 mg/min, con la misma frecuencia que la vía oral."
+  },
+  {
+   "i": "Epilepsia por vía oral (divalproato o ácido valproico): crisis focales complejas en monoterapia o adyuvante (10 años o más) y ausencias simples y complejas",
+   "a": "Crisis focales (monoterapia o adyuvante): inicio 10 a 15 mg/kg/día; subir 5 a 10 mg/kg por semana; la dosis óptima suele quedar por debajo de 60 mg/kg/día; máximo 60 mg/kg/día.\nAusencias: inicio 15 mg/kg/día; subir 5 a 10 mg/kg/día cada semana hasta controlar o hasta que los efectos adversos lo impidan; máximo 60 mg/kg/día.\nSi la dosis diaria pasa de 250 mg, repártela en varias tomas.\nConversión a monoterapia: reduce el antiepiléptico previo cerca de 25 % cada 2 semanas (desde el inicio o 1 a 2 semanas después).\nNivel terapéutico 50 a 100 mcg/mL.",
+   "p": "Crisis focales desde los 10 años con el mismo esquema por kg. Menores de 2 años: riesgo mucho mayor de hepatotoxicidad fatal (recuadro); úsalo solo si el beneficio lo justifica y en monoterapia.",
+   "f": "Etiqueta FDA de divalproato sódico (DailyMed, Rising, may 2026)"
+  },
+  {
+   "i": "Episodios maníacos o mixtos del trastorno bipolar (adultos)",
+   "a": "Divalproato VO: 750 mg al día en dosis divididas; subir lo más rápido posible hasta la menor dosis eficaz o hasta el nivel buscado. En los ensayos la meta de valle fue 50 a 125 mcg/mL. Máximo 60 mg/kg/día.",
+   "p": "No establecido en menores de 18 años para manía.",
+   "f": "Etiqueta FDA de divalproato sódico (DailyMed)"
+  },
+  {
+   "i": "Profilaxis de la migraña (adultos)",
+   "a": "Divalproato VO: 250 mg cada 12 h; algunos necesitan hasta 1.000 mg al día (dosis mayores no fueron más eficaces). Contraindicado en el embarazo para esta indicación.",
+   "f": "Etiqueta FDA de divalproato sódico (DailyMed)"
   }
  ],
  "aj": {
-  "r": "No detalla ajuste en la etiqueta de la inyección; vigila niveles (otras fuentes).",
+  "r": "No requiere ajuste de dosis (metabolismo hepático). En falla renal baja la unión a proteínas: el nivel total puede engañar, vigila clínica y, si es posible, valproato libre (Asconapé 2014).",
   "h": "Contraindicado en hepatopatía significativa por el riesgo de insuficiencia hepática; la depuración del valproato libre baja 50% en cirrosis (etiqueta).",
   "e": "Evitar en mujeres embarazadas o en edad fértil sin anticoncepción eficaz: riesgo de malformaciones (defectos del tubo neural), menor CI y trastornos del neurodesarrollo. En epilepsia solo si fallaron otras opciones (recuadro).",
   "l": "Pasa a la leche en baja concentración (otras fuentes; no contrastado aquí).",
-  "g": "Mayor sedación y menor unión a proteínas; usa dosis menores (otras fuentes)."
+  "g": "Reduce la dosis de inicio y súbela más despacio; vigila ingesta de líquidos y alimentos, deshidratación y somnolencia (etiqueta de divalproato)."
  },
  "ci": [
   "Enfermedad mitocondrial por mutaciones POLG (síndrome de Alpers-Huttenlocher) y menores de 2 años con sospecha",
@@ -119,13 +140,15 @@
   "Pruebas hepáticas y amonio si hay letargo o vómito inexplicables",
   "Hemograma y plaquetas",
   "Presión arterial durante la infusión",
-  "Niveles de valproato (rango convencional 50 a 100 mcg/mL, otras fuentes)",
+  "Niveles de valproato (valle): 50 a 100 mcg/mL en epilepsia y 50 a 125 mcg/mL en manía (etiqueta); en el crítico con estatus se aceptan hasta 150 mcg/mL (Curr Opin Crit Care 2019)",
   "Lipasa si hay dolor abdominal"
  ],
  "ant": "No hay antídoto específico; en toxicidad se usa carnitina y soporte (otras fuentes; no contrastado aquí).",
  "pre": "Infundir en 60 min y a no más de 20 mg/min; velocidades altas se asocian a más reacciones adversas (etiqueta). Advertencia en recuadro: insuficiencia hepática, teratogenicidad, pancreatitis. Antes de iniciar, descartar trastorno del ciclo de la urea y sospecha de enfermedad mitocondrial en niños pequeños. Compatible con suero fisiológico, dextrosa 5% y Ringer lactato (otras fuentes).",
  "pres": [
-  "Ampolla 500 mg/5 mL (100 mg/mL)"
+  "Ampolla 500 mg/5 mL (100 mg/mL)",
+  "Tabletas de liberación retardada de divalproato 250 y 500 mg (según disponibilidad)",
+  "Cápsulas de ácido valproico 250 mg y jarabe 250 mg/5 mL (según disponibilidad)"
  ],
  "com": [
   "Depacon",
@@ -156,7 +179,42 @@
    "t": "MediSearch (ficha de valproato, origen no verificado)",
    "u": "https://medisearch.io/share/mMXqqzR5kisVhvBztkLtSz",
    "b": "dosis de 20 a 30 mg/kg y rango de niveles; difieren de la AES y no están en la etiqueta"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Kapur J y col. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT, N Engl J Med 2019;381:2103-2113)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "b": "levetiracetam 60 mg/kg (máx. 4.500 mg), fosfenitoína 20 mg EF/kg (máx. 1.500 mg EF) y valproato 40 mg/kg (máx. 3.000 mg) en 10 min; eficacia similar (45 a 47 %); dosis adecuadas de benzodiacepina previas"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
+  },
+  {
+   "t": "Etiqueta de divalproato sódico tabletas de liberación retardada (DailyMed, Rising Pharma, rev. may 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6316061c-9758-4f38-9cb2-7ca833dd20bf",
+   "b": "dosis orales en manía, epilepsia (focales, ausencias, conversión) y profilaxis de migraña; niveles; ancianos"
+  },
+  {
+   "t": "Asconapé JJ. Use of antiepileptic drugs in hepatic and renal disease (Handb Clin Neurol 2014;119:417-432)",
+   "u": "https://doi.org/10.1016/B978-0-7020-4086-3.00027-8",
+   "b": "Vía de eliminación de cada antiepiléptico, unión a proteínas en uremia y extracción por hemodiálisis"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste de dosis por función renal (se elimina sobre todo por metabolismo hepático). Ojo: en falla renal baja la unión a proteínas, así que el nivel total subestima la fracción libre; guíate por la clínica y, si puedes, por el valproato libre.",
+  "f": "Asconapé 2014"
+ }
 }

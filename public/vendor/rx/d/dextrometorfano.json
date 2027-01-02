@@ -47,9 +47,9 @@
  "ind": [
   {
    "i": "Tos seca no productiva y molesta (resfriado, irritación faríngea)",
-   "a": "Adultos: 10 a 20 mg VO cada 4 h o 30 mg cada 6 a 8 h; máximo 120 mg en 24 h (jarabe de venta libre 15 mg/5 mL: 10 mL cada 4 h). Formas de liberación prolongada: 60 mg cada 12 h (sin verificar). No más de 7 días sin valoración (sin verificar).",
-   "p": "StatPearls da 0,5 mg/kg (máximo 30 mg) 3 a 4 veces al día, sin pauta por edad; no recomendado para la tos en menores de 2 años y seguridad no establecida en 4 años o menos. En mayores de 1 año la miel es una alternativa; nunca miel en menores de 1 año. Rotulado de venta libre en Estados Unidos por edad: 6 a 11 años 5 a 10 mg cada 4 h o 15 mg cada 6 a 8 h (máximo 60 mg/día); 4 a 5 años 2,5 a 5 mg cada 4 h o 7,5 mg cada 6 a 8 h (máximo 30 mg/día) (sin verificar).",
-   "f": "StatPearls (NBK538216, 12/2025); rotulado de venta libre sin verificar",
+   "a": "Liberación inmediata (dextrometorfano bromhidrato): 30 mg VO cada 6 a 8 h si hace falta; máximo 120 mg en 24 h (etiqueta de venta libre de cápsulas de 15 mg: 2 cápsulas cada 6 a 8 h, máximo 8 en 24 h).\nLiberación prolongada (polistirex, 30 mg/5 mL): 10 mL (60 mg) cada 12 h; máximo 20 mL (120 mg) en 24 h.\nSuspende y consulta si la tos dura más de 7 días, reaparece o se acompaña de fiebre, brote o cefalea persistente. No usar con IMAO ni en las 2 semanas siguientes a suspenderlo.",
+   "p": "Liberación prolongada (polistirex 30 mg/5 mL, etiqueta de venta libre):\nEdad | Dosis | Máximo en 24 h\n12 años o más | 10 mL (60 mg) cada 12 h | 20 mL\n6 a <12 años | 5 mL (30 mg) cada 12 h | 10 mL\n4 a <6 años | 2,5 mL (15 mg) cada 12 h | 5 mL\n<4 años | No usar | -\nLas cápsulas de liberación inmediata de 15 mg no se usan en menores de 12 años.\nStatPearls da 0,5 mg/kg (máximo 30 mg) 3 a 4 veces al día; no recomendado para la tos en menores de 2 años. En mayores de 1 año la miel es una alternativa; nunca miel en menores de 1 año.",
+   "f": "Etiquetas de venta libre (DailyMed: Rugby cápsulas 15 mg, 2026; Robitussin 12 horas, Haleon, 2024); StatPearls (NBK538216, 12/2025)",
    "k": {
     "lo": 0.5,
     "hi": 0.5,
@@ -137,7 +137,7 @@
   "No combinar con mucolíticos o expectorantes en tos productiva."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -151,8 +151,23 @@
    "t": "Dextromethorphan dose table (Children's Hospital Colorado)",
    "u": "https://www.childrenscolorado.org/conditions-and-advice/conditions-and-symptoms/dosagetables/pediatric/dextromethorphan-dose-table/",
    "b": "dosis pediátricas por edad (no abierta)"
+  },
+  {
+   "t": "Etiqueta de Cough Suppressant Adult, dextrometorfano 15 mg cápsulas blandas (DailyMed, Rugby, mayo 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47b713bd-4c1e-f44a-e063-6294a90a63d3",
+   "b": "30 mg cada 6 a 8 h, máximo 120 mg/24 h, no en menores de 12 años, IMAO, suspender a los 7 días"
+  },
+  {
+   "t": "Etiqueta de Robitussin 12 Hour Cough Relief, dextrometorfano polistirex 30 mg/5 mL (DailyMed, Haleon, abr 2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d12a1b8-f1fb-41ca-9a4f-0595a585cbb5",
+   "b": "dosis por edad cada 12 h y máximos; no usar en menores de 4 años"
   }
  ],
- "rev": "2026-12-30",
- "ant": "No hay antídoto específico. Intoxicación: soporte, benzodiacepinas para agitación, convulsiones y síndrome serotoninérgico (ciproheptadina si hace falta), enfriamiento, líquidos isotónicos; naloxona si se sospecha coingesta de opioides. Ingesta mayor de 7,5 mg/kg amerita urgencias."
+ "rev": "2027-01-02",
+ "ant": "No hay antídoto específico. Intoxicación: soporte, benzodiacepinas para agitación, convulsiones y síndrome serotoninérgico (ciproheptadina si hace falta), enfriamiento, líquidos isotónicos; naloxona si se sospecha coingesta de opioides. Ingesta mayor de 7,5 mg/kg amerita urgencias.",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático por CYP2D6); la etiqueta no da ajuste.",
+  "f": "StatPearls: Dextromethorphan"
+ }
 }

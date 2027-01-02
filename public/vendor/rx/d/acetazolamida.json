@@ -67,11 +67,21 @@
    "i": "Prevención o alivio del mal agudo de montaña",
    "a": "500 a 1.000 mg/día VO en dosis repartidas; en ascenso rápido (rescate, militares) 1.000 mg/día. Iniciar 24 a 48 h antes del ascenso y seguir 48 h en altura (o más si hay síntomas). En ensayos de prevención se usó 250 mg cada 8 a 12 h.",
    "f": "Etiqueta FDA"
+  },
+  {
+   "i": "Hipertensión intracraneal idiopática con pérdida visual leve (uso fuera de etiqueta, según ensayo IIHTT)",
+   "a": "Inicio 1 g al día VO (250 mg 4 tabletas repartidas en 2 tomas) y subir 250 mg cada semana según tolerancia, hasta un máximo de 4 g al día, junto con dieta baja en sodio para bajar de peso. En el IIHTT (JAMA 2014), a los 6 meses mejoró algo el campo visual y más el papiledema y la calidad de vida frente a dieta sola.",
+   "f": "Ensayo IIHTT (JAMA 2014, texto completo en PMC)"
+  },
+  {
+   "i": "Alcalosis metabólica en pacientes con EPOC en ventilación mecánica (uso fuera de etiqueta, en UCI)",
+   "a": "500 a 1.000 mg IV cada 12 h mientras persista la alcalosis metabólica pura o mixta, hasta 28 días (ensayo DIABOLO, JAMA 2016). Bajó el bicarbonato y los días con alcalosis, pero no acortó de forma significativa la ventilación mecánica. Vigila el potasio (la etiqueta advierte hipopotasemia).",
+   "f": "Ensayo DIABOLO (JAMA 2016)"
   }
  ],
  "prep": "Inyectable: reconstituir cada frasco de 500 mg con al menos 5 mL de agua estéril (≈100 mg/mL). Sin conservante. Estabilidad: la etiqueta dice 3 días refrigerado o 12 h a temperatura ambiente en una sección y uso dentro de 12 h en otra; usa el límite de 12 h. No IM.",
  "aj": {
-  "r": "Contraindicada en enfermedad renal marcada. La etiqueta no da tabla por depuración; se acumula en falla renal y es dializable.",
+  "r": "Depuración >50 mL/min: dosis habitual (cada 6 h). 10 a 50: misma dosis cada 12 h. <10: evitar; la etiqueta la contraindica en enfermedad renal marcada. Hemodiálisis: sin datos. TRRC: como 10 a 50 (KDP Louisville; etiqueta FDA).",
   "h": "Contraindicada en cirrosis y enfermedad hepática marcada (puede precipitar encefalopatía al alcalinizar la orina y aumentar el amonio).",
   "e": "Teratogénica en animales (defectos de extremidades); sin estudios en humanos. Usar solo si el beneficio supera el riesgo.",
   "l": "Posibles reacciones graves en el lactante; decidir entre suspender la lactancia o el fármaco.",
@@ -169,7 +179,46 @@
    "t": "Etiqueta de acetazolamida sódica para inyección 500 mg (DailyMed, Sagent Pharmaceuticals, abr 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58093032-8480-4d0f-82be-92e643bdbea4",
    "b": "dosis IV, reconstitución, estabilidad, IM no recomendada"
+  },
+  {
+   "t": "IIHTT: acetazolamida en hipertensión intracraneal idiopática con pérdida visual leve (JAMA 2014)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24756514/",
+   "b": "1 g/día en 2 tomas, subir 250 mg/semana hasta 4 g/día"
+  },
+  {
+   "t": "Faisy C et al. DIABOLO: acetazolamida en EPOC ventilada con alcalosis metabólica (JAMA 2016)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26836730/",
+   "b": "500 a 1.000 mg IV cada 12 h hasta 28 días"
+  },
+  {
+   "t": "Acetazolamide, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4331",
+   "b": "Intervalo por TFG: >50 cada 6 h, 10 a 50 cada 12 h, <10 evitar; TRRC como 10 a 50"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (p. ej. 250 mg cada 6 h)."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "Misma dosis cada 12 h (p. ej. 250 mg cada 12 h). Vigila acidosis metabólica y potasio."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: se acumula y la etiqueta la contraindica en enfermedad renal marcada.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: sin datos de dosis (KDP Louisville).",
+  "trrc": "Terapia de reemplazo renal continua: como depuración 10 a 50 mL/min (cada 12 h).",
+  "nota": "La etiqueta contraindica la acetazolamida en enfermedad renal marcada sin dar el corte; los intervalos por TFG son del Drug Book del Kidney Disease Program. En falla renal sube el riesgo de acidosis metabólica y confusión.",
+  "f": "Acetazolamide, Drug Book del Kidney Disease Program (Universidad de Louisville); Etiqueta FDA"
+ }
 }

@@ -38,7 +38,7 @@
   {
    "i": "Infecciones por gramnegativos sensibles: urinarias (complicadas y no complicadas), respiratorias bajas, septicemia, piel y tejidos blandos, intraabdominales y ginecológicas; coadyuvante de la cirugía. Útil en alérgicos graves a penicilina",
    "a": "Infección urinaria: 500 mg o 1 g IV o IM cada 8 o 12 h. Moderadamente grave: 1 o 2 g cada 8 o 12 h. Grave o con riesgo vital: 2 g IV cada 6 u 8 h (hasta 8 g al día). En Pseudomonas, usar el esquema alto al menos al inicio.",
-   "p": "Solo IV. Leves a moderadas: 30 mg/kg cada 8 h. Moderadas a graves: 30 mg/kg cada 6 u 8 h. Máximo 120 mg/kg/día. Edad mínima en la etiqueta: 9 meses (dato de otras fuentes; ilegible en la copia consultada).",
+   "p": "Solo IV. Leves a moderadas: 30 mg/kg cada 8 h. Moderadas a graves: 30 mg/kg cada 6 u 8 h. Máximo 120 mg/kg/día. Seguridad y eficacia IV establecidas de 9 meses a 16 años (etiqueta de Azactam).",
    "k": {
     "lo": 30,
     "hi": 30,
@@ -46,7 +46,7 @@
     "maxd": "2 g por dosis; 120 mg/kg/día"
    },
    "pr": "IV en bolo lento en 3 a 5 min o infusión de 20 a 60 min a 2 % (20 mg/mL) o menos. IM profunda en músculo grande; no mezclar con anestésicos locales. Usar pronto tras reconstituir.",
-   "f": "Etiqueta FDA (DrugCentral, Azactam)"
+   "f": "Etiqueta FDA (DrugCentral, Azactam); edad pediátrica: etiqueta de Azactam (Drugs.com)"
   }
  ],
  "aj": {
@@ -93,9 +93,19 @@
    "t": "Etiqueta de Azactam (aztreonam para inyección) (DrugCentral, Bristol-Myers Squibb)",
    "u": "https://drugcentral.org/label/9a105eaf-ee77-4016-beeb-d425a5565db2/view",
    "b": "indicaciones, dosis adulto y pediátrica, ajuste renal y hemodiálisis, administración, contraindicaciones, advertencias, embarazo, lactancia, vida media"
+  },
+  {
+   "t": "Etiqueta de Azactam (aztreonam inyectable) (Drugs.com, información de prescripción)",
+   "u": "https://www.drugs.com/pro/azactam.html",
+   "b": "Pediatría: 30 mg/kg cada 6 a 8 h, máximo 120 mg/kg/día; uso establecido de 9 meses a 16 años"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DF01"
@@ -126,5 +136,27 @@
   "Es la opción β-lactámica en alergia grave a penicilina, salvo que la alergia sea a ceftazidima.",
   "No cubre grampositivos: en infección grave empírica se combina con vancomicina o similar.",
   "Resiste las metalobetalactamasas (como NDM); por eso se combina con ceftazidima-avibactam en gramnegativos productores de metalobetalactamasa (práctica de infectología)."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 30,
+    "d": "Dosis inicial habitual (1 a 2 g) y luego la mitad de la dosis al intervalo habitual."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Dosis inicial habitual (0,5, 1 o 2 g) y luego un cuarto de la dosis al intervalo habitual."
+   }
+  ],
+  "hd": "Hemodiálisis: como depuración <10; en infección grave añade un octavo de la dosis inicial después de cada sesión.",
+  "trrc": "Terapia de reemplazo renal continua: la dosis habitual cada 12 h (Einstein 2022).",
+  "f": "Etiqueta FDA (Azactam); guía Einstein/Montefiore 2022 para TRRC"
+ }
 }

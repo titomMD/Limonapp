@@ -41,14 +41,25 @@
  "ind": [
   {
    "i": "Síndrome de intestino irritable y dolor o espasmo abdominal funcional; trastornos funcionales digestivos y biliares (ficha española: discinesia biliar, espasmo gastrointestinal y pilórico, gastritis y gastroenteritis, vómito del niño, hipo)",
-   "a": "100 a 200 mg VO cada 8 h antes de las comidas; máximo 600 mg al día (sin verificar: la sección de posología de la ficha consultada estaba vacía).",
-   "p": "La ficha consultada dice que su seguridad y eficacia en niños no están establecidas y no recomienda usarla sin supervisión especializada. Existen suspensiones pediátricas con dosis por peso según el fabricante (sin verificar).",
+   "a": "100 a 200 mg VO cada 8 h antes de las comidas: la dosis habitual es de 300 a 600 mg al día repartidos en 3 tomas, máximo 600 mg al día (inserto de trimebutina 200 mg, Argentina). Pediamecum: en mayores de 12 años, dosis inicial de 300 a 400 mg al día, que puede bajarse a 200 mg al día al mejorar; en colon irritable, 200 mg cada 8 h.",
+   "p": "Pediamecum (AEPED, 2021), VO antes de las comidas:\nEdad | Dosis\nMenores de 1 año | 12 mg cada 8 a 12 h\n1 a 3 años | 24 mg cada 8 a 12 h\n3 a 5 años | 48 mg cada 8 a 12 h\nMayores de 12 años | como el adulto\nLa fuente no da dosis entre los 5 y los 12 años. La ficha española de Polibutin dice que su seguridad en niños no está establecida. No usar para el cólico del lactante (inserto argentino).",
    "pr": "Tomar antes de las comidas.",
-   "f": "Ficha de Polibutin 100 mg (Vademecum España, DESMA); dosis sin verificar"
+   "f": "Inserto de trimebutina 200 mg (Alfabeta, Argentina); Pediamecum AEPED 2021"
+  },
+  {
+   "i": "Íleo posoperatorio (uso fuera de etiqueta, según Pediamecum)",
+   "a": "200 mg VO cada 8 h.",
+   "p": "En mayores de 12 años, dosis de adulto.",
+   "f": "Pediamecum AEPED 2021"
+  },
+  {
+   "i": "Vómitos del lactante y del niño; coadyuvante en la diarrea de la gastroenteritis",
+   "p": "Menores de 1 año: 12 mg cada 8 a 12 h. 1 a 3 años: 24 mg cada 8 a 12 h. 3 a 5 años: 48 mg cada 8 a 12 h. VO antes de las comidas.",
+   "f": "Pediamecum AEPED 2021"
   }
  ],
  "aj": {
-  "r": "Sin datos para ajustar la dosis.",
+  "r": "La ficha técnica no tiene datos para ajustar la dosis en falla renal; usa con precaución.",
   "h": "Datos insuficientes; precaución.",
   "e": "Sin datos adecuados en humanos; en animales no fue teratogénica. Evitar salvo criterio médico.",
   "l": "Se desconoce si pasa a la leche; pesar riesgo y beneficio.",
@@ -93,7 +104,7 @@
   "En Colombia se usa mucho combinada con simeticona para el colon irritable con distensión."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 0
  },
@@ -106,13 +117,34 @@
   {
    "t": "Trimebutina, Pediamécum (Asociación Española de Pediatría)",
    "u": "https://aeped.es/pediamecum/generatepdf/api?n=84053",
-   "b": "dosis pediátricas (no se pudo abrir)"
+   "b": "dosis pediátricas por edad, adulto 300 a 400 mg al día, colon irritable e íleo posoperatorio 200 mg cada 8 h (Pediamecum, feb 2021)"
   },
   {
    "t": "Informe CIME sobre trimebutina 100 mg (Universidad Nacional de Córdoba, 2026)",
    "u": "https://cime.fcq.unc.edu.ar/wp-content/uploads/2026/08/Informe-CIME-20263-trimebutina100mg-FINAL.pdf",
    "b": "evaluación de evidencia (no se pudo abrir)"
+  },
+  {
+   "t": "Trimebutina 200 mg (Biorgan, Teva), inserto en Alfabeta (Argentina)",
+   "u": "https://www.alfabeta.net/farmaco.jsp?id=P14037.HTM",
+   "b": "300 a 600 mg al día en 3 tomas, máximo 600 mg; colon irritable en adultos y mayores de 12 años; no para cólico del lactante"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La ficha no tiene datos para ajustar la dosis en falla renal. La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles."
+   }
+  ],
+  "nota": "Sin cifra en la fuente: el corte de 30 mL/min lo pone la app.",
+  "f": "Ficha técnica Polibutin (Vademecum España)"
+ }
 }

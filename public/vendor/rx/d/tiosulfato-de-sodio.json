@@ -1,0 +1,153 @@
+{
+ "id": "tiosulfato-de-sodio",
+ "n": "Tiosulfato de sodio",
+ "g": [
+  "sodium thiosulfate",
+  "tiosulfato sódico",
+  "Pedmark",
+  "Nithiodote (con nitrito)",
+  "antídoto cianuro",
+  "calcifilaxis"
+ ],
+ "atc": [
+  "V03AB06"
+ ],
+ "cl": "Donador de azufre: antídoto del cianuro; también otoprotector del cisplatino",
+ "mc": "donador_azufre",
+ "us": [
+  "antidoto"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "pediatria",
+  "plastica",
+  "nefro",
+  "onco"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "hipotension"
+ ],
+ "et": "«Tio-» viene del griego theion, azufre: el tiosulfato es un sulfato en el que un oxígeno se cambió por azufre.",
+ "mech": "Aporta azufre a la rodanasa (enzima mitocondrial), que convierte el cianuro en tiocianato, mucho menos tóxico y eliminado por riñón. Actúa lento, por eso va con nitrito de sodio o como adyuvante de la hidroxocobalamina. En el oído se cree que neutraliza el cisplatino libre y sus radicales.",
+ "pk": {
+  "abs": "IV",
+  "vm": "≈20 min tras 1 g IV; 182 min tras 9 g. Tiocianato: 2,7 días (≈9 días en falla renal)",
+  "el": "Renal"
+ },
+ "ind": [
+  {
+   "i": "Intoxicación aguda por cianuro grave o que amenaza la vida (en secuencia con nitrito de sodio, o como adyuvante si la respuesta a hidroxocobalamina es parcial)",
+   "a": "Adulto: primero nitrito de sodio 300 mg (10 mL al 3 %) IV a 2,5 a 5 mL/min e inmediatamente tiosulfato de sodio 12,5 g (50 mL al 25 %) IV lento (etiqueta).\nSi reaparecen los signos: repetir la mitad de la dosis de ambos (6,25 g de tiosulfato).\nGuía canadiense: la hidroxocobalamina es el antídoto de elección; el tiosulfato (12,5 g IV lento) se añade si la respuesta es parcial, por otra vía.",
+   "p": "Nitrito de sodio 0,2 mL/kg (6 mg/kg) sin pasar de 10 mL, seguido de tiosulfato 1 mL/kg del 25 % (250 mg/kg) sin pasar de 50 mL (12,5 g). Repetir la mitad si reaparecen los signos (125 mg/kg, máximo 6,25 g). Con anemia, reducir el nitrito según la hemoglobina (etiqueta).",
+   "k": {
+    "lo": 250,
+    "hi": 250,
+    "int": "dosis única; repetir la mitad si recurre",
+    "maxd": "12,5 g (50 mL al 25 %)"
+   },
+   "pr": "IV lento en al menos 10 min con bomba, sin diluir (250 mg/mL), máximo 0,625 a 1,25 g/min; baja la velocidad si hay hipotensión (guía canadiense). Incompatible con hidroxocobalamina: nunca por la misma vía. No compartir vía con hemoderivados.",
+   "f": "Etiqueta FDA (DailyMed, 2023); Guía canadiense de antídotos (dic 2022)"
+  },
+  {
+   "i": "Prevención de la ototoxicidad por cisplatino en niños ≥1 mes con tumores sólidos localizados no metastásicos (Pedmark)",
+   "a": "Por peso real:\nPeso | Dosis\n<5 kg | 10 g/m²\n5 a 10 kg | 15 g/m²\n>10 kg | 20 g/m²\nIV en 15 min, 6 h después de terminar el cisplatino. En esquemas de varios días, al menos 10 h antes del siguiente cisplatino. No indicado si la infusión de cisplatino dura más de 6 h.",
+   "p": "Es la población aprobada (≥1 mes).",
+   "pr": "Premedicar con antiemético antes de cada dosis. No iniciar si el sodio basal es >145 mmol/L; suspender si sube por encima de 145 o hay hipopotasemia grado 3 o 4.",
+   "f": "Etiqueta FDA (Pedmark, sep 2022)"
+  },
+  {
+   "i": "Calcifilaxis (arteriolopatía urémica calcificante) en pacientes en diálisis (uso fuera de etiqueta)",
+   "a": "Esquema más reportado: 25 g IV tres veces por semana, durante semanas a meses; las dosis reportadas en diálisis peritoneal van de 3,2 g dos veces al día a 25 g tres veces por semana (revisión sistemática de Gossett 2023, que señala que en hemodiálisis está mejor estudiado). Sin ensayos controlados: se decide con nefrología.",
+   "f": "Gossett y col., Medicina 2023 (revisión sistemática)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste, incluida la falla renal terminal (Pedmark) y el uso corto por cianuro (guía canadiense). Se elimina por riñón: con TFG <60 vigila sodio y potasio; en hemodiálisis el AUC se duplica.",
+  "h": "Sin ajuste.",
+  "e": "Sin datos humanos; no retrasar el tratamiento de la intoxicación por cianuro por el embarazo (etiqueta).",
+  "l": "No se recomienda amamantar durante el tratamiento (etiqueta).",
+  "g": "Vigila la función renal."
+ },
+ "ci": [
+  "Cianuro: ninguna",
+  "Pedmark: hipersensibilidad grave previa al tiosulfato"
+ ],
+ "fr": [
+  "Hipotensión (la más frecuente), cefalea, desorientación",
+  "Náuseas, vómito, sabor salado, sensación de calor"
+ ],
+ "gr": [
+  "Hipotensión con infusión rápida",
+  "Hipernatremia e hipopotasemia (Pedmark)",
+  "Prolongación del tiempo de sangrado"
+ ],
+ "it": [
+  [
+   "Hidroxocobalamina",
+   "Incompatibles en la misma vía: usa otra línea"
+  ],
+  [
+   "Nitrito de sodio",
+   "Se dan en secuencia: primero el nitrito, después el tiosulfato"
+  ]
+ ],
+ "mon": [
+  "Presión arterial durante la infusión",
+  "Lactato, gases y signos clínicos de cianuro",
+  "Con nitrito: metahemoglobina",
+  "Sodio y potasio (Pedmark y dosis repetidas)"
+ ],
+ "ant": "No aplica.",
+ "pre": "Puede contener trazas de sulfito; no impide su uso en una emergencia. Con nitrito vigila la metahemoglobina: el nitrito la produce a propósito y reduce el transporte de oxígeno.",
+ "pres": [
+  "Solución inyectable al 25 % (250 mg/mL), vial de 50 mL (12,5 g)",
+  "Pedmark: 12,5 g/100 mL (125 mg/mL)",
+  "Nithiodote: kit con nitrito de sodio al 3 % y tiosulfato de sodio al 25 %"
+ ],
+ "com": [
+  "Pedmark",
+  "Nithiodote"
+ ],
+ "pe": [
+  "El tiosulfato es lento pero completa el trabajo: lleva el cianuro a tiocianato.",
+  "Nunca por la misma vía que la hidroxocobalamina.",
+  "Niños: 1 mL/kg del 25 %, tope 50 mL."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Sodium thiosulfate injection 25 %, etiqueta FDA (DailyMed, rev. nov 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f55408-2de9-463d-85e8-b39c3b259f0b",
+   "b": "dosis adulto y pediátrica con nitrito, repetición, incompatibilidades, hipotensión, embarazo, lactancia, farmacocinética, presentación"
+  },
+  {
+   "t": "Sodium thiosulfate, Guía canadiense de antídotos (Centre antipoison du Québec, dic 2022)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/sodium-thiosulfate",
+   "b": "adyuvante de hidroxocobalamina, velocidad máxima, repetición, efectos adversos"
+  },
+  {
+   "t": "Pedmark (sodium thiosulfate injection), etiqueta FDA (sep 2022)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/212937Orig1s000lbl.pdf",
+   "b": "dosis por peso en g/m², tiempo tras cisplatino, sodio y potasio"
+  },
+  {
+   "t": "Gossett C y col. Sodium thiosulfate for calciphylaxis in peritoneal dialysis: systematic review. Medicina 2023",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/37512116/",
+   "b": "dosis reportadas en calcifilaxis"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste, ni en falla renal terminal (Pedmark) ni en uso corto por cianuro (guía canadiense). Se elimina por riñón: con TFG <60 mL/min/1,73 m² vigila más de cerca hipernatremia e hipopotasemia; en hemodiálisis la exposición se duplica.",
+  "f": "Pedmark (sodium thiosulfate injection), etiqueta FDA (sep 2022); Sodium thiosulfate, Guía canadiense de antídotos (Centre antipoison du Québec, dic 2022)"
+ }
+}

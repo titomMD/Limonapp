@@ -34,9 +34,9 @@
  "ind": [
   {
    "i": "Dolor intenso y persistente que requiere opioide diario por tiempo prolongado y no se controla con alternativas (no para uso a necesidad)",
-   "a": "Paciente sin opioides previos: 2,5 mg VO cada 8 a 12 h (sin verificar en la sección leída).\nSubir no más de cada 3 a 5 días (algunos necesitan hasta 12 días entre subidas).\nConversión desde otros opioides orales: dosis diaria de metadona como porcentaje de la dosis diaria equivalente de morfina oral:\nMorfina oral al día | Metadona al día\nMenos de 100 mg | 20 a 30 %\n100 a 300 mg | 10 a 20 %\n300 a 600 mg | 8 a 12 %\n600 a 1.000 mg | 5 a 10 %\nMás de 1.000 mg | Menos de 5 %\nDividir el total en las tomas (p. ej. cada 12 h) y redondear hacia abajo. Ejemplo de la etiqueta: 100 mg de morfina al día equivalen a 5 mg de metadona cada 12 h. Esta tabla no sirve para pasar de metadona a otro opioide.\nParenteral a oral: 1 a 2 (5 mg IV equivalen a 10 mg VO).\nSuspensión: bajar 10 a 25 % de la dosis total cada 2 a 4 semanas; no suspender de golpe.",
-   "p": "No establecida en niños; riesgo de muerte por ingestión accidental (etiqueta).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "a": "Como primer opioide (sin tolerancia): 2,5 mg VO cada 8 a 12 h (etiqueta Dolophine).\nSubir no más de cada 3 a 5 días (algunos necesitan hasta 12 días entre subidas).\nConversión desde otros opioides orales: dosis diaria de metadona como porcentaje de la dosis diaria equivalente de morfina oral:\nMorfina oral al día | Metadona al día\nMenos de 100 mg | 20 a 30 %\n100 a 300 mg | 10 a 20 %\n300 a 600 mg | 8 a 12 %\n600 a 1.000 mg | 5 a 10 %\nMás de 1.000 mg | Menos de 5 %\nDividir el total en las tomas (p. ej. cada 12 h) y redondear hacia abajo. Ejemplo de la etiqueta: 100 mg de morfina al día equivalen a 5 mg de metadona cada 12 h. Esta tabla no sirve para pasar de metadona a otro opioide.\nParenteral a oral: 1 a 2 (5 mg IV equivalen a 10 mg VO).\nSuspensión: bajar 10 a 25 % de la dosis total cada 2 a 4 semanas; no suspender de golpe.\nAlternativa de conversión no lineal (Manual MSD, según morfina oral al día): menos de 30 mg, 2:1; 31 a 99 mg, 4:1; 100 a 299 mg, 8:1; 300 a 499 mg, 12:1; 500 a 999 mg, 15:1; 1.000 mg o más, 20:1; igual reducir 75 a 90 % por tolerancia cruzada incompleta. La toxicidad aparece al llegar al estado estable: vigilar varios días tras cada cambio. Factor MME de la CDC: 4,7 (no sirve para rotar a metadona).",
+   "p": "No establecida en menores de 18 años (etiqueta); riesgo de muerte por ingestión accidental.",
+   "f": "Etiqueta FDA (DailyMed, SpecGx, rev 04/2026; Dolophine, rev 06/2021); Manual MSD; CDC 2022"
   },
   {
    "i": "Desintoxicación del trastorno por uso de opioides (heroína u otros)",
@@ -50,11 +50,11 @@
   }
  ],
  "aj": {
-  "r": "No leído en la etiqueta citada; usar con cautela y titular despacio en falla renal grave (sin verificar).",
-  "h": "No leído en la etiqueta citada; reducir y titular lentamente (sin verificar).",
+  "r": "No bien estudiada en falla renal; la metadona y sus metabolitos se eliminan en orina en grado variable. Empezar con dosis menores e intervalos más largos, titular despacio y vigilar depresión respiratoria y del SNC (etiqueta Dolophine).",
+  "h": "No bien estudiada en falla hepática; puede haber mayor exposición con dosis repetidas. Empezar con dosis menores, titular despacio y vigilar depresión respiratoria y del SNC (etiqueta Dolophine).",
   "e": "Se usa en mantenimiento en embarazo. La depuración aumenta: puede requerir subir la dosis o acortar el intervalo. El síndrome de abstinencia neonatal es esperable y tratable, pero puede ser grave si no se reconoce.",
   "l": "Vigilar al lactante por somnolencia y dificultad respiratoria.",
-  "g": "Iniciar con dosis bajas y titular lentamente."
+  "g": "Más sensibles: empezar en el extremo bajo, titular despacio y vigilar de cerca; la función renal suele estar reducida (etiqueta Dolophine)."
  },
  "ci": [
   "Depresión respiratoria significativa",
@@ -110,7 +110,7 @@
   "Ampolla 10 mg/mL"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -119,9 +119,29 @@
    "t": "Etiqueta de metadona clorhidrato tabletas (DailyMed, SpecGx / Mallinckrodt, abr 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eddf7077-02fb-4771-9823-31984f4ff2bb",
    "b": "indicaciones, conversión desde morfina, titulación, desintoxicación y mantenimiento, suspensión, advertencias en recuadro, QT, metabolismo, embarazo y lactancia"
+  },
+  {
+   "t": "Etiqueta de Dolophine (metadona tabletas) (FDA, texto en Drugs.com, rev 06/2021)",
+   "u": "https://www.drugs.com/pro/dolophine.html",
+   "b": "dosis inicial como primer opioide, uso pediátrico, geriátrico, falla hepática y renal"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Dowell D y col. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States 2022 (MMWR Recomm Rep 2022;71(3):1-95), tabla de equivalentes de morfina (MME)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36327391/",
+   "b": "factores de conversión a miligramos equivalentes de morfina oral"
+  },
+  {
+   "t": "King S y col. A systematic review of the use of opioid medication for those with moderate to severe cancer pain and renal impairment: a European Palliative Care Research Collaborative opioid guidelines project (Palliat Med 2011;25:525-52)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/21708859/",
+   "b": "Riesgo de opioides en falla renal"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral buena; analgesia de 4 a 8 h con una dosis",
   "vm": "Eliminación 8 a 59 h; estado estable y analgesia plena en al menos 3 a 5 días. La potencia aumenta con dosis repetidas",
@@ -149,5 +169,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "No bien estudiada: inicia con dosis menores e intervalos más largos, titula despacio y vigila depresión respiratoria y del SNC (etiqueta; sin cifra)."
+   }
+  ],
+  "nota": "La revisión EAPC (King 2011) la ubica, con fentanilo y alfentanilo, entre los opioides con menor riesgo en falla renal cuando se usan bien. El corte de 60 mL/min es el umbral de enfermedad renal crónica de KDIGO: la fuente pide precaución sin dar cifra.",
+  "f": "Etiqueta FDA (Dolophine); King 2011 (EAPC)"
  }
 }

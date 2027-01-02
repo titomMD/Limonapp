@@ -1,0 +1,149 @@
+{
+ "id": "droperidol",
+ "n": "Droperidol",
+ "g": [
+  "Droperidol",
+  "Inapsine",
+  "Dehidrobenzperidol",
+  "Xomolix"
+ ],
+ "atc": [
+  "N05AD08"
+ ],
+ "cl": "Antipsicótico butirofenona (antagonista D2) usado como antiemético y sedante",
+ "mc": "d2",
+ "us": [
+  "nausea",
+  "agitacion"
+ ],
+ "es": [
+  "anest",
+  "cirugia",
+  "uci",
+  "psiq"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "qt",
+  "extrapiramidal",
+  "hipotension",
+  "depresor_snc"
+ ],
+ "et": "Del prefijo «dro-» y «-peridol», sufijo de las butirofenonas derivadas de la piperidina, como el haloperidol.",
+ "mech": "Bloquea receptores dopaminérgicos D2 en la zona gatillo quimiorreceptora (efecto antiemético) y en el sistema límbico (sedación y tranquilización). También bloquea receptores α1, lo que explica la hipotensión.",
+ "pk": {
+  "abs": "IV o IM: inicio en 3 a 10 min, pico hasta 30 min; sedación de 2 a 4 h y alteración del estado de alerta hasta 12 h"
+ },
+ "ind": [
+  {
+   "i": "Náuseas y vómito asociados a procedimientos quirúrgicos y diagnósticos (reservado para quien no responde a otros tratamientos)",
+   "a": "Dosis inicial máxima 2,5 mg IM o IV lento. Se pueden dar dosis adicionales de 1,25 mg con cautela, solo si el beneficio supera el riesgo. Dosis menor en ancianos, debilitados o con factores de riesgo de QT. ECG de 12 derivaciones antes de la dosis (no lo des si el QTc es >440 ms en hombres o >450 ms en mujeres) y monitoreo ECG 2 a 3 h después.",
+   "p": "2 a 12 años: dosis inicial máxima 0,1 mg/kg (etiqueta), individualizada. Para profilaxis, la tabla de consenso de Gan et al. da 10 a 15 mcg/kg, máximo 1,25 mg.",
+   "pr": "IV lento o IM. Ten líquidos y medidas para la hipotensión a la mano.",
+   "f": "Etiqueta FDA (DailyMed); tabla de consenso de Gan et al. (PMC3216269)"
+  },
+  {
+   "i": "Agitación grave o conducta violenta en urgencias (uso fuera de etiqueta, ensayo DORM)",
+   "a": "10 mg IM en dosis única (o la combinación de droperidol 5 mg más midazolam 5 mg IM). En el ensayo DORM el droperidol 10 mg IM logró una duración de la agitación similar al midazolam 10 mg, pero necesitó menos sedación adicional (33 % frente a 62 %) y dio menos efectos por sobresedación, sin más QT anormal. La etiqueta de EE. UU. no recomienda usos distintos al antiemético: haz ECG apenas sea posible.",
+   "f": "Ensayo DORM (Isbister et al., Ann Emerg Med 2010)"
+  }
+ ],
+ "aj": {
+  "r": "Precaución en falla renal.",
+  "h": "Precaución en falla hepática.",
+  "e": "Categoría C; sin teratogenicidad en animales. No recomendado en trabajo de parto y parto.",
+  "g": "Baja la dosis inicial en mayores de 65 años (también factor de riesgo de QT)."
+ },
+ "ci": [
+  "QT prolongado conocido o sospechado, incluido el síndrome de QT largo congénito (QTc >440 ms en hombres, >450 ms en mujeres)",
+  "Hipersensibilidad al droperidol"
+ ],
+ "fr": [
+  "Sedación",
+  "Hipotensión",
+  "Inquietud y acatisia"
+ ],
+ "gr": [
+  "Prolongación del QT y torsade de pointes, incluso a dosis recomendadas (recuadro)",
+  "Síndrome neuroléptico maligno",
+  "Distonía aguda, acatisia y crisis oculógiras",
+  "Hipotensión grave"
+ ],
+ "it": [
+  [
+   "Fármacos que prolongan el QT (antiarrítmicos I y III, macrólidos, antipsicóticos, antidepresivos, antimaláricos)",
+   "Evita la combinación"
+  ],
+  [
+   "Diuréticos, laxantes y mineralocorticoides",
+   "Hipopotasemia e hipomagnesemia: más riesgo de torsades"
+  ],
+  [
+   "Opioides, benzodiacepinas, anestésicos",
+   "Depresión del SNC aditiva; baja ambas dosis"
+  ],
+  [
+   "Adrenalina",
+   "Puede bajar paradójicamente la presión por el bloqueo α"
+  ]
+ ],
+ "mon": [
+  "ECG de 12 derivaciones antes y monitoreo 2 a 3 h después",
+  "Presión arterial",
+  "Potasio y magnesio",
+  "Movimientos anormales"
+ ],
+ "pre": "Advertencia en recuadro: casos de QT prolongado y torsade de pointes, algunos mortales, con dosis iguales o menores de las recomendadas. Factores de riesgo: insuficiencia cardíaca, bradicardia <50 lpm, hipertrofia cardíaca, hipopotasemia, hipomagnesemia, diuréticos, otros fármacos que alargan el QT, mayores de 65 años, alcoholismo, benzodiacepinas, anestésicos volátiles y opioides IV.",
+ "pres": [
+  "Ampolla o vial 2,5 mg/mL (5 mg/2 mL)"
+ ],
+ "com": [
+  "Inapsine"
+ ],
+ "pe": [
+  "Los distónicos agudos responden a anticolinérgicos (biperideno, difenhidramina).",
+  "Si sube la temperatura, la frecuencia cardíaca o el CO2 espirado, piensa en síndrome neuroléptico maligno (difícil de distinguir de la hipertermia maligna)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de droperidol inyectable (DailyMed, American Regent, actualizada 20 mar 2023)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=147e033d-d997-4ef6-8bb5-a9ba372590b2",
+   "b": "dosis en adultos y niños de 2 a 12 años, recuadro de QT, contraindicaciones, advertencias, interacciones, inicio y duración"
+  },
+  {
+   "t": "Isbister GK et al. Randomized controlled trial of intramuscular droperidol versus midazolam for violence and acute behavioral disturbance: the DORM study. Ann Emerg Med 2010",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/20868907/",
+   "b": "droperidol 10 mg IM frente a midazolam 10 mg y combinación 5 mg más 5 mg"
+  },
+  {
+   "t": "Tabla de dosis profilácticas pediátricas para NVPO reproducida de Gan et al. (PMC)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3216269/table/tab3",
+   "b": "droperidol 10 a 15 mcg/kg, máximo 1,25 mg"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La etiqueta pide precaución en falla renal, sin cifra: usa la dosis más baja eficaz y vigila QT y sedación."
+   }
+  ],
+  "nota": "La fuente no define el grado de falla renal; la app usa 30 mL/min como corte de falla grave.",
+  "f": "Etiqueta de droperidol (DailyMed)"
+ }
+}

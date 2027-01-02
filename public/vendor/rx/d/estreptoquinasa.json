@@ -43,8 +43,8 @@
    "i": "Infarto agudo de miocardio con elevación del ST (fibrinólisis cuando no hay intervención percutánea oportuna)",
    "a": "IV: 1.500.000 UI en infusión de 60 min. El mayor beneficio es en la primera hora de síntomas; hay beneficio hasta 6 h y algo hasta 12 a 24 h.\nIntracoronaria (en desuso): 20.000 UI en bolo y luego 2.000 UI/min por 60 min (total 140.000 UI).\nNo la repitas si recibió estreptoquinasa entre 5 días y 12 meses antes: usa un trombolítico no antigénico (alteplasa o tenecteplasa).",
    "p": "No recomendado en niños.",
-   "pr": "Reconstituye 1.500.000 UI con 5 mL de SSN 0,9 % deslizando por la pared y girando suave (no agites: hace espuma) y diluye en un volumen de SSN 0,9 % o DAD 5 % adecuado para la bomba (por ejemplo, 100 mL; volumen de otras fuentes); pasa en 60 min. Si aparece hipotensión, detén la infusión, eleva las piernas y da líquidos; reinicia más lento. No la mezcles con otros fármacos.",
-   "f": "Drugs.com (Micromedex, Multum, ASHP); preparación según ficha técnica (emc)"
+   "pr": "Reconstituye 1.500.000 UI con 5 mL de SSN 0,9 % deslizando por la pared y girando suave (no agites: hace espuma) y diluye en un volumen de SSN 0,9 % o DAD 5 % adecuado para la bomba (la monografía canadiense de Streptase indica reconstituir con 5 mL y diluir el frasco de 1.500.000 UI a unos 50 mL para el IAM, y cita volúmenes usados de 50 a 250 mL); pasa en 60 min. Si aparece hipotensión, detén la infusión, eleva las piernas y da líquidos; reinicia más lento. No la mezcles con otros fármacos.",
+   "f": "Drugs.com (Micromedex, Multum, ASHP); preparación según ficha técnica (emc) y monografía de Streptase (CSL Behring Canadá, 2007)"
   },
   {
    "i": "Tromboembolismo pulmonar agudo masivo",
@@ -164,7 +164,29 @@
    "t": "Streptokinase dosage (Drugs.com; Micromedex, Multum y ASHP)",
    "u": "https://drugs.com/dosage/streptokinase.html",
    "b": "dosis en infarto agudo IV e intracoronaria, TEP con TVP, trombosis arterial, cánulas arteriovenosas, resistencia a las 4 h"
+  },
+  {
+   "t": "Monografía de producto STREPTASE (estreptoquinasa), CSL Behring Canadá, revisión 23 feb 2007",
+   "u": "https://pdf.hres.ca/dpd_pm/00003639.PDF",
+   "b": "IAM: 1.500.000 UI IV en 60 min; reconstituir con 5 mL; volumen de dilución 50 mL (se han usado 50 a 250 mL)"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Contraindicada en daño renal grave según la ficha del Reino Unido, que no da cifra (aquí se muestra desde <30 mL/min, el corte habitual de falla renal grave). Prefiere otro fibrinolítico o la angioplastia.",
+    "ev": true
+   }
+  ],
+  "nota": "La ficha no da un corte numérico de depuración: solo dice daño renal grave.",
+  "f": "Ficha técnica de Streptokinase (emc, Reino Unido)"
+ }
 }

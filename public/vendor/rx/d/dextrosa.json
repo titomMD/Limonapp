@@ -46,13 +46,14 @@
   },
   {
    "i": "Líquidos de mantenimiento, aporte calórico y vehículo de fármacos (DAD 5 % y 10 %)",
-   "a": "Según balance hídrico y glucemia, con electrolitos añadidos (la DAD sola aporta agua libre). Velocidad máxima de glucosa sin hiperglucemia: 0,5 g/kg/h (etiqueta de DAD 50 %). En niños, la fórmula de Holliday-Segar con solución isotónica y dextrosa (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed) para la velocidad máxima; resto sin verificar"
+   "a": "Según balance hídrico y glucemia, con electrolitos añadidos (la DAD sola aporta agua libre y favorece la hiponatremia). Velocidad máxima de glucosa sin hiperglucemia: 0,5 g/kg/h (etiqueta de DAD 50 %).\nCetoacidosis diabética o estado hiperosmolar: cuando la glucosa baje de 250 mg/dL, agrega dextrosa al 5 a 10 % a la SSN y baja la insulina a 0,05 U/kg/h; mantén la glucosa cerca de 200 mg/dL hasta que resuelva la cetonemia (consenso ADA/EASD/JBDS 2024).",
+   "f": "Etiqueta FDA (DailyMed); AAP 2018 (Feld y col.); Holliday y Segar 1957; consenso ADA/EASD/JBDS 2024",
+   "p": "De 28 días a 18 años: líquidos de mantenimiento isotónicos con cloruro de potasio y dextrosa (por ejemplo, DAD 5 % en SSN 0,9 % con KCl), porque bajan el riesgo de hiponatremia frente a los hipotónicos (AAP 2018, recomendación fuerte). No aplica a neonatos en UCI neonatal ni a niños con cardiopatía, nefropatía, hepatopatía, diabetes insípida, diarrea profusa o quemaduras graves.\nVolumen diario por peso (Holliday y Segar 1957):\nPeso | Volumen al día\nPrimeros 10 kg | 100 mL/kg\nDe 10 a 20 kg | 1.000 mL + 50 mL/kg por cada kg sobre 10\nMás de 20 kg | 1.500 mL + 20 mL/kg por cada kg sobre 20"
   },
   {
    "i": "Hiperpotasemia, junto con insulina regular (uso habitual, fuera de esta etiqueta)",
-   "a": "25 g de dextrosa (50 mL de DAD 50 %) con 10 U de insulina regular IV si la glucemia es <250 mg/dL (sin verificar).",
-   "f": "Sin verificar"
+   "a": "Hiperpotasemia moderada (K 6,0 a 6,4 mEq/L) o grave (≥6,5 mEq/L): 10 U de insulina regular con 25 g de glucosa IV en infusión (la única presentación que da 25 g en poco volumen es la DAD 50 %, 50 mL, que irrita si se extravasa).\nSi la glucemia previa es <126 mg/dL (7 mmol/L), sigue con DAD 10 % a 50 mL/h por 5 h (25 g más) para evitar hipoglucemia.\nGlucemia capilar a los 0, 30, 60, 90, 120, 180, 240, 300 y 360 min.\nSi hay cambios en el EKG, antes da calcio IV (gluconato de calcio al 10 % 30 mL en 10 min o cloruro de calcio al 10 % 10 mL en 5 min); el salbutamol nebulizado 10 a 20 mg es coadyuvante (UKKA).\nAntes la ficha decía dar glucosa solo si la glucemia era <250 mg/dL; la guía da los 25 g a todos y agrega la infusión de DAD 10 % si la glucemia era baja.",
+   "f": "Guía de la UK Kidney Association de hiperpotasemia en adultos (actualizada jul 2026)"
   }
  ],
  "aj": {
@@ -102,7 +103,7 @@
   "Jeringa precargada DAD 50 % de 50 mL (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -116,9 +117,29 @@
    "t": "Medicamentos usados con frecuencia en reanimación, tabla (Manual MSD, versión para profesionales)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
    "b": "dosis de reanimación en adultos y niños (amiodarona, dextrosa, dopamina, noradrenalina, fenilefrina, bicarbonato y otros)"
+  },
+  {
+   "t": "UKKA Clinical Practice Guideline: Management of Hyperkalaemia in Adults (UK Kidney Association, actualizada jul 2026)",
+   "u": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf",
+   "b": "insulina 10 U con 25 g de glucosa, DAD 10 % 50 mL/h por 5 h si glucemia <7 mmol/L, monitoreo de glucemia, calcio y salbutamol"
+  },
+  {
+   "t": "Clinical Practice Guideline: Maintenance Intravenous Fluids in Children (AAP, Pediatrics 2018)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30478247/",
+   "b": "isotónicos con KCl y dextrosa de 28 días a 18 años; exclusiones"
+  },
+  {
+   "t": "Holliday MA, Segar WE. The maintenance need for water in parenteral fluid therapy (Pediatrics 1957)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/13431307/",
+   "b": "regla de volumen de mantenimiento 100/50/20 mL/kg"
+  },
+  {
+   "t": "Hyperglycaemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS, Diabetologia 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38907161/",
+   "b": "agregar dextrosa al 5 a 10 % cuando la glucosa baja de 250 mg/dL e insulina a 0,05 U/kg/h"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del latín «dexter», derecha: la D-glucosa desvía la luz polarizada hacia la derecha (dextrorrotatoria).",
  "pk": {
   "abs": "IV inmediata",
@@ -147,5 +168,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No se ajusta por depuración: el volumen y la velocidad se ajustan a la volemia, la diuresis y la glucemia. En falla renal vigila la sobrecarga de volumen y el potasio; la DAD contiene aluminio, que se acumula con uso prolongado.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

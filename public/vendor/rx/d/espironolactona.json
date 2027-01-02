@@ -49,29 +49,35 @@
   },
   {
    "i": "Edema (cirrosis con ascitis; síndrome nefrótico)",
-   "a": "Inicia en el hospital y titula despacio. Dosis inicial 100 mg al día (rango 25 a 200 mg). Usada sola como diurético, mantén al menos 5 días antes de subir. En ascitis suele combinarse con furosemida en proporción 100:40 (otras fuentes).",
+   "a": "Inicia en el hospital y titula despacio. Dosis inicial 100 mg al día (rango 25 a 200 mg). Usada sola como diurético, mantén al menos 5 días antes de subir. Ascitis por cirrosis: en ascitis de primera vez, espironolactona sola 100 a 200 mg al día, con ajustes no antes de cada 72 h, máximo 400 mg al día (AASLD 2021, resumida en CCJM 2023). En ascitis recurrente se combina con furosemida, con proporción diaria inicial habitual de 100 mg de espironolactona por 40 mg de furosemida, hasta 400 mg y 160 mg al día (Fortune y Cárdenas 2017; CCJM 2023).",
    "p": "No establecida en la etiqueta.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA (DailyMed); AASLD 2021 (vía CCJM 2023); Fortune y Cárdenas 2017"
   },
   {
    "i": "Hiperaldosteronismo primario",
-   "a": "100 a 400 mg al día como preparación para cirugía; si no es candidato a cirugía, la dosis eficaz más baja a largo plazo.",
-   "p": "En niños se han usado 1 a 3 mg/kg al día divididos cada 12 a 24 h (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "a": "Preparación para cirugía (diagnóstico confirmado): 100 a 400 mg al día (etiqueta). Si no es candidato a cirugía: la dosis eficaz más baja a largo plazo (etiqueta).\nEndocrine Society 2025: la espironolactona es el antagonista mineralocorticoide preferido por costo y disponibilidad; inicio habitual 12,5 a 25 mg al día, máximo posible 200 mg al día. Titula con presión, potasio y renina: si la hipertensión sigue mal controlada y la renina sigue suprimida, sube la dosis.",
+   "p": "No hay una dosis propia de hiperaldosteronismo en niños en las fuentes revisadas. Como referencia, en hipertensión pediátrica se usa 1 mg/kg/día en 1 o 2 dosis, titulado hasta 3,3 mg/kg/día (máximo 100 mg al día) (Cuarto Informe de presión arterial en niños, vía AHFS).",
+   "f": "Etiqueta FDA (DailyMed); Endocrine Society 2025 (tabla 9); pediatría: AHFS (drugs.com)",
+   "k": {
+    "lo": 0.5,
+    "hi": 1.65,
+    "int": "cada 12 h (1 a 3,3 mg/kg/día; hipertensión pediátrica)",
+    "maxd": "100 mg al día"
+   }
   },
   {
    "i": "Hipertensión resistente (cuarto fármaco tras IECA o ARA II, calcioantagonista y tiazida) (uso según guías ESC y ACC/AHA de hipertensión; estudio PATHWAY-2)",
-   "a": "25 a 50 mg VO una vez al día, con potasio y creatinina a las 1 a 2 semanas (sin verificar).",
-   "f": "Guías de hipertensión (sin verificar)"
+   "a": "25 mg VO una vez al día; si no se controla, subir a 50 mg una vez al día (en el estudio PATHWAY-2 la dosis se duplicó a las 6 semanas). Fue el cuarto fármaco más eficaz frente a bisoprolol, doxazosina y placebo. Mide potasio y función renal antes de iniciar y en las semanas siguientes, por el riesgo de hiperpotasemia (etiqueta); en el estudio, 6 de 285 pacientes superaron 6,0 mEq/L en alguna medición.",
+   "f": "Estudio PATHWAY-2 (Lancet 2015); AHFS (drugs.com)"
   },
   {
    "i": "Hirsutismo y acné hormonal en mujeres, incluido síndrome de ovario poliquístico (uso fuera de etiqueta por su efecto antiandrogénico)",
-   "a": "50 a 200 mg al día VO, con anticoncepción eficaz por el riesgo de feminización de un feto masculino (sin verificar).",
-   "f": "Otras fuentes (sin verificar)"
+   "a": "Hirsutismo por síndrome de ovario poliquístico o idiopático: 50 a 200 mg al día VO; la mejoría se ve a los 2 meses y es máxima a los 6 meses (AHFS). La Endocrine Society 2018 sugiere empezar con anticonceptivos orales combinados y añadir un antiandrógeno a los 6 meses si la respuesta es insuficiente, y no usar antiandrógenos solos sin anticoncepción eficaz (riesgo de feminización de un feto masculino).\nAcné en mujeres: la guía de la AAD 2024 la recomienda de forma condicional; usa el mismo rango de dosis y la misma exigencia de anticoncepción.",
+   "f": "AHFS (drugs.com); Endocrine Society 2018 (hirsutismo); AAD 2024 (acné)"
   }
  ],
  "aj": {
-  "r": "TFG 30 a 50: considera iniciar a 25 mg en días alternos por el riesgo de hiperpotasemia. Evita en TFG <30 o potasio >5 (otras fuentes).",
+  "r": "TFG 30 a 50 (falla cardíaca): considera iniciar con 25 mg en días alternos por el riesgo de hiperpotasemia (etiqueta). Evita en TFG <30 o potasio >5,0 (guía AHA/ACC/HFSA 2022).",
   "h": "En cirrosis con ascitis inicia en el hospital y titula despacio; riesgo de alteración neurológica o coma en hepatopatía.",
   "e": "Puede afectar la diferenciación sexual masculina del feto (en ratas feminiza a los machos). Los datos humanos son limitados y no mostraron malformaciones. Evítala si es posible (efecto antiandrógeno).",
   "l": "La espironolactona no pasa a la leche, pero la canrenona sí en cantidades bajas, que se esperan sin consecuencias clínicas en el lactante.",
@@ -146,7 +152,7 @@
   "Tómala siempre de la misma manera respecto a las comidas."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -155,9 +161,54 @@
    "t": "Etiqueta de espironolactona (tabletas) (DailyMed, Major Pharmaceuticals, Oct 23, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c45d793-6f2f-4622-b5ed-6875acfbc02b",
    "b": "dosis en insuficiencia cardiaca, hipertensión, edema y aldosteronismo, hiperpotasemia, interacciones, embarazo, lactancia"
+  },
+  {
+   "t": "Spironolactone, monografía AHFS (drugs.com)",
+   "u": "https://www.drugs.com/ppa/spironolactone.html",
+   "b": "hirsutismo 50 a 200 mg, hipertensión pediátrica 1 a 3,3 mg/kg/día, edema pediátrico 3,3 mg/kg/día, falla cardíaca"
+  },
+  {
+   "t": "Williams B y col. Spironolactone versus placebo, bisoprolol, and doxazosin in drug-resistant hypertension (PATHWAY-2, Lancet 2015)",
+   "u": "https://doi.org/10.1016/S0140-6736(15)00257-3",
+   "b": "25 a 50 mg una vez al día como cuarto fármaco"
+  },
+  {
+   "t": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline (Adler GK y col., J Clin Endocrinol Metab 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40658480/",
+   "b": "espironolactona preferida; titulación por renina"
+  },
+  {
+   "t": "Tabla 9, comparación de antagonistas mineralocorticoides (guía de hiperaldosteronismo primario, Endocrine Society 2025)",
+   "u": "https://endocrine.org/-/media/endocrine/files/cpg/primary-aldosteronism-guideline-documents/table-9.pdf",
+   "b": "espironolactona 12,5 a 25 mg al día hasta 200 mg"
+  },
+  {
+   "t": "Evaluation and Treatment of Hirsutism in Premenopausal Women: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2018)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29522147/",
+   "b": "anticonceptivo primero, antiandrógeno a los 6 meses, no monoterapia sin anticoncepción"
+  },
+  {
+   "t": "Guidelines of care for the management of acne vulgaris (AAD, J Am Acad Dermatol 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38300170/",
+   "b": "recomendación condicional de espironolactona en acné"
+  },
+  {
+   "t": "Diagnosis and management of ascites, spontaneous bacterial peritonitis, and hepatorenal syndrome (Cleve Clin J Med 2023;90(4):209, resume AASLD 2021)",
+   "u": "https://www.ccjm.org/content/90/4/209",
+   "b": "Espironolactona 100 a 200 mg/día en ascitis de primera vez, ajuste cada 72 h, máximo 400 mg; furosemida 40 a 160 mg en ascitis recurrente"
+  },
+  {
+   "t": "Fortune B, Cárdenas A. Ascites, refractory ascites and hyponatremia in cirrhosis (Gastroenterol Rep 2017;5:104)",
+   "u": "https://doi.org/10.1093/gastro/gox010",
+   "b": "Proporción diaria inicial espironolactona 100 mg : furosemida 40 mg; máximos 400 y 160 mg/día"
+  },
+  {
+   "t": "Heidenreich PA y cols. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure (Circulation 2022;145:e895)",
+   "u": "https://doi.org/10.1161/CIR.0000000000001063",
+   "b": "Antagonistas mineralocorticoides en falla cardíaca solo con TFGe >30 y potasio <5,0 mEq/L"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C03DA01"
@@ -189,5 +240,27 @@
   ],
   "mas": 2,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual. Falla cardíaca: 25 mg al día si potasio ≤5,0 mEq/L."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Falla cardíaca: considera iniciar con 25 mg en días alternos (etiqueta). Otras indicaciones: dosis habitual con potasio y creatinina estrechos."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: la guía AHA/ACC/HFSA 2022 la indica en falla cardíaca solo con TFGe >30 y potasio <5,0; alto riesgo de hiperpotasemia.",
+    "ev": true
+   }
+  ],
+  "nota": "Mide potasio y creatinina antes de iniciar y en las semanas siguientes.",
+  "f": "Etiqueta FDA (DailyMed); AHA/ACC/HFSA 2022"
  }
 }

@@ -50,7 +50,7 @@
  "ind": [
   {
    "i": "Dolor agudo lo bastante intenso como para necesitar un opioide cuando las alternativas son inadecuadas",
-   "a": "IM o SC: 50 a 150 mg cada 3 a 4 h según necesidad, a la menor dosis eficaz.\nIV: reduce la dosis, inyecta muy lento y preferiblemente diluido (10 mg/mL); infusión continua de 15 a 35 mg/h (AHFS). PCA: carga de 12,5 a 25 mg cada 10 min hasta 50 a 125 mg; bolos de 5 a 10 mg con bloqueo de 6 a 12 min (AHFS).\nOral: 50 a 150 mg cada 3 a 4 h (AHFS).\nLimita el uso a menos de 48 h y a un máximo de 600 mg en 24 h (StatPearls). Paciente en decúbito durante la administración parenteral.",
+   "a": "IM o SC: 50 a 150 mg cada 3 a 4 h según necesidad, a la menor dosis eficaz.\nIV: reduce la dosis, inyecta muy lento y preferiblemente diluido (10 mg/mL); infusión continua de 15 a 35 mg/h (AHFS). PCA: carga de 12,5 a 25 mg cada 10 min hasta 50 a 125 mg; bolos de 5 a 10 mg con bloqueo de 6 a 12 min (AHFS).\nOral: 50 a 150 mg cada 3 a 4 h (AHFS).\nLimita el uso a menos de 48 h y a un máximo de 600 mg en 24 h (StatPearls). Paciente en decúbito durante la administración parenteral.\nEquivalencia: 75 mg parenteral = 300 mg oral = morfina 10 mg parenteral (Manual MSD).",
    "p": "IM o SC: 1,1 a 1,8 mg/kg (0,5 a 0,8 mg/lb) cada 3 a 4 h, sin pasar la dosis de adulto (etiqueta). No se recomienda en menores de 6 meses y muchos expertos desaconsejan su uso en niños (AHFS).",
    "k": {
     "lo": 1.1,
@@ -84,13 +84,21 @@
    "f": "Etiqueta FDA (DailyMed)"
   },
   {
-   "i": "Escalofrío posanestésico (uso fuera de etiqueta)",
-   "a": "Dosis única de 12,5 a 25 mg IV (sin verificar).",
-   "f": "OpenAnesthesia (eficacia); dosis sin verificar"
+   "i": "Escalofrío posanestésico o posoperatorio (uso fuera de etiqueta)",
+   "a": "25 mg IV en dosis única: en la revisión sistemática de Kranke 2002 (20 ensayos), número necesario a tratar de 1,3 para que deje de temblar a los 5 min. Comparables en eficacia: clonidina 150 mcg IV y doxapram 100 mg.",
+   "f": "Kranke 2002 (Anesth Analg); Kranke 2003 (Paediatr Drugs)",
+   "p": "0,35 mg/kg IV en dosis única (extrapolado de adultos; Kranke 2003). La revisión recomienda, en niños, esperar y tratar solo el escalofrío establecido.",
+   "k": {
+    "lo": 0.35,
+    "hi": 0.35,
+    "int": "dosis única IV",
+    "maxd": "25 mg (dosis de adulto)"
+   },
+   "pr": "IV lenta, diluida a 10 mg/mL. Evitar con IMAO (reacción grave) y en falla renal avanzada."
   }
  ],
  "aj": {
-  "r": "Evítala en falla renal, sobre todo con dosis repetidas o altas, y no la uses en enfermedad renal terminal: la normeperidina se acumula y produce convulsiones (AHFS; OpenAnesthesia).",
+  "r": "Evítala en falla renal, sobre todo con dosis repetidas o altas; no la uses en enfermedad renal terminal: la normeperidina se acumula y produce convulsiones (AHFS; OpenAnesthesia). Parmar 2013: TFGe >50, 75 a 100 %; 10 a 50, 50 %; <10, evitar.",
   "h": "Puede requerir menor dosis o más intervalo: sube la biodisponibilidad oral y la semivida (7 a 11 h).",
   "e": "Cruza la placenta; el uso prolongado causa síndrome de abstinencia neonatal y cerca del parto deprime la respiración del recién nacido.",
   "l": "Pasa a la leche (meperidina y normeperidina); evita dosis repetidas en la lactancia.",
@@ -170,7 +178,7 @@
   "Su asociación con IMAO es una de las interacciones más graves de la farmacología: pregúntala siempre."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -193,8 +201,51 @@
   {
    "t": "Meperidine (OpenAnesthesia, International Anesthesia Research Society)",
    "u": "https://www.openanesthesia.org/keywords/meperidine/",
-   "b": "uso antiescalofrío (mecanismo κ), efecto anestésico local, evitar en falla renal"
+   "b": "eficacia en el escalofrío y toxicidad de la normeperidina"
+  },
+  {
+   "t": "Kranke P y col. Pharmacological treatment of postoperative shivering: a quantitative systematic review (Anesth Analg 2002;94:453-60)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/11812718/",
+   "b": "meperidina 25 mg IV para escalofrío posoperatorio"
+  },
+  {
+   "t": "Kranke P y col. Postoperative shivering in children: a review on pharmacologic prevention and treatment (Paediatr Drugs 2003;5:373-83)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/12765487/",
+   "b": "meperidina 0,35 mg/kg IV para escalofrío en niños (extrapolado de adultos)"
+  },
+  {
+   "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
+   "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Parmar MS, Parmar KS. Management of acute and post-operative pain in chronic kidney disease (F1000Research 2013;2:28, v2), tabla 2 de opioides en ERC",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3752710.2/table/T2",
+   "b": "porcentaje de la dosis de opioides según TFGe (>50, 10 a 50, <10 o terapia de reemplazo renal) y dializabilidad"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "75 a 100 % de la dosis; evitar dosis repetidas o altas."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "50 % de la dosis y solo dosis aisladas; mejor otro opioide."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: la normeperidina se acumula y causa convulsiones. Usar fentanilo o hidromorfona.",
+    "ev": true
+   }
+  ],
+  "hd": "Se dializa, pero se recomienda evitarla en diálisis (Parmar 2013).",
+  "nota": "Para el escalofrío posoperatorio (dosis única de 12,5 a 25 mg IV) el riesgo es menor, pero con falla renal avanzada se prefiere otra opción.",
+  "f": "Parmar MS 2013 (F1000Research); Meperidine monograph (AHFS)"
+ }
 }

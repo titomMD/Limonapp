@@ -42,9 +42,10 @@
    "f": "Etiqueta FDA (DailyMed, nov 2025)"
   },
   {
-   "i": "Tormenta tiroidea (uso de guía, ATA 2016), sobre todo si predomina la T3 o en el primer trimestre",
-   "a": "500 a 1.000 mg VO o por sonda de carga y luego 250 mg cada 4 h; yodo (lugol o yoduro de potasio) al menos 1 h después de la tionamida, betabloqueador, hidrocortisona y soporte (sin verificar).",
-   "f": "Guía ATA 2016 (no reabierta en esta revisión)"
+   "i": "Tormenta tiroidea (uso de guía), sobre todo en el primer trimestre o cuando se quiere bloquear también la conversión de T4 a T3",
+   "a": "Dos esquemas publicados:\n- Lancet 2016 (De Leo, Lee y Braverman): carga de 500 a 1.000 mg VO o por sonda y luego 250 mg cada 4 h.\n- Manual MSD: 600 mg VO antes del yodo y luego 200 a 400 mg cada 6 a 8 h.\nJunto con: yodo (solución saturada de yoduro de potasio 5 gotas, 0,25 mL o 250 mg, VO cada 6 h; o lugol al 2 % 4 a 8 gotas cada 6 a 8 h) siempre DESPUÉS de la tionamida; propranolol 60 a 80 mg VO cada 4 h (o IV); hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 h (o dexametasona 2 mg IV cada 6 h según MSD, cada 12 h según Lancet); enfriamiento y soporte en UCI. Alternativa a la tionamida: metimazol 20 mg cada 6 h (Lancet).",
+   "f": "De Leo S, Lee SY, Braverman LE. Hyperthyroidism (Lancet 2016), tabla 4; Manual MSD (tabla de tormenta tiroidea)",
+   "p": "Las fuentes revisadas no dan dosis pediátrica para la tormenta; manejo con endocrinología pediátrica (el PTU se evita en niños por hepatotoxicidad salvo situaciones especiales como la tormenta, Manual MSD)."
   }
  ],
  "aj": {
@@ -93,7 +94,7 @@
   "Tabletas 50 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -102,9 +103,24 @@
    "t": "Etiqueta de propiltiouracilo tabletas (DailyMed, nov 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a032648a-a6e4-4356-a483-8eee03779030",
    "b": "advertencia en recuadro, indicaciones, dosis adulto y pediátrica, embarazo, lactancia, advertencias, interacciones"
+  },
+  {
+   "t": "De Leo S, Lee SY, Braverman LE. Hyperthyroidism, tabla 4: tratamiento de la tormenta tiroidea (Lancet 2016;388:906-918, PMC5014602)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5014602/table/T4",
+   "b": "PTU 500 a 1.000 mg de carga y 250 mg cada 4 h; metimazol 20 mg cada 6 h; yoduro; propranolol; hidrocortisona"
+  },
+  {
+   "t": "Treatment of Thyroid Storm (Manual MSD para profesionales, 2026)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/treatment-of-thyroid-storm",
+   "b": "PTU 600 mg y 200 a 400 mg cada 6 a 8 h; yodo; propranolol VO e IV; hidrocortisona o dexametasona"
+  },
+  {
+   "t": "Hyperthyroidism in Infants and Children (Manual MSD para profesionales, rev. jun 2026)",
+   "u": "https://www.merckmanuals.com/professional/pediatrics/endocrine-disorders-in-children/hyperthyroidism-in-infants-and-children",
+   "b": "PTU en niños solo en situaciones especiales como tormenta tiroidea"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H03BA02"
@@ -130,5 +146,10 @@
  "com": [
   "PTU"
  ],
- "et": "Propil- (cadena de 3 carbonos) + tio- (azufre) + uracilo (base pirimidínica del ARN): es un tiouracilo con grupo propilo."
+ "et": "Propil- (cadena de 3 carbonos) + tio- (azufre) + uracilo (base pirimidínica del ARN): es un tiouracilo con grupo propilo.",
+ "rn": {
+  "nr": true,
+  "nota": "La etiqueta no da ajuste por función renal (metabolismo hepático); titula según T4 libre y T3.",
+  "f": "Etiqueta FDA de propiltiouracilo (DailyMed)"
+ }
 }

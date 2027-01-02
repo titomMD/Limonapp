@@ -1,0 +1,196 @@
+{
+ "id": "cefpodoxima",
+ "n": "Cefpodoxima",
+ "g": [
+  "Cefpodoxima",
+  "cefpodoxima proxetilo",
+  "cefpodoxime",
+  "Orelox",
+  "Vantin"
+ ],
+ "atc": [
+  "J01DD13"
+ ],
+ "cl": "Cefalosporina oral de tercera generación",
+ "mc": "betalact",
+ "us": [
+  "resp",
+  "itu",
+  "piel",
+  "ets"
+ ],
+ "es": [
+  "medint",
+  "pediatria",
+  "famil",
+  "orl",
+  "urologia",
+  "infecto"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "ajuste_renal",
+  "cdiff"
+ ],
+ "et": "«Cef-» viene de cefalosporina (del hongo Cephalosporium); «proxetilo» es el éster que se agrega para que se absorba por vía oral y que se hidroliza en la pared intestinal.",
+ "mech": "Profármaco (éster proxetilo) que en el intestino libera cefpodoxima. Inhibe las PBP y la síntesis de pared; bactericida. Cubre estreptococos (incluido neumococo sensible a penicilina), H. influenzae y M. catarrhalis productores de betalactamasa, gonococo y enterobacterias comunes (E. coli, Klebsiella, Proteus). No cubre Pseudomonas, enterococo ni S. aureus resistente a meticilina.",
+ "pk": {
+  "abs": "≈50 % en ayunas; la comida sube el AUC 21 a 33 %; pico en 2 a 3 h",
+  "vm": "2,1 a 2,8 h; 9,8 h con depuración de 5 a 29 mL/min; 4,2 h en ancianos",
+  "met": "Se desesterifica en la pared intestinal; poco metabolismo",
+  "el": "Renal, 29 a 33 % sin cambios en 12 h; unión a proteínas 22 a 33 %"
+ },
+ "ind": [
+  {
+   "i": "Otitis media aguda",
+   "a": "No es una indicación de adultos en la etiqueta (dosis pediátrica).",
+   "p": "2 meses a 12 años: 5 mg/kg VO cada 12 h (10 mg/kg/día) por 5 días; máximo 200 mg por dosis y 400 mg al día. Menores de 2 meses: no establecido.",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "cada 12 h",
+    "maxd": "200 mg por dosis, 400 mg/día"
+   },
+   "f": "Etiqueta FDA (Vantin 2013)"
+  },
+  {
+   "i": "Faringoamigdalitis por S. pyogenes",
+   "a": "≥12 años: 100 mg VO cada 12 h por 5 a 10 días (con comida).\nFalla renal: depuración <30 mL/min, dar la misma dosis cada 24 h; hemodiálisis, 3 veces por semana después de la diálisis.\nLa etiqueta no demuestra prevención de la fiebre reumática; la penicilina sigue siendo de elección.",
+   "p": "2 meses a 12 años: 5 mg/kg VO cada 12 h por 5 a 10 días; máximo 100 mg por dosis y 200 mg al día.",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "cada 12 h",
+    "maxd": "100 mg por dosis, 200 mg/día"
+   },
+   "f": "Etiqueta FDA (DailyMed 2022; Vantin 2013)"
+  },
+  {
+   "i": "Sinusitis maxilar aguda",
+   "a": "≥12 años: 200 mg VO cada 12 h por 10 días.\nFalla renal: depuración <30 mL/min, dar la misma dosis cada 24 h; hemodiálisis, 3 veces por semana después de la diálisis.",
+   "p": "2 meses a 12 años: 5 mg/kg VO cada 12 h por 10 días; máximo 200 mg por dosis y 400 mg al día.",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "cada 12 h",
+    "maxd": "200 mg por dosis, 400 mg/día"
+   },
+   "f": "Etiqueta FDA (DailyMed 2022; Vantin 2013)"
+  },
+  {
+   "i": "Neumonía adquirida en la comunidad y exacerbación bacteriana aguda de bronquitis crónica",
+   "a": "≥12 años: 200 mg VO cada 12 h; neumonía 14 días, exacerbación de bronquitis 10 días.\nFalla renal: depuración <30 mL/min, dar la misma dosis cada 24 h; hemodiálisis, 3 veces por semana después de la diálisis.",
+   "p": "La etiqueta no da dosis pediátrica para estas indicaciones.",
+   "f": "Etiqueta FDA (DailyMed 2022)"
+  },
+  {
+   "i": "Cistitis no complicada",
+   "a": "≥12 años: 100 mg VO cada 12 h por 7 días.\nFalla renal: depuración <30 mL/min, dar la misma dosis cada 24 h; hemodiálisis, 3 veces por semana después de la diálisis.",
+   "p": "La etiqueta no da dosis pediátrica para cistitis.",
+   "f": "Etiqueta FDA (DailyMed 2022)"
+  },
+  {
+   "i": "Infección no complicada de piel y tejidos blandos",
+   "a": "≥12 años: 400 mg VO cada 12 h por 7 a 14 días.\nFalla renal: depuración <30 mL/min, dar la misma dosis cada 24 h; hemodiálisis, 3 veces por semana después de la diálisis.",
+   "p": "La etiqueta no da dosis pediátrica para esta indicación.",
+   "f": "Etiqueta FDA (DailyMed 2022)"
+  },
+  {
+   "i": "Gonorrea no complicada (uretral y cervical; anorrectal en mujeres)",
+   "a": "≥12 años: 200 mg VO en dosis única. Las guías actuales prefieren ceftriaxona IM; la eficacia anorrectal en hombres no está establecida (etiqueta).",
+   "p": "Adolescentes ≥12 años: igual que adultos.",
+   "f": "Etiqueta FDA (DailyMed 2022)"
+  }
+ ],
+ "prep": "Suspensión de 50 mg/5 mL y 100 mg/5 mL: una vez reconstituida, refrigerar (2 a 8 °C), agitar antes de cada dosis y usar en 14 días. Tabletas con comida para mejorar la absorción.",
+ "aj": {
+  "r": "Depuración (mL/min) | Dosis\n≥30 | sin ajuste\n<30 | la misma dosis cada 24 h\nHemodiálisis | la dosis 3 veces por semana, después de la diálisis (una sesión de 3 h retira ≈23 %)\nCon oliguria reduce la dosis total diaria (etiqueta).",
+  "h": "Sin ajuste en cirrosis con o sin ascitis (etiqueta).",
+  "e": "Categoría B (etiqueta): sin teratogenicidad en animales, sin estudios adecuados en humanos; usar si es claramente necesaria.",
+  "l": "Pasa a la leche en poca cantidad (hasta ≈16 % del nivel sérico); decidir entre suspender la lactancia o el fármaco (etiqueta).",
+  "g": "Vida media de 4,2 h en ancianos con función renal normal; ajustar solo por depuración."
+ },
+ "ci": [
+  "Alergia conocida a la cefpodoxima o a las cefalosporinas"
+ ],
+ "fr": [
+  "Diarrea (7 %)",
+  "Náuseas",
+  "Infección vulvovaginal y candidiasis vaginal",
+  "Dolor abdominal",
+  "Cefalea"
+ ],
+ "gr": [
+  "Anafilaxia",
+  "Reacciones cutáneas graves",
+  "Colitis por C. difficile (hasta 2 meses después)"
+ ],
+ "it": [
+  [
+   "Antiácidos y antagonistas H2",
+   "Bajan la absorción y el pico; separar o evitar"
+  ],
+  [
+   "Probenecid",
+   "Sube el AUC ≈31 %"
+  ],
+  [
+   "Nefrotóxicos y diuréticos potentes",
+   "Vigilar la función renal"
+  ]
+ ],
+ "mon": [
+  "Función renal",
+  "Diarrea"
+ ],
+ "pre": "Reacción cruzada con penicilinas en hasta 10 % de los alérgicos a penicilina (etiqueta): pregunta el tipo de reacción. Tómala con comida. Puede dar Coombs directo positivo.",
+ "com": [
+  "Orelox (Sanofi)",
+  "Vantin (Pfizer)"
+ ],
+ "pe": [
+  "Es la opción oral cuando quieres una tercera generación con buena cobertura de H. influenzae y neumococo sensible.",
+  "En cistitis son 100 mg cada 12 h; en piel 400 mg cada 12 h: la dosis cambia mucho según la indicación."
+ ],
+ "pres": [
+  "Tabletas recubiertas de 100 mg y 200 mg",
+  "Polvo para suspensión oral de 50 mg/5 mL y 100 mg/5 mL"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Cefpodoxima proxetilo tabletas, etiqueta (DailyMed, Alkem/NuCare, rev. 10/2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b405104-650b-c8e3-e063-6294a90a9e8a",
+   "b": "Indicaciones, dosis de adultos y ≥12 años, ajuste renal y hepático, advertencias, farmacocinética"
+  },
+  {
+   "t": "Vantin (cefpodoxima), información de prescripción (FDA, 05/2013)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/050674s015%2C050675s018lbl.pdf",
+   "b": "Tabla de dosis pediátrica (5 mg/kg cada 12 h, topes), suspensión y estabilidad"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La misma dosis cada 24 h."
+   }
+  ],
+  "hd": "Hemodiálisis: la dosis 3 veces por semana, después de cada sesión (una sesión de 3 h retira cerca del 23 %).",
+  "nota": "Con oliguria reduce la dosis total diaria (etiqueta).",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
+}

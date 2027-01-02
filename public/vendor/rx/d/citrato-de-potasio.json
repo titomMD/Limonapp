@@ -43,7 +43,7 @@
   }
  ],
  "aj": {
-  "r": "Contraindicado en insuficiencia renal (riesgo de hiperpotasemia).",
+  "r": "Contraindicado en insuficiencia renal con TFG menor de 0,7 mL/kg/min (unos 49 mL/min en 70 kg), por riesgo de hiperpotasemia y calcificación de tejidos blandos; evitar en falla renal crónica. Medir creatinina cada 4 meses (etiqueta).",
   "h": "Sin ajuste.",
   "e": "Usar solo si es necesario.",
   "l": "Compatible con precaución (el potasio está normalmente en la leche).",
@@ -119,7 +119,7 @@
    "b": "pediatría, guías EAU/ESPU, series"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "A12BA02"
@@ -136,5 +136,22 @@
   ],
   "mas": 0,
   "nota": "Solo una presentación registrada: tableta de liberación prolongada de 10 mEq (Urocit-K). Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual; mide creatinina y potasio cada 4 meses (más seguido si hay enfermedad renal)."
+   },
+   {
+    "de": 0,
+    "a": 50,
+    "d": "Contraindicado si la TFG es menor de 0,7 mL/kg/min (unos 49 mL/min en 70 kg; calcula 0,7 × peso): riesgo de hiperpotasemia y calcificación de tejidos blandos. Evitar en falla renal crónica.",
+    "ev": true
+   }
+  ],
+  "nota": "El corte de la etiqueta es por peso (0,7 mL/kg/min): en personas de más de 70 kg queda más alto que 50 mL/min. Suspende si sube la creatinina de forma importante.",
+  "f": "Etiqueta de Urocit-K (Drugs.com)"
  }
 }

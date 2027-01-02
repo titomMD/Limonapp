@@ -41,7 +41,7 @@
    "a": "Dosis completa (para 68 kg; ajusta por laboratorio): IV intermitente, inicio 10.000 U y luego 5.000 a 10.000 U cada 4 a 6 h; IV continua, 5.000 U de bolo y 20.000 a 40.000 U por 24 h en 1.000 mL de solución salina; SC profunda (intragrasa), 5.000 U IV y luego 10.000 a 20.000 U SC, y después 8.000 a 10.000 U cada 8 h o 15.000 a 20.000 U cada 12 h. Esquemas por peso de protocolo hospitalario (Downstate 2026):\n- Intensidad alta (TVP, TEP, prótesis valvular mecánica): bolo 80 U/kg (máximo 10.000 U) y luego 18 U/kg/h (máximo 2.000 U/h).\n- Intensidad baja (síndrome coronario agudo, fibrilación auricular, con trombolíticos o alto riesgo de sangrado): bolo 60 U/kg (máximo 5.000 U) y luego 12 U/kg/h (máximo 1.000 U/h).\nMeta de TTPa 60 a 90 s en ese protocolo (cada laboratorio define su rango). El protocolo excluye ACV y cirugía cardiaca. Nunca IM.",
    "p": "Dosis inicial 75 a 100 U/kg IV en bolo en 10 min. Mantenimiento: lactantes 25 a 30 U/kg/h (los menores de 2 meses requieren más, en promedio 28 U/kg/h); niños mayores de 1 año 18 a 20 U/kg/h (los mayores pueden requerir menos, similar al adulto). Ajusta para un TTPa de 60 a 85 s (anti-Xa 0,35 a 0,70). Usa heparina sin conservante (sin alcohol bencílico) en neonatos y lactantes.",
    "f": "Etiqueta FDA (DailyMed); esquema por peso: protocolo Downstate 2026",
-   "pr": "Infusión continua con bomba. La etiqueta propone 20.000 a 40.000 U en 1.000 mL de solución salina para 24 h; también existen bolsas premezcladas. Bolo IV en unos 3 minutos (protocolo Downstate). El control de TTPa o anti-Xa se hace unas 6 h después de iniciar o de cada cambio (práctica habitual, otras fuentes)."
+   "pr": "Infusión continua con bomba. La etiqueta propone 20.000 a 40.000 U en 1.000 mL de solución salina para 24 h; también existen bolsas premezcladas. Bolo IV en unos 3 minutos (protocolo Downstate). El TTPa se controla 6 h después de iniciar y de cada cambio de velocidad; en sala, tras dos valores seguidos en meta pasa a cada 24 h (protocolo Downstate)."
   },
   {
    "i": "Profilaxis con dosis bajas del tromboembolismo posoperatorio",
@@ -140,7 +140,7 @@
    "b": "nomogramas por peso de alta y baja intensidad, topes, meta de TTPa"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "B01AB01"
@@ -162,5 +162,10 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (se depura por el sistema reticuloendotelial); ajusta por TTPa o anti-Xa. Es la heparina de elección en falla renal grave y diálisis.",
+  "f": "Etiqueta FDA (DailyMed, heparina sódica)"
  }
 }

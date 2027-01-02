@@ -142,7 +142,7 @@
    "b": "indicaciones, dosis de carga y mantenimiento por indicación en adultos y niños, peso <40 kg, ajuste hepático y renal, preparación e infusión, contraindicaciones, ajustes con fenitoína y efavirenz"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J02AC03"
@@ -159,5 +159,21 @@
   "EKG y electrolitos (potasio, magnesio, calcio)",
   "Visión si dura más de 28 días; piel (fotosensibilidad)",
   "Creatinina si se usa la IV con falla renal"
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (VO o IV)."
+   },
+   {
+    "de": 0,
+    "a": 50,
+    "d": "VO: sin ajuste. IV: evítala (se acumula el vehículo SBECD) salvo que el beneficio lo justifique; si se usa, vigila creatinina. Prefiere pasar a VO."
+   }
+  ],
+  "ped": "Niños: no hay ajuste renal establecido (etiqueta).",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

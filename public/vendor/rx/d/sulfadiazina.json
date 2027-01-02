@@ -1,0 +1,219 @@
+{
+ "id": "sulfadiazina",
+ "n": "Sulfadiazina (oral)",
+ "g": [
+  "Sulfadiazina",
+  "sulfadiazine",
+  "sulfadiazina oral"
+ ],
+ "atc": [
+  "J01EC02"
+ ],
+ "cl": "Sulfonamida sistémica de acción intermedia",
+ "mc": "inh_dhps",
+ "us": [
+  "parasitos",
+  "vih"
+ ],
+ "es": [
+  "infecto",
+  "medint",
+  "pediatria",
+  "neonato",
+  "oft",
+  "gineco"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "hemolisis",
+  "neutropenia",
+  "nefrotox"
+ ],
+ "et": "«Sulfa» por sulfonamida (grupo SO2NH2) y «diazina» por el anillo de pirimidina, que tiene dos átomos de nitrógeno.",
+ "mech": "Análogo del ácido paraaminobenzoico: inhibe la dihidropteroato sintetasa y la síntesis de folato del microorganismo. Con pirimetamina (que inhibe la dihidrofolato reductasa) hace un bloqueo secuencial sinérgico contra Toxoplasma gondii. No confundir con la sulfadiazina de plata tópica para quemaduras.",
+ "pk": {
+  "abs": "Oral buena",
+  "vm": "La etiqueta consultada no la da",
+  "met": "Hepático (acetilación)",
+  "el": "Renal; los metabolitos acetilados son poco solubles y cristalizan en orina ácida"
+ },
+ "ind": [
+  {
+   "i": "Encefalitis por Toxoplasma (VIH), tratamiento agudo, con pirimetamina y leucovorina",
+   "a": "Pirimetamina 200 mg VO dosis única y luego:\n- ≤60 kg: pirimetamina 50 mg al día + sulfadiazina 1.000 mg VO cada 6 h + leucovorina 10 a 25 mg al día.\n- >60 kg: pirimetamina 75 mg al día + sulfadiazina 1.500 mg VO cada 6 h + leucovorina 10 a 25 mg al día (se puede subir a 50 mg 1 o 2 veces al día).\nDuración mínima 6 semanas; más si la enfermedad es extensa o la respuesta incompleta.",
+   "p": "Dosis pediátrica general de la etiqueta (>2 meses): carga de la mitad de la dosis diaria y luego 150 mg/kg/día (o 4 g/m²/día) dividida en 4 a 6 tomas; máximo 6 g al día. Siempre con pirimetamina.",
+   "k": {
+    "lo": 25,
+    "hi": 37.5,
+    "int": "cada 4 a 6 h (150 mg/kg/día)",
+    "maxd": "6 g/día"
+   },
+   "f": "Guía de infecciones oportunistas VIH (NIH, 09/2025); etiqueta (Chartwell, rev. 09/2024)"
+  },
+  {
+   "i": "Toxoplasmosis, mantenimiento crónico (profilaxis secundaria en VIH)",
+   "a": "Sulfadiazina 2.000 a 4.000 mg VO al día en 2 a 4 tomas + pirimetamina 25 a 50 mg al día + leucovorina 10 a 25 mg al día. Se puede suspender con CD4 >200 por más de 6 meses en TAR y sin síntomas; reiniciar si baja de 200.",
+   "p": "Ver guía pediátrica de infecciones oportunistas.",
+   "f": "Guía de infecciones oportunistas VIH (NIH, 09/2025)"
+  },
+  {
+   "i": "Toxoplasmosis ocular",
+   "a": "Adultos (CDC): sulfadiazina 2 a 4 g al día por 2 días y luego 500 mg a 1 g 4 veces al día, con pirimetamina (carga 100 mg y luego 25 a 50 mg al día) y leucovorina 5 a 25 mg con cada dosis de pirimetamina; 4 a 6 semanas y reevaluar. Corticoide según inflamación.",
+   "p": "CDC: sulfadiazina 50 mg/kg 2 veces al día + pirimetamina 2 mg/kg el primer día y luego 1 mg/kg al día + leucovorina 7,5 mg al día; 4 a 6 semanas y reevaluar.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "cada 12 h",
+    "maxd": "la fuente no da tope; adulto hasta 4 g/día"
+   },
+   "f": "CDC, Clinical care of toxoplasmosis (05/2026)"
+  },
+  {
+   "i": "Toxoplasmosis congénita (lactante)",
+   "a": "No aplica.",
+   "p": "Con pirimetamina y leucovorina, en general por 12 meses. Sulfadiazina 100 mg/kg/día VO dividida en 2 dosis (50 mg/kg cada 12 h). La página de los CDC muestra además una cifra de 2 mg/kg/día que no concuerda con el resto de la guía (la misma página da 50 mg/kg cada 12 h en la toxoplasmosis ocular pediátrica). La etiqueta permite usarla en menores de 2 meses solo como adyuvante de la pirimetamina en toxoplasmosis congénita.",
+   "k": {
+    "lo": 50,
+    "hi": 50,
+    "int": "cada 12 h",
+    "maxd": "la fuente no da tope"
+   },
+   "f": "CDC, Clinical care of toxoplasmosis (05/2026); etiqueta (contraindicación en <2 meses)"
+  },
+  {
+   "i": "Toxoplasmosis aguda en el embarazo desde la semana 14 (VIH) o infección fetal confirmada",
+   "a": "Guía VIH: pirimetamina 50 mg VO cada 12 h por 2 días y luego 50 mg al día + sulfadiazina 75 mg/kg VO el primer día y luego 50 mg/kg cada 12 h + leucovorina 10 a 20 mg al día (durante y 1 semana después de la pirimetamina). Con infección fetal confirmada, hasta el parto.\nCDC: antes de la semana 18 y sin infección fetal se usa espiramicina; evitar sulfonamidas después de la semana 32. Contraindicada en el embarazo a término (etiqueta).",
+   "p": "No aplica.",
+   "f": "Guía de infecciones oportunistas VIH (NIH, 09/2025); CDC (05/2026); etiqueta"
+  },
+  {
+   "i": "Profilaxis de recurrencia de fiebre reumática (alternativa a la penicilina)",
+   "a": ">30 kg: 1 g VO al día.",
+   "p": "<30 kg: 500 mg VO al día.",
+   "f": "Etiqueta (Chartwell, rev. 09/2024)"
+  },
+  {
+   "i": "Otras indicaciones de la etiqueta (chancroide, tracoma, conjuntivitis de inclusión, nocardiosis, infección urinaria, profilaxis de meningococo)",
+   "a": "Carga de 2 a 4 g y mantenimiento de 2 a 4 g al día en 3 a 6 tomas. En la práctica actual casi todas tienen alternativas mejores.",
+   "p": ">2 meses: carga de la mitad de la dosis diaria y luego 150 mg/kg/día en 4 a 6 tomas, máximo 6 g al día.",
+   "k": {
+    "lo": 25,
+    "hi": 37.5,
+    "int": "cada 4 a 6 h",
+    "maxd": "6 g/día"
+   },
+   "f": "Etiqueta (Chartwell, rev. 09/2024)"
+  }
+ ],
+ "aj": {
+  "r": "La etiqueta pide precaución sin tabla (riesgo de cristaluria, cálculos y nefrosis tóxica). Drugs.com:\nDepuración (mL/min) | Dosis\n25 a 50 | Cada 12 h\n10 a 25 | Cada 24 h\nMenos de 10 o diálisis | Evitar (cristaluria)\nHidratación abundante y vigilar creatinina.",
+  "h": "Usar con precaución (etiqueta).",
+  "e": "Contraindicada en el embarazo a término (kernícterus). Los CDC sugieren evitar sulfonamidas después de la semana 32.",
+  "l": "Contraindicada en la lactancia según la etiqueta (pasa a la leche, riesgo de kernícterus).",
+  "g": "Más riesgo de reacciones graves; vigilar función renal y hemograma."
+ },
+ "ci": [
+  "Hipersensibilidad a las sulfonamidas",
+  "Menores de 2 meses, salvo como adyuvante de pirimetamina en toxoplasmosis congénita",
+  "Embarazo a término",
+  "Lactancia"
+ ],
+ "fr": [
+  "Náuseas, vómito, anorexia",
+  "Rash, prurito, fiebre medicamentosa",
+  "Cristaluria",
+  "Cefalea"
+ ],
+ "gr": [
+  "Stevens-Johnson y necrólisis epidérmica tóxica",
+  "Agranulocitosis, anemia aplásica, trombocitopenia",
+  "Hemólisis en déficit de G6PD",
+  "Cristaluria, litiasis, nefrosis tóxica, falla renal",
+  "Hepatitis, pancreatitis",
+  "Kernícterus en el neonato"
+ ],
+ "it": [
+  [
+   "Pirimetamina",
+   "Sinergia buscada; suma mielotoxicidad: siempre con leucovorina"
+  ],
+  [
+   "Warfarina, fenitoína, sulfonilureas",
+   "Las sulfonamidas pueden potenciar su efecto (otras fuentes)"
+  ]
+ ],
+ "mon": [
+  "Hemograma y uroanálisis con microscopía frecuentes (etiqueta)",
+  "Función renal",
+  "Hidratación: un vaso de agua con cada dosis y buena diuresis"
+ ],
+ "pre": "Tomar cada dosis con un vaso grande de agua y mantener buena ingesta de líquidos para evitar cristales y cálculos. Suspender ante el primer rash. No sirve para faringitis estreptocócica aguda (no previene fiebre reumática ni glomerulonefritis).",
+ "com": [
+  "Sulfadiazina 500 mg (genéricos)"
+ ],
+ "pe": [
+  "Sulfadiazina oral no es lo mismo que sulfadiazina de plata: la segunda es la crema de quemaduras.",
+  "El trío de toxoplasma: pirimetamina + sulfadiazina + leucovorina; la leucovorina protege la médula, no el efecto contra el parásito."
+ ],
+ "pres": [
+  "Tabletas de 500 mg"
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Sulfadiazine tablets USP, package insert (Chartwell RX, rev. 09/2024, vía Drugs.com)",
+   "u": "https://www.drugs.com/pro/sulfadiazine.html",
+   "b": "Indicaciones, dosis de adultos y niños, fiebre reumática, contraindicaciones, advertencias, efectos adversos"
+  },
+  {
+   "t": "Guidelines OI adults and adolescents with HIV: Toxoplasma gondii encephalitis (NIH, 09/2025)",
+   "u": "https://clinicalinfo.hiv.gov/en/node/9241",
+   "b": "Dosis por peso en tratamiento agudo, mantenimiento crónico y embarazo"
+  },
+  {
+   "t": "Clinical care of toxoplasmosis (CDC, 05/2026)",
+   "u": "https://www.cdc.gov/toxoplasmosis/hcp/clinical-care/",
+   "b": "Toxoplasmosis ocular de adultos y niños, congénita, embarazo"
+  },
+  {
+   "t": "Sulfadiazine dosage (Drugs.com, consultado ene 2027)",
+   "u": "https://www.drugs.com/dosage/sulfadiazine.html",
+   "b": "Ajuste renal de sulfadiazina por depuración y diálisis"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 25,
+    "a": 50,
+    "d": "Alarga el intervalo a cada 12 h."
+   },
+   {
+    "de": 10,
+    "a": 25,
+    "d": "Alarga el intervalo a cada 24 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: riesgo alto de cristaluria. Cambia a otra opción (p. ej. en toxoplasmosis, clindamicina o TMP-SMX con ajuste).",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: en general evitar por el riesgo alto de cristaluria.",
+  "nota": "Hidratación abundante (un vaso de agua con cada dosis) y vigilar creatinina y uroanálisis. La etiqueta solo indica precaución; los tramos son de Drugs.com.",
+  "f": "Sulfadiazine dosage (Drugs.com); etiqueta (precaución)"
+ }
+}

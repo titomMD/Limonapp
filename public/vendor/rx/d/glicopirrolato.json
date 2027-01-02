@@ -81,7 +81,7 @@
  ],
  "prep": "Concentración 0,2 mg/mL. Compatible con DAD 5 % y 10 %, SSN 0,9 %, DAD 5 % en SSN 0,45 % y Ringer; incompatible con Ringer lactato. No lo mezcles en jeringa con tiopental, metohexital, pentobarbital, bicarbonato, diazepam ni otras soluciones alcalinas (pH >6 genera gas o precipitado). Algunas presentaciones multidosis contienen alcohol bencílico.",
  "aj": {
-  "r": "La eliminación renal se reduce mucho en falla renal; puede requerir menos dosis o más intervalo (sin cifras en la etiqueta).",
+  "r": "Se elimina sobre todo sin cambios por orina (65 a 80 %); en falla renal la depuración cae y el AUC casi se triplica. La etiqueta pide precaución sin dar cifras: menor dosis o más intervalo según respuesta.",
   "h": "Sin ajuste descrito.",
   "e": "Cruza poco la placenta por ser cuaternario; úsalo si está indicado.",
   "l": "Se desconoce si pasa a la leche; puede disminuir la producción de leche (efecto anticolinérgico).",
@@ -149,7 +149,28 @@
    "t": "Etiqueta de glicopirrolato inyectable (DailyMed, Gland Pharma, revisión 4/2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d670bd26-8a44-44be-90e1-107d4c380233",
    "b": "indicaciones, dosis en anestesia, reversión del bloqueo neuromuscular y úlcera péptica, dosis pediátricas, contraindicaciones, advertencias, farmacocinética, compatibilidad, presentaciones"
+  },
+  {
+   "t": "Cuvposa (glicopirrolato solución oral), etiqueta FDA (Drugs.com, rev. 01/2023)",
+   "u": "https://www.drugs.com/pro/cuvposa.html",
+   "b": "eliminación renal 65 a 80 %, AUC y depuración en falla renal, precaución sin cifras"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "Se elimina 65 a 80 % sin cambios por orina; en falla renal el AUC casi se triplica. Usa con precaución, menor dosis o más intervalo. La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles."
+   }
+  ],
+  "nota": "La etiqueta no da cortes: el de 60 mL/min lo pone la app para marcar deterioro moderado.",
+  "f": "Etiqueta FDA de Cuvposa (Drugs.com); etiqueta de glicopirrolato inyectable (DailyMed)"
+ }
 }

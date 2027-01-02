@@ -65,10 +65,16 @@
    }
   },
   {
-   "i": "Reemplazo crónico en insuficiencia suprarrenal primaria o secundaria (vía oral)",
-   "a": "15 a 25 mg al día VO repartidos en 2 a 3 tomas, la mayor al despertar; en primaria, sumar fludrocortisona. En enfermedad intercurrente con fiebre, duplicar o triplicar la dosis (reglas de enfermedad) (sin verificar).",
-   "p": "Cerca de 8 mg/m²/día VO repartidos en 3 a 4 tomas (sin verificar).",
-   "f": "Endocrine Society 2016 (PDF aportado; dosis no reabiertas en esta revisión)"
+   "i": "Reemplazo crónico en insuficiencia suprarrenal primaria o secundaria (vía oral), y dosis en enfermedad intercurrente",
+   "a": "Endocrine Society 2016 (rec. 3.2): 15 a 25 mg al día VO repartidos en 2 a 3 tomas, la mayor al despertar (o acetato de cortisona 20 a 35 mg al día; alternativa prednisolona 3 a 5 mg al día). En la primaria, suma fludrocortisona 50 a 100 mcg al día.\nEnfermedad con fiebre en casa (Tabla 3): duplica la dosis si la temperatura pasa de 38 °C y triplícala si pasa de 39 °C, hasta la recuperación (usualmente 2 a 3 días), con más líquidos con electrolitos.\nSi no puede tomarla (vómito, gastroenteritis, trauma): 100 mg IM o SC y consultar.\nEmbarazo: sube la dosis según clínica, sobre todo en el tercer trimestre; en el trabajo de parto, dosis de estrés como en cirugía mayor.",
+   "p": "Endocrine Society 2016 (rec. 3.18): dosis inicial total de 8 mg/m²/día VO en 3 a 4 tomas, ajustada a cada niño; evitar prednisolona y dexametasona. En hiperplasia suprarrenal congénita, 10 a 15 mg/m²/día en 3 tomas (Endocrine Society 2018).\nSi no puede tomarla: 50 mg/m² IM (lactantes 25 mg, escolares 50 mg, adolescentes 100 mg). Fiebre: mismas reglas de duplicar o triplicar.",
+   "f": "Endocrine Society 2016 (Tabla 3); Endocrine Society 2018 (HSC)"
+  },
+  {
+   "i": "Cobertura de estrés quirúrgico en pacientes con insuficiencia suprarrenal (dosis perioperatoria)",
+   "a": "Cirugía menor o moderada: 25 a 75 mg al día de hidrocortisona, usualmente por 1 a 2 días.\nCirugía mayor con anestesia general, trauma, parto o enfermedad crítica: 100 mg IV antes de la inducción y luego 200 mg en 24 h en infusión continua (o 50 mg IV o IM cada 6 h), con líquidos IV con dextrosa al 5 % y salina al 0,2 o 0,45 %. Desciende rápido y pasa a vía oral según evolución.",
+   "p": "Cirugía menor o moderada: 50 mg/m² IM o duplicar o triplicar la dosis oral. Cirugía mayor: 50 mg/m² IV y luego 50 a 100 mg/m²/día divididos cada 6 h.",
+   "f": "Endocrine Society 2016 (Tabla 3)"
   }
  ],
  "aj": {
@@ -146,7 +152,7 @@
   "La hidrocortisona tiene actividad mineralocorticoide; la dexametasona casi no."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -170,9 +176,24 @@
    "t": "Surviving Sepsis Campaign 2021, Crit Care Med 2021;49:e1063 (PDF aportado por Esteban)",
    "u": "https://doi.org/10.1097/CCM.0000000000005337",
    "b": "hidrocortisona en choque séptico (rec. 58)"
+  },
+  {
+   "t": "Primary adrenal insufficiency guideline, Tabla 3 de dosis de estrés (Endocrine Society 2016, PMC)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/table/T3",
+   "b": "Dosis en fiebre, cirugía, crisis y pediatría"
+  },
+  {
+   "t": "Diagnosis and Treatment of Primary Adrenal Insufficiency (Endocrine Society, 2016, resumen de recomendaciones)",
+   "u": "https://www.endocrine.org/guidelines-and-clinical-practice/clinical-practice-guidelines/primary-adrenal-insufficiency",
+   "b": "Reemplazo oral en adultos y niños, embarazo"
+  },
+  {
+   "t": "Congenital Adrenal Hyperplasia guideline (Endocrine Society, Speiser 2018)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929",
+   "b": "Hidrocortisona 10 a 15 mg/m²/día en HSC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H02AB09"
@@ -200,5 +221,10 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Solu-Cortef (succinato sódico) en vial Act-O-Vial de 100 mg (Colombia) y 250, 500 y 1.000 mg en otros países: reconstituir con el diluyente del sistema. Para bolo IV o IM no se diluye más; para infusión puede añadirse a DAD 5 % o SSN según la etiqueta (no mezclar con otros fármacos en la misma solución)."
+ "prep": "Solu-Cortef (succinato sódico) en vial Act-O-Vial de 100 mg (Colombia) y 250, 500 y 1.000 mg en otros países: reconstituir con el diluyente del sistema. Para bolo IV o IM no se diluye más; para infusión puede añadirse a DAD 5 % o SSN según la etiqueta (no mezclar con otros fármacos en la misma solución).",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático); la etiqueta no lo modifica.",
+  "f": "Etiqueta FDA de Solu-Cortef (DailyMed)"
+ }
 }

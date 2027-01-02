@@ -46,10 +46,10 @@
   },
   {
    "i": "Meningitis criptocócica",
-   "a": "Liposomal en VIH (etiqueta): 6 mg/kg/día IV.\nDesoxicolato (monografía, inmunocompetente): inducción 0,7 a 1 mg/kg/día con flucitosina al menos 4 semanas y luego consolidación con fluconazol.\nOMS 2022 (VIH, esquema preferido de inducción): dosis única alta de anfotericina liposomal (10 mg/kg) junto con flucitosina y fluconazol (dosis de esta pauta sin verificar en esta revisión).",
+   "a": "Liposomal en VIH (etiqueta): 6 mg/kg/día IV.\nDesoxicolato (monografía, inmunocompetente): inducción 0,7 a 1 mg/kg/día con flucitosina al menos 4 semanas y luego consolidación con fluconazol.\nOMS 2022 (VIH, esquema preferido de inducción, basado en el ensayo AMBITION, NEJM 2022): anfotericina liposomal 10 mg/kg IV en dosis única el día 1, más flucitosina 100 mg/kg/día y fluconazol 1.200 mg/día por 14 días. Fue no inferior al esquema previo (desoxicolato 1 mg/kg/día más flucitosina por 7 días y luego fluconazol 1.200 mg/día por 7 días) y tuvo menos efectos adversos graves.",
    "p": "Liposomal 6 mg/kg/día (misma dosis por kg). Desoxicolato en inmunosuprimidos: 0,7 a 1 mg/kg/día con fluconazol o flucitosina por 5 a 7 días (monografía).",
    "pr": "Liposomal: infunde en unos 120 min (puede bajarse a 60 min si se tolera). Lava la vía con DAD 5 % antes o usa vía aparte.",
-   "f": "Etiqueta AmBisome; monografía Drugs.com; OMS 2022"
+   "f": "Etiqueta AmBisome; monografía Drugs.com; OMS 2022 y ensayo AMBITION (NEJM 2022)"
   },
   {
    "i": "Leishmaniasis visceral",
@@ -67,9 +67,9 @@
   },
   {
    "i": "Mucormicosis",
-   "a": "Desoxicolato (monografía): 0,5 a 0,7 mg/kg/día con dosis acumulada de al menos 3 g; corrige la diabetes y desbrida. Las guías actuales prefieren liposomal 5 a 10 mg/kg/día (ECMM 2019; sin verificar en esta revisión).",
-   "p": "Misma dosis por kg (sin verificar).",
-   "f": "Monografía Drugs.com"
+   "a": "Primera línea (ECMM/MSG 2019): anfotericina liposomal 5 a 10 mg/kg/día IV desde el primer día a dosis completa (no escalar en varios días), en todas las localizaciones; con compromiso del SNC, 10 mg/kg/día los primeros 28 días. Si aparece nefrotoxicidad importante se puede bajar, idealmente sin bajar de 5 mg/kg/día. Complejo lipídico 5 mg/kg/día si no hay compromiso del SNC. Siempre con desbridamiento quirúrgico temprano y repetido, y control de la diabetes o de la inmunosupresión.\nAlternativas de primera línea o rescate: isavuconazol 200 mg cada 8 h los días 1 y 2 y luego 200 mg al día (VO o IV); posaconazol tabletas de liberación retardada o IV 300 mg cada 12 h el día 1 y luego 300 mg al día.\nDesoxicolato (monografía): 0,5 a 0,7 mg/kg/día con dosis acumulada de al menos 3 g; el ECMM la desaconseja si hay alternativa por su toxicidad.\nDuración: hasta revertir la inmunosupresión y lograr respuesta completa en imágenes (semanas a meses); se puede pasar a isavuconazol o posaconazol VO.",
+   "p": "Se dosifica por kg igual que en el adulto (la etiqueta de AmBisome usa la misma dosis por kg en niños desde 1 mes). El ECMM 2019 trata la pediatría en un apéndice aparte, no revisado aquí.",
+   "f": "ECMM/MSG 2019 (Lancet Infect Dis, texto completo en PMC); monografía Drugs.com"
   },
   {
    "i": "Candidiasis orofaríngea o esofágica refractaria, candiduria por C. glabrata resistente a fluconazol",
@@ -119,7 +119,7 @@
   "Vial 50 mg liposomal (AmBisome)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -138,9 +138,19 @@
    "t": "OMS, nota de prensa: nuevas guías para el tratamiento de la criptococosis en personas con VIH (20 abril 2022)",
    "u": "https://www.who.int/news/item/20-04-2022-rapid-advice-new-guidelines-for-simpler-safer-treatment-for-cryptococcal-disease-in-plhiv",
    "b": "esquema preferido de inducción: dosis única alta de anfotericina liposomal con flucitosina y fluconazol"
+  },
+  {
+   "t": "Jarvis JN et al. Single-dose liposomal amphotericin B for cryptococcal meningitis, AMBITION (NEJM 2022)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35320642/",
+   "b": "10 mg/kg dosis única + flucitosina 100 mg/kg/día + fluconazol 1.200 mg/día por 14 días"
+  },
+  {
+   "t": "Cornely OA et al. Global guideline for mucormycosis, ECMM/MSG ERC (Lancet Infect Dis 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31699664/",
+   "b": "liposomal 5 a 10 mg/kg/día, 10 mg/kg en SNC; complejo lipídico 5 mg/kg; isavuconazol y posaconazol; duración"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J02AA01"
@@ -166,5 +176,10 @@
   "La sobredosis por confundir liposomal (3 a 5 mg/kg) con desoxicolato (máximo 1,5 mg/kg) mata: verifica la presentación.",
   "Premedica con acetaminofén y antihistamínico si hubo reacción a la infusión; la meperidina sirve para los escalofríos (otras fuentes).",
   "Repón potasio y magnesio de forma anticipada."
- ]
+ ],
+ "rn": {
+  "nr": true,
+  "nota": "No hay ajuste por cifra de depuración, pero es nefrotóxica: vigila creatinina, potasio y magnesio; hidrata con SSN 0,9 % antes de la dosis y, si la creatinina sube mucho, espacia o cambia a la forma liposomal. No se retira con hemodiálisis.",
+  "f": "Etiqueta FDA (AmBisome); Drugs.com"
+ }
 }

@@ -146,9 +146,14 @@
    "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
    "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
    "b": "cefepima como monoterapia empírica de primera línea"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DE01"
@@ -175,5 +180,34 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (500 mg a 2 g cada 12 h, o 2 g cada 8 h)."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "500 mg c/12 h pasa a 500 mg c/24 h; 1 g c/12 h a 1 g c/24 h; 2 g c/12 h a 2 g c/24 h; 2 g c/8 h a 2 g c/12 h."
+   },
+   {
+    "de": 11,
+    "a": 30,
+    "d": "500 mg c/12 h pasa a 500 mg c/24 h; 1 g c/12 h a 500 mg c/24 h; 2 g c/12 h a 1 g c/24 h; 2 g c/8 h a 2 g c/24 h."
+   },
+   {
+    "de": 0,
+    "a": 11,
+    "d": "500 mg c/12 h pasa a 250 mg c/24 h; 1 g c/12 h a 250 mg c/24 h; 2 g c/12 h a 500 mg c/24 h; 2 g c/8 h a 1 g c/24 h."
+   }
+  ],
+  "hd": "Hemodiálisis: 1 g el día 1 y luego 500 mg cada 24 h, después de la sesión; en neutropenia febril 1 g cada 24 h.",
+  "dp": "Diálisis peritoneal: la dosis habitual cada 48 h (500 mg, 1 g o 2 g según el esquema).",
+  "trrc": "Terapia de reemplazo renal continua: 2 g cada 12 h (Einstein 2022).",
+  "nota": "La primera dosis es la habitual (salvo en hemodiálisis). Sin ajuste hay riesgo de neurotoxicidad: encefalopatía, mioclonías y estatus no convulsivo.",
+  "f": "Etiqueta FDA (DailyMed); guía Einstein/Montefiore 2022 para TRRC"
  }
 }

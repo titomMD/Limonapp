@@ -37,10 +37,10 @@
  "ind": [
   {
    "i": "Síndrome coronario agudo (angina inestable, IAM sin elevación del ST o con elevación del ST) manejado con intervención coronaria percutánea: reducción de eventos trombóticos, incluida la trombosis del stent",
-   "a": "Carga de 60 mg VO, luego 10 mg una vez al día, con o sin alimentos, junto con aspirina 75 a 325 mg al día. Peso menor de 60 kg: considera 5 mg al día. Mayores de 75 años: en general no se recomienda (salvo alto riesgo con diabetes o infarto previo; la ficha europea propone 5 mg al día en ese caso, no contrastada aquí). Duración de la doble antiagregación según guía (habitualmente hasta 12 meses; no contrastado aquí).",
+   "a": "Carga de 60 mg VO, luego 10 mg una vez al día, con o sin alimentos, junto con aspirina 75 a 325 mg al día. Peso menor de 60 kg: considera 5 mg al día. Mayores de 75 años: en general no se recomienda (salvo alto riesgo con diabetes o infarto previo; según la ficha europea, si tras valorar riesgo y beneficio se decide usarlo, carga de 60 mg y luego 5 mg al día). Duración de la doble antiagregación según guía (la ficha europea recomienda hasta 12 meses, salvo que esté indicado suspender antes).",
    "p": "Seguridad y eficacia no establecidas en niños.",
-   "pr": "En pacientes que reciben morfina, la absorción del metabolito activo se retrasa y reduce; considera un antiagregante parenteral si se necesita efecto rápido. La tableta puede triturarse por sonda (otras fuentes).",
-   "f": "Etiqueta FDA (DailyMed)"
+   "pr": "En pacientes que reciben morfina, la absorción del metabolito activo se retrasa y reduce; considera un antiagregante parenteral si se necesita efecto rápido. La ficha europea indica no triturar ni partir la tableta. En el ensayo CRUSH (Rollini 2016, IAMCEST con angioplastia primaria) la carga de 60 mg triturada se absorbió más de 3 veces más rápido y dio antiagregación más temprana, hasta 4 h después de la carga (uso fuera de ficha).",
+   "f": "Etiqueta FDA (DailyMed); ficha técnica europea de Efient (emc, 2022); ensayo CRUSH 2016"
   }
  ],
  "aj": {
@@ -116,7 +116,22 @@
    "t": "Etiqueta de prasugrel tabletas (DailyMed, American Health Packaging, actualización 3/2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35aa7f3e-bbd8-4eae-b61f-29d1abca2224",
    "b": "indicación, carga y mantenimiento, ajuste por peso, advertencia en recuadro, contraindicaciones, interacciones, farmacología, poblaciones especiales"
+  },
+  {
+   "t": "Ficha técnica de Efient 5 mg (prasugrel), emc, revisión 15/09/2022",
+   "u": "https://www.medicines.org.uk/emc/product/100008/smpc",
+   "b": "Mayores de 75 años: no recomendado en general; si se usa, 5 mg de mantenimiento; <60 kg: 5 mg; hasta 12 meses; no triturar"
+  },
+  {
+   "t": "Rollini F y col. Crushed Prasugrel Tablets in Patients With STEMI Undergoing Primary PCI: The CRUSH Study (J Am Coll Cardiol 2016;67:1994)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/27012781/",
+   "b": "Carga de 60 mg triturada: absorción más de 3 veces más rápida y antiagregación más temprana"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste en falla renal, incluida la enfermedad renal terminal; la experiencia en enfermedad renal terminal es escasa y el riesgo de sangrado es mayor.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

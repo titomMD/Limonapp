@@ -48,14 +48,14 @@
   },
   {
    "i": "Dolor posoperatorio y cólico renal (vía IV)",
-   "a": "IV: 100 a 300 mg al día (la ficha francesa no fija dosis por toma ni intervalo; en la práctica se usa 100 mg cada 8 a 12 h). Valora con cuidado el riesgo antes de pasar de 200 mg al día; las dosis mayores se reservan para el cólico renal. Cólico renal: máximo 48 h de tratamiento IV. Posoperatorio: la menor dosis el menor tiempo posible. En insuficiencia renal y en ancianos reduce la dosis inicial y ajusta según tolerancia renal.",
+   "a": "IV: 100 a 300 mg al día (la ficha francesa no fija dosis por toma ni intervalo; en la práctica se usa 100 mg cada 8 a 12 h). Valora con cuidado el riesgo antes de pasar de 200 mg al día; las dosis mayores se reservan para el cólico renal. Cólico renal: máximo 48 h de tratamiento IV. Posoperatorio: la menor dosis el menor tiempo posible. En insuficiencia renal y en ancianos reduce la dosis inicial y ajusta según tolerancia renal.\nEn cólico renal, el ketoprofeno rindió igual que el diclofenaco y que el parecoxib a los 30 min (Cochrane 2025, certeza moderada).",
    "p": "No indicado en menores de 15 años (RCP Francia).",
    "pr": "Infusión IV lenta de unos 20 min. Si hay dolor o ardor en el sitio, se puede pasar en Y con SSN 0,9 % o DAD 5 %.",
-   "f": "RCP Francia (ANSM, ketoprofeno IV)"
+   "f": "RCP Francia (ANSM, ketoprofeno IV); Cochrane 2025 (cólico renal)"
   }
  ],
  "aj": {
-  "r": "Etiqueta FDA (oral): insuficiencia renal leve, máximo 150 mg al día; TFG <25 mL/min/1,73 m² o enfermedad renal terminal, máximo 100 mg al día. RCP Francia (IV): contraindicado en insuficiencia renal grave; reducir dosis inicial en insuficiencia renal. La vida media pasa de unas 2 h a 5 a 9 h en falla renal moderada a grave.",
+  "r": "Etiqueta FDA (oral): insuficiencia renal leve, máximo 150 mg al día; TFG <25 mL/min/1,73 m² o enfermedad renal terminal, máximo 100 mg al día. RCP Francia (IV): contraindicado en insuficiencia renal grave; reducir dosis inicial en insuficiencia renal. KDIGO 2012: evitar el uso prolongado de AINE con TFG <60. La vida media pasa de unas 2 h a 5 a 9 h en falla renal moderada a grave.",
   "h": "Etiqueta FDA: si la albúmina es <3,5 g/dL, dosis inicial máxima 100 mg al día; si además hay falla renal, empieza aún más bajo y vigila. Contraindicado en insuficiencia hepática grave (RCP Francia).",
   "e": "Etiqueta FDA: entre las 20 y 30 semanas limita dosis y duración (si pasa de 48 h, considera ecografía por oligohidramnios); evítalo desde las 30 semanas por cierre prematuro del ductus. La ficha francesa lo contraindica desde el sexto mes (más de 24 semanas de amenorrea).",
   "l": "No se recomienda en madres que amamantan (etiqueta FDA).",
@@ -118,9 +118,19 @@
    "t": "RCP de Kétoprofène Aguettant 100 mg solución para perfusión (Base de données publique des médicaments, ANSM Francia, 2026)",
    "u": "https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=62719935",
    "b": "indicaciones y dosis IV (posoperatorio, cólico renal), tiempo de infusión, duración máxima, contraindicaciones"
+  },
+  {
+   "t": "Afshar K y col. AINE para el cólico renal agudo (Cochrane Database Syst Rev 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40084512/",
+   "b": "ketoprofeno frente a diclofenaco y parecoxib en cólico renal"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral rápida y casi completa",
   "vm": "≈2 h (5 a 9 h en falla renal moderada a grave)",
@@ -137,5 +147,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 25,
+    "a": 90,
+    "d": "VO: insuficiencia renal leve, máximo 150 mg al día (etiqueta FDA; no da cifra para la moderada, así que usa la menor dosis). IV: reducir la dosis inicial (RCP Francia). Evitar el uso prolongado con TFG <60 (KDIGO 2012)."
+   },
+   {
+    "de": 0,
+    "a": 25,
+    "d": "VO: máximo 100 mg al día (etiqueta FDA, TFG <25 o enfermedad renal terminal). IV: contraindicado en insuficiencia renal grave (RCP Francia). Preferir otro analgésico."
+   }
+  ],
+  "nota": "La vida media pasa de unas 2 h a 5 a 9 h en falla renal moderada a grave.",
+  "f": "Etiqueta FDA (Orudis); RCP de Kétoprofène Aguettant (Francia)"
  }
 }

@@ -61,7 +61,7 @@
   }
  ],
  "aj": {
-  "r": "Contraindicada con anuria, oliguria o depuración de creatinina menor de 60 mL/min según la etiqueta (menos eliminación urinaria, más toxicidad y menos eficacia). Algunas guías la permiten con depuración ≥30 mL/min en ciclos cortos (otras fuentes).",
+  "r": "Contraindicada con anuria, oliguria o depuración de creatinina menor de 60 mL/min según la etiqueta (menos eliminación urinaria, más toxicidad y menos eficacia). Beers 2023 (AGS) recomienda evitarla con depuración <30 mL/min o para supresión a largo plazo.",
   "h": "Contraindicada si tuvo ictericia colestásica o disfunción hepática por nitrofurantoína. Hepatitis, ictericia colestásica y necrosis hepática son raras pero a veces mortales.",
   "e": "No hay evidencia de daño fetal en animales a dosis bajas; contraindicada a término (38 a 42 semanas), durante el trabajo de parto o si es inminente, por riesgo de anemia hemolítica neonatal.",
   "l": "Pasa a la leche en trazas. Hay riesgo en lactantes menores de 1 mes y con déficit de G6PD; decide si suspender el fármaco o la lactancia.",
@@ -146,9 +146,14 @@
    "t": "Diagnosis and Treatment of Acute Uncomplicated Cystitis (Am Fam Physician 2011;84:771), resumen de la guía IDSA/ESCMID 2010",
    "u": "https://www.aafp.org/pubs/afp/issues/2011/1001/p771.html",
    "b": "esquemas de cistitis no complicada en mujeres: nitrofurantoína 5 días, TMP-SMX 3 días, fosfomicina 3 g, quinolonas de segunda línea"
+  },
+  {
+   "t": "American Geriatrics Society 2023 updated AGS Beers Criteria (J Am Geriatr Soc 2023;71:2052-81)",
+   "u": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+   "b": "ajuste renal en mayores: nitrofurantoína evitar con depuración <30 mL/min; TMP-SMX reducir con 15 a 29 y evitar <15 mL/min"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01XE01"
@@ -170,5 +175,28 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "La etiqueta la contraindica con depuración <60 mL/min. Beers 2023 solo pide evitarla con <30 mL/min, así que en este tramo algunos la usan en ciclos cortos; si hay alternativa, prefiérela.",
+    "ev": true
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicada (etiqueta) y a evitar según Beers 2023; cambiar a otro antibiótico (p. ej. fosfomicina VO dosis única, según sensibilidad).",
+    "ev": true
+   }
+  ],
+  "nota": "Con función renal baja la concentración urinaria cae (menos eficacia) y sube la toxicidad (neuropatía, pulmonar).",
+  "f": "Etiqueta FDA (DailyMed); Beers 2023"
  }
 }

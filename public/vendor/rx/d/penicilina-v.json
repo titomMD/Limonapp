@@ -32,8 +32,8 @@
   {
    "i": "Faringoamigdalitis por estreptococo del grupo A, escarlatina y erisipela leve (sin bacteriemia)",
    "a": "Etiqueta (adultos y mayores de 12 años): 125 a 250 mg VO cada 6 a 8 h por 10 días. IDSA 2012: adolescentes y adultos 250 mg cada 6 h o 500 mg cada 12 h por 10 días. AHA 2009 (prevención primaria): >27 kg, 500 mg cada 8 a 12 h por 10 días.",
-   "p": "IDSA 2012: niños, 250 mg VO cada 12 h o cada 8 h por 10 días. La etiqueta no da esquema pediátrico separado. AHA 2009: ≤27 kg, 250 mg cada 8 a 12 h por 10 días.",
-   "f": "Etiqueta FDA (DailyMed); IDSA 2012 (resumen AAFP 2013); AHA 2009"
+   "p": "IDSA 2012: niños, 250 mg VO cada 12 h o cada 8 h por 10 días. AHA 2009: ≤27 kg, 250 mg cada 8 a 12 h por 10 días. Ficha técnica del Reino Unido (dosis general por edad): 1 a 5 años 125 mg cada 6 h; 6 a 12 años 250 mg cada 6 h; estreptococo beta hemolítico siempre 10 días. La etiqueta FDA no da esquema pediátrico separado.",
+   "f": "Etiqueta FDA (DailyMed); IDSA 2012 (resumen AAFP 2013); AHA 2009; ficha técnica del Reino Unido (emc, 2025)"
   },
   {
    "i": "Infecciones neumocócicas respiratorias leves a moderadas",
@@ -70,10 +70,16 @@
     "maxd": "500 mg por dosis; 2 g al día"
    },
    "f": "IDSA 2012 (resumen AAFP 2013)"
+  },
+  {
+   "i": "Profilaxis de infección neumocócica en asplenia o drepanocitosis (anemia de células falciformes)",
+   "a": "Adultos y mayores de 12 años: 500 mg VO cada 12 h.",
+   "p": "Menores de 5 años: 125 mg VO cada 12 h. De 6 a 12 años: 250 mg VO cada 12 h.",
+   "f": "Ficha técnica del Reino Unido (Phenoxymethylpenicillin 250 mg, emc, rev. jul 2025)"
   }
  ],
  "aj": {
-  "r": "La etiqueta no da ajuste renal; la excreción se retrasa mucho en falla renal. Otras fuentes alargan el intervalo con depuración <10 mL/min (sin verificar).",
+  "r": "La etiqueta FDA no da ajuste; la excreción se retrasa en falla renal. Ficha técnica del Reino Unido: en falla renal grave alargar el intervalo a cada 8 a 12 h según la gravedad; con falla hepática y renal juntas puede requerir más ajuste. Guía galesa 2024: dosis habitual con cualquier depuración.",
   "h": "Sin ajuste.",
   "e": "Se considera segura en el embarazo (otras fuentes; esta etiqueta no trae la sección).",
   "l": "Pasa a la leche en poca cantidad; compatible (otras fuentes).",
@@ -132,9 +138,19 @@
    "t": "Guías AHA de prevención de fiebre reumática (American Family Physician 2010, resumen de AHA 2009)",
    "u": "https://www.aafp.org/pubs/afp/issues/2010/0201/p346.html",
    "b": "dosis de faringitis por peso y profilaxis secundaria con penicilina V"
+  },
+  {
+   "t": "Phenoxymethylpenicillin 250 mg Tablets, ficha técnica (SmPC) (emc, Reino Unido, rev. 16 jul 2025)",
+   "u": "https://www.medicines.org.uk/emc/product/15480/smpc",
+   "b": "Dosis por edad, profilaxis en asplenia o drepanocitosis, ajuste renal por intervalo"
+  },
+  {
+   "t": "Antimicrobial Dosing in Adults with Renal Impairment (All-Wales Antimicrobial Pharmacists' Group, 4.ª versión, ene 2024)",
+   "u": "https://beta-icc.gig.cymru/app/uploads/sites/2/2025/05/Antimicrobial-dosing-in-renal-impairment.pdf",
+   "b": "Ajuste renal por depuración (Cockcroft-Gault) de antimicrobianos en adultos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CE02"
@@ -165,5 +181,10 @@
   "250 mg equivalen a 400.000 UI.",
   "En faringitis el objetivo de los 10 días completos es prevenir la fiebre reumática.",
   "La etiqueta todavía trae profilaxis de endocarditis con penicilina V (2 g antes y 1 g 6 h después); las guías AHA actuales usan amoxicilina 2 g en dosis única (otras fuentes)."
- ]
+ ],
+ "rn": {
+  "nr": true,
+  "nota": "No suele requerir ajuste: la guía galesa 2024 da la dosis habitual con cualquier depuración. La ficha técnica del Reino Unido dice que en falla renal grave se alargue el intervalo a cada 8 a 12 h según la gravedad; con falla hepática y renal juntas puede requerir más ajuste.",
+  "f": "All-Wales 2024; ficha técnica (SmPC) del Reino Unido"
+ }
 }

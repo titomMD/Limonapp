@@ -81,9 +81,16 @@
   },
   {
    "i": "Neutropenia febril (monoterapia empírica de primera línea según IDSA 2010) y sepsis por gramnegativos",
-   "a": "IDSA 2010 la recomienda como monoterapia empírica, sin dar la dosis en el texto revisado. En la práctica se usa la dosis de neumonía nosocomial de la etiqueta, 4,5 g IV cada 6 h (sin verificar para esta indicación). La infusión extendida de 3 a 4 h la usan muchos protocolos para mejorar el tiempo por encima de la CMI; no figura en la etiqueta (sin verificar).",
-   "p": "Dosis de neumonía nosocomial de la etiqueta (90 a 112,5 mg/kg cada 6 h según la edad) (sin verificar para esta indicación).",
-   "f": "IDSA 2010 (sin dosis); etiqueta FDA"
+   "a": "IDSA 2010 la recomienda como monoterapia empírica en neutropenia febril de alto riesgo, sin dar la dosis en el texto revisado. Dosis usadas en la práctica y en ensayos:\n- 4,5 g IV cada 6 h en infusión de 30 min (dosis de la etiqueta para infecciones graves como la neumonía nosocomial), o\n- 4,5 g IV cada 8 h (esquema del ensayo aleatorizado de Bucaneve 2014 en neutropenia febril hematológica).\nInfusión extendida (uso fuera de etiqueta, para mejorar el tiempo por encima de la CMI en graves o con Pseudomonas): 3,375 g IV en 4 h cada 8 h (Lodise 2007: menor mortalidad a 14 días con APACHE II ≥17), o protocolo UCSF 2023: carga de 4,5 g en 30 min y luego 4,5 g en 4 h cada 8 h, con depuración >20 mL/min o en terapia de reemplazo renal continua (en hemodiálisis intermitente o depuración <20 usar infusión corta).\nAjustar por función renal (ver ajuste renal).",
+   "p": "La etiqueta no trae esta indicación en niños. Se usa la dosis pediátrica de neumonía nosocomial de la etiqueta: 2 a 9 meses 90 mg/kg cada 6 h; más de 9 meses y hasta 40 kg 112,5 mg/kg cada 6 h (máximo 4,5 g por dosis), por extrapolación.",
+   "f": "IDSA 2010 (sin dosis); etiqueta FDA; Bucaneve 2014 (PubMed 24733807); Lodise 2007 (PubMed 17205441); protocolo UCSF 2023",
+   "k": {
+    "lo": 90,
+    "hi": 112.5,
+    "int": "cada 6 h (combinación; dosis de neumonía nosocomial)",
+    "maxd": "4,5 g por dosis"
+   },
+   "pr": "Infusión corta de 30 min según la etiqueta. Extendida: 4,5 g en 100 mL de SSN 0,9 % en 4 h (protocolo UCSF)."
   }
  ],
  "aj": {
@@ -163,7 +170,7 @@
   "En fibrosis quística hay más fiebre y rash con piperacilina."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -182,9 +189,29 @@
    "t": "Guía IDSA de uso de antimicrobianos en neutropenia febril (Freifeld et al., Clin Infect Dis 2011;52:e56)",
    "u": "https://academic.oup.com/cid/article/52/4/e56/382256",
    "b": "piperacilina-tazobactam como monoterapia empírica de primera línea (sin dosis en el texto)"
+  },
+  {
+   "t": "Bucaneve G y col. Piperacilina-tazobactam con o sin tigeciclina en neutropenia febril de alto riesgo (J Clin Oncol 2014)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24733807/",
+   "b": "4,5 g IV cada 8 h en neutropenia febril hematológica"
+  },
+  {
+   "t": "Lodise TP y col. Piperacillin-tazobactam for Pseudomonas aeruginosa infection: extended-infusion dosing (Clin Infect Dis 2007)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/17205441/",
+   "b": "Infusión extendida 3,375 g en 4 h cada 8 h"
+  },
+  {
+   "t": "Piperacillin-tazobactam Extended Infusion (UCSF Infectious Diseases Management Program, rev. 2023, página sep 2024)",
+   "u": "https://idmp.ucsf.edu/node/15401",
+   "b": "Carga de 4,5 g en 30 min y 4,5 g en 4 h cada 8 h; criterios renales"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CR05"
@@ -220,5 +247,29 @@
   "mas": 4,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Viales de 2,25 g, 3,375 g y 4,5 g: reconstituir con 10, 15 o 20 mL (respectivamente) de SSN 0,9 %, agua estéril o DAD 5 % y diluir en 50 a 150 mL para infusión (volúmenes del inserto habitual; sin verificar en esta revisión). Aporta ≈2,35 mEq de sodio por gramo de piperacilina."
+ "prep": "Viales de 2,25 g, 3,375 g y 4,5 g: reconstituir con 10, 15 o 20 mL (respectivamente) de SSN 0,9 %, agua estéril o DAD 5 % (o solución salina o agua bacteriostática); queda a 202,5 mg/mL de la combinación. Diluir en 50 a 150 mL de SSN 0,9 %, DAD 5 % o dextrano 6 % en salino (agua estéril máximo 50 mL); NO es compatible con lactato de Ringer. Infundir en al menos 30 min. En niños de hasta 40 kg, concentración final de piperacilina de 20 a 80 mg/mL. Aporta ≈2,35 mEq de sodio por gramo de piperacilina. No mezclar con aminoglucósidos en la misma bolsa.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 40,
+    "d": "Dosis habitual: 3,375 g IV cada 6 h (4,5 g cada 6 h en neumonía nosocomial)."
+   },
+   {
+    "de": 20,
+    "a": 40,
+    "d": "2,25 g cada 6 h. Neumonía nosocomial: 3,375 g cada 6 h."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "2,25 g cada 8 h. Neumonía nosocomial: 2,25 g cada 6 h."
+   }
+  ],
+  "hd": "Hemodiálisis: 2,25 g cada 12 h (neumonía nosocomial 2,25 g cada 8 h), más 0,75 g después de cada sesión.",
+  "dp": "Diálisis peritoneal (CAPD): 2,25 g cada 12 h (neumonía nosocomial 2,25 g cada 8 h), sin dosis extra.",
+  "trrc": "Terapia de reemplazo renal continua: 4,5 g cada 8 h (Einstein 2022).",
+  "nota": "Tabla de la etiqueta para adultos. La infusión extendida (4,5 g en 4 h cada 8 h) es esquema institucional: en Einstein 2022, 20 a 40 mL/min 4,5 g cada 8 h y <20 mL/min o hemodiálisis 4,5 g cada 12 h.",
+  "f": "Etiqueta FDA (DailyMed); guía Einstein/Montefiore 2022 para TRRC"
+ }
 }

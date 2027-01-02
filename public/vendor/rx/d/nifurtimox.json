@@ -1,0 +1,161 @@
+{
+ "id": "nifurtimox",
+ "n": "Nifurtimox",
+ "g": [
+  "Nifurtimox",
+  "Lampit"
+ ],
+ "atc": [
+  "P01CC01"
+ ],
+ "cl": "Antiparasitario nitrofurano (tripanocida)",
+ "mc": "nitrofurano",
+ "us": [
+  "parasitos"
+ ],
+ "es": [
+  "infecto",
+  "pediatria",
+  "neonato",
+  "cardio",
+  "medint",
+  "famil"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "teratogeno",
+  "depresion"
+ ],
+ "et": "El nombre viene de su estructura: un 5-nitrofurano unido a un anillo de tiomorfolina (nitro-fur-ti-mox).",
+ "mech": "Las nitrorreductasas del Trypanosoma cruzi lo reducen y generan radicales libres y metabolitos que dañan el ADN, las proteínas y las membranas del parásito. Actúa sobre tripomastigotes y amastigotes. Es la segunda opción frente al benznidazol en la OPS, aunque la OPS sugiere usar cualquiera de los dos de forma indistinta.",
+ "pk": {
+  "abs": "Oral; una comida grasa sube el pico y el AUC ≈70 % (por eso con comida)",
+  "vm": "2,4 a 3,6 h (metabolitos M-4 ≈28 h, M-6 ≈10 h)",
+  "met": "Extenso",
+  "el": "Sube en enfermedad renal terminal en hemodiálisis"
+ },
+ "ind": [
+  {
+   "i": "Enfermedad de Chagas aguda",
+   "a": "OPS 2018: >40 kg, 8 a 10 mg/kg/día VO en 2 a 3 tomas por 60 días (segunda elección). Guía MinSalud Colombia 2010: adultos 5 a 8 mg/kg/día en 2 o 3 tomas (cada 8 o 12 h) por 60 días.\nInicio escalonado para tolerancia (MinSalud): día 1 un cuarto de la dosis, días 2 y 3 la mitad, desde el día 4 la completa.",
+   "p": "Etiqueta FDA (desde el nacimiento hasta <18 años, ≥2,5 kg): 3 veces al día con comida por 60 días; <41 kg: 10 a 20 mg/kg/día; ≥41 kg: 8 a 10 mg/kg/día.\nPeso | Dosis por toma (3 veces al día)\n2,5 a <4,6 kg | 15 mg\n4,6 a <9 kg | 30 mg\n9 a <13 kg | 45 mg\n13 a <18 kg | 60 mg\n18 a <22 kg | 75 mg\n22 a <27 kg | 90 mg\n27 a <35 kg | 120 mg\n35 a <41 kg | 180 mg\n41 a <51 kg | 120 mg\n51 a <71 kg | 180 mg\n71 a <91 kg | 240 mg\n≥91 kg | 300 mg\nOPS 2018: ≤40 kg, 10 a 15 mg/kg/día en 2 a 3 tomas por 60 días. MinSalud: niños 10 mg/kg/día por 60 días.",
+   "k": {
+    "lo": 3.3,
+    "hi": 6.7,
+    "int": "cada 8 h con comida por 60 días (10 a 20 mg/kg/día si <41 kg)",
+    "maxd": "ver tabla por peso de la etiqueta"
+   },
+   "pr": "Con comida. Las tabletas (30 y 120 mg) se parten a mano, no con partidor. Para quien no traga: disolver la dosis en ≈2,5 mL de agua en una cuchara y darla de inmediato con comida. Ajustar la dosis si baja de peso.",
+   "f": "Etiqueta FDA (Lampit, rev. 06/2023); OPS 2018; MinSalud Colombia 2010"
+  },
+  {
+   "i": "Chagas congénito",
+   "a": "No aplica.",
+   "p": "OPS 2018: 10 a 15 mg/kg/día en 2 a 3 tomas por 60 días. MinSalud 2010: mismo inicio progresivo que el benznidazol hasta 10 mg/kg/día por 60 días. Etiqueta FDA: desde el nacimiento si pesa ≥2,5 kg, tabla por peso.",
+   "k": {
+    "lo": 3.3,
+    "hi": 5,
+    "int": "cada 8 h por 60 días (10 a 15 mg/kg/día)",
+    "maxd": "ver tabla por peso"
+   },
+   "f": "OPS 2018; MinSalud Colombia 2010; etiqueta FDA"
+  },
+  {
+   "i": "Chagas crónico (niños, mujeres en edad fértil y adultos sin daño de órgano)",
+   "a": "Adultos: 8 a 10 mg/kg/día (OPS, >40 kg) o 5 a 8 mg/kg/día (MinSalud) en 2 a 3 tomas por 60 días. En cardiomiopatía establecida la OPS sugiere no dar tripanocida.",
+   "p": "Tabla por peso de la etiqueta FDA (pivotal en niños de 0 a 17 años con infección crónica o aguda).",
+   "f": "OPS 2018; MinSalud Colombia 2010; etiqueta FDA"
+  }
+ ],
+ "aj": {
+  "r": "Efecto no conocido; los niveles suben en enfermedad renal terminal en diálisis: vigilancia estrecha (etiqueta).",
+  "h": "Efecto no conocido: vigilancia estrecha (etiqueta).",
+  "e": "Puede causar daño fetal: prueba de embarazo antes; anticoncepción eficaz durante y 6 meses después en mujeres, y condón durante y 3 meses después en hombres con pareja fértil (etiqueta). Contraindicado en el embarazo según la guía colombiana.",
+  "l": "El resumen de etiqueta revisado no da recomendación de lactancia; por ser genotóxico, evita la lactancia durante el tratamiento (criterio prudente, sin cifra de paso a la leche).",
+  "g": "Más intolerancia en adultos mayores; usar dosis bajas del rango."
+ },
+ "ci": [
+  "Hipersensibilidad al nifurtimox o a sus excipientes",
+  "Consumo de alcohol durante el tratamiento",
+  "Embarazo (guía colombiana)"
+ ],
+ "fr": [
+  "Vómito, dolor abdominal, náuseas",
+  "Cefalea",
+  "Anorexia y pérdida de peso",
+  "Fiebre",
+  "Rash"
+ ],
+ "gr": [
+  "Empeoramiento neurológico o psiquiátrico (convulsiones, alteraciones del ánimo)",
+  "Polineuropatía",
+  "Anafilaxia, angioedema, DRESS",
+  "Trombocitopenia",
+  "Crisis de porfiria"
+ ],
+ "it": [
+  [
+   "Alcohol",
+   "Contraindicado durante el tratamiento"
+  ]
+ ],
+ "mon": [
+  "Peso cada 14 días y ajuste de dosis",
+  "Hemograma, transaminasas y función renal antes, a mitad y al final (MinSalud)",
+  "Síntomas neurológicos y psiquiátricos",
+  "Prueba de embarazo antes de iniciar"
+ ],
+ "pre": "Con comida y sin alcohol. Pesa al paciente cada 2 semanas y ajusta. Vigila de cerca a quienes tienen antecedente de convulsiones, lesión cerebral o enfermedad psiquiátrica.",
+ "com": [
+  "Lampit (Bayer)"
+ ],
+ "pe": [
+  "La etiqueta tiene un salto raro: de 35 a 41 kg la toma es 180 mg, y de 41 a 51 kg baja a 120 mg, porque el rango en mg/kg cambia (10 a 20 frente a 8 a 10 mg/kg/día).",
+  "Tres tomas al día, a diferencia del benznidazol (dos)."
+ ],
+ "pres": [
+  "Tabletas de 30 mg y 120 mg (ranuradas)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Lampit (nifurtimox), prescribing information (FDA, rev. 06/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/213464s005lbl.pdf",
+   "b": "Indicación pediátrica, tabla de dosis por peso, administración, contraindicaciones, advertencias, farmacocinética"
+  },
+  {
+   "t": "OPS. Síntesis de evidencia: Guía para el diagnóstico y el tratamiento de la enfermedad de Chagas (Rev Panam Salud Publica 2020;44:e28)",
+   "u": "https://scielosp.org/pdf/rpsp/2020.v44/e28/es",
+   "b": "Dosis por peso en aguda y congénita; elección indistinta con benznidazol"
+  },
+  {
+   "t": "Guía de atención clínica de la enfermedad de Chagas (Ministerio de la Protección Social de Colombia, 2010)",
+   "u": "https://www.minsalud.gov.co/Documentos%20y%20Publicaciones/Guia%20de%20atencion%20clinica%20de%20chagas%202010.pdf",
+   "b": "Dosis de adultos y niños, inicio escalonado, monitoreo, contraindicaciones"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La fuente recomienda precaución sin cifra: da la dosis habitual bajo supervisión médica estrecha y ajusta según tolerancia."
+   }
+  ],
+  "hd": "Hemodiálisis: las concentraciones en sangre aumentan en enfermedad renal terminal en hemodiálisis; la etiqueta pide supervisión estrecha sin dar dosis.",
+  "nota": "La etiqueta dice que el efecto de la falla renal en su farmacocinética es desconocido y no da corte; la app muestra el aviso desde depuración <60 mL/min.",
+  "f": "Etiqueta FDA de Lampit (accessdata)"
+ }
+}

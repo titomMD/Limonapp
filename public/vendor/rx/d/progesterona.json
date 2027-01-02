@@ -36,9 +36,9 @@
  "mech": "Hormona del cuerpo lúteo y la placenta. Se une al receptor de progesterona y transforma el endometrio proliferativo (estimulado por el estrógeno) en secretor, apto para la implantación; así también protege del cáncer de endometrio cuando se da estrógeno. Mantiene el miometrio en reposo y el cuello uterino cerrado, lo que se aprovecha para prevenir el parto pretérmino cuando el cuello es corto. Al suspenderla se descama el endometrio (sangrado por deprivación). Sus metabolitos tienen efecto sedante (por eso se toma de noche).",
  "pk": {
   "abs": "Oral con mucho primer paso hepático (la comida aumenta la absorción); vaginal con efecto de primer paso uterino, más concentración en el útero",
-  "vm": "Corta (minutos a horas) (sin verificar)",
-  "met": "Hepático (CYP3A4) a pregnanodiol y metabolitos neuroactivos",
-  "el": "Renal como glucurónidos"
+  "vm": "La progesterona en sí se elimina en 5 a 20 min; con el gel vaginal la vida media terminal aparente es de unas 25 a 55 h porque la limita la absorción (etiqueta de Crinone)",
+  "met": "Hepático a pregnanodioles y pregnanolonas, luego conjugados (etiqueta de Prometrium)",
+  "el": "Conjugados glucurónidos y sulfatos de pregnanodiol y pregnanolona por bilis y orina; parte con recirculación enterohepática (etiqueta de Prometrium). Unión a proteínas 96 a 99 % (albúmina y transcortina)"
  },
  "ind": [
   {
@@ -50,24 +50,24 @@
   },
   {
    "i": "Amenorrea secundaria",
-   "a": "400 mg VO una vez al día al acostarse por 10 días (provoca sangrado por deprivación).",
+   "a": "Oral (Prometrium): 400 mg VO una vez al día al acostarse por 10 días (provoca sangrado por deprivación).\nGel vaginal (Crinone): al 4 % por vía vaginal día de por medio hasta 6 dosis; si no responde, gel al 8 % día de por medio hasta 6 dosis.",
    "p": "No aplica en la etiqueta.",
-   "f": "Etiqueta FDA de Prometrium (DailyMed)"
+   "f": "Etiquetas FDA de Prometrium y de Crinone (DailyMed / DrugCentral)"
   },
   {
    "i": "Prevención del parto pretérmino en embarazo único con cuello corto (25 mm o menos por ecografía transvaginal en el segundo trimestre) (indicación de guía, fuera de la etiqueta FDA)",
-   "a": "Progesterona micronizada vaginal 200 mg (óvulo o cápsula blanda) cada noche, o gel vaginal 90 mg cada mañana. Se mide el cuello entre las 19 y 23 6/7 semanas (FIGO 2015); los ensayos la mantuvieron hasta las 36 a 37 semanas (semanas de suspensión sin verificar en la guía).",
-   "f": "Norman JE, FIGO (Int J Gynaecol Obstet 2020)"
+   "a": "Progesterona micronizada vaginal 200 mg (óvulo o cápsula blanda) cada noche, o gel vaginal 90 mg cada mañana (FIGO). Se mide el cuello entre las 19 y 23 6/7 semanas (FIGO). En el ensayo PREGNANT (Hassan 2011, cuello de 10 a 20 mm) el gel de 90 mg diario se inició entre las 20 y 23 6/7 semanas y se mantuvo hasta las 36 6/7 semanas, la ruptura de membranas o el parto, lo que ocurriera primero; redujo el parto antes de las 33 semanas en 45 %. FIGO no da semana de suspensión.",
+   "f": "Norman JE, FIGO (Int J Gynaecol Obstet 2020); Hassan 2011 (PubMed 21472815)"
   },
   {
-   "i": "Amenaza de aborto con antecedente de aborto (uso fuera de etiqueta, según NICE)",
-   "a": "400 mg vaginal cada 12 h desde que hay sangrado hasta las 16 semanas (sin verificar).",
-   "f": "NICE NG126 (sin verificar)"
+   "i": "Amenaza de aborto (sangrado en embarazo temprano) con antecedente de aborto (uso fuera de etiqueta, según NICE NG126)",
+   "a": "Progesterona micronizada SOLO por vía vaginal, 400 mg cada 12 h; se puede continuar hasta las 16 semanas (guía del Gobierno de Escocia 2025, que sigue la recomendación de NICE).",
+   "f": "Gobierno de Escocia, guía de uso de progesterona en amenaza de aborto y aborto recurrente (sep 2025), basada en NICE NG126"
   },
   {
-   "i": "Soporte de fase lútea en reproducción asistida (uso fuera de etiqueta en Estados Unidos)",
-   "a": "Vaginal 200 mg cada 8 h, o gel 90 mg una vez al día, o IM en aceite según el protocolo de la clínica (sin verificar).",
-   "f": "Sin verificar"
+   "i": "Suplementación o reemplazo de progesterona en reproducción asistida (gel vaginal al 8 %, indicación aprobada de Crinone)",
+   "a": "Gel vaginal al 8 % (Crinone): 90 mg por vía vaginal una vez al día en quien necesita suplementación; 90 mg cada 12 h en falla ovárica parcial o completa que necesita reemplazo. Si hay embarazo, continuar hasta la autonomía placentaria, hasta las 10 a 12 semanas. Otros esquemas (óvulos o progesterona IM en aceite) siguen el protocolo de la clínica de fertilidad.",
+   "f": "Etiqueta FDA de Crinone (DrugCentral, 2009)"
   }
  ],
  "aj": {
@@ -141,8 +141,8 @@
   "El 17-hidroxiprogesterona caproato no es progesterona; la FDA retiró su aprobación en 2023 (sin verificar en esta revisión)."
  ],
  "v": {
-  "d": 0,
-  "f": 0,
+  "d": 1,
+  "f": 1,
   "s": 1
  },
  "src": [
@@ -155,7 +155,27 @@
    "t": "Norman JE. Progesterone and preterm birth (FIGO, Int J Gynaecol Obstet 2020)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453855",
    "b": "progesterona vaginal 200 mg o gel 90 mg en cuello corto de 25 mm o menos, cervicometría a las 19 a 23 6/7 semanas"
+  },
+  {
+   "t": "Etiqueta de Crinone (progesterona gel 4 % y 8 %) (DrugCentral, copia de la etiqueta FDA, rev. may 2009)",
+   "u": "https://drugcentral.org/label/2c8ffbd2-6b7a-42c7-b29e-e4de69dad9e6/view",
+   "b": "Reproducción asistida (90 mg una o dos veces al día hasta 10 a 12 semanas), amenorrea secundaria, vida media"
+  },
+  {
+   "t": "Hassan SS y col. Vaginal progesterone reduces the rate of preterm birth in women with a sonographic short cervix (PREGNANT, Ultrasound Obstet Gynecol 2011)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/21472815/",
+   "b": "Gel 90 mg diario de 20 a 23 6/7 hasta 36 6/7 semanas"
+  },
+  {
+   "t": "Use of progesterone in the management of threatened miscarriage and recurrent miscarriage: dosis y duración (Gobierno de Escocia, sep 2025)",
+   "u": "https://www.gov.scot/publications/use-progesterone-management-threatened-miscarriage-recurrent-miscarriage/pages/5/",
+   "b": "Solo vaginal, 400 mg cada 12 h, hasta las 16 semanas"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste de dosis por función renal (metabolismo hepático). Precaución si hay insuficiencia renal por retención de líquidos.",
+  "f": "Etiqueta FDA de Prometrium (DailyMed)"
+ }
 }

@@ -77,8 +77,8 @@
     "int": "cada 6 h (mg/kg de trimetoprima)",
     "maxd": "calcula por peso: 15 a 20 mg/kg/día de TMP"
    },
-   "pr": "IV: cada 5 mL en 125 mL de DAD 5 % (en restricción de líquidos, 5 mL en 75 mL y administrar en 2 h); infusión de 60 a 90 min. Si hay hipoxemia (PaO2 <70 mmHg), las guías añaden prednisona (otras fuentes).",
-   "f": "Etiqueta FDA (tabletas e inyección)"
+   "pr": "IV: cada 5 mL en 125 mL de DAD 5 % (en restricción de líquidos, 5 mL en 75 mL y administrar en 2 h); infusión de 60 a 90 min. Corticoide adjunto si la enfermedad es moderada a grave (PaO2 <70 mmHg al aire ambiente o gradiente A-a ≥35 mmHg), idealmente en las primeras 72 h del tratamiento (guía NIH/CDC/IDSA, AI):\n- Días 1 a 5: prednisona 40 mg VO cada 12 h.\n- Días 6 a 10: 40 mg VO al día.\n- Días 11 a 21: 20 mg VO al día.\n- IV: metilprednisolona al 80 % de la dosis de prednisona.",
+   "f": "Etiqueta FDA (tabletas e inyección); guía NIH/CDC/IDSA de infecciones oportunistas (corticoide)"
   },
   {
    "i": "Profilaxis de Pneumocystis (VIH con CD4 <200, y otros inmunosuprimidos)",
@@ -238,9 +238,19 @@
    "t": "Diagnosis and Treatment of Acute Uncomplicated Cystitis (Am Fam Physician 2011;84:771), resumen de la guía IDSA/ESCMID 2010",
    "u": "https://www.aafp.org/pubs/afp/issues/2011/1001/p771.html",
    "b": "esquemas de cistitis no complicada en mujeres: nitrofurantoína 5 días, TMP-SMX 3 días, fosfomicina 3 g, quinolonas de segunda línea"
+  },
+  {
+   "t": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: Pneumocystis Pneumonia (NIH/CDC/IDSA, clinicalinfo.hiv.gov, actualizada 27 may 2026)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf",
+   "b": "criterios y esquema de prednisona adjunta en neumonía por Pneumocystis"
+  },
+  {
+   "t": "American Geriatrics Society 2023 updated AGS Beers Criteria (J Am Geriatr Soc 2023;71:2052-81)",
+   "u": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+   "b": "ajuste renal en mayores: nitrofurantoína evitar con depuración <30 mL/min; TMP-SMX reducir con 15 a 29 y evitar <15 mL/min"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01EE01"
@@ -282,5 +292,27 @@
   "mas": 21,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Ampolla IV de 5 mL con 80 mg de trimetoprima y 400 mg de sulfametoxazol. Diluye cada 5 mL en 125 mL de DAD 5 % y úsala en 6 h (no refrigerar); en 100 mL úsala en 4 h; en restricción de líquidos, 5 mL en 75 mL justo antes y en 2 h. No mezcles con otros fármacos. Viales multidosis: usar en 48 h. Contiene alcohol bencílico y propilenglicol (evitar en neonatos). La dosis se calcula siempre por el componente de trimetoprima."
+ "prep": "Ampolla IV de 5 mL con 80 mg de trimetoprima y 400 mg de sulfametoxazol. Diluye cada 5 mL en 125 mL de DAD 5 % y úsala en 6 h (no refrigerar); en 100 mL úsala en 4 h; en restricción de líquidos, 5 mL en 75 mL justo antes y en 2 h. No mezcles con otros fármacos. Viales multidosis: usar en 48 h. Contiene alcohol bencílico y propilenglicol (evitar en neonatos). La dosis se calcula siempre por el componente de trimetoprima.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "La mitad del esquema habitual (50 % de la dosis)."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No se recomienda (etiqueta). Beers 2023 también dice evitar.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta y Beers 2023 coinciden en los cortes (15 y 30 mL/min). Vigila potasio y creatinina: la trimetoprima sube el potasio y la creatinina sérica.",
+  "f": "Etiqueta FDA (DailyMed); Beers 2023"
+ }
 }

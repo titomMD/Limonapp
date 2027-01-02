@@ -31,11 +31,11 @@
  "mech": "Es el activador tisular del plasminógeno humano hecho por ADN recombinante. Se une a la fibrina del coágulo y allí convierte el plasminógeno en plasmina, que degrada la fibrina y disuelve el trombo. Es relativamente específico de fibrina, pero a dosis terapéuticas también baja el fibrinógeno circulante. Vida media inicial menor de 5 min, por eso se da como bolo más infusión.",
  "ind": [
   {
-   "i": "ACV isquémico agudo (etiqueta FDA: dentro de las 3 h del inicio, tras descartar hemorragia; las guías AHA/ASA la extienden a 4,5 h en pacientes seleccionados, no contrastado aquí)",
-   "a": "0,9 mg/kg de peso real IV (máximo 90 mg): 10 % en bolo IV en 1 min y el 90 % restante en infusión de 60 min. Controla la presión antes y durante la infusión (metas usuales del protocolo AHA/ASA: menor de 185/110 mmHg antes y menor de 180/105 mmHg durante y 24 h después; no contrastadas aquí). No inicies si el INR previo es >1,7 o el TTPa está prolongado. No des antiagregantes ni anticoagulantes en las primeras 24 h (protocolo).",
+   "i": "ACV isquémico agudo (etiqueta FDA: dentro de las 3 h del inicio, tras descartar hemorragia; la guía AHA/ASA 2026 la recomienda hasta 4,5 h del inicio o de la última vez visto bien en adultos elegibles)",
+   "a": "0,9 mg/kg de peso real IV (máximo 90 mg): 10 % en bolo IV en 1 min y el 90 % restante en infusión de 60 min. Controla la presión antes y durante la infusión (guía AHA/ASA 2026: menor de 185/110 mmHg antes de iniciar y menor de 180/105 mmHg durante y en las primeras 24 h; no se recomienda bajar la sistólica de forma intensiva a menos de 140 mmHg tras la trombólisis). No inicies si el INR previo es >1,7 o el TTPa está prolongado. No des antiagregantes ni anticoagulantes en las primeras 24 h (protocolo).",
    "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
    "pr": "Del vial reconstituido a 1 mg/mL: saca el 10 % para el bolo en 1 min; descarta del vial lo que sobre por encima de la dosis total calculada antes de conectar la infusión, para no pasar de 0,9 mg/kg.",
-   "f": "Etiqueta FDA (Genentech)"
+   "f": "Etiqueta FDA (Genentech); metas de presión y ventana: guía AHA/ASA 2026"
   },
   {
    "i": "Infarto agudo de miocardio con elevación del ST: reducir mortalidad e insuficiencia cardíaca (cuando no hay angioplastia oportuna)",
@@ -114,9 +114,19 @@
    "t": "Diseño del ensayo PEITHO-3: trombólisis a dosis reducida en TEP de riesgo intermedio alto (Thromb Haemost 2021)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9197594/",
    "b": "esquema reducido de alteplasa 0,6 mg/kg (máximo 50 mg) en 15 min, en investigación"
+  },
+  {
+   "t": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA, Stroke 2026)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41582814/",
+   "b": "Ventana de 4,5 h; alteplasa 0,9 mg/kg (máx. 90 mg); metas de presión"
+  },
+  {
+   "t": "Major pharmacotherapy updates from the 2026 AHA/ASA stroke guidelines (UIC Drug Information Group, abril 2026)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2026-2/april-2026-faqs/update-what-are-major-pharmacotherapy-updates-from-the-2026-aha-asa-stroke-guidelines/",
+   "b": "Presión <185/110 antes y <180/105 las primeras 24 h; no bajar la sistólica a <140 mmHg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Alteplasa»: «-plase» es el sufijo de los activadores del plasminógeno (alteplasa, reteplasa, tenecteplasa); rt-PA es la sigla de activador tisular del plasminógeno recombinante.",
  "pk": {
   "abs": "Solo IV",
@@ -150,5 +160,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (depuración hepática).",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

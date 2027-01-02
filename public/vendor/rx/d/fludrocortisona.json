@@ -32,25 +32,25 @@
  "ind": [
   {
    "i": "Insuficiencia suprarrenal primaria (enfermedad de Addison) como reemplazo parcial, junto con glucocorticoide",
-   "a": "0,1 mg VO al día (rango 0,1 mg 3 veces por semana a 0,2 mg al día), junto con hidrocortisona 10 a 30 mg al día repartida (o cortisona 10 a 37,5 mg al día). Si aparece hipertensión transitoria, bajar a 0,05 mg al día. Ajustar por presión, renina, sodio y potasio.",
-   "p": "Seguridad y eficacia no establecidas en la etiqueta; vigilar crecimiento.",
-   "f": "Etiqueta FDA (DailyMed, Teva 2019)"
+   "a": "0,1 mg VO al día (rango 0,1 mg 3 veces por semana a 0,2 mg al día), junto con hidrocortisona 10 a 30 mg al día repartida (o cortisona 10 a 37,5 mg al día). Si aparece hipertensión transitoria, bajar a 0,05 mg al día. Ajustar por presión, renina, sodio y potasio.\nEndocrine Society 2016 (rec. 3.7): dosis inicial de 50 a 100 mcg (0,05 a 0,1 mg) una vez al día en adultos (mediana 0,1 mg), sin restringir la sal; ajusta por presión arterial, potasio y renina.",
+   "p": "Etiqueta: seguridad y eficacia no establecidas; vigilar crecimiento. Endocrine Society 2016 (rec. 3.21): en niños con déficit de aldosterona confirmado, dosis inicial de 0,1 mg al día; en el recién nacido y hasta los 12 meses, suplemento de cloruro de sodio.",
+   "f": "Etiqueta FDA (DailyMed, Teva 2019); Endocrine Society 2016"
   },
   {
    "i": "Síndrome adrenogenital perdedor de sal (hiperplasia suprarrenal congénita)",
-   "a": "0,1 a 0,2 mg VO al día.",
-   "p": "La etiqueta no da dosis pediátrica. En lactantes con hiperplasia suprarrenal congénita perdedora de sal se usan dosis de 0,05 a 0,2 mg al día más suplemento de cloruro de sodio (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed, Teva 2019)"
+   "a": "Etiqueta: 0,1 a 0,2 mg VO al día.\nAdulto ya con talla final (Endocrine Society 2018, Tabla 3): 0,05 a 0,2 mg al día en 1 a 2 tomas, con el glucocorticoide elegido (hidrocortisona 15 a 25 mg al día en 2 a 3 tomas, o prednisolona 4 a 6 mg al día, o dexametasona 0,25 a 0,5 mg al día).",
+   "p": "Endocrine Society 2018 (hiperplasia suprarrenal congénita por déficit de 21-hidroxilasa, Tabla 2, pacientes en crecimiento): fludrocortisona 0,05 a 0,2 mg al día VO en 1 a 2 tomas, con hidrocortisona 10 a 15 mg/m²/día en 3 tomas. En la lactancia (primer año) se suma cloruro de sodio 1 a 2 g al día (17 a 34 mEq al día) repartido en las tomas de leche. La mineralocorticoide no se aumenta en las dosis de estrés.",
+   "f": "Etiqueta FDA (DailyMed, Teva 2019); Endocrine Society 2018 (Speiser)"
   },
   {
-   "i": "Hipotensión ortostática neurógena o síncope vasovagal refractario (uso fuera de etiqueta)",
-   "a": "0,05 a 0,1 mg VO al día, subir hasta 0,2 mg al día; vigilar hipertensión en decúbito, edema e hipopotasemia (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "i": "Hipotensión ortostática neurógena (uso fuera de etiqueta, según consenso de la American Autonomic Society y la NPF 2017)",
+   "a": "0,1 a 0,2 mg VO al día; por encima de 0,2 mg casi no hay beneficio adicional. Primero medidas no farmacológicas (sal, líquidos, medias de compresión, cabecera elevada). Vigila hipertensión en decúbito, hipopotasemia, edema y función renal; precaución en falla cardíaca. Alternativas aprobadas: midodrina o droxidopa.",
+   "f": "Consenso Gibbons y cols., J Neurol 2017 (Tabla 3)"
   },
   {
    "i": "Choque séptico, junto con hidrocortisona (uso fuera de etiqueta, esquema del ensayo APROCCHSS)",
-   "a": "0,05 mg (50 mcg) VO o por sonda una vez al día por 7 días, con hidrocortisona 50 mg IV cada 6 h (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "a": "Fludrocortisona 50 mcg (0,05 mg) una vez al día por sonda nasogástrica o VO por 7 días, con hidrocortisona 50 mg IV en bolo cada 6 h por 7 días, sin descenso gradual. En el ensayo (1.241 adultos con choque séptico de menos de 24 h) bajó la mortalidad a 90 días (43,0 % frente a 49,1 %). La Surviving Sepsis 2021 recomienda el corticoide (hidrocortisona 200 mg al día) pero no exige la fludrocortisona.",
+   "f": "APROCCHSS, Annane y cols., NEJM 2018"
   }
  ],
  "aj": {
@@ -115,7 +115,7 @@
   "Tabletas 0,1 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -124,9 +124,34 @@
    "t": "Etiqueta de fludrocortisona acetato tabletas (DailyMed, Teva, rev. nov 2019)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5cffa20-9a22-43c5-9e89-3225852c2dfa",
    "b": "indicaciones, dosis, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Diagnosis and Treatment of Primary Adrenal Insufficiency (Endocrine Society, 2016)",
+   "u": "https://www.endocrine.org/guidelines-and-clinical-practice/clinical-practice-guidelines/primary-adrenal-insufficiency",
+   "b": "Dosis de fludrocortisona en adultos y niños, sal en lactantes"
+  },
+  {
+   "t": "Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency (Endocrine Society, Speiser 2018)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929",
+   "b": "Tablas 2 y 3: fludrocortisona, hidrocortisona y cloruro de sodio en HSC"
+  },
+  {
+   "t": "Consensus panel: neurogenic orthostatic hypotension (Gibbons y cols., J Neurol 2017)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5524853/table/Tab3",
+   "b": "Dosis en hipotensión ortostática neurógena"
+  },
+  {
+   "t": "Hydrocortisone plus Fludrocortisone for Adults with Septic Shock (APROCCHSS, NEJM 2018)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29490185/",
+   "b": "Resultados del ensayo"
+  },
+  {
+   "t": "APROCCHSS (Wiki Journal Club)",
+   "u": "https://www.wikijournalclub.org/wiki/APROCCHSS",
+   "b": "Dosis y duración de la intervención"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H02AA02"
@@ -157,5 +182,10 @@
   "0,1 mg de fludrocortisona tiene un efecto mineralocorticoide mucho mayor que el de la hidrocortisona de reemplazo: en Addison casi siempre se necesitan ambas.",
   "En insuficiencia suprarrenal secundaria (hipofisaria) normalmente no hace falta, porque la aldosterona depende de la renina y no de la ACTH."
  ],
- "et": "Fludro- por el flúor en posición 9-alfa, que multiplica la potencia mineralocorticoide; -cortisona por la hormona de la corteza suprarrenal de la que deriva."
+ "et": "Fludro- por el flúor en posición 9-alfa, que multiplica la potencia mineralocorticoide; -cortisona por la hormona de la corteza suprarrenal de la que deriva.",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste de dosis por función renal (metabolismo hepático). Precaución en insuficiencia renal por retención de sodio y agua: vigila edema, presión arterial y potasio.",
+  "f": "Etiqueta FDA de fludrocortisona (DailyMed)"
+ }
 }

@@ -1,0 +1,196 @@
+{
+ "id": "ceftolozano-tazobactam",
+ "n": "Ceftolozano-tazobactam",
+ "g": [
+  "Ceftolozano-tazobactam",
+  "ceftolozane",
+  "Zerbaxa",
+  "ceftolozano/tazobactam"
+ ],
+ "atc": [
+  "J01DI54"
+ ],
+ "cl": "Cefalosporina antipseudomónica con inhibidor de betalactamasa",
+ "mc": "betalact_inh",
+ "us": [
+  "abdominal",
+  "itu",
+  "resp",
+  "sepsis"
+ ],
+ "es": [
+  "uci",
+  "infecto",
+  "medint",
+  "cirugia",
+  "urologia",
+  "pediatria",
+  "cxped"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "ajuste_renal",
+  "cdiff",
+  "anafilaxia"
+ ],
+ "et": "«Cef-» viene de cefalosporina (del hongo Cephalosporium, de donde se aisló la primera); «tazobactam» lleva el sufijo «-bactam» de los inhibidores de betalactamasa.",
+ "mech": "El ceftolozano es una cefalosporina que se une a las PBP (sobre todo PBP1b, 1c y 3) e inhibe la síntesis de la pared bacteriana. Es estable frente a varios mecanismos de resistencia de Pseudomonas aeruginosa (AmpC cromosómica, bombas de eflujo, pérdida de porina OprD). El tazobactam inhibe muchas betalactamasas de clase A, incluidas BLEE, pero no carbapenemasas (KPC, metalobetalactamasas) ni OXA-48. Por eso su papel principal es P. aeruginosa con resistencia difícil de tratar y algunas enterobacterias BLEE.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "Ceftolozano ≈3 a 4 h; tazobactam ≈2 a 3 h",
+  "met": "El ceftolozano casi no se metaboliza; el tazobactam da un metabolito inactivo (M1)",
+  "el": "Renal: >95 % del ceftolozano sin cambios en la orina; la hemodiálisis retira cerca de dos tercios de la dosis"
+ },
+ "ind": [
+  {
+   "i": "Infección intraabdominal complicada (con metronidazol)",
+   "a": "1,5 g (ceftolozano 1 g + tazobactam 0,5 g) IV cada 8 h en infusión de 1 h, junto con metronidazol 500 mg IV cada 8 h, por 4 a 14 días.\nAjuste renal (depuración por Cockcroft-Gault):\nDepuración (mL/min) | Dosis\n51 a <90 | 1,5 g cada 8 h\n30 a 50 | 750 mg cada 8 h\n15 a 29 | 375 mg cada 8 h\n<15 sin diálisis | no establecida\nHemodiálisis intermitente | carga 750 mg y luego 150 mg cada 8 h (los días de diálisis, lo antes posible al terminarla)",
+   "p": "Desde 32 semanas de edad gestacional y niños: 30 mg/kg IV cada 8 h en 1 h (máximo 1,5 g por dosis; >50 kg no pasar de 1,5 g), por 5 a 14 días, con metronidazol.\nAjuste por TFGe (solo ≥2 años): 30 a 50: 15 mg/kg cada 8 h; 15 a 29: 7,5 mg/kg cada 8 h; hemodiálisis: carga 15 mg/kg y luego 3 mg/kg cada 8 h. No recomendado en <2 años con falla renal (etiqueta).",
+   "k": {
+    "lo": 30,
+    "hi": 30,
+    "int": "cada 8 h (infusión de 1 h)",
+    "maxd": "1,5 g por dosis"
+   },
+   "pr": "Reconstituir el frasco de 1,5 g con 10 mL de agua estéril o SSN 0,9 % (volumen final ≈11,4 mL); no es para inyección directa. Retirar el volumen de la dosis y agregarlo a 100 mL de SSN 0,9 % o DAD 5 %. Volúmenes: 1,5 g = 11,4 mL; 750 mg = 5,7 mL; 375 mg = 2,9 mL; 150 mg = 1,2 mL. Pasar en 1 h.",
+   "f": "Etiqueta FDA (Zerbaxa, rev. 05/2026)"
+  },
+  {
+   "i": "Infección urinaria complicada, incluida pielonefritis",
+   "a": "1,5 g IV cada 8 h en 1 h por 7 días. Mismo ajuste renal que en la infección intraabdominal (30 a 50 mL/min: 750 mg cada 8 h; 15 a 29: 375 mg cada 8 h; hemodiálisis: carga 750 mg y luego 150 mg cada 8 h).\nCistitis por P. aeruginosa con resistencia difícil de tratar (IDSA): 1,5 g IV cada 8 h en 1 h.",
+   "p": "Desde 32 semanas de edad gestacional y niños: 30 mg/kg IV cada 8 h en 1 h (máximo 1,5 g por dosis) por 7 a 14 días. Ajuste renal pediátrico igual que en la intraabdominal (solo ≥2 años).",
+   "k": {
+    "lo": 30,
+    "hi": 30,
+    "int": "cada 8 h (infusión de 1 h)",
+    "maxd": "1,5 g por dosis"
+   },
+   "pr": "Igual que en la intraabdominal: dosis en 100 mL de SSN o DAD 5 %, en 1 h.",
+   "f": "Etiqueta FDA (Zerbaxa, rev. 05/2026); IDSA 2022 (Tamma, Clin Infect Dis)"
+  },
+  {
+   "i": "Neumonía nosocomial y asociada a ventilador (NIH y NAV)",
+   "a": "3 g (ceftolozano 2 g + tazobactam 1 g) IV cada 8 h en 1 h por 8 a 14 días.\nAjuste renal:\nDepuración (mL/min) | Dosis\n51 a <90 | 3 g cada 8 h\n30 a 50 | 1,5 g cada 8 h\n15 a 29 | 750 mg cada 8 h\n<15 sin diálisis | no establecida\nHemodiálisis intermitente | carga 2,25 g y luego 450 mg cada 8 h (después de la diálisis)",
+   "p": "<2 años (desde 32 semanas de edad gestacional): 60 mg/kg IV cada 8 h en 2 h. ≥2 años: 75 mg/kg IV cada 8 h en 2 h. Máximo 3 g por dosis (>40 kg no pasar de 3 g); 8 a 14 días.\nAjuste por TFGe (≥2 años): 30 a 50: 37,5 mg/kg cada 8 h; 15 a 29: 18,75 mg/kg cada 8 h; hemodiálisis: carga 45 mg/kg y luego 9 mg/kg cada 8 h.",
+   "k": {
+    "lo": 60,
+    "hi": 75,
+    "int": "cada 8 h (infusión de 2 h); 60 mg/kg si <2 años, 75 mg/kg si ≥2 años",
+    "maxd": "3 g por dosis"
+   },
+   "pr": "Para 3 g usar dos frascos completos (2 × 11,4 mL) en la misma bolsa de 100 mL. 2,25 g = 11,4 mL + 5,7 mL; 450 mg = 3,5 mL. Adultos en 1 h; niños en 2 h.",
+   "f": "Etiqueta FDA (Zerbaxa, rev. 05/2026)"
+  },
+  {
+   "i": "Otras infecciones graves por P. aeruginosa con resistencia difícil de tratar (bacteriemia, neumonía y demás fuera de la cistitis) (uso fuera de etiqueta, según IDSA)",
+   "a": "3 g IV cada 8 h en infusión extendida de 3 h (IDSA). Ajustar a la función renal con la tabla de la neumonía.",
+   "p": "Sin dosis pediátrica específica en la guía IDSA; en niños usar las dosis de etiqueta por indicación.",
+   "pr": "Dosis en 100 mL de SSN o DAD 5 %, infusión de 3 h. La solución diluida dura 24 h a temperatura ambiente.",
+   "f": "IDSA 2022 (Tamma et al., Clin Infect Dis 75:187)"
+  }
+ ],
+ "prep": "Frasco de 1,5 g (ceftolozano 1 g + tazobactam 0,5 g). Guardar refrigerado (2 a 8 °C) y protegido de la luz. El reconstituido puede esperar 1 h antes de diluir. Diluido: estable 24 h a temperatura ambiente o 7 días refrigerado. No congelar. No mezclar con otros fármacos.",
+ "aj": {
+  "r": "Depuración (mL/min) | Intraabdominal o urinaria | Neumonía\n51 a <90 | 1,5 g cada 8 h | 3 g cada 8 h\n30 a 50 | 750 mg cada 8 h | 1,5 g cada 8 h\n15 a 29 | 375 mg cada 8 h | 750 mg cada 8 h\n<15 sin diálisis | no establecida | no establecida\nHemodiálisis | carga 750 mg, luego 150 mg cada 8 h | carga 2,25 g, luego 450 mg cada 8 h\nMide la depuración al menos a diario si la función renal cambia. Con depuración de 30 a 50 mL/min la curación fue menor en un ensayo (47,8 % frente a 69,2 % con meropenem).",
+  "h": "La etiqueta no da ajuste (eliminación renal).",
+  "e": "Sin datos humanos suficientes; en animales solo hubo efectos a exposiciones muy superiores a las humanas. Usar si el beneficio lo justifica (etiqueta).",
+  "l": "Sin datos sobre paso a la leche; valorar el beneficio de la lactancia frente a la necesidad de la madre (etiqueta).",
+  "g": "Más efectos adversos en ≥65 años; ajustar por depuración de creatinina."
+ },
+ "ci": [
+  "Hipersensibilidad grave conocida a ceftolozano-tazobactam, piperacilina-tazobactam u otros betalactámicos"
+ ],
+ "fr": [
+  "Náuseas",
+  "Diarrea",
+  "Cefalea",
+  "Fiebre",
+  "Elevación de transaminasas",
+  "En niños: trombocitosis, leucopenia, vómito, anemia"
+ ],
+ "gr": [
+  "Anafilaxia y reacciones de hipersensibilidad graves",
+  "Diarrea por Clostridioides difficile (hasta 2 meses después)",
+  "Falla renal (en el ensayo de neumonía)"
+ ],
+ "it": [
+  [
+   "Probenecid",
+   "El tazobactam compite por OAT1 y OAT3; el probenecid puede subir sus niveles"
+  ],
+  [
+   "Otros betalactámicos",
+   "Riesgo de alergia cruzada; preguntar antecedentes"
+  ]
+ ],
+ "mon": [
+  "Depuración de creatinina al menos a diario si la función renal cambia",
+  "Diarrea (C. difficile)",
+  "Respuesta clínica y cultivos con antibiograma"
+ ],
+ "pre": "Reserva este antibiótico para bacilos gramnegativos resistentes (sobre todo P. aeruginosa con resistencia difícil de tratar), según cultivo. No cubre carbapenemasas. En la intraabdominal debe ir con metronidazol. Dosis de neumonía (3 g) es el doble de la de otras infecciones: revisa la indicación antes de prescribir.",
+ "com": [
+  "Zerbaxa (Merck Sharp & Dohme)"
+ ],
+ "pe": [
+  "Recuerda la cifra de la neumonía: 3 g cada 8 h, el doble que en la urinaria o la abdominal.",
+  "En falla renal la dosis se reduce, pero no el intervalo (sigue cada 8 h).",
+  "No tiene actividad útil contra anaerobios: en abdomen siempre con metronidazol."
+ ],
+ "pres": [
+  "Polvo para solución inyectable, frasco de 1,5 g (ceftolozano 1 g + tazobactam 0,5 g)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Zerbaxa, información de prescripción (FDA, rev. 05/2026)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206829s023lbl.pdf",
+   "b": "Indicaciones, dosis de adultos y niños, ajuste renal, preparación, estabilidad, contraindicaciones, efectos adversos, farmacocinética"
+  },
+  {
+   "t": "IDSA 2022 Guidance on the treatment of ESBL-E, CRE and DTR-P. aeruginosa (Tamma et al., Clin Infect Dis 2022)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890506",
+   "b": "Dosis de 1,5 g en cistitis y 3 g en infusión de 3 h para otras infecciones por P. aeruginosa con resistencia difícil de tratar"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual: 1,5 g cada 8 h (intraabdominal o urinaria); 3 g cada 8 h (neumonía)."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Intraabdominal o urinaria: 750 mg cada 8 h. Neumonía: 1,5 g cada 8 h."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "Intraabdominal o urinaria: 375 mg cada 8 h. Neumonía: 750 mg cada 8 h."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Sin diálisis: la etiqueta no establece dosis. En hemodiálisis, ver abajo."
+   }
+  ],
+  "hd": "Hemodiálisis: intraabdominal o urinaria, carga de 750 mg y luego 150 mg cada 8 h; neumonía, carga de 2,25 g y luego 450 mg cada 8 h. Los días de diálisis, la dosis va apenas termina la sesión.",
+  "trrc": "Terapia de reemplazo renal continua: 1,5 g cada 8 h en ambas indicaciones (Einstein 2022).",
+  "nota": "Recalcula la depuración al menos a diario si la función renal cambia; con depuración de 30 a 50 mL/min la curación fue menor en un ensayo.",
+  "f": "Etiqueta FDA (Zerbaxa); guía Einstein/Montefiore 2022 para TRRC"
+ }
+}

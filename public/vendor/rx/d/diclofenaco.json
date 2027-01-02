@@ -45,15 +45,21 @@
   {
    "i": "Osteoartrosis, artritis reumatoide y espondilitis anquilosante",
    "a": "Osteoartrosis: 100 a 150 mg al día en dosis divididas (50 mg cada 8 a 12 h o 75 mg cada 12 h). Artritis reumatoide: 150 a 200 mg al día (50 mg tres o cuatro veces al día o 75 mg cada 12 h). Espondilitis: 100 a 125 mg al día (25 mg cuatro veces al día, y 25 mg extra al acostarse si hace falta). Usa la dosis más baja el menor tiempo.",
-   "p": "La etiqueta de tabletas no da dosis pediátrica. Algunas fuentes usan 1 a 3 mg/kg/día en 2 o 3 dosis (sin verificar).",
-   "f": "Etiqueta FDA (DailyMed, liberación retardada)"
+   "p": "La etiqueta FDA de tabletas no da dosis pediátrica. Ficha técnica británica (Voltarol supositorios, sep 2025): artritis crónica juvenil de 1 a 12 años, 1 a 3 mg/kg al día en 2 o 3 dosis (supositorios de 12,5 y 25 mg). Las tabletas de diclofenaco potásico no se recomiendan en menores de 14 años; de 14 años en adelante suelen bastar 75 a 100 mg al día.",
+   "f": "Etiqueta FDA (DailyMed, liberación retardada); ficha técnica Voltarol supositorios (emc, sep 2025); Cataflam (Novartis, ago 2025)",
+   "k": {
+    "lo": 0.33,
+    "hi": 1.5,
+    "int": "1 a 3 mg/kg/día en 2 o 3 dosis",
+    "maxd": "150 mg/día (máximo de adulto)"
+   }
   },
   {
    "i": "Dolor agudo intenso por vía IM: crisis de artritis reumatoide, espondilitis o artrosis, reumatismo de partes blandas, cólico renal, ataque agudo de gota, lumbalgia, dolor musculoesquelético, posoperatorio y postraumático",
-   "a": "75 mg IM profunda una vez al día; en casos graves, de forma excepcional, 2 inyecciones al día separadas varias horas (máximo 150 mg al día). No más de 2 días por vía IM; luego pasar a tabletas o supositorios. Sumando todas las vías, máximo 150 mg al día. Con factores de riesgo cardiovascular, máximo 100 mg al día en tratamientos de más de 4 semanas.",
+   "a": "75 mg IM profunda una vez al día; en casos graves, de forma excepcional, 2 inyecciones al día separadas varias horas (máximo 150 mg al día). No más de 2 días por vía IM; luego pasar a tabletas o supositorios. Sumando todas las vías, máximo 150 mg al día. Con factores de riesgo cardiovascular, máximo 100 mg al día en tratamientos de más de 4 semanas.\nCólico renal: 75 mg IM fue más eficaz que la morfina 0,1 mg/kg IV y con menos efectos adversos (Pathan, Lancet 2016, 1.645 pacientes); la vía IV y la IM rinden igual (Cochrane 2025).",
    "p": "Las ampollas no son adecuadas para niños ni adolescentes; contraindicadas en prematuros, neonatos y menores de 3 años por el alcohol bencílico (ficha técnica española).",
    "pr": "IM profunda en el cuadrante superior externo del glúteo, siguiendo estrictamente la técnica para evitar debilidad muscular, parálisis, hipoestesia o necrosis en el sitio. No dar la ampolla IM por vía IV.",
-   "f": "Ficha técnica AEMPS (diclofenaco 75 mg inyectable, oct 2019)"
+   "f": "Ficha técnica AEMPS (diclofenaco 75 mg inyectable, oct 2019); Pathan, Lancet 2016; Cochrane 2025"
   },
   {
    "i": "Dolor leve a moderado, o moderado a intenso solo o con opioides, por vía IV en adultos (formulación IV específica, Dyloject)",
@@ -63,13 +69,28 @@
    "f": "Etiqueta FDA (Dyloject, 12/2014)"
   },
   {
+   "i": "Dolor agudo leve a moderado, dolor postraumático o posoperatorio, dismenorrea primaria y crisis de migraña (diclofenaco potásico de liberación inmediata, VO)",
+   "a": "Dolor agudo: 100 a 150 mg al día en 2 o 3 tomas (75 a 100 mg al día en casos leves).\nDismenorrea: 50 mg de inicio suele bastar; 50 a 150 mg al día; si hace falta, empezar con 100 mg y llegar en varios ciclos hasta 200 mg al día como máximo.\nMigraña: 50 mg a los primeros signos de la crisis; si a las 2 h no hay alivio suficiente, otros 50 mg, y luego 50 mg cada 4 a 6 h, sin pasar de 200 mg al día.\nCon enfermedad cardiovascular establecida o hipertensión no controlada está contraindicado usar 150 mg al día o más por más de 4 semanas.",
+   "p": "No recomendado en menores de 14 años (usar gotas o supositorios de 12,5 y 25 mg); de 14 años en adelante, 75 a 100 mg al día. En migraña no establecido en niños. Dolor posoperatorio de 6 a 12 años (supositorios, ficha británica): 1 a 2 mg/kg al día en dosis divididas, máximo 4 días.",
+   "k": {
+    "lo": 0.5,
+    "hi": 1,
+    "int": "1 a 2 mg/kg/día en 2 dosis (posoperatorio, 6 a 12 años, rectal)",
+    "maxd": "4 días de tratamiento"
+   },
+   "pr": "Tomar con agua, de preferencia antes de las comidas para que actúe más rápido.",
+   "f": "Ficha técnica de Cataflam (Novartis Singapur, ago 2025); Voltarol supositorios (emc, sep 2025)"
+  },
+  {
    "i": "Dolor e inflamación local por artrosis de rodillas y manos (gel tópico al 1 %)",
-   "a": "Gel al 1 %: 4 g 4 veces al día en rodillas (máximo 16 g al día por articulación) o 2 g 4 veces al día en manos (máximo 8 g al día); máximo 32 g al día en total (etiqueta del gel, no abierta aquí; sin verificar).",
-   "f": "Etiqueta del gel tópico (sin verificar)"
+   "a": "Gel al 1 %: miembros inferiores (pie, tobillo, rodilla) 4 g 4 veces al día, máximo 16 g al día por articulación; miembros superiores (mano, muñeca, codo) 2 g 4 veces al día, máximo 8 g al día por articulación. Máximo 32 g al día sumando todas las articulaciones. No evaluado en columna, cadera ni hombro.",
+   "f": "Etiqueta FDA (Voltaren gel 1 %, feb 2018)",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Medir con la tarjeta dosificadora. No poner calor ni vendaje oclusivo sobre la zona; no bañarse en la hora siguiente y, si se trataron las manos, no lavarlas en esa hora."
   }
  ],
  "aj": {
-  "r": "No cambia la farmacocinética con insuficiencia renal, pero los AINE pueden dañar el riñón: evita con depuración baja, deshidratación o enfermedad renal avanzada.",
+  "r": "No cambia mucho la farmacocinética, pero los AINE pueden dañar el riñón. Contraindicado en insuficiencia renal grave y precaución en la leve a moderada (ficha española). KDIGO 2012: evitar con TFG <30 mL/min/1,73 m² y evitar el uso prolongado con TFG <60. Evitar con deshidratación.",
   "h": "La eliminación es casi toda hepática: en hepatopatía pueden necesitarse dosis menores. Puede subir las transaminasas.",
   "e": "Los AINE pueden causar cierre prematuro del ductus arterioso fetal y disfunción renal fetal con oligohidramnios. Limita dosis y duración entre las 20 y 30 semanas y evítalo desde las 30 semanas.",
   "l": "Puede estar presente en la leche; considera los beneficios de la lactancia frente a la necesidad de la madre.",
@@ -133,10 +154,11 @@
  "ant": "No hay antídoto específico; soporte.",
  "pre": "Advertencia en recuadro por riesgo cardiovascular y digestivo. Usa la dosis más baja el menor tiempo. Las distintas formulaciones (sódico entérico, sódico de liberación prolongada, potásico) no son necesariamente equivalentes aunque tengan los mismos mg.",
  "pres": [
-  "Tabletas 25, 50 y 75 mg (liberación retardada)",
+  "Tabletas 25, 50 y 75 mg (liberación retardada, sódico)",
+  "Tabletas 50 mg de diclofenaco potásico (liberación inmediata)",
   "Ampolla IM 75 mg/3 mL",
   "Gel tópico 1 %",
-  "Supositorios 50 y 100 mg"
+  "Supositorios 12,5, 25, 50 y 100 mg"
  ],
  "com": [
   "Voltaren"
@@ -147,7 +169,7 @@
   "No lo combines con otros AINE."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -166,9 +188,39 @@
    "t": "Dyloject (diclofenaco sódico IV), información de prescripción (FDA, revisada 12/2014)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/022396lbl.pdf",
    "b": "dosis IV 37,5 mg cada 6 h, máximo 150 mg, hidratación, falla renal, contraindicaciones, uso pediátrico"
+  },
+  {
+   "t": "Voltaren gel (diclofenaco sódico tópico 1 %), información de prescripción (FDA, revisada feb 2018)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/022122s011lbl.pdf",
+   "b": "dosis del gel por articulación, máximos diarios, uso pediátrico, precauciones de aplicación"
+  },
+  {
+   "t": "Ficha técnica de Voltarol supositorios 12,5, 25, 50 y 100 mg (emc, Novartis UK, revisión 9 sep 2025)",
+   "u": "https://www.medicines.org.uk/emc/product/1044/smpc",
+   "b": "dosis rectal de adulto y pediátrica (artritis juvenil, posoperatorio 6 a 12 años), máximo 150 mg/día, contraindicaciones cardiovasculares"
+  },
+  {
+   "t": "Ficha de Cataflam, diclofenaco potásico 50 mg (Novartis Singapur, ago 2025)",
+   "u": "https://www.novartis.com/sg-en/sites/novartis_sg/files/Cataflam-Aug2025.SIN-app281125-pdf.pdf",
+   "b": "dosis en dolor agudo, dismenorrea y migraña; límite de edad de 14 años"
+  },
+  {
+   "t": "Pathan SA y col. Analgesia en cólico renal: diclofenaco IM, morfina IV y paracetamol IV (Lancet 2016)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26993881/",
+   "b": "diclofenaco 75 mg IM en cólico renal"
+  },
+  {
+   "t": "Afshar K y col. AINE para el cólico renal agudo (Cochrane Database Syst Rev 2025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40084512/",
+   "b": "AINE en cólico renal; vía IV frente a IM"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "M01AB05"
@@ -209,5 +261,27 @@
   ],
   "mas": 29,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Corrige la hipovolemia antes de usarlo y vigila creatinina y potasio si hay riesgo (anciano, diurético, IECA o ARA II)."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Precaución (ficha española, disfunción leve a moderada). Evitar el uso prolongado (KDIGO 2012). Si se usa, la menor dosis eficaz por el menor tiempo, con control de creatinina y potasio."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicado en insuficiencia renal grave (ficha española) y KDIGO 2012 pide evitar los AINE con TFG <30.",
+    "ev": true
+   }
+  ],
+  "nota": "La farmacocinética casi no cambia, pero el daño renal es hemodinámico. Con depuración <10 mL/min los niveles de metabolitos en estado estable son unas 4 veces mayores. Gel tópico: absorción sistémica baja. Los cortes de TFG son de KDIGO 2012.",
+  "f": "Ficha técnica de diclofenaco inyectable (AEMPS CIMA); Lefebvre 2019 (resume KDIGO 2012)"
  }
 }

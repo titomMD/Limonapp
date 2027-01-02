@@ -117,7 +117,7 @@
    "b": "listado de indicaciones europeas por concentración"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Nombre derivado de la familia de la heparina («-parinux», como en idraparinux); es un pentasacárido sintético.",
  "pk": {
   "abs": "SC ≈100 %",
@@ -149,5 +149,33 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 51,
+    "d": "Dosis habitual: profilaxis 2,5 mg SC al día; tratamiento de TVP/TEP 5 mg (<50 kg), 7,5 mg (50 a 100 kg) o 10 mg (>100 kg) SC al día."
+   },
+   {
+    "de": 30,
+    "a": 51,
+    "d": "FDA: dosis habitual con precaución (el efecto puede prolongarse; vigila sangrado). Ficha europea: profilaxis y trombosis venosa superficial 1,5 mg SC al día; SCA sin cambio; tratamiento de TEV con precaución."
+   },
+   {
+    "de": 20,
+    "a": 30,
+    "d": "FDA: contraindicado en profilaxis y tratamiento. Ficha europea: profilaxis y TVS 1,5 mg SC al día; SCA sin cambio; tratamiento de TEV contraindicado. Si no hay otra opción, prefiere heparina no fraccionada.",
+    "ev": true
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "Contraindicado (FDA y ficha europea). Usa heparina no fraccionada.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta FDA y la ficha europea difieren entre 20 y 50 mL/min: la FDA es más estricta.",
+  "f": "Etiqueta FDA (DailyMed); Arixtra, información del producto (EMA)"
  }
 }

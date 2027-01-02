@@ -51,8 +51,8 @@
   },
   {
    "i": "Preparación para endoscopia o colonoscopia (mejorar la visión de la mucosa) (uso fuera de etiqueta)",
-   "a": "Se agrega a la preparación o al agua de lavado según el protocolo del servicio de endoscopia (sin verificar).",
-   "f": "Sin verificar"
+   "a": "Se agrega a la preparación intestinal por vía oral. En el metaanálisis de 38 ensayos (Cao 2022), la simeticona mejoró la limpieza (Boston ≥6) y redujo espuma, burbujas y distensión, sobre todo con dosis de 320 mg o más o con preparación en dosis única; no cambió de forma global la tasa de detección de adenomas. Otro metaanálisis (Moolla 2019, 16 ensayos) halló beneficio con PEG en dosis única pero no con dosis dividida. Dosis práctica: 320 mg o más VO junto con la última toma de la preparación, o según el protocolo del servicio de endoscopia.",
+   "f": "Metaanálisis Cao 2022 (J Dig Dis) y Moolla 2019 (Surg Endosc), PubMed"
   }
  ],
  "aj": {
@@ -103,7 +103,7 @@
   "Revisa la concentración de las gotas: varía entre marcas."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -117,7 +117,22 @@
    "t": "Simethicone Dosage (Drugs.com)",
    "u": "https://drugs.com/dosage/simethicone.html",
    "b": "dosis por edad (no abierta)"
+  },
+  {
+   "t": "Effect of oral simethicone on the quality of colonoscopy: systematic review and meta-analysis (Cao y cols., J Dig Dis 2022)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35075814/",
+   "b": "38 ensayos; mejor limpieza con ≥320 mg o con laxante en dosis única; menos espuma y distensión"
+  },
+  {
+   "t": "Simethicone decreases bloating and improves bowel preparation effectiveness (Moolla y cols., Surg Endosc 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31451919/",
+   "b": "16 ensayos; beneficio con PEG en dosis única, no en dosis dividida"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "Uso local, no se absorbe: no requiere ajuste.",
+  "f": "StatPearls"
+ }
 }

@@ -1,0 +1,181 @@
+{
+ "id": "zidovudina",
+ "n": "Zidovudina",
+ "g": [
+  "Zidovudina",
+  "AZT",
+  "ZDV",
+  "azidotimidina",
+  "Retrovir",
+  "zidovudine"
+ ],
+ "atc": [
+  "J05AF01"
+ ],
+ "cl": "Antirretroviral inhibidor nucleósido de la transcriptasa inversa",
+ "mc": "inti",
+ "us": [
+  "vih",
+  "obstetricia"
+ ],
+ "es": [
+  "infecto",
+  "gineco",
+  "neonato",
+  "pediatria",
+  "medint"
+ ],
+ "via": [
+  "vo",
+  "iv"
+ ],
+ "al": [
+  "neutropenia",
+  "hepatotox"
+ ],
+ "et": "«Zidovudina» viene de azidotimidina (AZT): una timidina con un grupo azido; el sufijo «-vudina» identifica a los análogos de nucleósidos antivirales.",
+ "mech": "Análogo de timidina que las cinasas celulares fosforilan a trifosfato. Compite con la timidina y, al incorporarse al ADN viral, termina la cadena porque le falta el grupo 3'-OH. Inhibe la transcriptasa inversa del VIH-1. Atraviesa bien la placenta (niveles neonatales iguales a los maternos), por eso es el eje de la prevención de la transmisión vertical.",
+ "pk": {
+  "abs": "Oral ≈64 %; pico en 0,5 a 1,5 h; la comida no cambia el AUC",
+  "vm": "0,5 a 3 h en adultos; 3,1 h en neonatos de 0 a 14 días",
+  "met": "Hepático (glucuronidación a GZDV)",
+  "el": "Renal (metabolito)"
+ },
+ "ind": [
+  {
+   "i": "Infección por VIH-1 (siempre en combinación)",
+   "a": "300 mg VO cada 12 h.\nIV (si no puede tomar por boca): 1 mg/kg en 1 h cada 4 h, solo hasta pasar a vía oral.\nFalla renal: depuración <15 mL/min, hemodiálisis o diálisis peritoneal: 100 mg VO cada 6 a 8 h (IV ≈1 mg/kg cada 6 a 8 h).",
+   "p": "4 semanas a <18 años, por peso (no pasar la dosis de adulto):\nPeso | Cada 12 h | Cada 8 h\n4 a <9 kg | 12 mg/kg | 8 mg/kg\n9 a <30 kg | 9 mg/kg | 6 mg/kg\n≥30 kg | 300 mg | 200 mg\nAlternativa por superficie: 480 mg/m²/día (240 mg/m² cada 12 h o 160 mg/m² cada 8 h).",
+   "k": {
+    "lo": 9,
+    "hi": 12,
+    "int": "cada 12 h (12 mg/kg de 4 a <9 kg; 9 mg/kg de 9 a <30 kg)",
+    "maxd": "300 mg por dosis"
+   },
+   "pr": "IV: diluir en DAD 5 % a ≤4 mg/mL; pasar en 1 h, nunca en bolo ni IM. Diluido estable 24 h a temperatura ambiente o 48 h refrigerado (administrar en 8 h a 25 °C como precaución microbiológica).",
+   "f": "Etiqueta Retrovir (ViiV, rev. 06/2023)"
+  },
+  {
+   "i": "Prevención de la transmisión materno-infantil: madre en el parto",
+   "a": "Intraparto IV: 2 mg/kg (peso total) en 1 h de carga y luego 1 mg/kg/h en infusión continua hasta el pinzamiento del cordón.\nAnteparto (esquema de etiqueta, desde la semana 14): 100 mg VO 5 veces al día hasta el trabajo de parto; hoy se usa dentro de un TAR combinado.",
+   "p": "No aplica.",
+   "pr": "Preparar en DAD 5 % a ≤4 mg/mL.",
+   "f": "Etiqueta Retrovir (ViiV, rev. 06/2023)"
+  },
+  {
+   "i": "Recién nacido expuesto al VIH: profilaxis o tratamiento presuntivo",
+   "a": "No aplica.",
+   "p": "Iniciar lo antes posible, idealmente en las primeras 6 h (la etiqueta dice en las primeras 12 h).\nGuía pediátrica (NIH, vía Manual MSD), VO:\nEdad gestacional | Dosis\n≥35 semanas | 4 mg/kg cada 12 h\n30 a <35 semanas | 2 mg/kg cada 12 h; de las 2 a 6 semanas, 3 mg/kg cada 12 h\n<30 semanas | 2 mg/kg cada 12 h; de las 4 a 6 semanas, 3 mg/kg cada 12 h\nBajo riesgo: 2 semanas; alto riesgo: 6 semanas, con lamivudina y nevirapina o raltegravir.\nIV: 75 % de la dosis oral con el mismo intervalo.\nEtiqueta (esquema clásico): 2 mg/kg VO cada 6 h o 1,5 mg/kg IV en 30 min cada 6 h hasta las 6 semanas.",
+   "k": {
+    "lo": 4,
+    "hi": 4,
+    "int": "cada 12 h (≥35 semanas de gestación)",
+    "maxd": "ver tabla por edad gestacional"
+   },
+   "pr": "Jarabe de 10 mg/mL con jeringa graduada de 0,1 mL.",
+   "f": "Guías pediátricas de VIH (NIH, vía Manual MSD 2025); etiqueta Retrovir"
+  }
+ ],
+ "prep": "Frasco IV de 10 mg/mL (20 mL); el tapón tiene látex. Proteger de la luz.",
+ "aj": {
+  "r": "Depuración <15 mL/min o diálisis: 100 mg VO cada 6 a 8 h (IV ≈1 mg/kg cada 6 a 8 h). Sin ajuste con depuración ≥15 mL/min. La diálisis retira poca zidovudina.",
+  "h": "Datos insuficientes para recomendar ajuste; los niveles pueden subir: hemograma más frecuente.",
+  "e": "Indicada para prevenir la transmisión vertical; registrar en el registro de antirretrovirales en el embarazo (etiqueta).",
+  "l": "Las mujeres con VIH no deben amamantar por riesgo de transmisión (etiqueta de EE. UU.).",
+  "g": "Sin ajuste específico; vigilar hemograma y función renal."
+ },
+ "ci": [
+  "Hipersensibilidad grave previa (anafilaxia, Stevens-Johnson) a algún componente"
+ ],
+ "fr": [
+  "Cefalea, malestar, náuseas, anorexia, vómito",
+  "Anemia macrocítica",
+  "Neutropenia"
+ ],
+ "gr": [
+  "Toxicidad hematológica: anemia grave y neutropenia (recuadro)",
+  "Miopatía sintomática con uso prolongado (recuadro)",
+  "Acidosis láctica y hepatomegalia con esteatosis (recuadro)",
+  "Lipoatrofia",
+  "Síndrome de reconstitución inmune"
+ ],
+ "it": [
+  [
+   "Estavudina",
+   "Antagonismo: no combinar"
+  ],
+  [
+   "Ribavirina",
+   "Más anemia y antagonismo: evitar"
+  ],
+  [
+   "Ganciclovir, interferón, otros mielotóxicos",
+   "Más toxicidad hematológica"
+  ],
+  [
+   "Fluconazol, valproato, probenecid, metadona",
+   "Suben el AUC de zidovudina (sin ajuste rutinario)"
+  ],
+  [
+   "Rifampicina",
+   "Baja el AUC ≈47 %"
+  ]
+ ],
+ "mon": [
+  "Hemograma (más frecuente en enfermedad avanzada y en neonatos)",
+  "Suspender si Hb <7,5 g/dL o caída >25 %, o neutrófilos <750/mm³ o caída >50 %, hasta recuperar",
+  "Lactato y transaminasas si hay síntomas",
+  "Carga viral y CD4"
+ ],
+ "pre": "Advertencia en recuadro: toxicidad hematológica, miopatía y acidosis láctica con hepatomegalia. Usar con precaución si los granulocitos están <1.000/mm³ o la Hb <9,5 g/dL. En el recién nacido, revisa la edad gestacional antes de calcular: cambia la dosis.",
+ "com": [
+  "Retrovir (ViiV Healthcare)",
+  "Combinada con lamivudina (Combivir) y con lamivudina y abacavir (Trizivir)"
+ ],
+ "pe": [
+  "Intraparto: 2 mg/kg en 1 h y luego 1 mg/kg/h hasta pinzar el cordón.",
+  "En el neonato ≥35 semanas la dosis es 4 mg/kg cada 12 h.",
+  "La anemia macrocítica es esperable; la neutropenia es la que obliga a suspender."
+ ],
+ "pres": [
+  "Cápsulas de 100 mg",
+  "Tabletas de 300 mg",
+  "Jarabe de 10 mg/mL",
+  "Solución inyectable 10 mg/mL (frasco de 20 mL)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Retrovir (zidovudina), prescribing information (ViiV Healthcare, rev. 06/2023)",
+   "u": "https://rsc-prod.niaid.nih.gov/sites/default/files/RETROVIR-PI%20dated%20June%202023.PDF",
+   "b": "Recuadro, indicaciones, dosis de adultos, niños y neonatos, intraparto IV, ajuste renal y hepático, criterios de suspensión, interacciones, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Antiretroviral dosing for neonates with perinatal HIV exposure (Manual MSD Profesional, con datos de las guías pediátricas de VIH de NIH, 2025)",
+   "u": "https://www.msdmanuals.com/professional/multimedia/table/antiretroviral-dosing-for-neonates-with-perinatal-hiv-exposure",
+   "b": "Dosis neonatal de zidovudina por edad gestacional, duración en bajo y alto riesgo"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 15,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "100 mg VO cada 6 a 8 h; IV cerca de 1 mg/kg cada 6 a 8 h."
+   }
+  ],
+  "hd": "Hemodiálisis: 100 mg VO cada 6 a 8 h; la diálisis retira poca zidovudina.",
+  "dp": "Diálisis peritoneal: 100 mg VO cada 6 a 8 h.",
+  "f": "Etiqueta FDA (Retrovir)"
+ }
+}

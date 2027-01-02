@@ -46,9 +46,9 @@
    "p": "No establecida (etiqueta)."
   },
   {
-   "i": "Profilaxis primaria y secundaria de sangrado variceal en hipertensión portal (uso fuera de etiqueta, según Baveno VII)",
-   "a": "6,25 mg una vez al día y a los 3 días 6,25 mg cada 12 h; máximo 12,5 mg al día (sin verificar). Suspender si la presión sistólica baja de 90 mmHg o hay ascitis refractaria con hipotensión.",
-   "f": "Baveno VII (sin verificar)"
+   "i": "Hipertensión portal clínicamente significativa en cirrosis: prevención de la descompensación, profilaxis primaria del sangrado variceal (preferido sobre la ligadura si hay ascitis o várices de alto riesgo) y secundaria junto con ligadura (uso fuera de etiqueta, según Baveno VII)",
+   "a": "Inicio 6,25 mg VO una vez al día; si lo tolera, subir a 6,25 mg cada 12 h. Dosis meta 12,5 mg al día (revisión de la evidencia de Baveno VII; así se usó en ensayos como el de Kim, de 6,25 a 12,5 mg al día). Algunos ensayos titularon hasta 25 mg al día, con metas de frecuencia de 55 a 60 lpm y presión sistólica >90 mmHg.\nEn ascitis: bajar la dosis o suspender si la presión sistólica persiste <90 mmHg o la PAM <65 mmHg, o si aparece lesión renal aguda tipo síndrome hepatorrenal; reintroducir cuando se recupere la presión. No suspender solo por mejoría si persiste la hipertensión portal.",
+   "f": "Baveno VII (J Hepatol 2022); Turco y col., Liver Int 2023 (dosis meta)"
   }
  ],
  "aj": {
@@ -124,7 +124,7 @@
   "Tabletas 3,125; 6,25; 12,5 y 25 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -133,9 +133,19 @@
    "t": "Etiqueta de carvedilol tabletas (DailyMed, Marlex Pharmaceuticals, dic 2017)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0d55eaa-7869-4d07-a92a-85ea0c598462",
    "b": "indicaciones y dosis en falla cardíaca, posinfarto e hipertensión, renal, hepático, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría, adulto mayor, farmacocinética, presentaciones"
+  },
+  {
+   "t": "de Franchis R et al. Baveno VII - Renewing consensus in portal hypertension (J Hepatol 2022;76:959-974)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/35120736/",
+   "b": "indicaciones de carvedilol en hipertensión portal, profilaxis primaria y secundaria, suspensión con PAS <90 o PAM <65 mmHg o SHR-LRA"
+  },
+  {
+   "t": "Turco L et al. Carvedilol as the new non-selective beta-blocker of choice in patients with cirrhosis and portal hypertension (Liver Int 2023;43:1183-1194)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36897563/",
+   "b": "dosis meta de carvedilol en hipertensión portal: 12,5 mg/día"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Carvedilol»: el sufijo «-olol» marca a los betabloqueadores (de propranolol); «-dilol» se reserva para los que además vasodilatan por bloqueo α1, y «carv-» viene de su núcleo carbazol.",
  "pk": {
   "abs": "Oral ≈25 a 35 % por primer paso; con comida se absorbe más lento y baja la hipotensión ortostática",
@@ -167,5 +177,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático). Los niveles suben con falla renal moderada a grave y no se remueve por hemodiálisis: vigila la función renal en falla cardíaca con presión baja.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

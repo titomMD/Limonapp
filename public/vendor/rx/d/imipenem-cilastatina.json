@@ -106,7 +106,7 @@
    "b": "indicaciones, dosis por sensibilidad, tabla renal, hemodiálisis, dosis pediátricas y neonatales, preparación, estabilidad, contraindicaciones, advertencias, interacciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DH51"
@@ -128,5 +128,38 @@
   "La cilastatina no es antibiótico: impide que la dehidropeptidasa renal destruya el imipenem y protege el túbulo.",
   "Para meningitis o pacientes con riesgo de convulsiones usa meropenem.",
   "No cubre SAMR, Enterococcus faecium, Stenotrophomonas ni gérmenes atípicos."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Sensible: 500 mg cada 6 h o 1 g cada 8 h. Intermedio: 1 g cada 6 h."
+   },
+   {
+    "de": 60,
+    "a": 90,
+    "d": "Sensible: 400 mg cada 6 h o 500 mg cada 6 h. Intermedio: 750 mg cada 8 h."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Sensible: 300 mg cada 6 h o 500 mg cada 8 h. Intermedio: 500 mg cada 6 h."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "Sensible: 200 mg cada 6 h o 500 mg cada 12 h. Intermedio: 500 mg cada 12 h."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No usar salvo que se inicie hemodiálisis en 48 h (etiqueta); considera otro carbapenémico como meropenem.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: la dosis del tramo 15 a 29 mL/min, dada después de la sesión.",
+  "nota": "Dos columnas para germen sensible (opción A u opción B, según la dosis que usarías con función normal). Con falla renal sube el riesgo de convulsiones. Diálisis peritoneal: sin datos suficientes.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

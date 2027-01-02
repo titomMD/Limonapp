@@ -64,7 +64,7 @@
   }
  ],
  "aj": {
-  "r": "No estudiada en insuficiencia renal; la insulina se acumula y aumenta el riesgo de hipoglucemia. Vigila glucometrías con más frecuencia y ajusta la dosis (etiqueta). ADA: dosis menores en insuficiencia renal.",
+  "r": "No estudiada en insuficiencia renal; la insulina se acumula y aumenta el riesgo de hipoglucemia. Vigila glucometrías con más frecuencia y ajusta la dosis (etiqueta). ADA: dosis menores en insuficiencia renal. En hospitalizados con TFG <45 sin diálisis, iniciar con 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia a la mitad (Baldwin 2012).",
   "h": "No estudiada; puede requerir ajuste y monitoreo más frecuente (etiqueta).",
   "e": "Los estudios publicados no muestran asociación clara con desenlaces adversos del desarrollo. La diabetes mal controlada sí tiene riesgos maternos y fetales. Las necesidades de insulina cambian durante el embarazo (etiqueta).",
   "l": "Datos limitados; se considera la necesidad de tratamiento de la madre (etiqueta). La insulina no se absorbe por vía oral en el lactante.",
@@ -134,9 +134,19 @@
    "t": "16. Diabetes Care in the Hospital: Standards of Care in Diabetes 2025 (ADA, Diabetes Care, dic 2024)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/11635037",
    "b": "metas hospitalarias, paso de IV a SC, reducción perioperatoria de la basal"
+  },
+  {
+   "t": "Baldwin D y col. Ensayo aleatorizado de dos dosis de insulina glargina y glulisina por peso en hospitalizados con diabetes tipo 2 e insuficiencia renal (Diabetes Care, 2012; PubMed 22699288)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22699288/",
+   "b": "Con TFG <45 sin diálisis, 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia a la mitad con igual control"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Glargina» viene de la modificación de la cadena de la insulina: glicina (gly) en la posición A21 y dos argininas (arg) añadidas al final de la cadena B. Insulina, del latín insula (isla), por los islotes de Langerhans.",
  "pk": {
   "abs": "SC lenta y prolongada, sin pico pronunciado (más lenta que la NPH)",
@@ -170,5 +180,23 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 45,
+    "d": "Dosis habitual; ajusta con glucometrías."
+   },
+   {
+    "de": 0,
+    "a": 45,
+    "d": "La etiqueta no da cifra: la necesidad de insulina baja y sube el riesgo de hipoglucemia. Hospitalizado con TFG <45 sin diálisis: inicia con 0,25 U/kg/día en total (en vez de 0,5 U/kg/día) y titula con glucometrías (Baldwin 2012)."
+   }
+  ],
+  "hd": "Hemodiálisis: la respuesta a la insulina durante y después de la sesión es muy variable; individualiza el esquema con glucometrías o monitoreo continuo (Hahr y Molitch 2015).",
+  "dp": "Diálisis peritoneal: la glucosa del dializado sube la glucemia; suele servir un esquema basal y bolo (Hahr y Molitch 2015).",
+  "nota": "El riñón depura el 30 a 80 % de la insulina y aporta gluconeogénesis: al caer la TFG se alarga la vida media y baja la dosis necesaria. La etiqueta pide vigilar más la glucemia y ajustar la dosis.",
+  "f": "Etiqueta FDA; Baldwin 2012 (Diabetes Care); Hahr y Molitch 2015"
  }
 }

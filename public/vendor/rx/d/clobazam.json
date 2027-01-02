@@ -1,0 +1,164 @@
+{
+ "id": "clobazam",
+ "n": "Clobazam",
+ "g": [
+  "Clobazam",
+  "Frisium",
+  "Onfi",
+  "Sympazan"
+ ],
+ "atc": [
+  "N05BA09"
+ ],
+ "cl": "Benzodiacepina 1,5 de uso antiepiléptico y ansiolítico",
+ "mc": "gaba_a",
+ "us": [
+  "conv",
+  "ansiedad"
+ ],
+ "es": [
+  "neuro",
+  "pediatria",
+  "psiq"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "depresor_snc",
+  "abuso",
+  "cyp"
+ ],
+ "et": "Contracción de «cloro» y «benzodiazepina»: es una 1,5-benzodiacepina (los nitrógenos del anillo están en las posiciones 1 y 5, no en 1 y 4 como en el diazepam).",
+ "mech": "Modulador alostérico positivo del receptor GABA-A en el sitio de las benzodiacepinas: aumenta la frecuencia de apertura del canal de cloro y la inhibición neuronal. Su metabolito activo, el N-desmetilclobazam, tiene entre una quinta parte y la misma potencia que el fármaco original y una vida media muy larga, por eso el efecto se estabiliza en 1 a 2 semanas.",
+ "pk": {
+  "abs": "Oral; estado estable en ≈5 días (clobazam) y ≈9 días (N-desmetilclobazam)",
+  "vm": "36 a 42 h (clobazam); 71 a 82 h (N-desmetilclobazam)",
+  "met": "Hepático: N-desmetilación por CYP3A4 (y en menor grado CYP2C19 y CYP2B6); el metabolito activo se elimina por CYP2C19"
+ },
+ "ind": [
+  {
+   "i": "Crisis del síndrome de Lennox-Gastaut, tratamiento adyuvante (2 años o más)",
+   "a": "Dosis total diaria según peso (la de >30 kg aplica al adulto):\nMomento | ≤30 kg | >30 kg\nInicio | 5 mg/día | 10 mg/día\nDía 7 | 10 mg/día | 20 mg/día\nDía 14 | 20 mg/día | 40 mg/día\n- Dosis mayores de 5 mg/día se dan en 2 tomas (cada 12 h); 5 mg/día puede ir en una sola toma.\n- No subas más rápido que cada semana: el clobazam tarda ≈5 días y su metabolito ≈9 días en llegar al estado estable.\n- Ancianos, metabolizadores lentos de CYP2C19 y hepatopatía leve a moderada (Child-Pugh 5 a 9): inicia 5 mg/día y titula hasta la mitad de las dosis de la tabla; si hace falta, desde el día 21 puedes llegar a la dosis completa.\n- Suspensión: baja 5 a 10 mg/día cada semana; si aparecen síntomas de abstinencia, vuelve a la dosis previa y baja más despacio.",
+   "p": "2 años o más: la misma tabla por peso (≤30 kg: 5 mg/día, 10 mg/día el día 7 y 20 mg/día el día 14). Tabletas enteras, partidas o trituradas en compota.",
+   "pr": "Con o sin comida. La tableta puede partirse por la ranura o triturarse y mezclarse con compota de manzana.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Epilepsia, tratamiento adyuvante (ficha europea; en EE. UU. solo está aprobado para Lennox-Gastaut)",
+   "a": "Inicio 20 a 30 mg al día; máximo 60 mg al día. Retiro siempre gradual.",
+   "p": "6 años o más: inicio 5 mg al día; mantenimiento habitual 0,3 a 1 mg/kg/día. No se recomienda en menores de 6 años por falta de una presentación adecuada para la edad (ficha UK).",
+   "f": "Ficha técnica Frisium (MHRA, emc 2025)"
+  },
+  {
+   "i": "Ansiedad grave, incapacitante o angustiante, a corto plazo (2 a 4 semanas), sola o con insomnio (ficha europea; no aprobada por la FDA)",
+   "a": "20 a 30 mg al día repartidos en tomas o en una sola toma nocturna. En casos graves hospitalizados se han usado hasta 60 mg al día. Ancianos: 10 a 20 mg al día, empezando bajo y titulando con cuidado. No pases de 4 semanas sin reevaluar y retíralo de forma gradual.",
+   "p": "La ficha solo da dosis pediátrica para la epilepsia.",
+   "f": "Ficha técnica Frisium (MHRA, emc 2025)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste en falla renal leve o moderada. No hay experiencia en falla renal grave ni en enfermedad renal terminal (FDA).",
+  "h": "Child-Pugh 5 a 9: inicia 5 mg/día y titula hasta la mitad de la dosis habitual (dosis completa desde el día 21 si hace falta). Sin recomendación en insuficiencia grave según la FDA; la ficha UK lo contraindica en insuficiencia hepática grave.",
+  "e": "Riesgo de sedación y de síndrome de abstinencia neonatal si se usa al final del embarazo; daño fetal en animales a exposiciones bajas. La ficha UK lo contraindica en el primer trimestre. Registro NAAED de antiepilépticos en el embarazo.",
+  "l": "Pasa a la leche: vigila sedación, mala succión y poca ganancia de peso en el lactante (FDA). La ficha UK lo contraindica en la lactancia.",
+  "g": "Inicia 5 mg/día y titula hasta la mitad de la dosis (FDA); en ansiedad 10 a 20 mg/día (ficha UK)."
+ },
+ "ci": [
+  "Hipersensibilidad al clobazam, a las benzodiacepinas o a los excipientes",
+  "Miastenia gravis",
+  "Insuficiencia respiratoria grave",
+  "Síndrome de apnea del sueño",
+  "Insuficiencia hepática grave",
+  "Primer trimestre del embarazo y lactancia (ficha UK)",
+  "Antecedente de dependencia de alcohol o drogas (ficha UK)"
+ ],
+ "fr": [
+  "Somnolencia y sedación, dependientes de la dosis"
+ ],
+ "gr": [
+  "Depresión respiratoria, coma y muerte combinado con opioides (recuadro)",
+  "Abuso, mal uso y adicción (recuadro)",
+  "Dependencia física y abstinencia grave, incluso convulsiones, con suspensión brusca (recuadro)",
+  "Síndrome de Stevens-Johnson y necrólisis epidérmica tóxica",
+  "DRESS (reacción con eosinofilia y síntomas sistémicos)",
+  "Ideación y conducta suicida (clase antiepiléptica)"
+ ],
+ "it": [
+  [
+   "Opioides",
+   "Depresión respiratoria grave; evita la combinación o usa dosis mínimas"
+  ],
+  [
+   "Alcohol y otros depresores del SNC",
+   "El alcohol sube ≈50 % el pico de clobazam; más sedación"
+  ],
+  [
+   "Inhibidores de CYP2C19 (fluconazol, fluvoxamina, ticlopidina, omeprazol)",
+   "Suben mucho el N-desmetilclobazam; considera bajar la dosis"
+  ],
+  [
+   "Sustratos de CYP2D6",
+   "El clobazam inhibe CYP2D6; pueden necesitar menos dosis"
+  ],
+  [
+   "Anticonceptivos hormonales",
+   "Inductor débil de CYP3A4: pueden perder eficacia; añade un método no hormonal"
+  ]
+ ],
+ "mon": [
+  "Sedación y frecuencia respiratoria, sobre todo con opioides u otros depresores",
+  "Piel (exantema al inicio)",
+  "Ánimo e ideación suicida",
+  "Signos de mal uso o dependencia; retiro gradual"
+ ],
+ "ant": "Flumazenil revierte las benzodiacepinas, pero en pacientes con epilepsia puede desencadenar convulsiones; prioriza el soporte ventilatorio.",
+ "pre": "Advertencia en recuadro (FDA): riesgo de depresión respiratoria grave y muerte con opioides; abuso, mal uso y adicción; dependencia física y abstinencia potencialmente mortal si se suspende de golpe. Retira siempre de forma gradual.",
+ "pres": [
+  "Tabletas 10 mg (ranuradas)",
+  "Tabletas 20 mg (EE. UU.)",
+  "Suspensión oral (EE. UU.)"
+ ],
+ "com": [
+  "Frisium",
+  "Onfi"
+ ],
+ "pe": [
+  "En el Lennox-Gastaut la dosis va por bandas de peso (≤30 kg o >30 kg), no por mg/kg.",
+  "El metabolito activo dura ≈3 días: un cambio de dosis tarda 1 a 2 semanas en verse.",
+  "Los metabolizadores lentos de CYP2C19 acumulan el metabolito: empieza con la mitad."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de clobazam tabletas (DailyMed, Amneal / American Health Packaging, revisada 6/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8fce3252-95f8-4428-9922-5ba308e20177",
+   "b": "dosis por peso en Lennox-Gastaut, ancianos, CYP2C19, hepatopatía, retiro, recuadro, interacciones, farmacocinética, embarazo y lactancia"
+  },
+  {
+   "t": "Ficha técnica Frisium 10 mg tabletas (emc, Atnahs Pharma UK, revisión 8 jul 2025)",
+   "u": "https://www.medicines.org.uk/emc/product/100006/smpc",
+   "b": "ansiedad y epilepsia en adultos, niños desde 6 años, contraindicaciones, vidas medias"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (sin ajuste en falla leve o moderada)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Sin experiencia en falla grave ni ERC terminal (etiqueta): sin cifra, inicia bajo y ajusta según respuesta."
+   }
+  ],
+  "f": "Etiqueta FDA (DailyMed)"
+ }
+}

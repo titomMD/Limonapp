@@ -50,6 +50,19 @@
    "a": "Meta 100 mg al día en 2 tomas. Semana 1: 25 mg en la noche. Semana 2: 25 mg cada 12 h. Semana 3: 25 mg en la mañana y 50 mg en la noche. Semana 4: 50 mg cada 12 h.",
    "p": "12 años o más: igual que el adulto. No aprobado para migraña en menores de 12 años.",
    "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Estado epiléptico refractario, coadyuvante por sonda (uso fuera de etiqueta, según NCS 2012)",
+   "a": "NCS 2012: 200 a 400 mg por sonda nasogástrica o VO; luego 300 a 1.600 mg al día en 2 a 4 tomas. No hay forma IV. Vigila acidosis metabólica hiperclorémica y, si se usa con valproato, hiperamoniemia (Curr Opin Crit Care 2019).",
+   "p": "Revisión pediátrica Rev Neurol 2022: bolo de 5 mg/kg por sonda y luego 5 a 10 mg/kg/día cada 12 h; tope 10 a 25 mg/kg/día. Controla gases, pH y bicarbonato.",
+   "k": {
+    "lo": 5,
+    "hi": 5,
+    "int": "dosis de carga por sonda nasogástrica",
+    "maxd": "mantenimiento 5 a 10 mg/kg/día, tope 10 a 25 mg/kg/día"
+   },
+   "pr": "Por sonda nasogástrica o VO (NCS 2012).",
+   "f": "NCS 2012; Curr Opin Crit Care 2019; Rev Neurol 2022"
   }
  ],
  "aj": {
@@ -114,9 +127,24 @@
    "t": "Etiqueta de topiramato tabletas (DailyMed, Cipla, reempacado por A-S Medication Solutions, abr 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea0bcab1-cfe1-491c-875e-8c865449557e",
    "b": "indicaciones, titulaciones adulta, pediátrica y de migraña, renal, advertencias, interacciones"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Topiramato» alude a su estructura: un derivado sulfamato de la fructopiranosa (azúcar), de ahí «-pira-» (anillo piranosa) y «-mato» (sulfamato).",
  "pk": {
   "abs": "Oral buena, con o sin comida",
@@ -143,5 +171,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 70,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 70,
+    "d": "La mitad de la dosis habitual (inicio y mantenimiento) y titula más lento."
+   }
+  ],
+  "hd": "Hemodiálisis: la remueve 4 a 6 veces más rápido que lo normal; puede requerir dosis suplementaria según la duración y el tipo de diálisis (etiqueta).",
+  "nota": "El corte de la etiqueta es depuración <70 mL/min/1,73 m².",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -1,0 +1,138 @@
+{
+ "id": "pentoxifilina",
+ "n": "Pentoxifilina",
+ "g": [
+  "Pentoxifilina",
+  "Oxpentifilina",
+  "Trental",
+  "Pentoxifylline"
+ ],
+ "atc": [
+  "C04AD03"
+ ],
+ "cl": "Metilxantina hemorreológica (vasodilatador periférico)",
+ "mc": "hemorreologico",
+ "us": [
+  "claudicacion"
+ ],
+ "es": [
+  "cxvasc",
+  "medint",
+  "gastro"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "sangrado",
+  "ajuste_renal"
+ ],
+ "et": "De «penta» (cinco carbonos de la cadena oxohexilo) y «-filina», sufijo de las xantinas como la teofilina.",
+ "mech": "Derivado de xantina que mejora la deformabilidad de los glóbulos rojos, baja la viscosidad de la sangre y la agregación plaquetaria, y así mejora el flujo en la microcirculación de miembros con isquemia crónica.",
+ "pk": {
+  "abs": "Tableta de liberación prolongada: pico en 2 a 4 h",
+  "vm": "0,4 a 0,8 h (metabolitos 1 a 1,6 h)",
+  "met": "Hepático; en hepatopatía el AUC sube ≈6,5 veces",
+  "el": "Renal, como metabolitos; el metabolito V se acumula en falla renal"
+ },
+ "ind": [
+  {
+   "i": "Claudicación intermitente por arteriopatía oclusiva crónica de miembros",
+   "a": "400 mg VO (tableta de liberación prolongada) cada 8 h con las comidas. Si hay efectos digestivos o del SNC, baja a 400 mg cada 12 h; si persisten, suspéndela. El efecto puede verse en 2 a 4 semanas; mantén al menos 8 semanas. Depuración de creatinina <30 mL/min: 400 mg una vez al día. No reemplaza la revascularización.",
+   "f": "Etiqueta FDA (Guideline Central, ANI Pharmaceuticals 2025)"
+  },
+  {
+   "i": "Hepatitis alcohólica grave: NO recomendada",
+   "a": "No indicada. En el ensayo STOPAH (1.103 pacientes) la pentoxifilina no mejoró la mortalidad a 28 días (razón de odds 1,07), ni a 90 días ni a 1 año.",
+   "f": "STOPAH (Thursz et al., N Engl J Med 2015)"
+  }
+ ],
+ "aj": {
+  "r": "Depuración <30 mL/min: 400 mg una vez al día. Precaución en ancianos.",
+  "h": "La etiqueta no da guía; la exposición aumenta mucho (AUC ≈6,5 veces): evítala o vigila de cerca.",
+  "e": "Sin malformaciones en animales y sin estudios humanos adecuados: solo si el beneficio justifica el riesgo.",
+  "l": "Ella y sus metabolitos pasan a la leche; decide entre suspender la lactancia o el fármaco."
+ },
+ "ci": [
+  "Hemorragia cerebral o retiniana reciente",
+  "Intolerancia previa a la pentoxifilina o a otras metilxantinas (cafeína, teofilina, teobromina)"
+ ],
+ "fr": [
+  "Síntomas digestivos y del sistema nervioso dependientes de la dosis (motivo para bajar a 400 mg cada 12 h)"
+ ],
+ "gr": [
+  "Anafilaxia",
+  "Sangrado, con o sin anticoagulantes o antiagregantes",
+  "Angina, hipotensión y arritmias (ocasionales)"
+ ],
+ "it": [
+  [
+   "Warfarina y otros antagonistas de la vitamina K",
+   "Sube el tiempo de protrombina: vigila el INR"
+  ],
+  [
+   "Teofilina",
+   "Sube la teofilina: riesgo de toxicidad"
+  ],
+  [
+   "Cimetidina",
+   "Sube ≈25 % la pentoxifilina"
+  ],
+  [
+   "Ciprofloxacino y fluvoxamina",
+   "Inhibidores de CYP1A2: más exposición"
+  ],
+  [
+   "Antihipertensivos",
+   "Pequeño descenso adicional de la presión"
+  ]
+ ],
+ "mon": [
+  "Hemoglobina y hematocrito si hay riesgo de sangrado",
+  "INR más seguido con warfarina"
+ ],
+ "pre": "Suspende al primer signo de reacción anafiláctica. Vigila el sangrado en pacientes con riesgo.",
+ "pres": [
+  "Tabletas de liberación prolongada 400 mg"
+ ],
+ "com": [
+  "Trental"
+ ],
+ "pe": [
+  "Tómala con comida para reducir los síntomas digestivos."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de pentoxifilina tabletas de liberación prolongada (Guideline Central, ANI Pharmaceuticals, 05/2025)",
+   "u": "https://www.guidelinecentral.com/drug/9ca79c97-e4e5-4297-85eb-7a9b3d8083b5/pentoxifylline",
+   "b": "dosis, reducción por intolerancia, falla renal, contraindicaciones, advertencias, farmacocinética, interacciones"
+  },
+  {
+   "t": "Thursz MR et al. Prednisolone or pentoxifylline for alcoholic hepatitis (STOPAH). N Engl J Med 2015",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25901427/",
+   "b": "sin beneficio en mortalidad en hepatitis alcohólica grave"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "400 mg VO una vez al día."
+   }
+  ],
+  "nota": "El metabolito V se acumula en falla renal.",
+  "f": "Etiqueta FDA (Guideline Central)"
+ }
+}

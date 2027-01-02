@@ -43,16 +43,29 @@
  },
  "ind": [
   {
-   "i": "Estatus epiléptico",
-   "a": "AES 2016 (nivel A): 15 mg/kg IV en dosis única, alternativa de segunda línea (o primera, según la guía, si no hay benzodiacepina). Etiqueta FDA para adultos: crisis agudas 20 a 320 mg IM o IV, repetibles a las 6 h; la velocidad IV en adultos no debe superar 60 mg/min. Niveles terapéuticos de 10 a 25 mcg/mL. Revisión de Curr Opin Crit Care 2019: carga de 20 mg/kg IV y mantenimiento de 1 a 3 mg/kg/día en 2 a 3 tomas.",
-   "p": "Etiqueta FDA: estatus epiléptico 15 a 20 mg/kg IV en 10 a 15 min. Cargas de 15 a 20 mg/kg dan cerca de 20 mcg/mL. Espera el efecto antes de una segunda dosis: la depresión por barbitúrico se suma a la postictal. Esta presentación contiene alcohol bencílico y la etiqueta no la recomienda en neonatos (menores de 1 mes).",
+   "i": "Estatus epiléptico (primera línea si no hay benzodiacepina, y segunda línea)",
+   "a": "Carga:\n- AES 2016 (nivel A en primera línea): 15 mg/kg IV en dosis única; también alternativa de segunda línea.\n- NCS 2012 y Curr Opin Crit Care 2019: 20 mg/kg IV; NCS: a 50 a 100 mg/min y, si sigue, 5 a 10 mg/kg más.\n- Etiqueta FDA: crisis agudas 20 a 320 mg IM o IV, repetibles a las 6 h; la IV en adultos no debe superar 60 mg/min (más lenta que la NCS).\nMantenimiento (Curr Opin Crit Care 2019): 1 a 3 mg/kg/día en 2 a 3 tomas.\nNiveles: 10 a 25 mcg/mL según la etiqueta; en estatus se aceptan 15 a 40 mcg/mL y más (Curr Opin Crit Care 2019). NCS 2012 cita niveles mayores de 100 mcg/mL para retirar el pentobarbital, sin datos para recomendarlo.\nTen lista la vía aérea: la depresión respiratoria y la hipotensión se suman a las de la benzodiacepina.",
+   "p": "Carga:\n- Etiqueta FDA (pauta de la AAP): 15 a 20 mg/kg IV en 10 a 15 min.\n- AES 2016: 15 mg/kg. NCS 2012: 20 mg/kg y 5 a 10 mg/kg más si sigue.\n- Revisión pediátrica Rev Neurol 2022: 15 a 20 mg/kg, máximo 1.000 mg, a no más de 1 mg/kg/min.\nMantenimiento anticonvulsivante (etiqueta, AAP): 4 a 6 mg/kg/día por 7 a 10 días hasta niveles de 10 a 15 mcg/mL, o 10 a 15 mg/kg/día IM o IV.\nEspera el efecto antes de otra dosis: la depresión por barbitúrico se suma a la postictal. Esta presentación lleva alcohol bencílico y la etiqueta no la recomienda en menores de 1 mes.",
    "k": {
     "lo": 15,
     "hi": 20,
-    "int": "IV en 10 a 15 min (etiqueta FDA); no recomendado en menores de 1 mes por el alcohol bencílico"
+    "int": "dosis única de carga IV en 10 a 15 min",
+    "maxd": "1.000 mg (Rev Neurol 2022); 5 a 10 mg/kg adicionales si sigue (NCS)"
    },
-   "f": "Etiqueta FDA (DailyMed) y AES 2016",
-   "pr": "IV lenta, no más de 60 mg/min en adultos, en vena grande y con aspiración (riesgo grave si es intraarterial). IM: no más de 5 mL por sitio. No usar soluciones turbias o con precipitado."
+   "pr": "IV lenta: no más de 60 mg/min en adultos (etiqueta; NCS 2012 admite 50 a 100 mg/min) y no más de 1 mg/kg/min en niños; vena grande y con aspiración (grave si es intraarterial). IM: no más de 5 mL por sitio. No usar soluciones turbias o con precipitado.",
+   "f": "Etiqueta FDA (DailyMed), AES 2016, NCS 2012, Curr Opin Crit Care 2019, Rev Neurol 2022"
+  },
+  {
+   "i": "Convulsiones neonatales, primera línea (uso según guía; la presentación con alcohol bencílico no se recomienda en neonatos)",
+   "a": "No aplica (indicación neonatal).",
+   "p": "ICMR 2020:\n- Carga: 20 mg/kg IV en 15 min; evaluar a los 15 min.\n- Si siguen: 10 mg/kg más IV en 10 min; si no ceden, fenitoína o fosfenitoína, levetiracetam o midazolam.\n- Mantenimiento: empezar 24 h después de la carga si hizo falta más de una carga o más de un fármaco; VO si se puede.\n- Duración: tras 72 h sin crisis, retirar los otros fármacos uno a uno y dejar el fenobarbital; suspenderlo a la semana o al alta si el examen y el EEG son normales.\nCorregir antes hipoglucemia e hipocalcemia. Dosis de mantenimiento (etiqueta, AAP): 4 a 6 mg/kg/día. Preferir presentaciones sin alcohol bencílico.",
+   "k": {
+    "lo": 20,
+    "hi": 20,
+    "int": "dosis única de carga IV en 15 min; 10 mg/kg más si siguen",
+    "maxd": "la guía no fija tope"
+   },
+   "f": "ICMR 2020; etiqueta FDA (DailyMed)"
   },
   {
    "i": "Sedación y premedicación",
@@ -62,7 +75,7 @@
   }
  ],
  "aj": {
-  "r": "Reducir la dosis en insuficiencia renal; dosis altas contraindicadas en nefritis (etiqueta).",
+  "r": "Reducir la dosis en insuficiencia renal; dosis altas contraindicadas en nefritis (etiqueta, sin cifras). Aronoff: TFG <10 mL/min, intervalo cada 12 a 16 h; hemodiálisis, dar la dosis después de la sesión (se remueve); diálisis peritoneal, dosis habitual; TRRC, dosis habitual y medir niveles.",
   "h": "Contraindicado en deterioro marcado de la función hepática; reducir dosis en hepatopatía (etiqueta).",
   "e": "Riesgo de malformaciones congénitas y de sedación o abstinencia neonatal (otras fuentes; no contrastado aquí).",
   "l": "Pasa a la leche; puede sedar al lactante (etiqueta menciona menor interés en lactar).",
@@ -156,15 +169,49 @@
    "b": "fenobarbital 15 mg/kg IV en dosis única; nivel A"
   },
   {
-   "t": "MediSearch (ficha de fenobarbital, origen no verificado)",
-   "u": "https://medisearch.io/share/mMXqqzR5kisVhvBztkLtSz",
-   "b": "dosis neonatales, series de dosis muy altas y niveles; no contrastados"
-  },
-  {
    "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
    "b": "fenobarbital carga 20 mg/kg IV, mantenimiento 1 a 3 mg/kg/día"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
+   "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+   "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure (Aronoff GR y col., Kidney Disease Program, Universidad de Louisville, en línea): fenobarbital",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4539",
+   "b": "intervalo según TFG, dosis en hemodiálisis, diálisis peritoneal y TRRC"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 10,
+    "d": "Dosis habitual (mantenimiento cada 8 a 12 h o una vez al día), guiada por niveles."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Alargar el intervalo a cada 12 a 16 h (Aronoff) y guiarse por niveles. La carga de estatus va completa."
+   }
+  ],
+  "hd": "Hemodiálisis: se remueve en cantidad importante; dar la dosis después de la sesión y medir niveles (Aronoff).",
+  "dp": "Diálisis peritoneal: dosis habitual (Aronoff).",
+  "trrc": "Terapia de reemplazo renal continua: dosis habitual y medir niveles, la remoción puede ser alta (Aronoff).",
+  "nota": "25 a 50 % se elimina sin cambios por orina. La etiqueta pide reducir la dosis en falla renal y contraindica dosis grandes en nefritis; la uremia aumenta la sensibilidad del SNC. Meta de niveles: 15 a 40 mcg/mL.",
+  "f": "Drug Prescribing in Renal Failure (Aronoff, Universidad de Louisville); etiqueta FDA (DailyMed)"
+ }
 }

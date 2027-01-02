@@ -61,9 +61,10 @@
   },
   {
    "i": "Diabetes insípida central, spray nasal 0,1 mg/mL (10 mcg por disparo)",
-   "a": "10 a 40 mcg al día por vía nasal, en 1 a 3 tomas (sin verificar).",
-   "p": "Niños de 3 meses a 12 años: 5 a 30 mcg al día por vía nasal (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "a": "Spray nasal de 10 mcg por disparo (0,1 mL): inicia 10 mcg una vez al día en una fosa nasal; titula hasta 40 mcg una vez al día, o 40 mcg repartidos en 2 o 3 dosis al día. Ajusta según diuresis, sed y sodio.\nNo sirve para dosis menores de 10 mcg ni que no sean múltiplos de 10 mcg; no usar si la absorción nasal está comprometida (rinitis, congestión, cirugía nasal) ni con alteración de la conciencia.",
+   "p": "Desde los 4 años: inicia 10 mcg una vez al día en una fosa nasal; titula hasta 30 mcg una vez al día, o 30 mcg repartidos en 2 dosis (habitual 20 mcg en la mañana y 10 mcg en la noche). Restringe líquidos y vigila el sodio (etiqueta).\nAntes la ficha daba 5 a 30 mcg desde los 3 meses; eso correspondía al tubo rinal, que permite dosis de 5 mcg y no es el spray.",
+   "f": "Etiqueta FDA de desmopresina spray nasal 10 mcg/0,1 mL (DailyMed, Apotex, rev. 9/2022)",
+   "pr": "Cebar la bomba con 4 disparos antes del primer uso y con 1 disparo si no se usó en una semana. Desechar el frasco de 5 mL tras 50 disparos aunque quede líquido (las dosis siguientes pueden ser menores)."
   },
   {
    "i": "Enuresis nocturna primaria (6 años o más)",
@@ -80,12 +81,18 @@
   },
   {
    "i": "Sangrado asociado a antiagregantes (hemorragia intracraneal) o a uremia (uso fuera de etiqueta)",
-   "a": "Hemorragia intracraneal con antiplaquetarios: 0,4 mcg/kg IV dosis única (guía Neurocritical Care Society/SCCM 2016) (sin verificar). Sangrado urémico: 0,3 mcg/kg IV en 15 a 30 min (sin verificar).",
-   "f": "Sin fuente abierta en esta revisión"
+   "a": "Hemorragia intracraneal en paciente con antiagregantes: 0,4 mcg/kg IV en dosis única al confirmar la hemorragia (máximo cerca de 30 mcg), sobre todo si se prevé cirugía; no se repite de rutina. Vigila presión arterial durante la infusión (guía Neurocritical Care Society/SCCM 2016, según revisión de 2025).\nSangrado urémico o antes de procedimiento en enfermedad renal terminal: 0,3 a 0,4 mcg/kg IV en 20 a 30 min o SC, dosis única (cerca de 20 a 30 mcg); se puede repetir a las 24 h con cautela (taquifilaxia). Efecto desde 1 h y dura 6 a 8 h. Restringe líquidos 12 a 24 h después.\nCoagulopatía del trauma con antiagregantes o sospecha de disfunción plaquetaria: 0,3 mcg/kg IV en dosis única temprana.\nOjo: la etiqueta contraindica la desmopresina con depuración <50 mL/min por riesgo de hiponatremia; en uremia el uso es fuera de etiqueta y se basa en estudios y práctica de UCI.",
+   "f": "Revisión World J Crit Care Med 2025 (dosis de UCI y recomendación NCS/SCCM 2016); guía NCS/SCCM 2016",
+   "pr": "Diluir en 50 mL de SSN 0,9 % (10 mL si pesa 10 kg o menos) y pasar en 15 a 30 min. Mide sodio después."
+  },
+  {
+   "i": "Sobrecorrección o prevención de corrección brusca del sodio en hiponatremia crónica (uso fuera de etiqueta, estrategia de rescate o de «clamp»)",
+   "a": "1 a 2 mcg IV o SC cada 6 a 8 h (cerca de 0,01 a 0,02 mcg/kg), junto con control estricto de líquidos; si el sodio sube más de la meta, dar la dosis de inmediato y luego líquidos hipotónicos (DAD 5 %) para bajarlo de nuevo al rango seguro. Mide sodio seriado y diuresis.\nLímites de corrección: no más de 10 mEq/L en 24 h y 8 mEq/L en las 24 h siguientes; 8 mEq/L en 24 h si hay alto riesgo de desmielinización osmótica.",
+   "f": "Revisión World J Crit Care Med 2025; consenso británico de hiponatremia (Eur J Clin Invest 2015)"
   }
  ],
  "aj": {
-  "r": "Contraindicada con depuración <50 mL/min (todas las vías, etiqueta). La vida media sube de unas 3 h a 9 h en falla renal grave.",
+  "r": "Contraindicada con depuración <50 mL/min (todas las vías, etiqueta). La vida media sube de unas 3 h a 9 h en falla renal grave. En sangrado urémico se usa fuera de etiqueta en dosis única (0,3 a 0,4 mcg/kg IV).",
   "h": "Sin estudios; no se metaboliza por CYP450.",
   "e": "Usar solo si es necesaria (diabetes insípida central); no tiene efecto oxitócico relevante a dosis antidiuréticas.",
   "l": "Muy poca cantidad en la leche tras dosis nasal; precaución (etiqueta).",
@@ -153,7 +160,7 @@
   "Si el niño tiene gripe con vómito o diarrea, pausar hasta que se recupere."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -172,9 +179,29 @@
    "t": "MediSearch (pediatría y guías, 28 oct 2026)",
    "u": "https://medisearch.io/share/5Ze194iSMqoZ4qg8F7XAJ7",
    "b": "enuresis: dosis en atención primaria y liofilizado (fuente previa, no reabierta)"
+  },
+  {
+   "t": "Etiqueta de desmopresina acetato spray nasal 10 mcg/0,1 mL (DailyMed, Apotex, rev. 9/2022)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ac423b8-27a6-4cef-4a82-c50bf81b4f49",
+   "b": "dosis nasal en diabetes insípida central en adultos y desde 4 años, cebado, contraindicaciones (depuración <50, hiponatremia)"
+  },
+  {
+   "t": "Haemostasis and beyond: The expanding role of desmopressin in intensive care (World J Crit Care Med 2025)",
+   "u": "https://doi.org/10.5492/wjccm.v14.i4.108370",
+   "b": "dosis en sangrado urémico, hemorragia intracraneal con antiagregantes, trauma, y esquema de rescate o clamp en hiponatremia"
+  },
+  {
+   "t": "Guideline for Reversal of Antithrombotics in Intracranial Hemorrhage (Neurocritical Care Society y SCCM, Neurocrit Care 2016)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/26714677/",
+   "b": "desmopresina 0,4 mcg/kg en hemorragia intracraneal con antiagregantes (dosis tomada de la revisión de 2025)"
+  },
+  {
+   "t": "Grant P y col. The diagnosis and management of inpatient hyponatraemia and SIADH (Eur J Clin Invest 2015)",
+   "u": "https://doi.org/10.1111/eci.12465",
+   "b": "límites de corrección del sodio y uso de DAD 5 % con o sin desmopresina ante sobrecorrección"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H01BA02"
@@ -200,5 +227,22 @@
   ],
   "mas": 0,
   "nota": "No hay tableta oral de 0,1 o 0,2 mg registrada: solo ampolla, spray nasal, gotas sublinguales y liofilizado oral (Minirin Melt 120 µg). La dosis de enuresis de esta ficha corresponde a la tableta; confirmar con el servicio qué presentación se usa. Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 50,
+    "d": "Contraindicada por la etiqueta (todas las vías) por riesgo de hiponatremia y vida media prolongada. Excepción fuera de etiqueta: sangrado urémico o antes de un procedimiento en enfermedad renal terminal, 0,3 a 0,4 mcg/kg IV en 20 a 30 min o SC, dosis única, con restricción de líquidos y control de sodio.",
+    "ev": true
+   }
+  ],
+  "nota": "La vida media sube de unas 3 h a 9 h en falla renal grave.",
+  "f": "Etiqueta FDA de DDAVP inyectable (DailyMed); Haemostasis and beyond (World J Crit Care Med)"
  }
 }

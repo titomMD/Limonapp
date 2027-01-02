@@ -36,7 +36,7 @@
   }
  ],
  "aj": {
-  "r": "Depuración (mL/min) | Dosis\n30 a 89 | Sin ajuste\n15 a 29 | Máximo 40 mg una vez al día\n<15 o diálisis | No estudiado",
+  "r": "Depuración (mL/min) | Dosis\n30 a 89 | Sin ajuste\n15 a 29 | Máximo 40 mg una vez al día\n<15 o diálisis | No estudiado (etiqueta sin dosis)",
   "h": "Child-Pugh A o B: sin ajuste. Child-Pugh C: no estudiado, usar con precaución. Pedir pruebas hepáticas basales.",
   "e": "Datos humanos limitados; en animales sin efectos sobre el desarrollo a exposiciones altas.",
   "l": "Sin datos en leche humana; pasa a la leche de rata. Valorar riesgo y beneficio.",
@@ -86,7 +86,7 @@
    "b": "indicación y advertencia en recuadro, dosis inicial y titulación, meta de ácido úrico, profilaxis de crisis, ajuste renal y hepático, contraindicaciones, advertencias, interacciones, poblaciones especiales, farmacocinética, presentaciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Nombre genérico sin raíz clásica evidente; el sufijo «-stat» se usa para inhibidores enzimáticos (aquí, de la xantina oxidasa), como en «-statina».",
  "pk": {
   "abs": "Oral, al menos 49 % absorbido; pico en 1 a 1,5 h; la comida grasa baja el pico sin cambiar el efecto sobre el ácido úrico",
@@ -113,5 +113,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (40 a 80 mg una vez al día)."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "Máximo 40 mg una vez al día."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No estudiado (ni en diálisis): la etiqueta no da dosis; usar con precaución, como máximo 40 mg al día."
+   }
+  ],
+  "nota": "Depuración 30 a 89 mL/min: sin ajuste (etiqueta).",
+  "f": "Etiqueta FDA (Uloric)"
  }
 }

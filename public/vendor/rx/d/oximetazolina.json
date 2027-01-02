@@ -32,9 +32,10 @@
    "f": "Etiqueta de venta libre (DailyMed, Afrin)"
   },
   {
-   "i": "Epistaxis anterior, como adyuvante de la compresión (uso fuera de etiqueta)",
-   "a": "2 o 3 disparos en la fosa que sangra (o algodón empapado) y compresión digital sostenida de 10 a 15 min (sin verificar).",
-   "f": "Sin fuente verificada en esta revisión"
+   "i": "Epistaxis anterior, como adyuvante de la compresión (uso fuera de etiqueta, según AAO-HNS 2020 y AAFP 2018)",
+   "a": "Primero compresión firme y sostenida del tercio inferior de la nariz por 5 min o más (AAO-HNS 2020); la AAFP indica 10 a 15 min sin soltar. Como adyuvante: rociar oximetazolina directamente en la fosa que sangra o dejar un algodón empapado en oximetazolina, mientras se comprime (AAFP 2018). Si se identifica el sitio, la guía acepta vasoconstrictor tópico, cauterización (con anestesia local) o lubricantes. Si no para, taponamiento (reabsorbible si hay anticoagulación, antiagregación o trastorno de coagulación). La fuente no fija número de disparos.",
+   "f": "AAO-HNS 2020 (Tunkel, PubMed 31910111); AAFP 2018",
+   "p": "La guía AAO-HNS 2020 aplica desde los 3 años; la etiqueta de venta libre pide indicación médica en menores de 6 años."
   }
  ],
  "aj": {
@@ -74,7 +75,7 @@
   "Gotas nasales pediátricas 0,025 % (otros mercados)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -83,9 +84,19 @@
    "t": "Etiqueta de Afrin Original (oximetazolina 0,05 %) (DailyMed, Bayer HealthCare, dic 2025)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89c165ba-3ad5-49b5-a5bb-423dc8e15bad",
    "b": "usos, dosis por edad, límite de 3 días, advertencias, embarazo y lactancia"
+  },
+  {
+   "t": "Tunkel DE y col. Clinical Practice Guideline: Nosebleed (Epistaxis) (AAO-HNS, Otolaryngol Head Neck Surg 2020)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31910111/",
+   "b": "Compresión ≥5 min, vasoconstrictor tópico, taponamiento, cauterización; desde 3 años"
+  },
+  {
+   "t": "Epistaxis: Outpatient Management (American Family Physician, 15 ago 2018)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2018/0815/p240.html",
+   "b": "Oximetazolina en spray o algodón como adyuvante; compresión 10 a 15 min"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pre": "Consultar antes de usar si hay enfermedad cardíaca, hipertensión, diabetes, enfermedad tiroidea o dificultad para orinar por próstata. No más de 3 días: congestión de rebote. Mantener fuera del alcance de los niños; si lo ingieren, buscar ayuda médica de inmediato.",
  "mon": [
   "Días de uso (máximo 3)",
@@ -104,5 +115,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "Uso local, absorción sistémica mínima: no requiere ajuste.",
+  "f": "Etiqueta de Afrin (DailyMed)"
  }
 }

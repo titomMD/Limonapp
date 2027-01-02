@@ -154,7 +154,7 @@
    "b": "dosis pediátrica inicial y máxima"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C09AA03"
@@ -163,5 +163,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 30,
+    "d": "HTA: inicio 5 mg al día. Falla cardíaca o IAM: inicio 2,5 mg al día. Titula hasta máximo 40 mg al día."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Inicio 2,5 mg al día (HTA, falla cardíaca o IAM); titula según presión."
+   }
+  ],
+  "hd": "Hemodiálisis: inicio 2,5 mg al día; la hemodiálisis lo remueve.",
+  "ped": "No se recomienda en niños con filtrado <30 mL/min/1,73 m².",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

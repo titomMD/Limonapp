@@ -55,7 +55,7 @@
  ],
  "aj": {
   "r": "La etiqueta no pide ajuste por función renal. Retiene líquidos: cuidado en ERC con sobrecarga de volumen.",
-  "h": "Pedir transaminasas antes de iniciar. No iniciar si hay enfermedad hepática activa o ALT mayor de 2,5 veces el límite superior (práctica habitual, sin verificar); si aparece daño hepático, suspender y estudiar, y no reiniciar si no hay otra causa.",
+  "h": "Pedir ALT, AST, fosfatasa alcalina y bilirrubina total antes de iniciar; sin control periódico si no hay hepatopatía. Con pruebas basales alteradas, iniciar con cautela. Si hay síntomas de daño hepático, medir pronto; con ALT mayor de 3 veces el límite superior, suspender y estudiar, y no reiniciar si no hay otra causa. Con ALT mayor de 3 veces y bilirrubina total mayor de 2 veces sin otra causa, no reiniciar (riesgo de daño hepático grave) (etiqueta).",
   "e": "Datos humanos limitados. La diabetes mal controlada es un riesgo; en el embarazo se prefiere insulina.",
   "l": "Sin datos en leche humana; pasa a la leche de rata. Se prefiere otra opción.",
   "g": "Más riesgo de edema, insuficiencia cardíaca y fracturas; empezar con 15 mg."
@@ -146,7 +146,17 @@
    "t": "Guía práctica AASLD sobre MASLD (2023)",
    "u": "https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-metabolic-dysfunction-associated-steatotic",
    "b": "guía de referencia sobre MASH (no abierta en detalle)"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático). Retiene líquidos: cuidado en ERC con sobrecarga de volumen y en diálisis.",
+  "f": "Etiqueta FDA (DailyMed); Hahr y Molitch 2015"
+ }
 }

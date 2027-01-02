@@ -42,15 +42,15 @@
  "ind": [
   {
    "i": "Estatus epiléptico y crisis recurrentes graves",
-   "a": "5 a 10 mg (preferible IV lento), repetible cada 10 a 15 min hasta un máximo de 30 mg. Si hace falta, puede repetirse el tratamiento a las 2 a 4 h, teniendo en cuenta los metabolitos activos. IM solo si no hay vía IV. Precaución extrema en enfermedad pulmonar crónica o inestabilidad cardiovascular. AES 2016 (nivel A): 0,15 a 0,2 mg/kg IV, máximo 10 mg por dosis, repetible una vez; es una de las tres primeras opciones (con lorazepam IV y midazolam IM), a los 5 minutos de crisis.",
-   "p": "De 3 meses a 17 años: 0,2 mg/kg (máximo 8 mg) IV lento en 1 min; si hace falta, a los 5 min una segunda dosis de 0,1 mg/kg (máximo 4 mg). AES 2016 (nivel A): 0,15 a 0,2 mg/kg IV, máximo 10 mg, repetible una vez. Por vía rectal, 0,2 a 0,5 mg/kg, máximo 20 mg, en dosis única (nivel B) si no hay vía IV.",
+   "a": "Etiqueta FDA: 5 a 10 mg (preferible IV lento), repetible cada 10 a 15 min hasta un máximo de 30 mg; si hace falta, repetir el esquema a las 2 a 4 h, teniendo en cuenta los metabolitos activos. IM solo si no hay vía IV.\nAES 2016 (nivel A): 0,15 a 0,2 mg/kg IV, máximo 10 mg por dosis, repetible una vez; es una de las tres primeras opciones (con lorazepam IV y midazolam IM) a los 5 min de crisis.\nNCS 2012: 0,15 mg/kg IV, máximo 10 mg, repetible a los 5 min; IV directo hasta 5 mg/min.\nSu efecto anticonvulsivante dura poco por redistribución: sigue siempre con una segunda línea de acción larga. Precaución extrema en enfermedad pulmonar crónica o inestabilidad cardiovascular.",
+   "p": "IV:\n- Etiqueta FDA, de 3 meses a 17 años: 0,2 mg/kg (máximo 8 mg) IV lento en 1 min; si hace falta, a los 5 min 0,1 mg/kg (máximo 4 mg).\n- AES 2016: 0,15 a 0,2 mg/kg IV, máximo 10 mg, repetible una vez. Rev Neurol 2022: 0,15 mg/kg, máximo 10 mg.\nRectal (si no hay vía IV):\n- NCS 2012: 2 a 5 años 0,5 mg/kg; 6 a 11 años 0,3 mg/kg; 12 años o más 0,2 mg/kg.\n- AES 2016: 0,2 a 0,5 mg/kg, máximo 20 mg, dosis única (nivel B).\n- Rev Neurol 2022: 0,3 a 0,5 mg/kg, o 5 mg si pesa menos de 15 kg y 10 mg si más.\nESETT, en menores de 32 kg: dosis adecuada 0,3 mg/kg IV o rectal.",
    "k": {
     "lo": 0.2,
     "hi": 0.2,
     "int": "IV lento en 1 min; segunda dosis a los 5 min de 0,1 mg/kg",
     "maxd": "8 mg la primera dosis"
    },
-   "f": "Etiqueta FDA (DailyMed) y AES 2016",
+   "f": "Etiqueta FDA (DailyMed), AES 2016, NCS 2012, Rev Neurol 2022, ESETT 2019",
    "pr": "IV directo lento, al menos 1 min por cada 5 mg en adultos y en 1 min en el estatus pediátrico, en vena grande. No diluir ni mezclar con otras soluciones (precipita)."
   },
   {
@@ -76,10 +76,15 @@
    "a": "Endoscopia: titula IV hasta el efecto (arrastre del habla); en general 10 mg o menos, hasta 20 mg si no se usa narcótico; si no hay vía IV, 5 a 10 mg IM unos 30 min antes. Reduce el narcótico al menos un tercio. Premedicación quirúrgica: 10 mg IM. Cardioversión: 5 a 15 mg IV, 5 a 10 min antes.",
    "p": "La etiqueta no da dosis pediátrica para estos procedimientos.",
    "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Sedación intermitente en UCI del adulto (uso fuera de etiqueta, según guía SCCM PAD 2013)",
+   "a": "Carga de 5 a 10 mg IV; luego 0,03 a 0,1 mg/kg IV cada 0,5 a 6 h según necesidad. Inicio en 2 a 5 min, pero vida media de 20 a 120 h: se acumula y despierta tarde. Riesgos: depresión respiratoria, hipotensión, flebitis. Meta de sedación ligera o interrupción diaria.",
+   "f": "Guía SCCM PAD 2013 (tabla 6)"
   }
  ],
  "aj": {
-  "r": "Precaución: los metabolitos activos se acumulan (otras fuentes; la etiqueta de la inyección no detalla ajuste renal).",
+  "r": "Sin reducción fija por TFG (Louisville: 100 %), pero si se usa más de unos días reduce la dosis: desmetildiazepam y oxazepam se acumulan. Sin suplemento en diálisis. En ERC terminal puede dar sedación excesiva.",
   "h": "Evita o reduce en cirrosis: la vida media sube mucho (otras fuentes).",
   "e": "Se sugiere mayor riesgo de malformaciones congénitas con tranquilizantes menores en el primer trimestre: evítalo casi siempre en ese periodo. En el parto y al final del embarazo puede causar sedación y abstinencia neonatal.",
   "l": "Pasa a la leche; evita el uso repetido (otras fuentes).",
@@ -159,9 +164,34 @@
    "t": "AES: guía de estatus epiléptico convulsivo, Epilepsy Curr 2016;16:48 (PDF aportado por Esteban), Figura 1 p.58",
    "u": "https://doi.org/10.5698/1535-7597-16.1.48",
    "b": "diazepam IV 0,15 a 0,2 mg/kg (máx. 10 mg) y rectal 0,2 a 0,5 mg/kg (máx. 20 mg)"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Kapur J y col. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT, N Engl J Med 2019;381:2103-2113)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/31774955/",
+   "b": "levetiracetam 60 mg/kg (máx. 4.500 mg), fosfenitoína 20 mg EF/kg (máx. 1.500 mg EF) y valproato 40 mg/kg (máx. 3.000 mg) en 10 min; eficacia similar (45 a 47 %); dosis adecuadas de benzodiacepina previas"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the ICU (SCCM, Crit Care Med 2013;41:263-306)",
+   "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
+   "b": "tabla 6 de sedantes: carga, mantenimiento, inicio y vida media; meta de sedación ligera o interrupción diaria"
+  },
+  {
+   "t": "Diazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4738",
+   "b": "100 % por TFG; reducir si se usa más de unos días por acumulación de metabolitos; sin suplemento en diálisis"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N05BA01"
@@ -178,5 +208,24 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Dosis única o de emergencia: sin cambio (100 %). Uso por más de unos días: reduce la dosis, porque sus metabolitos activos (desmetildiazepam y oxazepam) se acumulan; vigila sedación."
+   }
+  ],
+  "hd": "Hemodiálisis: sin dosis suplementaria.",
+  "dp": "Diálisis peritoneal: sin dosis suplementaria.",
+  "trrc": "Terapia de reemplazo renal continua: dosis habitual (como TFG 10 a 50).",
+  "nota": "En ERC terminal puede causar sedación excesiva y encefalopatía; en uremia baja la unión a proteínas. La fuente no define el grado de falla renal; la app usa 30 mL/min como corte de falla grave.",
+  "f": "Diazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)"
  }
 }

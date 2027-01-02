@@ -38,7 +38,7 @@
   }
  ],
  "aj": {
-  "r": "Responden a dosis menores porque se elimina por riñón. Es dializable: la presión puede subir tras la hemodiálisis.",
+  "r": "Depuración >50 mL/min: cada 8 h; 10 a 50: cada 8 a 12 h; <10: cada 12 a 24 h (referencia de dosificación renal; la etiqueta dice que responden a dosis menores). Es dializable: da la dosis después de la hemodiálisis; la presión puede subir tras la sesión.",
   "h": "Contraindicada en hepatopatía activa (hepatitis aguda, cirrosis activa) y si hubo daño hepático previo por metildopa.",
   "e": "Categoría B; los reportes publicados indican que el riesgo fetal es remoto. Cruza la placenta. Alternativa de ACOG para la hipertensión crónica del embarazo.",
   "l": "Pasa a la leche; precaución (etiqueta). Se considera compatible con la lactancia por la baja dosis que recibe el lactante (otras fuentes). En el posparto se prefiere cambiarla por su riesgo de depresión (otras fuentes).",
@@ -106,9 +106,14 @@
    "t": "Managing Chronic Hypertension in Pregnant Women: ACOG Practice Bulletin 203 (AAFP, 15 dic 2019)",
    "u": "https://www.aafp.org/pubs/afp/issues/2019/1215/p782.html",
    "b": "metildopa como segunda opción en hipertensión crónica del embarazo, hasta 3 g al día"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure, libro de fármacos del adulto (Kidney Disease Program, Universidad de Louisville): metildopa",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4249",
+   "b": "Intervalo por TFG, hemodiálisis, diálisis peritoneal y TRRC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Metildopa» es la dopa (dihidroxifenilalanina) con un grupo metilo en el carbono alfa: alfa-metil-dopa.",
  "pk": {
   "abs": "Oral variable (≈25 a 50 %, otras fuentes)",
@@ -139,5 +144,29 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual, cada 8 h."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "Misma dosis cada 8 a 12 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Misma dosis cada 12 a 24 h."
+   }
+  ],
+  "hd": "Hemodiálisis: se dializa; da la dosis después de la sesión (la presión puede subir tras la diálisis).",
+  "dp": "Diálisis peritoneal: igual que depuración <10 mL/min.",
+  "trrc": "Terapia de reemplazo renal continua: igual que depuración 10 a 50 mL/min, titulando.",
+  "nota": "La etiqueta dice que en falla renal responden a dosis menores; los intervalos vienen de la referencia de dosificación renal.",
+  "f": "Etiqueta FDA (DailyMed); Drug Prescribing in Renal Failure, libro de fármacos del adulto (Kidney Disease Program, Universidad de Louisville)"
  }
 }

@@ -41,9 +41,17 @@
    "f": "Etiqueta FDA de Vimpat (accessdata.fda.gov, abr 2023)"
   },
   {
-   "i": "Estado epiléptico establecido, segunda o tercera línea (uso fuera de etiqueta, según revisión de Curr Opin Crit Care 2019)",
-   "a": "Carga 200 a 400 mg IV; mantenimiento 200 a 300 mg IV cada 12 h. La revisión no da velocidad de infusión; la etiqueta permite 15 min en adultos.",
-   "f": "Curr Opin Crit Care 2019;25:638 (tabla 1)"
+   "i": "Estado epiléptico establecido o refractario, segunda o tercera línea (uso fuera de etiqueta, según NCS 2012)",
+   "a": "Carga: 200 a 400 mg IV (NCS 2012 y Curr Opin Crit Care 2019); NCS: 200 mg en 15 min. Mantenimiento: 200 a 300 mg IV cada 12 h (Curr Opin Crit Care 2019), respetando el tope por función renal o hepática (ver ajustes). Vigila PR, bloqueo AV e hipotensión con ECG. Pocas interacciones. Es útil sobre todo en crisis focales y estatus no convulsivo.",
+   "p": "NCS 2012: sin dosis pediátrica establecida. Revisión pediátrica Rev Neurol 2022: 7 a 10 mg/kg IV (máximo 200 a 400 mg) y luego mantenimiento de 5 a 10 mg/kg/día.",
+   "k": {
+    "lo": 7,
+    "hi": 10,
+    "int": "dosis única de carga IV (Rev Neurol 2022)",
+    "maxd": "200 a 400 mg"
+   },
+   "pr": "Sin diluir o diluida en SSN 0,9 %, DAD 5 % o lactato de Ringer. NCS 2012 pasa 200 mg en 15 min; la etiqueta permite 15 min en adultos y no menos de 30 min en niños.",
+   "f": "NCS 2012; Curr Opin Crit Care 2019; Rev Neurol 2022"
   }
  ],
  "aj": {
@@ -102,9 +110,19 @@
    "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
    "b": "lacosamida en estado epiléptico: carga 200 a 400 mg IV, mantenimiento 200 a 300 mg cada 12 h"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Termina en «-amida» porque la molécula es una amida derivada del aminoácido D-serina (un «aminoácido funcionalizado»); el origen de la primera parte del nombre no está documentado en las fuentes consultadas.",
  "pk": {
   "abs": "Oral ≈100 %, sin efecto de la comida; IV con la misma dosis",
@@ -131,5 +149,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (sin ajuste en falla leve o moderada)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Baja 25 % la dosis máxima (en adultos, máximo 300 mg al día). Titula con cuidado."
+   }
+  ],
+  "hd": "Hemodiálisis: remueve cerca del 50 % en 4 h; considera un suplemento de hasta 50 % de la dosis tras la sesión (etiqueta).",
+  "nota": "Si además hay falla hepática, la etiqueta pide vigilar más y titular con cuidado.",
+  "f": "Etiqueta de Vimpat (FDA)"
  }
 }

@@ -28,10 +28,10 @@
  "ind": [
   {
    "i": "Prevención de la angina de pecho por enfermedad coronaria (no sirve para la crisis aguda)",
-   "a": "Liberación prolongada: 30 mg (media tableta de 60 mg) o 60 mg VO una vez al día al levantarse; tras varios días se puede subir a 120 mg una vez al día; rara vez se necesitan 240 mg. Liberación inmediata: 20 mg VO dos veces al día con 7 h entre dosis (por ejemplo 8 a. m. y 3 p. m.), para dejar un intervalo libre de nitrato (sin verificar).",
+   "a": "Liberación prolongada: 30 mg (media tableta de 60 mg) o 60 mg VO una vez al día al levantarse; tras varios días se puede subir a 120 mg una vez al día; rara vez se necesitan 240 mg.\nLiberación inmediata (tabletas de 10 y 20 mg): 20 mg VO 2 veces al día con 7 h entre dosis (la primera al despertar y la segunda 7 h después), para dejar un intervalo libre de nitrato y evitar tolerancia. En personas de talla muy pequeña se puede iniciar con 5 mg (media tableta de 10 mg) y subir al menos a 10 mg al segundo o tercer día. No se han estudiado bien dosis mayores de 20 mg 2 veces al día. Sin ajuste en ancianos, hepatopatía ni falla renal.",
    "p": "Seguridad y eficacia no establecidas en pediatría (etiqueta).",
    "pr": "No masticar ni triturar la tableta de liberación prolongada; puede partirse por la ranura. Tragar con medio vaso de agua.",
-   "f": "Etiqueta FDA (DailyMed)"
+   "f": "Etiqueta FDA de liberación prolongada (DailyMed); etiqueta FDA de liberación inmediata (Drugs.com)"
   }
  ],
  "aj": {
@@ -71,7 +71,7 @@
   "Tabletas de liberación prolongada 30, 60 y 120 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -80,9 +80,14 @@
    "t": "Etiqueta de isosorbida mononitrato tabletas de liberación prolongada (DailyMed, Major/Torrent, rev. abr 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8cbb364a-bafe-454b-a53f-bd7cd69a5593",
    "b": "indicación, dosis de liberación prolongada, contraindicaciones, advertencias, poblaciones especiales, farmacocinética"
+  },
+  {
+   "t": "Isosorbide mononitrate tablets (liberación inmediata), prescribing information (Drugs.com)",
+   "u": "https://www.drugs.com/pro/isosorbide-mononitrate.html",
+   "b": "Dosis de 20 mg 2 veces al día con 7 h de intervalo, inicio con 5 mg"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Isosorbida» viene de isosorbide, el isómero del sorbitol (alcohol del fruto del serbal, Sorbus) deshidratado; «mononitrato» porque conserva un solo grupo nitrato, el 5-mononitrato, que es el metabolito activo del dinitrato.",
  "pk": {
   "abs": "Biodisponibilidad ≈100 % (sin primer paso). Liberación prolongada: pico a las 3 a 4,5 h",
@@ -108,5 +113,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: la semivida no se alarga y no se acumula en falla renal crónica (etiqueta).",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

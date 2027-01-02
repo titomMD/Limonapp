@@ -11,7 +11,11 @@
  "cl": "Agonista α2 central",
  "mc": "alfa2",
  "us": [
-  "hta"
+  "hta",
+  "crisis_hta",
+  "tdah",
+  "dolor",
+  "opioide_dep"
  ],
  "es": [
   "medint",
@@ -20,7 +24,8 @@
  ],
  "via": [
   "vo",
-  "iv"
+  "iv",
+  "regional"
  ],
  "al": [
   "depresor_snc"
@@ -35,19 +40,26 @@
   },
   {
    "i": "Urgencia hipertensiva sin daño de órgano (uso fuera de etiqueta en la práctica)",
-   "a": "0,1 a 0,2 mg VO y luego 0,1 mg cada hora hasta un total de 0,6 a 0,8 mg (sin verificar). La reducción debe ser gradual en horas a días.",
-   "f": "Práctica clínica (sin verificar)"
+   "a": "Carga oral (Houston, Arch Intern Med 1986): 0,1 a 0,2 mg VO y luego 0,05 a 0,1 mg cada hora hasta llegar a la meta de presión sin comprometer la perfusión, o hasta un total de 0,7 mg; así baja la presión de forma importante en el 93 % de los pacientes. La reducción debe ser gradual (en la urgencia no se busca normalizar de inmediato). Si no se hospitaliza, control ambulatorio en menos de 24 h para ajustar el tratamiento.",
+   "f": "Houston MC, Arch Intern Med 1986 (revisión)"
   },
   {
    "i": "Trastorno por déficit de atención e hiperactividad en niños de 6 a 17 años (tableta de liberación prolongada, otra etiqueta)",
-   "p": "Liberación prolongada: 0,1 mg a la hora de dormir; sube 0,1 mg por semana, con dosis repartidas dos veces al día, hasta 0,4 mg al día (sin verificar).",
+   "p": "Tabletas de liberación prolongada (Kapvay), 6 a 17 años: 0,1 mg a la hora de dormir por 1 semana; subir 0,1 mg al día cada semana hasta la respuesta:\nDosis total | Mañana | Noche\n0,1 mg | nada | 0,1 mg\n0,2 mg | 0,1 mg | 0,1 mg\n0,3 mg | 0,1 mg | 0,2 mg\n0,4 mg | 0,2 mg | 0,2 mg\nMáximo 0,4 mg al día. Para suspender, bajar no más de 0,1 mg cada 3 a 7 días (hipertensión de rebote). En falla renal, dosis inicial según el grado y titular con cautela. No sustituir mg por mg con otras formas de clonidina.",
    "a": "No aplica.",
-   "f": "Etiqueta de clonidina de liberación prolongada (sin verificar)"
+   "f": "Etiqueta FDA de Kapvay (clonidina de liberación prolongada, rev. 8/2016)"
   },
   {
-   "i": "Coadyuvante en abstinencia de opioides o alcohol, sedación en UCI y analgesia epidural del dolor oncológico (usos fuera de etiqueta o de otras presentaciones)",
-   "a": "Abstinencia: 0,1 a 0,2 mg VO cada 6 a 8 h según presión (sin verificar). Epidural (presentación sin preservante): 30 mcg/h en infusión (sin verificar).",
-   "f": "Otras fuentes (sin verificar)"
+   "i": "Dolor oncológico grave que no cede con opioides, sobre todo neuropático (infusión epidural, Duraclon, junto con opioides)",
+   "a": "Inicio 30 mcg/h en infusión epidural continua; ajustar según alivio y efectos adversos (la experiencia con más de 40 mcg/h es limitada). Suspender bajando gradualmente en 2 a 4 días. No se recomienda en dolor obstétrico, posparto ni perioperatorio (hipotensión y bradicardia; advertencia de recuadro).",
+   "p": "Inicio 0,5 mcg/kg/h epidural, ajustado con cautela según la respuesta (etiqueta).",
+   "pr": "Solo presentación sin preservante de 100 mcg/mL para uso epidural; vigilar presión y frecuencia, sobre todo los primeros días.",
+   "f": "Etiqueta FDA de Duraclon (DailyMed, rev. 3/2021)"
+  },
+  {
+   "i": "Coadyuvante en la abstinencia de opioides (uso fuera de etiqueta); también se usa en abstinencia de alcohol y como coadyuvante de sedación en UCI, sin dosis definida en las fuentes revisadas",
+   "a": "Abstinencia de opio (revisión Cochrane 2018, hospitalizados): una dosis diaria total de 0,5 a 0,6 mg VO repartida en el día fue igual de eficaz que 1 a 1,2 mg al día, con mucha menos hipotensión. La buprenorfina es más eficaz que la clonidina para la abstinencia de opioides (Cochrane 2017). Vigilar presión; suspender de forma gradual.",
+   "f": "Cochrane (Rahimi-Movaghar y col., 2018; Gowing y col., 2017)"
   }
  ],
  "aj": {
@@ -98,10 +110,11 @@
  "pres": [
   "Tabletas 0,1; 0,15; 0,2 y 0,3 mg",
   "Ampolla 0,15 mg/mL (Catapresan, otra presentación)",
-  "Tableta de liberación prolongada 0,1 mg (otra etiqueta)"
+  "Tableta de liberación prolongada 0,1 mg (otra etiqueta)",
+  "Ampolla epidural sin preservante 100 mcg/mL (Duraclon, Estados Unidos)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -110,9 +123,34 @@
    "t": "Etiqueta de clonidina clorhidrato tabletas (DailyMed, A-S Medication Solutions, ene 2024)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22fbd302-46b5-4bdc-87e2-fda94cb22530",
    "b": "dosis en hipertensión, retiro, perioperatorio, renal, contraindicaciones, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Houston MC. Treatment of hypertensive emergencies and urgencies with oral clonidine loading and titration (Arch Intern Med 1986;146:586-9)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/3513726/",
+   "b": "carga oral: 0,1 a 0,2 mg y luego 0,05 a 0,1 mg cada hora hasta 0,7 mg"
+  },
+  {
+   "t": "Kapvay (clonidina de liberación prolongada) información de prescripción (FDA, rev. 8/2016)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/022331s013lbl.pdf",
+   "b": "TDAH 6 a 17 años: titulación, tabla de tomas, máximo, retiro, falla renal"
+  },
+  {
+   "t": "Duraclon (clonidina inyectable epidural), etiqueta (DailyMed, rev. 3/2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c126bb8-732a-4949-8754-2f50b5543638",
+   "b": "dolor oncológico epidural: 30 mcg/h, pediatría 0,5 mcg/kg/h, retiro, advertencia de recuadro"
+  },
+  {
+   "t": "Rahimi-Movaghar A et al. Pharmacological therapies for management of opium withdrawal (Cochrane 2018;CD007522)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/29929212/",
+   "b": "clonidina 0,5 a 0,6 mg/día igual de eficaz que 1 a 1,2 mg/día con menos hipotensión"
+  },
+  {
+   "t": "Gowing L et al. Buprenorphine for managing opioid withdrawal (Cochrane 2017;CD002025)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/28220474/",
+   "b": "buprenorfina superior a clonidina o lofexidina en la abstinencia de opioides"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Clonidina» deriva de su estructura química: un anillo de imidazolina unido a una anilina diclorada (2-[(2,6-diclorofenil)imino]imidazolidina); el nombre se acuñó en los años sesenta cuando se probaba como descongestionante nasal.",
  "pk": {
   "abs": "Oral 70 a 80 %; pico a las 1 a 3 h",
@@ -142,5 +180,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles. Inicia con una dosis más baja según el grado de falla y titula con vigilancia estrecha."
+   }
+  ],
+  "hd": "Hemodiálisis: se remueve poco; no requiere dosis suplementaria (etiqueta).",
+  "nota": "La etiqueta no da corte numérico; el corte de 60 mL/min es el convencional de falla renal.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -70,7 +70,7 @@
   }
  ],
  "aj": {
-  "r": "Carga de 1 mg/kg y luego:\n- Opción 1: dosis reducidas cada 8 h según depuración (≤70 mL/min) con el nomograma de la etiqueta.\n- Opción 2: dosis normal con intervalo alargado; si no hay depuración y la creatinina está estable, intervalo en horas ≈ creatinina sérica (mg/dL) × 6.\nNo usar estos métodos durante diálisis; guiar por niveles.",
+  "r": "Carga de 1 mg/kg y luego:\n- Opción 1: dosis reducidas cada 8 h según depuración (≤70 mL/min) con el nomograma de la etiqueta (aprox. dosis habitual dividida por la creatinina sérica).\n- Opción 2: dosis normal con intervalo alargado; si no hay depuración y la creatinina está estable, intervalo en horas ≈ creatinina sérica (mg/dL) × 6.\nDosis única diaria (Hartford, Nicolau 1995): 7 mg/kg; depuración ≥60 mL/min cada 24 h, 40 a 59 cada 36 h, 20 a 39 cada 48 h; luego ajustar con un nivel.\nNo usar estos métodos durante diálisis; guiar por niveles.",
   "h": "Sin ajuste.",
   "e": "Los aminoglucósidos pueden causar daño fetal, incluida sordera congénita; informar el riesgo.",
   "l": "Pasa poco a la leche y casi no se absorbe por vía oral (otras fuentes).",
@@ -151,7 +151,44 @@
    "t": "Etiqueta de tobramicina inyectable (Pfizer Labeling, Hospira, rev. may 2024)",
    "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4635",
    "b": "advertencia en recuadro, indicaciones, dosis adulta, pediátrica, neonatal y en fibrosis quística, ajuste renal, niveles, administración, interacciones, embarazo, farmacocinética"
+  },
+  {
+   "t": "Nicolau DP y col. Experience with a once-daily aminoglycoside program administered to 2,184 adult patients (Antimicrob Agents Chemother 1995;39:650-5, nomograma de Hartford)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/7793867/",
+   "b": "dosis única diaria de 7 mg/kg con intervalo según depuración: ≥60 cada 24 h, 40 a 59 cada 36 h, 20 a 39 cada 48 h"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 70,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 60,
+    "a": 70,
+    "d": "Dosis única diaria: 7 mg/kg cada 24 h (Hartford). Esquema cada 8 h: carga de 1 mg/kg y luego dosis reducidas según el nomograma de la etiqueta (aprox. dosis habitual dividida por la creatinina sérica, cada 8 h), o dosis normal con intervalo ≈ creatinina sérica (mg/dL) × 6 h."
+   },
+   {
+    "de": 40,
+    "a": 60,
+    "d": "Dosis única diaria: 7 mg/kg cada 36 h (Hartford). Esquema convencional: carga de 1 mg/kg y luego dosis habitual dividida por la creatinina cada 8 h, o intervalo ≈ creatinina × 6 h (etiqueta)."
+   },
+   {
+    "de": 20,
+    "a": 40,
+    "d": "Dosis única diaria: 7 mg/kg cada 48 h (Hartford). Esquema convencional: carga de 1 mg/kg y luego dosis habitual dividida por la creatinina cada 8 h, o intervalo ≈ creatinina × 6 h (etiqueta)."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "Fuera del nomograma de dosis única diaria. Carga de 1 mg/kg y luego dosis e intervalo guiados por niveles (etiqueta)."
+   }
+  ],
+  "hd": "Diálisis: los métodos de ajuste de la etiqueta no sirven durante la diálisis (retira 25 a 70 % de la dosis); guía la dosis por niveles.",
+  "nota": "Mide niveles siempre: evita niveles prolongados >12 mcg/mL y valles >2 mcg/mL (etiqueta). El nomograma de Hartford se diseñó para gentamicina y tobramicina con 7 mg/kg y luego se ajusta con un nivel único.",
+  "f": "Etiqueta FDA (Pfizer); Nicolau 1995 (Hartford)"
+ }
 }

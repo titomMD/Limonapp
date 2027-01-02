@@ -61,15 +61,15 @@
   },
   {
    "i": "Hipofosfatemia o aporte en nutrición parenteral cuando no se quiere aportar potasio (fosfato de sodio)",
-   "a": "Nutrición parenteral en adultos: unos 12 a 15 mmol de fósforo por litro de solución con 250 g de dextrosa; más en estados hipermetabólicos. Para hipofosfatemia la etiqueta no da tabla: dosis individual según fósforo, sodio y calcio, infundir lento (sin verificar la tabla por mmol/kg en esta presentación; en la práctica se usa la misma de la etiqueta de fosfato de potasio).",
+   "a": "Nutrición parenteral en adultos: unos 12 a 15 mmol de fósforo por litro de nutrición con 250 g de dextrosa; más en estados hipermetabólicos.\nHipofosfatemia: la etiqueta del fosfato de sodio no da dosis ni velocidad para corregirla (lo confirma la revisión de la FDA). La tabla por fósforo sérico (0,16 a 0,64 mmol/kg, máximo 45 mmol por dosis) es de la etiqueta del fosfato de potasio; usarla con fosfato de sodio es una extrapolación: individualiza según fósforo, sodio y calcio, infunde lento y vigila. Cada 15 mmol de fósforo aportan 20 mEq de sodio.",
    "p": "Lactantes en nutrición parenteral: 1,5 a 2 mmol/kg/día.",
    "pr": "Nunca sin diluir: mezclar en un volumen mayor de líquido. Aporta 4 mEq de sodio por mL: contarlo en el total.",
-   "f": "Etiqueta de fosfato de sodio inyectable (Pfizer/Hospira, rev. 11/2026)"
+   "f": "Etiqueta de fosfato de sodio inyectable (Pfizer/Hospira); revisión de la FDA NDA 212121 (2019)"
   }
  ],
  "prep": "Fosfato de potasio (Estados Unidos): 3 mmol de fósforo y 4,4 mEq de potasio por mL, frasco de 15 mL (45 mmol de fósforo y 66 mEq de potasio). Fosfato de sodio: 3 mmol de fósforo y 4 mEq de sodio por mL. Las presentaciones de otros países pueden traer otra concentración: lee siempre la etiqueta y prescribe en mmol de fósforo, no en mL ni en mEq. Diluido es estable 4 h a temperatura ambiente o 14 días refrigerado.",
  "aj": {
-  "r": "Contraindicado con TFG menor de 30 mL/min/1,73 m² o enfermedad renal terminal. TFG de 30 a menos de 60: iniciar con la dosis más baja y vigilar electrolitos.",
+  "r": "Fosfato de potasio: contraindicado con TFG menor de 30 mL/min/1,73 m² o enfermedad renal terminal. TFG de 30 a menos de 60: iniciar con la dosis más baja y vigilar potasio, fósforo, calcio y magnesio. Fosfato de sodio: su etiqueta pide precaución en insuficiencia renal sin dar cifras.",
   "h": "Sin ajuste específico.",
   "e": "Se usa si hay indicación; vigilar electrolitos.",
   "l": "Compatible.",
@@ -126,7 +126,7 @@
   "En cetoacidosis diabética el fósforo baja con la insulina, pero solo se repone de rutina si es menor de 1 mg/dL o hay síntomas."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -140,7 +140,34 @@
    "t": "Etiqueta de fosfato de sodio inyectable (Pfizer/Hospira, rev. 11/2026)",
    "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4619",
    "b": "concentración, dosis en nutrición parenteral adulto y lactante, dilución, contraindicaciones, falla renal"
+  },
+  {
+   "t": "Revisión multidisciplinaria de la FDA, Potassium Phosphates Injection NDA 212121 (compara con la etiqueta de Sodium Phosphates, Hospira)",
+   "u": "https://www.fda.gov/media/181892/download",
+   "b": "La etiqueta de fosfato de sodio no da dosis para hipofosfatemia; dosis en nutrición parenteral; 4 mEq de sodio por mL"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Fosfato de potasio: inicia en el extremo bajo del rango y vigila potasio, fósforo, calcio y magnesio."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Fosfato de potasio: contraindicado (TFG <30 o enfermedad renal terminal) por riesgo de hiperpotasemia. Si necesitas fósforo IV, el fosfato de sodio se usa con precaución y con controles estrechos (su etiqueta no da cifras).",
+    "ev": true
+   }
+  ],
+  "nota": "Fosfato de sodio: la etiqueta pide precaución en insuficiencia renal sin cifras (el sodio y el fósforo se eliminan por riñón). Ambos traen aluminio, que se acumula con uso prolongado si hay falla renal.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

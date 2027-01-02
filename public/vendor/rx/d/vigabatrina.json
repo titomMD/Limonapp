@@ -1,0 +1,141 @@
+{
+ "id": "vigabatrina",
+ "n": "Vigabatrina",
+ "g": [
+  "Vigabatrina",
+  "Sabril",
+  "Vigadrone",
+  "Vigabatrin"
+ ],
+ "atc": [
+  "N03AG04"
+ ],
+ "cl": "Antiepiléptico inhibidor irreversible de la GABA transaminasa",
+ "mc": "gaba_t",
+ "us": [
+  "conv"
+ ],
+ "es": [
+  "neuro",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "vision",
+  "ajuste_renal"
+ ],
+ "et": "De «vinil-GABA»: es un análogo del GABA con un grupo vinilo (γ-vinil-GABA).",
+ "mech": "Inhibe de forma irreversible la GABA transaminasa, la enzima que degrada el GABA, y así aumenta el GABA cerebral. Como la inhibición es irreversible, el efecto dura más que el fármaco en sangre.",
+ "pk": {
+  "el": "Renal, principalmente (por eso se ajusta por depuración de creatinina)"
+ },
+ "ind": [
+  {
+   "i": "Espasmos infantiles (síndrome de West), monoterapia, 1 mes a 2 años",
+   "a": "No aplica: indicación pediátrica.",
+   "p": "Inicio 50 mg/kg/día en 2 tomas (25 mg/kg cada 12 h). Sube 25 a 50 mg/kg/día cada 3 días hasta un máximo de 150 mg/kg/día (75 mg/kg cada 12 h). Retíralo si no hay beneficio sustancial en 2 a 4 semanas. Retiro: baja 25 a 50 mg/kg cada 3 a 4 días.",
+   "k": {
+    "lo": 25,
+    "hi": 75,
+    "int": "cada 12 h; subir 25 a 50 mg/kg/día cada 3 días",
+    "maxd": "150 mg/kg/día"
+   },
+   "pr": "Polvo: vacía cada sobre de 500 mg en un vaso limpio y disuélvelo en 10 mL de agua fría o a temperatura ambiente (50 mg/mL). Mide con jeringa oral de 3 o 10 mL y da la dosis de inmediato; desecha si la solución no es clara e incolora.",
+   "f": "Etiqueta FDA (DailyMed, Sabril)"
+  },
+  {
+   "i": "Crisis parciales complejas refractarias, tratamiento adyuvante (2 años o más), cuando el beneficio supera el riesgo de pérdida visual",
+   "a": "Inicio 500 mg cada 12 h (1.000 mg/día). Sube 500 mg/día cada semana según respuesta. Dosis recomendada 1.500 mg cada 12 h (3.000 mg/día); 6.000 mg/día no dio más beneficio y sí más efectos adversos. Retíralo si no hay beneficio sustancial en 3 meses. Retiro: baja 1.000 mg/día cada semana.",
+   "p": "2 a 16 años, dosis total diaria en 2 tomas según peso (>60 kg: dosis de adulto):\nPeso | Inicio | Mantenimiento\n10 a 15 kg | 350 mg/día | 1.050 mg/día\n>15 a 20 kg | 450 mg/día | 1.300 mg/día\n>20 a 25 kg | 500 mg/día | 1.500 mg/día\n>25 a 60 kg | 500 mg/día | 2.000 mg/día\nRetiro: baja un tercio de la dosis diaria cada semana durante 3 semanas.",
+   "f": "Etiqueta FDA (DailyMed, Sabril)"
+  }
+ ],
+ "aj": {
+  "r": "Depuración (mL/min) | Ajuste\n>50 a 80 | Baja la dosis 25 %\n>30 a 50 | Baja la dosis 50 %\n>10 a 30 | Baja la dosis 75 %\nLactantes con falla renal: la etiqueta no da guía."
+ },
+ "ci": [
+  "La etiqueta no lista contraindicaciones"
+ ],
+ "fr": [
+  "Somnolencia y fatiga",
+  "Aumento de peso",
+  "Edema (adultos)"
+ ],
+ "gr": [
+  "Pérdida visual permanente del campo visual (recuadro), que puede aparecer en cualquier momento y aumenta con la dosis y la exposición acumulada",
+  "Anomalías en la resonancia de lactantes (edema intramielínico)",
+  "Ideación y conducta suicida",
+  "Anemia",
+  "Neuropatía periférica (adultos)"
+ ],
+ "it": [
+  [
+   "Fenitoína",
+   "La vigabatrina puede bajar moderadamente la fenitoína total; ajusta si hace falta"
+  ]
+ ],
+ "mon": [
+  "Evaluación visual por oftalmología al inicio (en las primeras 4 semanas), al menos cada 3 meses y 3 a 6 meses después de suspender",
+  "Respuesta clínica: suspende si no hay beneficio en 2 a 4 semanas (espasmos) o 3 meses (crisis parciales)",
+  "Ánimo e ideación suicida"
+ ],
+ "pre": "Advertencia en recuadro: pérdida visual permanente; no hay dosis sin riesgo y el paciente no suele notarla hasta que es grave. En EE. UU. solo se dispensa por un programa restringido (REMS).",
+ "pres": [
+  "Tabletas 500 mg",
+  "Polvo para solución oral, sobres de 500 mg"
+ ],
+ "com": [
+  "Sabril"
+ ],
+ "pe": [
+  "Usa la menor dosis y el menor tiempo posibles por el riesgo visual acumulado.",
+  "En espasmos infantiles la respuesta se juzga rápido: 2 a 4 semanas."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Sabril tabletas y polvo para solución oral (DailyMed, revisada 10/2021)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a88ac1b4-e2c9-45c0-b321-4785902172e3",
+   "b": "dosis en espasmos infantiles y crisis parciales, tabla pediátrica, ajuste renal, retiro, preparación, recuadro de pérdida visual, advertencias"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 80,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 50,
+    "a": 80,
+    "d": "Baja la dosis 25 %."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Baja la dosis 50 %."
+   },
+   {
+    "de": 10,
+    "a": 30,
+    "d": "Baja la dosis 75 %."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "La etiqueta no da cifra por debajo de 10 mL/min: ajusta según respuesta y vigila toxicidad."
+   }
+  ],
+  "ped": "Lactantes con falla renal: la etiqueta no da guía.",
+  "nota": "Se elimina casi toda sin cambios por el riñón.",
+  "f": "Etiqueta de Sabril (DailyMed)"
+ }
+}

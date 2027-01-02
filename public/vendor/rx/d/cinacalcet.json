@@ -1,0 +1,147 @@
+{
+ "id": "cinacalcet",
+ "n": "Cinacalcet",
+ "g": [
+  "Cinacalcet",
+  "Mimpara",
+  "Sensipar",
+  "Calcimimético"
+ ],
+ "atc": [
+  "H05BX01"
+ ],
+ "cl": "Calcimimético (modulador alostérico del receptor sensor de calcio)",
+ "mc": "calcimimetico",
+ "us": [
+  "erc_mineral",
+  "electrolitos"
+ ],
+ "es": [
+  "nefro",
+  "endo",
+  "medint",
+  "cirugia",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "cyp",
+  "qt",
+  "convulsiones"
+ ],
+ "et": "Nombre formado con «calc-», de calcio, por ser un calcimimético: imita al calcio sobre su receptor.",
+ "mech": "Se une al receptor sensor de calcio de las células paratiroideas y lo hace más sensible al calcio extracelular: la glándula 'cree' que hay más calcio del que hay y libera menos PTH. Al bajar la PTH bajan el calcio y el fósforo séricos. En la ERC en diálisis la retención de fósforo, la falta de calcitriol y la hipocalcemia estimulan sin freno la paratiroides (hiperparatiroidismo secundario), con enfermedad ósea y calcificación vascular; el cinacalcet frena esa glándula sin aportar calcio ni vitamina D. Por el mismo mecanismo controla la hipercalcemia del carcinoma de paratiroides y del hiperparatiroidismo primario no operable.",
+ "pk": {
+  "abs": "VO; la comida aumenta la exposición (un 50 a 80 %), por eso se toma con alimentos; pico a las 2 a 6 h",
+  "vm": "Inicial unas 6 h; terminal 30 a 40 h; estado estable en 7 días",
+  "met": "Hepático por CYP3A4, CYP2D6 y CYP1A2; es inhibidor potente de CYP2D6",
+  "el": "Metabolitos inactivos: 80 % por orina y 15 % por heces; la diálisis no lo remueve (93 a 97 % unido a proteínas)"
+ },
+ "ind": [
+  {
+   "i": "Hiperparatiroidismo secundario en ERC en diálisis (adultos)",
+   "a": "Inicio 30 mg VO una vez al día con la comida o justo después. Titula no más seguido que cada 2 a 4 semanas en la secuencia 30 → 60 → 90 → 120 → 180 mg una vez al día (máximo 180 mg/día) hasta PTHi de 150 a 300 pg/mL.\nControles: calcio y fósforo dentro de la primera semana tras iniciar o cambiar la dosis; PTHi 1 a 4 semanas después (al menos 12 h después de la dosis); en mantenimiento, calcio mensual.\nCalcio bajo: si está entre 7,5 y 8,4 mg/dL o hay síntomas, usa quelantes con calcio o esteroles de vitamina D; si baja de 7,5 mg/dL (o los síntomas siguen y no se puede subir la vitamina D), suspende hasta que llegue a 8,0 mg/dL o ceda la clínica y reinicia en la dosis inmediatamente menor. PTHi <150 pg/mL: reduce el cinacalcet o la vitamina D, o suspende.\nSi viene de etelcalcetida: suspéndela al menos 4 semanas antes y empieza con 30 mg al día si el calcio corregido está en el límite inferior normal o más.",
+   "p": "No aprobado en niños por la FDA (hubo una muerte por hipocalcemia grave en un ensayo pediátrico). En Europa (Mimpara) desde los 3 años en diálisis no controlados con el manejo estándar: inicio ≤0,20 mg/kg una vez al día según peso seco (10 a <12,5 kg: 1 mg; 12,5 a <25 kg: 2,5 mg; 25 a <50 kg: 5 mg; 50 a <75 kg: 10 mg; ≥75 kg: 15 mg). Subir por los escalones disponibles no más seguido que cada 4 semanas; máximo 2,5 mg/kg/día y 180 mg/día. PTHi 100 a <150 pg/mL: bajar un escalón; <100 pg/mL: suspender. Calcio en la primera semana y luego semanal; suspender si el calcio corregido está en el límite inferior o hay síntomas, y reiniciar un escalón abajo.",
+   "k": {
+    "lo": 0.2,
+    "hi": 0.2,
+    "int": "una vez al día (dosis de inicio máxima; usar la tabla por peso seco)",
+    "maxd": "2,5 mg/kg/día y 180 mg/día"
+   },
+   "pr": "Tragar entera con comida o justo después; no partir, masticar ni triturar la tableta. Los granulados pediátricos se esparcen sobre comida.",
+   "f": "Etiqueta FDA (DailyMed); ficha técnica de Mimpara (emc)"
+  },
+  {
+   "i": "Hipercalcemia por carcinoma de paratiroides; hipercalcemia por hiperparatiroidismo primario cuando no se puede operar",
+   "a": "Inicio 30 mg VO cada 12 h. Titula cada 2 a 4 semanas: 30 mg cada 12 h → 60 mg cada 12 h → 90 mg cada 12 h → 90 mg 3 o 4 veces al día, hasta normalizar el calcio. Máximo 90 mg 4 veces al día (360 mg/día). Calcio dentro de la primera semana tras iniciar o cambiar la dosis y, en mantenimiento, cada 2 meses.",
+   "p": "No establecido en niños.",
+   "pr": "Con comida.",
+   "f": "Etiqueta FDA (DailyMed)"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste. No indicado en ERC que no está en diálisis (más riesgo de hipocalcemia).",
+  "h": "Hepatopatía moderada y grave aumentan la exposición 2,4 y 4,2 veces: vigila de cerca calcio, fósforo y PTHi al titular.",
+  "e": "Datos humanos insuficientes; en ratas hubo pérdida de crías con hipocalcemia materna.",
+  "l": "Sin datos en leche humana (sí pasa a la leche de rata); decide con la madre el balance riesgo beneficio.",
+  "g": "Sin ajuste específico."
+ },
+ "ci": [
+  "Iniciar con calcio sérico por debajo del límite inferior normal"
+ ],
+ "fr": [
+  "Náuseas y vómito (los más frecuentes)",
+  "Diarrea",
+  "Hipocalcemia",
+  "Espasmos musculares",
+  "Mareo, cefalea",
+  "Hipotensión"
+ ],
+ "gr": [
+  "Hipocalcemia grave (parestesias, tetania, convulsiones, QT largo, arritmias ventriculares; muertes, también en niños)",
+  "Convulsiones",
+  "Sangrado digestivo alto",
+  "Empeoramiento de falla cardíaca e hipotensión",
+  "Enfermedad ósea adinámica si la PTHi queda <100 pg/mL"
+ ],
+ "it": [
+  [
+   "Inhibidores fuertes de CYP3A4 (ketoconazol, itraconazol)",
+   "Suben el cinacalcet (ketoconazol +127 %); ajusta la dosis y vigila PTH y calcio al iniciarlos o suspenderlos"
+  ],
+  [
+   "Sustratos de CYP2D6 (flecainida, tricíclicos, metoprolol, carvedilol)",
+   "El cinacalcet los sube (desipramina +264 %); ajusta sobre todo los de margen estrecho"
+  ],
+  [
+   "Otros fármacos que bajan el calcio (etelcalcetida, otros calcimiméticos)",
+   "Hipocalcemia grave; no combinar"
+  ]
+ ],
+ "mon": [
+  "Calcio y fósforo en la primera semana tras cada cambio; luego mensual (diálisis) o cada 2 meses (carcinoma o primario)",
+  "PTHi 1 a 4 semanas tras cada cambio, al menos 12 h después de la dosis",
+  "QT y calcio en quienes tienen QT largo o riesgo de arritmia",
+  "Signos de sangrado digestivo"
+ ],
+ "ant": "No hay antídoto; en sobredosis la diálisis no sirve. Trata la hipocalcemia con calcio.",
+ "pre": "Vigila la hipocalcemia y educa al paciente sobre sus síntomas. No lo combines con otros calcimiméticos. Precaución en epilepsia, QT largo, falla cardíaca y riesgo de sangrado digestivo (gastritis, úlcera, vómito intenso).",
+ "pres": [
+  "Tabletas de 30 mg, 60 mg y 90 mg",
+  "Granulado en cápsulas para abrir de 1 mg, 2,5 mg y 5 mg (uso pediátrico en Europa)"
+ ],
+ "com": [
+  "Mimpara",
+  "Sensipar"
+ ],
+ "pe": [
+  "Se toma con comida: la comida aumenta su absorción.",
+  "Meta en diálisis: PTHi 150 a 300 pg/mL; si baja de 150, reduce.",
+  "Es inhibidor potente de CYP2D6: revisa betabloqueadores, tricíclicos y flecainida."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de cinacalcet tabletas (DailyMed, Bryant Ranch Prepack, revisión mar 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0604423-af02-46dd-b38b-8e0937517304",
+   "b": "indicaciones, dosis y titulación en diálisis y en hipercalcemia, manejo de hipocalcemia, hepatopatía, contraindicación, advertencias, interacciones, farmacocinética, embarazo y lactancia"
+  },
+  {
+   "t": "Ficha técnica de Mimpara granulado (cinacalcet) (Amgen, emc Reino Unido, revisión ene 2021)",
+   "u": "https://www.medicines.org.uk/emc/product/10631/smpc",
+   "b": "indicación pediátrica desde los 3 años, dosis de inicio por peso seco, titulación, máximo y reglas de suspensión por calcio y PTH"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (eliminación hepática). No está indicado en ERC que no está en diálisis por más riesgo de hipocalcemia.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
+}

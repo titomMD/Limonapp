@@ -53,15 +53,15 @@
    "f": "Etiqueta FDA (CellCept, jul 2026)"
   },
   {
-   "i": "Nefritis lúpica proliferativa (clases III y IV ± V): inducción y mantenimiento (uso fuera de etiqueta, según KDIGO 2024 y EULAR 2023)",
-   "a": "Inducción: 2 a 3 g al día VO divididos cada 12 h (por ejemplo 1 a 1,5 g cada 12 h) por unos 6 meses, con corticoide (y en esquemas combinados con belimumab o un inhibidor de calcineurina).\nMantenimiento: 1 a 2 g al día por al menos 3 años en total (sin verificar en la guía original).",
-   "p": "Lupus pediátrico: 600 mg/m² cada 12 h, máximo 3 g al día (sin verificar).",
-   "f": "KDIGO 2024 y EULAR 2023 (sin abrir aquí; sin verificar)"
+   "i": "Nefritis lúpica proliferativa (clases III y IV ± V): inducción y mantenimiento (uso fuera de etiqueta, según KDIGO 2024)",
+   "a": "Inducción: micofenolato mofetilo 1 a 1,5 g VO cada 12 h (o micofenolato sódico 0,72 a 1,08 g cada 12 h) por al menos 6 meses, con pulsos de metilprednisolona y prednisona en reducción (también en esquemas combinados con belimumab o con voclosporina o tacrolimus a dosis reducida de micofenolato).\nMantenimiento temprano: cerca de 750 a 1.000 mg VO cada 12 h (KDIGO 2024, punto de práctica 10.2.3.2.3).\nDuración total de la inmunosupresión (inducción más mantenimiento): al menos 36 meses.",
+   "p": "Nefritis lúpica juvenil (consenso CARRA 2012): 600 mg/m² por dosis VO cada 12 h, máximo 1.500 mg por dosis; se puede iniciar más bajo y llegar a la dosis meta en 4 semanas. Micofenolato sódico: 400 mg/m² cada 12 h, máximo 1.080 mg por dosis. Suspender o retener si la creatinina sube más del 30 % o los leucocitos bajan de 1.300/mm³. KDIGO 2024: tratar a los niños con esquemas similares a los del adulto.",
+   "f": "KDIGO 2024 nefritis lúpica; consenso CARRA 2012 (Mina, Arthritis Care Res)"
   },
   {
-   "i": "Otras enfermedades autoinmunes como ahorrador de corticoides (enfermedad pulmonar intersticial de la esclerosis sistémica, hepatitis autoinmune, miastenia gravis, vasculitis, dermatomiositis) (uso fuera de etiqueta)",
-   "a": "Habitualmente 1 a 1,5 g VO cada 12 h, subiendo de forma progresiva desde 500 mg cada 12 h para mejorar la tolerancia digestiva (sin verificar).",
-   "f": "Sin fuente abierta (sin verificar)"
+   "i": "Enfermedad pulmonar intersticial de la esclerosis sistémica y otras enfermedades autoinmunes como ahorrador de corticoides (uso fuera de etiqueta)",
+   "a": "Enfermedad pulmonar intersticial de la esclerodermia (ensayo SLS II): dosis meta 1.500 mg VO cada 12 h por 24 meses, subiendo en forma progresiva para mejorar la tolerancia; fue mejor tolerado que la ciclofosfamida oral con eficacia similar.\nEn hepatitis autoinmune, miastenia gravis, vasculitis y dermatomiositis se usa como segunda línea con dosis y escalada que fija el especialista según su guía.",
+   "f": "Ensayo SLS II (Tashkin, Lancet Respir Med 2016)"
   }
  ],
  "aj": {
@@ -136,7 +136,7 @@
   "Micofenolato sódico (otra sal): tabletas gastrorresistentes 180 y 360 mg"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -145,9 +145,24 @@
    "t": "CellCept (micofenolato mofetilo), información de prescripción (FDA, Genentech, revisada 07/2026)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050759s063s065lbl.pdf",
    "b": "indicaciones, dosis de adulto y pediátricas por órgano, preparación IV, falla renal, neutropenia, contraindicaciones, recuadro, embarazo y anticoncepción, lactancia, interacciones, vida media, presentaciones"
+  },
+  {
+   "t": "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis (KDIGO, 2024)",
+   "u": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO_2024_Lupus_Nephritis_Guideline.pdf",
+   "b": "micofenolato 1 a 1,5 g cada 12 h en inducción por ≥6 meses, 750 a 1.000 mg cada 12 h en mantenimiento, duración total ≥36 meses, niños con esquemas similares"
+  },
+  {
+   "t": "Mina R y cols. Consensus treatment plans for induction therapy of proliferative lupus nephritis in juvenile SLE (CARRA). Arthritis Care Res 2012;64:375",
+   "u": "https://doi.org/10.1002/acr.21558",
+   "b": "micofenolato 600 mg/m² cada 12 h (máximo 1.500 mg), sódico 400 mg/m² (máximo 1.080 mg), criterios de suspensión"
+  },
+  {
+   "t": "Tashkin DP y cols. Mycophenolate mofetil versus oral cyclophosphamide in scleroderma-related interstitial lung disease (SLS II). Lancet Respir Med 2016;4:708",
+   "u": "https://doi.org/10.1016/S2213-2600(16)30152-7",
+   "b": "dosis meta 1.500 mg cada 12 h por 24 meses"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "De ácido micofenólico, aislado del hongo Penicillium («myco», hongo, y «fenol» por su anillo fenólico). «Mofetilo» es el éster morfolinoetílico que mejora la absorción.",
  "pk": {
   "abs": "Oral rápida y casi completa; se convierte en ácido micofenólico (activo).",
@@ -181,5 +196,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 25,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 25,
+    "d": "Trasplante renal con falla renal crónica grave, fuera del posoperatorio inmediato: no pasar de 1 g cada 12 h (2 g al día) y vigilar de cerca. Trasplante cardiaco o hepático con falla renal crónica grave: usar solo si el beneficio supera el riesgo."
+   }
+  ],
+  "nota": "Función retardada del injerto renal: sin ajuste, pero vigilar de cerca (el metabolito glucurónido se acumula).",
+  "f": "Etiqueta FDA (CellCept)"
  }
 }

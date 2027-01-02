@@ -36,9 +36,9 @@
   },
   {
    "i": "Prevención del déficit de hierro (niños con factores de riesgo, embarazo)",
-   "a": "Embarazo: suplementar con sales ferrosas es la opción oral preferida; las guías de la OMS usan 30 a 60 mg de hierro elemental al día con ácido fólico (sin verificar en esta revisión).",
+   "a": "Embarazo (OMS): 30 a 60 mg de hierro elemental al día VO más 400 mcg (0,4 mg) de ácido fólico durante todo el embarazo; 60 mg de hierro elemental equivalen a 300 mg de sulfato ferroso heptahidratado. El ácido fólico debe iniciarse lo antes posible, idealmente antes de la concepción.",
    "p": "1 a 2 mg/kg/día de hierro elemental, máximo 30 mg al día (RCH). Prematuros: no lo inicies hasta reponer la vitamina E (AHFS).",
-   "f": "RCH 2023; AHFS; dosis en embarazo sin verificar"
+   "f": "OMS (eLENA, suplementación diaria de hierro y ácido fólico en el embarazo); RCH 2023; AHFS"
   }
  ],
  "aj": {
@@ -93,7 +93,7 @@
   "Gotas y jarabe pediátricos (concentraciones variables: revisa los mg de hierro elemental por mL)"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 0,
   "s": 1
  },
@@ -107,9 +107,14 @@
    "t": "Iron deficiency, guía clínica (Royal Children's Hospital Melbourne, ago 2023)",
    "u": "https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency",
    "b": "dosis pediátricas de prevención y tratamiento, duración, control, indicaciones de hierro IV"
+  },
+  {
+   "t": "Daily iron and folic acid supplementation during pregnancy (OMS, eLENA)",
+   "u": "https://who.int/tools/elena/interventions/daily-iron-pregnancy",
+   "b": "30 a 60 mg de hierro elemental más 400 mcg de ácido fólico al día; equivalencia de 60 mg con 300 mg de sulfato ferroso heptahidratado"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Ferroso» indica hierro en estado de oxidación +2 (Fe2+), del latín «ferrum»; las sales «férricas» son Fe3+ y se absorben peor.",
  "pk": {
   "abs": "10 a 35 % del hierro elemental, mayor cuanto más déficit (otras fuentes); mejor en ayunas",
@@ -137,5 +142,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal. En enfermedad renal crónica, sobre todo en diálisis, el hierro oral se absorbe mal y suele preferirse el hierro IV.",
+  "f": "Sulfato ferroso y sales de hierro (Drugs.com, AHFS)"
  }
 }

@@ -1,0 +1,144 @@
+{
+ "id": "edetato-calcico-disodico",
+ "n": "Edetato cálcico disódico (EDTA cálcico)",
+ "g": [
+  "EDTA cálcico",
+  "CaNa2EDTA",
+  "edetato de calcio disódico",
+  "Calcium Disodium Versenate",
+  "versenato",
+  "quelante de plomo"
+ ],
+ "atc": [
+  "V03AB03"
+ ],
+ "cl": "Quelante de plomo (sal cálcica del EDTA), IV o IM",
+ "mc": "quelante_metales",
+ "us": [
+  "antidoto"
+ ],
+ "es": [
+  "uci",
+  "medint",
+  "pediatria",
+  "famil",
+  "nefro"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "alto_riesgo",
+  "nefrotox",
+  "ajuste_renal"
+ ],
+ "et": "EDTA son las siglas de ácido etilendiaminotetraacético; «edetato» es su sal. La forma cálcica cede su calcio y toma el plomo, que tiene más afinidad por el quelante.",
+ "mech": "El EDTA cálcico intercambia su calcio por plomo (y otros metales divalentes como zinc) y forma un quelato hidrosoluble y estable que se elimina por filtración glomerular. Casi no entra a las células ni al cerebro: saca el plomo del hueso y de los tejidos blandos, y por eso al inicio puede subir el plomo circulante y empeorar la encefalopatía si no se da antes dimercaprol.",
+ "pk": {
+  "abs": "No se absorbe por vía oral; IV o IM",
+  "el": "Renal, por filtración glomerular"
+ },
+ "ind": [
+  {
+   "i": "Plumbemia de 20 a 70 mcg/dL sin síntomas (cuando se decide quelar)",
+   "a": "1.000 mg/m² al día, IV o IM, durante 5 días; luego pausa de 2 a 4 días. Suelen darse 2 ciclos según la gravedad y la tolerancia. Nunca superar la dosis diaria recomendada (recuadro).\nEn niños asintomáticos con plumbemia leve a moderada el quelante de primera línea es el succímero oral (Merck).",
+   "p": "1.000 mg/m² al día (misma dosis por superficie). La vía IM es preferida por algunos en niños pequeños.",
+   "pr": "IV: diluye la dosis diaria en 250 a 500 mL de DAD 5 % o SSN e infúndela en 8 a 12 h. No es compatible con DAD 10 %, anfotericina B ni hidralazina. IM: divide en dosis iguales cada 8 a 12 h y añade lidocaína o procaína para el dolor.",
+   "f": "Etiqueta FDA (Calcium Disodium Versenate)"
+  },
+  {
+   "i": "Intoxicación sintomática por plomo o plumbemia >70 mcg/dL, y encefalopatía por plomo (junto con dimercaprol)",
+   "a": "Encefalopatía (Merck 2025): edetato 1.000 a 1.500 mg/m² al día IV, empezando al menos 4 h después de la primera dosis de dimercaprol (75 mg/m² IM cada 4 h). Combinación durante 5 días, lavado de 3 días y revalorar.\nSintomático sin encefalopatía (Merck): 1.000 mg/m² al día IV con dimercaprol 50 mg/m² IM cada 4 h durante 5 días.\nCon encefalopatía y edema cerebral la etiqueta prefiere la vía IM, porque la infusión IV puede subir la presión intracraneal de forma letal.",
+   "p": "Mismas dosis por m². Los niños con encefalopatía o plumbemia >45 mcg/dL son candidatos a quelación (Merck).",
+   "pr": "Establece diuresis con líquidos IV antes de la primera dosis, pero sin exceso de líquido si hay encefalopatía. Suspende si la orina se detiene.",
+   "f": "Etiqueta FDA; Manual Merck Profesional (abr 2025)"
+  },
+  {
+   "i": "Adulto con nefropatía por plomo (pauta sugerida por la etiqueta)",
+   "a": "Creatinina sérica (mg/dL) | Dosis\n2 a 3 | 500 mg/m² cada 24 h durante 5 días\n3 a 4 | 500 mg/m² cada 48 h, 3 dosis\n>4 | 500 mg/m² una vez por semana\nSe puede repetir a intervalos de un mes.",
+   "f": "Etiqueta FDA"
+  }
+ ],
+ "aj": {
+  "r": "Dosis reducida incluso en enfermedad renal leve previa. Ver la tabla por creatinina en la indicación de nefropatía. Suspende si hay anuria u oliguria grave (etiqueta).",
+  "h": "Contraindicado en hepatitis (etiqueta).",
+  "e": "Categoría B: en ratas, malformaciones solo con 25 a 40 veces la dosis humana, prevenibles con zinc; úsalo solo si es claramente necesario (etiqueta).",
+  "l": "Sin datos en la etiqueta.",
+  "g": "Vigila la función renal."
+ },
+ "ci": [
+  "Anuria",
+  "Enfermedad renal activa",
+  "Hepatitis"
+ ],
+ "fr": [
+  "Dolor en el sitio IM",
+  "Fiebre, escalofríos, mialgias",
+  "Náuseas y vómito"
+ ],
+ "gr": [
+  "Nefrotoxicidad dependiente de la dosis (necrosis tubular), potencialmente mortal",
+  "Aumento letal de la presión intracraneal en encefalopatía con infusión IV",
+  "Arritmias y cambios del EKG durante la infusión IV"
+ ],
+ "it": [
+  [
+   "Dimercaprol",
+   "En la encefalopatía se da primero el dimercaprol y 4 h después el edetato"
+  ],
+  [
+   "DAD 10 %, anfotericina B, hidralazina",
+   "Incompatibles en la misma solución"
+  ]
+ ],
+ "mon": [
+  "Diuresis y creatinina diarias",
+  "Uroanálisis (proteinuria, hematuria, cilindros)",
+  "EKG durante la infusión IV",
+  "Plumbemia al terminar cada ciclo y días después (rebote)",
+  "Estado neurológico y signos de hipertensión intracraneal"
+ ],
+ "ant": "No aplica.",
+ "pre": "Recuadro de la etiqueta: sigue el esquema y nunca superes la dosis diaria recomendada; puede causar toxicidad mortal. En encefalopatía con edema cerebral prefiere la vía IM y evita la infusión rápida. No lo confundas con el edetato disódico (sin calcio), que quela el calcio del paciente y puede causar hipocalcemia grave: verifica que el frasco diga «cálcico». La quelación no reemplaza retirar la fuente de exposición.",
+ "pres": [
+  "Solución inyectable de 200 mg/mL, ampolla de 5 mL (1.000 mg), caja de 5 (Calcium Disodium Versenate)"
+ ],
+ "com": [
+  "Calcium Disodium Versenate"
+ ],
+ "pe": [
+  "La dosis va por superficie corporal (m²), no por kg.",
+  "En la encefalopatía, el orden importa: primero dimercaprol y 4 h después el edetato.",
+  "Revisa la plumbemia días después de terminar: el plomo del hueso rebota."
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Calcium Disodium Versenate (edetate calcium disodium injection), etiqueta FDA (rev. oct 2012)",
+   "u": "https://www.accessdata.fda.gov/spl/data/143830d7-46a5-49a3-b8b2-457a59533008/143830d7-46a5-49a3-b8b2-457a59533008.xml",
+   "b": "recuadro, dosis por m², ciclos, dilución, IM, nefropatía por creatinina, contraindicaciones, embarazo, presentación"
+  },
+  {
+   "t": "Lead Poisoning, Manual Merck Profesional (O'Malley, abr 2025)",
+   "u": "https://www.merckmanuals.com/en-ca/professional/injuries-poisoning/poisoning/lead-poisoning",
+   "b": "pauta de encefalopatía con dimercaprol, secuencia de 4 h, umbrales, succímero"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 0,
+    "d": "La etiqueta ajusta por creatinina sérica, no por depuración. Creatinina <2 mg/dL: dosis habitual, con precaución si hay enfermedad renal leve previa. Nefropatía por plomo en adultos: creatinina 2 a 3 mg/dL, 500 mg/m² cada 24 h por 5 días; 3 a 4 mg/dL, 500 mg/m² cada 48 h, 3 dosis; >4 mg/dL, 500 mg/m² una vez por semana. Se puede repetir al mes. Suspende si hay anuria u oliguria grave."
+   }
+  ],
+  "nota": "Nefrotóxico: vigila diuresis, creatinina y uroanálisis a diario durante el ciclo, y asegura buena diuresis antes de la primera dosis (etiqueta).",
+  "f": "Calcium Disodium Versenate (edetate calcium disodium injection), etiqueta FDA (rev. oct 2012)"
+ }
+}

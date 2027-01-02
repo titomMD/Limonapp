@@ -1,0 +1,127 @@
+{
+ "id": "roflumilast",
+ "n": "Roflumilast",
+ "g": [
+  "Roflumilast",
+  "Daxas",
+  "Daliresp",
+  "Inhibidor de PDE4"
+ ],
+ "atc": [
+  "R03DX07"
+ ],
+ "cl": "Antiinflamatorio oral para EPOC: inhibidor selectivo de la fosfodiesterasa 4",
+ "mc": "inh_pde4",
+ "us": [
+  "asma"
+ ],
+ "es": [
+  "neumo",
+  "medint",
+  "geria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "suicidio",
+  "cyp",
+  "depresion"
+ ],
+ "et": "El sufijo «-milast» es el que la OMS asigna a los inhibidores de la fosfodiesterasa 4 (como apremilast).",
+ "mech": "Inhibe la fosfodiesterasa 4, la enzima que degrada el AMP cíclico en neutrófilos, macrófagos y células epiteliales de la vía aérea. Al subir el AMPc baja la liberación de mediadores inflamatorios y la inflamación neutrofílica típica de la bronquitis crónica. No es broncodilatador: su efecto es reducir exacerbaciones en el EPOC grave con bronquitis crónica, sumado a los broncodilatadores de acción prolongada. Su metabolito N-óxido es activo y dura más.",
+ "pk": {
+  "abs": "VO; con o sin comida",
+  "vm": "Efectiva unas 17 h (roflumilast) y unas 30 h (N-óxido activo); estado estable en 4 a 6 días",
+  "met": "Hepático por CYP3A4 y CYP1A2 a roflumilast N-óxido (activo)",
+  "el": "Metabolitos por orina"
+ },
+ "ind": [
+  {
+   "i": "EPOC grave con bronquitis crónica e historia de exacerbaciones: reducir el riesgo de exacerbaciones",
+   "a": "Mantenimiento: 500 mcg VO una vez al día, con o sin comida. Opción de inicio: 250 mcg una vez al día por 4 semanas y luego 500 mcg, lo que puede reducir los abandonos por efectos adversos; 250 mcg no es dosis terapéutica. No es broncodilatador ni sirve para el broncoespasmo agudo.\nCuándo usarlo (GOLD 2025): considéralo si el FEV1 es <50 %, hay bronquitis crónica y antecedente de exacerbación grave (más beneficio si hubo hospitalización), o si siguen las exacerbaciones con LABA+LAMA y eosinófilos <100/µL (alternativa a la azitromicina). Vigila el peso y úsalo con cautela si hay depresión.",
+   "p": "Seguridad y eficacia no establecidas en niños.",
+   "f": "Etiqueta FDA (DailyMed); GOLD 2025"
+  }
+ ],
+ "aj": {
+  "r": "Sin ajuste descrito en la etiqueta revisada.",
+  "h": "Contraindicado en Child-Pugh B o C. En Child-Pugh A valora riesgo y beneficio.",
+  "e": "Sin estudios humanos; no usar en el trabajo de parto.",
+  "l": "No usar durante la lactancia (probable paso a la leche).",
+  "g": "Vigila peso y ánimo."
+ },
+ "ci": [
+  "Insuficiencia hepática moderada a grave (Child-Pugh B o C)"
+ ],
+ "fr": [
+  "Diarrea (la más frecuente)",
+  "Pérdida de peso",
+  "Náuseas",
+  "Cefalea",
+  "Dolor lumbar",
+  "Insomnio, mareo",
+  "Disminución del apetito"
+ ],
+ "gr": [
+  "Eventos psiquiátricos: depresión, ideación y conducta suicida",
+  "Pérdida de peso importante"
+ ],
+ "it": [
+  [
+   "Inductores fuertes de CYP (rifampicina, fenobarbital, carbamazepina, fenitoína)",
+   "Bajan su efecto: no se recomienda combinarlos"
+  ],
+  [
+   "Inhibidores de CYP3A4 o duales CYP3A4/1A2 (eritromicina, ketoconazol, fluvoxamina, enoxacino, cimetidina)",
+   "Suben la exposición y los efectos adversos"
+  ],
+  [
+   "Anticonceptivos orales con gestodeno y etinilestradiol",
+   "Pueden subir la exposición"
+  ]
+ ],
+ "mon": [
+  "Peso en cada control",
+  "Ánimo, insomnio, ansiedad e ideación suicida",
+  "Frecuencia de exacerbaciones"
+ ],
+ "ant": "No hay antídoto.",
+ "pre": "Pesa al paciente en cada control y evalúa la pérdida de peso inexplicada. En depresión o antecedente de ideas suicidas valora el riesgo antes de iniciar y vigila de cerca.",
+ "pres": [
+  "Tabletas de 250 mcg (solo para el inicio)",
+  "Tabletas de 500 mcg"
+ ],
+ "com": [
+  "Daxas",
+  "Daliresp"
+ ],
+ "pe": [
+  "No es broncodilatador: se suma a LABA+LAMA para reducir exacerbaciones.",
+  "El candidato típico: FEV1 <50 %, tos y expectoración crónicas, exacerbaciones graves.",
+  "La diarrea y la pérdida de peso son la causa habitual de abandono; iniciar con 250 mcg 4 semanas ayuda."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de roflumilast tabletas (DailyMed, Amici Pharma, revisión sep 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb3781ff-5350-4f9a-b247-0b04eb0f2b92",
+   "b": "indicación, dosis de inicio y mantenimiento, contraindicación hepática, advertencias psiquiátricas y de peso, interacciones, reacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "GOLD 2025 Pocket Guide (Global Initiative for Chronic Obstructive Lung Disease, nov 2024)",
+   "u": "https://goldcopd.org/wp-content/uploads/2024/11/Pocket-Guide-2025-v1.0-12Nov2024_WMV-Draft.pdf",
+   "b": "tratamiento inicial por grupos (LABA+LAMA en B y E), algoritmo de seguimiento, cuándo agregar roflumilast o azitromicina"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático; la etiqueta no pide ajuste).",
+  "f": "Etiqueta FDA de roflumilast (DailyMed)"
+ }
+}

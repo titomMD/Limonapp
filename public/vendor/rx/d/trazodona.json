@@ -127,7 +127,7 @@
    "b": "dosis fuera de etiqueta en insomnio y efectos adversos a dosis bajas"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Pico en 1 h en ayunas y 2 h con comida",
   "vm": "Sin dato en la fuente citada; puede acumularse en algunos pacientes",
@@ -154,5 +154,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "No estudiada en falla renal; la etiqueta pide precaución sin cifra. Ajusta según respuesta y sedación."
+   }
+  ],
+  "nota": "Menos de 1 % se excreta sin cambios en la orina. El corte de 60 mL/min es el umbral de enfermedad renal crónica de KDIGO: la fuente pide precaución sin dar cifra.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -54,7 +54,7 @@
   }
  ],
  "aj": {
-  "r": "Puede causar nefritis intersticial y, rara vez, falla renal: mide la función renal antes y de forma periódica; suspende si empeora. Evítala o úsala con cuidado si ya hay daño renal.",
+  "r": "Contraindicada con TFG <30 mL/min/1,73 m² (ficha técnica europea). Puede causar nefritis intersticial y, rara vez, falla renal: mide la función renal antes y de forma periódica; suspende si empeora. La etiqueta FDA pide evitarla o usarla con cuidado si ya hay daño renal.",
   "h": "Se ha descrito falla hepática en pacientes con hepatopatía previa: precaución.",
   "e": "Los datos en humanas no muestran asociación fiable con malformaciones ni abortos; en animales sin daño fetal.",
   "l": "Pasa poco a la leche; vigila diarrea en el lactante.",
@@ -120,9 +120,14 @@
    "t": "Rowasa (mesalazina) suspensión rectal 4 g/60 mL, etiqueta FDA (accessdata.fda.gov, rev. 10/2026)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019618Orig1s035correctedlbl.pdf",
    "b": "dosis y duración en colitis distal, técnica de administración, sulfitos"
+  },
+  {
+   "t": "Ficha técnica Blenix 500 mg comprimidos gastrorresistentes (mesalazina) (CIMA, AEMPS)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/89106/FT_89106.html",
+   "b": "contraindicación con TFG <30 mL/min/1,73 m², monitoreo de la función renal"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Mesalazina (o mesalamina en EE. UU.) viene de «meta-amino-salicílico»: es el ácido 5-aminosalicílico (5-ASA), con un grupo amino en la posición meta del ácido salicílico.",
  "pk": {
   "abs": "Oral 20 a 30 % según la formulación (liberación en íleon terminal y colon); rectal 10 a 30 %",
@@ -157,5 +162,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual. Mide función renal antes de iniciar y de forma periódica; suspende si se deteriora."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicada con TFG <30 mL/min/1,73 m² (ficha técnica europea). La etiqueta FDA no la contraindica pero pide evitarla o usarla con cuidado si ya hay daño renal.",
+    "ev": true
+   }
+  ],
+  "nota": "Puede causar nefritis intersticial y, rara vez, falla renal.",
+  "f": "Ficha técnica CIMA (Blenix); etiqueta FDA (Lialda)"
  }
 }

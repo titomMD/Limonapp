@@ -63,10 +63,28 @@
    "f": "IDSA y ASTMH 2017"
   },
   {
-   "i": "Teniasis intestinal (uso fuera de etiqueta)",
-   "a": "5 a 10 mg/kg VO en dosis única (sin verificar).",
-   "p": "Igual por kg (sin verificar).",
-   "f": "Sin fuente verificada en esta revisión"
+   "i": "Teniasis intestinal (Taenia solium, T. saginata, T. asiatica) (uso fuera de etiqueta, según CDC)",
+   "a": "5 a 10 mg/kg VO en dosis única; 10 mg/kg puede curar más que 5 mg/kg. Alternativas: niclosamida 2 g VO dosis única (no disponible en Estados Unidos) o albendazol 400 mg al día por 3 días (pocos datos). En T. solium pensar en neurocisticercosis si hay síntomas neurológicos: la etiqueta advierte reacción inflamatoria del SNC al tratar a pacientes con cisticercosis cerebral.",
+   "p": "5 a 10 mg/kg VO en dosis única. Niclosamida 50 mg/kg dosis única como alternativa.",
+   "f": "CDC, Clinical Treatment of Taeniasis (dic 2026)",
+   "k": {
+    "lo": 5,
+    "hi": 10,
+    "int": "dosis única",
+    "maxd": "10 mg/kg"
+   }
+  },
+  {
+   "i": "Himenolepiasis (Hymenolepis nana, tenia enana) (uso fuera de etiqueta, según CDC)",
+   "a": "25 mg/kg VO en dosis única. Alternativa: nitazoxanida 500 mg VO cada 12 h por 3 días.",
+   "p": "25 mg/kg VO en dosis única. Nitazoxanida: 12 a 47 meses 100 mg cada 12 h; 4 a 11 años 200 mg cada 12 h, por 3 días.",
+   "k": {
+    "lo": 25,
+    "hi": 25,
+    "int": "dosis única",
+    "maxd": "25 mg/kg"
+   },
+   "f": "CDC, Clinical Care of Hymenolepiasis (dic 2026)"
   }
  ],
  "aj": {
@@ -110,7 +128,7 @@
   "Tabletas 600 mg ranuradas en cuartos"
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -124,9 +142,19 @@
    "t": "Diagnosis and Treatment of Neurocysticercosis: 2017 Clinical Practice Guidelines (IDSA y ASTMH, Am J Trop Med Hyg 2018)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928844",
    "b": "dosis de albendazol y praziquantel en neurocisticercosis, corticoide, cuándo no dar antiparasitario, fondo de ojo, monitoreo"
+  },
+  {
+   "t": "Clinical Treatment of Taeniasis (CDC, revisada dic 2026)",
+   "u": "https://www.cdc.gov/taeniasis/hcp/clinical-care/index.html",
+   "b": "Praziquantel 5 a 10 mg/kg dosis única; niclosamida; albendazol"
+  },
+  {
+   "t": "Clinical Care of Hymenolepiasis (Dwarf Tapeworm) (CDC, revisada dic 2026)",
+   "u": "https://www.cdc.gov/parasites/hymenolepis/health_professionals/",
+   "b": "Praziquantel 25 mg/kg dosis única; nitazoxanida"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Cerca de 80 %; pico en 1 a 3 h; gran primer paso hepático",
   "vm": "0,8 a 1,5 h (más larga en hepatopatía moderada o grave)",
@@ -150,5 +178,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (etiqueta). El 80 % se elimina por orina como metabolitos; la excreción puede ser más lenta, pero no se espera acumulación del fármaco sin cambio.",
+  "f": "Etiqueta FDA de Biltricide (DailyMed)"
  }
 }

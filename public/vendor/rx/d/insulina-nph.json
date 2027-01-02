@@ -55,7 +55,7 @@
   }
  ],
  "aj": {
-  "r": "No estudiado; más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
+  "r": "No estudiada; más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta). Sin reducción fija en la literatura; en hospitalizados con TFG <45 sin diálisis, iniciar con 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia a la mitad (Baldwin 2012).",
   "h": "No estudiado; más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
   "e": "La insulina humana es la de elección en el embarazo; los requerimientos cambian por trimestre (otras fuentes).",
   "l": "Compatible.",
@@ -121,9 +121,19 @@
    "t": "Humulin R U-100, etiqueta FDA (accessdata.fda.gov, feb 2015)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/018780s150lbl.pdf",
    "b": "dosis total diaria habitual de insulina humana 0,5 a 1 U/kg"
+  },
+  {
+   "t": "Baldwin D y col. Ensayo aleatorizado de dos dosis de insulina glargina y glulisina por peso en hospitalizados con diabetes tipo 2 e insuficiencia renal (Diabetes Care, 2012; PubMed 22699288)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22699288/",
+   "b": "Con TFG <45 sin diálisis, 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia a la mitad con igual control"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "NPH significa Neutral Protamine Hagedorn: insulina a pH neutro con protamina, desarrollada por Hans Christian Hagedorn en el laboratorio Nordisk (1946). «Isófana» (del griego isos, igual, y phainein, aparecer) porque insulina y protamina están en proporciones equivalentes, sin exceso de ninguna.",
  "pk": {
   "abs": "SC lenta; pico sérico mediano ≈4 h (1 a 12) y efecto máximo mediano 6,5 h (2,8 a 13) con 0,4 U/kg",
@@ -157,5 +167,23 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 45,
+    "d": "Dosis habitual; ajusta con glucometrías."
+   },
+   {
+    "de": 0,
+    "a": 45,
+    "d": "La etiqueta no da cifra: la necesidad de insulina baja y sube el riesgo de hipoglucemia. Hospitalizado con TFG <45 sin diálisis: inicia con 0,25 U/kg/día en total (en vez de 0,5 U/kg/día) y titula con glucometrías (Baldwin 2012)."
+   }
+  ],
+  "hd": "Hemodiálisis: la respuesta a la insulina durante y después de la sesión es muy variable; individualiza el esquema con glucometrías o monitoreo continuo (Hahr y Molitch 2015).",
+  "dp": "Diálisis peritoneal: la glucosa del dializado sube la glucemia; suele servir un esquema basal y bolo (Hahr y Molitch 2015).",
+  "nota": "El riñón depura el 30 a 80 % de la insulina y aporta gluconeogénesis: al caer la TFG se alarga la vida media y baja la dosis necesaria. La etiqueta no la estudió en falla renal y pide ajustar la dosis y medir más seguido.",
+  "f": "Etiqueta FDA; Baldwin 2012 (Diabetes Care); Hahr y Molitch 2015"
  }
 }

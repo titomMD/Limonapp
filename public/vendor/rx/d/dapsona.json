@@ -1,0 +1,193 @@
+{
+ "id": "dapsona",
+ "n": "Dapsona",
+ "g": [
+  "Dapsona",
+  "diaminodifenilsulfona",
+  "DDS",
+  "dapsone"
+ ],
+ "atc": [
+  "J04BA02"
+ ],
+ "cl": "Sulfona antibacteriana y antiinflamatoria (antileproso)",
+ "mc": "inh_dhps",
+ "us": [
+  "lepra",
+  "vih",
+  "inflam",
+  "parasitos"
+ ],
+ "es": [
+  "derma",
+  "infecto",
+  "medint",
+  "pediatria"
+ ],
+ "via": [
+  "vo"
+ ],
+ "al": [
+  "hemolisis",
+  "neutropenia",
+  "hepatotox"
+ ],
+ "et": "«Dapsona» es una contracción de diaminodifenilsulfona (también llamada DDS por sus siglas).",
+ "mech": "Como las sulfonamidas, compite con el ácido paraaminobenzoico e inhibe la dihidropteroato sintetasa, bloqueando la síntesis de folato de la bacteria (Mycobacterium leprae) o del hongo (Pneumocystis); bacteriostática. Además tiene efecto antiinflamatorio: inhibe la mieloperoxidasa y la quimiotaxis de neutrófilos, por eso sirve en dermatosis neutrofílicas como la dermatitis herpetiforme. Su metabolito hidroxilamina causa metahemoglobinemia y hemólisis.",
+ "pk": {
+  "abs": "Oral rápida y casi completa; pico en 4 a 8 h; meseta tras ≥8 días",
+  "vm": "10 a 50 h (promedio 28 h)",
+  "met": "Hepático: acetilación (varía con el fenotipo acetilador) e hidroxilación (hidroxilamina, tóxica)",
+  "el": "≈85 % por orina como metabolitos"
+ },
+ "ind": [
+  {
+   "i": "Lepra (esquema multimedicamentoso de la OMS)",
+   "a": "Adultos: dapsona 100 mg VO al día + rifampicina 600 mg una vez al mes (supervisada) + clofazimina 300 mg al mes y 50 mg al día. Paucibacilar: 6 meses; multibacilar: 12 meses (tabla de esquemas OMS).\nEsquema de la etiqueta (EE. UU.): 100 mg al día con rifampicina 600 mg al día; duraciones largas según la forma (tuberculoide o indeterminada: rifampicina 6 meses y dapsona por 3 años más tras la inactividad; lepromatosa: años o de por vida).",
+   "p": "10 a 14 años: 50 mg VO al día (con rifampicina 450 mg al mes y clofazimina 150 mg al mes + 50 mg en días alternos).\n<10 años o <40 kg: 2 mg/kg VO al día (con rifampicina 10 mg/kg al mes y clofazimina 100 mg al mes + 50 mg 2 veces por semana).",
+   "k": {
+    "lo": 2,
+    "hi": 2,
+    "int": "cada 24 h (<10 años o <40 kg)",
+    "maxd": "50 mg/día de 10 a 14 años; 100 mg/día en adultos"
+   },
+   "f": "Tabla de esquemas de la OMS para lepra (CDC, 2026); etiqueta (DailyMed, rev. 07/2026)"
+  },
+  {
+   "i": "Dermatitis herpetiforme",
+   "a": "Iniciar 50 mg VO al día y ajustar según respuesta; si no se controla con 50 a 300 mg al día se pueden probar dosis mayores. Bajar a la menor dosis de mantenimiento posible. La dieta estricta sin gluten permite reducir o suspender.",
+   "p": "La etiqueta solo dice dosis proporcionalmente menores (no da mg/kg).",
+   "f": "Etiqueta (DailyMed, rev. 07/2026)"
+  },
+  {
+   "i": "Profilaxis de neumonía por Pneumocystis (VIH, primaria o secundaria) (uso fuera de etiqueta, según guía de infecciones oportunistas)",
+   "a": "Toxoplasma seronegativo: 100 mg VO al día o 50 mg VO cada 12 h.\nCualquier serología de Toxoplasma: dapsona 50 mg VO al día + pirimetamina 50 mg + leucovorina 25 mg VO semanales, o dapsona 200 mg + pirimetamina 75 mg + leucovorina 25 mg VO semanales.\nHacer prueba de G6PD antes.",
+   "p": "≥1 mes: 2 mg/kg VO una vez al día (máximo 100 mg por dosis), o 4 mg/kg VO una vez por semana (máximo 200 mg por dosis). Tamizar G6PD.",
+   "k": {
+    "lo": 2,
+    "hi": 2,
+    "int": "cada 24 h",
+    "maxd": "100 mg por dosis (semanal: 4 mg/kg, máx 200 mg)"
+   },
+   "f": "Guías de infecciones oportunistas VIH adultos (NIH, 05/2026) y pediatría (NIH, 12/2025)"
+  },
+  {
+   "i": "Profilaxis primaria de toxoplasmosis (VIH) (uso fuera de etiqueta, según guía de infecciones oportunistas)",
+   "a": "Dapsona 50 mg VO al día + pirimetamina 50 mg + leucovorina 25 mg VO semanales; o dapsona 200 mg + pirimetamina 75 mg + leucovorina 25 mg VO semanales.",
+   "p": "Ver guía pediátrica; no se extrajo una dosis pediátrica para esta indicación.",
+   "f": "Guía de infecciones oportunistas VIH adultos (NIH, 05/2026)"
+  },
+  {
+   "i": "Neumonía por Pneumocystis leve a moderada (alternativa a TMP-SMX) (uso fuera de etiqueta, según guía de infecciones oportunistas)",
+   "a": "Dapsona 100 mg VO al día + trimetoprima 15 mg/kg/día VO dividida en 3 dosis, por 21 días.",
+   "p": "Dapsona 2 mg/kg VO una vez al día (máximo 100 mg al día) + trimetoprima 5 mg/kg VO cada 8 h (alternativa; datos pediátricos limitados).",
+   "k": {
+    "lo": 2,
+    "hi": 2,
+    "int": "cada 24 h",
+    "maxd": "100 mg/día"
+   },
+   "f": "Guías de infecciones oportunistas VIH adultos (NIH, 05/2026) y pediatría (NIH, 12/2025)"
+  }
+ ],
+ "aj": {
+  "r": "La etiqueta no da ajuste renal.",
+  "h": "Hepatitis tóxica e ictericia colestásica, sobre todo al inicio; suspender si las pruebas se alteran hasta aclarar la causa.",
+  "e": "Sin aumento de malformaciones en encuestas; usar solo si es claramente necesaria. En lepra se recomienda mantenerla durante el embarazo (etiqueta).",
+  "l": "Pasa a la leche en cantidad importante y puede causar hemólisis neonatal (sobre todo con G6PD deficiente); decidir entre suspender la lactancia o el fármaco (etiqueta).",
+  "g": "Sin ajuste específico; cuidado con cardiopatía o neumopatía (toleran mal la metahemoglobinemia)."
+ },
+ "ci": [
+  "Hipersensibilidad a la dapsona o a sus derivados"
+ ],
+ "fr": [
+  "Hemólisis dosis dependiente (casi todos tienen algo de caída de hemoglobina)",
+  "Metahemoglobinemia (cianosis gris, disnea)",
+  "Náuseas y cefalea",
+  "Falsa disminución de la HbA1c"
+ ],
+ "gr": [
+  "Agranulocitosis, anemia aplásica y otras discrasias (fatales)",
+  "Hemólisis grave en déficit de G6PD",
+  "Metahemoglobinemia sintomática",
+  "Reacciones cutáneas graves (dermatitis exfoliativa, necrólisis epidérmica tóxica, eritema multiforme)",
+  "Síndrome de hipersensibilidad a la dapsona (fiebre, rash, hepatitis, adenopatías; otras fuentes)",
+  "Hepatitis tóxica",
+  "Neuropatía periférica motora"
+ ],
+ "it": [
+  [
+   "Rifampicina",
+   "Baja 7 a 10 veces los niveles de dapsona; en lepra no requiere ajuste"
+  ],
+  [
+   "Pirimetamina y otros antifolatos",
+   "Más toxicidad hematológica: hemograma más frecuente"
+  ],
+  [
+   "Trimetoprima",
+   "Aumento mutuo de niveles (≈40 a 50 %)"
+  ],
+  [
+   "Oxidantes (primaquina, nitrofurantoína, nitritos)",
+   "Más hemólisis en G6PD deficiente"
+  ]
+ ],
+ "mon": [
+  "G6PD antes de iniciar",
+  "Hemograma semanal el primer mes, mensual por 6 meses y luego cada 6 meses (etiqueta)",
+  "Pruebas hepáticas al inicio y durante",
+  "Metahemoglobina si hay cianosis o disnea",
+  "HbA1c puede salir falsamente baja: usa fructosamina o glucometrías"
+ ],
+ "ant": "Metahemoglobinemia sintomática: azul de metileno 1 a 2 mg/kg IV (no usar en déficit grave de G6PD).",
+ "pre": "Tamiza G6PD antes de iniciar. Trata la anemia grave antes de empezar. Vigila hemograma según el calendario de la etiqueta y suspende si caen leucocitos o plaquetas. Enseña al paciente a consultar por fiebre, dolor de garganta, ictericia, rash o coloración azulada.",
+ "com": [
+  "Dapsona (genéricos, tabletas de 25 y 100 mg)"
+ ],
+ "pe": [
+  "Si un paciente con VIH toma dapsona y se pone gris azulado con saturación baja que no sube con oxígeno, piensa en metahemoglobinemia.",
+  "En toxoplasma seropositivo la dapsona sola no basta: va con pirimetamina y leucovorina."
+ ],
+ "pres": [
+  "Tabletas de 25 mg y 100 mg"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Dapsone tablets, label (DailyMed, Macleods, rev. 07/2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839d7440-ba0e-4c56-b648-d374b155cf03",
+   "b": "Indicaciones, dosis de dermatitis herpetiforme y lepra, advertencias, calendario de hemograma, interacciones, farmacocinética, embarazo y lactancia"
+  },
+  {
+   "t": "Recommended treatment regimens for leprosy (CDC, 2026; esquemas OMS)",
+   "u": "https://www.cdc.gov/immigrant-refugee-health/media/pdfs/2026/03/recommended-treatment-regimens-for-leprosy_508.pdf",
+   "b": "Dosis de dapsona, rifampicina y clofazimina por edad y duración paucibacilar y multibacilar"
+  },
+  {
+   "t": "Guidelines for prevention and treatment of OI in adults and adolescents with HIV, Table 1 (NIH, 05/2026)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/primary-prophylaxis-adult-adolescent-oi.pdf",
+   "b": "Profilaxis de Pneumocystis y toxoplasmosis con dapsona"
+  },
+  {
+   "t": "Guidelines OI adults and adolescents with HIV: Pneumocystis pneumonia (NIH, 05/2026)",
+   "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf",
+   "b": "Dapsona + trimetoprima en neumonía leve a moderada, 21 días"
+  },
+  {
+   "t": "Guidelines OI in children with HIV: Pneumocystis jirovecii pneumonia (NIH, 12/2025)",
+   "u": "https://clinicalinfo.hiv.gov/sites/default/files/guidelines/documents/pediatric-oi/pneumocystis-jirovecii-pneumonia-pediatric-oi.pdf",
+   "b": "Dapsona 2 mg/kg al día o 4 mg/kg semanal en profilaxis; dapsona + trimetoprima en tratamiento"
+  }
+ ],
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "La etiqueta no pide ajuste por función renal.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
+}

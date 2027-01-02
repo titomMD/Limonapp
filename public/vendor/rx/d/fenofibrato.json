@@ -132,7 +132,7 @@
    "b": "indicaciones, dosis, ajuste renal, contraindicaciones, advertencias, interacciones, embarazo, lactancia, farmacocinética"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C10AB05"
@@ -141,5 +141,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Inicia con 48 mg al día; sube solo tras evaluar función renal y triglicéridos."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicado con TFG <30, enfermedad renal terminal o diálisis.",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: contraindicado.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

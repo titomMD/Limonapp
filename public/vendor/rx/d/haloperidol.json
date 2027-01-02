@@ -46,16 +46,23 @@
    "pr": "IM. La etiqueta no aprueba la vía IV del haloperidol lactato; si se usa IV (fuera de etiqueta), con ECG y QTc."
   },
   {
-   "i": "Delirium o agitación en urgencias o UCI (uso habitual, no figura en la etiqueta)",
-   "a": "2,5 a 5 mg IM o IV; en ancianos 0,5 a 1 mg. Repite con cautela (sin verificar). Importante: la etiqueta dice que el haloperidol inyectable NO está aprobado para vía intravenosa.",
-   "p": "No establecido en niños (sin verificar).",
-   "f": "Uso habitual, sin fuente contrastada"
+   "i": "Trastornos psicóticos (vía oral); tics y vocalizaciones del síndrome de Tourette; problemas graves de conducta combativa o explosiva en niños; hiperactividad con trastorno de conducta que no respondió a otras medidas (indicaciones de las tabletas)",
+   "a": "Síntomas moderados: 0,5 a 2 mg VO 2 a 3 veces al día.\nSíntomas graves, o pacientes crónicos o resistentes: 3 a 5 mg VO 2 a 3 veces al día; dosis más altas pueden necesitarse para control rápido.\nAncianos o debilitados: 0,5 a 2 mg 2 a 3 veces al día.\nAlgunos pacientes necesitan hasta 100 mg al día; no se ha demostrado la seguridad prolongada por encima de eso. Tras la respuesta, baja gradualmente a la menor dosis de mantenimiento.\nPaso de IM a VO: usa como dosis oral diaria inicial el total parenteral de las 24 h previas; la primera dosis oral 12 a 24 h después de la última parenteral.",
+   "p": "No indicado en menores de 3 años.\n3 a 12 años (15 a 40 kg): empieza con 0,5 mg al día; sube 0,5 mg cada 5 a 7 días según respuesta, dividido en 2 a 3 tomas.\n- Psicosis: 0,05 a 0,15 mg/kg/día.\n- Trastornos de conducta no psicóticos y Tourette: 0,05 a 0,075 mg/kg/día.\nPoco beneficio adicional por encima de 6 mg al día.",
+   "f": "Etiqueta FDA de tabletas de haloperidol (DailyMed)"
   },
   {
-   "i": "Náuseas y vómito refractarios (uso habitual, no figura en la etiqueta)",
-   "a": "0,5 a 2 mg IM o IV (sin verificar).",
-   "p": "No establecido en niños (sin verificar).",
-   "f": "Uso habitual, sin fuente contrastada"
+   "i": "Delirium o agitación aguda en el hospital o urgencias (uso fuera de etiqueta, según la guía de agitación aguda de la ACLP 2024)",
+   "a": "Primero busca y trata la causa; en abstinencia de alcohol o benzodiacepinas usa benzodiacepina, no haloperidol.\nDelirium (no por abstinencia): de segunda opción, después de un antipsicótico atípico. VO 2 a 5 mg; si no puede tomar, 5 mg IM o 2,5 mg IV (la vía IV es casi el doble de potente y no está aprobada). Usa la menor dosis eficaz: el delirium da más síntomas extrapiramidales. En ancianos se prefiere risperidona; empieza bajo y titula despacio.\nAgitación por psicosis o manía: VO 2 a 5 mg, o 5 mg IM o 2,5 mg IV; si no basta, agrega lorazepam 1 a 2 mg VO, IM o IV en vez de repetir el antipsicótico.\nAgitación por intoxicación con depresores del SNC (por ejemplo alcohol): VO 2 a 10 mg, IM 2 a 10 mg o IV 1 a 5 mg.\nCombinación IM para agitación grave: haloperidol 5 mg + lorazepam 2 mg + difenhidramina 50 mg (o benztropina 1 mg) para prevenir distonía.\nEmbarazo con agitación grave: 2 a 5 mg VO o IM, la menor dosis eficaz.\nSi se usa IV: limitar a 5 a 10 mg al día con monitoreo ECG continuo (Project BETA 2012). Con QTc prolongado, prefiere benzodiacepina si es apropiado.",
+   "p": "La guía consultada no da dosis pediátrica y la etiqueta del inyectable no establece su uso en niños.",
+   "pr": "IM profunda. La IV (fuera de etiqueta) con ECG y vigilancia del QTc; más riesgo de torsades de pointes con IV o con dosis altas.",
+   "f": "ACLP How To Guide: Acute Agitation (2024); Project BETA, West J Emerg Med 2012"
+  },
+  {
+   "i": "Profilaxis de náuseas y vómito posoperatorios (uso fuera de etiqueta, según la Quinta guía de consenso de NVPO 2025)",
+   "a": "0,5 a 2 mg IV o IM en dosis única, como parte de la profilaxis con 2 fármacos en pacientes con factores de riesgo (el momento óptimo no está establecido). Para rescate usa un antiemético de otra clase que el de la profilaxis. Evita en QT largo o con fármacos que lo prolongan.",
+   "p": "La guía no da dosis pediátrica de haloperidol (en niños se prefiere ondansetrón 0,1 mg/kg, máximo 4 mg, con dexametasona).",
+   "f": "Quinta guía de consenso de NVPO (Gan y cols., Anesth Analg 2025), resumida por UIC Drug Information Group 2026"
   }
  ],
  "aj": {
@@ -132,7 +139,7 @@
   "Si hay rigidez y fiebre después de empezarlo, piensa en síndrome neuroléptico maligno."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -146,9 +153,24 @@
    "t": "Etiqueta de haloperidol tabletas (DailyMed, Cardinal Health 107, Llc, Oct 21, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ca14b79-6671-4e44-aa34-6564a92aa197",
    "b": "presentación oral y advertencias generales"
+  },
+  {
+   "t": "How to Manage Acute Agitation in the Medical Setting (ACLP How To Guide, 2024)",
+   "u": "https://www.clpsychiatry.org/wp-content/uploads/ACLP-How-To-Guide-Acute-Agitation-2024.pdf",
+   "b": "Dosis en delirium, psicosis, intoxicación, combinaciones y embarazo"
+  },
+  {
+   "t": "The Psychopharmacology of Agitation: Project BETA (Wilson y cols., West J Emerg Med 2012)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3298219",
+   "b": "IV limitado a 5 a 10 mg/día con ECG; haloperidol más lorazepam"
+  },
+  {
+   "t": "Recomendaciones actuales de NVPO (UIC Drug Information Group, 2026; resume la Quinta guía de consenso 2025)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2026-2/may-2026-faqs/what-are-current-recommendations-for-prevention-and-treatment-of-post-operative-nausea-and-vomiting-ponv/",
+   "b": "Haloperidol 0,5 a 2 mg IV o IM en profilaxis de NVPO"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N05AD01"
@@ -177,5 +199,10 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático); la etiqueta no da ajuste renal.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

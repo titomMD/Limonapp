@@ -42,9 +42,9 @@
   },
   {
    "i": "Inducción en secuencia de intubación rápida (urgencias y UCI; asma grave, choque, hipotensión)",
-   "a": "1 a 2 mg/kg IV en 1 a 2 min; mantenimiento 0,25 a 0,5 mg/kg. Ajustar si se combina con otros sedantes; en obesidad usar peso ideal (Manual MSD, jun 2026). La supervivencia a 28 días es similar a la del etomidato.",
+   "a": "1 a 2 mg/kg IV en 1 a 2 min; mantenimiento 0,25 a 0,5 mg/kg. Ajustar si se combina con otros sedantes; en obesidad usar peso ideal (Manual MSD, jun 2026). La supervivencia a 28 días es similar a la del etomidato. La guía de secuencia rápida de NHS Lothian (2025) la usa como primera elección a 1 a 2 mg/kg con rocuronio 1 mg/kg, y advierte que todo inductor puede causar hipotensión grave: ajusta la dosis a la hemodinamia, la edad y el estado de conciencia.",
    "p": "El Manual MSD no da dosis pediátrica para intubación; la etiqueta no establece su uso en menores de 16 años. Para niños, ver las dosis IV de sedación para procedimientos (RCH).",
-   "f": "Manual MSD (jun 2026)"
+   "f": "Manual MSD (jun 2026); NHS Lothian (2025)"
   },
   {
    "i": "Sedación y analgesia para procedimientos en urgencias pediátricas (uso fuera de etiqueta en menores de 16 años, según Royal Children's Hospital Melbourne)",
@@ -70,13 +70,21 @@
    "i": "Analgesia y sedación coadyuvante en UCI en el adulto ventilado (uso fuera de etiqueta, según guía SCCM PAD 2013)",
    "a": "Carga de 0,1 a 0,5 mg/kg IV y luego 0,05 a 0,4 mg/kg/h.",
    "f": "Guía SCCM de dolor, agitación y delirio (Crit Care Med 2013)"
+  },
+  {
+   "i": "Estado epiléptico refractario y superrefractario: infusión continua (uso fuera de etiqueta)",
+   "a": "Curr Opin Crit Care 2019 (tabla con datos de la NCS y otros): carga de 1 mg/kg IV y mantenimiento de 1 a 10 mg/kg/h, titulado por EEG. El inicio temprano y las dosis más altas se asociaron a más control en series retrospectivas. No deprime el sistema cardiovascular (puede subir presión y frecuencia), útil si el midazolam o el propofol causan hipotensión. Produce hipersalivación. La fenitoína y el fenobarbital bajan sus niveles (inducción del CYP). La NCS 2012 la menciona solo como opción emergente, sin dosis.",
+   "p": "Revisión pediátrica Rev Neurol 2022: bolo de 1 a 3 mg/kg y luego perfusión de 0,5 a 1 mg/kg/h; aumentos de 0,5 mg/kg/h cada 15 a 20 min; dosis habitual 1 a 5 mg/kg/h; máximo 10 mg/kg/h. Se da junto con una benzodiacepina para evitar el síndrome disociativo.",
+   "pr": "En UCI con intubación o vía aérea asegurada, monitoreo continuo y EEG. Concentración de infusión según el apartado de preparación.",
+   "f": "Curr Opin Crit Care 2019; Rev Neurol 2022; NCS 2012"
   }
  ],
  "aj": {
   "h": "Se han descrito lesión hepática colestásica y colangitis esclerosante, sobre todo con uso repetido: pruebas hepáticas basales (fosfatasa alcalina y GGT) si se va a repetir. El consenso ASRA 2018 recomienda evitarla en cirrosis y usarla con cautela en enfermedad moderada.",
   "e": "Sin datos adecuados en embarazadas; en animales hubo hipoplasia ósea y reabsorciones. El consenso ASRA 2018 recomienda evitar las infusiones de dosis subanestésica en el embarazo.",
   "l": "La ketamina y su metabolito pasan a la leche; la etiqueta limita su uso en la lactancia a la anestesia.",
-  "g": "Pocos datos en mayores de 65 años: empezar por el extremo bajo del rango; vigila delirio."
+  "g": "Pocos datos en mayores de 65 años: empezar por el extremo bajo del rango; vigila delirio.",
+  "r": "La etiqueta no da ajuste renal (metabolismo hepático); no requiere ajuste."
  },
  "ci": [
   "Pacientes en quienes una subida importante de la presión arterial sería un riesgo grave (etiqueta)",
@@ -149,9 +157,29 @@
    "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult ICU patients (Crit Care Med 2013)",
    "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
    "b": "dosis de ketamina en UCI"
+  },
+  {
+   "t": "Brophy GM y col. Guidelines for the evaluation and management of status epilepticus (Neurocritical Care Society, Neurocrit Care 2012;17:3-23)",
+   "u": "https://www.neurocriticalcare.org/Portals/0/Docs/Resources/SE_Guidelines_NCS_0412.pdf",
+   "b": "estatus: dosis de benzodiacepinas por vía, cargas de segunda línea con dosis adicional y velocidad, infusiones del estatus refractario con titulación y crisis de escape, duración de 24 a 48 h"
+  },
+  {
+   "t": "Soto-Insuga V, González-Alguacil E, García-Peñas JJ. Estado epiléptico pediátrico (Rev Neurol 2022;75:225-238, Hospital Niño Jesús, Madrid; texto completo en PMC10280723)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36218253/",
+   "b": "tablas VII a IX: dosis pediátricas de benzodiacepinas por vía, fármacos de segunda línea con topes y perfusiones del estado refractario (midazolam, pentobarbital, propofol, ketamina)"
+  },
+  {
+   "t": "Tabla 1 de agentes para el estado epiléptico, Curr Opin Crit Care 2019;25(6):638-646 (PMC7881804)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881804/table/T1",
+   "b": "cargas, mantenimientos, rangos de niveles e infusiones del estado epiléptico en UCI"
+  },
+  {
+   "t": "Airway: Rapid Sequence Induction Agent Guidance (NHS Lothian, Right Decision Service, v3.0, revisada nov 2025)",
+   "u": "https://www.rightdecisions.scot.nhs.uk/emergency-medicine-rie/clinical-guidelines/resus/airway-rapid-sequence-induction-agent-guidance/",
+   "b": "dosis de inducción en secuencia rápida: ketamina, tiopental, etomidato, fentanilo"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N01AX03"
@@ -181,5 +209,10 @@
   "Útil en el paciente hipotenso o con broncoespasmo (broncodilata), pero en el choque con catecolaminas agotadas puede deprimir el corazón.",
   "La preocupación clásica por la presión intracraneal se ha relativizado, pero la etiqueta todavía advierte que puede subirla.",
   "Una dosis de 0,1 a 0,3 mg/kg ahorra opioides sin disociar."
- ]
+ ],
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (metabolismo hepático); la etiqueta no da ajuste. Titula por efecto.",
+  "f": "Etiqueta FDA (Ketalar)"
+ }
 }

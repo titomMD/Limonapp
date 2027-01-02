@@ -53,8 +53,8 @@
   },
   {
    "i": "Infecciones por Acinetobacter baumannii resistente a carbapenémicos u otros multirresistentes (combinada, dirigida por cultivo)",
-   "a": "Guías de resistencia antimicrobiana usan dosis altas: 200 mg de carga y luego 100 mg IV cada 12 h, siempre en combinación (uso fuera de etiqueta, según IDSA; sin verificar).",
-   "f": "Guía IDSA de gramnegativos resistentes (sin verificar)"
+   "a": "Dosis alta (uso fuera de etiqueta): 200 mg IV de carga y luego 100 mg IV cada 12 h, siempre como parte de una combinación con otro fármaco activo; las dosis altas se asociaron a mejores desenlaces que la dosis estándar.\nIdeal solo si la CMI de tigeciclina es ≤1 mg/L; no hay puntos de corte para Acinetobacter. No se recomienda para bacteriemia, y en monoterapia se asocia a más mortalidad, sobre todo en bacteriemia y neumonía.",
+   "f": "Shields y cols., Clin Infect Dis 2023 (suplemento IDSA; PMC10150276)"
   }
  ],
  "prep": "Reconstituir cada frasco de 50 mg con 5,3 mL de salina 0,9 %, dextrosa 5 % o lactato de Ringer (10 mg/mL; se extraen 5 mL = 50 mg). Agregar a una bolsa con concentración final ≤1 mg/mL (por ejemplo, 100 mL). Descartar si no es de color amarillo a naranja. Estable hasta 24 h a temperatura ambiente (máximo 6 h en el frasco) o 48 h refrigerada. No pasar en la misma vía con anfotericina B, diazepam, esomeprazol u omeprazol.",
@@ -117,7 +117,7 @@
   "Nunca cubre Pseudomonas: no la uses sola en el paciente crítico sin antibiograma."
  ],
  "v": {
-  "d": 0,
+  "d": 1,
   "f": 1,
   "s": 1
  },
@@ -126,7 +126,17 @@
    "t": "Tygacil (tigeciclina) información de prescripción (FDA, Pfizer, rev. mar 2025)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021821s056lbl.pdf",
    "b": "advertencia en recuadro de mortalidad, indicaciones y límites, dosis adulta, Child-Pugh C, dosis pediátrica, preparación, advertencias, interacciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Navigating Available Treatment Options for Carbapenem-Resistant Acinetobacter baumannii-calcoaceticus Complex Infections (Shields y cols., Clin Infect Dis 2023)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/37125467/",
+   "b": "tigeciclina 200 mg de carga y 100 mg cada 12 h en combinación; CMI ≤1 mg/L; no para bacteriemia"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal ni en hemodiálisis (no se retira). Sí requiere ajuste en Child-Pugh C.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }
