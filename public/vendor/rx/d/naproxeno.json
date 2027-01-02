@@ -67,7 +67,7 @@
   }
  ],
  "aj": {
-  "r": "No recomendado con depuración <30 mL/min (falla moderada a grave o terminal) (etiqueta).",
+  "r": "No recomendado con depuración <30 mL/min (falla moderada a grave o terminal) (etiqueta). KDIGO 2012: evitar el uso prolongado de AINE con TFG <60.",
   "h": "Precaución; con dosis altas puede necesitar ajuste; usar la menor dosis eficaz (etiqueta).",
   "e": "Limitar dosis y duración entre las 20 y 30 semanas (oligohidramnios, daño renal fetal) y evitar desde las 30 semanas (cierre prematuro del ductus) (etiqueta).",
   "l": "Pasa a la leche en cerca de 1 % de la concentración plasmática materna; sopesar el riesgo para el lactante (etiqueta). Por su vida media larga se prefiere ibuprofeno.",
@@ -132,9 +132,14 @@
    "t": "Law S, Derry S, Moore RA. Naproxeno con o sin antiemético para la migraña aguda en adultos (Cochrane Database Syst Rev 2013)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/24142263/",
    "b": "dosis de 500 y 825 mg en migraña y su eficacia"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "De su estructura: derivado del ácido propiónico con un anillo de naftaleno («napro», de naftil y propiónico). Pertenece a los «profenos» (ibuprofeno, ketoprofeno), aunque su nombre no lleva ese sufijo.",
  "pk": {
   "abs": "Oral completa; el naproxeno sódico se absorbe más rápido (pico en 1 a 2 h frente a 2 a 4 h) pero la cantidad total es la misma (etiqueta).",
@@ -155,5 +160,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Corrige la hipovolemia antes de usarlo y vigila creatinina y potasio si hay riesgo (anciano, diurético, IECA o ARA II)."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Sin ajuste en la etiqueta; evitar el uso prolongado (KDIGO 2012) y vigilar creatinina y potasio."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "No usar: no recomendado con depuración <30 mL/min (etiqueta).",
+    "ev": true
+   }
+  ],
+  "f": "Etiqueta FDA (Naprosyn); Lefebvre 2019 (resume KDIGO 2012)"
  }
 }

@@ -111,7 +111,7 @@
   }
  ],
  "aj": {
-  "r": "Inyectable: reducir la dosis según necesidad y vigilar depresión respiratoria, sedación e hipotensión (etiqueta, sin cortes de depuración). Se prefiere sobre la morfina en falla renal porque no tiene metabolitos activos (SCCM PAD 2013).\nParche: falla renal leve a moderada, la mitad de la dosis inicial; grave, evitar (etiqueta Duragesic).",
+  "r": "Inyectable: la etiqueta no da cortes; reducir según necesidad y vigilar depresión respiratoria, sedación e hipotensión. Parmar 2013: TFGe >50, 100 %; 10 a 50, 75 %; <10, 25 a 50 %. No se dializa. Se prefiere sobre la morfina en falla renal porque no tiene metabolitos activos (SCCM PAD 2013).\nParche: falla renal leve a moderada, la mitad de la dosis inicial; grave, evitar (etiqueta Duragesic).",
   "h": "Metabolismo hepático extenso (CYP3A4): reducir según necesidad y vigilar; se acumula en falla hepática (SCCM PAD 2013).\nParche: falla hepática leve a moderada, la mitad de la dosis inicial; grave, evitar (etiqueta Duragesic).",
   "e": "Puede causar daño fetal; el uso prolongado produce síndrome de abstinencia neonatal. No recomendado durante el parto o justo antes cuando hay técnicas más apropiadas; ten naloxona para el recién nacido.",
   "l": "Pasa a la leche: vigilar sedación excesiva y depresión respiratoria del lactante.",
@@ -250,9 +250,14 @@
    "t": "Prescott MG y col. Intranasal analgesia for acute moderate to severe pain in children: systematic review and meta-analysis (BMC Pediatr 2023;23:405)",
    "u": "https://doi.org/10.1186/s12887-023-04203-x",
    "b": "eficacia del fentanilo intranasal frente a IV e IM en niños"
+  },
+  {
+   "t": "Parmar MS, Parmar KS. Management of acute and post-operative pain in chronic kidney disease (F1000Research 2013;2:28, v2), tabla 2 de opioides en ERC",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3752710.2/table/T2",
+   "b": "porcentaje de la dosis de opioides según TFGe (>50, 10 a 50, <10 o terapia de reemplazo renal) y dializabilidad"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N01AH01"
@@ -284,5 +289,32 @@
   "La rigidez torácica responde a relajante neuromuscular o naloxona.",
   "En niños con dolor agudo moderado a intenso, el fentanilo intranasal parece aliviar igual que el IV (evidencia de certeza baja) y se tolera mejor que la morfina IM (Prescott 2023); evita la venopunción.",
   "El parche tarda 18 a 24 h en dar analgesia plena y sigue actuando horas después de retirarlo (Manual MSD): nunca para dolor agudo."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 50,
+    "a": 90,
+    "d": "IV o SC: dosis habitual, titular por efecto.\nParche: si la falla renal es leve a moderada, iniciar con la mitad de la dosis usual."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "IV o SC: 75 % de la dosis habitual (Parmar 2013).\nParche: moderada (30 a 50), la mitad de la dosis usual; grave (<30), evitar."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "IV o SC: 25 a 50 % de la dosis habitual (Parmar 2013), inicio 25 a 50 mcg SC cada 4 a 6 h y titular.\nParche: evitar."
+   }
+  ],
+  "hd": "No se dializa (Parmar 2013): sin dosis suplementaria.",
+  "nota": "Opioide de elección en falla renal (metabolito inactivo), pero se acumula en infusión prolongada: vigila sedación y respiración. La etiqueta del parche no define leve, moderada y grave; aquí se usan los cortes de la FDA (leve 60 a 89, moderada 30 a 59, grave <30 mL/min).",
+  "f": "Etiqueta FDA (Duragesic y fentanilo inyectable); Parmar MS 2013 (F1000Research)"
+ }
 }

@@ -52,7 +52,7 @@
   }
  ],
  "aj": {
-  "r": "Depuración <30 mL/min: máximo 5 mg al día (en niños, no pasar de la dosis inicial). Leve o moderada: sin ajuste.",
+  "r": "Depuración <30 mL/min: máximo 5 mg al día (en niños con TFGe <30, no pasar de la dosis inicial). Leve o moderada: sin ajuste. No estudiada en diálisis.",
   "h": "Child-Pugh B: máximo 5 mg al día (niños: dosis inicial). Child-Pugh C: no usar.",
   "e": "Sin datos en humanos; en animales sin toxicidad a 1,2 veces la dosis humana y menor peso fetal a dosis mayores. Usar solo si el beneficio supera el riesgo.",
   "l": "Sin datos en humanos; pasa a la leche en ratones. Valorar beneficio de la lactancia frente al riesgo.",
@@ -127,7 +127,7 @@
    "b": "dosis pediátrica por peso, administración, ajustes, advertencias"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "G04BD08"
@@ -156,5 +156,22 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual: 5 mg VO cada 24 h; se puede subir a 10 mg."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Máximo 5 mg VO cada 24 h (adultos)."
+   }
+  ],
+  "ped": "Niños (VESIcare LS): con TFGe <30 mL/min/1,73 m² no pasar de la dosis inicial según peso; leve o moderada sin ajuste.",
+  "nota": "No estudiada en diálisis.",
+  "f": "Etiqueta FDA de VESIcare (drugs.com)"
  }
 }

@@ -100,7 +100,7 @@
   }
  ],
  "aj": {
-  "r": "No se recomienda en enfermedad renal avanzada (sin datos controlados); si es indispensable, vigila de cerca la función renal. Evita con deshidratación.",
+  "r": "No se recomienda en enfermedad renal avanzada (sin datos controlados); si es indispensable, vigila de cerca la función renal (etiqueta). KDIGO 2012: evitar los AINE con TFG <30 mL/min/1,73 m² y su uso prolongado con TFG <60. Evita con deshidratación.",
   "h": "Elevaciones leves de transaminasas en hasta 15 %; elevaciones mayores (≥3 veces) en ≈1 %. Precaución en cirrosis (retención de líquido, sangrado).",
   "e": "Los AINE pueden cerrar el ductus arterioso fetal y causar disfunción renal fetal con oligohidramnios. Limita dosis y duración entre las 20 y 30 semanas y evítalo desde las 30 semanas.",
   "l": "No se sabe si pasa a la leche (etiqueta); a dosis habituales se considera compatible (otras fuentes).",
@@ -213,9 +213,14 @@
    "t": "Afshar K y col. AINE para el cólico renal agudo (Cochrane Database Syst Rev 2025)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/40084512/",
    "b": "AINE frente a placebo y entre sí en cólico renal; ibuprofeno IV frente a ketorolaco IV; vía IV frente a IM y rectal"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "M01AE01"
@@ -256,5 +261,28 @@
   ],
   "mas": 65,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Corrige la hipovolemia antes de usarlo y vigila creatinina y potasio si hay riesgo (anciano, diurético, IECA o ARA II)."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Evitar el uso prolongado (KDIGO 2012). Si se usa, la menor dosis eficaz por el menor tiempo, con control de creatinina y potasio."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: no recomendado en enfermedad renal avanzada (etiqueta) y KDIGO 2012 pide evitar los AINE con TFG <30. Si es indispensable, vigila de cerca la función renal.",
+    "ev": true
+   }
+  ],
+  "ped": "Ibuprofeno lisina IV en prematuros (cierre del ductus): contraindicado con alteración importante de la función renal; vigila la diuresis. En niños deshidratados (gastroenteritis) evítalo hasta rehidratar.",
+  "nota": "Los cortes de TFG son de KDIGO 2012; la etiqueta no da cifra.",
+  "f": "Etiqueta FDA (ibuprofeno); Lefebvre 2019 (resume KDIGO 2012)"
  }
 }

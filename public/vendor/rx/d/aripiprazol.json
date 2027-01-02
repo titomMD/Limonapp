@@ -67,7 +67,7 @@
   }
  ],
  "aj": {
-  "r": "La parte leída de la etiqueta no trae ajuste renal (sin verificar).",
+  "r": "No requiere ajuste: con depuración <30 mL/min el Cmax subió cerca de 40 % y el AUC bajó cerca de 19 %, sin cambios relevantes (Mallikaarjun 2008).",
   "h": "La parte leída de la etiqueta no trae ajuste hepático (sin verificar).",
   "e": "La exposición en el tercer trimestre puede causar síntomas extrapiramidales o de abstinencia en el recién nacido.",
   "l": "Pasa a la leche (dosis relativa del lactante 0,7 a 8,3 %); hay reportes de poca ganancia de peso en lactantes y de baja producción de leche. Valorar beneficio y riesgo.",
@@ -135,9 +135,14 @@
    "t": "Etiqueta de Abilify (aripiprazol tabletas, bucodispersables, solución oral e inyectable IM) (FDA, Otsuka, revisión 11/2022)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021436s048lbledit.pdf",
    "b": "indicaciones, dosis y titulación por indicación y edad, inyección IM para agitación, ajustes por CYP2D6 y CYP3A4, sustitución por solución oral, advertencias en recuadro, contraindicaciones, advertencias, embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Mallikaarjun S y col. Effects of hepatic or renal impairment on the pharmacokinetics of aripiprazole (Clin Pharmacokinet 2008;47:533-542)",
+   "u": "https://doi.org/10.2165/00003088-200847080-00003",
+   "b": "Sin cambios relevantes de farmacocinética con depuración <30 mL/min; no requiere ajuste"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Ari-» es de fantasía; «-piprazol» viene de su estructura con un anillo de piperazina, igual que su sucesor, el brexpiprazol.",
  "pk": {
   "abs": "Oral, una vez al día con o sin comida; la solución oral rinde más (sustituir mg por mg solo hasta 25 mg)",
@@ -166,5 +171,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal: en falla renal grave (depuración <30 mL/min) la farmacocinética no cambió de forma relevante.",
+  "f": "Mallikaarjun 2008 (Clin Pharmacokinet)"
  }
 }

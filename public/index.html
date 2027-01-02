@@ -24,7 +24,7 @@ details.card.rxg,details.card.rxs{padding:0!important}.rxg>summary,.rxs>summary{
 .rxkv{display:flex;flex-direction:column;gap:8px}.rxkv>div{display:flex;flex-direction:column;gap:1px;font-size:14px}.rxkv span{font-size:12px;color:var(--muted)}.rxkv b{font-weight:500;color:var(--ink)}.rxv{min-width:0}.rxtp{margin:0 0 7px;line-height:1.5;font-size:14px}.rxtp:last-child{margin-bottom:0}.rxtl{font-weight:600;margin:8px 0 2px;font-size:14px}.rxtl:first-child{margin-top:0}.rxsb .rxul{margin:2px 0 6px}.rxtw{overflow-x:auto;margin:6px 0 8px;max-width:100%}.rxtb{border-collapse:collapse;font-size:13px;min-width:100%}.rxtb th,.rxtb td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}.rxtb th{background:var(--field);font-weight:600}.rxtb td:first-child{font-weight:600;white-space:nowrap}
 .rxit{display:flex;flex-direction:column;gap:8px}.rxit>div{display:flex;flex-direction:column;font-size:14px;border-top:1px solid var(--line);padding-top:6px}.rxit>div:first-child{border-top:0;padding-top:0}.rxit span{color:var(--muted)}
 .rxet{font-size:13.5px;background:var(--field);border-radius:12px;padding:9px 12px;margin-top:8px}.rxun{font-size:13.5px;margin:8px 0}.rxalr{margin:4px 0}.rxalr>summary{cursor:pointer;list-style:none}.rxalr>summary::-webkit-details-marker{display:none}.rxalb{font-size:12.5px}
-.rxpr{margin-top:6px;padding-left:8px;border-left:2px solid var(--line,#ddd)}.rxfi{margin-top:4px;font-size:.78em}.rxcalc{margin-top:4px;font-size:13px;font-weight:600;color:var(--ink);background:var(--accent-soft);border-radius:10px;padding:5px 9px;display:inline-block}
+.rxrnon td{background:var(--accent-soft);font-weight:600}.rxpr{margin-top:6px;padding-left:8px;border-left:2px solid var(--line,#ddd)}.rxfi{margin-top:4px;font-size:.78em}.rxcalc{margin-top:4px;font-size:13px;font-weight:600;color:var(--ink);background:var(--accent-soft);border-radius:10px;padding:5px 9px;display:inline-block}
 
 :root{--cb:#1d4ed8}:root[data-theme=dark]{--cb:#8fb0ff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--cb:#8fb0ff}}
 #cbFab{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:900;display:flex;align-items:center;gap:8px;padding:9px 16px 9px 10px;border-radius:99px;border:2px solid #fff;background:#1d4ed8;color:#fff;font:700 14px/1 inherit;cursor:pointer;box-shadow:0 6px 18px -6px rgba(29,78,216,.8)}
@@ -137,6 +137,7 @@ h3{font-size:13px;margin:0;font-family:var(--mono);text-transform:uppercase;lett
 .note{font-size:13px;color:var(--muted);background:var(--field);border:1px dashed var(--line);border-radius:calc(10px*var(--rs,1));padding:9px 12px}
 .note.warn{color:var(--warn);border-color:var(--warn)}
 .note.bad{color:var(--bad);border-color:var(--bad)}
+.note.ok{color:var(--ok);border-color:var(--ok)}
 .btn{background:var(--surface);border:var(--bw,1px) solid var(--line);border-radius:calc(9px*var(--rs,1));padding:8px 13px;font-weight:500}
 .btn:hover{border-color:var(--accent)}
 .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -6471,7 +6472,7 @@ function rxTxt(s){
   return h;
 }
 function rxUnits(f){
-  var T=RX.tax,txt=[(f.ind||[]).map(function(x){return (x.a||'')+' '+(x.p||'')+' '+(x.k&&x.k.maxd||'');}).join(' '),(f.pres||[]).join(' '),JSON.stringify(f.aj||{})].join(' '),out=[];
+  var T=RX.tax,txt=[(f.ind||[]).map(function(x){return (x.a||'')+' '+(x.p||'')+' '+(x.k&&x.k.maxd||'');}).join(' '),(f.pres||[]).join(' '),JSON.stringify(f.aj||{}),JSON.stringify(f.rn||{})].join(' '),out=[];
   (T.UN||[]).forEach(function(u){try{if(new RegExp(u[0]).test(txt))out.push('<div class="rxun"><b>'+esc(u[1])+'.</b> '+esc(u[2])+'</div>');}catch(e){}});
   return out.join('');
 }
@@ -6532,6 +6533,49 @@ function rxCoLive(f){
   }).catch(function(){clearTimeout(tm);RX.col[id]={st:'err'};rxCoPaint(id);});
   setTimeout(function(){rxCoPaint(id);},0);
 }
+/* v77: función renal. Cockcroft-Gault (mL/min), CKD-EPI 2021 sin raza (mL/min/1,73 m²) y Schwartz de cabecera en niños. */
+function rxNum(x){var n=parseFloat(String(x==null?'':x).replace(',','.'));return isNaN(n)?null:n;}
+function rxRenal(){
+  var cr=rxNum(S.rn_cr),ed=rxNum(S.rn_ed),pe=rxNum(S.rn_pe),ta=rxNum(S.rn_ta),dir=rxNum(S.rn_dir),fem=S.rn_sx==='f',pop=S.rpop||'a',o={};
+  if(cr!=null&&cr>0&&cr<30){
+    if(pop==='p'){if(ta!=null&&ta>20&&ta<230)o.sch=0.413*ta/cr;}
+    else if(ed!=null&&ed>=18&&ed<120){
+      if(pe!=null&&pe>1&&pe<400)o.cg=(140-ed)*pe/(72*cr)*(fem?0.85:1);
+      var k=fem?0.7:0.9,al=fem?-0.241:-0.302,r=cr/k;o.epi=142*Math.pow(Math.min(r,1),al)*Math.pow(Math.max(r,1),-1.2)*Math.pow(0.9938,ed)*(fem?1.012:1);
+    }
+  }
+  if(dir!=null&&dir>=0&&dir<250)o.dir=dir;
+  return o;
+}
+function rxRenalVal(rn,o){
+  if(o.dir!=null)return {v:o.dir,src:'valor escrito a mano'};
+  if((S.rpop||'a')==='p')return o.sch!=null?{v:o.sch,src:'Schwartz (mL/min/1,73 m²)'}:null;
+  if(rn.par==='tfg'){if(o.epi!=null)return {v:o.epi,src:'TFGe CKD-EPI 2021 (mL/min/1,73 m²)'};if(o.cg!=null)return {v:o.cg,src:'Cockcroft-Gault (la fuente usa TFGe)'};}
+  else{if(o.cg!=null)return {v:o.cg,src:'Cockcroft-Gault (mL/min)'};if(o.epi!=null)return {v:o.epi,src:'TFGe CKD-EPI (la fuente usa depuración)'};}
+  return null;
+}
+function rxRenalTr(rn,v){var t=rn.tr||[],i;for(i=0;i<t.length;i++){var lo=t[i].de==null?0:t[i].de,hi=t[i].a==null?1e9:t[i].a;if(v>=lo&&v<hi)return t[i];}return null;}
+function rxRenalRange(t,u){return t.a==null?'≥ '+calcFmt(t.de)+' '+u:(t.de?calcFmt(t.de)+' a <'+calcFmt(t.a)+' '+u:'< '+calcFmt(t.a)+' '+u);}
+function rxRenalHtml(f){
+  var rn=f.rn,pop=S.rpop||'a',o=rxRenal(),h='',fx=function(x){return x==null?'':calcFmt(cR(x,0));};
+  var inp=function(id,lab,val,ph){return '<label class="grow">'+lab+'<input id="'+id+'" inputmode="decimal" value="'+esc(val||'')+'"'+(ph?' placeholder="'+esc(ph)+'"':'')+'></label>';};
+  h+='<div class="small muted">Escribe la creatinina y los datos del paciente para calcular la función renal, o escribe la depuración o la TFG si ya la tienes. No se guarda nada.</div>';
+  h+='<div class="row" style="gap:10px;flex-wrap:wrap;margin-top:6px">'+inp('rn_cr','Creatinina (mg/dL)',S.rn_cr,'1,2')+
+    (pop==='p'?inp('rn_ta','Talla (cm)',S.rn_ta,''):inp('rn_ed','Edad (años)',S.rn_ed,'')+inp('rn_pe','Peso (kg)',S.rn_pe,'')+'<label class="grow">Sexo<select id="rn_sx"><option value="m"'+(S.rn_sx!=='f'?' selected':'')+'>Hombre</option><option value="f"'+(S.rn_sx==='f'?' selected':'')+'>Mujer</option></select></label>')+
+    inp('rn_dir','O escribe la depuración o TFG (mL/min)',S.rn_dir,'')+'</div>';
+  var res=[];if(o.cg!=null)res.push('Depuración de creatinina (Cockcroft-Gault): <b>'+fx(o.cg)+' mL/min</b>');if(o.epi!=null)res.push('TFGe CKD-EPI 2021: <b>'+fx(o.epi)+' mL/min/1,73 m²</b>');if(o.sch!=null)res.push('TFG por Schwartz: <b>'+fx(o.sch)+' mL/min/1,73 m²</b>');
+  if(res.length)h+='<div class="small rxcalc" style="display:block;margin-top:8px">'+res.join('<br>')+'</div>';
+  if(!rn){h+=(f.aj&&f.aj.r)?'<div class="small" style="margin-top:8px"><b>Según la ficha:</b></div>'+rxTxt(f.aj.r):'<div class="small muted" style="margin-top:8px">Esta ficha aún no tiene tramos de ajuste renal.</div>';return h;}
+  if(rn.nr){h+='<div class="note ok" style="margin-top:8px"><b>No requiere ajuste por función renal.</b> '+esc(rn.nota||'')+'</div>'+(rn.f?'<div class="small muted rxfi">Fuente: '+esc(rn.f)+'</div>':'');return h;}
+  var u=rn.par==='tfg'?'mL/min/1,73 m²':'mL/min',val=rxRenalVal(rn,o),hit=val?rxRenalTr(rn,val.v):null;
+  if(hit)h+='<div class="note '+(hit.ev?'bad':'warn')+'" style="margin-top:8px"><b>Con '+fx(val.v)+' '+u+'</b> <span class="muted">('+esc(val.src)+')</span>: '+esc(hit.d)+'</div>';
+  h+='<div class="small" style="margin-top:8px">La fuente da los cortes como <b>'+(rn.par==='tfg'?'TFG estimada en mL/min/1,73 m²':'depuración de creatinina en mL/min (Cockcroft-Gault)')+'</b>.</div>';
+  h+='<div class="rxtw"><table class="rxtb"><thead><tr><th>Función renal</th><th>Dosis</th></tr></thead><tbody>'+(rn.tr||[]).map(function(t){return '<tr'+(t===hit?' class="rxrnon"':'')+'><td>'+esc(rxRenalRange(t,u))+'</td><td>'+(t.ev?'<b>Evitar.</b> ':'')+esc(t.d)+'</td></tr>';}).join('')+'</tbody></table></div>';
+  [['hd','Hemodiálisis'],['dp','Diálisis peritoneal'],['trrc','Terapia de reemplazo renal continua'],['ped','Niños'],['nota','Nota']].forEach(function(x){if(rn[x[0]])h+='<p class="rxtp small"><b>'+x[1]+':</b> '+esc(String(rn[x[0]]).replace(/^(Hemodiálisis|Diálisis peritoneal|Terapia de reemplazo renal continua|TRRC|Niños|Nota):\s*/i,''))+'</p>';});
+  if(rn.f)h+='<div class="small muted rxfi">Fuente: '+esc(rn.f)+'</div>';
+  h+='<details class="small muted" style="margin-top:6px"><summary>Qué miden estas cifras</summary><p>La <b>depuración de creatinina</b> (Cockcroft-Gault) estima cuántos mililitros de plasma limpia el riñón de creatinina por minuto (mL/min), con la edad, el peso y el sexo; es la que usan casi todas las etiquetas para ajustar dosis. La <b>TFG estimada</b> (CKD-EPI 2021) estima el filtrado glomerular corregido a una superficie corporal estándar de 1,73 m², la de un adulto promedio (mL/min/1,73 m²); la usan las guías de enfermedad renal y algunos fármacos como metformina. La creatinina en mg/dL es miligramos por decilitro de plasma (1 mg/dL = 88,4 µmol/L). En obesidad, Cockcroft-Gault con el peso real sobrestima la depuración; en función renal inestable (lesión renal aguda) ninguna fórmula es confiable.</p></details>';
+  return h;
+}
 function rxDetail(f){
   var T=RX.tax,pop=S.rpop||'a',w=parseFloat(String(S.rw||'').replace(',','.')),v=f.v||{},h='';
   h+='<div class="card rxhead"><h2 style="margin:0 0 4px">'+esc(f.n)+'</h2>'+
@@ -6545,12 +6589,14 @@ function rxDetail(f){
   var pk=f.pk||{};
   h+=rxSec('Farmacocinética','<div class="rxkv">'+[['Absorción',pk.abs],['Vida media',pk.vm],['Metabolismo',pk.met],['Eliminación',pk.el]].filter(function(x){return x[1];}).map(function(x){return '<div><span>'+x[0]+'</span><b>'+esc(x[1])+'</b></div>';}).join('')+'</div>');
   var ind='<div class="row" style="gap:10px;flex-wrap:wrap"><label class="grow">Tipo de paciente<select id="rpop"><option value="a"'+(pop==='a'?' selected':'')+'>Adulto</option><option value="p"'+(pop==='p'?' selected':'')+'>Pediátrico</option></select></label>'+(pop==='p'?'<label class="grow">Peso del niño (kg), para calcular mg<input id="rw" inputmode="decimal" value="'+esc(S.rw||'')+'"></label>':'')+'</div>';
+  (function(){var rn=f.rn;if(!rn||rn.nr)return;var val=rxRenalVal(rn,rxRenal()),t=val?rxRenalTr(rn,val.v):null;if(t)ind+='<div class="note '+(t.ev?'bad':'warn')+'" style="margin:8px 0"><b>Función renal '+calcFmt(cR(val.v,0))+' '+(rn.par==='tfg'?'mL/min/1,73 m²':'mL/min')+':</b> '+esc(t.d)+' <span class="muted">(detalle en Función renal)</span></div>';})();
   ind+=(f.ind||[]).map(function(x){
     var dose=pop==='a'?x.a:x.p,calc='';
     if(pop==='p'&&x.k&&w>0){var lo=x.k.lo*w,hi=x.k.hi*w;calc='<div class="rxcalc">Con '+esc(String(S.rw))+' kg: '+calcFmt(cR(lo,1))+(x.k.hi!==x.k.lo?' a '+calcFmt(cR(hi,1)):'')+' mg por dosis'+(x.k.int?' '+esc(x.k.int):'')+(x.k.maxd?' · tope '+esc(x.k.maxd):'')+'</div>';}
     return '<div class="rxi"><div class="rxh">'+esc(x.i)+'</div><div class="small rxv">'+(dose?rxTxt(dose):'<span class="muted">Sin dato para este grupo.</span>')+'</div>'+calc+(x.pr?'<div class="small rxv rxpr"><b>Preparación y administración.</b> '+rxTxt(x.pr)+'</div>':'')+(x.f?'<div class="small muted rxfi">Fuente: '+esc(x.f)+'</div>':'')+'</div>';
   }).join('');
   h+=rxSec('Indicaciones y dosis',ind);
+  h+=rxSec('Función renal y ajuste de dosis',rxRenalHtml(f),!!(f.rn&&!f.rn.nr));
   var aj=f.aj||{};
   h+=rxSec('Ajustes y poblaciones especiales','<div class="rxkv">'+[['Insuficiencia renal',aj.r],['Insuficiencia hepática',aj.h],['Embarazo',aj.e],['Lactancia',aj.l],['Adulto mayor',aj.g]].filter(function(x){return x[1];}).map(function(x){return '<div><span>'+x[0]+'</span><div class="rxv">'+rxTxt(x[1])+'</div></div>';}).join('')+'</div>');
   var seg='<h4>Contraindicaciones</h4>'+rxUl(f.ci)+'<h4>Efectos adversos frecuentes</h4>'+rxUl(f.fr)+'<h4>Efectos adversos graves</h4>'+rxUl(f.gr);
@@ -6595,8 +6641,9 @@ function viewRx(){
 }
 document.addEventListener('input',function(e){var el=e.target;if(!el)return;
   if(el.id==='rq'){S.rq=el.value;var l=document.getElementById('rxl');if(l)l.innerHTML=rxList();}
+  else if(/^rn_(cr|ed|pe|ta|dir)$/.test(el.id)){S[el.id]=el.value;var id=el.id;render();var r3=document.getElementById(id);if(r3){r3.focus();try{r3.setSelectionRange(r3.value.length,r3.value.length);}catch(x){}}}
   else if(el.id==='rw'){S.rw=el.value;render();var r2=document.getElementById('rw');if(r2){r2.focus();try{r2.setSelectionRange(r2.value.length,r2.value.length);}catch(x){}}}});
-document.addEventListener('change',function(e){var el=e.target;if(!el)return;if(el.id==='rpop'){S.rpop=el.value;render();}else if(el.id==='rmode'){S.rmode=el.value;render();}});
+document.addEventListener('change',function(e){var el=e.target;if(!el)return;if(el.id==='rpop'){S.rpop=el.value;render();}else if(el.id==='rn_sx'){S.rn_sx=el.value;render();}else if(el.id==='rmode'){S.rmode=el.value;render();}});
 
 /* ===== v62: agregar servicio ===== */
 function svcAddCard(){

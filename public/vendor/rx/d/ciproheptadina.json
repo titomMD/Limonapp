@@ -66,7 +66,7 @@
   }
  ],
  "aj": {
-  "r": "Sin pauta en la etiqueta.",
+  "r": "La eliminación disminuye en insuficiencia renal (etiqueta), sin pauta: empieza con la dosis baja.",
   "h": "Sin pauta en la etiqueta.",
   "e": "Categoría B; úsalo solo si es claramente necesario (etiqueta).",
   "l": "Contraindicado en la lactancia (etiqueta).",
@@ -137,5 +137,21 @@
    "b": "manejo del síndrome serotoninérgico"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La fuente recomienda precaución sin cifra: la eliminación disminuye en insuficiencia renal. Empieza en el extremo bajo del rango (4 mg) y titula según respuesta."
+   }
+  ],
+  "nota": "La etiqueta dice que la eliminación disminuye en insuficiencia renal (al menos 40 % se excreta por orina como metabolitos) sin dar corte; la app muestra el aviso desde depuración <60 mL/min.",
+  "f": "Etiqueta de ciproheptadina 4 mg (DailyMed)"
+ }
 }

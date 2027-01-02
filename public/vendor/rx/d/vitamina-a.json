@@ -69,7 +69,7 @@
   }
  ],
  "aj": {
-  "r": "Sin ajuste descrito en la fuente.",
+  "r": "Sin ajuste descrito para dosis únicas. En ERC 5 en diálisis no se suplementa de rutina por riesgo de toxicidad; si hace falta, dosis bajas y vigilar (KDOQI 2020, opinión).",
   "h": "Se almacena en el hígado; evita dosis repetidas innecesarias.",
   "e": "Dosis altas contraindicadas por teratogenicidad; solo los esquemas bajos de la indicación de embarazo, salvo lesión corneal.",
   "l": "Compatible a las dosis recomendadas; la suplementación posparto se da a la madre.",
@@ -126,7 +126,35 @@
    "t": "Vitamin A supplementation, Essential Programme on Immunization (OMS)",
    "u": "https://who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization/integration/linking-with-other-health-interventions/vitamin-a",
    "b": "suplementación cada 4 a 6 meses de los 6 a 59 meses, intervalo mínimo de un mes, uso en sarampión, evitar dosis altas en el embarazo, posparto en las 6 semanas siguientes, efectos leves"
+  },
+  {
+   "t": "KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update (Ikizler y col., Am J Kidney Dis 2020; PubMed 32829751)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32829751/",
+   "b": "Declaración 5.4.1: en ERC 5D (hemodiálisis o diálisis peritoneal) no suplementar vitamina A de rutina por riesgo de toxicidad"
+  },
+  {
+   "t": "Resumen en portugués de las guías KDOQI 2020 de nutrición en ERC (Universidade Estadual do Ceará, 2021)",
+   "u": "https://www.uece.br/nutrindowp/wp-content/uploads/sites/82/2021/07/Novas-diretrizes-para-tratamento-nutricional-da-doen%C3%A7a-renal-cr%C3%B4nica.pdf",
+   "b": "Texto de la declaración 5.4.1 sobre vitamina A y E en diálisis"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 15,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "ERC 5 en diálisis: no suplementes de rutina (riesgo de toxicidad, la vitamina A se acumula). Si hace falta, evita dosis altas y vigila toxicidad (KDOQI 2020). Sin diálisis la fuente no da cifra: precaución."
+   }
+  ],
+  "hd": "Hemodiálisis: no suplementar de rutina; si se necesita, dosis bajas y vigilar toxicidad (KDOQI 2020).",
+  "dp": "Diálisis peritoneal: igual que hemodiálisis (KDOQI 2020).",
+  "nota": "La fuente (opinión de expertos) no cubre la ERC 1 a 5 sin diálisis. Las dosis únicas de la OMS (sarampión, deficiencia) no tienen ajuste descrito.",
+  "f": "KDOQI 2020 (Am J Kidney Dis)"
+ }
 }

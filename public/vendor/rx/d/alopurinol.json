@@ -69,7 +69,7 @@
   }
  ],
  "aj": {
-  "r": "Dosis inicial en gota, según la filtración glomerular (TFG, mL/min):\nTFG | Dosis inicial\nMás de 60 | Sin cambio\n30 a 60 | 50 mg al día\n15 a 30 | 50 mg día por medio\n5 a 15 | 50 mg dos veces por semana\nMenos de 5 | 50 mg una vez por semana\nSubir de a 50 mg cada 2 a 4 semanas.\nHiperuricemia por tratamiento oncológico:\nTFG | Dosis\n20 a 60 | Sin cambio\n10 a 20 | 200 mg al día\nMenos de 10 | 100 mg al día\nDiálisis | 50 mg c/12 h o 100 mg c/24 h\nCálculos de oxalato de calcio: no hay datos suficientes para dar dosis con insuficiencia renal.\nNiños con enfermedad renal crónica estadio 1 a 3: se usaron 5 mg/kg al día con seguridad en un estudio; en enfermedad avanzada o diálisis pediátrica no hay evidencia directa (dato previo, sin verificar).",
+  "r": "Dosis inicial en gota, según la TFGe (mL/min) (etiqueta, tabla 1):\nTFGe | Dosis inicial\nMás de 60 | Sin cambio\n30 a 60 | 50 mg al día\n15 a 30 | 50 mg día por medio\n5 a 15 | 50 mg dos veces por semana\nMenos de 5 | 50 mg una vez por semana\nSubir de a 50 mg cada 2 a 4 semanas.\nHiperuricemia por tratamiento oncológico (tabla 2):\nTFGe | Dosis\n20 a 60 | Sin cambio\n10 a 20 | 200 mg al día\nMenos de 10 | 100 mg al día\nDiálisis | 50 mg c/12 h o 100 mg c/24 h\nCálculos de oxalato de calcio: no hay datos suficientes para dar dosis con insuficiencia renal.\nNiños: no estudiado con TFGe <20 mL/min ni en diálisis; la etiqueta dice que no hay información suficiente para dar dosis en falla renal pediátrica.",
   "h": "Precaución; vigilar transaminasas.",
   "e": "La etiqueta actual dice que puede causar daño fetal (datos humanos limitados; sin teratogenicidad en ratas ni conejos).",
   "l": "La etiqueta actual aconseja no amamantar durante el tratamiento y hasta 1 semana después de la última dosis.",
@@ -161,7 +161,7 @@
    "b": "mediana 9 mg/kg/día; función renal estable"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "M04AA01"
@@ -187,5 +187,48 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Gota: iniciar con 50 mg al día y subir de a 50 mg cada 2 a 4 semanas hasta ácido úrico ≤6 mg/dL.\nHiperuricemia por tratamiento oncológico: sin cambio."
+   },
+   {
+    "de": 20,
+    "a": 30,
+    "d": "Gota: iniciar con 50 mg día por medio, subir despacio.\nHiperuricemia oncológica: sin cambio."
+   },
+   {
+    "de": 15,
+    "a": 20,
+    "d": "Gota: iniciar con 50 mg día por medio.\nHiperuricemia oncológica: 200 mg al día."
+   },
+   {
+    "de": 10,
+    "a": 15,
+    "d": "Gota: iniciar con 50 mg dos veces por semana.\nHiperuricemia oncológica: 200 mg al día."
+   },
+   {
+    "de": 5,
+    "a": 10,
+    "d": "Gota: iniciar con 50 mg dos veces por semana.\nHiperuricemia oncológica: 100 mg al día."
+   },
+   {
+    "de": 0,
+    "a": 5,
+    "d": "Gota: iniciar con 50 mg una vez por semana.\nHiperuricemia oncológica: 100 mg al día."
+   }
+  ],
+  "hd": "Hiperuricemia por tratamiento oncológico en diálisis: 50 mg cada 12 h o 100 mg cada 24 h (etiqueta). Alopurinol y oxipurinol se dializan.",
+  "ped": "Niños: no estudiado con TFGe <20 mL/min ni en diálisis; la etiqueta dice que la información es insuficiente para dar dosis en falla renal pediátrica.",
+  "nota": "Los cortes de la etiqueta son de TFGe en mL/min. La dosis máxima en cada nivel de función renal no está definida: se titula hasta la meta vigilando función renal y piel. Cálculos de oxalato de calcio: sin datos para dar dosis en falla renal.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

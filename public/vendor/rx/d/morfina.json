@@ -100,7 +100,7 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta advierte que M3G y M6G pueden acumularse a niveles mucho más altos en falla renal. Empezar con dosis menores de lo habitual y titular despacio vigilando sedación, respiración y presión (etiqueta oral). La ficha AEMPS solo pide precaución, sin cifras. Muchos clínicos prefieren fentanilo o hidromorfona en falla renal avanzada (sin cifra en las fuentes revisadas).",
+  "r": "La etiqueta advierte que M3G y M6G se acumulan a niveles mucho más altos en falla renal: empezar con dosis menores y titular despacio (sin cifras). La ficha AEMPS solo pide precaución.\nTFG (mL/min) | Aronoff | Parmar 2013\n>50 | 100 % | 75 a 100 %\n10 a 50 | 75 % | 50 a 75 %\n<10 o diálisis | 50 % | 25 a 50 %\nHemodiálisis: sin suplemento; TRRC: dosis de TFG 10 a 50. Uso corto, sin horario fijo; preferir fentanilo o hidromorfona en falla avanzada.",
   "h": "En cirrosis baja la depuración y sube la semivida: empezar con dosis menores y titular despacio (etiqueta, sin cifras).",
   "e": "Atraviesa la placenta. El uso prolongado causa síndrome de abstinencia neonatal; en el parto puede causar depresión respiratoria neonatal: ten naloxona disponible.",
   "l": "Pasa a la leche (relación leche/plasma 2,5:1 en un estudio). Vigila sedación y problemas para respirar o alimentarse en el lactante; usa la dosis más baja y por poco tiempo.",
@@ -234,9 +234,19 @@
    "t": "Dosis equianalgésicas de analgésicos opioides (Manual MSD versión profesional, tabla, 2026)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/equianalgesic-doses-of-opioid-analgesics",
    "b": "tabla equianalgésica parenteral y oral; reducción de 50 % al rotar (75 a 90 % con metadona); conversión no lineal a metadona"
+  },
+  {
+   "t": "Parmar MS, Parmar KS. Management of acute and post-operative pain in chronic kidney disease (F1000Research 2013;2:28, v2), tabla 2 de opioides en ERC",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3752710.2/table/T2",
+   "b": "porcentaje de la dosis de opioides según TFGe (>50, 10 a 50, <10 o terapia de reemplazo renal) y dializabilidad"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure (Aronoff GR y col., Kidney Disease Program, Universidad de Louisville, en línea): morfina",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4230",
+   "b": "dosis según TFG (100 %, 75 %, 50 %), diálisis y TRRC"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N02AA01"
@@ -256,5 +266,29 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Ampollas de hidrocloruro de morfina 10 mg/mL (en Colombia, del Fondo Nacional de Estupefacientes). Ojo: 10 mg de hidrocloruro equivalen a 7,6 mg de morfina base; las dosis de la ficha AEMPS están en mg de hidrocloruro y las de la etiqueta FDA en mg de sulfato. Diluir si hace falta con agua estéril o NaCl 0,9 %; administrar en cuanto se abre y desechar el sobrante."
+ "prep": "Ampollas de hidrocloruro de morfina 10 mg/mL (en Colombia, del Fondo Nacional de Estupefacientes). Ojo: 10 mg de hidrocloruro equivalen a 7,6 mg de morfina base; las dosis de la ficha AEMPS están en mg de hidrocloruro y las de la etiqueta FDA en mg de sulfato. Diluir si hace falta con agua estéril o NaCl 0,9 %; administrar en cuanto se abre y desechar el sobrante.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (Aronoff 100 %; Parmar 75 a 100 %)."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "75 % de la dosis (Aronoff) o 50 a 75 % (Parmar: 2,5 a 5 mg cada 6 a 8 h), titular despacio. Solo uso corto, sin horario fijo."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "50 % de la dosis (Aronoff) o 25 a 50 % (Parmar: 1,25 a 2,5 mg cada 8 a 12 h). Preferir fentanilo o hidromorfona; no usar por tiempo prolongado."
+   }
+  ],
+  "hd": "Hemodiálisis: sin dosis suplementaria (Aronoff). Se dializa, pero la M6G sale lento del cerebro y el efecto tarda en revertir (Parmar). Mejor otro opioide.",
+  "dp": "Diálisis peritoneal: sin datos (Aronoff).",
+  "trrc": "Terapia de reemplazo renal continua: dosis como para TFG 10 a 50 mL/min y titular (Aronoff).",
+  "nota": "La morfina-6-glucurónido (activa) y la morfina-3-glucurónido (neuroexcitadora) se acumulan en falla renal: depresión respiratoria, sedación prolongada y mioclonías. La etiqueta no da cifras: empezar bajo y titular despacio. Revaluar la dosis cada 24 a 48 h.",
+  "f": "Drug Prescribing in Renal Failure (Aronoff, Universidad de Louisville); Parmar MS 2013 (F1000Research); etiqueta FDA"
+ }
 }

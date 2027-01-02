@@ -79,7 +79,7 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta FDA no da ajuste; la excreción se retrasa mucho en falla renal. Ficha técnica del Reino Unido: reducir la dosis si la función renal está muy alterada, alargando el intervalo a cada 8 a 12 h según la gravedad; si además hay falla hepática puede requerir más ajuste.",
+  "r": "La etiqueta FDA no da ajuste; la excreción se retrasa en falla renal. Ficha técnica del Reino Unido: en falla renal grave alargar el intervalo a cada 8 a 12 h según la gravedad; con falla hepática y renal juntas puede requerir más ajuste. Guía galesa 2024: dosis habitual con cualquier depuración.",
   "h": "Sin ajuste.",
   "e": "Se considera segura en el embarazo (otras fuentes; esta etiqueta no trae la sección).",
   "l": "Pasa a la leche en poca cantidad; compatible (otras fuentes).",
@@ -143,9 +143,14 @@
    "t": "Phenoxymethylpenicillin 250 mg Tablets, ficha técnica (SmPC) (emc, Reino Unido, rev. 16 jul 2025)",
    "u": "https://www.medicines.org.uk/emc/product/15480/smpc",
    "b": "Dosis por edad, profilaxis en asplenia o drepanocitosis, ajuste renal por intervalo"
+  },
+  {
+   "t": "Antimicrobial Dosing in Adults with Renal Impairment (All-Wales Antimicrobial Pharmacists' Group, 4.ª versión, ene 2024)",
+   "u": "https://beta-icc.gig.cymru/app/uploads/sites/2/2025/05/Antimicrobial-dosing-in-renal-impairment.pdf",
+   "b": "Ajuste renal por depuración (Cockcroft-Gault) de antimicrobianos en adultos"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CE02"
@@ -176,5 +181,10 @@
   "250 mg equivalen a 400.000 UI.",
   "En faringitis el objetivo de los 10 días completos es prevenir la fiebre reumática.",
   "La etiqueta todavía trae profilaxis de endocarditis con penicilina V (2 g antes y 1 g 6 h después); las guías AHA actuales usan amoxicilina 2 g en dosis única (otras fuentes)."
- ]
+ ],
+ "rn": {
+  "nr": true,
+  "nota": "No suele requerir ajuste: la guía galesa 2024 da la dosis habitual con cualquier depuración. La ficha técnica del Reino Unido dice que en falla renal grave se alargue el intervalo a cada 8 a 12 h según la gravedad; con falla hepática y renal juntas puede requerir más ajuste.",
+  "f": "All-Wales 2024; ficha técnica (SmPC) del Reino Unido"
+ }
 }

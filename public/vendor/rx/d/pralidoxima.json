@@ -60,7 +60,7 @@
  ],
  "prep": "Polvo a 20 a 25 °C. Descartar lo que sobre del frasco reconstituido.",
  "aj": {
-  "r": "Se elimina por riñón: en insuficiencia renal suben los niveles. Reduce la dosis (la etiqueta no da tabla).",
+  "r": "Se elimina sin cambios por orina: en insuficiencia renal (grave, según la guía canadiense) suben los niveles; reduce la dosis según respuesta. Ninguna fuente da cifra. Hemodiálisis: puede requerir ajuste, sin pauta (etiqueta; guía canadiense).",
   "h": "Sin datos.",
   "e": "Sin estudios en animales ni en humanos; solo si es claramente necesario.",
   "l": "Se desconoce si pasa a la leche; precaución.",
@@ -122,7 +122,29 @@
    "t": "Protopam (pralidoxime chloride) for injection, prescribing information (Baxter, revisada abr 2026; Drugs.com)",
    "u": "https://drugs.com/pro/protopam.html",
    "b": "indicaciones, dosis IV, IM, pediátricas, infusión, velocidad, atropina, renal, advertencias, interacciones, farmacocinética, mecanismo, preparación"
+  },
+  {
+   "t": "Pralidoxime, Guía canadiense de antídotos (Centre antipoison du Québec, act. 10/02/2026)",
+   "u": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/pralidoxime",
+   "b": "Excreción renal sin cambios; en falla renal grave y hemodiálisis puede requerir ajuste, sin recomendación específica"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La fuente recomienda precaución sin cifra: se elimina sin cambios por orina y sus niveles suben; reduce la dosis o espacia las repeticiones según respuesta clínica (debilidad, ventilación)."
+   }
+  ],
+  "hd": "Hemodiálisis: puede requerir ajuste, sin recomendación específica (guía canadiense).",
+  "nota": "Ni la etiqueta ni la guía canadiense dan corte numérico; el corte de 30 mL/min corresponde a la definición habitual de falla renal grave. No retrases ni recortes la primera dosis en una intoxicación grave.",
+  "f": "Etiqueta (Protopam); Pralidoxime, Guía canadiense de antídotos (Centre antipoison du Québec, act. 10/02/2026)"
+ }
 }

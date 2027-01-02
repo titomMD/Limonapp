@@ -99,7 +99,7 @@
   }
  ],
  "aj": {
-  "r": "La eliminación baja con depuración <90 mL/min (Cockcroft-Gault) y aumenta la toxicidad: considerar reducir o suspender (etiqueta, sin tabla). Muchos reumatólogos reducen 50 % con depuración 30 a 59 mL/min y lo evitan con <30 mL/min (sin verificar). No es dializable de forma útil con hemodiálisis convencional (sin verificar). Antes de dosis altas, función renal normal e hidratación.",
+  "r": "La eliminación baja con depuración <90 mL/min y aumenta la toxicidad: la etiqueta pide reducir o suspender, sin tabla.\nDosis baja semanal (NHS 2026): TFGe 30 a 59, reducir 50 %; <30, contraindicado.\nDosis altas, depuración (mL/min) | Dosis (ficha citada por UCLH 2009)\n>80 | 100 %\ncerca de 60 | 65 %\ncerca de 45 | 50 %\n<30 | Contraindicado\nBC Cancer: 75 % con 61 a 80, 70 % con 51 a 60, 30 a 50 % con 10 a 50 y contraindicado con <10. Hemodiálisis: evitar (si es indispensable, 50 % al menos 12 h antes de la sesión); contraindicado en diálisis peritoneal. Antes de dosis altas, función renal normal e hidratación.",
   "h": "Seguridad desconocida en falla hepática: considerar reducir o suspender. Evitar en hepatopatía crónica salvo beneficio claro; el alcohol aumenta la hepatotoxicidad.",
   "e": "Contraindicado en el embarazo para enfermedades no malignas (teratógeno y abortivo). Verificar que no haya embarazo antes de iniciar. Mujeres: anticoncepción durante y 6 meses después de la última dosis. Hombres con pareja que pueda embarazarse: anticoncepción durante y 3 meses después.",
   "l": "No amamantar durante el tratamiento ni 1 semana después de la última dosis (etiqueta).",
@@ -204,9 +204,19 @@
    "t": "Management of rheumatoid arthritis: update from the ACR (American Family Physician, sep 2022)",
    "u": "https://www.aafp.org/afp/2022/0900/practice-guidelines-rheumatoid-arthritis",
    "b": "metotrexato 15 mg semanales de inicio, titulación en 6 semanas, dosis dividida, paso a SC, ácido fólico (resumen de ACR 2021)"
+  },
+  {
+   "t": "Dosage Adjustment for Cytotoxics in Renal Impairment (UCLH, versión 3, ene 2009)",
+   "u": "https://www.stonybrookmedicine.edu/sites/default/files/renal-impairment-dosage-adjustment-for-cytotoxics.pdf",
+   "b": "porcentaje de dosis por depuración de ciclofosfamida y metotrexato, con datos de la ficha, BC Cancer y Renal Drug Handbook, y diálisis"
+  },
+  {
+   "t": "Methotrexate, DMARD monitoring protocol (NHS Dumfries and Galloway, Right Decisions, revisado mar 2026)",
+   "u": "https://rightdecisions.scot.nhs.uk/dgrefhelp-nhs-dumfries-galloway/rheumatology/dmard-monitoring-protocols/methotrexate",
+   "b": "metotrexato a dosis baja semanal: reducir 50 % con TFGe 30 a 59 y contraindicado con TFGe <30"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«Metil» más «ametopterina», su nombre antiguo; «-trexato» quedó como raíz de los antifolatos (pemetrexed, pralatrexato). «Pterina» viene del griego pterón (ala), porque estos pigmentos se descubrieron en las alas de mariposa.",
  "pk": {
   "abs": "Oral buena a dosis bajas pero saturable (por encima de unos 15 a 25 mg baja la biodisponibilidad); por eso la vía SC rinde más a dosis altas (sin verificar).",
@@ -243,5 +253,40 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 80,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 60,
+    "a": 80,
+    "d": "Dosis baja semanal (artritis, psoriasis): dosis habitual con vigilancia. Dosis altas (oncología): 75 % (BC Cancer)."
+   },
+   {
+    "de": 45,
+    "a": 60,
+    "d": "Dosis baja semanal: reducir 50 % (NHS, TFGe 30 a 59). Dosis altas: 65 % cerca de 60 mL/min y 50 % cerca de 45 mL/min (ficha citada por UCLH); BC Cancer 70 % con 51 a 60."
+   },
+   {
+    "de": 30,
+    "a": 45,
+    "d": "Dosis baja semanal: reducir 50 % (NHS). Dosis altas: 50 % (ficha citada por UCLH); BC Cancer 30 a 50 % con 10 a 50 mL/min."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Contraindicado a dosis baja (NHS) y a dosis altas (ficha citada por UCLH). Usar otro fármaco.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: evitar. Si es indispensable, el Renal Drug Handbook (citado por UCLH) da 50 % de la dosis al menos 12 h antes de la siguiente sesión.",
+  "dp": "Diálisis peritoneal: contraindicado (Renal Drug Handbook, citado por UCLH).",
+  "trrc": "Terapia continua: 50 % de la dosis (Renal Drug Handbook, citado por UCLH).",
+  "nota": "La etiqueta FDA dice que la eliminación baja con depuración <90 mL/min y pide reducir o suspender, sin tabla. Dosis altas: solo con función renal normal, hidratación, alcalinización de la orina, rescate con leucovorina y niveles séricos; si la creatinina sube, considerar glucarpidasa. Los cortes de la NHS son TFGe (mL/min/1,73 m²).",
+  "f": "Etiqueta FDA (metotrexato inyectable); UCLH 2009; NHS Dumfries and Galloway 2026"
  }
 }

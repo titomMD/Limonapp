@@ -47,7 +47,7 @@
   }
  ],
  "aj": {
-  "r": "Adultos: inicia 5 mg en días alternos. Sin recomendación en niños.",
+  "r": "Adultos con falla renal: inicia 5 mg en días alternos (etiqueta FDA; estudios con depuración 5 a 69 mL/min/1,73 m²). Sin recomendación en niños por falta de datos.",
   "h": "Adultos: inicia 5 mg en días alternos. Sin recomendación en niños.",
   "e": "Datos humanos insuficientes; en animales sin teratogenicidad a exposiciones altas.",
   "l": "Pasa a la leche: decide entre suspender la lactancia o el fármaco.",
@@ -100,5 +100,23 @@
    "b": "indicaciones por edad, dosis por edad, renal y hepática, contraindicaciones, interacciones, embarazo, lactancia, farmacocinética, presentaciones"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 70,
+    "d": "Dosis habitual (5 mg una vez al día)."
+   },
+   {
+    "de": 0,
+    "a": 70,
+    "d": "Adultos: inicia 5 mg en días alternos. Niños: no hay recomendación por falta de datos."
+   }
+  ],
+  "hd": "Hemodiálisis: 5 mg en días alternos; la diálisis casi no la remueve (etiqueta).",
+  "ped": "Niños con falla renal: la etiqueta no puede dar recomendación por falta de datos.",
+  "nota": "La etiqueta recomienda el ajuste en falla renal sin corte; en sus estudios la falla leve fue 51 a 69 mL/min/1,73 m² (AUC 1,9 veces) y la grave 5 a 29 (AUC 2,5 veces), por eso la app lo muestra desde <70 mL/min.",
+  "f": "Etiqueta FDA de Clarinex (accessdata)"
+ }
 }

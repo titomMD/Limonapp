@@ -44,7 +44,7 @@
   }
  ],
  "aj": {
-  "r": "La depuración baja y los metabolitos se acumulan: inicia con dosis menores o intervalos más largos y titula despacio (etiqueta).",
+  "r": "La depuración baja y los metabolitos se acumulan: inicia con dosis menores o intervalos más largos y titula despacio (etiqueta). Drug Book del Kidney Disease Program: TFG 10 a 50 mL/min, 75 % de la dosis; <10 mL/min, 50 %; hemodiálisis sin datos. Davison (CJASN 2019): evitarla en ERC avanzada.",
   "h": "Sin estudios formales: inicia con dosis menores o intervalos más largos y titula despacio (etiqueta).",
   "e": "El uso prolongado causa síndrome de abstinencia neonatal, potencialmente mortal; ten naloxona disponible para el recién nacido. No se recomienda en el trabajo de parto si hay otras opciones (etiqueta). La ficha española no la recomienda en el primer trimestre.",
   "l": "No se recomienda la lactancia (FDA) y está contraindicada (ficha española): la codeína y la morfina pasan a la leche y hubo al menos una muerte de un lactante cuya madre era metabolizadora ultrarrápida.",
@@ -132,9 +132,19 @@
    "t": "Dowell D y col. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States 2022 (MMWR Recomm Rep 2022;71(3):1-95), tabla de equivalentes de morfina (MME)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/36327391/",
    "b": "factores de conversión a miligramos equivalentes de morfina oral"
+  },
+  {
+   "t": "Codeine, Drug Book del Kidney Disease Program (Universidad de Louisville; base de Drug Prescribing in Renal Failure, Aronoff)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4226",
+   "b": "ajuste renal por TFG y TRRC"
+  },
+  {
+   "t": "Davison SN. Clinical Pharmacology Considerations in Pain Management in Patients with Advanced Kidney Failure (CJASN 2019)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/30833302/",
+   "b": "codeína entre los analgésicos que se deben evitar en ERC avanzada"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "Codeína: del griego «kṓdeia», la cabeza o cápsula de la amapola de donde se obtiene el opio.",
  "pk": {
   "abs": "Oral buena",
@@ -167,5 +177,30 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (dolor: 15 a 60 mg VO cada 4 h, máximo 360 mg al día)."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "75 % de la dosis habitual (KDP) y titula despacio (etiqueta: dosis iniciales menores o intervalos más largos). Prefiere otro analgésico si la TFGe es <30 (Davison, CJASN 2019)."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: codeína y metabolitos se acumulan (Davison, CJASN 2019). Si no hay alternativa, 50 % de la dosis habitual (KDP) con vigilancia de sedación y depresión respiratoria.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: sin datos (KDP); evitar.",
+  "dp": "Diálisis peritoneal: sin datos (KDP); evitar.",
+  "trrc": "Terapia de reemplazo renal continua: como depuración 10 a 50 mL/min, titulando (KDP).",
+  "nota": "La etiqueta FDA no da cortes: dice que la depuración baja y los metabolitos se acumulan. La revisión de Davison (CJASN 2019) la incluye entre los analgésicos que se deben evitar en ERC avanzada. Alternativas más seguras: acetaminofén, y entre opioides buprenorfina, fentanilo o hidromorfona con ajuste.",
+  "f": "Codeine, Drug Book del Kidney Disease Program (Universidad de Louisville); Davison SN, CJASN 2019; Etiqueta FDA de codeína (accessdata)"
  }
 }

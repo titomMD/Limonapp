@@ -1,3 +1,18 @@
+LA RONDA v77 - Recetario: ajuste de dosis por funcion renal con calculadora
+
+QUE CAMBIA EN LA v77 (sobre la v76, que queda incluida)
+  - Cada ficha tiene la seccion "Funcion renal y ajuste de dosis": se escribe la creatinina (mg/dL) con edad, peso y sexo (adulto) o
+    talla (nino), o directamente la depuracion o la TFG, y la app calcula Cockcroft-Gault (mL/min), CKD-EPI 2021 sin raza
+    (mL/min/1,73 m2) o Schwartz de cabecera (ninos), escoge el tramo de la fuente y muestra la dosis ajustada arriba de las indicaciones.
+    Usa la formula que corresponde a como la fuente da los cortes (depuracion o TFG). No se guarda ningun dato del paciente.
+  - Campo nuevo rn en las 508 fichas: 264 con tramos (219 por depuracion, 45 por TFG; 58 con un tramo "evitar"), con hemodialisis,
+    dialisis peritoneal, terapia continua y ninos cuando la fuente los da; 244 marcadas "no requiere ajuste" con su nota.
+    Cada ajuste cita su fuente (etiqueta FDA o CIMA, KDIGO, Drug Prescribing in Renal Failure de la U. de Louisville, guias y PubMed).
+    Donde la fuente dice "insuficiencia renal" o "grave" sin cifra, el corte usado (60 o 30 mL/min) se aclara en la nota de la ficha.
+  - aj.r corregido en varias fichas para que coincida con el tramo (por ejemplo insulinas, metformina, baclofeno, opioides, captopril).
+  - Glosario de unidades: mL/min/1,73 m2, mg/dL y umol/L. tools/rx_index.py valida el campo rn.
+  - Service worker: cache limonapp-v77. Bitacoras en tools/rx_revision_v77/.
+
 LA RONDA v76 - Recetario: dosis completas (cargas, infusiones, titulacion) y 73 farmacos nuevos
 
 QUE CAMBIA EN LA v76 (sobre la v75)

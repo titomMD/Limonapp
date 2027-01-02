@@ -151,5 +151,21 @@
    "b": "Dosis, primera línea pediátrica, uso en VIH y EKG alterado, embarazo"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Mide creatinina cada semana durante el tratamiento y 4 semanas después."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La fuente recomienda precaución sin cifra: no se ha estudiado en falla renal (se excluyó creatinina o BUN ≥1,5 veces el límite superior). MinSalud prefiere anfotericina B liposomal si hay nefropatía; si se usa, creatinina semanal."
+   }
+  ],
+  "nota": "Se excreta <0,2 % por orina, pero eleva la creatinina. La etiqueta no da corte; la app muestra el aviso desde depuración <60 mL/min.",
+  "f": "Etiqueta FDA de Impavido (accessdata); Lineamientos MinSalud leishmaniasis"
+ }
 }

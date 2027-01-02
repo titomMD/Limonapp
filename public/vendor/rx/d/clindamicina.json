@@ -1,234 +1,239 @@
 {
-  "id": "clindamicina",
-  "n": "Clindamicina",
-  "g": [
-    "Clindamicina",
-    "Dalacin"
-  ],
-  "atc": [
-    "J01FF01"
-  ],
-  "cl": "Lincosamida",
-  "mc": "macrolido",
-  "us": [
-    "piel",
-    "abdominal",
-    "profilaxis"
-  ],
-  "es": [
-    "cirugia",
-    "ortopedia",
-    "infecto",
-    "gineco",
-    "medint"
-  ],
-  "via": [
-    "vo",
-    "iv",
-    "im"
-  ],
-  "al": [
-    "cdiff"
-  ],
-  "mech": "Se une a la subunidad ribosomal 50S e inhibe la síntesis proteica. Cubre cocos grampositivos (incluido SAMR de la comunidad), anaerobios y reduce la producción de toxinas; por eso se usa en infección de piel, aspiración, profilaxis quirúrgica en alérgicos a β-lactámicos y como parte del tratamiento de fascitis necrosante. No cubre gramnegativos aerobios ni enterococo.",
-  "pk": {
-    "abs": "Oral ≈90 %",
-    "vm": "≈2 a 3 h (≈4 h en ancianos)",
-    "met": "Hepático (CYP3A4 y CYP3A5)",
-    "el": "Renal y biliar"
+ "id": "clindamicina",
+ "n": "Clindamicina",
+ "g": [
+  "Clindamicina",
+  "Dalacin"
+ ],
+ "atc": [
+  "J01FF01"
+ ],
+ "cl": "Lincosamida",
+ "mc": "macrolido",
+ "us": [
+  "piel",
+  "abdominal",
+  "profilaxis"
+ ],
+ "es": [
+  "cirugia",
+  "ortopedia",
+  "infecto",
+  "gineco",
+  "medint"
+ ],
+ "via": [
+  "vo",
+  "iv",
+  "im"
+ ],
+ "al": [
+  "cdiff"
+ ],
+ "mech": "Se une a la subunidad ribosomal 50S e inhibe la síntesis proteica. Cubre cocos grampositivos (incluido SAMR de la comunidad), anaerobios y reduce la producción de toxinas; por eso se usa en infección de piel, aspiración, profilaxis quirúrgica en alérgicos a β-lactámicos y como parte del tratamiento de fascitis necrosante. No cubre gramnegativos aerobios ni enterococo.",
+ "pk": {
+  "abs": "Oral ≈90 %",
+  "vm": "≈2 a 3 h (≈4 h en ancianos)",
+  "met": "Hepático (CYP3A4 y CYP3A5)",
+  "el": "Renal y biliar"
+ },
+ "ind": [
+  {
+   "i": "Infecciones graves por anaerobios y por estreptococos, neumococos y estafilococos sensibles en pacientes alérgicos a penicilinas",
+   "a": "VO: 150 a 300 mg cada 6 h; más graves 300 a 450 mg cada 6 h. IV: infecciones graves 600 a 1.200 mg/día en 2, 3 o 4 dosis; más graves (B. fragilis, Clostridium distinto de perfringens) 1.200 a 2.700 mg/día; en peligro de vida hasta 4.800 mg/día. No pases de 1.200 mg en una sola infusión de 1 hora; la velocidad máxima es 30 mg/min.",
+   "p": "VO (si pueden tragar cápsulas): 8 a 16 mg/kg/día en 3 o 4 dosis; más graves 16 a 20 mg/kg/día. IV de 1 mes a 16 años: 20 a 40 mg/kg/día en 3 o 4 dosis, o 350 a 450 mg/m²/día. Menores de 1 mes: 15 a 20 mg/kg/día en 3 o 4 dosis; neonatos con edad posmenstrual ≤32 semanas: 5 mg/kg cada 8 h; de 32 a 40 semanas: 7 mg/kg cada 8 h. Dosifica por peso real, aun con obesidad.",
+   "k": {
+    "lo": 6.7,
+    "hi": 13.3,
+    "int": "cada 8 h (20 a 40 mg/kg/día IV)",
+    "maxd": "900 mg por dosis IV"
+   },
+   "f": "Etiqueta FDA (DailyMed, cápsulas e IV); IM y preparación: ficha de Dalacin C (Pfizer 2026)",
+   "pr": "IV: diluye a no más de 18 mg/mL e infunde a máximo 30 mg/min (300 mg en 10 min, 600 mg en 20 min, 900 mg en 30 min, 1.200 mg en 40 min); no más de 1.200 mg por infusión de 1 h. Nunca en bolo IV sin diluir. IM: no se recomiendan inyecciones únicas de más de 600 mg (ficha de Dalacin C inyectable, Pfizer 2026, que confirma también el tope de 18 mg/mL, 30 mg/min y 1.200 mg por infusión de 1 h)."
   },
-  "ind": [
-    {
-      "i": "Infecciones graves por anaerobios y por estreptococos, neumococos y estafilococos sensibles en pacientes alérgicos a penicilinas",
-      "a": "VO: 150 a 300 mg cada 6 h; más graves 300 a 450 mg cada 6 h. IV: infecciones graves 600 a 1.200 mg/día en 2, 3 o 4 dosis; más graves (B. fragilis, Clostridium distinto de perfringens) 1.200 a 2.700 mg/día; en peligro de vida hasta 4.800 mg/día. No pases de 1.200 mg en una sola infusión de 1 hora; la velocidad máxima es 30 mg/min.",
-      "p": "VO (si pueden tragar cápsulas): 8 a 16 mg/kg/día en 3 o 4 dosis; más graves 16 a 20 mg/kg/día. IV de 1 mes a 16 años: 20 a 40 mg/kg/día en 3 o 4 dosis, o 350 a 450 mg/m²/día. Menores de 1 mes: 15 a 20 mg/kg/día en 3 o 4 dosis; neonatos con edad posmenstrual ≤32 semanas: 5 mg/kg cada 8 h; de 32 a 40 semanas: 7 mg/kg cada 8 h. Dosifica por peso real, aun con obesidad.",
-      "k": {
-        "lo": 6.7,
-        "hi": 13.3,
-        "int": "cada 8 h (20 a 40 mg/kg/día IV)",
-        "maxd": "900 mg por dosis IV"
-      },
-      "f": "Etiqueta FDA (DailyMed, cápsulas e IV); IM y preparación: ficha de Dalacin C (Pfizer 2026)",
-      "pr": "IV: diluye a no más de 18 mg/mL e infunde a máximo 30 mg/min (300 mg en 10 min, 600 mg en 20 min, 900 mg en 30 min, 1.200 mg en 40 min); no más de 1.200 mg por infusión de 1 h. Nunca en bolo IV sin diluir. IM: no se recomiendan inyecciones únicas de más de 600 mg (ficha de Dalacin C inyectable, Pfizer 2026, que confirma también el tope de 18 mg/mL, 30 mg/min y 1.200 mg por infusión de 1 h)."
-    },
-    {
-      "i": "Infección de piel y tejidos blandos por SAMS o SAMR (celulitis, absceso que requiere antibiótico) (según IDSA 2014)",
-      "a": "600 mg IV cada 8 h, o 300 a 450 mg VO cada 6 h.",
-      "p": "IV: 25 a 40 mg/kg/día en 3 dosis. VO: 25 a 30 mg/kg/día en 3 dosis (la tabla de SAMR de la misma guía dice 30 a 40 mg/kg/día).",
-      "k": {
-        "lo": 8.3,
-        "hi": 13.3,
-        "int": "cada 8 h",
-        "maxd": "900 mg por dosis IV; 450 mg por dosis VO"
-      },
-      "f": "IDSA 2014"
-    },
-    {
-      "i": "Fascitis necrosante o síndrome de choque tóxico por estreptococo del grupo A (con penicilina, para frenar la toxina) (uso fuera de etiqueta, según IDSA 2014)",
-      "a": "Clindamicina 600 a 900 mg IV cada 8 h más penicilina G 2 a 4 millones de UI IV cada 4 a 6 h; desbridamiento quirúrgico urgente.",
-      "p": "Después del periodo neonatal: clindamicina 10 a 13 mg/kg por dosis IV cada 8 h más penicilina G 60.000 a 100.000 UI/kg por dosis cada 6 h.",
-      "k": {
-        "lo": 10,
-        "hi": 13,
-        "int": "cada 8 h IV",
-        "maxd": "900 mg por dosis"
-      },
-      "f": "IDSA 2014"
-    },
-    {
-      "i": "Enfermedad pélvica inflamatoria hospitalizada (esquema alternativo, con gentamicina) (uso fuera de etiqueta, según CDC 2021)",
-      "a": "Clindamicina 900 mg IV cada 8 h más gentamicina 2 mg/kg IV o IM de carga y luego 1,5 mg/kg cada 8 h (o 3 a 5 mg/kg una vez al día). Al mejorar, completa 14 días por vía oral según la guía.",
-      "p": "No aplica (adolescentes: igual que adultos).",
-      "f": "CDC 2021"
-    },
-    {
-      "i": "Vaginosis bacteriana",
-      "a": "Alternativa oral: 300 mg VO cada 12 h por 7 días. De elección local (CDC): crema vaginal al 2 %, un aplicador de 5 g al acostarse por 7 días; alternativa: óvulos de 100 mg al acostarse por 3 días (la base oleosa debilita el condón de látex por 72 h).",
-      "p": "No aplica.",
-      "f": "CDC 2021"
-    },
-    {
-      "i": "Neumonía, osteomielitis o infección grave de piel por SAMR sensible (uso según IDSA SAMR 2011)",
-      "a": "600 mg IV o VO cada 8 h.",
-      "p": "10 a 13 mg/kg IV cada 6 a 8 h (40 mg/kg/día) si la resistencia local a clindamicina es menor del 10 %.",
-      "k": {
-        "lo": 10,
-        "hi": 13,
-        "int": "cada 6 a 8 h",
-        "maxd": "40 mg/kg/día; 900 mg por dosis"
-      },
-      "f": "IDSA SAMR 2011"
-    }
-  ],
-  "aj": {
-    "r": "No requiere ajuste en enfermedad renal; la hemodiálisis y la diálisis peritoneal no lo eliminan.",
-    "h": "La semivida sube poco en falla hepática marcada; sin ajuste establecido. Úsala con precaución.",
-    "e": "En el segundo y tercer trimestre no se asoció a malformaciones; en el primer trimestre úsala solo si es claramente necesaria.",
-    "l": "Pasa a la leche (<0,5 a 3,8 mcg/mL). No es motivo para suspender la lactancia, aunque puede preferirse otro fármaco; vigila diarrea o candidiasis del lactante.",
-    "g": "La edad por sí sola no cambia la farmacocinética IV."
+  {
+   "i": "Infección de piel y tejidos blandos por SAMS o SAMR (celulitis, absceso que requiere antibiótico) (según IDSA 2014)",
+   "a": "600 mg IV cada 8 h, o 300 a 450 mg VO cada 6 h.",
+   "p": "IV: 25 a 40 mg/kg/día en 3 dosis. VO: 25 a 30 mg/kg/día en 3 dosis (la tabla de SAMR de la misma guía dice 30 a 40 mg/kg/día).",
+   "k": {
+    "lo": 8.3,
+    "hi": 13.3,
+    "int": "cada 8 h",
+    "maxd": "900 mg por dosis IV; 450 mg por dosis VO"
+   },
+   "f": "IDSA 2014"
   },
-  "ci": [
-    "Hipersensibilidad a clindamicina o a lincomicina"
-  ],
-  "fr": [
-    "Diarrea",
-    "Dolor abdominal",
-    "Náuseas y vómito",
-    "Rash",
-    "Esofagitis si se toma sin agua suficiente"
-  ],
-  "gr": [
-    "Colitis por Clostridioides difficile hasta colitis fulminante (advertencia en recuadro)",
-    "Anafilaxia",
-    "Reacciones cutáneas graves",
-    "Hepatotoxicidad",
-    "Neutropenia y agranulocitosis"
-  ],
-  "it": [
-    [
-      "Bloqueadores neuromusculares",
-      "Potencia el bloqueo; úsala con cuidado"
-    ],
-    [
-      "Inhibidores fuertes de CYP3A4/3A5",
-      "Suben los niveles de clindamicina; vigila reacciones adversas"
-    ],
-    [
-      "Inductores fuertes de CYP3A4 (rifampicina)",
-      "Bajan los niveles; vigila pérdida de efecto"
-    ],
-    [
-      "Eritromicina",
-      "Antagonismo in vitro (otras fuentes)"
-    ]
-  ],
-  "mon": [
-    "Diarrea: si es importante, suspende y descarta C. difficile (puede aparecer semanas después)",
-    "Pruebas hepáticas y renales y hemograma en tratamientos largos",
-    "Función de órganos en niños"
-  ],
-  "ant": "No hay.",
-  "pre": "Advertencia en recuadro por colitis por C. difficile: reserva el fármaco para infecciones graves o alergia a penicilinas. Toma las cápsulas con un vaso lleno de agua (200 a 250 mL) y al menos 30 minutos antes de acostarte. Las cápsulas no dan dosis exactas por kg en niños: usa solución de palmitato si hace falta.",
-  "pres": [
-    "Cápsulas 150 y 300 mg",
-    "Ampolla IV 300 mg/2 mL y 600 mg/4 mL; bolsa 300, 600 y 900 mg en dextrosa 5 %",
-    "Solución oral pediátrica (palmitato) 75 mg/5 mL (otras fuentes)"
-  ],
-  "com": [
-    "Dalacin"
-  ],
-  "pe": [
-    "Es el antibiótico clásicamente asociado a C. difficile; el riesgo existe con cualquier vía.",
-    "Si la infección es por estreptococo β-hemolítico, trata al menos 10 días.",
-    "No penetra bien el líquido cefalorraquídeo."
-  ],
-  "v": {
-    "d": 1,
-    "f": 1,
-    "s": 1
+  {
+   "i": "Fascitis necrosante o síndrome de choque tóxico por estreptococo del grupo A (con penicilina, para frenar la toxina) (uso fuera de etiqueta, según IDSA 2014)",
+   "a": "Clindamicina 600 a 900 mg IV cada 8 h más penicilina G 2 a 4 millones de UI IV cada 4 a 6 h; desbridamiento quirúrgico urgente.",
+   "p": "Después del periodo neonatal: clindamicina 10 a 13 mg/kg por dosis IV cada 8 h más penicilina G 60.000 a 100.000 UI/kg por dosis cada 6 h.",
+   "k": {
+    "lo": 10,
+    "hi": 13,
+    "int": "cada 8 h IV",
+    "maxd": "900 mg por dosis"
+   },
+   "f": "IDSA 2014"
   },
-  "src": [
-    {
-      "t": "Etiqueta de clindamicina cápsulas (DailyMed, Sun Pharmaceutical Industries, Inc., Oct 19, 2026)",
-      "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1dbd8448-c1e5-46df-8060-50ef82380445",
-      "b": "dosis adulto y pediátrica oral, interacciones, embarazo"
-    },
-    {
-      "t": "Etiqueta de clindamicina en dextrosa 5 % (IV) (DailyMed, Civica, Inc., Jul 13, 2026)",
-      "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80217bd6-2bc4-401c-9345-22532b36a24f",
-      "b": "dosis parenteral adulto, pediátrica y neonatal; lactancia; función renal y hepática"
-    },
-    {
-      "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
-      "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
-      "b": "dosis de clindamicina en piel por SAMS/SAMR y en fascitis necrosante con penicilina, adulto y niño"
-    },
-    {
-      "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
-      "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
-      "b": "esquemas de EPI y vaginosis bacteriana"
-    },
-    {
-      "t": "IDSA Guidelines on the Treatment of MRSA Infections in Adults and Children (Liu y cols. 2011; resumen en Am Fam Physician 2011;84:455)",
-      "u": "https://www.aafp.org/pubs/afp/issues/2011/0815/p455.html",
-      "b": "dosis de daptomicina, rifampicina adyuvante, gentamicina en endocarditis protésica, clindamicina y TMP-SMX en infección por SAMR"
-    },
-    {
-      "t": "Dalacin C (clindamicina) inyectable, información de prescripción (Pfizer, revisión 20 ene 2026)",
-      "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=9838",
-      "b": "IM máximo 600 mg por inyección; IV ≤18 mg/mL, ≤30 mg/min, ≤1.200 mg por infusión de 1 h"
-    }
-  ],
-  "rev": "2027-01-01",
-  "co": {
-    "q": [
-      "J01FF01"
-    ],
-    "fecha": "2026-10-16",
-    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
-    "n": 16,
-    "np": 93,
-    "pres": [
-      "Capsula dura 300 mg",
-      "Solucion inyectable 600 mg",
-      "Solucion inyectable 600 mg.",
-      "Solucion inyectable 150 mg"
-    ],
-    "m": [
-      "Dalacin® c 300 mg capsulas (Pfizer)",
-      "Clindacil® 300 mg capsulas (Anglopharma)",
-      "Clinbac® 300 mg (Labquifar)",
-      "Baclin® 300mg capsulas. (Bioquimico Pharmas.A)",
-      "Clindamicina 600 mg / 4 ml solución inyectable (Vitalis C.I)",
-      "Clindamicina300 mg capsulas (Memphis Products)",
-      "Clindamicina600 mg /4ml (Laboratorios Blaskov)",
-      "Clindamicina inyectable 600 mg/ 4 ml (Laboratorios Ryan De Colombia)",
-      "Clindamicina 600 mg/4ml solución inyectable (Procaps)",
-      "Clindamicina600 mg/ 4 ml solucion inyectable. (Laboratorio Sanderson)",
-      "Clindamicina capsulas 300 mg. (Laboratorios La Sante)",
-      "Clindamicina 300 mg cápsula (Laboratorio Profesional Farmaceutico - Laboratorios Laproff)"
-    ],
-    "mas": 3,
-    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+  {
+   "i": "Enfermedad pélvica inflamatoria hospitalizada (esquema alternativo, con gentamicina) (uso fuera de etiqueta, según CDC 2021)",
+   "a": "Clindamicina 900 mg IV cada 8 h más gentamicina 2 mg/kg IV o IM de carga y luego 1,5 mg/kg cada 8 h (o 3 a 5 mg/kg una vez al día). Al mejorar, completa 14 días por vía oral según la guía.",
+   "p": "No aplica (adolescentes: igual que adultos).",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Vaginosis bacteriana",
+   "a": "Alternativa oral: 300 mg VO cada 12 h por 7 días. De elección local (CDC): crema vaginal al 2 %, un aplicador de 5 g al acostarse por 7 días; alternativa: óvulos de 100 mg al acostarse por 3 días (la base oleosa debilita el condón de látex por 72 h).",
+   "p": "No aplica.",
+   "f": "CDC 2021"
+  },
+  {
+   "i": "Neumonía, osteomielitis o infección grave de piel por SAMR sensible (uso según IDSA SAMR 2011)",
+   "a": "600 mg IV o VO cada 8 h.",
+   "p": "10 a 13 mg/kg IV cada 6 a 8 h (40 mg/kg/día) si la resistencia local a clindamicina es menor del 10 %.",
+   "k": {
+    "lo": 10,
+    "hi": 13,
+    "int": "cada 6 a 8 h",
+    "maxd": "40 mg/kg/día; 900 mg por dosis"
+   },
+   "f": "IDSA SAMR 2011"
   }
+ ],
+ "aj": {
+  "r": "No requiere ajuste en enfermedad renal; la hemodiálisis y la diálisis peritoneal no lo eliminan.",
+  "h": "La semivida sube poco en falla hepática marcada; sin ajuste establecido. Úsala con precaución.",
+  "e": "En el segundo y tercer trimestre no se asoció a malformaciones; en el primer trimestre úsala solo si es claramente necesaria.",
+  "l": "Pasa a la leche (<0,5 a 3,8 mcg/mL). No es motivo para suspender la lactancia, aunque puede preferirse otro fármaco; vigila diarrea o candidiasis del lactante.",
+  "g": "La edad por sí sola no cambia la farmacocinética IV."
+ },
+ "ci": [
+  "Hipersensibilidad a clindamicina o a lincomicina"
+ ],
+ "fr": [
+  "Diarrea",
+  "Dolor abdominal",
+  "Náuseas y vómito",
+  "Rash",
+  "Esofagitis si se toma sin agua suficiente"
+ ],
+ "gr": [
+  "Colitis por Clostridioides difficile hasta colitis fulminante (advertencia en recuadro)",
+  "Anafilaxia",
+  "Reacciones cutáneas graves",
+  "Hepatotoxicidad",
+  "Neutropenia y agranulocitosis"
+ ],
+ "it": [
+  [
+   "Bloqueadores neuromusculares",
+   "Potencia el bloqueo; úsala con cuidado"
+  ],
+  [
+   "Inhibidores fuertes de CYP3A4/3A5",
+   "Suben los niveles de clindamicina; vigila reacciones adversas"
+  ],
+  [
+   "Inductores fuertes de CYP3A4 (rifampicina)",
+   "Bajan los niveles; vigila pérdida de efecto"
+  ],
+  [
+   "Eritromicina",
+   "Antagonismo in vitro (otras fuentes)"
+  ]
+ ],
+ "mon": [
+  "Diarrea: si es importante, suspende y descarta C. difficile (puede aparecer semanas después)",
+  "Pruebas hepáticas y renales y hemograma en tratamientos largos",
+  "Función de órganos en niños"
+ ],
+ "ant": "No hay.",
+ "pre": "Advertencia en recuadro por colitis por C. difficile: reserva el fármaco para infecciones graves o alergia a penicilinas. Toma las cápsulas con un vaso lleno de agua (200 a 250 mL) y al menos 30 minutos antes de acostarte. Las cápsulas no dan dosis exactas por kg en niños: usa solución de palmitato si hace falta.",
+ "pres": [
+  "Cápsulas 150 y 300 mg",
+  "Ampolla IV 300 mg/2 mL y 600 mg/4 mL; bolsa 300, 600 y 900 mg en dextrosa 5 %",
+  "Solución oral pediátrica (palmitato) 75 mg/5 mL (otras fuentes)"
+ ],
+ "com": [
+  "Dalacin"
+ ],
+ "pe": [
+  "Es el antibiótico clásicamente asociado a C. difficile; el riesgo existe con cualquier vía.",
+  "Si la infección es por estreptococo β-hemolítico, trata al menos 10 días.",
+  "No penetra bien el líquido cefalorraquídeo."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de clindamicina cápsulas (DailyMed, Sun Pharmaceutical Industries, Inc., Oct 19, 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1dbd8448-c1e5-46df-8060-50ef82380445",
+   "b": "dosis adulto y pediátrica oral, interacciones, embarazo"
+  },
+  {
+   "t": "Etiqueta de clindamicina en dextrosa 5 % (IV) (DailyMed, Civica, Inc., Jul 13, 2026)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80217bd6-2bc4-401c-9345-22532b36a24f",
+   "b": "dosis parenteral adulto, pediátrica y neonatal; lactancia; función renal y hepática"
+  },
+  {
+   "t": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the IDSA (Clin Infect Dis 2014;59:e10)",
+   "u": "https://academic.oup.com/cid/article/59/2/e10/2895845",
+   "b": "dosis de clindamicina en piel por SAMS/SAMR y en fascitis necrosante con penicilina, adulto y niño"
+  },
+  {
+   "t": "CDC Sexually Transmitted Infections Treatment Guidelines 2021: cuadro resumen (wall chart)",
+   "u": "https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf",
+   "b": "esquemas de EPI y vaginosis bacteriana"
+  },
+  {
+   "t": "IDSA Guidelines on the Treatment of MRSA Infections in Adults and Children (Liu y cols. 2011; resumen en Am Fam Physician 2011;84:455)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2011/0815/p455.html",
+   "b": "dosis de daptomicina, rifampicina adyuvante, gentamicina en endocarditis protésica, clindamicina y TMP-SMX en infección por SAMR"
+  },
+  {
+   "t": "Dalacin C (clindamicina) inyectable, información de prescripción (Pfizer, revisión 20 ene 2026)",
+   "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=9838",
+   "b": "IM máximo 600 mg por inyección; IV ≤18 mg/mL, ≤30 mg/min, ≤1.200 mg por infusión de 1 h"
+  }
+ ],
+ "rev": "2027-01-02",
+ "co": {
+  "q": [
+   "J01FF01"
+  ],
+  "fecha": "2026-10-16",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
+  "n": 16,
+  "np": 93,
+  "pres": [
+   "Capsula dura 300 mg",
+   "Solucion inyectable 600 mg",
+   "Solucion inyectable 600 mg.",
+   "Solucion inyectable 150 mg"
+  ],
+  "m": [
+   "Dalacin® c 300 mg capsulas (Pfizer)",
+   "Clindacil® 300 mg capsulas (Anglopharma)",
+   "Clinbac® 300 mg (Labquifar)",
+   "Baclin® 300mg capsulas. (Bioquimico Pharmas.A)",
+   "Clindamicina 600 mg / 4 ml solución inyectable (Vitalis C.I)",
+   "Clindamicina300 mg capsulas (Memphis Products)",
+   "Clindamicina600 mg /4ml (Laboratorios Blaskov)",
+   "Clindamicina inyectable 600 mg/ 4 ml (Laboratorios Ryan De Colombia)",
+   "Clindamicina 600 mg/4ml solución inyectable (Procaps)",
+   "Clindamicina600 mg/ 4 ml solucion inyectable. (Laboratorio Sanderson)",
+   "Clindamicina capsulas 300 mg. (Laboratorios La Sante)",
+   "Clindamicina 300 mg cápsula (Laboratorio Profesional Farmaceutico - Laboratorios Laproff)"
+  ],
+  "mas": 3,
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (eliminación hepática); la hemodiálisis y la diálisis peritoneal no la retiran.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

@@ -164,9 +164,14 @@
    "t": "Cefotaxime dosage (Drugs.com, consultado dic 2026)",
    "u": "https://Drugs.com/dosage/cefotaxime.html",
    "b": "dosis por gravedad de la etiqueta FDA, meningitis IDSA, neonatos por peso, neumonía PIDS, gonococo CDC, Lyme AAN/IDSA, profilaxis quirúrgica y cesárea, ajuste renal"
+  },
+  {
+   "t": "Antimicrobial Dosing in Adults with Renal Impairment (All-Wales Antimicrobial Pharmacists' Group, 4.ª versión, ene 2024)",
+   "u": "https://beta-icc.gig.cymru/app/uploads/sites/2/2025/05/Antimicrobial-dosing-in-renal-impairment.pdf",
+   "b": "Ajuste renal por depuración (Cockcroft-Gault) de antimicrobianos en adultos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DD01"
@@ -198,5 +203,22 @@
   "En neonatos se prefiere a la ceftriaxona: no desplaza la bilirrubina y se puede dar con calcio IV.",
   "En meningitis neonatal va con ampicilina (para cubrir Listeria y enterococo).",
   "Su metabolito desacetilcefotaxima también es activo, y se acumula en falla renal."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 20,
+    "d": "Dosis habitual (etiqueta FDA: entre 20 y 90 mL/min puede necesitar ajuste, sin cifra; precaución)."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "La mitad de la dosis con el mismo intervalo, tras una primera dosis completa (FDA <20 mL/min; ficha española <10 mL/min; guía galesa <5 mL/min)."
+   }
+  ],
+  "hd": "Hemodiálisis: 1 a 2 g al día según la gravedad, dados después de la sesión (ficha técnica AEMPS).",
+  "dp": "Diálisis peritoneal: 1 a 2 g al día; no la retira (ficha técnica AEMPS).",
+  "f": "Etiqueta FDA (vía Drugs.com); ficha técnica AEMPS (CIMA); All-Wales 2024"
+ }
 }

@@ -1,135 +1,162 @@
 {
-  "id": "aztreonam",
-  "n": "Aztreonam",
-  "g": [
-    "Aztreonam",
-    "Azactam"
+ "id": "aztreonam",
+ "n": "Aztreonam",
+ "g": [
+  "Aztreonam",
+  "Azactam"
+ ],
+ "atc": [
+  "J01DF01"
+ ],
+ "cl": "Monobactámico",
+ "mc": "monobactam",
+ "us": [
+  "sepsis",
+  "itu",
+  "abdominal",
+  "resp",
+  "piel"
+ ],
+ "es": [
+  "infecto",
+  "uci",
+  "medint",
+  "pediatria",
+  "cirugia",
+  "gineco"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "ajuste_renal",
+  "cdiff"
+ ],
+ "mech": "Monobactámico: un anillo β-lactámico solo, sin anillo fusionado. Se une sobre todo a la PBP3 de gramnegativos aerobios y bloquea la síntesis de pared (bactericida). Activo contra enterobacterias y Pseudomonas aeruginosa; sin actividad contra grampositivos ni anaerobios. Resiste las metalobetalactamasas, aunque las BLEE y AmpC lo hidrolizan. Casi no da reacción cruzada con penicilinas ni cefalosporinas, salvo con ceftazidima, con la que comparte cadena lateral.",
+ "ind": [
+  {
+   "i": "Infecciones por gramnegativos sensibles: urinarias (complicadas y no complicadas), respiratorias bajas, septicemia, piel y tejidos blandos, intraabdominales y ginecológicas; coadyuvante de la cirugía. Útil en alérgicos graves a penicilina",
+   "a": "Infección urinaria: 500 mg o 1 g IV o IM cada 8 o 12 h. Moderadamente grave: 1 o 2 g cada 8 o 12 h. Grave o con riesgo vital: 2 g IV cada 6 u 8 h (hasta 8 g al día). En Pseudomonas, usar el esquema alto al menos al inicio.",
+   "p": "Solo IV. Leves a moderadas: 30 mg/kg cada 8 h. Moderadas a graves: 30 mg/kg cada 6 u 8 h. Máximo 120 mg/kg/día. Seguridad y eficacia IV establecidas de 9 meses a 16 años (etiqueta de Azactam).",
+   "k": {
+    "lo": 30,
+    "hi": 30,
+    "int": "cada 6 a 8 h",
+    "maxd": "2 g por dosis; 120 mg/kg/día"
+   },
+   "pr": "IV en bolo lento en 3 a 5 min o infusión de 20 a 60 min a 2 % (20 mg/mL) o menos. IM profunda en músculo grande; no mezclar con anestésicos locales. Usar pronto tras reconstituir.",
+   "f": "Etiqueta FDA (DrugCentral, Azactam); edad pediátrica: etiqueta de Azactam (Drugs.com)"
+  }
+ ],
+ "aj": {
+  "r": "Etiqueta (adultos):\nDepuración (mL/min/1,73 m²) | Dosis\n10 a 30 | Dosis inicial habitual y luego la mitad de la dosis al intervalo habitual\nMenos de 10 (incluida hemodiálisis) | Dosis inicial habitual y luego un cuarto de la dosis al intervalo habitual\nHemodiálisis en infección grave | Además, un octavo de la dosis inicial después de cada sesión",
+  "h": "Sin ajuste habitual.",
+  "e": "Atraviesa la placenta; sin teratogenicidad en animales y sin datos humanos adecuados. Usar si es claramente necesario.",
+  "l": "En la leche queda por debajo del 1 % del nivel materno; la etiqueta sugiere considerar suspender temporalmente la lactancia.",
+  "g": "Dosificar con cautela y vigilar la función renal."
+ },
+ "ci": [
+  "Hipersensibilidad conocida al aztreonam o a componentes de la fórmula"
+ ],
+ "fr": [
+  "Náuseas y diarrea",
+  "Flebitis o dolor en el sitio de inyección",
+  "Rash",
+  "Elevación de transaminasas"
+ ],
+ "gr": [
+  "Hipersensibilidad y anafilaxia (rara)",
+  "Necrólisis epidérmica tóxica (rara, en trasplante de médula con otros factores de riesgo)",
+  "Colitis por Clostridioides difficile"
+ ],
+ "it": [
+  [
+   "Aminoglucósidos",
+   "Nefrotoxicidad y ototoxicidad aditivas si se combinan; vigilar función renal (otras fuentes)"
   ],
-  "atc": [
-    "J01DF01"
-  ],
-  "cl": "Monobactámico",
-  "mc": "monobactam",
-  "us": [
-    "sepsis",
-    "itu",
-    "abdominal",
-    "resp",
-    "piel"
-  ],
-  "es": [
-    "infecto",
-    "uci",
-    "medint",
-    "pediatria",
-    "cirugia",
-    "gineco"
-  ],
-  "via": [
-    "iv",
-    "im"
-  ],
-  "al": [
-    "ajuste_renal",
-    "cdiff"
-  ],
-  "mech": "Monobactámico: un anillo β-lactámico solo, sin anillo fusionado. Se une sobre todo a la PBP3 de gramnegativos aerobios y bloquea la síntesis de pared (bactericida). Activo contra enterobacterias y Pseudomonas aeruginosa; sin actividad contra grampositivos ni anaerobios. Resiste las metalobetalactamasas, aunque las BLEE y AmpC lo hidrolizan. Casi no da reacción cruzada con penicilinas ni cefalosporinas, salvo con ceftazidima, con la que comparte cadena lateral.",
-  "ind": [
-    {
-      "i": "Infecciones por gramnegativos sensibles: urinarias (complicadas y no complicadas), respiratorias bajas, septicemia, piel y tejidos blandos, intraabdominales y ginecológicas; coadyuvante de la cirugía. Útil en alérgicos graves a penicilina",
-      "a": "Infección urinaria: 500 mg o 1 g IV o IM cada 8 o 12 h. Moderadamente grave: 1 o 2 g cada 8 o 12 h. Grave o con riesgo vital: 2 g IV cada 6 u 8 h (hasta 8 g al día). En Pseudomonas, usar el esquema alto al menos al inicio.",
-      "p": "Solo IV. Leves a moderadas: 30 mg/kg cada 8 h. Moderadas a graves: 30 mg/kg cada 6 u 8 h. Máximo 120 mg/kg/día. Seguridad y eficacia IV establecidas de 9 meses a 16 años (etiqueta de Azactam).",
-      "k": {
-        "lo": 30,
-        "hi": 30,
-        "int": "cada 6 a 8 h",
-        "maxd": "2 g por dosis; 120 mg/kg/día"
-      },
-      "pr": "IV en bolo lento en 3 a 5 min o infusión de 20 a 60 min a 2 % (20 mg/mL) o menos. IM profunda en músculo grande; no mezclar con anestésicos locales. Usar pronto tras reconstituir.",
-      "f": "Etiqueta FDA (DrugCentral, Azactam); edad pediátrica: etiqueta de Azactam (Drugs.com)"
-    }
-  ],
-  "aj": {
-    "r": "Etiqueta (adultos):\nDepuración (mL/min/1,73 m²) | Dosis\n10 a 30 | Dosis inicial habitual y luego la mitad de la dosis al intervalo habitual\nMenos de 10 (incluida hemodiálisis) | Dosis inicial habitual y luego un cuarto de la dosis al intervalo habitual\nHemodiálisis en infección grave | Además, un octavo de la dosis inicial después de cada sesión",
-    "h": "Sin ajuste habitual.",
-    "e": "Atraviesa la placenta; sin teratogenicidad en animales y sin datos humanos adecuados. Usar si es claramente necesario.",
-    "l": "En la leche queda por debajo del 1 % del nivel materno; la etiqueta sugiere considerar suspender temporalmente la lactancia.",
-    "g": "Dosificar con cautela y vigilar la función renal."
-  },
-  "ci": [
-    "Hipersensibilidad conocida al aztreonam o a componentes de la fórmula"
-  ],
-  "fr": [
-    "Náuseas y diarrea",
-    "Flebitis o dolor en el sitio de inyección",
-    "Rash",
-    "Elevación de transaminasas"
-  ],
-  "gr": [
-    "Hipersensibilidad y anafilaxia (rara)",
-    "Necrólisis epidérmica tóxica (rara, en trasplante de médula con otros factores de riesgo)",
-    "Colitis por Clostridioides difficile"
-  ],
-  "it": [
-    [
-      "Aminoglucósidos",
-      "Nefrotoxicidad y ototoxicidad aditivas si se combinan; vigilar función renal (otras fuentes)"
-    ],
-    [
-      "Ceftazidima (alergia)",
-      "Cadena lateral idéntica: posible reacción cruzada en alérgicos a ceftazidima (otras fuentes)"
-    ]
-  ],
-  "pres": [
-    "Vial 1 g y 2 g (polvo para inyección)"
-  ],
-  "v": {
-    "d": 1,
-    "f": 1,
-    "s": 1
-  },
-  "src": [
-    {
-      "t": "Etiqueta de Azactam (aztreonam para inyección) (DrugCentral, Bristol-Myers Squibb)",
-      "u": "https://drugcentral.org/label/9a105eaf-ee77-4016-beeb-d425a5565db2/view",
-      "b": "indicaciones, dosis adulto y pediátrica, ajuste renal y hemodiálisis, administración, contraindicaciones, advertencias, embarazo, lactancia, vida media"
-    },
-    {
-      "t": "Etiqueta de Azactam (aztreonam inyectable) (Drugs.com, información de prescripción)",
-      "u": "https://www.drugs.com/pro/azactam.html",
-      "b": "Pediatría: 30 mg/kg cada 6 a 8 h, máximo 120 mg/kg/día; uso establecido de 9 meses a 16 años"
-    }
-  ],
-  "rev": "2027-01-01",
-  "co": {
-    "q": [
-      "J01DF01"
-    ],
-    "fecha": "",
-    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
-    "m": [],
-    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
-  },
-  "et": "«Aztreonam» une «az-» (aza, nitrógeno en el anillo), «-treon-» (por la treonina de la que deriva su síntesis) y «-am» (de monobactam, β-lactámico monocíclico).",
-  "pk": {
-    "abs": "IV o IM (completa)",
-    "vm": "≈1,7 h (1,5 a 2); se prolonga en falla renal y en ancianos",
-    "met": "Poco",
-    "el": "Renal, en su mayoría sin cambios"
-  },
-  "mon": [
-    "Creatinina",
-    "Pruebas hepáticas",
-    "Diarrea",
-    "Reacciones alérgicas"
-  ],
-  "pre": "Aunque la reacción cruzada con otros β-lactámicos es rara, la etiqueta pide precaución en alérgicos a penicilinas, cefalosporinas o carbapenémicos. Con alergia a ceftazidima, evítalo o úsalo con mucha cautela (cadena lateral idéntica; otras fuentes). No cubre grampositivos ni anaerobios: combínalo si se necesitan.",
-  "com": [
-    "Azactam"
-  ],
-  "pe": [
-    "Es la opción β-lactámica en alergia grave a penicilina, salvo que la alergia sea a ceftazidima.",
-    "No cubre grampositivos: en infección grave empírica se combina con vancomicina o similar.",
-    "Resiste las metalobetalactamasas (como NDM); por eso se combina con ceftazidima-avibactam en gramnegativos productores de metalobetalactamasa (práctica de infectología)."
+  [
+   "Ceftazidima (alergia)",
+   "Cadena lateral idéntica: posible reacción cruzada en alérgicos a ceftazidima (otras fuentes)"
   ]
+ ],
+ "pres": [
+  "Vial 1 g y 2 g (polvo para inyección)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Azactam (aztreonam para inyección) (DrugCentral, Bristol-Myers Squibb)",
+   "u": "https://drugcentral.org/label/9a105eaf-ee77-4016-beeb-d425a5565db2/view",
+   "b": "indicaciones, dosis adulto y pediátrica, ajuste renal y hemodiálisis, administración, contraindicaciones, advertencias, embarazo, lactancia, vida media"
+  },
+  {
+   "t": "Etiqueta de Azactam (aztreonam inyectable) (Drugs.com, información de prescripción)",
+   "u": "https://www.drugs.com/pro/azactam.html",
+   "b": "Pediatría: 30 mg/kg cada 6 a 8 h, máximo 120 mg/kg/día; uso establecido de 9 meses a 16 años"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
+  }
+ ],
+ "rev": "2027-01-02",
+ "co": {
+  "q": [
+   "J01DF01"
+  ],
+  "fecha": "",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
+  "m": [],
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "et": "«Aztreonam» une «az-» (aza, nitrógeno en el anillo), «-treon-» (por la treonina de la que deriva su síntesis) y «-am» (de monobactam, β-lactámico monocíclico).",
+ "pk": {
+  "abs": "IV o IM (completa)",
+  "vm": "≈1,7 h (1,5 a 2); se prolonga en falla renal y en ancianos",
+  "met": "Poco",
+  "el": "Renal, en su mayoría sin cambios"
+ },
+ "mon": [
+  "Creatinina",
+  "Pruebas hepáticas",
+  "Diarrea",
+  "Reacciones alérgicas"
+ ],
+ "pre": "Aunque la reacción cruzada con otros β-lactámicos es rara, la etiqueta pide precaución en alérgicos a penicilinas, cefalosporinas o carbapenémicos. Con alergia a ceftazidima, evítalo o úsalo con mucha cautela (cadena lateral idéntica; otras fuentes). No cubre grampositivos ni anaerobios: combínalo si se necesitan.",
+ "com": [
+  "Azactam"
+ ],
+ "pe": [
+  "Es la opción β-lactámica en alergia grave a penicilina, salvo que la alergia sea a ceftazidima.",
+  "No cubre grampositivos: en infección grave empírica se combina con vancomicina o similar.",
+  "Resiste las metalobetalactamasas (como NDM); por eso se combina con ceftazidima-avibactam en gramnegativos productores de metalobetalactamasa (práctica de infectología)."
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 30,
+    "d": "Dosis inicial habitual (1 a 2 g) y luego la mitad de la dosis al intervalo habitual."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Dosis inicial habitual (0,5, 1 o 2 g) y luego un cuarto de la dosis al intervalo habitual."
+   }
+  ],
+  "hd": "Hemodiálisis: como depuración <10; en infección grave añade un octavo de la dosis inicial después de cada sesión.",
+  "trrc": "Terapia de reemplazo renal continua: la dosis habitual cada 12 h (Einstein 2022).",
+  "f": "Etiqueta FDA (Azactam); guía Einstein/Montefiore 2022 para TRRC"
+ }
 }

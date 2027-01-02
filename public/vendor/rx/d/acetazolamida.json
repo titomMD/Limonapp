@@ -81,7 +81,7 @@
  ],
  "prep": "Inyectable: reconstituir cada frasco de 500 mg con al menos 5 mL de agua estéril (≈100 mg/mL). Sin conservante. Estabilidad: la etiqueta dice 3 días refrigerado o 12 h a temperatura ambiente en una sección y uso dentro de 12 h en otra; usa el límite de 12 h. No IM.",
  "aj": {
-  "r": "Contraindicada en enfermedad renal marcada. La etiqueta no da tabla por depuración; se acumula en falla renal y es dializable.",
+  "r": "Depuración >50 mL/min: dosis habitual (cada 6 h). 10 a 50: misma dosis cada 12 h. <10: evitar; la etiqueta la contraindica en enfermedad renal marcada. Hemodiálisis: sin datos. TRRC: como 10 a 50 (KDP Louisville; etiqueta FDA).",
   "h": "Contraindicada en cirrosis y enfermedad hepática marcada (puede precipitar encefalopatía al alcalinizar la orina y aumentar el amonio).",
   "e": "Teratogénica en animales (defectos de extremidades); sin estudios en humanos. Usar solo si el beneficio supera el riesgo.",
   "l": "Posibles reacciones graves en el lactante; decidir entre suspender la lactancia o el fármaco.",
@@ -189,7 +189,36 @@
    "t": "Faisy C et al. DIABOLO: acetazolamida en EPOC ventilada con alcalosis metabólica (JAMA 2016)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/26836730/",
    "b": "500 a 1.000 mg IV cada 12 h hasta 28 días"
+  },
+  {
+   "t": "Acetazolamide, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4331",
+   "b": "Intervalo por TFG: >50 cada 6 h, 10 a 50 cada 12 h, <10 evitar; TRRC como 10 a 50"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (p. ej. 250 mg cada 6 h)."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "Misma dosis cada 12 h (p. ej. 250 mg cada 12 h). Vigila acidosis metabólica y potasio."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: se acumula y la etiqueta la contraindica en enfermedad renal marcada.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: sin datos de dosis (KDP Louisville).",
+  "trrc": "Terapia de reemplazo renal continua: como depuración 10 a 50 mL/min (cada 12 h).",
+  "nota": "La etiqueta contraindica la acetazolamida en enfermedad renal marcada sin dar el corte; los intervalos por TFG son del Drug Book del Kidney Disease Program. En falla renal sube el riesgo de acidosis metabólica y confusión.",
+  "f": "Acetazolamide, Drug Book del Kidney Disease Program (Universidad de Louisville); Etiqueta FDA"
+ }
 }

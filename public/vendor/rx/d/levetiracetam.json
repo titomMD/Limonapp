@@ -181,9 +181,14 @@
    "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
    "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
    "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Asconapé JJ. Use of antiepileptic drugs in hepatic and renal disease (Handb Clin Neurol 2014;119:417-432)",
+   "u": "https://doi.org/10.1016/B978-0-7020-4086-3.00027-8",
+   "b": "Vía de eliminación de cada antiepiléptico, unión a proteínas en uremia y extracción por hemodiálisis"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N03AX14"
@@ -224,5 +229,32 @@
   ],
   "mas": 20,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 80,
+    "d": "500 a 1.500 mg cada 12 h (dosis habitual)."
+   },
+   {
+    "de": 50,
+    "a": 80,
+    "d": "500 a 1.000 mg cada 12 h."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "250 a 750 mg cada 12 h."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "250 a 500 mg cada 12 h."
+   }
+  ],
+  "hd": "ERC terminal en diálisis: 500 a 1.000 mg cada 24 h, y tras cada diálisis una dosis extra de 250 a 500 mg.",
+  "nota": "Los cortes de la etiqueta son depuración en mL/min/1,73 m² (Cockcroft-Gault normalizada a superficie corporal). La hemodiálisis lo extrae en buena medida (Asconapé 2014).",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

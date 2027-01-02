@@ -72,7 +72,7 @@
   }
  ],
  "aj": {
-  "r": "Etiqueta: ajusta la dosis en insuficiencia renal y mide niveles siempre que puedas.\nMétodo | Cómo se calcula\nAlargar el intervalo | Intervalo en horas ≈ creatinina sérica (mg/dL) × 8; ejemplo: creatinina 2 mg/dL, 60 kg: 60 mg cada 16 h\nDosis más pequeñas cada 8 h | Tras la primera dosis normal, divide la dosis habitual entre la creatinina sérica\nSeguimiento | Pico (30 a 60 min tras terminar la infusión) 4 a 6 mcg/mL; valle (justo antes de la siguiente dosis) menor de 2 mcg/mL\nQuemaduras extensas | La farmacocinética cambia: ajusta por niveles",
+  "r": "Etiqueta: ajusta la dosis en insuficiencia renal y mide niveles siempre que puedas.\nMétodo | Cómo se calcula\nAlargar el intervalo | Intervalo en horas ≈ creatinina sérica (mg/dL) × 8; ejemplo: creatinina 2 mg/dL, 60 kg: 60 mg cada 16 h\nDosis más pequeñas cada 8 h | Tras la primera dosis normal, divide la dosis habitual entre la creatinina sérica\nDosis única diaria (Hartford, Nicolau 1995) | 7 mg/kg; depuración ≥60 mL/min cada 24 h, 40 a 59 cada 36 h, 20 a 39 cada 48 h\nHemodiálisis | 1 a 1,7 mg/kg al final de cada sesión; niños 2 mg/kg\nSeguimiento | Pico (30 a 60 min tras terminar la infusión) 4 a 6 mcg/mL; valle (justo antes de la siguiente dosis) menor de 2 mcg/mL\nQuemaduras extensas | La farmacocinética cambia: ajusta por niveles",
   "h": "Sin ajuste.",
   "e": "Puede causar daño fetal: atraviesa la placenta. Hay sordera congénita bilateral irreversible descrita con estreptomicina. Úsala solo si el beneficio supera el riesgo.",
   "l": "Se desconoce si pasa a la leche; decide si suspender el fármaco o la lactancia según la necesidad.",
@@ -163,9 +163,14 @@
    "t": "Etiqueta de gentamicina inyectable 40 mg/mL, vial multidosis (DailyMed, Fresenius Kabi, reempacado por Henry Schein)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84f6eb1c-a287-489a-8c3e-aa5954cf1992",
    "b": "Dilución IV intermitente en 50 a 200 mL de SSN o DAD 5 %, infusión en 30 min a 2 h"
+  },
+  {
+   "t": "Nicolau DP y col. Experience with a once-daily aminoglycoside program administered to 2,184 adult patients (Antimicrob Agents Chemother 1995;39:650-5, nomograma de Hartford)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/7793867/",
+   "b": "dosis única diaria de 7 mg/kg con intervalo según depuración: ≥60 cada 24 h, 40 a 59 cada 36 h, 20 a 39 cada 48 h"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01GB03"
@@ -192,5 +197,33 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Dosis única diaria: 7 mg/kg cada 24 h (Hartford)."
+   },
+   {
+    "de": 40,
+    "a": 60,
+    "d": "Dosis única diaria: 7 mg/kg cada 36 h (Hartford). Esquema convencional: dosis habitual con intervalo ≈ creatinina sérica (mg/dL) × 8 h, o dosis habitual dividida por la creatinina cada 8 h (etiqueta)."
+   },
+   {
+    "de": 20,
+    "a": 40,
+    "d": "Dosis única diaria: 7 mg/kg cada 48 h (Hartford). Esquema convencional: intervalo ≈ creatinina × 8 h, o dosis habitual dividida por la creatinina cada 8 h (etiqueta)."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "Fuera del nomograma de dosis única diaria: esquema convencional (intervalo ≈ creatinina × 8 h o dosis dividida por la creatinina cada 8 h) guiado por niveles (etiqueta)."
+   }
+  ],
+  "hd": "Hemodiálisis: 1 a 1,7 mg/kg al final de cada sesión según gravedad; en niños 2 mg/kg (etiqueta).",
+  "ped": "Niños en hemodiálisis: 2 mg/kg al final de cada sesión (etiqueta).",
+  "nota": "Mide niveles: pico 4 a 6 mcg/mL en esquema convencional, evita niveles prolongados >12 mcg/mL y valles >2 mcg/mL (etiqueta). Con dosis única diaria, ajusta el intervalo con un nivel único (Hartford).",
+  "f": "Etiqueta FDA (DailyMed); Nicolau 1995 (Hartford)"
  }
 }

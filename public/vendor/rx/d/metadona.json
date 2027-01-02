@@ -134,9 +134,14 @@
    "t": "Dowell D y col. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States 2022 (MMWR Recomm Rep 2022;71(3):1-95), tabla de equivalentes de morfina (MME)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/36327391/",
    "b": "factores de conversión a miligramos equivalentes de morfina oral"
+  },
+  {
+   "t": "King S y col. A systematic review of the use of opioid medication for those with moderate to severe cancer pain and renal impairment: a European Palliative Care Research Collaborative opioid guidelines project (Palliat Med 2011;25:525-52)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/21708859/",
+   "b": "Riesgo de opioides en falla renal"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral buena; analgesia de 4 a 8 h con una dosis",
   "vm": "Eliminación 8 a 59 h; estado estable y analgesia plena en al menos 3 a 5 días. La potencia aumenta con dosis repetidas",
@@ -164,5 +169,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "No bien estudiada: inicia con dosis menores e intervalos más largos, titula despacio y vigila depresión respiratoria y del SNC (etiqueta; sin cifra)."
+   }
+  ],
+  "nota": "La revisión EAPC (King 2011) la ubica, con fentanilo y alfentanilo, entre los opioides con menor riesgo en falla renal cuando se usan bien. El corte de 60 mL/min es el umbral de enfermedad renal crónica de KDIGO: la fuente pide precaución sin dar cifra.",
+  "f": "Etiqueta FDA (Dolophine); King 2011 (EAPC)"
  }
 }

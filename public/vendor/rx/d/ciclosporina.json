@@ -1,223 +1,228 @@
 {
-  "id": "ciclosporina",
-  "n": "Ciclosporina",
-  "g": [
-    "Ciclosporina",
-    "Neoral",
-    "Sandimmun"
-  ],
-  "atc": [
-    "L04AD01"
-  ],
-  "cl": "Inhibidor de la calcineurina",
-  "mc": "calcineurina",
-  "us": [
-    "inmunosupresion",
-    "inflam"
-  ],
-  "es": [
-    "nefro",
-    "reuma",
-    "derma",
-    "hemato"
-  ],
-  "via": [
-    "vo",
-    "iv"
-  ],
-  "al": [
-    "nefrotox",
-    "hiperk",
-    "cyp",
-    "inmunosup"
-  ],
-  "mech": "Inhibidor de la calcineurina. En el linfocito T se une a la ciclofilina; el complejo bloquea la calcineurina y esta no puede desfosforilar al factor NFAT, que entonces no entra al núcleo. Así no se transcriben IL-2, interferón gamma ni otras citocinas, y el linfocito T no se activa. No es mielotóxica (a diferencia de los antimetabolitos), pero sí nefrotóxica: produce vasoconstricción de la arteriola aferente (aguda y dependiente de la dosis) y fibrosis intersticial en uso crónico.",
-  "ind": [
-    {
-      "i": "Profilaxis del rechazo en trasplante renal, hepático y cardiaco (con azatioprina o micofenolato y corticoides)",
-      "a": "Neoral VO, primera dosis 4 a 12 h antes del trasplante o en el posoperatorio. Dosis inicial media por día, dividida cada 12 h (encuesta de centros de Estados Unidos citada en la etiqueta): renal 9 ± 3 mg/kg; hepático 8 ± 4 mg/kg; cardiaco 7 ± 3 mg/kg. Luego ajustar al nivel valle objetivo del centro. Con prednisona.\nCambio de Sandimmune a Neoral: misma dosis diaria total (1:1), con nivel valle cada 4 a 7 días hasta igualar el previo, y creatinina y presión cada 2 semanas los 2 primeros meses.\nIV (Sandimmun concentrado, solo si no puede tomar VO; pasar a VO apenas sea posible): la dosis IV es aproximadamente un tercio de la oral. Órgano sólido: 3 a 5 mg/kg al día IV iniciados en las 12 h previas a la cirugía y mantenidos 1 a 2 semanas; con otros inmunosupresores, 1 a 2 mg/kg al día. Mantenimiento oral posterior según nivel.\nTrasplante de médula ósea (IV): 3 a 5 mg/kg al día desde el día previo al trasplante hasta 2 semanas después, luego VO; mantener al menos 3 meses (ideal 6) y retirar hacia el año.",
-      "p": "Niños desde 1 año han recibido las dosis estándar sin problemas particulares; requieren y toleran dosis por kg más altas que los adultos (ficha de Sandimmun). Ajustar por nivel valle.",
-      "pr": "IV: diluir 1:20 a 1:100 en SSN 0,9 % o dextrosa 5 % e infundir lento en 2 a 6 h; usar en 6 h a temperatura ambiente. Vigilar anafilaxia (aceite de ricino polietoxilado) en los primeros 30 min.\nVO: tomar a la misma hora y siempre igual respecto a las comidas. La solución oral se diluye en jugo de naranja o manzana a temperatura ambiente, en recipiente de vidrio (no plástico), y se toma de inmediato; no cambiar de diluyente con frecuencia. Evitar el jugo de toronja.",
-      "f": "Etiqueta FDA (Neoral); ficha técnica de Sandimmun concentrado para infusión (Medsafe, may 2026)"
-    },
-    {
-      "i": "Artritis reumatoide grave activa sin respuesta suficiente a metotrexato (sola o con metotrexato)",
-      "a": "Inicial 2,5 mg/kg al día VO dividido cada 12 h. Si falta respuesta, subir 0,5 a 0,75 mg/kg al día tras 8 semanas y de nuevo tras 12 semanas, hasta un máximo de 4 mg/kg al día. Suspender si no hay beneficio a las 16 semanas.\nCon metotrexato: mismas dosis inicial y rango; la mayoría se controla con 3 mg/kg al día o menos junto con metotrexato hasta 15 mg por semana.\nHipertensión: bajar 25 a 50 %. Creatinina ≥25 % sobre la basal en 2 mediciones: bajar 25 a 50 %.",
-      "f": "Etiqueta FDA (Neoral)"
-    },
-    {
-      "i": "Psoriasis en placas grave y refractaria en adultos inmunocompetentes (falla o contraindicación de al menos un tratamiento sistémico)",
-      "a": "Inicial 2,5 mg/kg al día VO (1,25 mg/kg cada 12 h), mantenido al menos 4 semanas. Si no hay mejoría suficiente, subir unos 0,5 mg/kg al día cada 2 semanas hasta un máximo de 4 mg/kg al día. Suspender si no hay respuesta satisfactoria tras 6 semanas con 4 mg/kg al día (o la máxima tolerada). Mantenimiento con la menor dosis eficaz (dosis <2,5 mg/kg al día pueden bastar); no se recomienda el tratamiento continuo por más de 1 año.\nCreatinina ≥25 % sobre la basal (confirmada en 2 semanas) o ≥50 %: bajar 25 a 50 %; suspender si no vuelve al 25 % de la basal tras 2 reducciones. Hipertensión sostenida nueva o alteraciones de laboratorio importantes: bajar 25 a 50 %.",
-      "f": "Etiqueta FDA (Neoral)"
-    },
-    {
-      "i": "Colitis ulcerativa aguda grave refractaria a corticoides IV, como terapia de rescate (uso fuera de etiqueta, según guías de gastroenterología)",
-      "a": "2 mg/kg al día IV en infusión continua: igual de eficaz que 4 mg/kg (respuesta cercana al 85 % al día 8, mediana de 4 días) y con menos hipertensión; niveles medios logrados de unos 237 ng/mL. Si responde, pasar a la vía oral ajustada por nivel como puente a mantenimiento con tiopurina.",
-      "f": "Van Assche y col., Gastroenterology 2003 (ensayo aleatorizado 2 frente a 4 mg/kg)"
-    },
-    {
-      "i": "Otros usos fuera de etiqueta: síndrome nefrótico corticorresistente o corticodependiente, anemia aplásica (con globulina antitimocito), dermatitis atópica grave, uveítis, síndrome de activación macrofágica",
-      "a": "Dosis orales de ciclosporina modificada (Sandimmun Neoral), divididas cada 12 h (ficha técnica española, CIMA):\nIndicación | Dosis\nSíndrome nefrótico, adulto | 5 mg/kg/día, sin pasar de 5 mg/kg/día; con insuficiencia renal, inicio no mayor de 2,5 mg/kg/día; si no mejora en 3 a 6 meses, suspender\nSíndrome nefrótico, niño | 6 mg/kg/día, sin pasar de 6 mg/kg/día\nUveítis endógena | Inducción 5 mg/kg/día hasta remisión (hasta 7 mg/kg/día por tiempo limitado en casos resistentes); mantenimiento con la dosis mínima eficaz, no más de 5 mg/kg/día\nDermatitis atópica grave | 2,5 a 5 mg/kg/día; si a las 2 semanas no responde a 2,5 mg/kg, subir hasta 5 mg/kg; casos muy graves pueden iniciar en 5 mg/kg; cursos de unas 8 semanas, hasta 1 año con vigilancia; bajar gradualmente y suspender al lograr respuesta\nRegla general (misma ficha): no pases de 5 mg/kg/día salvo en uveítis con riesgo visual y en niños con síndrome nefrótico; si la TFG cae más de 25 % del basal en más de una medición, baja la dosis 25 a 50 %, y si en un mes no mejora, suspende.\nAnemia aplásica (con globulina antitimocito equina) y síndrome de activación macrofágica: la dosis la fija el protocolo de hematología o reumatología (guía BSH 2016 para anemia aplásica); esta ficha no da una cifra.",
-      "p": "Síndrome nefrótico corticorresistente pediátrico (IPNA 2020): inicio 3 a 5 mg/kg al día VO dividido cada 12 h (máximo inicial 250 mg al día); titular como máximo a diario buscando nivel valle de 80 a 120 ng/mL.",
-      "f": "IPNA 2020 (Trautmann y col., Pediatr Nephrol) para síndrome nefrótico pediátrico; adultos: ficha técnica Sandimmun Neoral (CIMA); anemia aplásica: BSH 2016"
-    }
-  ],
-  "aj": {
-    "r": "No se dializa. Contraindicada en artritis reumatoide y psoriasis si la función renal es anormal. En trasplante, ajustar por nivel valle y creatinina; distinguir nefrotoxicidad de rechazo.",
-    "h": "Se elimina por bilis: en hepatopatía suben los niveles; vigilar niveles y bilirrubina (sin dosis de ajuste definida).",
-    "e": "Usar solo si el beneficio materno justifica el riesgo fetal. En trasplantadas se asocia a parto prematuro y bajo peso al nacer. Contiene alcohol (etiqueta).",
-    "l": "Pasa a la leche (también el etanol de la formulación): decidir entre suspender la lactancia o el fármaco (etiqueta).",
-    "g": "Más riesgo de nefrotoxicidad e hipertensión; iniciar en el extremo bajo."
+ "id": "ciclosporina",
+ "n": "Ciclosporina",
+ "g": [
+  "Ciclosporina",
+  "Neoral",
+  "Sandimmun"
+ ],
+ "atc": [
+  "L04AD01"
+ ],
+ "cl": "Inhibidor de la calcineurina",
+ "mc": "calcineurina",
+ "us": [
+  "inmunosupresion",
+  "inflam"
+ ],
+ "es": [
+  "nefro",
+  "reuma",
+  "derma",
+  "hemato"
+ ],
+ "via": [
+  "vo",
+  "iv"
+ ],
+ "al": [
+  "nefrotox",
+  "hiperk",
+  "cyp",
+  "inmunosup"
+ ],
+ "mech": "Inhibidor de la calcineurina. En el linfocito T se une a la ciclofilina; el complejo bloquea la calcineurina y esta no puede desfosforilar al factor NFAT, que entonces no entra al núcleo. Así no se transcriben IL-2, interferón gamma ni otras citocinas, y el linfocito T no se activa. No es mielotóxica (a diferencia de los antimetabolitos), pero sí nefrotóxica: produce vasoconstricción de la arteriola aferente (aguda y dependiente de la dosis) y fibrosis intersticial en uso crónico.",
+ "ind": [
+  {
+   "i": "Profilaxis del rechazo en trasplante renal, hepático y cardiaco (con azatioprina o micofenolato y corticoides)",
+   "a": "Neoral VO, primera dosis 4 a 12 h antes del trasplante o en el posoperatorio. Dosis inicial media por día, dividida cada 12 h (encuesta de centros de Estados Unidos citada en la etiqueta): renal 9 ± 3 mg/kg; hepático 8 ± 4 mg/kg; cardiaco 7 ± 3 mg/kg. Luego ajustar al nivel valle objetivo del centro. Con prednisona.\nCambio de Sandimmune a Neoral: misma dosis diaria total (1:1), con nivel valle cada 4 a 7 días hasta igualar el previo, y creatinina y presión cada 2 semanas los 2 primeros meses.\nIV (Sandimmun concentrado, solo si no puede tomar VO; pasar a VO apenas sea posible): la dosis IV es aproximadamente un tercio de la oral. Órgano sólido: 3 a 5 mg/kg al día IV iniciados en las 12 h previas a la cirugía y mantenidos 1 a 2 semanas; con otros inmunosupresores, 1 a 2 mg/kg al día. Mantenimiento oral posterior según nivel.\nTrasplante de médula ósea (IV): 3 a 5 mg/kg al día desde el día previo al trasplante hasta 2 semanas después, luego VO; mantener al menos 3 meses (ideal 6) y retirar hacia el año.",
+   "p": "Niños desde 1 año han recibido las dosis estándar sin problemas particulares; requieren y toleran dosis por kg más altas que los adultos (ficha de Sandimmun). Ajustar por nivel valle.",
+   "pr": "IV: diluir 1:20 a 1:100 en SSN 0,9 % o dextrosa 5 % e infundir lento en 2 a 6 h; usar en 6 h a temperatura ambiente. Vigilar anafilaxia (aceite de ricino polietoxilado) en los primeros 30 min.\nVO: tomar a la misma hora y siempre igual respecto a las comidas. La solución oral se diluye en jugo de naranja o manzana a temperatura ambiente, en recipiente de vidrio (no plástico), y se toma de inmediato; no cambiar de diluyente con frecuencia. Evitar el jugo de toronja.",
+   "f": "Etiqueta FDA (Neoral); ficha técnica de Sandimmun concentrado para infusión (Medsafe, may 2026)"
   },
-  "ci": [
-    "Hipersensibilidad a la ciclosporina o a los componentes (la forma IV tiene aceite de ricino polioxietilado, Cremophor EL, con riesgo de anafilaxia)",
-    "Artritis reumatoide y psoriasis: función renal anormal, hipertensión no controlada o neoplasia",
-    "Psoriasis: uso simultáneo de PUVA o UVB, metotrexato u otros inmunosupresores, alquitrán de hulla o radioterapia"
-  ],
-  "fr": [
-    "Hipertensión",
-    "Aumento de creatinina",
-    "Temblor, cefalea, parestesias",
-    "Hirsutismo e hipertricosis",
-    "Hiperplasia gingival",
-    "Hiperpotasemia, hipomagnesemia, hiperuricemia, hiperlipidemia",
-    "Náuseas, diarrea"
-  ],
-  "gr": [
-    "Infecciones graves y neoplasias, incluido linfoma; en psoriasis con PUVA, UVB o metotrexato previos, más cáncer de piel (advertencia en recuadro)",
-    "Nefrotoxicidad aguda y crónica, dependiente de dosis y duración (advertencia en recuadro)",
-    "Hipertensión (advertencia en recuadro)",
-    "Neurotoxicidad: convulsiones, encefalopatía posterior reversible (PRES)",
-    "Hepatotoxicidad",
-    "Microangiopatía trombótica",
-    "Anafilaxia con la forma IV"
-  ],
-  "it": [
-    [
-      "Suben la ciclosporina: diltiazem, verapamilo, nicardipino; fluconazol, itraconazol, ketoconazol, voriconazol; claritromicina, eritromicina; inhibidores de proteasa del VIH; danazol; toronja",
-      "Riesgo de toxicidad: medir nivel y ajustar."
-    ],
-    [
-      "Bajan la ciclosporina: rifampicina, carbamazepina, fenobarbital, fenitoína, oxcarbazepina, nafcilina, terbinafina, ticlopidina, orlistat, hierba de San Juan",
-      "Riesgo de rechazo: medir nivel y ajustar. Evitar bosentán."
-    ],
-    [
-      "Estatinas",
-      "Suben mucho sus niveles: reducir la dosis; suspender si hay miopatía."
-    ],
-    [
-      "Colchicina, digoxina, repaglinida",
-      "Suben sus niveles: reducir colchicina, medir digoxina, vigilar glucemia."
-    ],
-    [
-      "Aliskireno y dabigatrán",
-      "Evitar."
-    ],
-    [
-      "Sirolimus",
-      "Darlo 4 h después de la ciclosporina."
-    ],
-    [
-      "AINE, metotrexato, aminoglucósidos y otros nefrotóxicos",
-      "Más nefrotoxicidad."
-    ],
-    [
-      "Diuréticos ahorradores de potasio y fármacos que suben el potasio",
-      "Hiperpotasemia: evitar los ahorradores de potasio."
-    ],
-    [
-      "Nifedipino",
-      "Más hiperplasia gingival."
-    ],
-    [
-      "Metilprednisolona a dosis altas",
-      "Convulsiones."
-    ],
-    [
-      "Vacunas vivas",
-      "Evitar; las vacunas pueden ser menos eficaces."
-    ]
-  ],
-  "pres": [
-    "Cápsulas blandas (microemulsión) 25, 50 y 100 mg",
-    "Solución oral 100 mg/mL",
-    "Ampolla IV 50 mg/mL (Sandimmun)",
-    "Colirio 0,05 % y 0,1 % (ojo seco)"
-  ],
-  "v": {
-    "d": 1,
-    "f": 0,
-    "s": 1
+  {
+   "i": "Artritis reumatoide grave activa sin respuesta suficiente a metotrexato (sola o con metotrexato)",
+   "a": "Inicial 2,5 mg/kg al día VO dividido cada 12 h. Si falta respuesta, subir 0,5 a 0,75 mg/kg al día tras 8 semanas y de nuevo tras 12 semanas, hasta un máximo de 4 mg/kg al día. Suspender si no hay beneficio a las 16 semanas.\nCon metotrexato: mismas dosis inicial y rango; la mayoría se controla con 3 mg/kg al día o menos junto con metotrexato hasta 15 mg por semana.\nHipertensión: bajar 25 a 50 %. Creatinina ≥25 % sobre la basal en 2 mediciones: bajar 25 a 50 %.",
+   "f": "Etiqueta FDA (Neoral)"
   },
-  "src": [
-    {
-      "t": "Neoral (ciclosporina modificada), información de prescripción (FDA, Novartis, Reference ID 3722656)",
-      "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/050715s035,050716s038lbl.pdf",
-      "b": "indicaciones, dosis iniciales en trasplante, conversión desde Sandimmune, artritis reumatoide y psoriasis (inicial, máximo y reglas de reducción), contraindicaciones, recuadro, interacciones, vigilancia, embarazo, lactancia, presentaciones"
-    },
-    {
-      "t": "Neoral información de prescripción (FDA, accessdata, 2019)",
-      "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/050715s035,050716s038lbl.pdf",
-      "b": "dosis en trasplante, conversión, artritis reumatoide y psoriasis (escalada, máximos, suspensión), dilución de la solución oral, toronja"
-    },
-    {
-      "t": "Sandimmun 50 mg/mL concentrado para infusión, ficha técnica (Medsafe Nueva Zelanda, rev. may 2026)",
-      "u": "https://www.medsafe.govt.nz/Profs/DataSheet/s/sandimmuninj.pdf",
-      "b": "dosis IV en órgano sólido y médula ósea, relación IV/VO, dilución, tiempo de infusión, pediatría"
-    },
-    {
-      "t": "Van Assche G et al. 4 mg/kg versus 2 mg/kg intravenous cyclosporine in severe ulcerative colitis (Gastroenterology 2003;125:1025-31)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/14517785/",
-      "b": "2 mg/kg/día IV igual de eficaz que 4 mg/kg; respuesta, niveles"
-    },
-    {
-      "t": "Trautmann A et al. IPNA clinical practice recommendations for children with steroid-resistant nephrotic syndrome (Pediatr Nephrol 2020;35:1529-61)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/32382828/",
-      "b": "ciclosporina 3 a 5 mg/kg/día cada 12 h, máximo inicial 250 mg/día, valle 80 a 120 ng/mL"
-    },
-    {
-      "t": "Sandimmun Neoral cápsulas blandas, ficha técnica (AEMPS CIMA, Novartis)",
-      "u": "https://cima.aemps.es/cima/dochtml/ft/60320/FichaTecnica_60320.html",
-      "b": "Dosis en síndrome nefrótico, uveítis, dermatitis atópica, psoriasis y artritis reumatoide; reglas de ajuste por función renal"
-    },
-    {
-      "t": "Killick SB y col. Guidelines for the diagnosis and management of adult aplastic anaemia (Br J Haematol, BSH 2016)",
-      "u": "https://doi.org/10.1111/bjh.13853",
-      "b": "Ciclosporina con globulina antitimocito equina en anemia aplásica"
-    }
-  ],
-  "rev": "2027-01-01",
-  "et": "«Ciclo» por ser un péptido cíclico de 11 aminoácidos y «sporina» por el hongo del que se aisló (Tolypocladium inflatum, antes clasificado como un hongo esporulado de suelo noruego).",
-  "pk": {
-    "abs": "Oral variable. La microemulsión (Neoral) se absorbe de forma más completa y predecible que la formulación antigua (Sandimmune): no son bioequivalentes ni intercambiables sin supervisión.",
-    "vm": "Unas 8 a 19 h, muy variable (sin verificar en la etiqueta abierta).",
-    "met": "Hepático e intestinal por CYP3A4; sustrato e inhibidor de glucoproteína P y de CYP3A4 (sube otros fármacos).",
-    "el": "Biliar sobre todo; muy poco renal. No se dializa."
+  {
+   "i": "Psoriasis en placas grave y refractaria en adultos inmunocompetentes (falla o contraindicación de al menos un tratamiento sistémico)",
+   "a": "Inicial 2,5 mg/kg al día VO (1,25 mg/kg cada 12 h), mantenido al menos 4 semanas. Si no hay mejoría suficiente, subir unos 0,5 mg/kg al día cada 2 semanas hasta un máximo de 4 mg/kg al día. Suspender si no hay respuesta satisfactoria tras 6 semanas con 4 mg/kg al día (o la máxima tolerada). Mantenimiento con la menor dosis eficaz (dosis <2,5 mg/kg al día pueden bastar); no se recomienda el tratamiento continuo por más de 1 año.\nCreatinina ≥25 % sobre la basal (confirmada en 2 semanas) o ≥50 %: bajar 25 a 50 %; suspender si no vuelve al 25 % de la basal tras 2 reducciones. Hipertensión sostenida nueva o alteraciones de laboratorio importantes: bajar 25 a 50 %.",
+   "f": "Etiqueta FDA (Neoral)"
   },
-  "mon": [
-    "Trasplante: nivel valle de rutina",
-    "Artritis reumatoide: presión y creatinina cada 2 semanas por 3 meses y luego mensual; con metotrexato, hemograma y pruebas hepáticas mensuales",
-    "Psoriasis: creatinina basal 2 veces, nitrógeno ureico, hemograma, magnesio, potasio, ácido úrico y lípidos; luego creatinina, nitrógeno ureico y presión cada 2 semanas por 3 meses y después mensual",
-    "Pruebas hepáticas y bilirrubina"
-  ],
-  "pre": "Advertencia en recuadro: solo debe prescribirla personal con experiencia en inmunosupresión; aumenta infecciones y neoplasias; Neoral y Sandimmune no son bioequivalentes ni se intercambian sin supervisión; medir niveles; nefrotoxicidad e hipertensión dependientes de la dosis. Evitar la toronja.",
-  "com": [
-    "Neoral",
-    "Sandimmun"
-  ],
-  "pe": [
-    "Si sube la creatinina en un trasplantado renal con ciclosporina, piensa en dos cosas: toxicidad (mide el nivel) o rechazo (puede requerir biopsia).",
-    "La hiperplasia gingival y el hirsutismo son propios de la ciclosporina, no del tacrolimus; el tacrolimus da más diabetes y temblor.",
-    "Muchos fármacos de uso diario en urgencias (claritromicina, fluconazol, diltiazem, rifampicina, fenitoína) cambian mucho sus niveles: revisa siempre la lista.",
-    "No la combines con tacrolimus."
-  ],
-  "co": {
-    "q": [
-      "L04AD01"
-    ],
-    "fecha": "",
-    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
-    "m": [],
-    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+  {
+   "i": "Colitis ulcerativa aguda grave refractaria a corticoides IV, como terapia de rescate (uso fuera de etiqueta, según guías de gastroenterología)",
+   "a": "2 mg/kg al día IV en infusión continua: igual de eficaz que 4 mg/kg (respuesta cercana al 85 % al día 8, mediana de 4 días) y con menos hipertensión; niveles medios logrados de unos 237 ng/mL. Si responde, pasar a la vía oral ajustada por nivel como puente a mantenimiento con tiopurina.",
+   "f": "Van Assche y col., Gastroenterology 2003 (ensayo aleatorizado 2 frente a 4 mg/kg)"
+  },
+  {
+   "i": "Otros usos fuera de etiqueta: síndrome nefrótico corticorresistente o corticodependiente, anemia aplásica (con globulina antitimocito), dermatitis atópica grave, uveítis, síndrome de activación macrofágica",
+   "a": "Dosis orales de ciclosporina modificada (Sandimmun Neoral), divididas cada 12 h (ficha técnica española, CIMA):\nIndicación | Dosis\nSíndrome nefrótico, adulto | 5 mg/kg/día, sin pasar de 5 mg/kg/día; con insuficiencia renal, inicio no mayor de 2,5 mg/kg/día; si no mejora en 3 a 6 meses, suspender\nSíndrome nefrótico, niño | 6 mg/kg/día, sin pasar de 6 mg/kg/día\nUveítis endógena | Inducción 5 mg/kg/día hasta remisión (hasta 7 mg/kg/día por tiempo limitado en casos resistentes); mantenimiento con la dosis mínima eficaz, no más de 5 mg/kg/día\nDermatitis atópica grave | 2,5 a 5 mg/kg/día; si a las 2 semanas no responde a 2,5 mg/kg, subir hasta 5 mg/kg; casos muy graves pueden iniciar en 5 mg/kg; cursos de unas 8 semanas, hasta 1 año con vigilancia; bajar gradualmente y suspender al lograr respuesta\nRegla general (misma ficha): no pases de 5 mg/kg/día salvo en uveítis con riesgo visual y en niños con síndrome nefrótico; si la TFG cae más de 25 % del basal en más de una medición, baja la dosis 25 a 50 %, y si en un mes no mejora, suspende.\nAnemia aplásica (con globulina antitimocito equina) y síndrome de activación macrofágica: la dosis la fija el protocolo de hematología o reumatología (guía BSH 2016 para anemia aplásica); esta ficha no da una cifra.",
+   "p": "Síndrome nefrótico corticorresistente pediátrico (IPNA 2020): inicio 3 a 5 mg/kg al día VO dividido cada 12 h (máximo inicial 250 mg al día); titular como máximo a diario buscando nivel valle de 80 a 120 ng/mL.",
+   "f": "IPNA 2020 (Trautmann y col., Pediatr Nephrol) para síndrome nefrótico pediátrico; adultos: ficha técnica Sandimmun Neoral (CIMA); anemia aplásica: BSH 2016"
   }
+ ],
+ "aj": {
+  "r": "No se dializa. Contraindicada en artritis reumatoide y psoriasis si la función renal es anormal. En trasplante, ajustar por nivel valle y creatinina; distinguir nefrotoxicidad de rechazo.",
+  "h": "Se elimina por bilis: en hepatopatía suben los niveles; vigilar niveles y bilirrubina (sin dosis de ajuste definida).",
+  "e": "Usar solo si el beneficio materno justifica el riesgo fetal. En trasplantadas se asocia a parto prematuro y bajo peso al nacer. Contiene alcohol (etiqueta).",
+  "l": "Pasa a la leche (también el etanol de la formulación): decidir entre suspender la lactancia o el fármaco (etiqueta).",
+  "g": "Más riesgo de nefrotoxicidad e hipertensión; iniciar en el extremo bajo."
+ },
+ "ci": [
+  "Hipersensibilidad a la ciclosporina o a los componentes (la forma IV tiene aceite de ricino polioxietilado, Cremophor EL, con riesgo de anafilaxia)",
+  "Artritis reumatoide y psoriasis: función renal anormal, hipertensión no controlada o neoplasia",
+  "Psoriasis: uso simultáneo de PUVA o UVB, metotrexato u otros inmunosupresores, alquitrán de hulla o radioterapia"
+ ],
+ "fr": [
+  "Hipertensión",
+  "Aumento de creatinina",
+  "Temblor, cefalea, parestesias",
+  "Hirsutismo e hipertricosis",
+  "Hiperplasia gingival",
+  "Hiperpotasemia, hipomagnesemia, hiperuricemia, hiperlipidemia",
+  "Náuseas, diarrea"
+ ],
+ "gr": [
+  "Infecciones graves y neoplasias, incluido linfoma; en psoriasis con PUVA, UVB o metotrexato previos, más cáncer de piel (advertencia en recuadro)",
+  "Nefrotoxicidad aguda y crónica, dependiente de dosis y duración (advertencia en recuadro)",
+  "Hipertensión (advertencia en recuadro)",
+  "Neurotoxicidad: convulsiones, encefalopatía posterior reversible (PRES)",
+  "Hepatotoxicidad",
+  "Microangiopatía trombótica",
+  "Anafilaxia con la forma IV"
+ ],
+ "it": [
+  [
+   "Suben la ciclosporina: diltiazem, verapamilo, nicardipino; fluconazol, itraconazol, ketoconazol, voriconazol; claritromicina, eritromicina; inhibidores de proteasa del VIH; danazol; toronja",
+   "Riesgo de toxicidad: medir nivel y ajustar."
+  ],
+  [
+   "Bajan la ciclosporina: rifampicina, carbamazepina, fenobarbital, fenitoína, oxcarbazepina, nafcilina, terbinafina, ticlopidina, orlistat, hierba de San Juan",
+   "Riesgo de rechazo: medir nivel y ajustar. Evitar bosentán."
+  ],
+  [
+   "Estatinas",
+   "Suben mucho sus niveles: reducir la dosis; suspender si hay miopatía."
+  ],
+  [
+   "Colchicina, digoxina, repaglinida",
+   "Suben sus niveles: reducir colchicina, medir digoxina, vigilar glucemia."
+  ],
+  [
+   "Aliskireno y dabigatrán",
+   "Evitar."
+  ],
+  [
+   "Sirolimus",
+   "Darlo 4 h después de la ciclosporina."
+  ],
+  [
+   "AINE, metotrexato, aminoglucósidos y otros nefrotóxicos",
+   "Más nefrotoxicidad."
+  ],
+  [
+   "Diuréticos ahorradores de potasio y fármacos que suben el potasio",
+   "Hiperpotasemia: evitar los ahorradores de potasio."
+  ],
+  [
+   "Nifedipino",
+   "Más hiperplasia gingival."
+  ],
+  [
+   "Metilprednisolona a dosis altas",
+   "Convulsiones."
+  ],
+  [
+   "Vacunas vivas",
+   "Evitar; las vacunas pueden ser menos eficaces."
+  ]
+ ],
+ "pres": [
+  "Cápsulas blandas (microemulsión) 25, 50 y 100 mg",
+  "Solución oral 100 mg/mL",
+  "Ampolla IV 50 mg/mL (Sandimmun)",
+  "Colirio 0,05 % y 0,1 % (ojo seco)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 0,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Neoral (ciclosporina modificada), información de prescripción (FDA, Novartis, Reference ID 3722656)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/050715s035,050716s038lbl.pdf",
+   "b": "indicaciones, dosis iniciales en trasplante, conversión desde Sandimmune, artritis reumatoide y psoriasis (inicial, máximo y reglas de reducción), contraindicaciones, recuadro, interacciones, vigilancia, embarazo, lactancia, presentaciones"
+  },
+  {
+   "t": "Neoral información de prescripción (FDA, accessdata, 2019)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/050715s035,050716s038lbl.pdf",
+   "b": "dosis en trasplante, conversión, artritis reumatoide y psoriasis (escalada, máximos, suspensión), dilución de la solución oral, toronja"
+  },
+  {
+   "t": "Sandimmun 50 mg/mL concentrado para infusión, ficha técnica (Medsafe Nueva Zelanda, rev. may 2026)",
+   "u": "https://www.medsafe.govt.nz/Profs/DataSheet/s/sandimmuninj.pdf",
+   "b": "dosis IV en órgano sólido y médula ósea, relación IV/VO, dilución, tiempo de infusión, pediatría"
+  },
+  {
+   "t": "Van Assche G et al. 4 mg/kg versus 2 mg/kg intravenous cyclosporine in severe ulcerative colitis (Gastroenterology 2003;125:1025-31)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/14517785/",
+   "b": "2 mg/kg/día IV igual de eficaz que 4 mg/kg; respuesta, niveles"
+  },
+  {
+   "t": "Trautmann A et al. IPNA clinical practice recommendations for children with steroid-resistant nephrotic syndrome (Pediatr Nephrol 2020;35:1529-61)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/32382828/",
+   "b": "ciclosporina 3 a 5 mg/kg/día cada 12 h, máximo inicial 250 mg/día, valle 80 a 120 ng/mL"
+  },
+  {
+   "t": "Sandimmun Neoral cápsulas blandas, ficha técnica (AEMPS CIMA, Novartis)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/60320/FichaTecnica_60320.html",
+   "b": "Dosis en síndrome nefrótico, uveítis, dermatitis atópica, psoriasis y artritis reumatoide; reglas de ajuste por función renal"
+  },
+  {
+   "t": "Killick SB y col. Guidelines for the diagnosis and management of adult aplastic anaemia (Br J Haematol, BSH 2016)",
+   "u": "https://doi.org/10.1111/bjh.13853",
+   "b": "Ciclosporina con globulina antitimocito equina en anemia aplásica"
+  }
+ ],
+ "rev": "2027-01-02",
+ "et": "«Ciclo» por ser un péptido cíclico de 11 aminoácidos y «sporina» por el hongo del que se aisló (Tolypocladium inflatum, antes clasificado como un hongo esporulado de suelo noruego).",
+ "pk": {
+  "abs": "Oral variable. La microemulsión (Neoral) se absorbe de forma más completa y predecible que la formulación antigua (Sandimmune): no son bioequivalentes ni intercambiables sin supervisión.",
+  "vm": "Unas 8 a 19 h, muy variable (sin verificar en la etiqueta abierta).",
+  "met": "Hepático e intestinal por CYP3A4; sustrato e inhibidor de glucoproteína P y de CYP3A4 (sube otros fármacos).",
+  "el": "Biliar sobre todo; muy poco renal. No se dializa."
+ },
+ "mon": [
+  "Trasplante: nivel valle de rutina",
+  "Artritis reumatoide: presión y creatinina cada 2 semanas por 3 meses y luego mensual; con metotrexato, hemograma y pruebas hepáticas mensuales",
+  "Psoriasis: creatinina basal 2 veces, nitrógeno ureico, hemograma, magnesio, potasio, ácido úrico y lípidos; luego creatinina, nitrógeno ureico y presión cada 2 semanas por 3 meses y después mensual",
+  "Pruebas hepáticas y bilirrubina"
+ ],
+ "pre": "Advertencia en recuadro: solo debe prescribirla personal con experiencia en inmunosupresión; aumenta infecciones y neoplasias; Neoral y Sandimmune no son bioequivalentes ni se intercambian sin supervisión; medir niveles; nefrotoxicidad e hipertensión dependientes de la dosis. Evitar la toronja.",
+ "com": [
+  "Neoral",
+  "Sandimmun"
+ ],
+ "pe": [
+  "Si sube la creatinina en un trasplantado renal con ciclosporina, piensa en dos cosas: toxicidad (mide el nivel) o rechazo (puede requerir biopsia).",
+  "La hiperplasia gingival y el hirsutismo son propios de la ciclosporina, no del tacrolimus; el tacrolimus da más diabetes y temblor.",
+  "Muchos fármacos de uso diario en urgencias (claritromicina, fluconazol, diltiazem, rifampicina, fenitoína) cambian mucho sus niveles: revisa siempre la lista.",
+  "No la combines con tacrolimus."
+ ],
+ "co": {
+  "q": [
+   "L04AD01"
+  ],
+  "fecha": "",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
+  "m": [],
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No se ajusta por depuración (eliminación hepática y biliar, no se dializa), pero es nefrotóxica y la dosis se guía por nivel valle y creatinina. Artritis reumatoide y psoriasis: contraindicada si la función renal es anormal; si la creatinina sube 25 a 30 % o más sobre la basal, reducir la dosis 25 a 50 % y suspender si no baja. Trasplante: distinguir nefrotoxicidad de rechazo.",
+  "f": "Etiqueta FDA (Neoral)"
+ }
 }

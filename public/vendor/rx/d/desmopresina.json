@@ -92,7 +92,7 @@
   }
  ],
  "aj": {
-  "r": "Contraindicada con depuración <50 mL/min (todas las vías, etiqueta). La vida media sube de unas 3 h a 9 h en falla renal grave.",
+  "r": "Contraindicada con depuración <50 mL/min (todas las vías, etiqueta). La vida media sube de unas 3 h a 9 h en falla renal grave. En sangrado urémico se usa fuera de etiqueta en dosis única (0,3 a 0,4 mcg/kg IV).",
   "h": "Sin estudios; no se metaboliza por CYP450.",
   "e": "Usar solo si es necesaria (diabetes insípida central); no tiene efecto oxitócico relevante a dosis antidiuréticas.",
   "l": "Muy poca cantidad en la leche tras dosis nasal; precaución (etiqueta).",
@@ -201,7 +201,7 @@
    "b": "límites de corrección del sodio y uso de DAD 5 % con o sin desmopresina ante sobrecorrección"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "H01BA02"
@@ -227,5 +227,22 @@
   ],
   "mas": 0,
   "nota": "No hay tableta oral de 0,1 o 0,2 mg registrada: solo ampolla, spray nasal, gotas sublinguales y liofilizado oral (Minirin Melt 120 µg). La dosis de enuresis de esta ficha corresponde a la tableta; confirmar con el servicio qué presentación se usa. Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 50,
+    "d": "Contraindicada por la etiqueta (todas las vías) por riesgo de hiponatremia y vida media prolongada. Excepción fuera de etiqueta: sangrado urémico o antes de un procedimiento en enfermedad renal terminal, 0,3 a 0,4 mcg/kg IV en 20 a 30 min o SC, dosis única, con restricción de líquidos y control de sodio.",
+    "ev": true
+   }
+  ],
+  "nota": "La vida media sube de unas 3 h a 9 h en falla renal grave.",
+  "f": "Etiqueta FDA de DDAVP inyectable (DailyMed); Haemostasis and beyond (World J Crit Care Med)"
  }
 }

@@ -1,203 +1,208 @@
 {
-  "id": "albumina",
-  "n": "Albúmina humana",
-  "g": [
-    "Albúmina",
-    "Albumin"
-  ],
-  "atc": [
-    "B05AA01"
-  ],
-  "cl": "Coloide (proteína plasmática)",
-  "mc": "coloide",
-  "us": [
-    "fluidos"
-  ],
-  "es": [
-    "cirugia",
-    "medint",
-    "uci",
-    "gastro",
-    "nefro"
-  ],
-  "via": [
-    "iv"
-  ],
-  "al": [
-    "alto_riesgo"
-  ],
-  "mech": "Es la proteína más abundante del plasma y genera cerca del 80 % de su presión oncótica. Al infundirla retiene agua en el espacio intravascular: la albúmina al 25 % es hiperoncótica y atrae líquido del intersticio, expandiendo el volumen plasmático unas 3 a 5 veces el volumen infundido (otras fuentes), mientras que la del 5 % es isooncótica y expande más o menos su propio volumen. También transporta fármacos, bilirrubina y ácidos grasos, y en cirrosis tiene efectos antioxidantes e inmunomoduladores. No se usa como nutrición ni para corregir una albúmina baja sin una indicación concreta.",
-  "ind": [
-    {
-      "i": "Hipovolemia (con o sin choque)",
-      "a": "Albúmina 25 %: 25 g IV de inicio; una segunda dosis si no hay estabilidad hemodinámica en 15 a 30 min. En falla hepática aguda: 12 a 25 g a unos 1 a 2 mL/min. En diálisis: dosis inicial no mayor de 25 g. Albúmina 5 % (etiqueta FDA de Albuminex 5 %): misma pauta en gramos, 25 g iniciales en adultos (equivale a 500 mL al 5 %); dosis adicional si no hay estabilidad en 15 a 30 min; falla hepática aguda 12 a 25 g a 1 a 2 mL/min; en diálisis no más de 25 g de inicio y vigila sobrecarga de volumen.",
-      "p": "Sin datos pediátricos en la etiqueta; úsala solo si es claramente necesaria.",
-      "f": "Etiqueta FDA (DailyMed); Etiqueta FDA de Albuminex 5 %"
-    },
-    {
-      "i": "Paracentesis evacuadora en ascitis por cirrosis",
-      "a": "8 g de albúmina por cada litro de líquido ascítico extraído (etiqueta y EASL para extracciones >5 L; la EASL sugiere usarla en general también con menos de 5 L). Se da al final o durante la paracentesis.",
-      "f": "Etiqueta FDA (DailyMed); EASL 2018"
-    },
-    {
-      "i": "Peritonitis bacteriana espontánea en cirrosis (uso fuera de etiqueta, según guías de hepatología)",
-      "a": "1,5 g/kg IV el día del diagnóstico (en las primeras 6 h en el ensayo) y 1 g/kg el día 3, junto con el antibiótico. En el ensayo de Sort (NEJM 1999) redujo la falla renal de 33 % a 10 % y la mortalidad hospitalaria de 29 % a 10 %. Sirve sobre todo si hay lesión renal aguda o ictericia (AASLD 2021, resumen CCJM 2023). La AGA 2024 dice que puede considerarse en la PBE y que no se usen vasoconstrictores en la PBE.",
-      "f": "Sort NEJM 1999; AASLD 2021; AGA 2024"
-    },
-    {
-      "i": "Síndrome hepatorrenal o lesión renal aguda en cirrosis (uso fuera de etiqueta, según guías de hepatología)",
-      "a": "Lesión renal aguda en cirrosis (estadio mayor de 1A o que no mejora tras retirar diuréticos y nefrotóxicos): reto de volumen con albúmina 1 g/kg al día por 2 días (AASLD 2021). La albúmina es el expansor de elección en cirróticos con ascitis y lesión renal aguda (AGA 2024).\nSíndrome hepatorrenal (LRA-SHR) que no responde al reto de volumen: albúmina 1 g/kg el día 1 y luego 40 a 50 g al día, junto con un vasoconstrictor (terlipresina de elección; noradrenalina en UCI; midodrina con octreotida si no hay otra opción), hasta por 14 días (AASLD 2021). La AGA 2024 pide ajustar la albúmina concomitante al estado de volumen por el riesgo de sobrecarga y edema pulmonar con terlipresina.",
-      "f": "AASLD 2021 (resumen de la guía, Emory); AGA 2024; CCJM 2023"
-    },
-    {
-      "i": "Hipoalbuminemia con pérdida al tercer espacio (infección, cirugía), quemaduras",
-      "a": "Hipoalbuminemia: 50 a 75 g. Pérdida al tercer espacio por infección sin choque: 50 a 100 g a unos 1 a 2 mL/min. Quemaduras: tras las primeras 24 h, iniciar con 25 g y ajustar para mantener proteína plasmática de 2,5 g/100 mL.",
-      "f": "Etiqueta FDA (DailyMed)"
-    },
-    {
-      "i": "Cirugía con circulación extracorpórea",
-      "a": "25 g de inicio y más según la clínica.",
-      "f": "Etiqueta FDA (DailyMed)"
-    },
-    {
-      "i": "Nefrosis aguda (síndrome nefrótico con edema refractario)",
-      "a": "25 g IV con un diurético una vez al día por 7 a 10 días.",
-      "f": "Etiqueta FDA (DailyMed)"
-    },
-    {
-      "i": "Síndrome de dificultad respiratoria aguda (con hipoproteinemia y sobrecarga)",
-      "a": "25 g IV en 30 min; repetir a las 8 h por 3 días si es necesario.",
-      "f": "Etiqueta FDA (DailyMed)"
-    },
-    {
-      "i": "Síndrome de hiperestimulación ovárica",
-      "a": "50 a 100 g IV en 4 h; repetir cada 4 a 12 h según necesidad.",
-      "f": "Etiqueta FDA (DailyMed)"
-    },
-    {
-      "i": "Hiperbilirrubinemia neonatal (enfermedad hemolítica del recién nacido)",
-      "a": "No aplica.",
-      "p": "1 g/kg IV antes o durante la exanguinotransfusión.",
-      "f": "Etiqueta FDA (DailyMed)"
-    }
-  ],
-  "aj": {
-    "r": "Sin ajuste; cuida la sobrecarga de volumen en falla renal oligúrica.",
-    "h": "Es una indicación (cirrosis, falla hepática aguda); vigila el volumen.",
-    "e": "Sin datos en humanos ni animales en la etiqueta; úsala solo si es claramente necesaria. Se usa en hiperestimulación ovárica.",
-    "l": "Sin datos; proteína endógena, riesgo esperado bajo (otras fuentes).",
-    "g": "Sin datos en la etiqueta; más riesgo de sobrecarga cardíaca."
+ "id": "albumina",
+ "n": "Albúmina humana",
+ "g": [
+  "Albúmina",
+  "Albumin"
+ ],
+ "atc": [
+  "B05AA01"
+ ],
+ "cl": "Coloide (proteína plasmática)",
+ "mc": "coloide",
+ "us": [
+  "fluidos"
+ ],
+ "es": [
+  "cirugia",
+  "medint",
+  "uci",
+  "gastro",
+  "nefro"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "alto_riesgo"
+ ],
+ "mech": "Es la proteína más abundante del plasma y genera cerca del 80 % de su presión oncótica. Al infundirla retiene agua en el espacio intravascular: la albúmina al 25 % es hiperoncótica y atrae líquido del intersticio, expandiendo el volumen plasmático unas 3 a 5 veces el volumen infundido (otras fuentes), mientras que la del 5 % es isooncótica y expande más o menos su propio volumen. También transporta fármacos, bilirrubina y ácidos grasos, y en cirrosis tiene efectos antioxidantes e inmunomoduladores. No se usa como nutrición ni para corregir una albúmina baja sin una indicación concreta.",
+ "ind": [
+  {
+   "i": "Hipovolemia (con o sin choque)",
+   "a": "Albúmina 25 %: 25 g IV de inicio; una segunda dosis si no hay estabilidad hemodinámica en 15 a 30 min. En falla hepática aguda: 12 a 25 g a unos 1 a 2 mL/min. En diálisis: dosis inicial no mayor de 25 g. Albúmina 5 % (etiqueta FDA de Albuminex 5 %): misma pauta en gramos, 25 g iniciales en adultos (equivale a 500 mL al 5 %); dosis adicional si no hay estabilidad en 15 a 30 min; falla hepática aguda 12 a 25 g a 1 a 2 mL/min; en diálisis no más de 25 g de inicio y vigila sobrecarga de volumen.",
+   "p": "Sin datos pediátricos en la etiqueta; úsala solo si es claramente necesaria.",
+   "f": "Etiqueta FDA (DailyMed); Etiqueta FDA de Albuminex 5 %"
   },
-  "ci": [
-    "Hipersensibilidad a preparados de albúmina o a sus excipientes",
-    "Anemia grave",
-    "Insuficiencia cardíaca con volumen intravascular normal o aumentado"
-  ],
-  "fr": [
-    "Fiebre y escalofríos",
-    "Urticaria y exantema",
-    "Rubor",
-    "Náuseas y vómito",
-    "Taquicardia",
-    "Cefalea"
-  ],
-  "gr": [
-    "Anafilaxia y choque anafiláctico",
-    "Insuficiencia cardíaca y edema pulmonar por sobrecarga",
-    "Hipotensión",
-    "Mayor mortalidad en trauma craneoencefálico grave (estudio SAFE, otras fuentes)"
-  ],
-  "pres": [
-    "Frasco de albúmina al 20 % y 25 %: 50 mL (10 a 12,5 g) y 100 mL (20 a 25 g)",
-    "Frasco de albúmina al 25 %: 20 mL (5 g)",
-    "Frasco de albúmina al 5 %: 250 y 500 mL"
-  ],
-  "v": {
-    "d": 1,
-    "f": 1,
-    "s": 1
+  {
+   "i": "Paracentesis evacuadora en ascitis por cirrosis",
+   "a": "8 g de albúmina por cada litro de líquido ascítico extraído (etiqueta y EASL para extracciones >5 L; la EASL sugiere usarla en general también con menos de 5 L). Se da al final o durante la paracentesis.",
+   "f": "Etiqueta FDA (DailyMed); EASL 2018"
   },
-  "src": [
-    {
-      "t": "Etiqueta de Albutein 25 % (albúmina humana) (DailyMed, Grifols, revisión 8/2021, actualizada may 2025)",
-      "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de634e31-d99b-4ed6-ba0a-07904d745aeb",
-      "b": "todas las indicaciones de la albúmina al 25 % con dosis, administración, dilución, contraindicaciones, advertencias, reacciones, farmacocinética, presentaciones"
-    },
-    {
-      "t": "Guía de práctica clínica EASL para cirrosis descompensada (J Hepatol 2018)",
-      "u": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf",
-      "b": "albúmina 8 g por litro en paracentesis >5 L; albúmina a largo plazo no rutinaria"
-    },
-    {
-      "t": "Sort P et al. Albúmina IV en peritonitis bacteriana espontánea (NEJM 1999)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/10432325/",
-      "b": "1,5 g/kg al diagnóstico y 1 g/kg el día 3"
-    },
-    {
-      "t": "AGA Clinical Practice Update on Vasoactive Drugs and IV Albumin in Cirrhosis (Gastroenterology 2024)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/37978969/",
-      "b": "albúmina en paracentesis, PBE, LRA y SHR; terlipresina"
-    },
-    {
-      "t": "Resumen de la guía AASLD 2021 de ascitis, PBE y síndrome hepatorrenal (Biggins, Hepatology 2021) (Emory, VA)",
-      "u": "https://med.aws.emory.edu/departments/medicine/_documents/hang-aasld-practice-guidance-ascites,-sbp,--hrs-va",
-      "b": "reto 1 g/kg por 2 días; SHR 1 g/kg y luego 40 a 50 g/día; PBE 1,5 y 1 g/kg"
-    },
-    {
-      "t": "Khan S, Linganna M. Diagnosis and management of ascites, SBP and HRS (Cleve Clin J Med 2023;90:209)",
-      "u": "https://www.ccjm.org/content/90/4/209",
-      "b": "PBE 1,5 y 1 g/kg, útil con LRA o ictericia; SHR hasta 14 días"
-    },
-    {
-      "t": "Etiqueta de Albuminex 5 % (albúmina humana 5 %) (FDA, inserto)",
-      "u": "https://fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/Package-Insert---ALBUMINEX-%285--Clean%29.pdf",
-      "b": "Dosis de albúmina 5 % en hipovolemia: 25 g, repetir a los 15 a 30 min; falla hepática; diálisis"
-    }
-  ],
-  "rev": "2027-01-01",
-  "et": "Del latín «albumen», clara de huevo (de «albus», blanco): la albúmina se describió primero en la clara.",
-  "pk": {
-    "abs": "Solo IV",
-    "vm": "Vida circulante de 15 a 20 días; recambio ≈15 g al día",
-    "met": "Catabolismo en tejidos",
-    "el": "Menos de 10 % sale del espacio intravascular en las primeras 2 h en sanos; en el paciente crítico la fuga capilar es impredecible"
+  {
+   "i": "Peritonitis bacteriana espontánea en cirrosis (uso fuera de etiqueta, según guías de hepatología)",
+   "a": "1,5 g/kg IV el día del diagnóstico (en las primeras 6 h en el ensayo) y 1 g/kg el día 3, junto con el antibiótico. En el ensayo de Sort (NEJM 1999) redujo la falla renal de 33 % a 10 % y la mortalidad hospitalaria de 29 % a 10 %. Sirve sobre todo si hay lesión renal aguda o ictericia (AASLD 2021, resumen CCJM 2023). La AGA 2024 dice que puede considerarse en la PBE y que no se usen vasoconstrictores en la PBE.",
+   "f": "Sort NEJM 1999; AASLD 2021; AGA 2024"
   },
-  "prep": "Solo IV. Inspecciona: no la uses si está turbia o con sedimento. Llévala a temperatura ambiente antes de grandes volúmenes. Úsala dentro de las 4 h de abrir el frasco y descarta el sobrante. NO la diluyas con agua estéril (causa hemólisis); se puede diluir en DAD 5 % o SSN 0,9 %. No la mezcles con otros medicamentos.",
-  "pre": "Detén o reduce la infusión a la primera señal de sobrecarga (cefalea, disnea, ingurgitación yugular, hipertensión). La albúmina al 25 % saca líquido del intersticio: asegura hidratación adecuada y da líquidos extra al deshidratado. Es un hemoderivado: el riesgo de transmitir virus o priones es extremadamente remoto. No mejora la mortalidad frente a cristaloides en la reanimación general y aumentó la mortalidad en trauma craneoencefálico grave (estudio SAFE).",
-  "it": [
-    [
-      "Otros medicamentos",
-      "No los mezcles en la misma línea"
-    ],
-    [
-      "Agua estéril para inyección",
-      "No la uses para diluir: hemólisis"
-    ]
-  ],
-  "mon": [
-    "Signos de sobrecarga (presión, ingurgitación yugular, disnea, crépitos)",
-    "Hemoglobina y hematocrito (dilución)",
-    "Electrolitos y coagulación",
-    "Hemodinamia"
-  ],
-  "com": [
-    "Albutein",
-    "Plasbumin",
-    "Flexbumin",
-    "Albuked"
-  ],
-  "pe": [
-    "Paracentesis: 8 g por litro; 10 L extraídos son 80 g, es decir 3 frascos de 25 g (redondea hacia arriba).",
-    "Al 25 % es hiperoncótica: 100 mL expanden varias veces su volumen, cuidado en cardiópatas.",
-    "No la diluyas con agua estéril: causa hemólisis."
-  ],
-  "co": {
-    "q": [
-      "B05AA01"
-    ],
-    "fecha": "",
-    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
-    "m": [],
-    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+  {
+   "i": "Síndrome hepatorrenal o lesión renal aguda en cirrosis (uso fuera de etiqueta, según guías de hepatología)",
+   "a": "Lesión renal aguda en cirrosis (estadio mayor de 1A o que no mejora tras retirar diuréticos y nefrotóxicos): reto de volumen con albúmina 1 g/kg al día por 2 días (AASLD 2021). La albúmina es el expansor de elección en cirróticos con ascitis y lesión renal aguda (AGA 2024).\nSíndrome hepatorrenal (LRA-SHR) que no responde al reto de volumen: albúmina 1 g/kg el día 1 y luego 40 a 50 g al día, junto con un vasoconstrictor (terlipresina de elección; noradrenalina en UCI; midodrina con octreotida si no hay otra opción), hasta por 14 días (AASLD 2021). La AGA 2024 pide ajustar la albúmina concomitante al estado de volumen por el riesgo de sobrecarga y edema pulmonar con terlipresina.",
+   "f": "AASLD 2021 (resumen de la guía, Emory); AGA 2024; CCJM 2023"
+  },
+  {
+   "i": "Hipoalbuminemia con pérdida al tercer espacio (infección, cirugía), quemaduras",
+   "a": "Hipoalbuminemia: 50 a 75 g. Pérdida al tercer espacio por infección sin choque: 50 a 100 g a unos 1 a 2 mL/min. Quemaduras: tras las primeras 24 h, iniciar con 25 g y ajustar para mantener proteína plasmática de 2,5 g/100 mL.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Cirugía con circulación extracorpórea",
+   "a": "25 g de inicio y más según la clínica.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Nefrosis aguda (síndrome nefrótico con edema refractario)",
+   "a": "25 g IV con un diurético una vez al día por 7 a 10 días.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Síndrome de dificultad respiratoria aguda (con hipoproteinemia y sobrecarga)",
+   "a": "25 g IV en 30 min; repetir a las 8 h por 3 días si es necesario.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Síndrome de hiperestimulación ovárica",
+   "a": "50 a 100 g IV en 4 h; repetir cada 4 a 12 h según necesidad.",
+   "f": "Etiqueta FDA (DailyMed)"
+  },
+  {
+   "i": "Hiperbilirrubinemia neonatal (enfermedad hemolítica del recién nacido)",
+   "a": "No aplica.",
+   "p": "1 g/kg IV antes o durante la exanguinotransfusión.",
+   "f": "Etiqueta FDA (DailyMed)"
   }
+ ],
+ "aj": {
+  "r": "Sin ajuste; cuida la sobrecarga de volumen en falla renal oligúrica.",
+  "h": "Es una indicación (cirrosis, falla hepática aguda); vigila el volumen.",
+  "e": "Sin datos en humanos ni animales en la etiqueta; úsala solo si es claramente necesaria. Se usa en hiperestimulación ovárica.",
+  "l": "Sin datos; proteína endógena, riesgo esperado bajo (otras fuentes).",
+  "g": "Sin datos en la etiqueta; más riesgo de sobrecarga cardíaca."
+ },
+ "ci": [
+  "Hipersensibilidad a preparados de albúmina o a sus excipientes",
+  "Anemia grave",
+  "Insuficiencia cardíaca con volumen intravascular normal o aumentado"
+ ],
+ "fr": [
+  "Fiebre y escalofríos",
+  "Urticaria y exantema",
+  "Rubor",
+  "Náuseas y vómito",
+  "Taquicardia",
+  "Cefalea"
+ ],
+ "gr": [
+  "Anafilaxia y choque anafiláctico",
+  "Insuficiencia cardíaca y edema pulmonar por sobrecarga",
+  "Hipotensión",
+  "Mayor mortalidad en trauma craneoencefálico grave (estudio SAFE, otras fuentes)"
+ ],
+ "pres": [
+  "Frasco de albúmina al 20 % y 25 %: 50 mL (10 a 12,5 g) y 100 mL (20 a 25 g)",
+  "Frasco de albúmina al 25 %: 20 mL (5 g)",
+  "Frasco de albúmina al 5 %: 250 y 500 mL"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Albutein 25 % (albúmina humana) (DailyMed, Grifols, revisión 8/2021, actualizada may 2025)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de634e31-d99b-4ed6-ba0a-07904d745aeb",
+   "b": "todas las indicaciones de la albúmina al 25 % con dosis, administración, dilución, contraindicaciones, advertencias, reacciones, farmacocinética, presentaciones"
+  },
+  {
+   "t": "Guía de práctica clínica EASL para cirrosis descompensada (J Hepatol 2018)",
+   "u": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf",
+   "b": "albúmina 8 g por litro en paracentesis >5 L; albúmina a largo plazo no rutinaria"
+  },
+  {
+   "t": "Sort P et al. Albúmina IV en peritonitis bacteriana espontánea (NEJM 1999)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/10432325/",
+   "b": "1,5 g/kg al diagnóstico y 1 g/kg el día 3"
+  },
+  {
+   "t": "AGA Clinical Practice Update on Vasoactive Drugs and IV Albumin in Cirrhosis (Gastroenterology 2024)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/37978969/",
+   "b": "albúmina en paracentesis, PBE, LRA y SHR; terlipresina"
+  },
+  {
+   "t": "Resumen de la guía AASLD 2021 de ascitis, PBE y síndrome hepatorrenal (Biggins, Hepatology 2021) (Emory, VA)",
+   "u": "https://med.aws.emory.edu/departments/medicine/_documents/hang-aasld-practice-guidance-ascites,-sbp,--hrs-va",
+   "b": "reto 1 g/kg por 2 días; SHR 1 g/kg y luego 40 a 50 g/día; PBE 1,5 y 1 g/kg"
+  },
+  {
+   "t": "Khan S, Linganna M. Diagnosis and management of ascites, SBP and HRS (Cleve Clin J Med 2023;90:209)",
+   "u": "https://www.ccjm.org/content/90/4/209",
+   "b": "PBE 1,5 y 1 g/kg, útil con LRA o ictericia; SHR hasta 14 días"
+  },
+  {
+   "t": "Etiqueta de Albuminex 5 % (albúmina humana 5 %) (FDA, inserto)",
+   "u": "https://fda.gov/files/vaccines%2C%20blood%20%26%20biologics/published/Package-Insert---ALBUMINEX-%285--Clean%29.pdf",
+   "b": "Dosis de albúmina 5 % en hipovolemia: 25 g, repetir a los 15 a 30 min; falla hepática; diálisis"
+  }
+ ],
+ "rev": "2027-01-02",
+ "et": "Del latín «albumen», clara de huevo (de «albus», blanco): la albúmina se describió primero en la clara.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "Vida circulante de 15 a 20 días; recambio ≈15 g al día",
+  "met": "Catabolismo en tejidos",
+  "el": "Menos de 10 % sale del espacio intravascular en las primeras 2 h en sanos; en el paciente crítico la fuga capilar es impredecible"
+ },
+ "prep": "Solo IV. Inspecciona: no la uses si está turbia o con sedimento. Llévala a temperatura ambiente antes de grandes volúmenes. Úsala dentro de las 4 h de abrir el frasco y descarta el sobrante. NO la diluyas con agua estéril (causa hemólisis); se puede diluir en DAD 5 % o SSN 0,9 %. No la mezcles con otros medicamentos.",
+ "pre": "Detén o reduce la infusión a la primera señal de sobrecarga (cefalea, disnea, ingurgitación yugular, hipertensión). La albúmina al 25 % saca líquido del intersticio: asegura hidratación adecuada y da líquidos extra al deshidratado. Es un hemoderivado: el riesgo de transmitir virus o priones es extremadamente remoto. No mejora la mortalidad frente a cristaloides en la reanimación general y aumentó la mortalidad en trauma craneoencefálico grave (estudio SAFE).",
+ "it": [
+  [
+   "Otros medicamentos",
+   "No los mezcles en la misma línea"
+  ],
+  [
+   "Agua estéril para inyección",
+   "No la uses para diluir: hemólisis"
+  ]
+ ],
+ "mon": [
+  "Signos de sobrecarga (presión, ingurgitación yugular, disnea, crépitos)",
+  "Hemoglobina y hematocrito (dilución)",
+  "Electrolitos y coagulación",
+  "Hemodinamia"
+ ],
+ "com": [
+  "Albutein",
+  "Plasbumin",
+  "Flexbumin",
+  "Albuked"
+ ],
+ "pe": [
+  "Paracentesis: 8 g por litro; 10 L extraídos son 80 g, es decir 3 frascos de 25 g (redondea hacia arriba).",
+  "Al 25 % es hiperoncótica: 100 mL expanden varias veces su volumen, cuidado en cardiópatas.",
+  "No la diluyas con agua estéril: causa hemólisis."
+ ],
+ "co": {
+  "q": [
+   "B05AA01"
+  ],
+  "fecha": "",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
+  "m": [],
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "Hemoderivado: no requiere ajuste por función renal; en falla renal oligúrica cuida la sobrecarga de volumen.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

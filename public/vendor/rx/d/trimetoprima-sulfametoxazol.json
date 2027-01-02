@@ -243,9 +243,14 @@
    "t": "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: Pneumocystis Pneumonia (NIH/CDC/IDSA, clinicalinfo.hiv.gov, actualizada 27 may 2026)",
    "u": "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/documents/adult-adolescent-oi/pneumocystis-pneumonia-adult-adolescent-oi.pdf",
    "b": "criterios y esquema de prednisona adjunta en neumonía por Pneumocystis"
+  },
+  {
+   "t": "American Geriatrics Society 2023 updated AGS Beers Criteria (J Am Geriatr Soc 2023;71:2052-81)",
+   "u": "https://health.hawaii.gov/docd/files/2024/08/AGS-Beers-Criteria-2023.pdf",
+   "b": "ajuste renal en mayores: nitrofurantoína evitar con depuración <30 mL/min; TMP-SMX reducir con 15 a 29 y evitar <15 mL/min"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01EE01"
@@ -287,5 +292,27 @@
   "mas": 21,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Ampolla IV de 5 mL con 80 mg de trimetoprima y 400 mg de sulfametoxazol. Diluye cada 5 mL en 125 mL de DAD 5 % y úsala en 6 h (no refrigerar); en 100 mL úsala en 4 h; en restricción de líquidos, 5 mL en 75 mL justo antes y en 2 h. No mezcles con otros fármacos. Viales multidosis: usar en 48 h. Contiene alcohol bencílico y propilenglicol (evitar en neonatos). La dosis se calcula siempre por el componente de trimetoprima."
+ "prep": "Ampolla IV de 5 mL con 80 mg de trimetoprima y 400 mg de sulfametoxazol. Diluye cada 5 mL en 125 mL de DAD 5 % y úsala en 6 h (no refrigerar); en 100 mL úsala en 4 h; en restricción de líquidos, 5 mL en 75 mL justo antes y en 2 h. No mezcles con otros fármacos. Viales multidosis: usar en 48 h. Contiene alcohol bencílico y propilenglicol (evitar en neonatos). La dosis se calcula siempre por el componente de trimetoprima.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "La mitad del esquema habitual (50 % de la dosis)."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No se recomienda (etiqueta). Beers 2023 también dice evitar.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta y Beers 2023 coinciden en los cortes (15 y 30 mL/min). Vigila potasio y creatinina: la trimetoprima sube el potasio y la creatinina sérica.",
+  "f": "Etiqueta FDA (DailyMed); Beers 2023"
+ }
 }

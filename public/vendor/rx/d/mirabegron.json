@@ -57,7 +57,7 @@
   }
  ],
  "aj": {
-  "r": "Adultos: TFG 30 a 89 sin ajuste (máximo 50 mg); TFG 15 a 29 máximo 25 mg; TFG <15 o diálisis no recomendado. Niños: TFG 15 a 29, la máxima es la dosis inicial.",
+  "r": "Adultos: TFGe 30 a 89 sin ajuste (máximo 50 mg); TFGe 15 a 29 máximo 25 mg; TFGe <15 o diálisis no recomendado. Niños: TFGe 15 a 29, la máxima es la dosis inicial; <15 no recomendado.",
   "h": "Child-Pugh A: inicio 25 mg, máximo 50 mg. Child-Pugh B: máximo 25 mg (niños: máxima igual a la inicial). Child-Pugh C: no recomendado.",
   "e": "Sin datos en humanos; en animales hallazgos solo con múltiplos altos de la dosis humana. Usar solo si el beneficio supera el riesgo.",
   "l": "Se desconoce si pasa a la leche; valorar beneficio frente al riesgo.",
@@ -135,7 +135,7 @@
    "b": "contraste de puntos específicos (fuente previa, no reabierta)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "G04BD12"
@@ -154,5 +154,28 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual: 25 mg VO cada 24 h, se puede subir a 50 mg a las 4 a 8 semanas."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "25 mg VO cada 24 h; máximo 25 mg."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No recomendado (no estudiado con TFGe <15 ni en diálisis).",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: no recomendado.",
+  "ped": "Niños (3 años o más): TFGe 15 a 29, no pasar de la dosis inicial; <15 o diálisis, no recomendado.",
+  "f": "Etiqueta FDA de Myrbetriq (drugs.com)"
  }
 }

@@ -61,7 +61,7 @@
   }
  ],
  "aj": {
-  "r": "Reduce la dosis o alarga el intervalo en falla renal o creatinina elevada (sin tabla de cifras en la etiqueta); NAPA se acumula y prolonga el QT. Mide niveles de procainamida y NAPA. La hemodiálisis las remueve.",
+  "r": "Depuración >50 mL/min: intervalo habitual. 10 a 50: oral cada 6 a 12 h. <10: oral cada 8 a 24 h; reduce la infusión IV y guíate por niveles de procainamida y NAPA (el NAPA se acumula y prolonga el QT). La hemodiálisis las remueve; la diálisis peritoneal no (referencia de dosificación renal; la etiqueta solo pide reducir sin cifras).",
   "h": "Precaución; la acetilación ocurre en el hígado.",
   "e": "Úsala solo si es claramente necesaria.",
   "l": "Procainamida y NAPA pasan a la leche.",
@@ -148,7 +148,36 @@
    "t": "Medications commonly used for resuscitation (tabla, Manual MSD profesional)",
    "u": "https://www.msdmanuals.com/professional/multimedia/table/medications-commonly-used-for-resuscitation",
    "b": "dosis pediátrica de 15 mg/kg en 30 a 60 min"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure, libro de fármacos del adulto (Kidney Disease Program, Universidad de Louisville): procainamida",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4310",
+   "b": "Intervalo por TFG, hemodiálisis, diálisis peritoneal y TRRC"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual. Vía oral de liberación inmediata cada 4 h; infusión IV de mantenimiento 2 a 6 mg/min."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "Alarga el intervalo oral a cada 6 a 12 h y usa el extremo bajo de la infusión de mantenimiento; guíate por niveles de procainamida y NAPA."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Intervalo oral cada 8 a 24 h y reduce la infusión de mantenimiento; guíate por niveles de procainamida y NAPA."
+   }
+  ],
+  "hd": "Hemodiálisis: remueve procainamida y NAPA; dosifica según niveles.",
+  "dp": "Diálisis peritoneal: no las remueve; sin dosis suplementaria.",
+  "trrc": "Terapia de reemplazo renal continua: dosis de depuración 10 a 50 mL/min y mide niveles.",
+  "nota": "La etiqueta pide reducir la dosis en falla renal sin dar cifras; los intervalos vienen de la referencia de dosificación renal. El NAPA (metabolito activo, prolonga el QT) se acumula en falla renal. Meta de procainamida 3 a 10 mcg/mL.",
+  "f": "Etiqueta FDA (Hospira/Pfizer); Drug Prescribing in Renal Failure, libro de fármacos del adulto (Kidney Disease Program, Universidad de Louisville)"
+ }
 }

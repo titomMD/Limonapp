@@ -81,7 +81,7 @@
  ],
  "prep": "Conservar a 20 a 25 °C, protegido de la luz; no refrigerar ni congelar. Descartar lo no usado.",
  "aj": {
-  "r": "TFG 60 a 89: sin ajuste. TFG 15 a 59: una sola dosis de 1 mg/kg en metahemoglobinemia.",
+  "r": "TFG 60 a 89: sin ajuste. TFG 15 a 59: una sola dosis de 1 mg/kg en metahemoglobinemia; si no responde a la hora, otra intervención. TFG <15 o diálisis: no estudiado (etiqueta ProvayBlue).",
   "h": "Metabolismo hepático extenso: vigila más tiempo por toxicidad e interacciones.",
   "e": "Solo si el beneficio justifica el riesgo. La instilación intraamniótica se asoció a daño fetal grave. Vigila al recién nacido de madre tratada a término (hiperbilirrubinemia, hemólisis, metahemoglobinemia).",
   "l": "Suspender la lactancia durante el tratamiento y hasta 8 días después.",
@@ -154,5 +154,26 @@
    "b": "usos fuera de etiqueta y sus dosis (vasoplejía, ifosfamida, ganglio centinela, paratiroides), mecanismo, toxicidad"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (1 mg/kg; se puede repetir a la hora, máximo 2 dosis)."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Metahemoglobinemia: una sola dosis de 1 mg/kg IV. Si a la hora la metahemoglobina sigue >30 % o persisten los síntomas, busca otra intervención (no repetir)."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "La fuente no da dosis: no estudiado con TFG <15. Se elimina por riñón (AUC casi triple en falla grave); si se usa, una sola dosis y vigila."
+   }
+  ],
+  "nota": "Exposición +52 % en falla leve, +116 % en moderada y +192 % en grave (TFG 15 a 29). La etiqueta no trae datos en diálisis.",
+  "f": "ProvayBlue (methylene blue) injection, prescribing information (FDA, revisada feb 2024)"
+ }
 }

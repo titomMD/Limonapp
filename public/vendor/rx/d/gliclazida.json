@@ -50,7 +50,7 @@
   }
  ],
  "aj": {
-  "r": "Leve a moderada: misma dosis con vigilancia estrecha. Grave: contraindicada (usar insulina).",
+  "r": "Leve a moderada: misma dosis con vigilancia estrecha. Grave (la ficha no da cifra; usualmente depuración <30 mL/min): contraindicada, usar insulina (ficha técnica). Una revisión (Hahr y Molitch 2015) no pide ajuste en ERC 3 a 4.",
   "h": "Grave: contraindicada. La hepatopatía puede prolongar la hipoglucemia.",
   "e": "Evitar; cambiar a insulina antes de la concepción o al saber del embarazo.",
   "l": "Contraindicada (riesgo de hipoglucemia neonatal).",
@@ -136,7 +136,29 @@
    "t": "Diamicron 80 mg tablets, SmPC (Servier, rev. 02/2020, emc)",
    "u": "https://www.medicines.org.uk/emc/product/1150/smpc",
    "b": "Posología de tabletas convencionales: 40 a 320 mg, máximo 160 mg por toma"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Insuficiencia leve a moderada: misma dosis que con función normal, con vigilancia estrecha de la glucemia."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Insuficiencia renal grave: contraindicada; usa insulina (ficha técnica).",
+    "ev": true
+   }
+  ],
+  "nota": "La ficha técnica no da cifra para 'grave'; aquí se toma depuración <30 mL/min, el corte usual de insuficiencia grave. La hipoglucemia puede ser prolongada en falla renal.",
+  "f": "Ficha técnica de Diamicron (Servier, emc)"
+ }
 }

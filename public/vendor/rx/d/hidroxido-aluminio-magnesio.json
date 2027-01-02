@@ -47,7 +47,7 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta pide consultar al médico antes de usarlo si hay enfermedad renal o dieta restringida en magnesio. Con uso prolongado en falla renal se acumulan aluminio (encefalopatía, osteomalacia) y magnesio (hipermagnesemia) (sin verificar en fuente abierta).",
+  "r": "La ficha del Reino Unido (Maalox Plus) lo contraindica en falla renal; con daño renal suben aluminio y magnesio (encefalopatía, anemia microcítica, osteomalacia, hipermagnesemia) y se debe evitar el uso prolongado. La etiqueta OTC de EE. UU. pide consultar al médico si hay enfermedad renal. Sin cifras de depuración en las fuentes.",
   "h": "Sin ajuste.",
   "e": "Uso ocasional aceptado; evitar dosis altas y prolongadas (sin verificar)",
   "l": "Compatible (sin verificar)",
@@ -124,7 +124,40 @@
    "t": "Antacid Regular Strength, Drug Facts (Drugs.com)",
    "u": "https://drugs.com/otc/antacid-regular-strength.html",
    "b": "Dosis de concentración regular y máximo diario"
+  },
+  {
+   "t": "Ficha técnica Maalox Plus suspensión oral (emc, Reino Unido, rev. 19/12/2023)",
+   "u": "https://www.medicines.org.uk/emc/product/5550/smpc",
+   "b": "contraindicación en falla renal, acumulación de aluminio y magnesio"
+  },
+  {
+   "t": "Ficha técnica Magnesia Lainco 2,4 g suspensión oral (hidróxido de magnesio) (CIMA, AEMPS)",
+   "u": "https://cima.aemps.es/cima/pdfs/ft/75371/FT_75371.pdf",
+   "b": "contraindicación en insuficiencia renal grave (hipermagnesemia), monitoreo de electrolitos"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Uso corto; evita el uso prolongado y vigila magnesio (y aluminio si es crónico). La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Evitar: la ficha del Reino Unido lo contraindica en falla renal (hipermagnesemia, encefalopatía y osteomalacia por aluminio). Usa un IBP o antagonista H2 ajustado.",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: evitar (acumula aluminio y empeora la osteomalacia de la diálisis).",
+  "nota": "Las fichas no dan cifra: la app toma falla renal como <15 mL/min (KDIGO G5) y la precaución desde <60.",
+  "f": "Ficha técnica Maalox Plus (emc, Reino Unido, 2023); ficha técnica Magnesia Lainco (CIMA)"
+ }
 }

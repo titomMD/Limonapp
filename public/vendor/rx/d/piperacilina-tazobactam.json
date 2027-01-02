@@ -204,9 +204,14 @@
    "t": "Piperacillin-tazobactam Extended Infusion (UCSF Infectious Diseases Management Program, rev. 2023, página sep 2024)",
    "u": "https://idmp.ucsf.edu/node/15401",
    "b": "Carga de 4,5 g en 30 min y 4,5 g en 4 h cada 8 h; criterios renales"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CR05"
@@ -242,5 +247,29 @@
   "mas": 4,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Viales de 2,25 g, 3,375 g y 4,5 g: reconstituir con 10, 15 o 20 mL (respectivamente) de SSN 0,9 %, agua estéril o DAD 5 % (o solución salina o agua bacteriostática); queda a 202,5 mg/mL de la combinación. Diluir en 50 a 150 mL de SSN 0,9 %, DAD 5 % o dextrano 6 % en salino (agua estéril máximo 50 mL); NO es compatible con lactato de Ringer. Infundir en al menos 30 min. En niños de hasta 40 kg, concentración final de piperacilina de 20 a 80 mg/mL. Aporta ≈2,35 mEq de sodio por gramo de piperacilina. No mezclar con aminoglucósidos en la misma bolsa."
+ "prep": "Viales de 2,25 g, 3,375 g y 4,5 g: reconstituir con 10, 15 o 20 mL (respectivamente) de SSN 0,9 %, agua estéril o DAD 5 % (o solución salina o agua bacteriostática); queda a 202,5 mg/mL de la combinación. Diluir en 50 a 150 mL de SSN 0,9 %, DAD 5 % o dextrano 6 % en salino (agua estéril máximo 50 mL); NO es compatible con lactato de Ringer. Infundir en al menos 30 min. En niños de hasta 40 kg, concentración final de piperacilina de 20 a 80 mg/mL. Aporta ≈2,35 mEq de sodio por gramo de piperacilina. No mezclar con aminoglucósidos en la misma bolsa.",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 40,
+    "d": "Dosis habitual: 3,375 g IV cada 6 h (4,5 g cada 6 h en neumonía nosocomial)."
+   },
+   {
+    "de": 20,
+    "a": 40,
+    "d": "2,25 g cada 6 h. Neumonía nosocomial: 3,375 g cada 6 h."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "2,25 g cada 8 h. Neumonía nosocomial: 2,25 g cada 6 h."
+   }
+  ],
+  "hd": "Hemodiálisis: 2,25 g cada 12 h (neumonía nosocomial 2,25 g cada 8 h), más 0,75 g después de cada sesión.",
+  "dp": "Diálisis peritoneal (CAPD): 2,25 g cada 12 h (neumonía nosocomial 2,25 g cada 8 h), sin dosis extra.",
+  "trrc": "Terapia de reemplazo renal continua: 4,5 g cada 8 h (Einstein 2022).",
+  "nota": "Tabla de la etiqueta para adultos. La infusión extendida (4,5 g en 4 h cada 8 h) es esquema institucional: en Einstein 2022, 20 a 40 mL/min 4,5 g cada 8 h y <20 mL/min o hemodiálisis 4,5 g cada 12 h.",
+  "f": "Etiqueta FDA (DailyMed); guía Einstein/Montefiore 2022 para TRRC"
+ }
 }

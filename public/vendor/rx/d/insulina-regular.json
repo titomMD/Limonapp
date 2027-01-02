@@ -58,7 +58,7 @@
   }
  ],
  "aj": {
-  "r": "Reduce la dosis y aumenta el monitoreo: el riñón degrada insulina y la falla renal prolonga su efecto (etiqueta).",
+  "r": "TFGe (mL/min/1,73 m²) | Dosis total diaria\n>60 | Habitual\n15 a 60 | Reducir 25 %\n<15 | Reducir 50 %\nFuente: Alicic y col., Kidney Int Rep 2022. La etiqueta pide reducir la dosis y medir más seguido porque el riñón degrada insulina.",
   "h": "Reduce la dosis y mide más seguido (menos gluconeogénesis y menos degradación).",
   "e": "La insulina humana es el tratamiento de elección de la diabetes en el embarazo; los requerimientos suben en el segundo y tercer trimestre y caen tras el parto (otras fuentes).",
   "l": "Compatible; puede requerir menos dosis.",
@@ -128,9 +128,14 @@
    "t": "UK Kidney Association: guía de manejo de la hiperpotasemia en adultos (actualizada jul 2026)",
    "u": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf",
    "b": "insulina 10 U con glucosa 25 g, umbrales de potasio, glucosa extra si glucemia <7 mmol/L, monitoreo de glucemia por 6 h"
+  },
+  {
+   "t": "Alicic RZ, Neumiller JJ, Galindo RJ, Tuttle KR. Use of Glucose-Lowering Agents in Diabetes and CKD. Kidney Int Rep 2022;7(12):2589-2607",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36506243/",
+   "b": "reducción de la dosis total diaria de insulina por TFGe (tabla 3)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del latín insula (isla), por los islotes de Langerhans del páncreas donde se produce; «regular» o «cristalina» porque es la insulina soluble sin modificar, transparente.",
  "pk": {
   "abs": "SC: inicio ≈30 min (10 a 75), efecto máximo ≈3 h, duración ≈8 h (3 a 14). IV: inicio 10 a 15 min y fin del efecto en ≈4 h (2 a 6)",
@@ -165,5 +170,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Reduce 25 % la dosis total diaria. Inicio orientativo: DM1 0,75 U/kg/día; DM2 0,3 a 0,4 U/kg/día. Titula por glucometrías."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Reduce 50 % la dosis total diaria. Inicio orientativo: DM1 0,5 U/kg/día; DM2 0,25 U/kg/día. Titula por glucometrías."
+   }
+  ],
+  "nota": "El riñón degrada insulina: la falla renal prolonga su efecto y aumenta la hipoglucemia (etiqueta). En infusión IV (cetoacidosis, estado hiperosmolar, hiperpotasemia) la dosis se titula por glucometrías; vigila más la hipoglucemia.",
+  "f": "Alicic y col., Kidney Int Rep 2022 (PubMed 36506243); etiqueta FDA"
  }
 }

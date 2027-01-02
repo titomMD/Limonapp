@@ -62,7 +62,7 @@
  ],
  "prep": "Las tabletas pueden triturarse y mezclarse con 60 a 90 mL de agua o con compota de manzana, y darse por boca o por sonda gástrica.",
  "aj": {
-  "r": "FA: no usar con depuración >95 mL/min; 30 mg/día con 15 a 50 mL/min. TEV: 30 mg/día con 15 a 50 mL/min. La etiqueta da dosis solo desde 15 mL/min.",
+  "r": "FA: no usar con depuración >95 mL/min; 60 mg/día con >50 a 95; 30 mg/día con 15 a 50. TEV: 60 mg/día (30 mg si pesa ≤60 kg o usa ciertos inhibidores de la gp-P); 30 mg/día con 15 a 50 mL/min. Con depuración <15 mL/min o diálisis no se recomienda (la etiqueta no da dosis).",
   "h": "Child-Pugh A: sin ajuste. Child-Pugh B y C: no recomendado."
  },
  "ci": [
@@ -121,5 +121,32 @@
    "b": "esquema HBPM 5 días y luego 60 mg/día por 6 a 12 meses; recurrencia y sangrado mayor"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 95,
+    "d": "FA no valvular (depuración >95): no usar (con depuración >95 mL/min hubo más ACV isquémico que con warfarina); elige otro anticoagulante. TVP/TEP: 60 mg VO al día tras 5 a 10 días de anticoagulante parenteral (30 mg si pesa ≤60 kg o usa ciertos inhibidores de la gp-P)."
+   },
+   {
+    "de": 51,
+    "a": 95,
+    "d": "FA y TVP/TEP: 60 mg VO al día (TVP/TEP: 30 mg si pesa ≤60 kg o usa ciertos inhibidores de la gp-P)."
+   },
+   {
+    "de": 15,
+    "a": 51,
+    "d": "FA y TVP/TEP (depuración 15 a 50): 30 mg VO al día."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No se recomienda: la etiqueta no da dosis con depuración <15 mL/min ni en diálisis.",
+    "ev": true
+   }
+  ],
+  "nota": "Calcula la depuración con Cockcroft-Gault y peso real.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

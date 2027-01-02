@@ -37,7 +37,7 @@
   }
  ],
  "aj": {
-  "r": "Sin ajuste específico en la etiqueta; precaución en enfermedad renal grave.",
+  "r": "Sin ajuste con cifra en la etiqueta; administrar con cautela en enfermedad renal grave.",
   "h": "Sin ajuste específico en la etiqueta; precaución en enfermedad hepática grave.",
   "e": "Sin estudios adecuados; la levodopa cruza la placenta y en conejos causó malformaciones. Usar solo si el beneficio justifica el riesgo.",
   "l": "La levodopa pasa a la leche humana; usar con precaución. Puede disminuir la producción de leche al bajar la prolactina.",
@@ -125,7 +125,7 @@
    "b": "indicaciones, dosis inicial, titulación, máximos, conversión desde levodopa, vitamina B6, suspensión, contraindicaciones, advertencias, interacciones, embarazo, lactancia, pediatría, farmacocinética, presentaciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Levodopa» es la L-dopa (L, levógira, que desvía la luz polarizada a la izquierda, del latín «laevus», izquierdo) más «dopa», de dihidroxifenilalanina. «Carbidopa» une «carbi» (por su grupo hidrazina carboxílico, carbi-) y «dopa».",
  "pk": {
   "abs": "Oral; la comida rica en proteínas retrasa y reduce la absorción (los aminoácidos compiten por el transportador); la acidez gástrica alta retrasa el vaciamiento",
@@ -153,5 +153,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La etiqueta pide administrarla con cautela en enfermedad renal grave, sin cifra: titula según respuesta."
+   }
+  ],
+  "nota": "La fuente no define el grado de falla renal; la app usa 30 mL/min como corte de falla grave.",
+  "f": "Etiqueta de Sinemet (DailyMed)"
  }
 }

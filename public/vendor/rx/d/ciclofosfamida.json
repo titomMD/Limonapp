@@ -68,7 +68,7 @@
   }
  ],
  "aj": {
-  "r": "La exposición sube al bajar la función renal: el área bajo la curva corregida aumenta 38 % con depuración 25 a 50 mL/min y 64 % con 10 a 24 mL/min (etiqueta). La etiqueta no da una dosis reducida: vigilar de cerca la toxicidad con depuración 10 a 24 mL/min. Es dializable (una sesión retira cerca de 37 %): dar después de la hemodiálisis. Muchos protocolos reducen 25 % con depuración 10 a 50 mL/min y 50 % con <10 mL/min (sin verificar).",
+  "r": "La exposición sube al bajar la función renal: el área bajo la curva aumenta 38 % con depuración 25 a 50 mL/min y 64 % con 10 a 24 mL/min; la etiqueta no da dosis reducida y pide vigilar la toxicidad.\nDepuración (mL/min) | Dosis (UCLH 2009)\n>20 | 100 %\n10 a 20 | 75 %\n<10 | 50 %\nBC Cancer: 75 % solo con <10 mL/min; Renal Drug Handbook: 50 a 100 % con <20 mL/min. Es dializable (una sesión retira cerca de 37 %): dar después de la hemodiálisis (50 a 100 % de la dosis, sin dializar en las 12 h siguientes). Terapia continua: 75 a 100 %.",
   "h": "En falla hepática grave baja la conversión al metabolito activo (puede reducir la eficacia); la depuración cae 40 % y la vida media sube 64 % (etiqueta). Sin dosis de ajuste definida.",
   "e": "Contraindicada en el embarazo: causa daño fetal. Mujeres en edad fértil: anticoncepción muy eficaz durante el tratamiento y hasta 1 año después. Hombres con pareja que pueda embarazarse: preservativo durante y al menos 4 meses después (etiqueta).",
   "l": "Suspender la lactancia o el fármaco: pasa a la leche y se han descrito neutropenia, trombocitopenia, hemoglobina baja y diarrea en lactantes (etiqueta).",
@@ -192,9 +192,14 @@
    "t": "CHOP+R Regimen monograph (Cancer Care Ontario Formulary, oct 2017)",
    "u": "https://www.cancercareontario.ca/sites/ccocancercare/files/CHOPR_HEM_NHLHI.pdf",
    "b": "dosis de R-CHOP cada 21 días, 6 a 8 ciclos"
+  },
+  {
+   "t": "Dosage Adjustment for Cytotoxics in Renal Impairment (UCLH, versión 3, ene 2009)",
+   "u": "https://www.stonybrookmedicine.edu/sites/default/files/renal-impairment-dosage-adjustment-for-cytotoxics.pdf",
+   "b": "porcentaje de dosis por depuración de ciclofosfamida y metotrexato, con datos de la ficha, BC Cancer y Renal Drug Handbook, y diálisis"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«Ciclo» por su anillo oxazafosforínico, «fosf» por el fósforo y «amida» por la mostaza de fosforamida que libera. Es una mostaza nitrogenada (pariente de los gases mostaza de la Primera Guerra Mundial) diseñada como profármaco para activarse dentro del cuerpo.",
  "pk": {
   "abs": "Oral casi completa: la relación de área bajo la curva oral/IV es 0,87 a 0,96; pico en 1 h (etiqueta).",
@@ -229,5 +234,29 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 20,
+    "d": "100 % de la dosis. Con depuración 10 a 24 mL/min la etiqueta pide vigilar de cerca la toxicidad (la exposición sube 64 %)."
+   },
+   {
+    "de": 10,
+    "a": 20,
+    "d": "75 % de la dosis (UCLH 2009). Vigilar de cerca hemograma y toxicidad."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "50 % de la dosis (UCLH 2009)."
+   }
+  ],
+  "hd": "Hemodiálisis: es dializable (una sesión retira cerca de 37 %): dar después de la sesión. Renal Drug Handbook (citado por UCLH): 50 a 100 % de la dosis y no dializar en las 12 h siguientes.",
+  "dp": "Diálisis peritoneal: 50 a 100 % de la dosis (Renal Drug Handbook, citado por UCLH).",
+  "trrc": "Terapia de reemplazo renal continua: 75 a 100 % de la dosis (Renal Drug Handbook, citado por UCLH).",
+  "nota": "Las fuentes difieren: BC Cancer reduce a 75 % solo con depuración <10 mL/min y el Renal Drug Handbook da 50 a 100 % con <20 mL/min. La etiqueta FDA no da dosis reducida. En nefritis lúpica y vasculitis los protocolos (CYCLOPS, Euro-Lupus) ya reducen la dosis por edad y creatinina.",
+  "f": "Etiqueta FDA (ciclofosfamida); UCLH 2009"
  }
 }

@@ -55,7 +55,7 @@
   }
  ],
  "aj": {
-  "r": "Leve a moderada: sin ajuste. Grave: no se recomienda. En hemodiálisis: máximo 7,5 mg al día (no se dializa) (etiqueta).",
+  "r": "Leve a moderada (depuración >25 mL/min): sin ajuste. Grave no dializada: no se recomienda (FDA) o contraindicado (ficha española). En hemodiálisis: máximo 7,5 mg al día (no se dializa). KDIGO 2012: evitar el uso prolongado de AINE con TFG <60.",
   "h": "Sin ajuste en falla leve a moderada; no estudiada en falla grave: usar con precaución (etiqueta).",
   "e": "Entre las 20 y 30 semanas limitar dosis y duración (vigilar oligohidramnios por ecografía si pasa de 48 h); evitarla desde las 30 semanas (cierre prematuro del ductus) (etiqueta).",
   "l": "No hay datos en humanos; pasa a la leche de rata. Preferir un AINE de vida media corta (ibuprofeno).",
@@ -131,9 +131,14 @@
    "t": "Ficha técnica de Movalis 15 mg/1,5 mL solución inyectable (AEMPS CIMA, revisión jul 2023; producto revocado en España, referencia de la vía IM)",
    "u": "https://cima.aemps.es/cima/dochtml/ft/64313/FT_64313.html",
    "b": "indicación IM, dosis, duración, ancianos, alto riesgo, hemodiálisis, técnica de inyección"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«-oxicam» es la raíz de la OMS de los AINE del grupo oxicam (piroxicam, tenoxicam, lornoxicam), por su núcleo enólico de benzotiazina; «melo» es un prefijo de fantasía.",
  "pk": {
   "abs": "Oral buena; la comida no la cambia de forma importante.",
@@ -163,5 +168,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Corrige la hipovolemia antes de usarlo y vigila creatinina y potasio si hay riesgo (anciano, diurético, IECA o ARA II)."
+   },
+   {
+    "de": 25,
+    "a": 60,
+    "d": "Sin ajuste de dosis (ficha española: insuficiencia leve a moderada, depuración >25 mL/min). Evitar el uso prolongado con TFG <60 (KDIGO 2012)."
+   },
+   {
+    "de": 0,
+    "a": 25,
+    "d": "No usar: la etiqueta FDA no lo recomienda en insuficiencia renal grave y la ficha española lo contraindica en falla renal grave no dializada.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: máximo 7,5 mg al día (no se dializa).",
+  "f": "Etiqueta FDA (meloxicam); ficha técnica de Movalis (AEMPS CIMA)"
  }
 }

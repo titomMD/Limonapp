@@ -134,9 +134,14 @@
    "t": "Etiqueta de simvastatina tabletas (DailyMed, Vangard Labs, sep 2024; revisión 3/2023)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ddc0230-24ab-4e69-9c6c-6776c354c82c",
    "b": "indicaciones, dosis en adultos y niños, ajuste renal, límites por interacciones, contraindicaciones, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Munar MY, Singh H. Drug Dosing Adjustments in Patients with Chronic Kidney Disease, tablas 4 y 7 (Am Fam Physician, 15 may 2007)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2007/0515/p1487.html",
+   "b": "Ajuste renal por TFG de IECA, betabloqueadores y estatinas (captopril, pravastatina, simvastatina)"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C10AA01"
@@ -145,5 +150,20 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (sin ajuste en falla leve o moderada)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Falla grave (15 a 29 mL/min en la etiqueta): inicia con 5 mg al día y vigila de cerca (miopatía). Con <15 mL/min la etiqueta no da datos; Munar y Singh (AAFP 2007) también dan 5 mg de inicio."
+   }
+  ],
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

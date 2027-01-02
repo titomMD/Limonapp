@@ -141,7 +141,7 @@
    "b": "eplerenona 25 a 50 mg cada 12 h hasta 200 mg cada 12 h; espironolactona 12,5 a 25 mg al día hasta 200 mg"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«Eplerenona»: «-renona» es el sufijo de los antagonistas de mineralocorticoides derivados de la espironolactona; «eple-» alude al grupo epoxi (9,11-epoxi) que la hace más selectiva.",
  "pk": {
   "abs": "Oral 69 %; la comida no la afecta",
@@ -171,5 +171,33 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 50,
+    "a": 60,
+    "d": "Falla cardíaca: inicia con 25 mg en días alternos y ajusta por potasio (ficha europea). Hipertensión: dosis habitual."
+   },
+   {
+    "de": 31,
+    "a": 50,
+    "d": "Falla cardíaca: inicia con 25 mg en días alternos y ajusta por potasio (ficha europea). Hipertensión: contraindicada con depuración <50 mL/min (etiqueta FDA)."
+   },
+   {
+    "de": 0,
+    "a": 31,
+    "d": "No usar: contraindicada en todas las indicaciones con depuración ≤30 mL/min (etiqueta FDA).",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: no la remueve.",
+  "nota": "En hipertensión también está contraindicada con creatinina >2,0 mg/dL en hombres o >1,8 mg/dL en mujeres (etiqueta FDA).",
+  "f": "Etiqueta FDA (DailyMed); ficha técnica AEMPS CIMA"
  }
 }

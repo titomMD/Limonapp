@@ -1,164 +1,169 @@
 {
-  "id": "alteplasa",
-  "n": "Alteplasa (rt-PA)",
-  "g": [
-    "Alteplasa",
-    "rt-PA",
-    "Actilyse"
-  ],
-  "atc": [
-    "B01AD02"
-  ],
-  "cl": "Trombolítico (activador tisular del plasminógeno)",
-  "mc": "trombolitico",
-  "us": [
-    "trombolisis",
-    "anticoag"
-  ],
-  "es": [
-    "medint",
-    "neuro",
-    "uci",
-    "cardio"
-  ],
-  "via": [
-    "iv"
-  ],
-  "al": [
-    "sangrado",
-    "alto_riesgo"
-  ],
-  "mech": "Es el activador tisular del plasminógeno humano hecho por ADN recombinante. Se une a la fibrina del coágulo y allí convierte el plasminógeno en plasmina, que degrada la fibrina y disuelve el trombo. Es relativamente específico de fibrina, pero a dosis terapéuticas también baja el fibrinógeno circulante. Vida media inicial menor de 5 min, por eso se da como bolo más infusión.",
-  "ind": [
-    {
-      "i": "ACV isquémico agudo (etiqueta FDA: dentro de las 3 h del inicio, tras descartar hemorragia; la guía AHA/ASA 2026 la recomienda hasta 4,5 h del inicio o de la última vez visto bien en adultos elegibles)",
-      "a": "0,9 mg/kg de peso real IV (máximo 90 mg): 10 % en bolo IV en 1 min y el 90 % restante en infusión de 60 min. Controla la presión antes y durante la infusión (guía AHA/ASA 2026: menor de 185/110 mmHg antes de iniciar y menor de 180/105 mmHg durante y en las primeras 24 h; no se recomienda bajar la sistólica de forma intensiva a menos de 140 mmHg tras la trombólisis). No inicies si el INR previo es >1,7 o el TTPa está prolongado. No des antiagregantes ni anticoagulantes en las primeras 24 h (protocolo).",
-      "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
-      "pr": "Del vial reconstituido a 1 mg/mL: saca el 10 % para el bolo en 1 min; descarta del vial lo que sobre por encima de la dosis total calculada antes de conectar la infusión, para no pasar de 0,9 mg/kg.",
-      "f": "Etiqueta FDA (Genentech); metas de presión y ventana: guía AHA/ASA 2026"
-    },
-    {
-      "i": "Infarto agudo de miocardio con elevación del ST: reducir mortalidad e insuficiencia cardíaca (cuando no hay angioplastia oportuna)",
-      "a": "Esquema acelerado (90 min), máximo 100 mg:\n- >67 kg: 15 mg en bolo IV, luego 50 mg en 30 min y luego 35 mg en 60 min.\n- ≤67 kg: 15 mg en bolo, luego 0,75 mg/kg en 30 min y luego 0,5 mg/kg en 60 min.\nEsquema de 3 h, máximo 100 mg:\n- ≥65 kg: 6 a 10 mg en bolo, 50 a 54 mg en el resto de la primera hora, 20 mg en la segunda hora y 20 mg en la tercera.\n- <65 kg: 1,25 mg/kg en 3 h (bolo 0,075 mg/kg, 0,675 mg/kg en la primera hora y 0,25 mg/kg en cada una de las horas 2 y 3).\nCon ASA y heparina según protocolo.",
-      "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
-      "f": "Etiqueta FDA (Genentech)"
-    },
-    {
-      "i": "Tromboembolismo pulmonar masivo agudo (obstrucción lobar o de varios segmentos, o con inestabilidad hemodinámica)",
-      "a": "100 mg IV en infusión continua de 2 h. Inicia o reinicia la anticoagulación parenteral cerca del final de la infusión o justo después, cuando el TTP o el tiempo de trombina sea ≤2 veces el normal. Fuera de etiqueta: esquema reducido de 0,6 mg/kg (máximo 50 mg) en 15 min, usado en ensayos pequeños y en evaluación en PEITHO-3 para TEP de riesgo intermedio alto.",
-      "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
-      "f": "Etiqueta FDA (Genentech); esquema reducido según PEITHO-3"
-    }
-  ],
-  "aj": {
-    "r": "Sin ajuste en la etiqueta.",
-    "h": "Sin ajuste definido; la hepatopatía grave aumenta el riesgo de sangrado (etiqueta: factor de riesgo).",
-    "e": "Datos humanos insuficientes; en conejos fue embriocida a exposiciones similares a la humana. El embarazo y el posparto inmediato aumentan el riesgo de sangrado. Úsala si el beneficio supera el riesgo en una situación que amenaza la vida.",
-    "l": "Sin datos sobre presencia en leche ni efectos en el lactante.",
-    "g": "Sin ajuste de dosis; la edad avanzada aumenta el riesgo de sangrado intracraneal."
+ "id": "alteplasa",
+ "n": "Alteplasa (rt-PA)",
+ "g": [
+  "Alteplasa",
+  "rt-PA",
+  "Actilyse"
+ ],
+ "atc": [
+  "B01AD02"
+ ],
+ "cl": "Trombolítico (activador tisular del plasminógeno)",
+ "mc": "trombolitico",
+ "us": [
+  "trombolisis",
+  "anticoag"
+ ],
+ "es": [
+  "medint",
+  "neuro",
+  "uci",
+  "cardio"
+ ],
+ "via": [
+  "iv"
+ ],
+ "al": [
+  "sangrado",
+  "alto_riesgo"
+ ],
+ "mech": "Es el activador tisular del plasminógeno humano hecho por ADN recombinante. Se une a la fibrina del coágulo y allí convierte el plasminógeno en plasmina, que degrada la fibrina y disuelve el trombo. Es relativamente específico de fibrina, pero a dosis terapéuticas también baja el fibrinógeno circulante. Vida media inicial menor de 5 min, por eso se da como bolo más infusión.",
+ "ind": [
+  {
+   "i": "ACV isquémico agudo (etiqueta FDA: dentro de las 3 h del inicio, tras descartar hemorragia; la guía AHA/ASA 2026 la recomienda hasta 4,5 h del inicio o de la última vez visto bien en adultos elegibles)",
+   "a": "0,9 mg/kg de peso real IV (máximo 90 mg): 10 % en bolo IV en 1 min y el 90 % restante en infusión de 60 min. Controla la presión antes y durante la infusión (guía AHA/ASA 2026: menor de 185/110 mmHg antes de iniciar y menor de 180/105 mmHg durante y en las primeras 24 h; no se recomienda bajar la sistólica de forma intensiva a menos de 140 mmHg tras la trombólisis). No inicies si el INR previo es >1,7 o el TTPa está prolongado. No des antiagregantes ni anticoagulantes en las primeras 24 h (protocolo).",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "pr": "Del vial reconstituido a 1 mg/mL: saca el 10 % para el bolo en 1 min; descarta del vial lo que sobre por encima de la dosis total calculada antes de conectar la infusión, para no pasar de 0,9 mg/kg.",
+   "f": "Etiqueta FDA (Genentech); metas de presión y ventana: guía AHA/ASA 2026"
   },
-  "ci": [
-    "ACV: hemorragia intracraneal actual o hemorragia subaracnoidea",
-    "Sangrado interno activo",
-    "Cirugía intracraneal o intraespinal, o trauma craneal grave en los últimos 3 meses (en IAM y TEP también ACV reciente)",
-    "Condiciones intracraneales que aumentan el sangrado (neoplasia, malformación arteriovenosa, aneurisma)",
-    "Diátesis hemorrágica",
-    "Hipertensión grave no controlada",
-    "Criterios de exclusión del protocolo de ACV de la AHA (INR >1,7, plaquetas <100.000/µL, glucemia <50 mg/dL, anticoagulante directo reciente)"
-  ],
-  "fr": [
-    "Sangrado menor en sitios de punción",
-    "Equimosis",
-    "Náuseas y vómito",
-    "Hipotensión"
-  ],
-  "gr": [
-    "Hemorragia intracraneal (cerca de 6 % sintomática en ACV) y sangrado interno o en sitios de punción",
-    "Angioedema orolingual (hasta 2 h después; más con IECA)",
-    "Anafilaxia y reacciones de hipersensibilidad",
-    "Embolización de colesterol (livedo reticularis, dedo púrpura, falla renal)",
-    "Arritmias de reperfusión",
-    "Reembolización en TEP o en trombo de cavidades izquierdas"
-  ],
-  "it": [
-    [
-      "Anticoagulantes y antiagregantes",
-      "Más sangrado; en ACV no los des en las primeras 24 h"
-    ],
-    [
-      "IECA",
-      "Más riesgo de angioedema"
-    ],
-    [
-      "Otros fármacos en la misma línea",
-      "No los mezcles"
-    ]
-  ],
-  "pres": [
-    "Vial 50 mg (polvo) con 50 mL de agua estéril",
-    "Vial 100 mg (polvo) con 100 mL de agua estéril",
-    "Vial 20 mg (presentación de Actilyse en otros mercados)"
-  ],
-  "v": {
-    "d": 1,
-    "f": 1,
-    "s": 1
+  {
+   "i": "Infarto agudo de miocardio con elevación del ST: reducir mortalidad e insuficiencia cardíaca (cuando no hay angioplastia oportuna)",
+   "a": "Esquema acelerado (90 min), máximo 100 mg:\n- >67 kg: 15 mg en bolo IV, luego 50 mg en 30 min y luego 35 mg en 60 min.\n- ≤67 kg: 15 mg en bolo, luego 0,75 mg/kg en 30 min y luego 0,5 mg/kg en 60 min.\nEsquema de 3 h, máximo 100 mg:\n- ≥65 kg: 6 a 10 mg en bolo, 50 a 54 mg en el resto de la primera hora, 20 mg en la segunda hora y 20 mg en la tercera.\n- <65 kg: 1,25 mg/kg en 3 h (bolo 0,075 mg/kg, 0,675 mg/kg en la primera hora y 0,25 mg/kg en cada una de las horas 2 y 3).\nCon ASA y heparina según protocolo.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "f": "Etiqueta FDA (Genentech)"
   },
-  "src": [
-    {
-      "t": "Etiqueta de Activase (alteplasa) (Genentech, revisión 09/2022)",
-      "u": "https://www.gene.com/download/pdf/activase_prescribing.pdf",
-      "b": "indicaciones (ACV, IAM, TEP masivo), dosis por indicación, esquemas de IAM por peso, reconstitución, estabilidad, contraindicaciones, advertencias, embarazo, lactancia, pediatría, vida media"
-    },
-    {
-      "t": "Diseño del ensayo PEITHO-3: trombólisis a dosis reducida en TEP de riesgo intermedio alto (Thromb Haemost 2021)",
-      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9197594/",
-      "b": "esquema reducido de alteplasa 0,6 mg/kg (máximo 50 mg) en 15 min, en investigación"
-    },
-    {
-      "t": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA, Stroke 2026)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/41582814/",
-      "b": "Ventana de 4,5 h; alteplasa 0,9 mg/kg (máx. 90 mg); metas de presión"
-    },
-    {
-      "t": "Major pharmacotherapy updates from the 2026 AHA/ASA stroke guidelines (UIC Drug Information Group, abril 2026)",
-      "u": "https://dig.pharmacy.uic.edu/faqs/2026-2/april-2026-faqs/update-what-are-major-pharmacotherapy-updates-from-the-2026-aha-asa-stroke-guidelines/",
-      "b": "Presión <185/110 antes y <180/105 las primeras 24 h; no bajar la sistólica a <140 mmHg"
-    }
-  ],
-  "rev": "2027-01-01",
-  "et": "«Alteplasa»: «-plase» es el sufijo de los activadores del plasminógeno (alteplasa, reteplasa, tenecteplasa); rt-PA es la sigla de activador tisular del plasminógeno recombinante.",
-  "pk": {
-    "abs": "Solo IV",
-    "vm": "Inicial <5 min",
-    "met": "Hepático",
-    "el": "Depuración plasmática 380 a 570 mL/min, sobre todo hepática"
-  },
-  "prep": "Vial de 50 mg (con vacío: no lo uses si no hay vacío): reconstituye con los 50 mL de agua estéril que trae (sin conservantes, no agua bacteriostática) para 1 mg/mL. Vial de 100 mg: con 100 mL de agua estéril usando el dispositivo de transferencia. Gira suavemente, no agites; deja que baje la espuma. Se puede diluir con un volumen igual de SSN 0,9 % o DAD 5 % a 0,5 mg/mL. No agregues otros medicamentos a la solución ni a la línea. Usa dentro de las 8 h si se guarda entre 2 y 30 °C. Si hay extravasación, suspende la infusión en ese sitio.",
-  "mon": [
-    "Examen neurológico y presión arterial frecuentes durante la infusión y las 24 h siguientes (en el protocolo AHA/ASA, cada 15 min por 2 h, cada 30 min por 6 h y cada hora hasta 24 h; no contrastado aquí)",
-    "Signos de sangrado y de angioedema",
-    "Evita punciones arteriales e intramusculares",
-    "TC de control a las 24 h antes de antitrombóticos (ACV)"
-  ],
-  "ant": "No hay antídoto específico. En sangrado grave suspende la infusión; crioprecipitado (fibrinógeno) y antifibrinolítico (ácido tranexámico) según protocolo.",
-  "pre": "Riesgo de sangrado grave y mortal; evita punciones arteriales, inyecciones IM y procedimientos innecesarios. Puede haber angioedema hasta 2 h después de la infusión, sobre todo con IECA: vigila la vía aérea. Las pruebas de coagulación pueden ser poco confiables durante la terapia.",
-  "com": [
-    "Activase",
-    "Actilyse"
-  ],
-  "pe": [
-    "En ACV la dosis es 0,9 mg/kg y en IAM o TEP es una dosis fija o por peso diferente: no confundas los esquemas.",
-    "Descarta el sobrante del vial antes de conectar la infusión para no pasar de la dosis.",
-    "Tenecteplasa en bolo único ya la reemplaza en muchos protocolos de ACV."
-  ],
-  "co": {
-    "q": [
-      "B01AD02"
-    ],
-    "fecha": "",
-    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
-    "m": [],
-    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+  {
+   "i": "Tromboembolismo pulmonar masivo agudo (obstrucción lobar o de varios segmentos, o con inestabilidad hemodinámica)",
+   "a": "100 mg IV en infusión continua de 2 h. Inicia o reinicia la anticoagulación parenteral cerca del final de la infusión o justo después, cuando el TTP o el tiempo de trombina sea ≤2 veces el normal. Fuera de etiqueta: esquema reducido de 0,6 mg/kg (máximo 50 mg) en 15 min, usado en ensayos pequeños y en evaluación en PEITHO-3 para TEP de riesgo intermedio alto.",
+   "p": "Seguridad y eficacia no establecidas en niños (etiqueta).",
+   "f": "Etiqueta FDA (Genentech); esquema reducido según PEITHO-3"
   }
+ ],
+ "aj": {
+  "r": "Sin ajuste en la etiqueta.",
+  "h": "Sin ajuste definido; la hepatopatía grave aumenta el riesgo de sangrado (etiqueta: factor de riesgo).",
+  "e": "Datos humanos insuficientes; en conejos fue embriocida a exposiciones similares a la humana. El embarazo y el posparto inmediato aumentan el riesgo de sangrado. Úsala si el beneficio supera el riesgo en una situación que amenaza la vida.",
+  "l": "Sin datos sobre presencia en leche ni efectos en el lactante.",
+  "g": "Sin ajuste de dosis; la edad avanzada aumenta el riesgo de sangrado intracraneal."
+ },
+ "ci": [
+  "ACV: hemorragia intracraneal actual o hemorragia subaracnoidea",
+  "Sangrado interno activo",
+  "Cirugía intracraneal o intraespinal, o trauma craneal grave en los últimos 3 meses (en IAM y TEP también ACV reciente)",
+  "Condiciones intracraneales que aumentan el sangrado (neoplasia, malformación arteriovenosa, aneurisma)",
+  "Diátesis hemorrágica",
+  "Hipertensión grave no controlada",
+  "Criterios de exclusión del protocolo de ACV de la AHA (INR >1,7, plaquetas <100.000/µL, glucemia <50 mg/dL, anticoagulante directo reciente)"
+ ],
+ "fr": [
+  "Sangrado menor en sitios de punción",
+  "Equimosis",
+  "Náuseas y vómito",
+  "Hipotensión"
+ ],
+ "gr": [
+  "Hemorragia intracraneal (cerca de 6 % sintomática en ACV) y sangrado interno o en sitios de punción",
+  "Angioedema orolingual (hasta 2 h después; más con IECA)",
+  "Anafilaxia y reacciones de hipersensibilidad",
+  "Embolización de colesterol (livedo reticularis, dedo púrpura, falla renal)",
+  "Arritmias de reperfusión",
+  "Reembolización en TEP o en trombo de cavidades izquierdas"
+ ],
+ "it": [
+  [
+   "Anticoagulantes y antiagregantes",
+   "Más sangrado; en ACV no los des en las primeras 24 h"
+  ],
+  [
+   "IECA",
+   "Más riesgo de angioedema"
+  ],
+  [
+   "Otros fármacos en la misma línea",
+   "No los mezcles"
+  ]
+ ],
+ "pres": [
+  "Vial 50 mg (polvo) con 50 mL de agua estéril",
+  "Vial 100 mg (polvo) con 100 mL de agua estéril",
+  "Vial 20 mg (presentación de Actilyse en otros mercados)"
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de Activase (alteplasa) (Genentech, revisión 09/2022)",
+   "u": "https://www.gene.com/download/pdf/activase_prescribing.pdf",
+   "b": "indicaciones (ACV, IAM, TEP masivo), dosis por indicación, esquemas de IAM por peso, reconstitución, estabilidad, contraindicaciones, advertencias, embarazo, lactancia, pediatría, vida media"
+  },
+  {
+   "t": "Diseño del ensayo PEITHO-3: trombólisis a dosis reducida en TEP de riesgo intermedio alto (Thromb Haemost 2021)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9197594/",
+   "b": "esquema reducido de alteplasa 0,6 mg/kg (máximo 50 mg) en 15 min, en investigación"
+  },
+  {
+   "t": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke (AHA/ASA, Stroke 2026)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/41582814/",
+   "b": "Ventana de 4,5 h; alteplasa 0,9 mg/kg (máx. 90 mg); metas de presión"
+  },
+  {
+   "t": "Major pharmacotherapy updates from the 2026 AHA/ASA stroke guidelines (UIC Drug Information Group, abril 2026)",
+   "u": "https://dig.pharmacy.uic.edu/faqs/2026-2/april-2026-faqs/update-what-are-major-pharmacotherapy-updates-from-the-2026-aha-asa-stroke-guidelines/",
+   "b": "Presión <185/110 antes y <180/105 las primeras 24 h; no bajar la sistólica a <140 mmHg"
+  }
+ ],
+ "rev": "2027-01-02",
+ "et": "«Alteplasa»: «-plase» es el sufijo de los activadores del plasminógeno (alteplasa, reteplasa, tenecteplasa); rt-PA es la sigla de activador tisular del plasminógeno recombinante.",
+ "pk": {
+  "abs": "Solo IV",
+  "vm": "Inicial <5 min",
+  "met": "Hepático",
+  "el": "Depuración plasmática 380 a 570 mL/min, sobre todo hepática"
+ },
+ "prep": "Vial de 50 mg (con vacío: no lo uses si no hay vacío): reconstituye con los 50 mL de agua estéril que trae (sin conservantes, no agua bacteriostática) para 1 mg/mL. Vial de 100 mg: con 100 mL de agua estéril usando el dispositivo de transferencia. Gira suavemente, no agites; deja que baje la espuma. Se puede diluir con un volumen igual de SSN 0,9 % o DAD 5 % a 0,5 mg/mL. No agregues otros medicamentos a la solución ni a la línea. Usa dentro de las 8 h si se guarda entre 2 y 30 °C. Si hay extravasación, suspende la infusión en ese sitio.",
+ "mon": [
+  "Examen neurológico y presión arterial frecuentes durante la infusión y las 24 h siguientes (en el protocolo AHA/ASA, cada 15 min por 2 h, cada 30 min por 6 h y cada hora hasta 24 h; no contrastado aquí)",
+  "Signos de sangrado y de angioedema",
+  "Evita punciones arteriales e intramusculares",
+  "TC de control a las 24 h antes de antitrombóticos (ACV)"
+ ],
+ "ant": "No hay antídoto específico. En sangrado grave suspende la infusión; crioprecipitado (fibrinógeno) y antifibrinolítico (ácido tranexámico) según protocolo.",
+ "pre": "Riesgo de sangrado grave y mortal; evita punciones arteriales, inyecciones IM y procedimientos innecesarios. Puede haber angioedema hasta 2 h después de la infusión, sobre todo con IECA: vigila la vía aérea. Las pruebas de coagulación pueden ser poco confiables durante la terapia.",
+ "com": [
+  "Activase",
+  "Actilyse"
+ ],
+ "pe": [
+  "En ACV la dosis es 0,9 mg/kg y en IAM o TEP es una dosis fija o por peso diferente: no confundas los esquemas.",
+  "Descarta el sobrante del vial antes de conectar la infusión para no pasar de la dosis.",
+  "Tenecteplasa en bolo único ya la reemplaza en muchos protocolos de ACV."
+ ],
+ "co": {
+  "q": [
+   "B01AD02"
+  ],
+  "fecha": "",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
+  "m": [],
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste por función renal (depuración hepática).",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

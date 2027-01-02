@@ -82,7 +82,7 @@
   }
  ],
  "aj": {
-  "r": "Empieza con 1/4 a 1/2 de la dosis inicial usual según la gravedad y titula lento. El metabolito hidromorfona-3-glucurónido se acumula y puede causar mioclonías, agitación y convulsiones en falla renal grave o diálisis.",
+  "r": "Iniciar con 1/4 a 1/2 de la dosis inicial usual según la gravedad y titular lento (etiqueta): depuración 40 a 60 mL/min, exposición 2 veces mayor, iniciar con la mitad; <30 mL/min, exposición 4 veces mayor, iniciar con 1/4. Se dializa. El metabolito hidromorfona-3-glucurónido se acumula y puede causar mioclonías, agitación y convulsiones en falla renal grave o diálisis.",
   "h": "Empieza con 1/4 a 1/2 de la dosis inicial usual según la gravedad (la farmacocinética en falla hepática grave no se ha estudiado).",
   "e": "El uso prolongado en el embarazo puede causar síndrome de abstinencia neonatal; no se recomienda durante el trabajo de parto ni justo antes si hay otras técnicas más apropiadas (depresión respiratoria del recién nacido).",
   "l": "Pasa en baja cantidad a la leche; vigila sedación y dificultad respiratoria en el lactante.",
@@ -220,7 +220,34 @@
    "t": "Harkin M y col. Conversion From Continuous Infusion Fentanyl to Continuous Infusion Hydromorphone in the Pediatric Intensive Care Unit (Ann Pharmacother 2021;55:1439)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/33745290/",
    "b": "Conversión de fentanilo a hidromorfona en UCI pediátrica: mediana 86 % de la dosis equianalgésica"
+  },
+  {
+   "t": "Parmar MS, Parmar KS. Management of acute and post-operative pain in chronic kidney disease (F1000Research 2013;2:28, v2), tabla 2 de opioides en ERC",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3752710.2/table/T2",
+   "b": "porcentaje de la dosis de opioides según TFGe (>50, 10 a 50, <10 o terapia de reemplazo renal) y dializabilidad"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Iniciar con la mitad de la dosis inicial usual y titular despacio (exposición 2 veces mayor con depuración 40 a 60)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Iniciar con 1/4 de la dosis inicial usual (exposición 4 veces mayor, vida media de 40 h) y titular muy despacio."
+   }
+  ],
+  "hd": "Se dializa (Parmar 2013). El metabolito hidromorfona-3-glucurónido se acumula entre sesiones: vigila mioclonías y agitación.",
+  "nota": "Parmar 2013 da para TFGe 10 a 50 el 75 % y para <10 el 50 % (inicio 0,5 mg cada 6 a 8 h). Vigila de cerca durante la titulación.",
+  "f": "Etiqueta FDA (Dilaudid, DailyMed); Parmar MS 2013 (F1000Research)"
+ }
 }

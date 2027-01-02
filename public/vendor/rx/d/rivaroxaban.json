@@ -76,7 +76,7 @@
   }
  ],
  "aj": {
-  "r": "Calcula la depuración con el peso real.\nDepuración (mL/min) | Dosis\nFA, >50 | 20 mg al día con la cena\nFA, ≤50 | 15 mg al día con la cena\nOtras indicaciones, ≥15 | Sin ajuste\nOtras indicaciones, <15 | Evítalo\nEAC o EAP (2,5 mg cada 12 h) | Sin ajuste\nDatos limitados con 15 a <30 y ninguno en diálisis.",
+  "r": "Calcula la depuración con el peso real.\nDepuración (mL/min) | Dosis\nFA, >50 | 20 mg al día con la cena\nFA, ≤50 | 15 mg al día con la cena\nOtras indicaciones, ≥15 | Sin ajuste\nOtras indicaciones, <15 | Evítalo\nEAC o EAP (2,5 mg cada 12 h) | Sin ajuste\nDatos limitados con 15 a <30 y ninguno en diálisis.\nNiños de 1 año o más: sin ajuste con TFG 50 a 80; evitar con TFG <50 mL/min/1,73 m². Menores de 1 año: evitar si la creatinina supera el percentil 97,5 para la edad.",
   "h": "Evítalo en Child-Pugh B y C y en hepatopatía con coagulopatía.",
   "e": "Úsalo solo si el beneficio justifica el riesgo; no se estudió la dosis en el embarazo y hay riesgo de sangrado obstétrico. En la práctica se prefiere heparina de bajo peso molecular (no contrastado aquí).",
   "l": "Pasa a la leche en animales; en la práctica se evita (sección de lactancia no contrastada aquí).",
@@ -132,7 +132,7 @@
    "b": "todas las indicaciones adultas y pediátricas, dosis por depuración, tablas pediátricas por peso (TEV y Fontan), comida, tabletas trituradas, cambios de anticoagulante, cirugía, contraindicaciones, advertencias en recuadro, hepatopatía, interacciones, reversión, vida media, presentaciones"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«Rivaroxabán»: el sufijo «-xabán» marca a los inhibidores directos del factor Xa (rivaroxabán, apixabán, edoxabán).",
  "pk": {
   "abs": "10 mg: casi 100 % con o sin comida; 15 y 20 mg: deben tomarse con comida",
@@ -163,5 +163,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 51,
+    "d": "FA no valvular (depuración >50): 20 mg VO al día con la cena. TVP/TEP: 15 mg cada 12 h por 21 días y luego 20 mg al día. Profilaxis: 10 mg al día. EAC/EAP: 2,5 mg cada 12 h con aspirina."
+   },
+   {
+    "de": 15,
+    "a": 51,
+    "d": "FA no valvular (depuración ≤50): 15 mg VO al día con la cena. TVP/TEP, prevención de recurrencia y profilaxis: sin ajuste (con 15 a <30 hay pocos datos: vigila el sangrado). EAC/EAP: sin ajuste."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "TVP/TEP, prevención de recurrencia y profilaxis: evitar (no hay datos con <15 ni en diálisis). FA: la tabla de la etiqueta da 15 mg al día para toda depuración ≤50, pero no hay datos clínicos con <15 ni en diálisis. EAC/EAP: sin ajuste por depuración en la etiqueta."
+   }
+  ],
+  "ped": "Niños de 1 año o más: sin ajuste con TFG 50 a 80 mL/min/1,73 m² (Schwartz); evitar con TFG <50. Menores de 1 año: evitar si la creatinina está por encima del percentil 97,5 para la edad.",
+  "nota": "Calcula la depuración con el peso real (Cockcroft-Gault). Suspende si hay falla renal aguda.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -60,7 +60,7 @@
  ],
  "prep": "Polvo a 20 a 25 °C. Reconstituido, usar en 24 h a temperatura ambiente; no refrigerar.",
  "aj": {
-  "r": "Contraindicada en enfermedad renal grave o anuria. Puede causar falla renal aguda: vigila la creatinina. Es dializable.",
+  "r": "Depuración >50 mL/min: dosis habitual. 10 a 50: 25 a 50 % de la dosis (KDP Louisville). <10 o anuria: evitar; la etiqueta la contraindica en enfermedad renal grave o anuria. Hemodiálisis y diálisis peritoneal: evitar (KDP); el complejo es dializable. Vigila la creatinina: puede causar falla renal aguda.",
   "h": "Sin datos en la etiqueta.",
   "e": "Puede causar daño fetal (malformaciones en conejos a dosis menores que las humanas). Anticoncepción eficaz durante y hasta 1 mes después de la última dosis.",
   "l": "No amamantar durante el tratamiento ni hasta 1 semana después de la última dosis.",
@@ -118,7 +118,37 @@
    "t": "Deferoxamine Mesylate for Injection, USP, etiqueta (Hospira/Pfizer, revisada dic 2026)",
    "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=4402",
    "b": "indicaciones, dosis aguda y crónica IM, IV y SC, pediatría, preparación, contraindicaciones, advertencias, embarazo, lactancia, mecanismo, eliminación"
+  },
+  {
+   "t": "Desferoxamine, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4697",
+   "b": "Dosis por TFG: >50 100 %, 10 a 50 25 a 50 %, <10 evitar; hemodiálisis y diálisis peritoneal evitar; TRRC como 10 a 50"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "25 a 50 % de la dosis habitual (KDP Louisville). Vigila la creatinina: puede causar falla renal aguda."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: la etiqueta la contraindica en enfermedad renal grave o anuria.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: evitar (KDP Louisville). El complejo ferrioxamina es dializable.",
+  "dp": "Diálisis peritoneal: evitar (KDP Louisville).",
+  "trrc": "Terapia de reemplazo renal continua: como depuración 10 a 50 mL/min (KDP Louisville).",
+  "nota": "La ferrioxamina (hierro quelado) se elimina por orina: con falla renal se acumula. En intoxicación aguda grave con falla renal, decide con toxicología.",
+  "f": "Desferoxamine, Drug Book del Kidney Disease Program (Universidad de Louisville); Etiqueta FDA"
+ }
 }

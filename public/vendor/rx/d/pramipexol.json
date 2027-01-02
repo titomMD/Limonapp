@@ -49,7 +49,7 @@
   }
  ],
  "aj": {
-  "r": "Parkinson: ver la tabla de la indicación (inicio y máximo según depuración; <15 mL/min o hemodiálisis no estudiado). Piernas inquietas: con depuración 20 a 60 mL/min, sube cada 14 días.",
+  "r": "Depuración (mL/min) | Parkinson: inicio | Parkinson: máximo\n>50 | 0,125 mg cada 8 h | 1,5 mg cada 8 h\n30 a 50 | 0,125 mg cada 12 h | 0,75 mg cada 8 h\n15 a <30 | 0,125 mg una vez al día | 1,5 mg una vez al día\n<15 o hemodiálisis | No estudiado | No estudiado\nPiernas inquietas: con depuración 20 a 60 mL/min, sube cada 14 días. La diálisis casi no lo remueve.",
   "h": "Sin ajuste (casi no se metaboliza).",
   "e": "Sin datos humanos adecuados; en ratas hubo embrioletalidad a dosis altas.",
   "l": "Suprime la prolactina: se espera que inhiba la lactancia.",
@@ -125,5 +125,42 @@
    "b": "indicaciones, titulación en Parkinson y piernas inquietas, tabla renal, retiro, advertencias, interacciones, farmacocinética, embarazo, lactancia, presentaciones"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Parkinson: inicio 0,125 mg cada 8 h, máximo 1,5 mg cada 8 h."
+   },
+   {
+    "de": 50,
+    "a": 60,
+    "d": "Parkinson: dosis habitual (inicio 0,125 mg cada 8 h, máximo 1,5 mg cada 8 h). Piernas inquietas: misma dosis, pero sube cada 14 días."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Parkinson: inicio 0,125 mg cada 12 h, máximo 0,75 mg cada 8 h. Piernas inquietas: sube cada 14 días."
+   },
+   {
+    "de": 20,
+    "a": 30,
+    "d": "Parkinson: inicio 0,125 mg una vez al día, máximo 1,5 mg una vez al día. Piernas inquietas: sube cada 14 días."
+   },
+   {
+    "de": 15,
+    "a": 20,
+    "d": "Parkinson: inicio 0,125 mg una vez al día, máximo 1,5 mg una vez al día. Piernas inquietas: la etiqueta no da pauta."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "No estudiado adecuadamente: la etiqueta no da dosis. Evítalo o úsalo con mucha cautela."
+   }
+  ],
+  "hd": "Hemodiálisis: no estudiado; la diálisis casi no lo remueve (etiqueta).",
+  "nota": "Tabla de la etiqueta para tabletas de liberación inmediata.",
+  "f": "Etiqueta de pramipexol (DailyMed)"
+ }
 }

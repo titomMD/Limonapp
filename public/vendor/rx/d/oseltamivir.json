@@ -135,7 +135,7 @@
    "b": "dosis en prematuros y menores de 1 año, profilaxis en 3 a 11 meses, a quién tratar más allá de 48 h, duración de profilaxis, embarazo, ajuste renal, nota sobre críticos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J05AH02"
@@ -153,5 +153,34 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Tratamiento: 30 mg cada 12 h por 5 días. Profilaxis: 30 mg una vez al día."
+   },
+   {
+    "de": 10,
+    "a": 30,
+    "d": "Tratamiento: 30 mg una vez al día por 5 días. Profilaxis: 30 mg cada 2 días."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Sin diálisis: no se recomienda (etiqueta). En diálisis, ver abajo.",
+    "ev": true
+   }
+  ],
+  "hd": "Hemodiálisis: tratamiento 30 mg inmediato y 30 mg después de cada sesión (máximo 5 días); profilaxis 30 mg inmediato y tras sesiones alternas.",
+  "dp": "Diálisis peritoneal continua: tratamiento 30 mg dosis única inmediata; profilaxis 30 mg inmediato y luego 30 mg una vez por semana.",
+  "nota": "CDC da cortes casi iguales: 31 a 60 mL/min, 30 mg cada 12 h; 11 a 30 mL/min, 30 mg una vez al día.",
+  "f": "Etiqueta FDA (DailyMed); CDC"
  }
 }

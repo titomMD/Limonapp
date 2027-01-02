@@ -69,7 +69,7 @@
  ],
  "prep": "Fosfato de potasio (Estados Unidos): 3 mmol de fósforo y 4,4 mEq de potasio por mL, frasco de 15 mL (45 mmol de fósforo y 66 mEq de potasio). Fosfato de sodio: 3 mmol de fósforo y 4 mEq de sodio por mL. Las presentaciones de otros países pueden traer otra concentración: lee siempre la etiqueta y prescribe en mmol de fósforo, no en mL ni en mEq. Diluido es estable 4 h a temperatura ambiente o 14 días refrigerado.",
  "aj": {
-  "r": "Contraindicado con TFG menor de 30 mL/min/1,73 m² o enfermedad renal terminal. TFG de 30 a menos de 60: iniciar con la dosis más baja y vigilar electrolitos.",
+  "r": "Fosfato de potasio: contraindicado con TFG menor de 30 mL/min/1,73 m² o enfermedad renal terminal. TFG de 30 a menos de 60: iniciar con la dosis más baja y vigilar potasio, fósforo, calcio y magnesio. Fosfato de sodio: su etiqueta pide precaución en insuficiencia renal sin dar cifras.",
   "h": "Sin ajuste específico.",
   "e": "Se usa si hay indicación; vigilar electrolitos.",
   "l": "Compatible.",
@@ -147,5 +147,27 @@
    "b": "La etiqueta de fosfato de sodio no da dosis para hipofosfatemia; dosis en nutrición parenteral; 4 mEq de sodio por mL"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Fosfato de potasio: inicia en el extremo bajo del rango y vigila potasio, fósforo, calcio y magnesio."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Fosfato de potasio: contraindicado (TFG <30 o enfermedad renal terminal) por riesgo de hiperpotasemia. Si necesitas fósforo IV, el fosfato de sodio se usa con precaución y con controles estrechos (su etiqueta no da cifras).",
+    "ev": true
+   }
+  ],
+  "nota": "Fosfato de sodio: la etiqueta pide precaución en insuficiencia renal sin cifras (el sodio y el fósforo se eliminan por riñón). Ambos traen aluminio, que se acumula con uso prolongado si hay falla renal.",
+  "f": "Etiqueta FDA (DailyMed)"
+ }
 }

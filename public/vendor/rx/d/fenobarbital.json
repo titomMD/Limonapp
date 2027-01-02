@@ -75,7 +75,7 @@
   }
  ],
  "aj": {
-  "r": "Reducir la dosis en insuficiencia renal; dosis altas contraindicadas en nefritis (etiqueta).",
+  "r": "Reducir la dosis en insuficiencia renal; dosis altas contraindicadas en nefritis (etiqueta, sin cifras). Aronoff: TFG <10 mL/min, intervalo cada 12 a 16 h; hemodiálisis, dar la dosis después de la sesión (se remueve); diálisis peritoneal, dosis habitual; TRRC, dosis habitual y medir niveles.",
   "h": "Contraindicado en deterioro marcado de la función hepática; reducir dosis en hepatopatía (etiqueta).",
   "e": "Riesgo de malformaciones congénitas y de sedación o abstinencia neonatal (otras fuentes; no contrastado aquí).",
   "l": "Pasa a la leche; puede sedar al lactante (etiqueta menciona menor interés en lactar).",
@@ -187,7 +187,31 @@
    "t": "Standard Treatment Workflow: Neonatal seizures (ICMR, Ministerio de Salud y Bienestar Familiar de la India, jul 2020)",
    "u": "https://icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
    "b": "convulsiones neonatales: fenobarbital, fenitoína o fosfenitoína, levetiracetam, midazolam en infusión y lorazepam, con dosis y duración"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure (Aronoff GR y col., Kidney Disease Program, Universidad de Louisville, en línea): fenobarbital",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4539",
+   "b": "intervalo según TFG, dosis en hemodiálisis, diálisis peritoneal y TRRC"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 10,
+    "d": "Dosis habitual (mantenimiento cada 8 a 12 h o una vez al día), guiada por niveles."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Alargar el intervalo a cada 12 a 16 h (Aronoff) y guiarse por niveles. La carga de estatus va completa."
+   }
+  ],
+  "hd": "Hemodiálisis: se remueve en cantidad importante; dar la dosis después de la sesión y medir niveles (Aronoff).",
+  "dp": "Diálisis peritoneal: dosis habitual (Aronoff).",
+  "trrc": "Terapia de reemplazo renal continua: dosis habitual y medir niveles, la remoción puede ser alta (Aronoff).",
+  "nota": "25 a 50 % se elimina sin cambios por orina. La etiqueta pide reducir la dosis en falla renal y contraindica dosis grandes en nefritis; la uremia aumenta la sensibilidad del SNC. Meta de niveles: 15 a 40 mcg/mL.",
+  "f": "Drug Prescribing in Renal Failure (Aronoff, Universidad de Louisville); etiqueta FDA (DailyMed)"
+ }
 }

@@ -157,7 +157,7 @@
    "b": "dosis pediátricas de tratamiento y profilaxis por edad, metas de anti-Xa, momento de la medición, falla renal"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "B01AB05"
@@ -188,5 +188,23 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual. Con depuración de 30 a 80 mL/min no se ajusta, pero vigila sangrado."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Profilaxis (cirugía abdominal, cadera, rodilla o paciente médico): 30 mg SC una vez al día.\nTratamiento de TVP o TEP: 1 mg/kg SC una vez al día.\nAngina inestable e IAM sin onda Q: 1 mg/kg SC una vez al día.\nIAMCEST menor de 75 años: 30 mg IV en bolo más 1 mg/kg SC, luego 1 mg/kg SC una vez al día. 75 años o más: 1 mg/kg SC una vez al día, sin bolo."
+   }
+  ],
+  "hd": "Diálisis: la etiqueta no da dosis; se prefiere heparina no fraccionada.",
+  "ped": "Niños con depuración <30 mL/min/1,73 m²: considera heparina no fraccionada y consulta a hematología (protocolo de Children's Mercy).",
+  "nota": "En falla renal vigila de cerca el sangrado; considera medir anti-Xa.",
+  "f": "Etiqueta FDA (DailyMed, enoxaparina); Children's Mercy"
  }
 }

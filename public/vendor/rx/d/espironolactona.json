@@ -77,7 +77,7 @@
   }
  ],
  "aj": {
-  "r": "TFG 30 a 50: considera iniciar a 25 mg en días alternos por el riesgo de hiperpotasemia. Evita en TFG <30 o potasio >5 (otras fuentes).",
+  "r": "TFG 30 a 50 (falla cardíaca): considera iniciar con 25 mg en días alternos por el riesgo de hiperpotasemia (etiqueta). Evita en TFG <30 o potasio >5,0 (guía AHA/ACC/HFSA 2022).",
   "h": "En cirrosis con ascitis inicia en el hospital y titula despacio; riesgo de alteración neurológica o coma en hepatopatía.",
   "e": "Puede afectar la diferenciación sexual masculina del feto (en ratas feminiza a los machos). Los datos humanos son limitados y no mostraron malformaciones. Evítala si es posible (efecto antiandrógeno).",
   "l": "La espironolactona no pasa a la leche, pero la canrenona sí en cantidades bajas, que se esperan sin consecuencias clínicas en el lactante.",
@@ -201,9 +201,14 @@
    "t": "Fortune B, Cárdenas A. Ascites, refractory ascites and hyponatremia in cirrhosis (Gastroenterol Rep 2017;5:104)",
    "u": "https://doi.org/10.1093/gastro/gox010",
    "b": "Proporción diaria inicial espironolactona 100 mg : furosemida 40 mg; máximos 400 y 160 mg/día"
+  },
+  {
+   "t": "Heidenreich PA y cols. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure (Circulation 2022;145:e895)",
+   "u": "https://doi.org/10.1161/CIR.0000000000001063",
+   "b": "Antagonistas mineralocorticoides en falla cardíaca solo con TFGe >30 y potasio <5,0 mEq/L"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C03DA01"
@@ -235,5 +240,27 @@
   ],
   "mas": 2,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual. Falla cardíaca: 25 mg al día si potasio ≤5,0 mEq/L."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Falla cardíaca: considera iniciar con 25 mg en días alternos (etiqueta). Otras indicaciones: dosis habitual con potasio y creatinina estrechos."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: la guía AHA/ACC/HFSA 2022 la indica en falla cardíaca solo con TFGe >30 y potasio <5,0; alto riesgo de hiperpotasemia.",
+    "ev": true
+   }
+  ],
+  "nota": "Mide potasio y creatinina antes de iniciar y en las semanas siguientes.",
+  "f": "Etiqueta FDA (DailyMed); AHA/ACC/HFSA 2022"
  }
 }

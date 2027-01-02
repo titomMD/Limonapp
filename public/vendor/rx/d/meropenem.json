@@ -194,9 +194,14 @@
    "t": "Ficha técnica de Meropenem Kabi 500 mg y 1 g (AEMPS CIMA, Fresenius Kabi)",
    "u": "https://cima.aemps.es/cima/dochtml/ft/72610/FichaTecnica.html",
    "b": "dosis por indicación en adulto (meningitis 2 g, neutropenia febril 1 g, fibrosis quística 2 g cada 8 h), pediatría de 3 meses a 11 años, menores de 3 meses, ajuste renal, hemodiálisis, bolo e infusión"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01DH02"
@@ -232,5 +237,34 @@
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
  "et": "«Meropenem»: «-penem» marca a los carbapenémicos (penicilina con doble enlace en el anillo y carbono en lugar de azufre); el prefijo es comercial.",
- "prep": "Reconstituir el vial de 500 mg con 10 mL o el de 1 g con 20 mL de agua estéril (50 mg/mL) para bolo; para infusión diluir en SSN 0,9 % (más estable que en dextrosa). Usar pronto tras preparar; la estabilidad a temperatura ambiente es limitada (inserto del fabricante; sin verificar en esta revisión)."
+ "prep": "Reconstituir el vial de 500 mg con 10 mL o el de 1 g con 20 mL de agua estéril (50 mg/mL) para bolo; para infusión diluir en SSN 0,9 % (más estable que en dextrosa). Usar pronto tras preparar; la estabilidad a temperatura ambiente es limitada (inserto del fabricante; sin verificar en esta revisión).",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis recomendada cada 8 h."
+   },
+   {
+    "de": 26,
+    "a": 50,
+    "d": "Dosis recomendada cada 12 h."
+   },
+   {
+    "de": 10,
+    "a": 26,
+    "d": "La mitad de la dosis recomendada cada 12 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "La mitad de la dosis recomendada cada 24 h."
+   }
+  ],
+  "hd": "Hemodiálisis: se retira por hemodiálisis; da la dosis después de la sesión (ficha AEMPS). Einstein 2022: 500 mg cada 24 h, o 1 g cada 24 h en meningitis.",
+  "trrc": "Terapia de reemplazo renal continua: 1 g cada 12 h; en meningitis 1 g cada 8 h (Einstein 2022).",
+  "ped": "Niños con falla renal: la etiqueta dice que no hay experiencia.",
+  "nota": "Diálisis peritoneal: la ficha AEMPS no da recomendación.",
+  "f": "Etiqueta FDA (DailyMed); ficha AEMPS; guía Einstein/Montefiore 2022"
+ }
 }

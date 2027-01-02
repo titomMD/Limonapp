@@ -66,7 +66,7 @@
   }
  ],
  "aj": {
-  "r": "Evalúa la TFG antes de empezar y luego al menos cada año.\nTFG (mL/min/1,73 m²) | Conducta\nMás de 60 | Sin ajuste; control anual (StatPearls)\n45 a 60 | Sin ajuste; control cada 3 a 6 meses (StatPearls)\n30 a 45 | No iniciar (etiqueta); si ya la recibe, evalúa riesgo y beneficio; algunos autores usan 500 mg al día con la cena (StatPearls)\nMenos de 30 | Contraindicada (etiqueta)",
+  "r": "Evalúa la TFG antes de empezar y luego al menos cada año.\nTFG (mL/min/1,73 m²) | Conducta\nMás de 60 | Sin ajuste; control anual\n45 a 60 | Sin ajuste, con cautela; control cada 3 a 6 meses (Hahr y Molitch 2015; StatPearls)\n30 a 45 | No iniciar (etiqueta); si ya la recibe, evalúa riesgo y beneficio: máximo 1.000 mg al día o 50 % de la dosis, control cada 3 meses (Hahr y Molitch 2015)\nMenos de 30 | Contraindicada (etiqueta)\nSuspender con contraste yodado si la TFGe es de 30 a 60 y reiniciar a las 48 h si la función renal está estable (etiqueta).",
   "h": "Evítala en hepatopatía: el hígado deteriorado reduce la depuración del lactato y aumenta el riesgo de acidosis láctica.",
   "e": "Sin asociación clara con malformaciones mayores ni abortos en los estudios publicados. El mal control de la diabetes sí es riesgoso para madre y feto.",
   "l": "Pasa a la leche; StatPearls la considera aceptable si la dosis relativa del lactante es baja. La etiqueta pide sopesar riesgo y beneficio.",
@@ -152,9 +152,14 @@
    "t": "Etiqueta de metformina clorhidrato tabletas (DailyMed, Remedyrepack Inc., Oct 26, 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bfd6ec0f-8264-4877-aa6d-f347f53bc426",
    "b": "indicación, dosis en adultos y niños, ajuste renal, contraindicaciones, acidosis láctica, interacciones, embarazo"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "A10BA02"
@@ -194,5 +199,33 @@
   ],
   "mas": 32,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (hasta 2.000 a 2.550 mg al día según presentación). TFGe cada año."
+   },
+   {
+    "de": 45,
+    "a": 60,
+    "d": "Sin cambio de dosis con cautela; controla la TFGe cada 3 a 6 meses."
+   },
+   {
+    "de": 30,
+    "a": 45,
+    "d": "No iniciar (etiqueta). Si ya la recibe, evalúa riesgo y beneficio: máximo 1.000 mg al día o 50 % de la dosis, y TFGe cada 3 meses (Hahr y Molitch 2015)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Contraindicada (etiqueta): suspéndela.",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: contraindicada (TFGe <30).",
+  "nota": "Suspende antes o en el momento de un estudio con contraste yodado si la TFGe es de 30 a 60, y en sepsis, choque, hipoxia o lesión renal aguda; reinicia a las 48 h si la TFGe está estable (etiqueta).",
+  "f": "Etiqueta FDA (DailyMed); Hahr y Molitch 2015"
  }
 }

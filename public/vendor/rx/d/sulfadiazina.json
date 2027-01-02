@@ -108,7 +108,7 @@
   }
  ],
  "aj": {
-  "r": "Usar con precaución; riesgo de cristaluria, cálculos y nefrosis tóxica. La etiqueta no da tabla de ajuste.",
+  "r": "La etiqueta pide precaución sin tabla (riesgo de cristaluria, cálculos y nefrosis tóxica). Drugs.com:\nDepuración (mL/min) | Dosis\n25 a 50 | Cada 12 h\n10 a 25 | Cada 24 h\nMenos de 10 o diálisis | Evitar (cristaluria)\nHidratación abundante y vigilar creatinina.",
   "h": "Usar con precaución (etiqueta).",
   "e": "Contraindicada en el embarazo a término (kernícterus). Los CDC sugieren evitar sulfonamidas después de la semana 32.",
   "l": "Contraindicada en la lactancia según la etiqueta (pasa a la leche, riesgo de kernícterus).",
@@ -180,7 +180,40 @@
    "t": "Clinical care of toxoplasmosis (CDC, 05/2026)",
    "u": "https://www.cdc.gov/toxoplasmosis/hcp/clinical-care/",
    "b": "Toxoplasmosis ocular de adultos y niños, congénita, embarazo"
+  },
+  {
+   "t": "Sulfadiazine dosage (Drugs.com, consultado ene 2027)",
+   "u": "https://www.drugs.com/dosage/sulfadiazine.html",
+   "b": "Ajuste renal de sulfadiazina por depuración y diálisis"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 25,
+    "a": 50,
+    "d": "Alarga el intervalo a cada 12 h."
+   },
+   {
+    "de": 10,
+    "a": 25,
+    "d": "Alarga el intervalo a cada 24 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Evitar: riesgo alto de cristaluria. Cambia a otra opción (p. ej. en toxoplasmosis, clindamicina o TMP-SMX con ajuste).",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: en general evitar por el riesgo alto de cristaluria.",
+  "nota": "Hidratación abundante (un vaso de agua con cada dosis) y vigilar creatinina y uroanálisis. La etiqueta solo indica precaución; los tramos son de Drugs.com.",
+  "f": "Sulfadiazine dosage (Drugs.com); etiqueta (precaución)"
+ }
 }

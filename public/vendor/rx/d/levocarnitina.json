@@ -76,7 +76,7 @@
   }
  ],
  "aj": {
-  "r": "Se elimina por riñón; en ERC en diálisis sigue el esquema de diálisis.",
+  "r": "Se elimina por riñón. Falla renal grave o ERC terminal: evitar dosis orales altas crónicas (se acumulan TMA y TMAO) (etiqueta). En hemodiálisis: 10 a 20 mg/kg IV al final de cada sesión, ajustado con niveles valle (etiqueta).",
   "h": "Sin ajuste en la etiqueta.",
   "e": "Sin daño fetal en animales; sin estudios humanos adecuados: úsala si es claramente necesaria.",
   "l": "No estudiada; decide con la madre.",
@@ -144,5 +144,22 @@
    "b": "esquema de Toxbase en toxicidad por valproato, umbral de nivel, biodisponibilidad oral y farmacocinética; propuesta teórica de infusión"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Falla renal grave o ERC terminal: evita dosis altas crónicas por vía oral, se acumulan sus metabolitos trimetilamina (TMA) y óxido de trimetilamina (TMAO). La etiqueta no da cifra de corte ni de dosis."
+   }
+  ],
+  "hd": "Hemodiálisis (deficiencia de carnitina, valle prediálisis <40 a 50 µmol/L): 10 a 20 mg/kg de peso seco IV en bolo lento de 2 a 3 min en la línea venosa al final de cada sesión; ajusta con niveles valle y puede bajar a 5 mg/kg desde la semana 3 o 4.",
+  "nota": "El corte de 30 mL/min es de referencia para 'falla renal grave'; la etiqueta no lo define. La vía IV es la aprobada en diálisis.",
+  "f": "Etiqueta FDA (DailyMed, levocarnitina inyectable)"
+ }
 }

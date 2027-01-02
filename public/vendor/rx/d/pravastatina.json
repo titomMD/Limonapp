@@ -48,7 +48,7 @@
   }
  ],
  "aj": {
-  "r": "Falla renal grave: inicio 10 mg, máximo 40 mg al día. Leve o moderada: dosis usual.",
+  "r": "Leve o moderada: dosis usual. Falla renal grave (TFG <30 mL/min/1,73 m², corte de AAFP 2007; la etiqueta no da cifra): inicio 10 mg, máximo 40 mg al día. La falla renal es factor de riesgo de miopatía: vigila.",
   "h": "Contraindicada en falla hepática aguda o cirrosis descompensada.",
   "e": "Suspéndela al confirmar el embarazo (puede causar daño fetal por su mecanismo).",
   "l": "No se recomienda amamantar: pasa a la leche.",
@@ -116,7 +116,28 @@
    "t": "Etiqueta de pravastatina sódica tabletas (DailyMed, revisada 5/2026; actualizada 19 may 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6551230-fe4c-4a6e-9c19-ae9945b76db0",
    "b": "indicaciones, dosis en adultos y niños, falla renal, ciclosporina y macrólidos, contraindicaciones, advertencias, farmacocinética, interacciones"
+  },
+  {
+   "t": "Munar MY, Singh H. Drug Dosing Adjustments in Patients with Chronic Kidney Disease, tablas 4 y 7 (Am Fam Physician, 15 may 2007)",
+   "u": "https://www.aafp.org/pubs/afp/issues/2007/0515/p1487.html",
+   "b": "Ajuste renal por TFG de IECA, betabloqueadores y estatinas (captopril, pravastatina, simvastatina)"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (falla leve o moderada igual que función normal)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Falla grave: inicio 10 mg una vez al día; máximo 40 mg una vez al día. Vigila miopatía."
+   }
+  ],
+  "nota": "La etiqueta FDA habla de falla renal grave sin fijar la cifra; el corte de TFG <30 mL/min/1,73 m² es de Munar y Singh (AAFP 2007).",
+  "f": "Etiqueta FDA (DailyMed); Munar y Singh (AAFP 2007)"
+ }
 }

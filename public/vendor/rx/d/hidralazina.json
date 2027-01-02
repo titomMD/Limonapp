@@ -57,7 +57,7 @@
   }
  ],
  "aj": {
-  "r": "Con falla renal marcada pueden bastar dosis menores (etiqueta).",
+  "r": "Depuración ≥10 mL/min: dosis habitual; <10: vía oral cada 8 a 16 h (referencia de dosificación renal). La etiqueta dice que con falla renal marcada pueden bastar dosis menores. Hemodiálisis: dosis después de la sesión.",
   "h": "Metabolismo hepático: usa con cautela (sin dosis definida en la etiqueta).",
   "e": "Categoría C: teratógena en ratones a dosis muy altas, no en ratas; sin estudios humanos adecuados. ACOG la usa de primera línea en la hipertensión grave del embarazo.",
   "l": "Se desconoce si pasa a la leche (etiqueta); precaución.",
@@ -129,9 +129,14 @@
    "t": "BiDil Prescribing Information (Drugs.com)",
    "u": "https://drugs.com/pro/bidil.html",
    "b": "Dosis y titulación de hidralazina con dinitrato de isosorbida"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure, libro de fármacos del adulto (Kidney Disease Program, Universidad de Louisville): hidralazina",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4295",
+   "b": "Intervalo por TFG, hemodiálisis, diálisis peritoneal y TRRC"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«Hidralazina» viene de su estructura: una ftalazina (anillo de dos nitrógenos derivado del naftaleno) con un grupo hidrazina («hidr-» + «azina»).",
  "pk": {
   "abs": "Oral rápida, pico a las 1 a 2 h; la comida aumenta los niveles. IV o IM: efecto en minutos, máximo a los 10 a 80 min",
@@ -161,5 +166,24 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 10,
+    "d": "Dosis habitual (vía oral cada 8 h)."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Vía oral: misma dosis cada 8 a 16 h. IV: pueden bastar dosis menores; titula a la presión."
+   }
+  ],
+  "hd": "Hemodiálisis: da la dosis después de la sesión.",
+  "dp": "Diálisis peritoneal: igual que depuración <10 mL/min.",
+  "trrc": "Terapia de reemplazo renal continua: igual que depuración 10 a 50 mL/min, titulando.",
+  "nota": "La etiqueta dice que con falla renal marcada pueden bastar dosis menores; los intervalos vienen de la referencia de dosificación renal.",
+  "f": "Etiqueta FDA (DailyMed); Drug Prescribing in Renal Failure, libro de fármacos del adulto (Kidney Disease Program, Universidad de Louisville)"
  }
 }

@@ -50,7 +50,7 @@
   }
  ],
  "aj": {
-  "r": "Se elimina por el riñón: ajusta el mantenimiento con la depuración y el peso magro (fórmula de la etiqueta: carga × [14 + depuración/5]/100). Vida media de 3,5 a 5 días en anuria. No se dializa. En falla renal reduce la carga también.",
+  "r": "Se elimina por el riñón: ajusta el mantenimiento con la depuración y el peso magro según la tabla 3 de la etiqueta (o la fórmula: mantenimiento diario = carga × [14 + depuración/5]/100). La etiqueta no ajusta la carga por función renal (se calcula con el peso magro y se da en fracciones). Vida media de 3,5 a 5 días en anuria; tarda más en llegar al estado estable. No se remueve con diálisis. Guíate por niveles.",
   "h": "Sin ajuste (metabolismo mínimo).",
   "e": "Cruza la placenta; los requerimientos pueden subir en el embarazo y bajar en el posparto: mide niveles. Vigila toxicidad en el neonato.",
   "l": "Niveles bajos en leche (el lactante recibe hasta ≈4 % de la dosis neonatal de mantenimiento): compatible.",
@@ -135,7 +135,7 @@
    "b": "niveles de 0,5 a 0,8 ng/mL con menor mortalidad, ≥1,2 ng/mL con mayor mortalidad"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "De «Digitalis», el género de la dedalera (del latín «digitus», dedo, por la forma de dedal de sus flores); William Withering describió su uso en la hidropesía en 1785.",
  "pk": {
   "abs": "Tabletas 60 a 80 % (IV 100 %)",
@@ -168,5 +168,63 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 100,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 187,5 mcg; 50 kg 250; 60 kg 312,5; 70 kg 312,5; 80 kg 375; 90 kg 437,5; 100 kg 500. Estado estable en unos 7 días si no hubo carga."
+   },
+   {
+    "de": 90,
+    "a": 100,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 187,5 mcg; 50 kg 250; 60 kg 250; 70 kg 312,5; 80 kg 375; 90 kg 437,5; 100 kg 437,5. Estado estable en unos 8 días si no hubo carga."
+   },
+   {
+    "de": 80,
+    "a": 90,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 187,5 mcg; 50 kg 187,5; 60 kg 250; 70 kg 312,5; 80 kg 312,5; 90 kg 375; 100 kg 437,5. Estado estable en unos 9 días si no hubo carga."
+   },
+   {
+    "de": 70,
+    "a": 80,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 187,5 mcg; 50 kg 187,5; 60 kg 250; 70 kg 250; 80 kg 312,5; 90 kg 375; 100 kg 375. Estado estable en unos 10 días si no hubo carga."
+   },
+   {
+    "de": 60,
+    "a": 70,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 125 mcg; 50 kg 187,5; 60 kg 250; 70 kg 250; 80 kg 312,5; 90 kg 312,5; 100 kg 375. Estado estable en unos 11 días si no hubo carga."
+   },
+   {
+    "de": 40,
+    "a": 60,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 125 mcg; 50 kg 187,5; 60 kg 187,5; 70 kg 250; 80 kg 250; 90 kg 312,5; 100 kg 312,5. Estado estable en unos 13 días si no hubo carga."
+   },
+   {
+    "de": 30,
+    "a": 40,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 125 mcg; 50 kg 125; 60 kg 187,5; 70 kg 187,5; 80 kg 250; 90 kg 250; 100 kg 312,5. Estado estable en unos 14 días si no hubo carga."
+   },
+   {
+    "de": 20,
+    "a": 30,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 125 mcg; 50 kg 125; 60 kg 125; 70 kg 187,5; 80 kg 187,5; 90 kg 250; 100 kg 250. Estado estable en unos 16 días si no hubo carga."
+   },
+   {
+    "de": 10,
+    "a": 20,
+    "d": "Mantenimiento en tabletas, una vez al día, según peso magro: 40 kg 62,5 (unos 30 % menos que la calculada) mcg; 50 kg 125; 60 kg 125; 70 kg 187,5; 80 kg 187,5; 90 kg 187,5; 100 kg 250. Estado estable en unos 19 días si no hubo carga."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "La tabla de la etiqueta no llega a menos de 10 mL/min: usa la fila de 10 (40 kg 62,5 mcg; 50 a 60 kg 125; 70 a 90 kg 187,5; 100 kg 250) o la fórmula, y guíate por niveles. Vida media de 3,5 a 5 días en anuria."
+   }
+  ],
+  "hd": "No se remueve con diálisis (gran volumen de distribución). Dosis según la tabla de depuración más baja y niveles.",
+  "ped": "Niños de 5 a 10 años: tabla 5 de la etiqueta, dosis dos veces al día por depuración y peso. P. ej. 30 kg: 62,5 mcg cada 12 h con depuración 10 a 40 y 125 mcg cada 12 h con 50 a 100; 50 kg: 125 mcg cada 12 h con 10 a 30 y 187,5 con 40 a 80.",
+  "nota": "Cada tramo usa la fila más baja de la tabla 3 de la etiqueta (depuración corregida a 70 kg o 1,73 m²), lo que da la dosis más prudente. Alternativa: mantenimiento diario = carga × (14 + depuración/5)/100. La carga no se ajusta por función renal en la etiqueta (se calcula con el peso magro). Niveles: toma la muestra al menos 6 h después de la dosis; meta 0,5 a 2 ng/mL (en falla cardíaca, 0,5 a 0,8 ng/mL se asoció a menor mortalidad en el análisis del DIG).",
+  "f": "Etiqueta de Lanoxin (digoxina) tabletas (DailyMed)"
  }
 }

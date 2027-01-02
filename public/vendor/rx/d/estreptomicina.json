@@ -86,7 +86,7 @@
  ],
  "prep": "Ampolla de 1 g/2,5 mL (400 mg/mL), lista para IM. Refrigerar (2 a 8 °C).",
  "aj": {
-  "r": "Reducir la dosis en falla renal o azoemia prerrenal; el pico sérico no debe pasar de 20 a 25 mcg/mL. La etiqueta no da tabla por depuración. Vigila función renal de cerca.",
+  "r": "Reducir la dosis en falla renal o azoemia prerrenal; el pico sérico no debe pasar de 20 a 25 mcg/mL. La etiqueta no da tabla por depuración. Vigila función renal de cerca.\nDepuración <30 mL/min o hemodiálisis: 15 mg/kg solo 3 veces por semana, después de la diálisis (ATS/CDC/IDSA 2016).",
   "h": "Sin ajuste en la etiqueta.",
   "e": "Puede causar daño fetal: atraviesa la placenta y hay riesgo de ototoxicidad fetal (sordera congénita). Evitar; si se usa, informar a la paciente (etiqueta).",
   "l": "Decidir entre suspender la lactancia o el fármaco (etiqueta).",
@@ -153,7 +153,29 @@
    "t": "Streptomycin Sulfate Injection USP, prescribing information (Pfizer, rev. 10/2016)",
    "u": "https://labeling.pfizer.com/ShowLabeling.aspx?id=2671",
    "b": "Recuadro, indicaciones, dosis por indicación en adultos y niños, ajuste renal, contraindicaciones, efectos adversos, farmacocinética, presentación"
+  },
+  {
+   "t": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis (2016), tabla 3 de dosis",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366011/table/CIW566TB3",
+   "b": "con función renal reducida, inyectables (estreptomicina, amikacina) a 15 mg/kg solo 3 veces por semana"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual. Si la depuración está reducida, baja la dosis guiándote por niveles: el pico no debe pasar de 20 a 25 mcg/mL (etiqueta)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "15 mg/kg por dosis solo 3 veces por semana, no a diario (ATS/CDC/IDSA 2016); guía por niveles."
+   }
+  ],
+  "hd": "Hemodiálisis: 15 mg/kg 3 veces por semana, después de la sesión (ATS/CDC/IDSA 2016).",
+  "nota": "La etiqueta no trae tabla por depuración: pide reducir la dosis en falla renal o azoemia prerrenal y vigilar la función renal. Meta de pico 20 a 25 mcg/mL como máximo.",
+  "f": "Etiqueta FDA (Pfizer); ATS/CDC/IDSA 2016"
+ }
 }

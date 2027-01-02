@@ -112,7 +112,7 @@
    "b": "límites de corrección 10/8 mEq/L, 8 en alto riesgo, prueba de 1 L de SSN en 12 h"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«Normal» o «fisiológica» por error histórico: a fines del siglo XIX se creyó que 0,9 % era la concentración salina de la sangre; en realidad tiene más cloruro que el plasma (154 frente a ≈100 mEq/L).",
  "pk": {
   "abs": "IV",
@@ -150,5 +150,10 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "nr": true,
+  "nota": "No se ajusta por depuración: el volumen se ajusta a la volemia y la diuresis. En falla renal vigila la sobrecarga de volumen y de sodio; grandes volúmenes dan hipercloremia.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

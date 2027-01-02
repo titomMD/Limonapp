@@ -61,7 +61,7 @@
   }
  ],
  "aj": {
-  "r": "Puede requerir reducir la dosis; la falla renal aumenta el riesgo de retinopatía.",
+  "r": "Puede requerir reducir la dosis (la etiqueta no da cifra); la falla renal aumenta el riesgo de retinopatía. Suspender si hay toxicidad renal (fosfolipidosis).",
   "h": "Puede requerir reducir la dosis.",
   "e": "Los datos publicados no muestran más malformaciones mayores ni aborto; atraviesa la placenta. Se mantiene en lupus durante el embarazo.",
   "l": "Pasa a la leche en niveles bajos, sin efectos adversos reportados en lactantes.",
@@ -138,7 +138,7 @@
    "b": "todas las indicaciones y dosis en adultos y niños de 31 kg o más, tope por peso, advertencias, contraindicaciones, farmacocinética, interacciones, embarazo y lactancia"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Biodisponibilidad oral cerca de 79 %",
   "vm": "Terminal en sangre total 40 a 50 días (la efectiva es menor); estado estable en cerca de 6 semanas con 400 mg al día",
@@ -166,5 +166,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "Puede requerir reducir la dosis (la etiqueta no da cifra). La falla renal aumenta el riesgo de retinopatía: tamizaje oftalmológico estricto. Suspende si hay toxicidad renal."
+   }
+  ],
+  "nota": "Se excreta 16 a 30 % sin cambios por el riñón. El corte de 60 mL/min es el umbral de enfermedad renal crónica de KDIGO: la fuente pide precaución sin dar cifra.",
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

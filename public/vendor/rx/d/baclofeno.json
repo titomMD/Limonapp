@@ -44,7 +44,7 @@
   }
  ],
  "aj": {
-  "r": "Se elimina sobre todo sin cambios por el riñón: úsalo con precaución y reduce la dosis; la etiqueta de tabletas no da cortes de depuración. En falla renal se acumula y causa encefalopatía, somnolencia y depresión respiratoria (puede requerir hemodiálisis).",
+  "r": "Se elimina sobre todo sin cambios por el riñón: la etiqueta pide precaución y reducir la dosis, sin cortes.\nDepuración (mL/min) | Dosis (Vlavonou 2014)\n>80 | Dosis habitual\n50 a 80 | 2/3 de la dosis\n30 a 50 | La mitad\n<30 | 1/3 de la dosis, titular muy despacio\nEn falla renal se acumula y causa encefalopatía, somnolencia y depresión respiratoria (puede requerir hemodiálisis).",
   "h": "La etiqueta no da ajuste hepático.",
   "e": "Sin estudios en embarazadas; usar solo si el beneficio lo justifica. Si se usa hasta el parto, reduce gradualmente antes del parto o avisa del riesgo de abstinencia neonatal.",
   "l": "Se desconoce si pasa a la leche; la etiqueta aconseja en general no amamantar.",
@@ -96,9 +96,19 @@
    "t": "Lioresal Intrathecal (baclofeno inyectable), etiqueta (DailyMed, act. dic 2022)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f3bdcc0-ffc8-4911-8c35-958c8103a2c5",
    "b": "fase de prueba, titulación, mantenimiento por origen, pediatría, advertencia de suspensión brusca"
+  },
+  {
+   "t": "Vlavonou R y col. Pharmacokinetic characterization of baclofen in patients with chronic kidney disease: dose adjustment recommendations (J Clin Pharmacol 2014;54(5):584-92)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/24414993/",
+   "b": "reducción de dosis de 1/3, 1/2 y 2/3 en ERC leve, moderada y grave (depuración 50 a 80, 30 a 50 y <30 mL/min)"
+  },
+  {
+   "t": "Etiqueta de Ozobax DS (baclofeno solución oral) (FDA, rev 09/2023)",
+   "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/208193s002lbl.pdf",
+   "b": "excreción renal sin cambios; precaución y posible reducción de dosis en falla renal"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral rápida y extensa (puede bajar con dosis altas)",
   "vm": "≈3 a 4 h (la etiqueta de tabletas no lo da; dato de otras fuentes, sin verificar)",
@@ -119,5 +129,32 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 80,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 50,
+    "a": 80,
+    "d": "Reducir la dosis en 1/3 (dar 2/3 de la dosis habitual), p. ej. 5 mg cada 8 h pasa a unos 10 mg al día repartidos."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Reducir la dosis a la mitad (p. ej. 5 mg cada 12 h en vez de cada 8 h)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Reducir la dosis en 2/3 (dar 1/3 de la dosis habitual, p. ej. 5 mg una vez al día) y titular muy despacio; evitar si hay alternativa."
+   }
+  ],
+  "hd": "Sin dosis establecida en diálisis: la etiqueta solo pide precaución. La intoxicación por acumulación (encefalopatía, somnolencia, depresión respiratoria) puede requerir hemodiálisis para eliminarlo.",
+  "nota": "Se elimina sobre todo sin cambios por el riñón (etiqueta). Los porcentajes vienen de un estudio farmacocinético con dosis única de 5 mg (Vlavonou 2014), no de la etiqueta. Baclofeno intratecal: dosis mucho menores, se titula por efecto.",
+  "f": "Vlavonou R y col. J Clin Pharmacol 2014; etiqueta FDA de baclofeno oral (Ozobax DS)"
  }
 }

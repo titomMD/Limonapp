@@ -55,7 +55,7 @@
   }
  ],
  "aj": {
-  "r": "Menos eficaz con TFG <30; contraindicada en anuria.",
+  "r": "Precaución en enfermedad renal grave: puede precipitar azoemia y acumularse; suspende si la falla progresa (etiqueta). Con TFG <30 el efecto diurético es menor y se prefiere un diurético de asa, aunque puede seguir bajando la presión (revisiones). Contraindicada en anuria.",
   "h": "Cuidado: los cambios de líquidos y electrolitos pueden precipitar encefalopatía hepática.",
   "e": "Evitar salvo indicación clara; atraviesa la placenta y puede causar ictericia o trombocitopenia fetal.",
   "l": "Pasa a la leche y puede inhibir la lactancia.",
@@ -153,9 +153,19 @@
    "t": "Managing Chronic Hypertension in Pregnant Women: ACOG Practice Bulletin 203 (AAFP, 15 dic 2019)",
    "u": "https://www.aafp.org/pubs/afp/issues/2019/1215/p782.html",
    "b": "hidroclorotiazida 12,5 a 25 mg como opción secundaria en el embarazo"
+  },
+  {
+   "t": "Agarwal R, Sinha AD. Thiazide diuretics in advanced chronic kidney disease (J Am Soc Hypertens 2012)",
+   "u": "https://doi.org/10.1016/j.jash.2012.07.004",
+   "b": "Las tiazidas se consideran poco eficaces en ERC estadio 4, aunque pueden seguir bajando la presión"
+  },
+  {
+   "t": "Teles F y cols. Effectiveness of thiazide and thiazide-like diuretics in advanced CKD: systematic review and meta-analysis (Ren Fail 2023)",
+   "u": "https://doi.org/10.1080/0886022X.2022.2163903",
+   "b": "Tiazidas en TFG <45: mantienen efecto antihipertensivo"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C03AA03"
@@ -178,5 +188,21 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Efecto diurético menor; se prefiere un diurético de asa. Si se usa, precaución: puede precipitar azoemia y acumularse; vigila creatinina, sodio y potasio y suspende si la falla progresa."
+   }
+  ],
+  "nota": "Contraindicada en anuria (etiqueta). La etiqueta no da corte numérico; las revisiones la consideran poco eficaz en ERC estadio 4, aunque puede seguir bajando la presión.",
+  "f": "Etiqueta FDA (DailyMed); Agarwal 2012; Teles 2023"
  }
 }

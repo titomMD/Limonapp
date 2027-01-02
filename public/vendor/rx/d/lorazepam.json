@@ -169,7 +169,36 @@
    "t": "Barr J y col. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the ICU (SCCM, Crit Care Med 2013;41:263-306)",
    "u": "https://crh.arizona.edu/sites/default/files/2022-07/Pain_Agitation%2C_Delirium.pdf",
    "b": "tabla 6 de sedantes: carga, mantenimiento, inicio y vida media; meta de sedación ligera o interrupción diaria"
+  },
+  {
+   "t": "Lorazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4741",
+   "b": "100 % por TFG, sin suplemento en diálisis, semivida 32 a 70 h en ERC terminal"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Falla leve a moderada: dosis habitual con cautela (el glucurónido se elimina por riñón)."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Falla renal: la etiqueta de la inyección no la recomienda (en infusión, riesgo de toxicidad por propilenglicol). Louisville no reduce la dosis (100 %) pero advierte sedación excesiva: si se usa, la menor dosis eficaz."
+   }
+  ],
+  "hd": "Hemodiálisis: sin dosis suplementaria.",
+  "dp": "Diálisis peritoneal: sin dosis suplementaria.",
+  "trrc": "Terapia de reemplazo renal continua: dosis habitual y titula.",
+  "nota": "La semivida pasa de 5 a 10 h a 32 a 70 h en ERC terminal. La etiqueta no define los grados; la app usa 15 mL/min como corte de falla renal.",
+  "f": "Etiqueta de Ativan inyectable (DailyMed); Lorazepam, Drug Book del Kidney Disease Program (Universidad de Louisville)"
+ }
 }

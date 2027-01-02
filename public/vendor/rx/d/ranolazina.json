@@ -41,7 +41,7 @@
   }
  ],
  "aj": {
-  "r": "Vigila la función renal con CrCl <60 mL/min: se ha visto falla renal aguda con CrCl <30 mL/min; suspéndela si aparece. La exposición sube 40 a 50 % en falla renal; no estudiada en diálisis.",
+  "r": "Depuración <60 mL/min: mide la función renal al iniciar y luego periódicamente; suspende si aparece falla renal aguda (etiqueta FDA). La ficha europea pide titulación cuidadosa con depuración de 30 a 80 y la contraindica con <30. La exposición sube 40 a 50 % en falla renal; no estudiada en diálisis.",
   "h": "Contraindicada en cirrosis (en hepatopatía leve a moderada el efecto sobre el QT es mayor).",
   "e": "Sin datos humanos; sin daño fetal en animales a ≈4 veces la dosis humana máxima.",
   "l": "Sin datos humanos; presente en leche de rata."
@@ -110,7 +110,39 @@
    "t": "Etiqueta de ranolazina tabletas de liberación prolongada (DailyMed, Major Pharmaceuticals, revisada 3/2025; actualizada 9 jun 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6166c40c-4fbe-47c4-92e4-2dc5d3567a86",
    "b": "dosis, inhibidores de CYP3A y P-gp, contraindicaciones, QT, falla renal, farmacocinética, interacciones"
+  },
+  {
+   "t": "Ranexa (ranolazina) comprimidos de liberación prolongada, ficha técnica (SmPC, electronic medicines compendium, Reino Unido)",
+   "u": "https://www.medicines.org.uk/emc/product/6442/smpc",
+   "b": "Titulación con depuración de 30 a 80 mL/min y contraindicación con depuración <30 mL/min; diálisis no evaluada"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 80,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 60,
+    "a": 80,
+    "d": "Dosis habitual con titulación cuidadosa (ficha europea: depuración de 30 a 80)."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Titula con cuidado (500 mg cada 12 h al inicio; máximo 1.000 mg cada 12 h) y mide la función renal al iniciar y luego periódicamente; suspende si aparece falla renal aguda (etiqueta FDA)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicada por la ficha europea. La etiqueta FDA describe falla renal aguda en este grupo y pide suspender si ocurre.",
+    "ev": true
+   }
+  ],
+  "hd": "Diálisis: no estudiada (etiqueta FDA y ficha europea).",
+  "f": "Etiqueta FDA (DailyMed); ficha técnica Ranexa (SmPC)"
+ }
 }

@@ -56,7 +56,7 @@
   }
  ],
  "aj": {
-  "r": "En falla renal y oliguria se usan dosis más bajas (etiqueta, sin cifra). La BSG 2019 también pide reducir la dosis diaria en falla renal significativa, sin dar porcentajes.",
+  "r": "En falla renal y oliguria se usan dosis más bajas (etiqueta y BSG 2019, sin cifra).\nDepuración (mL/min) | Dosis (Kidney Disease Program, Louisville)\n>50 | 100 %\n10 a 50 | 75 %\n<10 | 50 %\nHemodiálisis: suplemento de 0,25 mg/kg después de la sesión. Terapia continua: como 10 a 50 mL/min.",
   "h": "Vigilar transaminasas, fosfatasa alcalina y bilirrubina; suspender para siempre si aparece enfermedad venooclusiva hepática.",
   "e": "Puede causar daño fetal según la etiqueta: contraindicada para artritis reumatoide en el embarazo. Las guías de enfermedad inflamatoria intestinal (BSG 2019) recomiendan continuar las tiopurinas en el embarazo para tratar el mantenimiento y los brotes, y la BSG 2025 de hepatitis autoinmune pide continuar corticoide con o sin tiopurina durante todo el embarazo y el posparto. Suspender si aparece colestasis intrahepática del embarazo.",
   "l": "La etiqueta no la recomienda; pasa a la leche en niveles bajos. Muchas guías la consideran compatible (sin verificar).",
@@ -159,9 +159,14 @@
    "t": "Guillevin L et al. MAINRITSAN: rituximab frente a azatioprina en vasculitis ANCA (NEJM 2014)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/25372085/",
    "b": "azatioprina diaria hasta el mes 22; rituximab superior"
+  },
+  {
+   "t": "Azathioprine, Drug Prescribing in Renal Failure (Kidney Disease Program, University of Louisville)",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4574",
+   "b": "azatioprina: porcentaje de dosis por TFG, suplemento en hemodiálisis y terapia continua"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "«Aza» (nitrógeno extra en el anillo) y «tioprina» de tiopurina: es un derivado imidazólico de la 6-mercaptopurina, una purina con azufre (tio).",
  "pk": {
   "abs": "Oral buena.",
@@ -195,5 +200,28 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual (100 %)."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "75 % de la dosis."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "50 % de la dosis."
+   }
+  ],
+  "hd": "Hemodiálisis: dar la dosis de <10 mL/min y un suplemento de 0,25 mg/kg después de la sesión.",
+  "trrc": "Terapia de reemplazo renal continua: dosis de depuración 10 a 50 mL/min (75 %).",
+  "nota": "La etiqueta y la BSG 2019 piden dosis más bajas en falla renal y oliguria sin dar cifra; los porcentajes son del Kidney Disease Program (Louisville). Sin datos en diálisis peritoneal. Ajustar además por TPMT y NUDT15 y por el hemograma.",
+  "f": "Etiqueta FDA (Imuran); Kidney Disease Program (Louisville)"
  }
 }

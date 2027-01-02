@@ -129,7 +129,7 @@
    "b": "carga de 300 mg CBA, mantenimiento por depuración, hemodiálisis, SLED, TRRC, conversiones de unidades, terapia combinada"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01XB01"
@@ -162,5 +162,68 @@
   "La carga es igual con cualquier función renal: lo que se ajusta es el mantenimiento.",
   "No sirve contra Proteus, Providencia, Serratia, Morganella, Burkholderia ni Neisseria (resistencia intrínseca; otras fuentes).",
   "La polimixina B no necesita ajuste renal, pero alcanza poca concentración en orina; para IVU se prefiere colistina (otras fuentes)."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Mantenimiento (consenso 2019): 360 mg CBA al día (≈10,9 millones de UI), dividido cada 12 h."
+   },
+   {
+    "de": 80,
+    "d": "Mantenimiento (consenso 2019): 340 mg CBA al día (≈10,3 millones de UI), cada 12 h.",
+    "a": 90
+   },
+   {
+    "de": 70,
+    "d": "Mantenimiento (consenso 2019): 300 mg CBA al día (≈9 millones de UI), cada 12 h.",
+    "a": 80
+   },
+   {
+    "de": 60,
+    "d": "Mantenimiento (consenso 2019): 275 mg CBA al día (≈8,35 millones de UI), cada 12 h.",
+    "a": 70
+   },
+   {
+    "de": 50,
+    "d": "Mantenimiento (consenso 2019): 245 mg CBA al día (≈7,4 millones de UI), cada 12 h.",
+    "a": 60
+   },
+   {
+    "de": 40,
+    "d": "Mantenimiento (consenso 2019): 220 mg CBA al día (≈6,65 millones de UI), cada 12 h.",
+    "a": 50
+   },
+   {
+    "de": 30,
+    "d": "Mantenimiento (consenso 2019): 195 mg CBA al día (≈5,9 millones de UI), cada 12 h.",
+    "a": 40
+   },
+   {
+    "de": 20,
+    "d": "Mantenimiento (consenso 2019): 175 mg CBA al día (≈5,3 millones de UI), cada 12 h.",
+    "a": 30
+   },
+   {
+    "de": 10,
+    "d": "Mantenimiento (consenso 2019): 160 mg CBA al día (≈4,85 millones de UI), cada 12 h.",
+    "a": 20
+   },
+   {
+    "de": 5,
+    "d": "Mantenimiento (consenso 2019): 145 mg CBA al día (≈4,4 millones de UI), cada 12 h.",
+    "a": 10
+   },
+   {
+    "de": 0,
+    "d": "Mantenimiento (consenso 2019): 130 mg CBA al día (≈3,95 millones de UI), cada 12 h (valor del consenso para depuración 0).",
+    "a": 5
+   }
+  ],
+  "hd": "Hemodiálisis intermitente: días sin diálisis 130 mg CBA al día; días de diálisis, añade 40 mg CBA (sesión de 3 h) o 50 mg CBA (sesión de 4 h) a la dosis que sigue a la diálisis (consenso 2019). SLED: añade 10 % de la dosis diaria basal por cada hora de SLED. Ficha europea: 2,25 millones de UI al día sin diálisis y 3 millones los días de diálisis, tras la sesión.",
+  "trrc": "TRRC: 440 mg CBA al día (220 mg CBA ≈ 6,65 millones de UI cada 12 h) (consenso 2019). Ficha europea: como función renal normal en 3 dosis.",
+  "nota": "La carga (300 mg CBA ≈ 9 millones de UI) va completa sin importar la función renal. Otras tablas: ficha europea (millones de UI al día en 2 dosis) 30 a 50 mL/min 5,5 a 7,5; 10 a 30 mL/min 4,5 a 5,5; <10 mL/min 3,5. Etiqueta FDA (mg CBA/kg/día): ≥80, 2,5 a 5 en 2 a 4 dosis; 50 a 79, 2,5 a 3,8 en 2 dosis; 30 a 49, 2,5 en 1 o 2 dosis; 10 a 29, 1,5 cada 36 h. Nefrotóxica: vigila creatinina.",
+  "f": "Consenso internacional de polimixinas 2019 (Tsuji); ficha técnica AEMPS; etiqueta FDA"
+ }
 }

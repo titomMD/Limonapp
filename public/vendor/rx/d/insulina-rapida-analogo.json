@@ -57,7 +57,7 @@
   }
  ],
  "aj": {
-  "r": "Más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
+  "r": "TFGe (mL/min/1,73 m²) | Dosis total diaria\n>60 | Habitual\n15 a 60 | Reducir 25 %\n<15 | Reducir 50 %\nFuente: Alicic y col., Kidney Int Rep 2022. La etiqueta pide reducir la dosis y medir más seguido porque el riñón degrada insulina.",
   "h": "Más riesgo de hipoglucemia: ajusta la dosis y mide más seguido (etiqueta).",
   "e": "Lispro y aspart se usan en el embarazo; los requerimientos suben en el segundo y tercer trimestre (otras fuentes).",
   "l": "Compatible.",
@@ -139,9 +139,14 @@
    "t": "Initiating, Intensifying and Deintensifying Insulin (ADA Overcoming Therapeutic Inertia, 2023)",
    "u": "https://therapeuticinertia.diabetes.org/sites/default/files/2023-01/Inititiating_Intensifying_Deintensifying_Insulin_v1.10.23.pdf",
    "b": "Dosis inicial y titulación de la insulina prandial"
+  },
+  {
+   "t": "Alicic RZ, Neumiller JJ, Galindo RJ, Tuttle KR. Use of Glucose-Lowering Agents in Diabetes and CKD. Kidney Int Rep 2022;7(12):2589-2607",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36506243/",
+   "b": "reducción de la dosis total diaria de insulina por TFGe (tabla 3)"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "et": "Del latín insula (isla, por los islotes de Langerhans). «Lispro» por la inversión de lisina (Lys) y prolina (Pro) en las posiciones B28 y B29; «aspart» por el ácido aspártico que reemplaza a la prolina en B28; «glulisina» por glutamato y lisina.",
  "pk": {
   "abs": "SC: pico sérico a los 30 a 90 min (mediana ≈1 h) con lispro; inicio más rápido y duración más corta que la regular",
@@ -175,5 +180,26 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 15,
+    "a": 60,
+    "d": "Reduce 25 % la dosis total diaria. Inicio orientativo: DM1 0,75 U/kg/día; DM2 0,3 a 0,4 U/kg/día. Titula por glucometrías."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Reduce 50 % la dosis total diaria. Inicio orientativo: DM1 0,5 U/kg/día; DM2 0,25 U/kg/día. Titula por glucometrías."
+   }
+  ],
+  "nota": "El riñón degrada insulina: la falla renal prolonga su efecto y aumenta la hipoglucemia (etiqueta). En infusión IV (cetoacidosis, estado hiperosmolar, hiperpotasemia) la dosis se titula por glucometrías; vigila más la hipoglucemia.",
+  "f": "Alicic y col., Kidney Int Rep 2022 (PubMed 36506243); etiqueta FDA"
  }
 }

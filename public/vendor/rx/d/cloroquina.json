@@ -59,7 +59,7 @@
   }
  ],
  "aj": {
-  "r": "Puede causar proteinuria y caída de la filtración; la falla renal aumenta el riesgo de retinopatía. Vigilar la función renal, sobre todo en ancianos.",
+  "r": "Se elimina 40 a 70 % sin cambios por orina. Falla leve a moderada: puede requerir ajuste (sin cifra). Depuración <10 mL/min: no recomendada por falta de datos (ficha AEMPS Resochín). Puede causar proteinuria y caída de la filtración; la falla renal aumenta el riesgo de retinopatía.",
   "h": "Cautela en hepatopatía, alcoholismo o con hepatotóxicos (se concentra en el hígado).",
   "e": "Los datos observacionales no muestran más malformaciones ni aborto. Se usa en embarazo para P. vivax y como profilaxis semanal hasta el parto (guía colombiana).",
   "l": "El lactante recibe cerca de 0,7 % de la dosis materna: no lo protege, necesita su propia profilaxis. Se usa como profilaxis semanal durante la lactancia (guía colombiana).",
@@ -155,9 +155,14 @@
    "t": "Riou B et al. Treatment of severe chloroquine poisoning (N Engl J Med 1988;318:1-6)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/3336379/",
    "b": "ventilación temprana con diazepam y adrenalina en intoxicación grave"
+  },
+  {
+   "t": "Ficha técnica de Resochín 155 mg comprimidos (AEMPS CIMA, Kern Pharma, rev. mar 2022; autorización revocada)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/15797/FichaTecnica_15797.html",
+   "b": "Ajuste renal y excreción renal"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Rápida y casi completa",
   "vm": "Larga, por gran depósito en tejidos (hígado, bazo, riñón, pulmón); la etiqueta consultada no da la cifra",
@@ -186,5 +191,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 90,
+    "d": "Falla leve a moderada: puede requerir ajuste (la ficha no da cifra). Vigila función renal y proteinuria; la falla renal aumenta el riesgo de retinopatía."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "No recomendada por falta de datos (ficha AEMPS). Considera otro antipalúdico según la guía.",
+    "ev": true
+   }
+  ],
+  "nota": "Se elimina 40 a 70 % sin cambios por el riñón. La hemodiálisis no sirve en la intoxicación.",
+  "f": "Ficha técnica AEMPS (Resochín)"
  }
 }

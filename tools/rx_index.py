@@ -43,6 +43,17 @@ for fn in sorted(os.listdir(os.path.join(RX, 'd'))):
     if 'co' in d and not (d['co'].get('f') and isinstance(d['co'].get('m'), list)): err.append((i, 'co mal formado'))
     for x in d.get('ind', []):
         if not x.get('i'): err.append((i, 'indicación sin título'))
+    rn = d.get('rn')
+    if rn is not None:
+        if not rn.get('nr'):
+            tr = rn.get('tr') or []
+            if rn.get('par') not in ('crcl', 'tfg'): err.append((i, 'rn.par'))
+            if not tr: err.append((i, 'rn sin tramos'))
+            for t in tr:
+                if not isinstance(t.get('de', 0), (int, float)) or ('a' in t and t['a'] is not None and not isinstance(t['a'], (int, float))) or not t.get('d'): err.append((i, 'rn tramo mal formado'))
+            lo = sorted((t.get('de') or 0) for t in tr)
+            if tr and lo[0] != 0: err.append((i, 'rn no cubre desde 0'))
+        if not rn.get('f'): err.append((i, 'rn sin fuente'))
     items.append({'id': i, 'n': d['n'], 'g': d['g'], 'atc': d['atc'][0], 'cl': d['cl'], 'mc': d['mc'], 'us': d['us'], 'es': d['es'], 'via': d['via'], 'al': d['al'], 'v': d['v']})
 if err:
     for e in err: print('ERROR', *e)

@@ -157,7 +157,40 @@
    "t": "IDSA 2022 Guidance on the treatment of ESBL-E, CRE and DTR-P. aeruginosa (Tamma et al., Clin Infect Dis 2022)",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890506",
    "b": "Dosis de 1,5 g en cistitis y 3 g en infusión de 3 h para otras infecciones por P. aeruginosa con resistencia difícil de tratar"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual: 1,5 g cada 8 h (intraabdominal o urinaria); 3 g cada 8 h (neumonía)."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "Intraabdominal o urinaria: 750 mg cada 8 h. Neumonía: 1,5 g cada 8 h."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "Intraabdominal o urinaria: 375 mg cada 8 h. Neumonía: 750 mg cada 8 h."
+   },
+   {
+    "de": 0,
+    "a": 15,
+    "d": "Sin diálisis: la etiqueta no establece dosis. En hemodiálisis, ver abajo."
+   }
+  ],
+  "hd": "Hemodiálisis: intraabdominal o urinaria, carga de 750 mg y luego 150 mg cada 8 h; neumonía, carga de 2,25 g y luego 450 mg cada 8 h. Los días de diálisis, la dosis va apenas termina la sesión.",
+  "trrc": "Terapia de reemplazo renal continua: 1,5 g cada 8 h en ambas indicaciones (Einstein 2022).",
+  "nota": "Recalcula la depuración al menos a diario si la función renal cambia; con depuración de 30 a 50 mL/min la curación fue menor en un ensayo.",
+  "f": "Etiqueta FDA (Zerbaxa); guía Einstein/Montefiore 2022 para TRRC"
+ }
 }

@@ -45,7 +45,7 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta revisada no da un ajuste específico; se elimina por hemodiálisis.",
+  "r": "Sin cifra de ajuste: la etiqueta pide extrema precaución en enfermedad renal. La hemodiálisis la extrae en buena medida (Asconapé 2014); vigila niveles (meta 40 a 100 mcg/mL).",
   "e": "Cruza la placenta; se han informado defectos congénitos sin causalidad demostrada. No suspendas bruscamente si previene crisis mayores. Registro NAAED.",
   "l": "Pasa a la leche; úsala en la lactancia solo si el beneficio supera claramente el riesgo."
  },
@@ -118,7 +118,29 @@
    "t": "Glauser TA et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med 2010;362:790-799",
    "u": "https://pubmed.ncbi.nlm.nih.gov/20200383/",
    "b": "eficacia comparada y efectos sobre la atención"
+  },
+  {
+   "t": "Asconapé JJ. Use of antiepileptic drugs in hepatic and renal disease (Handb Clin Neurol 2014;119:417-432)",
+   "u": "https://doi.org/10.1016/B978-0-7020-4086-3.00027-8",
+   "b": "Vía de eliminación de cada antiepiléptico, unión a proteínas en uremia y extracción por hemodiálisis"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "La etiqueta pide usarla con extrema precaución en enfermedad renal, sin cifra: ajusta según respuesta y niveles (meta 40 a 100 mcg/mL)."
+   }
+  ],
+  "hd": "Hemodiálisis: la extrae en buena medida (Asconapé 2014); mide niveles alrededor de la sesión.",
+  "nota": "Se elimina en parte por riñón y en parte por metabolismo hepático. La fuente no define el grado de falla renal; la app usa 30 mL/min como corte de falla grave.",
+  "f": "Etiqueta de Zarontin (DailyMed); Asconapé 2014"
+ }
 }

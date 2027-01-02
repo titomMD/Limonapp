@@ -72,7 +72,7 @@
   }
  ],
  "aj": {
-  "r": "Usar con precaución en insuficiencia renal (la ficha no da cifras de ajuste).",
+  "r": "Precaución en insuficiencia renal (ficha técnica, sin cifras). Aronoff: TFG 10 a 50 mL/min, dosis habitual; <10 mL/min, 75 % de la dosis y titular por efecto.",
   "h": "En hepatitis o insuficiencia hepática reducir la dosis porque baja su eliminación.",
   "e": "Atraviesa la placenta; evitar en el embarazo salvo que el beneficio supere claramente el riesgo.",
   "l": "Pasa a la leche: suspender la lactancia al menos 12 h o extraer leche antes de la inducción.",
@@ -160,9 +160,14 @@
    "t": "Airway: Rapid Sequence Induction Agent Guidance (NHS Lothian, Right Decision Service, v3.0, revisada nov 2025)",
    "u": "https://www.rightdecisions.scot.nhs.uk/emergency-medicine-rie/clinical-guidelines/resus/airway-rapid-sequence-induction-agent-guidance/",
    "b": "dosis de inducción en secuencia rápida: ketamina, tiopental, etomidato, fentanilo"
+  },
+  {
+   "t": "Drug Prescribing in Renal Failure (Aronoff GR y col., Kidney Disease Program, Universidad de Louisville, en línea): tiopental",
+   "u": "https://kdpnet.kdp.louisville.edu/drugbook/adult/?leaf=4733",
+   "b": "dosis según TFG (75 % con TFG <10) y TRRC"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "N01AF03"
@@ -193,5 +198,22 @@
   "Despierta rápido por redistribución, no por eliminación: en infusión el despertar puede tardar días.",
   "Su gran efecto en la PIC tiene el costo de la hipotensión, que baja la presión de perfusión cerebral.",
   "Disponibilidad irregular en Colombia: confirma existencia en la farmacia del hospital."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 10,
+    "d": "Dosis habitual (titular por efecto)."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "75 % de la dosis habitual y titular por efecto (mayor fracción libre y sensibilidad en uremia)."
+   }
+  ],
+  "trrc": "Terapia de reemplazo renal continua: dosis como para TFG 10 a 50 mL/min (dosis habitual).",
+  "nota": "La ficha técnica solo pide precaución en insuficiencia renal. En infusión prolongada (estatus refractario) se acumula: titular por EEG y vigilar hipotensión.",
+  "f": "Drug Prescribing in Renal Failure (Aronoff, Universidad de Louisville); ficha técnica AEMPS"
+ }
 }

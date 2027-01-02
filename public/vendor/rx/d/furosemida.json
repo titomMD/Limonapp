@@ -71,7 +71,7 @@
   }
  ],
  "aj": {
-  "r": "Con insuficiencia renal se requieren dosis más altas para llegar al túbulo (la etiqueta indica individualizar). Suspéndelo si hay anuria. Vigila creatinina y urea.",
+  "r": "Con TFG <30 se requieren dosis mayores para llegar al túbulo: dosis techo IV 80 a 200 mg en ERC (revisión Oh y Han 2015); la etiqueta indica individualizar. Suspende si hay anuria. Vigila creatinina y urea.",
   "h": "En cirrosis con ascitis, inicia con cuidado: los cambios bruscos de líquidos y electrolitos pueden precipitar encefalopatía hepática; corrige la hipopotasemia.",
   "e": "Úsalo en el embarazo solo si el beneficio supera el riesgo (en conejos hubo muertes maternas y abortos). Vigila el crecimiento fetal por el posible mayor peso al nacer.",
   "l": "Pasa a la leche y puede inhibir la lactancia. Precaución.",
@@ -176,9 +176,14 @@
    "t": "How do we maximize diuresis in acute decompensated heart failure? (Cleve Clin J Med 2022)",
    "u": "https://www.ccjm.org/content/89/10/561",
    "b": "Estudio DOSE (2,5 veces la dosis oral), titulación por respuesta"
+  },
+  {
+   "t": "Oh SW, Han SY. Loop Diuretics in Clinical Practice (Electrolyte Blood Press 2015;13:17)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520883",
+   "b": "Diuréticos de asa preferidos con TFGe <30; dosis techo IV de furosemida 80 a 200 mg en ERC; <80 mg poco eficaz en ERC avanzada"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "C03CA01"
@@ -205,5 +210,21 @@
   ],
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Se necesitan dosis mayores para llegar al túbulo: la dosis techo IV en ERC es 80 a 200 mg por dosis, y menos de 80 mg IV suele ser ineficaz en ERC avanzada. Individualiza y vigila creatinina, urea y audición."
+   }
+  ],
+  "nota": "Suspende si hay anuria o si la falla progresa con oliguria (etiqueta). El corte de 30 es el de la revisión citada.",
+  "f": "Etiqueta FDA (DailyMed); Oh y Han 2015"
  }
 }

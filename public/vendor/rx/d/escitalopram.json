@@ -40,7 +40,7 @@
   }
  ],
  "aj": {
-  "r": "Leve o moderada: sin ajuste. Grave: usar con cautela.",
+  "r": "Leve o moderada: sin ajuste. Grave (depuración <20 mL/min): usar con cautela, no hay datos (etiqueta FDA).",
   "h": "10 mg al día.",
   "e": "Sin aumento de malformaciones mayores en datos publicados. Al final del embarazo, riesgo de hipertensión pulmonar persistente del recién nacido y mala adaptación neonatal. Valorar riesgo de recaída al suspender.",
   "l": "Pasa a la leche (el lactante recibe cerca de 3,9 % de la dosis materna ajustada al peso). Vigilar sedación, inquietud, mala alimentación y poco aumento de peso.",
@@ -118,7 +118,7 @@
    "b": "dosis de ansiedad generalizada de 7 a 17 años"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral, con o sin comida",
   "vm": "Cerca de 27 a 32 h en adultos (sin verificar en la fuente citada)",
@@ -146,5 +146,20 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 20,
+    "d": "Dosis habitual (sin ajuste en falla leve o moderada)."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "Usar con cautela: no hay datos en depuración <20 mL/min. La fuente recomienda precaución sin cifra: inicia bajo y titula según respuesta."
+   }
+  ],
+  "f": "Etiqueta FDA (DailyMed)"
  }
 }

@@ -61,7 +61,7 @@
   }
  ],
  "aj": {
-  "r": "Precaución en insuficiencia renal (sin pauta).",
+  "r": "Puede acumularse en insuficiencia renal porque él y sus metabolitos se eliminan por orina; la ficha técnica no da pauta: usa la menor dosis eficaz.",
   "h": "Puede ser necesario reducir la dosis en insuficiencia hepática.",
   "e": "En animales sin daño; sin estudios adecuados en humanos: solo si el beneficio supera el riesgo. Hay informes de fibroplasia retrolental en prematuros expuestos en las 2 últimas semanas de gestación.",
   "l": "Pasa en pequeña cantidad a la leche y puede inhibir la lactancia; la ficha europea no lo recomienda.",
@@ -140,5 +140,21 @@
    "b": "dosis IM e IV en adultos, dilución, dosis pediátrica IM, contraindicación en neonatos, advertencias"
   }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La fuente recomienda precaución sin cifra: puede acumularse porque él y sus metabolitos se eliminan por orina. Usa la menor dosis eficaz y alarga el intervalo si hay somnolencia."
+   }
+  ],
+  "nota": "La ficha técnica advierte acumulación en insuficiencia renal sin corte numérico; la app muestra el aviso desde depuración <60 mL/min.",
+  "f": "Ficha técnica de Biodramina (AEMPS CIMA)"
+ }
 }

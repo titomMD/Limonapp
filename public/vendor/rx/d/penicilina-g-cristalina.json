@@ -183,9 +183,14 @@
    "t": "Prevent Group B Strep: esquemas antibióticos intraparto (CDC, basado en la guía 2010)",
    "u": "https://www2.cdc.gov/vaccines/m/gbs3/antibiotics.html",
    "b": "dosis de profilaxis intraparto contra estreptococo del grupo B"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "J01CE01"
@@ -217,5 +222,28 @@
   "Tiene vida media de 40 min: por eso cada 4 h o en infusión continua.",
   "En sífilis congénita, si se pierde más de un día de tratamiento se empieza de nuevo (CDC).",
   "La penicilina G cristalina, la procaínica y la benzatínica son la misma molécula con distintas sales: solo la cristalina se da IV."
- ]
+ ],
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 10,
+    "a": 50,
+    "d": "Etiqueta: solo se ajusta en falla grave; en el paciente urémico con depuración >10 mL/min, carga completa y luego la mitad de la carga cada 4 a 5 h. Guía Einstein 2022: 10 a 50 mL/min, la dosis habitual cada 6 a 8 h."
+   },
+   {
+    "de": 0,
+    "a": 10,
+    "d": "Carga completa y luego la mitad de la carga cada 8 a 10 h (etiqueta). Guía Einstein 2022: la dosis habitual cada 12 h."
+   }
+  ],
+  "hd": "Hemodiálisis: la etiqueta dice que baja los niveles séricos; Einstein 2022 usa la dosis habitual cada 12 h, dada después de la sesión.",
+  "trrc": "Terapia de reemplazo renal continua: 4 millones UI de carga y luego la dosis habitual cada 6 h (Einstein 2022).",
+  "nota": "Con falla hepática y renal juntas se necesita más ajuste. Dosis altas con falla renal: riesgo de neurotoxicidad (convulsiones) e hiperpotasemia con la sal potásica (1,7 mEq de K por millón de UI).",
+  "f": "Etiqueta FDA (DailyMed); guía de dosificación renal Einstein/Montefiore 2022"
+ }
 }

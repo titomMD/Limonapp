@@ -1,14 +1,36 @@
 {
  "id": "insulina-degludec",
  "n": "Insulina degludec",
- "g": ["Insulina degludec", "Degludec", "Tresiba", "Tresiba FlexTouch", "Ryzodeg (con aspart)", "Xultophy (con liraglutida)"],
- "atc": ["A10AE06"],
+ "g": [
+  "Insulina degludec",
+  "Degludec",
+  "Tresiba",
+  "Tresiba FlexTouch",
+  "Ryzodeg (con aspart)",
+  "Xultophy (con liraglutida)"
+ ],
+ "atc": [
+  "A10AE06"
+ ],
  "cl": "Insulina basal, análogo de acción ultraprolongada",
  "mc": "insulina",
- "us": ["dm"],
- "es": ["endo", "medint", "pediatria", "famil", "geria"],
- "via": ["sc"],
- "al": ["hipoglucemia", "alto_riesgo"],
+ "us": [
+  "dm"
+ ],
+ "es": [
+  "endo",
+  "medint",
+  "pediatria",
+  "famil",
+  "geria"
+ ],
+ "via": [
+  "sc"
+ ],
+ "al": [
+  "hipoglucemia",
+  "alto_riesgo"
+ ],
  "et": "Nombre de la OMS (DCI): «de-» por la treonina B30 que se quita y «-glu-dec» por el ácido hexadecanodioico (un diácido de 16 carbonos) unido por un espaciador de ácido glutámico a la lisina B29.",
  "mech": "Análogo de insulina humana sin la treonina B30 y con un diácido graso unido a la lisina B29. En el tejido subcutáneo forma multihexámeros solubles que se van deshaciendo lentamente, y en sangre se une a la albúmina. El resultado es una liberación muy lenta y estable, con semivida de unas 25 h y efecto de más de 42 h. Activa el receptor de insulina como cualquier insulina.",
  "pk": {
@@ -45,7 +67,7 @@
   }
  ],
  "aj": {
-  "r": "Sin diferencias farmacocinéticas importantes, ni siquiera en enfermedad renal terminal. Medir glucemia más seguido y ajustar de forma individual.",
+  "r": "Sin diferencias farmacocinéticas importantes, ni siquiera en enfermedad renal terminal. Medir glucemia más seguido y ajustar de forma individual (etiqueta). En hospitalizados con TFG <45 sin diálisis, la dosis inicial total de 0,25 U/kg/día redujo la hipoglucemia frente a 0,5 U/kg/día (Baldwin 2012, con glargina).",
   "h": "Sin cambios farmacocinéticos en falla hepática leve, moderada o grave. Vigilar glucemia y ajustar.",
   "e": "Un ensayo en embarazadas con diabetes tipo 1 no mostró riesgo materno ni fetal claro. Los hallazgos en animales se atribuyeron a hipoglucemia materna.",
   "l": "No hay datos de su paso a la leche humana. Por ser insulina se considera compatible; vigilar glucemia materna.",
@@ -70,10 +92,22 @@
   "Errores de dosis al confundir U-100 y U-200 o al pasar la dosis a jeringa"
  ],
  "it": [
-  ["Pioglitazona", "Retención de líquidos e insuficiencia cardíaca; vigilar"],
-  ["Sulfonilureas, otros antidiabéticos, IECA, salicilatos", "Más hipoglucemia; bajar la insulina si hace falta"],
-  ["Corticoides, tiazidas, antipsicóticos atípicos, simpaticomiméticos", "Suben la glucemia"],
-  ["Betabloqueadores, clonidina", "Enmascaran la hipoglucemia"]
+  [
+   "Pioglitazona",
+   "Retención de líquidos e insuficiencia cardíaca; vigilar"
+  ],
+  [
+   "Sulfonilureas, otros antidiabéticos, IECA, salicilatos",
+   "Más hipoglucemia; bajar la insulina si hace falta"
+  ],
+  [
+   "Corticoides, tiazidas, antipsicóticos atípicos, simpaticomiméticos",
+   "Suben la glucemia"
+  ],
+  [
+   "Betabloqueadores, clonidina",
+   "Enmascaran la hipoglucemia"
+  ]
  ],
  "mon": [
   "Glucemia en ayunas cada 3 a 4 días al titular; HbA1c cada 3 meses",
@@ -87,15 +121,55 @@
   "Pluma FlexTouch 200 U/mL de 3 mL (marca de 2 en 2 unidades)",
   "Frasco 100 U/mL de 10 mL (según país)"
  ],
- "com": ["Tresiba", "Ryzodeg 70/30 (degludec con aspart)", "Xultophy (degludec con liraglutida)"],
+ "com": [
+  "Tresiba",
+  "Ryzodeg 70/30 (degludec con aspart)",
+  "Xultophy (degludec con liraglutida)"
+ ],
  "pe": [
   "Permite horario flexible en adultos: si cambia la hora, basta dejar al menos 8 h entre dosis.",
   "Tarda 3 a 4 días en llegar a estado estable: no subir la dosis más rápido que eso.",
   "Al pasar a degludec en niños, baja la dosis al 80 %; en adultos se cambia unidad por unidad."
  ],
- "v": {"d": 1, "f": 1, "s": 1},
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
  "src": [
-  {"t": "Etiqueta de insulina degludec (Tresiba) (DailyMed, A-S Medication Solutions / Novo Nordisk, rev. 5/2024)", "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62128c8b-f613-44d9-af04-18d52c4348cd", "b": "indicaciones desde 1 año, dosis de inicio, cambio de insulina en adultos y niños, titulación, dosis olvidada, contraindicaciones, advertencias, presentaciones, embarazo, lactancia, falla renal y hepática, farmacocinética"}
+  {
+   "t": "Etiqueta de insulina degludec (Tresiba) (DailyMed, A-S Medication Solutions / Novo Nordisk, rev. 5/2024)",
+   "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62128c8b-f613-44d9-af04-18d52c4348cd",
+   "b": "indicaciones desde 1 año, dosis de inicio, cambio de insulina en adultos y niños, titulación, dosis olvidada, contraindicaciones, advertencias, presentaciones, embarazo, lactancia, falla renal y hepática, farmacocinética"
+  },
+  {
+   "t": "Baldwin D y col. Ensayo aleatorizado de dos dosis de insulina glargina y glulisina por peso en hospitalizados con diabetes tipo 2 e insuficiencia renal (Diabetes Care, 2012; PubMed 22699288)",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/22699288/",
+   "b": "Con TFG <45 sin diálisis, 0,25 U/kg/día en vez de 0,5 U/kg/día redujo la hipoglucemia a la mitad con igual control"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
+  }
  ],
- "rev": "2026-12-30"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 45,
+    "d": "Dosis habitual; ajusta con glucometrías."
+   },
+   {
+    "de": 0,
+    "a": 45,
+    "d": "La etiqueta no da cifra: la necesidad de insulina baja y sube el riesgo de hipoglucemia. Hospitalizado con TFG <45 sin diálisis: inicia con 0,25 U/kg/día en total (en vez de 0,5 U/kg/día) y titula con glucometrías (Baldwin 2012)."
+   }
+  ],
+  "hd": "Hemodiálisis: la respuesta a la insulina durante y después de la sesión es muy variable; individualiza el esquema con glucometrías o monitoreo continuo (Hahr y Molitch 2015).",
+  "dp": "Diálisis peritoneal: la glucosa del dializado sube la glucemia; suele servir un esquema basal y bolo (Hahr y Molitch 2015).",
+  "nota": "El riñón depura el 30 a 80 % de la insulina y aporta gluconeogénesis: al caer la TFG se alarga la vida media y baja la dosis necesaria. La etiqueta no encontró diferencias farmacocinéticas, ni en enfermedad renal terminal, pero pide más glucometrías y ajuste individual.",
+  "f": "Etiqueta FDA; Baldwin 2012 (Diabetes Care); Hahr y Molitch 2015"
+ }
 }

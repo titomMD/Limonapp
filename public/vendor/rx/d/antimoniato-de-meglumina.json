@@ -92,7 +92,7 @@
  ],
  "prep": "Ampolla de 5 mL con 1.500 mg de antimoniato de meglumina = 405 mg de Sb5+ (81 mg de Sb5+ por mL). Contiene sulfitos.",
  "aj": {
-  "r": "Contraindicado en insuficiencia renal según la ficha técnica; la guía colombiana prefiere tratamiento local o anfotericina B liposomal en nefropatía.",
+  "r": "Contraindicado en insuficiencia renal según la ficha técnica (sin corte numérico); la guía colombiana prefiere tratamiento local o anfotericina B liposomal en nefropatía.",
   "h": "Contraindicado en insuficiencia hepática (ficha técnica); suspender si aparece daño hepático.",
   "e": "No usar en el embarazo (MinSalud: preferir termoterapia o, si es urgente, anfotericina B liposomal). Evitar embarazo durante y 6 meses después en mujeres; en hombres evitar concebir durante y 3 meses después (ficha técnica).",
   "l": "Evitar durante la lactancia (ficha técnica).",
@@ -171,5 +171,22 @@
    "b": "Dosis sistémica e intralesional, duración por especie, pentoxifilina en mucosa, visceral"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (20 mg de Sb5+/kg/día, máximo 3 ampollas al día), con creatinina y pruebas hepáticas durante el tratamiento."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "Evitar: la ficha técnica lo contraindica en insuficiencia renal. Usar anfotericina B liposomal o tratamiento local (intralesional, termoterapia) según MinSalud.",
+    "ev": true
+   }
+  ],
+  "nota": "La ficha técnica lo contraindica en insuficiencia renal sin dar un corte numérico; la app muestra la contraindicación desde depuración <60 mL/min (enfermedad renal crónica estadio 3), pero aplica a cualquier grado de falla renal. Se elimina por riñón y puede causar falla renal aguda: vigila la función renal durante todo el ciclo.",
+  "f": "Ficha técnica de Glucantime (AEMPS CIMA); Lineamientos MinSalud leishmaniasis"
+ }
 }

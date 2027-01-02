@@ -41,7 +41,7 @@
   }
  ],
  "aj": {
-  "r": "Dosis inicial y de mantenimiento conservadoras para evitar hipoglucemia (etiqueta). Sus metabolitos se acumulan cuando cae la función renal; otras fuentes (criterios de Beers y guías de enfermedad renal) recomiendan evitarla en enfermedad renal crónica y preferir glimepirida o un fármaco que no sea secretagogo.",
+  "r": "Dosis inicial y de mantenimiento conservadoras para evitar hipoglucemia (etiqueta). Sus metabolitos activos se acumulan cuando cae la función renal: evitarla con TFGe menor de 60 mL/min/1,73 m² (Hahr y Molitch 2015; también criterios de Beers) y preferir glipizida, gliclazida o un fármaco que no sea secretagogo.",
   "h": "Dosis conservadoras; la hepatopatía reduce el metabolismo y aumenta la hipoglucemia (etiqueta).",
   "e": "La etiqueta no la recomienda en el embarazo; si se usa, suspéndela al menos 2 semanas antes de la fecha probable de parto por riesgo de hipoglucemia neonatal prolongada. En diabetes gestacional la insulina es de elección.",
   "l": "Se desconoce si pasa a la leche; otras sulfonilureas sí pasan. Decide entre suspender la lactancia o el fármaco; considera insulina (etiqueta).",
@@ -115,9 +115,14 @@
    "t": "Etiqueta de glibenclamida micronizada (DailyMed, Teva/Dispensing Solutions, jun 2013)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad8c8c38-73d3-41c1-94d5-f7cf9e98e8e9",
    "b": "dosis de la micronizada, advertencias (mortalidad cardiovascular, anemia hemolítica), interacciones, lactancia, geriatría, farmacocinética"
+  },
+  {
+   "t": "Hahr AJ, Molitch ME. Management of diabetes mellitus in patients with chronic kidney disease (Clin Diabetes Endocrinol, 2015; PubMed 28702221, texto completo PMC5469199)",
+   "u": "https://doi.org/10.1186/s40842-015-0001-9",
+   "b": "Tabla 1: ajuste de insulinas, sulfonilureas, metformina y otros antidiabéticos por TFGe en ERC"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "Del inglés glibenclamide: «gli-» por glucosa (prefijo de las sulfonilureas hipoglucemiantes), «-benz-» por el anillo bencénico y «-amida» por el grupo amida. En Estados Unidos se llama gliburida (glyburide).",
  "pk": {
   "abs": "Se absorbe en la primera hora; pico a las 2 a 3 h",
@@ -150,5 +155,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual, con inicio y titulación conservadores (etiqueta)."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "Evitar: sus metabolitos activos se acumulan y causan hipoglucemia prolongada. Cambia a glipizida, gliclazida o un fármaco que no sea secretagogo (Hahr y Molitch 2015).",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta solo pide dosis conservadoras en falla renal; el corte de 60 y la recomendación de evitarla son de la revisión de Hahr y Molitch (y coinciden con los criterios de Beers).",
+  "f": "Hahr y Molitch 2015; Etiqueta FDA (Micronase)"
  }
 }

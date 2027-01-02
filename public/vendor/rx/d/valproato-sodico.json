@@ -82,7 +82,7 @@
   }
  ],
  "aj": {
-  "r": "No detalla ajuste en la etiqueta de la inyección; vigila niveles (otras fuentes).",
+  "r": "No requiere ajuste de dosis (metabolismo hepático). En falla renal baja la unión a proteínas: el nivel total puede engañar, vigila clínica y, si es posible, valproato libre (Asconapé 2014).",
   "h": "Contraindicado en hepatopatía significativa por el riesgo de insuficiencia hepática; la depuración del valproato libre baja 50% en cirrosis (etiqueta).",
   "e": "Evitar en mujeres embarazadas o en edad fértil sin anticoncepción eficaz: riesgo de malformaciones (defectos del tubo neural), menor CI y trastornos del neurodesarrollo. En epilepsia solo si fallaron otras opciones (recuadro).",
   "l": "Pasa a la leche en baja concentración (otras fuentes; no contrastado aquí).",
@@ -204,7 +204,17 @@
    "t": "Etiqueta de divalproato sódico tabletas de liberación retardada (DailyMed, Rising Pharma, rev. may 2026)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6316061c-9758-4f38-9cb2-7ca833dd20bf",
    "b": "dosis orales en manía, epilepsia (focales, ausencias, conversión) y profilaxis de migraña; niveles; ancianos"
+  },
+  {
+   "t": "Asconapé JJ. Use of antiepileptic drugs in hepatic and renal disease (Handb Clin Neurol 2014;119:417-432)",
+   "u": "https://doi.org/10.1016/B978-0-7020-4086-3.00027-8",
+   "b": "Vía de eliminación de cada antiepiléptico, unión a proteínas en uremia y extracción por hemodiálisis"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "nr": true,
+  "nota": "No requiere ajuste de dosis por función renal (se elimina sobre todo por metabolismo hepático). Ojo: en falla renal baja la unión a proteínas, así que el nivel total subestima la fracción libre; guíate por la clínica y, si puedes, por el valproato libre.",
+  "f": "Asconapé 2014"
+ }
 }

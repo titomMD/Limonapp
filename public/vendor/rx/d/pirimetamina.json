@@ -101,7 +101,7 @@
   }
  ],
  "aj": {
-  "r": "La etiqueta consultada no da ajuste renal.",
+  "r": "La etiqueta pide precaución en insuficiencia renal, sin pauta de ajuste.",
   "h": "La etiqueta consultada no da ajuste; usar con precaución.",
   "e": "Categoría C: teratogénica en animales. Evitar en el primer trimestre salvo que el beneficio materno lo justifique; siempre con leucovorina (etiqueta, guía VIH).",
   "l": "Pasa a la leche; decidir entre suspender la lactancia o el fármaco (etiqueta).",
@@ -174,5 +174,21 @@
    "b": "Toxoplasmosis congénita y ocular"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "La etiqueta pide precaución en insuficiencia renal sin cifra: ajusta según respuesta y vigila hemograma."
+   }
+  ],
+  "nota": "El corte de 60 mL/min es el umbral de enfermedad renal crónica de KDIGO: la fuente pide precaución sin dar cifra.",
+  "f": "Etiqueta FDA (Daraprim)"
+ }
 }

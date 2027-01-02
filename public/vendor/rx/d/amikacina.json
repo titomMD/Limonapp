@@ -1,202 +1,229 @@
 {
-  "id": "amikacina",
-  "n": "Amikacina",
-  "g": [
-    "Amikacina",
-    "Amikacin",
-    "Amikin"
-  ],
-  "atc": [
-    "J01GB06"
-  ],
-  "cl": "Aminoglucósido",
-  "mc": "aminoglucosido",
-  "us": [
-    "sepsis",
-    "itu",
-    "abdominal"
-  ],
-  "es": [
-    "urologia",
-    "uci",
-    "infecto",
-    "medint",
-    "cirugia"
-  ],
-  "via": [
-    "iv",
-    "im"
-  ],
-  "al": [
-    "nefrotox",
-    "ototox",
-    "ajuste_renal"
-  ],
-  "et": "Semisintética derivada de la kanamicina A (de Streptomyces kanamyceticus). «-micina» alude a su origen en actinomicetos (mykes, griego «hongo»).",
-  "mech": "Se une a la subunidad ribosomal 30S, provoca lecturas erróneas del ARN mensajero y detiene la síntesis de proteínas: es bactericida con efecto dependiente de la concentración. Resiste muchas enzimas que inactivan a la gentamicina y la tobramicina, por eso sirve frente a gramnegativos resistentes. No cubre anaerobios.",
-  "pk": {
-    "abs": "No se absorbe por vía oral; IM completa",
-    "vm": "~2 h (se alarga con falla renal)",
-    "met": "No se metaboliza",
-    "el": "Renal por filtración (se acumula con falla renal)"
+ "id": "amikacina",
+ "n": "Amikacina",
+ "g": [
+  "Amikacina",
+  "Amikacin",
+  "Amikin"
+ ],
+ "atc": [
+  "J01GB06"
+ ],
+ "cl": "Aminoglucósido",
+ "mc": "aminoglucosido",
+ "us": [
+  "sepsis",
+  "itu",
+  "abdominal"
+ ],
+ "es": [
+  "urologia",
+  "uci",
+  "infecto",
+  "medint",
+  "cirugia"
+ ],
+ "via": [
+  "iv",
+  "im"
+ ],
+ "al": [
+  "nefrotox",
+  "ototox",
+  "ajuste_renal"
+ ],
+ "et": "Semisintética derivada de la kanamicina A (de Streptomyces kanamyceticus). «-micina» alude a su origen en actinomicetos (mykes, griego «hongo»).",
+ "mech": "Se une a la subunidad ribosomal 30S, provoca lecturas erróneas del ARN mensajero y detiene la síntesis de proteínas: es bactericida con efecto dependiente de la concentración. Resiste muchas enzimas que inactivan a la gentamicina y la tobramicina, por eso sirve frente a gramnegativos resistentes. No cubre anaerobios.",
+ "pk": {
+  "abs": "No se absorbe por vía oral; IM completa",
+  "vm": "~2 h (se alarga con falla renal)",
+  "met": "No se metaboliza",
+  "el": "Renal por filtración (se acumula con falla renal)"
+ },
+ "ind": [
+  {
+   "i": "Infecciones graves por gramnegativos sensibles (incluida Pseudomonas): sepsis, IVU complicada, respiratorias, intraabdominal, hueso, piel, SNC; S. aureus (incluido SAMR) como segunda línea; sepsis neonatal cuando otros aminoglucósidos no sirven",
+   "a": "15 mg/kg al día IV o IM, en 2 o 3 dosis iguales (7,5 mg/kg cada 12 h o 5 mg/kg cada 8 h). Máximo 1,5 g al día en pacientes pesados (etiqueta de EE. UU.). Tratamientos de más de 14 días: seguridad no establecida.\nEn obesos calcula la dosis sobre el peso ajustado (revisión de Payne y Hall, 2014); el consenso ESCMID/ISAP/SIDP 2025 mantiene la dosis por peso con control de niveles.\nNiveles objetivo (ficha de Nueva Zelanda): pico 15 a 30 mcg/mL; valle que no pase de 5 a 10 mcg/mL.\nDosis única diaria (intervalo extendido): la dosis del día en una sola toma cada 24 h, por ejemplo 15 mg/kg cada 24 h (esquema de los estudios de Akers 2011 y Lee 2017; revisión de Freeman y col., 1997), con control de niveles.\nSepsis grave o choque séptico: primera dosis de 25 mg/kg de peso total, porque el volumen de distribución aumenta; aun así cerca de un tercio no alcanza el pico meta (>64 mcg/mL, 8 veces la CIM), así que ajusta con niveles (Taccone y col., Crit Care 2010).",
+   "p": "Niños: 15 mg/kg al día en 2 o 3 dosis.\nNeonatos y prematuros: carga de 10 mg/kg y luego 7,5 mg/kg cada 12 h (máximo 15 mg/kg/día); en prematuros no hay pauta firme: mide niveles siempre.",
+   "k": {
+    "lo": 5,
+    "hi": 7.5,
+    "int": "cada 8 a 12 h",
+    "maxd": "1,5 g al día"
+   },
+   "pr": "IM de preferencia según la ficha; IV en infusión al 0,25 % (2,5 mg/mL) en SSN o DAD 5 % durante 30 a 60 min en adultos y niños, y 1 a 2 h en neonatos. Usa la solución en 12 h.",
+   "f": "Ficha Medsafe (Pfizer 2023); etiqueta de EE. UU. (Drugs.com); obesidad y dosis única diaria: Payne y Hall 2014, Märtson 2025, Freeman 1997, Akers 2011, Taccone 2010"
   },
-  "ind": [
-    {
-      "i": "Infecciones graves por gramnegativos sensibles (incluida Pseudomonas): sepsis, IVU complicada, respiratorias, intraabdominal, hueso, piel, SNC; S. aureus (incluido SAMR) como segunda línea; sepsis neonatal cuando otros aminoglucósidos no sirven",
-      "a": "15 mg/kg al día IV o IM, en 2 o 3 dosis iguales (7,5 mg/kg cada 12 h o 5 mg/kg cada 8 h). Máximo 1,5 g al día en pacientes pesados (etiqueta de EE. UU.). Tratamientos de más de 14 días: seguridad no establecida.\nEn obesos calcula la dosis sobre el peso ajustado (revisión de Payne y Hall, 2014); el consenso ESCMID/ISAP/SIDP 2025 mantiene la dosis por peso con control de niveles.\nNiveles objetivo (ficha de Nueva Zelanda): pico 15 a 30 mcg/mL; valle que no pase de 5 a 10 mcg/mL.\nDosis única diaria (intervalo extendido): la dosis del día en una sola toma cada 24 h, por ejemplo 15 mg/kg cada 24 h (esquema de los estudios de Akers 2011 y Lee 2017; revisión de Freeman y col., 1997), con control de niveles.\nSepsis grave o choque séptico: primera dosis de 25 mg/kg de peso total, porque el volumen de distribución aumenta; aun así cerca de un tercio no alcanza el pico meta (>64 mcg/mL, 8 veces la CIM), así que ajusta con niveles (Taccone y col., Crit Care 2010).",
-      "p": "Niños: 15 mg/kg al día en 2 o 3 dosis.\nNeonatos y prematuros: carga de 10 mg/kg y luego 7,5 mg/kg cada 12 h (máximo 15 mg/kg/día); en prematuros no hay pauta firme: mide niveles siempre.",
-      "k": {
-        "lo": 5,
-        "hi": 7.5,
-        "int": "cada 8 a 12 h",
-        "maxd": "1,5 g al día"
-      },
-      "pr": "IM de preferencia según la ficha; IV en infusión al 0,25 % (2,5 mg/mL) en SSN o DAD 5 % durante 30 a 60 min en adultos y niños, y 1 a 2 h en neonatos. Usa la solución en 12 h.",
-      "f": "Ficha Medsafe (Pfizer 2023); etiqueta de EE. UU. (Drugs.com); obesidad y dosis única diaria: Payne y Hall 2014, Märtson 2025, Freeman 1997, Akers 2011, Taccone 2010"
-    },
-    {
-      "i": "Infección urinaria no complicada por gérmenes no Pseudomonas",
-      "a": "500 mg al día IV o IM en 2 dosis iguales (250 mg cada 12 h).",
-      "p": "Según peso: 15 mg/kg al día (ficha).",
-      "f": "Ficha Medsafe (Pfizer 2023)"
-    }
-  ],
-  "aj": {
-    "r": "Imprescindible ajustar y medir niveles. Dos métodos (ficha):\n- Alargar el intervalo: intervalo (h) ≈ creatinina sérica (mg/dL) × 9, con la dosis normal (no lo uses en ancianos).\n- Reducir la dosis según la depuración, empezando con 7,5 mg/kg.\nNiveles: pico 15 a 30 mcg/mL; valle ≤5 a 10 mcg/mL.",
-    "h": "No se metaboliza; sin ajuste, pero hay más riesgo renal en cirrosis.",
-    "e": "Puede causar daño fetal (sordera congénita); evitar salvo riesgo vital.",
-    "l": "Pasa a la leche en poca cantidad; poca absorción oral del lactante.",
-    "g": "Más nefro y ototoxicidad: dosis según depuración."
-  },
-  "ci": [
-    "Hipersensibilidad a la amikacina o a los excipientes (contiene metabisulfito de sodio)",
-    "Daño renal o del VIII par previo por otros nefro u ototóxicos",
-    "Miastenia gravis"
-  ],
-  "fr": [
-    "Ototoxicidad leve (tinnitus)",
-    "Aumento de creatinina",
-    "Mareo",
-    "Rash"
-  ],
-  "gr": [
-    "Nefrotoxicidad",
-    "Ototoxicidad coclear y vestibular, a veces irreversible",
-    "Bloqueo neuromuscular y parálisis respiratoria",
-    "Daño fetal"
-  ],
-  "it": [
-    [
-      "Diuréticos de asa (furosemida), vancomicina, anfotericina, cisplatino, contraste yodado",
-      "Suman nefro y ototoxicidad; evitar"
-    ],
-    [
-      "Bloqueadores neuromusculares y anestésicos",
-      "Potencian el bloqueo neuromuscular"
-    ],
-    [
-      "AINE",
-      "Más lesión renal"
-    ]
-  ],
-  "mon": [
-    "Niveles: pico <35 y valle <10 mcg/mL",
-    "Creatinina cada 2 a 3 días",
-    "Audición y equilibrio si el tratamiento pasa de 5 a 7 días",
-    "Duración habitual 7 a 10 días"
-  ],
-  "ant": "Hemodiálisis la retira en buena parte. El bloqueo neuromuscular se maneja con calcio y soporte ventilatorio (verificar).",
-  "pre": "Advertencia en caja negra: nefrotoxicidad, ototoxicidad y bloqueo neuromuscular. Limita a 7 a 10 días y mide niveles.",
-  "pres": [
-    "Ampolla 100 mg/2 mL",
-    "Ampolla 500 mg/2 mL"
-  ],
-  "com": [
-    "Amikin"
-  ],
-  "pe": [
-    "En Urología es pilar para infección urinaria complicada por gramnegativos resistentes a quinolonas o cefalosporinas; vigila la creatinina a diario.",
-    "Muchos servicios la dan una vez al día en dosis alta, porque su efecto depende de la concentración y así baja la toxicidad (práctica común; confirma con tu protocolo)."
-  ],
-  "v": {
-    "d": 1,
-    "f": 1,
-    "s": 1
-  },
-  "src": [
-    {
-      "t": "Etiqueta de amikacina (drugs.com)",
-      "u": "https://www.drugs.com/pro/amikacin.html",
-      "b": "dosis, farmacología, seguridad"
-    },
-    {
-      "t": "MediSearch (consulta compartida, 28 oct 2026)",
-      "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
-      "b": "contraste de puntos específicos"
-    },
-    {
-      "t": "Ficha técnica DBL Amikacin 500 mg/2 mL (Medsafe Nueva Zelanda, Pfizer, 22 sep 2023)",
-      "u": "https://medsafe.govt.nz/profs/Datasheet/a/Amikacininj.pdf",
-      "b": "indicaciones, dosis adulto, niño y neonato, IVU, vías, infusión, ajuste renal, niveles objetivo, contraindicaciones, advertencias, embarazo y lactancia"
-    },
-    {
-      "t": "Ficha técnica DBL Amikacin 500 mg/2 mL (Medsafe Nueva Zelanda, Pfizer, 22 sep 2023)",
-      "u": "https://medsafe.govt.nz/profs/Datasheet/a/Amikacininj.pdf",
-      "b": "indicaciones, dosis adulto, niño y neonato, IVU, vías, infusión, ajuste renal, niveles objetivo, contraindicaciones, advertencias, embarazo y lactancia"
-    },
-    {
-      "t": "Payne KD, Hall RG. Dosing of antibacterial agents in obese adults (Expert Rev Anti Infect Ther, 2014)",
-      "u": "https://doi.org/10.1586/14787210.2014.912942",
-      "b": "Aminoglucósidos por peso ajustado en obesos"
-    },
-    {
-      "t": "Märtson AG y col. Farmacocinética de antibióticos en obesidad: revisión y consenso ESCMID/ISAP/SIDP (Lancet Infect Dis, 2025)",
-      "u": "https://doi.org/10.1016/S1473-3099(25)00155-0",
-      "b": "Aminoglucósidos: dosis por peso y control de niveles en obesidad"
-    },
-    {
-      "t": "Freeman CD y col. Once-daily dosing of aminoglycosides: review and recommendations (J Antimicrob Chemother, 1997)",
-      "u": "https://doi.org/10.1093/jac/39.6.677",
-      "b": "Dosis única diaria de aminoglucósidos, aplicable a amikacina"
-    },
-    {
-      "t": "Akers KS y col. Once-daily amikacin dosing in burn patients (Antimicrob Agents Chemother, 2011)",
-      "u": "https://doi.org/10.1128/AAC.00374-11",
-      "b": "Amikacina 15 mg/kg en dosis única diaria"
-    },
-    {
-      "t": "Lee H y col. Once-daily dosing of amikacin for M. abscessus lung disease (Int J Tuberc Lung Dis, 2017)",
-      "u": "https://doi.org/10.5588/ijtld.16.0791",
-      "b": "Amikacina 15 mg/kg/día en una toma"
-    },
-    {
-      "t": "Taccone FS y col. Revisiting the loading dose of amikacin in severe sepsis and septic shock (Crit Care, 2010)",
-      "u": "https://doi.org/10.1186/cc8945",
-      "b": "Primera dosis de 25 mg/kg en sepsis grave o choque séptico; pico meta >64 mcg/mL"
-    }
-  ],
-  "rev": "2027-01-01",
-  "co": {
-    "q": [
-      "J01GB06"
-    ],
-    "fecha": "2026-10-16",
-    "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
-    "n": 5,
-    "np": 23,
-    "pres": [
-      "Solucion inyectable 100 mg",
-      "Solucion inyectable 500 mg",
-      "Solucion inyectable 735,294 mg"
-    ],
-    "m": [
-      "Deltkacina ® inyectable 500 mg/2ml (Laboratorios Delta)",
-      "Amikacina 100 mg / 2 ml (Vitalis C.I)",
-      "Amikacina 500 mg/2ml (Vitalis C.I)",
-      "Amikacina solucion inyectable 500 mg / 2 ml (Genfar)",
-      "Amikacina de 500 mg por 2 ml (Laboratorios Sanderson)"
-    ],
-    "mas": 0,
-    "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+  {
+   "i": "Infección urinaria no complicada por gérmenes no Pseudomonas",
+   "a": "500 mg al día IV o IM en 2 dosis iguales (250 mg cada 12 h).",
+   "p": "Según peso: 15 mg/kg al día (ficha).",
+   "f": "Ficha Medsafe (Pfizer 2023)"
   }
+ ],
+ "aj": {
+  "r": "Imprescindible ajustar y medir niveles. Dos métodos (ficha):\n- Alargar el intervalo: intervalo (h) ≈ creatinina sérica (mg/dL) × 9, con la dosis normal (no lo uses en ancianos).\n- Reducir la dosis según la depuración: carga de 7,5 mg/kg y mantenimiento cada 12 h reducido en proporción a la depuración (depuración del paciente ÷ normal × 7,5 mg/kg).\nTuberculosis con depuración <30 mL/min o hemodiálisis: 15 mg/kg 3 veces por semana (ATS/CDC/IDSA 2016).\nNiveles: pico 15 a 30 mcg/mL; valle ≤5 a 10 mcg/mL.",
+  "h": "No se metaboliza; sin ajuste, pero hay más riesgo renal en cirrosis.",
+  "e": "Puede causar daño fetal (sordera congénita); evitar salvo riesgo vital.",
+  "l": "Pasa a la leche en poca cantidad; poca absorción oral del lactante.",
+  "g": "Más nefro y ototoxicidad: dosis según depuración."
+ },
+ "ci": [
+  "Hipersensibilidad a la amikacina o a los excipientes (contiene metabisulfito de sodio)",
+  "Daño renal o del VIII par previo por otros nefro u ototóxicos",
+  "Miastenia gravis"
+ ],
+ "fr": [
+  "Ototoxicidad leve (tinnitus)",
+  "Aumento de creatinina",
+  "Mareo",
+  "Rash"
+ ],
+ "gr": [
+  "Nefrotoxicidad",
+  "Ototoxicidad coclear y vestibular, a veces irreversible",
+  "Bloqueo neuromuscular y parálisis respiratoria",
+  "Daño fetal"
+ ],
+ "it": [
+  [
+   "Diuréticos de asa (furosemida), vancomicina, anfotericina, cisplatino, contraste yodado",
+   "Suman nefro y ototoxicidad; evitar"
+  ],
+  [
+   "Bloqueadores neuromusculares y anestésicos",
+   "Potencian el bloqueo neuromuscular"
+  ],
+  [
+   "AINE",
+   "Más lesión renal"
+  ]
+ ],
+ "mon": [
+  "Niveles: pico <35 y valle <10 mcg/mL",
+  "Creatinina cada 2 a 3 días",
+  "Audición y equilibrio si el tratamiento pasa de 5 a 7 días",
+  "Duración habitual 7 a 10 días"
+ ],
+ "ant": "Hemodiálisis la retira en buena parte. El bloqueo neuromuscular se maneja con calcio y soporte ventilatorio (verificar).",
+ "pre": "Advertencia en caja negra: nefrotoxicidad, ototoxicidad y bloqueo neuromuscular. Limita a 7 a 10 días y mide niveles.",
+ "pres": [
+  "Ampolla 100 mg/2 mL",
+  "Ampolla 500 mg/2 mL"
+ ],
+ "com": [
+  "Amikin"
+ ],
+ "pe": [
+  "En Urología es pilar para infección urinaria complicada por gramnegativos resistentes a quinolonas o cefalosporinas; vigila la creatinina a diario.",
+  "Muchos servicios la dan una vez al día en dosis alta, porque su efecto depende de la concentración y así baja la toxicidad (práctica común; confirma con tu protocolo)."
+ ],
+ "v": {
+  "d": 1,
+  "f": 1,
+  "s": 1
+ },
+ "src": [
+  {
+   "t": "Etiqueta de amikacina (drugs.com)",
+   "u": "https://www.drugs.com/pro/amikacin.html",
+   "b": "dosis, farmacología, seguridad"
+  },
+  {
+   "t": "MediSearch (consulta compartida, 28 oct 2026)",
+   "u": "https://medisearch.io/share/c6qGRS1rApYp7pP5EMjzmV",
+   "b": "contraste de puntos específicos"
+  },
+  {
+   "t": "Ficha técnica DBL Amikacin 500 mg/2 mL (Medsafe Nueva Zelanda, Pfizer, 22 sep 2023)",
+   "u": "https://medsafe.govt.nz/profs/Datasheet/a/Amikacininj.pdf",
+   "b": "indicaciones, dosis adulto, niño y neonato, IVU, vías, infusión, ajuste renal, niveles objetivo, contraindicaciones, advertencias, embarazo y lactancia"
+  },
+  {
+   "t": "Ficha técnica DBL Amikacin 500 mg/2 mL (Medsafe Nueva Zelanda, Pfizer, 22 sep 2023)",
+   "u": "https://medsafe.govt.nz/profs/Datasheet/a/Amikacininj.pdf",
+   "b": "indicaciones, dosis adulto, niño y neonato, IVU, vías, infusión, ajuste renal, niveles objetivo, contraindicaciones, advertencias, embarazo y lactancia"
+  },
+  {
+   "t": "Payne KD, Hall RG. Dosing of antibacterial agents in obese adults (Expert Rev Anti Infect Ther, 2014)",
+   "u": "https://doi.org/10.1586/14787210.2014.912942",
+   "b": "Aminoglucósidos por peso ajustado en obesos"
+  },
+  {
+   "t": "Märtson AG y col. Farmacocinética de antibióticos en obesidad: revisión y consenso ESCMID/ISAP/SIDP (Lancet Infect Dis, 2025)",
+   "u": "https://doi.org/10.1016/S1473-3099(25)00155-0",
+   "b": "Aminoglucósidos: dosis por peso y control de niveles en obesidad"
+  },
+  {
+   "t": "Freeman CD y col. Once-daily dosing of aminoglycosides: review and recommendations (J Antimicrob Chemother, 1997)",
+   "u": "https://doi.org/10.1093/jac/39.6.677",
+   "b": "Dosis única diaria de aminoglucósidos, aplicable a amikacina"
+  },
+  {
+   "t": "Akers KS y col. Once-daily amikacin dosing in burn patients (Antimicrob Agents Chemother, 2011)",
+   "u": "https://doi.org/10.1128/AAC.00374-11",
+   "b": "Amikacina 15 mg/kg en dosis única diaria"
+  },
+  {
+   "t": "Lee H y col. Once-daily dosing of amikacin for M. abscessus lung disease (Int J Tuberc Lung Dis, 2017)",
+   "u": "https://doi.org/10.5588/ijtld.16.0791",
+   "b": "Amikacina 15 mg/kg/día en una toma"
+  },
+  {
+   "t": "Taccone FS y col. Revisiting the loading dose of amikacin in severe sepsis and septic shock (Crit Care, 2010)",
+   "u": "https://doi.org/10.1186/cc8945",
+   "b": "Primera dosis de 25 mg/kg en sepsis grave o choque séptico; pico meta >64 mcg/mL"
+  },
+  {
+   "t": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis (2016), tabla 3 de dosis",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366011/table/CIW566TB3",
+   "b": "con función renal reducida, inyectables (estreptomicina, amikacina) a 15 mg/kg solo 3 veces por semana"
+  }
+ ],
+ "rev": "2027-01-02",
+ "co": {
+  "q": [
+   "J01GB06"
+  ],
+  "fecha": "2026-10-16",
+  "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc), actualizado el 2026-10-16",
+  "n": 5,
+  "np": 23,
+  "pres": [
+   "Solucion inyectable 100 mg",
+   "Solucion inyectable 500 mg",
+   "Solucion inyectable 735,294 mg"
+  ],
+  "m": [
+   "Deltkacina ® inyectable 500 mg/2ml (Laboratorios Delta)",
+   "Amikacina 100 mg / 2 ml (Vitalis C.I)",
+   "Amikacina 500 mg/2ml (Vitalis C.I)",
+   "Amikacina solucion inyectable 500 mg / 2 ml (Genfar)",
+   "Amikacina de 500 mg por 2 ml (Laboratorios Sanderson)"
+  ],
+  "mas": 0,
+  "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 90,
+    "d": "Dosis habitual (función renal normal)."
+   },
+   {
+    "de": 30,
+    "a": 90,
+    "d": "Carga de 7,5 mg/kg. Luego una de dos (ficha): mantenimiento cada 12 h = 7,5 mg/kg × (depuración del paciente ÷ depuración normal), o 7,5 mg/kg con intervalo en horas ≈ creatinina sérica (mg/dL) × 9 (no en ancianos). Guía por niveles."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Igual método de la ficha guiado por niveles. En tuberculosis: 15 mg/kg solo 3 veces por semana, no a diario (ATS/CDC/IDSA 2016)."
+   }
+  ],
+  "hd": "Hemodiálisis: la retira en buena parte; en tuberculosis 15 mg/kg 3 veces por semana después de la sesión (ATS/CDC/IDSA 2016). Fuera de TB, guía la dosis por niveles.",
+  "nota": "La ficha no da cortes de depuración (90 mL/min se toma como función normal). Niveles: pico 15 a 30 mcg/mL; valle no mayor de 5 a 10 mcg/mL; picos sostenidos >30 a 35 mcg/mL aumentan la toxicidad.",
+  "f": "Ficha técnica Medsafe (DBL Amikacin); ATS/CDC/IDSA 2016"
+ }
 }

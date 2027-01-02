@@ -135,7 +135,7 @@
    "b": "indicaciones, dosis por indicación y topes, ajuste hepático y renal, contraindicaciones, embarazo, lactancia, interacciones, farmacocinética"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "pk": {
   "abs": "Oral ≈100 %, pico en ≈1 h",
   "vm": "≈22 h (estado estable en unos 7 días)",
@@ -159,5 +159,22 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual (sin ajuste)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "No usar: contraindicado con depuración <30 mL/min (ficha técnica).",
+    "ev": true
+   }
+  ],
+  "nota": "La hemodiálisis no lo elimina de forma importante.",
+  "f": "Ficha técnica de Arcoxia (AEMPS CIMA)"
  }
 }

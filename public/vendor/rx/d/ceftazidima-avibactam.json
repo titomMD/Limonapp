@@ -154,7 +154,46 @@
    "t": "Tamma PD et al. IDSA 2024 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections (Clin Infect Dis 2024)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/39108079/",
    "b": "versión vigente de la guía (indicaciones por mecanismo de resistencia)"
+  },
+  {
+   "t": "Antimicrobial Renal Dosing Guideline (Einstein/Montefiore, Programa de Uso Prudente de Antimicrobianos, feb 2022)",
+   "u": "https://www.einsteinmed.edu/uploadedFiles/departments/medicine/Divisions/infectious-diseases/Antimicrobial_Stewardship_Program/Renal%20Dosing.pdf",
+   "b": "Ajuste renal por depuración, hemodiálisis y terapia de reemplazo renal continua de antimicrobianos"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 50,
+    "d": "2,5 g IV cada 8 h en 2 h."
+   },
+   {
+    "de": 30,
+    "a": 50,
+    "d": "1,25 g IV cada 8 h."
+   },
+   {
+    "de": 15,
+    "a": 30,
+    "d": "0,94 g IV cada 12 h."
+   },
+   {
+    "de": 5,
+    "a": 15,
+    "d": "0,94 g IV cada 24 h."
+   },
+   {
+    "de": 0,
+    "a": 5,
+    "d": "0,94 g IV cada 48 h."
+   }
+  ],
+  "hd": "Hemodiálisis: la dosis del tramo que corresponda, dada después de la sesión.",
+  "trrc": "Terapia de reemplazo renal continua: 1,25 a 2,5 g cada 8 h (Einstein 2022).",
+  "ped": "Niños ≥2 años (Schwartz, mL/min/1,73 m²): 31 a 50, 31,25 mg/kg (máx 1,25 g) cada 8 h; 16 a 30, 23,75 mg/kg (máx 0,94 g) cada 12 h; 6 a 15, igual cada 24 h; ≤5, igual cada 48 h. En menores de 2 años con falla renal no hay datos.",
+  "nota": "Cortes de la etiqueta: >50, 31 a 50, 16 a 30, 6 a 15 y ≤5 mL/min. Recalcula la depuración al menos a diario si cambia la función renal.",
+  "f": "Etiqueta FDA (Avycaz); guía Einstein/Montefiore 2022 para TRRC"
+ }
 }

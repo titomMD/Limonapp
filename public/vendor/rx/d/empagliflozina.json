@@ -53,7 +53,7 @@
   }
  ],
  "aj": {
-  "r": "Control glucémico: no recomendada con TFGe menor de 30 (pierde efecto). IC, ERC y riesgo cardiovascular: 10 mg; sin datos con TFGe menor de 20 ni en diálisis. Más depleción de volumen e infección urinaria cuanto peor la función renal (etiqueta).",
+  "r": "TFGe (mL/min/1,73 m²) | Conducta\n30 o más | Dosis habitual en todas las indicaciones\n20 a menos de 30 | IC, ERC y riesgo cardiovascular: 10 mg. Control glucémico: no recomendada\nMenos de 20 o diálisis | Sin datos para iniciar; si ya la recibe, los ensayos no la suspendían\nMás depleción de volumen e infección urinaria cuanto peor la función renal (etiqueta).",
   "h": "Puede usarse; la exposición sube 23, 47 y 75 % en falla hepática leve, moderada y grave (Child-Pugh) (etiqueta).",
   "e": "No recomendada en el segundo y tercer trimestre (efectos renales en ratas) (etiqueta).",
   "l": "No recomendada durante la lactancia (etiqueta).",
@@ -108,7 +108,7 @@
    "b": "indicaciones, dosis por indicación y TFGe, pediatría, cirugía, advertencias, poblaciones especiales, mecanismo, farmacocinética"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "«-gliflozina», sufijo de los inhibidores de SGLT2, derivado de la florizina del manzano; «empa-» es el prefijo propio.",
  "pk": {
   "abs": "Oral, con o sin comida",
@@ -141,5 +141,27 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 30,
+    "d": "Dosis habitual: 10 mg al día (control glucémico: puede subir a 25 mg)."
+   },
+   {
+    "de": 20,
+    "a": 30,
+    "d": "IC, ERC y riesgo cardiovascular: 10 mg VO una vez al día. Control glucémico: no recomendada."
+   },
+   {
+    "de": 0,
+    "a": 20,
+    "d": "Sin datos para iniciar (los ensayos no incluyeron TFGe <20). Si ya la recibe, en los ensayos no se suspendió al bajar de 20 ni al iniciar diálisis."
+   }
+  ],
+  "hd": "Diálisis: no estudiada para iniciar; en los ensayos de IC y ERC no se suspendía al entrar a diálisis.",
+  "nota": "El efecto sobre la glucosa cae con la función renal. Más depleción de volumen e infección urinaria cuanto peor la función renal.",
+  "f": "Etiqueta FDA (DailyMed, Jardiance)"
  }
 }

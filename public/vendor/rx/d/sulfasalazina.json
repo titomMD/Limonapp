@@ -51,7 +51,7 @@
   }
  ],
  "aj": {
-  "r": "Úsala solo tras valorar el riesgo si hay daño renal; suspende si empeora la función renal. Vigila el uroanálisis.",
+  "r": "No debe darse con deterioro de la función renal salvo que el beneficio supere el riesgo; suspende si empeora la función renal. Vigila el uroanálisis. Las fichas no dan cifras.",
   "h": "Úsala solo tras valorar el riesgo si hay daño hepático; suspende si hay hepatitis.",
   "e": "Sin estudios controlados; cruza la placenta (vigila kernícterus en el neonato). Hay reportes de defectos del tubo neural sin causalidad establecida; reduce la absorción de folato: suplementa ácido fólico.",
   "l": "La sulfapiridina en leche llega al 30 a 60 % del nivel materno; precaución y vigila diarrea o heces con sangre en el lactante.",
@@ -103,9 +103,14 @@
    "t": "Azulfidine y Azulfidine EN-tabs (sulfasalazina), etiqueta FDA (accessdata.fda.gov, rev. 10/2026)",
    "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/007073s139lbl.pdf",
    "b": "indicaciones, dosis de adulto y pediátricas, escalada, desensibilización, contraindicaciones, advertencias, monitoreo, embarazo, lactancia, farmacocinética"
+  },
+  {
+   "t": "Ficha técnica Salazopyrina 500 mg comprimidos (CIMA, AEMPS, nov 2022)",
+   "u": "https://cima.aemps.es/cima/dochtml/ft/39681/FT_39681.html",
+   "b": "precaución y valoración de la función renal; sin cifras"
   }
  ],
- "rev": "2026-12-30",
+ "rev": "2027-01-02",
  "et": "De «sulfa-» (sulfapiridina) y «salazina», contracción de salicil-azo: es una molécula de sulfapiridina unida por un enlace azo al ácido 5-aminosalicílico.",
  "pk": {
   "abs": "Molécula intacta <15 %; sulfapiridina ≈60 %; 5-ASA 10 a 30 %. Picos a las 3 a 12 h (≈10 h los metabolitos)",
@@ -136,5 +141,21 @@
   "f": "Código Único de Medicamentos vigentes (INVIMA, datos.gov.co, dataset i7cb-raxc); se consulta en vivo al abrir la ficha",
   "m": [],
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
+ },
+ "rn": {
+  "par": "crcl",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual. Valora función renal y uroanálisis."
+   },
+   {
+    "de": 0,
+    "a": 60,
+    "d": "No debe darse con deterioro de la función renal salvo que el beneficio supere el riesgo; suspende si empeora. La fuente recomienda precaución sin cifra: ajusta según respuesta y niveles."
+   }
+  ],
+  "nota": "Las fichas no dan cifra: el corte de 60 mL/min lo pone la app para marcar deterioro moderado.",
+  "f": "Ficha técnica CIMA (Salazopyrina); etiqueta FDA (Azulfidine)"
  }
 }

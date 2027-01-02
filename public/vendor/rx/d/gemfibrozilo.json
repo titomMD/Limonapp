@@ -47,7 +47,7 @@
   }
  ],
  "aj": {
-  "r": "Contraindicado en disfunción renal grave. Se ha visto empeoramiento renal con creatinina basal >2 mg/dL: considera otra opción.",
+  "r": "TFG (mL/min/1,73 m²) | Dosis (ficha europea Lopid)\n>80 | Habitual\n30 a 80 | Inicia 900 mg al día y evalúa función renal antes de subir\n<30 (grave) | Contraindicado\nLa etiqueta FDA también lo contraindica en disfunción renal grave y describe empeoramiento renal con creatinina basal >2 mg/dL.",
   "h": "Contraindicado en disfunción hepática, incluida la cirrosis biliar primaria.",
   "e": "Efectos adversos en animales; sin estudios humanos adecuados: solo si el beneficio justifica el riesgo.",
   "l": "No se sabe si pasa a la leche; por tumorigenicidad en animales, decide entre suspender la lactancia o el fármaco."
@@ -120,7 +120,34 @@
    "t": "Etiqueta de gemfibrozilo tabletas (DailyMed, actualizada 27 dic 2023)",
    "u": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fdcee21a-097d-4354-bc91-e92cfdffac62",
    "b": "indicaciones, dosis, contraindicaciones, advertencias, farmacocinética, interacciones, renal, pediatría, embarazo"
+  },
+  {
+   "t": "Lopid 600 mg comprimidos, ficha técnica (emc, Pfizer, rev. jul 2024)",
+   "u": "https://www.medicines.org.uk/emc/product/2261/smpc",
+   "b": "Ajuste renal: TFG 30 a 80 mL/min/1,73 m² inicia 900 mg al día; contraindicado en falla renal grave"
   }
  ],
- "rev": "2027-01-01"
+ "rev": "2027-01-02",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 80,
+    "d": "Dosis habitual: 600 mg cada 12 h."
+   },
+   {
+    "de": 30,
+    "a": 80,
+    "d": "Inicia con 900 mg al día y evalúa la función renal antes de subir (ficha europea)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "Evitar: contraindicado en falla renal grave (etiqueta FDA y ficha europea). Considera otra opción.",
+    "ev": true
+   }
+  ],
+  "nota": "Se ha visto empeoramiento renal con creatinina basal >2 mg/dL (etiqueta FDA).",
+  "f": "Ficha técnica Lopid (emc, 2024); etiqueta FDA (DailyMed)"
+ }
 }

@@ -60,7 +60,7 @@
   }
  ],
  "aj": {
-  "r": "Contraindicado en insuficiencia renal avanzada y en pacientes con riesgo de falla renal por hipovolemia. Corrige la hipovolemia antes de usarlo. Con falla renal moderada (creatinina elevada) usa la dosis reducida (15 mg IV cada 6 h) y máximo 60 mg al día.",
+  "r": "Contraindicado en insuficiencia renal avanzada y en pacientes con riesgo de falla renal por hipovolemia: corrige la hipovolemia antes. Con falla renal moderada (creatinina elevada) usa la dosis reducida: 15 mg IV o 30 mg IM cada 6 h, máximo 60 mg al día (etiqueta). KDIGO 2012: evitar los AINE con TFG <30 mL/min/1,73 m² y su uso prolongado con TFG <60.",
   "h": "Sin cambios importantes en la semivida con hepatopatía; vigila porque puede causar falla hepática.",
   "e": "Los AINE pueden cerrar el ductus arterioso fetal y causar disfunción renal fetal. Limita dosis y duración entre las 20 y 30 semanas y evítalo desde las 30 semanas. Contraindicado en trabajo de parto y parto (puede afectar la circulación fetal y frenar las contracciones).",
   "l": "Contraindicado en madres que amamantan por el riesgo para el lactante (según la etiqueta).",
@@ -178,9 +178,14 @@
    "t": "Afshar K y col. AINE para el cólico renal agudo (Cochrane Database Syst Rev 2025)",
    "u": "https://pubmed.ncbi.nlm.nih.gov/40084512/",
    "b": "AINE en cólico renal; ketorolaco frente a diclofenaco e ibuprofeno IV"
+  },
+  {
+   "t": "Lefebvre C y cols. AINE en enfermedad renal crónica: revisión sistemática de la prescripción; resume la recomendación KDIGO 2012 (evitar con TFG <30 y evitar el uso prolongado con TFG <60 mL/min/1,73 m²) (Clin Kidney J 2019)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7025355",
+   "b": "umbrales de TFG para AINE según KDIGO 2012"
   }
  ],
- "rev": "2027-01-01",
+ "rev": "2027-01-02",
  "co": {
   "q": [
    "M01AB15"
@@ -202,5 +207,27 @@
   "mas": 0,
   "nota": "Un registro vigente no garantiza que el producto se esté vendiendo hoy."
  },
- "prep": "Ampollas listas para usar (30 mg/mL). No se mezclan en jeringa con morfina, meperidina, prometazina ni hidroxizina. El inyectable contiene alcohol: nunca intratecal ni epidural."
+ "prep": "Ampollas listas para usar (30 mg/mL). No se mezclan en jeringa con morfina, meperidina, prometazina ni hidroxizina. El inyectable contiene alcohol: nunca intratecal ni epidural.",
+ "rn": {
+  "par": "tfg",
+  "tr": [
+   {
+    "de": 60,
+    "d": "Dosis habitual (máximo 5 días en total entre IV, IM y VO). Corrige la hipovolemia antes."
+   },
+   {
+    "de": 30,
+    "a": 60,
+    "d": "Usar la dosis reducida de la etiqueta para falla renal: 15 mg IV o 30 mg IM por dosis, cada 6 h, máximo 60 mg al día y no más de 5 días. Evitar el uso prolongado (KDIGO 2012)."
+   },
+   {
+    "de": 0,
+    "a": 30,
+    "d": "No usar: contraindicado en insuficiencia renal avanzada y con riesgo de falla renal por hipovolemia (etiqueta). Cambiar a paracetamol u opioide ajustado.",
+    "ev": true
+   }
+  ],
+  "nota": "La etiqueta no da cifras de depuración: habla de creatinina moderadamente elevada (dosis reducida) e insuficiencia renal avanzada (contraindicado). Los cortes de TFG son de KDIGO 2012.",
+  "f": "Etiqueta FDA (ketorolaco); Lefebvre 2019 (resume KDIGO 2012)"
+ }
 }
